@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La mudanza secreta del chalet 12",
+  "mood": "manana",
+  "barrio": "la-urba",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Parte uno. Seis de la mañana. Un camión sin nombre para delante del chalet doce."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... del chalet doce sacan cajas a oscuras. Y pone frágil.", "bubble": "¡A OSCURAS!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Eso es divorcio. Ella se queda la casa y él la tele."},
+    {"who": "paco", "text": "Y ahora baja un señor con gafas negras y un maletín con candado."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... el del doce es espía. Se lleva los secretos en un maletín.", "bubble": "¡ESPÍA!", "react": ["mari"]},
+    {"who": "mari", "text": "Por eso nunca saluda. Los espías no saludan, Lola."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que el del doce es espía y se fuga antes de que salga el sol!!", "bubble": "¡SE FUGA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Parte dos. Siete en punto. El maletín se abre."},
+    {"who": "paco", "text": "Es un trombón. No se va. Se muda. Es el profe nuevo de la banda."},
+    {"who": "lola", "text": "¿Y las cajas frágiles? Partituras. Y un atril."},
+    {"who": "mari", "text": "Y ensaya cada mañana a las siete. Yo prefería al espía."}
+  ],
+  "outro": "¿Tú preferirías al espía o al del trombón?"
+}
