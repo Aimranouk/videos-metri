@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El cartel misterioso de la frutera",
+  "mood": "manana",
+  "barrio": "el-mercado",
+  "cast": ["toni", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el mercado sabía por qué la frutera había cerrado... hasta hoy."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... la frutera ha colgado un cartel. Pone: cerrado por amor.", "bubble": "¡POR AMOR!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "¿Por amor? Si esa mujer solo habla con los melones."},
+    {"who": "toni", "to": "rosi", "text": "Del pescadero de enfrente. Le regala limones todos los días.", "bubble": "¡EL PESCADERO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen... la frutera y el pescadero se han fugado juntos.", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "¿Los dos? ¿Y ahora quién vende las sardinas?"},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que se han ido a vivir a una isla con los limones!!", "bubble": "¡A UNA ISLA!", "react": ["toni", "carmen"]},
+    {"who": "carmen", "to": "toni", "text": "A ver... Toni, quítate las gafas de sol y léelo bien."},
+    {"who": "carmen", "text": "Pone: cerrado por alergia. Alérgica a las palomas. Vuelvo cuando se vayan.", "bubble": "¡A NOSOTRAS!", "react": ["toni", "rosi"]},
+    {"who": "toni", "to": "carmen", "text": "Pues yo de aquí no me muevo."},
+    {"who": "rosi", "to": "toni", "text": "Y yo sigo diciendo que es por el pescadero."}
+  ],
+  "outro": "¿Tú te habrías ido del mercado?"
+}
