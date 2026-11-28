@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Las cajas secretas del farero",
+  "mood": "atardecer",
+  "barrio": "el-faro",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el puerto sabía qué escondía el farero... hasta esta tarde."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el farero sube cajas al faro todas las noches. A escondidas.", "bubble": "¡CAJAS!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "¿Cajas? Ese hombre tiene una novia escondida ahí arriba.", "bubble": "¡NOVIA!"},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... el farero tiene una novia y un tesoro pirata en el faro.", "bubble": "¡TESORO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "¿Un tesoro? Eso es que se va. Se lo lleva todo esta noche."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que el farero se fuga con la novia, el tesoro y la bombilla del faro!!", "bubble": "¡SE FUGA!", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "Esperad. Que he mirado dentro de una caja."},
+    {"who": "mari", "text": "Es pan duro. Y paja. Nos está haciendo un palomar arriba del todo.", "bubble": "¡PALOMAR!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "¿Un palomar? ¿Para nosotros? Qué vergüenza, con lo que hemos dicho."},
+    {"who": "lola", "text": "Yo me pido el piso de arriba. Con luz incluida."}
+  ],
+  "outro": "¿Tú te mudarías al faro con estas tres?"
+}
