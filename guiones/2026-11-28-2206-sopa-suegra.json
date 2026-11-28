@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La sopa de la suegra",
+  "group": "Nochebuena casa Concha",
+  "theme": "chicle",
+  "members": [
+    {"name": "Maribel", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Javi", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Concha", "color": "#8a4fd6", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan tres días para Nochebuena. Y en el grupo de la familia hay votación urgente."},
+    {"who": "Maribel", "text": "Votación seria: ¿quién le dice a tu madre que no traiga su sopa?"},
+    {"who": "Javi", "text": "Yo no. Que soy su hijo y me deshereda."},
+    {"who": "Maribel", "text": "Javi, esa sopa sabe a calcetín. Diez años tragándomela por educación."},
+    {"who": "Javi", "text": "Propongo tirarla en la maceta del ficus cuando no mire."},
+    {"who": "Maribel", "text": "Eso hicimos el año pasado. ¿Por qué crees que se murió el ficus?", "react": ["Javi"]},
+    {"who": "Javi", "mode": "shout", "text": "¡¡Que la sopa de mi madre mata plantas!!"},
+    {"who": "Concha", "text": "Hola, hijos. Que lo estoy leyendo todo, eh.", "react": ["Maribel", "Javi"]},
+    {"who": "Maribel", "mode": "deleted", "text": "Lo del calcetín era un decir, Concha."},
+    {"who": "Concha", "text": "Tranquila, hija. La sopa no es mía. Es tuya."},
+    {"who": "Concha", "text": "La dejaste en mi congelador en el dos mil quince. La saco cada Nochebuena."},
+    {"who": "Javi", "text": "Mamá... ¿llevamos diez años comiendo la misma sopa?"},
+    {"who": "Concha", "text": "Y queda para dos Nochebuenas más. Así que traed hambre."}
+  ],
+  "outro": "¿Tú le dirías a tu suegra lo de la sopa?"
+}
