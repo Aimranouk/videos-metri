@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Las croquetas misteriosas de la taquilla 14",
+  "group": "Spinning Martes 7:00",
+  "theme": "menta",
+  "members": [
+    {"name": "Begoña", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Fermín", "color": "#c77a12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, siete y doce. Alguien rompe la paz del grupo del gimnasio."},
+    {"who": "Begoña", "text": "Llevo tres semanas encontrando croquetas en mi taquilla. Calientes."},
+    {"who": "Iker", "text": "¿Calientes? ¿Quién más tiene tu llave?", "react": ["Fermín"]},
+    {"who": "Begoña", "text": "Nadie. Voy a investigar. Esta tarde me escondo en la sauna."},
+    {"who": "Fermín", "text": "Yo te ayudo. Tengo prismáticos de mi época de pajarero."},
+    {"who": "Begoña", "text": "Novedad: hoy había una nota. Pone: come, que estás en los huesos.", "react": ["Iker"]},
+    {"who": "Iker", "mode": "shout", "text": "¡¡Es tu madre, Begoña!! ¡Te ha seguido hasta el gimnasio!"},
+    {"who": "Begoña", "text": "Mi madre vive en Cuenca y no sabe ni que me he apuntado."},
+    {"who": "Fermín", "mode": "deleted", "text": "Igual me he equivocado de taquilla."},
+    {"who": "Iker", "text": "Fermín... lo hemos leído. ¿Para quién son las croquetas?", "react": ["Begoña"]},
+    {"who": "Fermín", "text": "Para mi novia de aquagym. La de la taquilla cuarenta y uno."},
+    {"who": "Begoña", "text": "Pues dile a tu novia que les falta sal."}
+  ],
+  "outro": "¿Tú le habrías devuelto las croquetas?"
+}
