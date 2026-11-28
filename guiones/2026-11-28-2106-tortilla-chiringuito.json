@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "¿Quién se come la tortilla del chiringuito?",
+  "mood": "noche",
+  "barrio": "el-chiringuito",
+  "cast": ["pepe", "lola", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche desaparece una tortilla del chiringuito. Y hoy alguien va a investigar."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola... tercera tortilla que vuela esta semana. Esto es un caso.", "bubble": "¡UN CASO!", "react": ["lola"]},
+    {"who": "lola", "to": "pepe", "text": "Ha sido el camarero. Siempre va con la camisa abierta. Sospechoso."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen, apunta. El camarero, el del karaoke y el guiri de las chanclas.", "bubble": "¡SOSPECHOSOS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "El guiri no. Ese solo come helado de pistacho. Lo tengo fichado."},
+    {"who": "lola", "to": "carmen", "text": "Pues el dueño ayer cerró la nevera con candado. Y se reía solo."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Es el dueño, que está a dieta y se la come a escondidas!!", "bubble": "¡EL DUEÑO!", "react": ["lola", "carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "Pepe... ¿y eso amarillo que tienes en la gorra?"},
+    {"who": "carmen", "text": "Es patata. Y cebolla. El ladrón de tortillas eres tú.", "bubble": "¡ERES TÚ!", "react": ["pepe", "lola"]},
+    {"who": "pepe", "to": "carmen", "text": "Estaba investigando de incógnito. Desde dentro de la tortilla."},
+    {"who": "lola", "to": "pepe", "text": "Pues mañana investigas la de con cebolla, que esa me la pido yo."}
+  ],
+  "outro": "¿Tú la tortilla con cebolla o sin cebolla?"
+}
