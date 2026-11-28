@@ -23,7 +23,7 @@ Si algo falla (render, push o Metricool), no reintentes en bucle: un reintento c
 
 Nunca dos vídeos seguidos que se parezcan. Respecto al guion **anterior**:
 - **Cambia de formato**: si el anterior fue `palomas`, este es `chat`, y al revés.
-- Si toca `palomas`: `set`, `mood` y al menos 2 de los 3 personajes del `cast` distintos al último vídeo de palomas.
+- Si toca `palomas`: `barrio`, `mood` y al menos 2 de los 3 personajes del `cast` distintos al último vídeo de palomas. Usa los 24 barrios antes de repetir ninguno: mira en `guiones/` cuáles han salido en los últimos 24 vídeos de palomas y elige uno que no esté.
 - Si toca `chat`: `theme`, nombre del grupo y miembros distintos al último chat.
 - En 72 h no repitas ningún tema (bodas, herencias, paquetes…) ni ningún tipo de giro final.
 - Cambia también la estructura narrativa entre: teléfono roto, confesión, debate, "nadie sabía que…", "parte 1/parte 2", investigación de detective, y malentendido.
@@ -34,17 +34,21 @@ Nunca dos vídeos seguidos que se parezcan. Respecto al guion **anterior**:
 {
   "title": "La boda del 3ºB",
   "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["toni", "rosi", "pepe"],
   "lines": [
     {"who": "narrador", "text": "Este chisme dio la vuelta al barrio en diez minutos."},
-    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... la del tercero B se casa el sábado.", "bubble": "¡SE CASA!", "react": ["lola"]},
-    {"who": "mari", "mode": "shout", "text": "¡¡Y el novio se ha enterado en mitad de la boda!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "lola"]}
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... la del tercero B se casa el sábado.", "bubble": "¡SE CASA!", "react": ["rosi"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Y el novio se ha enterado en mitad de la boda!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "rosi"]}
   ],
   "outro": "¿Tú también lo habrías contado?"
 }
 ```
 
 - `"format": "palomas"` (o sin campo).
-- `"set"`: `cable` (cable de la luz junto a una fachada), `tejado` (tejas, chimenea, antena), `balcon` (barandilla y ropa tendida), `parque` (banco y farola).
+- `"barrio"` (24, cada uno con su sitio, su fondo y sus colores; usa el campo `barrio`, no `set`):
+  `calle-mayor` (cable, ciudad), `los-tejados` (tejado, ciudad), `el-cuarto` (balcón con ropa tendida, ciudad), `el-parque` (banco y farola), `paseo-maritimo` (barandilla, mar), `el-puerto` (muelle, contenedores), `el-mercado` (toldo de frutería, casco antiguo), `plaza-mayor` (fuente, casco antiguo), `la-urba` (valla blanca, adosados), `pueblo-blanco` (valla, pueblo en la colina), `tejados-pueblo` (tejado, pueblo), `la-cuesta` (cable, pueblo), `parque-infantil` (banco, adosados, globos), `apartamentos-playa` (balcón, mar), `el-chiringuito` (toldo, mar, guirnalda), `la-rotonda` (fuente, ciudad), `la-lonja` (cable, puerto), `las-torres` (tejado, casco antiguo), `casco-antiguo` (balcón, casco antiguo), `el-descampado` (valla, ciudad), `la-alameda` (banco, pueblo), `el-faro` (muelle, mar con faro), `el-mercadillo` (toldo, ciudad, globos), `fuente-pueblo` (fuente, pueblo, guirnalda).
+  Que la historia encaje con el sitio: en `el-mercado` el chisme es de la frutera, en `el-faro` del farero, en `parque-infantil` de las madres del parque…
 - `"cast"`: 3 de `paco` (gris), `lola` (rosa, lazo), `mari` (beige, flor), `toni` (blanco, gafas de sol), `rosi` (negra, gafas rojas), `pepe` (oscuro, gorra), `carmen` (lila, gafas).
 - `who`: `narrador` o uno de los 3 del `cast`.
 - `mode`: `normal`, `whisper` (se acerca y cuchichea tapándose con el ala), `shout` (grita: plumas, temblor, flash).

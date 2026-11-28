@@ -104,7 +104,7 @@ def main(src, dst):
     duration = round(outro_at + max(2.8, len(outro_audio) / SR + 1.2), 2)
     episode = {
         "title": story["title"], "subtitle": story.get("subtitle"), "mood": story.get("mood", "atardecer"),
-        "handle": story.get("handle"), "cast": story.get("cast"), "set": story.get("set", "cable"), "lines": lines, "outro": {"text": story["outro"], "at": round(outro_at, 3)},
+        "handle": story.get("handle"), "cast": story.get("cast"), "set": story.get("set", "cable"), "barrio": story.get("barrio"), "lines": lines, "outro": {"text": story["outro"], "at": round(outro_at, 3)},
         "duration": duration,
     }
     if fmt == "chat":

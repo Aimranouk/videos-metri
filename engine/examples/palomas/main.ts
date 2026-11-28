@@ -7,6 +7,7 @@ import { drawFeather } from '../chisme/bubble';
 import data from './episode.json';
 import type { Episode, Line, Mood } from './episode';
 import { palomasSoundtrack } from './sound';
+import { BARRIOS, type Barrio, PERCH_Y, drawBackdrop, drawBalloons, drawPerch } from './barrios';
 
 const EP = data as unknown as Episode;
 const W = 1080, H = 1920;
@@ -27,10 +28,11 @@ const POOL: Record<string, CastMember> = {
 };
 const BIRDS: string[] = (EP_CAST().length === 3 ? EP_CAST() : ['paco', 'lola', 'mari']);
 function EP_CAST(): string[] { return ((data as unknown as Episode).cast ?? []).filter(c => c in POOL); }
-const SET = (data as unknown as Episode).set ?? 'cable';
+const SET_DEFAULT: Record<string, string> = { cable: 'calle-mayor', tejado: 'los-tejados', balcon: 'el-cuarto', parque: 'el-parque' };
+const BARRIO: Barrio = BARRIOS[(data as unknown as Episode).barrio ?? ''] ?? BARRIOS[SET_DEFAULT[(data as unknown as Episode).set ?? 'cable'] ?? 'calle-mayor'];
+const SET = BARRIO.perch;
 const NAMES: Record<string, string> = Object.fromEntries(BIRDS.map(b => [b, POOL[b].name]));
 const STRIP: Record<string, string> = { narrador: '#fff6e6', ...Object.fromEntries(BIRDS.map(b => [b, POOL[b].strip])) };
-const PERCH_Y: Record<string, number> = { cable: 0, tejado: 1000, balcon: 1004, parque: 1010 };
 
 interface Palette { sky: [number, string][]; sun: string; sunY: number; glow: string; layers: string[][]; lit: number[]; facade: string; brick: string; window: [string, string]; grade: [number, number, number] }
 const MOODS: Record<Mood, Palette> = {
@@ -53,7 +55,8 @@ export class PalomasScene extends Stage {
 
   constructor(canvas: HTMLCanvasElement) {
     super(canvas, { duration: EP.duration, width: W, height: H, preroll: 0.6 });
-    this.pal = MOODS[EP.mood] ?? MOODS.atardecer;
+    const base = MOODS[EP.mood] ?? MOODS.atardecer;
+    this.pal = SET === 'cable' && BARRIO.backdrop !== 'ciudad' ? { ...base, facade: BARRIO.wall } : base;
     this.paper.light = { x: 0.55, y: 0.75 };
     this.birds = Object.fromEntries(BIRDS.map((b, i) => [b, new Pigeon([430, 630, 830][i], 0, POOL[b].look, 1000 * (i + 1), i === 0 ? 1 : -1, blinkTimes(i + 1, EP.duration))]));
     BIRDS.forEach((b, i) => { this.facing[b] = i === 0 ? 1 : -1; });
@@ -224,7 +227,8 @@ export class PalomasScene extends Stage {
       }
     });
     paper.edgeColor = 'rgba(255,240,220,0.12)';
-    [0.2, 0.42, 0.66].forEach((d, i) => cam.layer(paper, d, v => drawProps(paper, this.sky[i], v.from, v.to, () => 0, t)));
+    if (BARRIO.backdrop === 'ciudad') [0.2, 0.42, 0.66].forEach((d, i) => cam.layer(paper, d, v => drawProps(paper, this.sky[i], v.from, v.to, () => 0, t)));
+    else for (const d of [0.25, 0.55]) cam.layer(paper, d, () => drawBackdrop(paper, BARRIO, EP.mood === 'noche', d, t));
     paper.edgeColor = 'rgba(255,246,230,0.6)';
     cam.layer(paper, 1, () => this.drawSet(t));
     vignette(ctx, P.grade, 0.36);
@@ -240,7 +244,9 @@ export class PalomasScene extends Stage {
     if (SET === 'tejado') this.drawRoof();
     else if (SET === 'balcon') this.drawBalcony(t);
     else if (SET === 'parque') this.drawPark(t);
-    else this.drawCable(t);
+    else if (SET === 'cable') this.drawCable(t);
+    else drawPerch(paper, BARRIO, EP.mood === 'noche', t);
+    if (BARRIO.props?.includes('globos')) drawBalloons(paper, t);
     for (const b of BIRDS) { this.birds[b].draw(paper, t); this.accessory(this.birds[b], POOL[b]); }
     this.feathers.draw((p, u) => drawFeather(paper, p, p.size, p.seed * 6 + p.age * (p.seed > 0.5 ? 3 : -3), ['#e9e4f0', '#c9b6d2', '#d8c4aa'][Math.floor(p.seed * 3)], Math.floor(p.seed * 1e4), 1 - smoothstep(0.75, 1, u)));
     EP.lines.forEach((l, i) => {

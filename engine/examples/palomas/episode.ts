@@ -13,7 +13,7 @@ export interface Line {
 
 export interface Episode {
   title: string; subtitle?: string; mood: Mood; handle?: string;
-  cast?: Who[]; set?: SetName;
+  cast?: Who[]; set?: SetName; barrio?: string;
   lines: Line[];
   outro: { text: string; at: number };
   duration: number;
