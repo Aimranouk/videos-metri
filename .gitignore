@@ -2,3 +2,4 @@
 engine/node_modules/
 engine/out/
 __pycache__/
+estrellas/*/v[0-9]*.wav
