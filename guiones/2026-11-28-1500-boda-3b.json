@@ -1,0 +1,16 @@
+{
+  "title": "La boda del 3ºB",
+  "mood": "noche",
+  "lines": [
+    {"who": "narrador", "text": "Este chisme dio la vuelta al barrio en diez minutos."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... la del tercero B se casa el sábado.", "bubble": "¡SE CASA!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "¿Con el del gimnasio?"},
+    {"who": "paco", "to": "lola", "text": "No. Con el hermano del novio.", "bubble": "¡CON EL HERMANO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... que la del tercero deja al novio por su hermano.", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Y el novio se ha enterado en mitad de la boda!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "Eh... chicas. Lo de la boda era una peli. La vi en la tele de la vecina.", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "paco", "text": "¿Y ahora qué hacemos?"},
+    {"who": "mari", "to": "lola", "text": "Pues contarlo igual."}
+  ],
+  "outro": "¿Tú también lo habrías contado?"
+}
