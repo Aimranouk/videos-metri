@@ -1,41 +1,128 @@
 {
- "title": "Prueba parque",
+ "title": "Las cajas secretas del farero",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "pepe",
-  "mari",
-  "rosi"
+  "paco",
+  "lola",
+  "mari"
  ],
- "set": "parque",
+ "set": "cable",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Prueba de escenario.",
+   "text": "Nadie en el puerto sabía qué escondía el farero... hasta esta tarde.",
    "at": 0.35,
-   "dur": 1.19
+   "dur": 3.605
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Oye, ¿te has enterado?",
-   "at": 2.07,
-   "dur": 1.461,
+   "text": "Lola... el farero sube cajas al faro todas las noches. A escondidas.",
+   "at": 4.485,
+   "dur": 3.493,
+   "to": "lola",
+   "bubble": {
+    "text": "¡CAJAS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Cajas? Ese hombre tiene una novia escondida ahí arriba.",
+   "at": 8.159,
+   "dur": 2.722,
+   "to": "paco",
+   "bubble": {
+    "text": "¡NOVIA!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari... el farero tiene una novia y un tesoro pirata en el faro.",
+   "at": 11.41,
+   "dur": 2.898,
    "to": "mari",
    "bubble": {
-    "text": "¡NOTICIÓN!",
+    "text": "¡TESORO!",
     "over": "mari"
    },
    "react": [
     "mari"
    ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Un tesoro? Eso es que se va. Se lo lleva todo esta noche.",
+   "at": 14.489,
+   "dur": 2.887,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡Que el farero se fuga con la novia, el tesoro y la bombilla del faro!!",
+   "at": 17.706,
+   "dur": 3.455,
+   "bubble": {
+    "text": "¡SE FUGA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Esperad. Que he mirado dentro de una caja.",
+   "at": 21.341,
+   "dur": 1.994
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Es pan duro. Y paja. Nos está haciendo un palomar arriba del todo.",
+   "at": 23.515,
+   "dur": 3.236,
+   "bubble": {
+    "text": "¡PALOMAR!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Un palomar? ¿Para nosotros? Qué vergüenza, con lo que hemos dicho.",
+   "at": 26.93,
+   "dur": 3.195
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Yo me pido el piso de arriba. Con luz incluida.",
+   "at": 30.305,
+   "dur": 2.465
   }
  ],
  "outro": {
-  "text": "¿Qué opinas?",
-  "at": 3.91
+  "text": "¿Tú te mudarías al faro con estas tres?",
+  "at": 33.15
  },
- "duration": 6.71
+ "duration": 36.68
 }
