@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La libreta del jefe: «el viernes me deshago de ellos»",
+  "group": "Curro 3ª planta",
+  "theme": "cielo",
+  "members": [
+    {"name": "Álex", "color": "#0f766e", "voz": "chico"},
+    {"name": "Charo", "color": "#db2777", "voz": "mujer"},
+    {"name": "Jacinto", "color": "#7c3aed", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, siete y media de la mañana. Alguien ha visto la libreta del jefe."},
+    {"who": "Álex", "text": "Chicos, la libreta del jefe estaba abierta encima de su mesa."},
+    {"who": "Álex", "text": "Pone: el viernes me deshago de Charo, Jacinto y Álex.", "react": ["Charo", "Jacinto"]},
+    {"who": "Charo", "text": "¿Cómo que se deshace? ¿Nos echa a los tres?"},
+    {"who": "Jacinto", "text": "Ayer me dijo que me veía muy seco. Muy seco, Charo."},
+    {"who": "Charo", "text": "Y a mí que me notaba mustia. Lo tenía todo pensado."},
+    {"who": "Álex", "mode": "deleted", "text": "Yo ya he mandado el currículum a la competencia."},
+    {"who": "Jacinto", "mode": "shout", "text": "¡¡Pues yo me llevo la grapadora, que es mía desde el dos mil ocho!!"},
+    {"who": "Álex", "text": "Esperad, que hay una foto en la página siguiente."},
+    {"who": "Álex", "text": "Son tres cactus. Con nuestros nombres en la maceta. Se le han secado.", "react": ["Charo", "Jacinto"]},
+    {"who": "Charo", "text": "¿Le ha puesto nuestro nombre a los cactus? Qué detalle y qué miedo."},
+    {"who": "Jacinto", "text": "Pues el cactus Jacinto se viene a casa conmigo. Él sí me entiende."}
+  ],
+  "outro": "¿Tú también habrías mandado el currículum?"
+}
