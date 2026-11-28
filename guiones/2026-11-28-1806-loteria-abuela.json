@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La abuela confiesa lo de la lotería",
+  "group": "Familia Gómez Oficial",
+  "theme": "noche",
+  "members": [
+    {"name": "Abuela Pilar", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Sergio", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Nerea", "color": "#be185d", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, doce y catorce de la noche. La abuela escribe en el grupo familiar."},
+    {"who": "Abuela Pilar", "text": "Tengo que confesaros algo. Llevo treinta años callándome."},
+    {"who": "Nerea", "text": "Abuela, son las doce. ¿Estás bien?"},
+    {"who": "Abuela Pilar", "text": "En el noventa y cuatro nos tocó la lotería. Y no se lo dije a nadie.", "react": ["Sergio", "Nerea"]},
+    {"who": "Sergio", "text": "¿Cómo que nos tocó? ¿Cuánto, abuela?"},
+    {"who": "Abuela Pilar", "text": "Muchísimo. Está todo escondido en mi casa."},
+    {"who": "Sergio", "mode": "shout", "text": "¡¡Y nosotros veraneando treinta años en un camping!!"},
+    {"who": "Abuela Pilar", "mode": "deleted", "text": "Debajo de la baldosa suelta de la cocina."},
+    {"who": "Nerea", "text": "Lo he leído. Voy para allá con una pala."},
+    {"who": "Sergio", "text": "Yo ya estoy en el coche."},
+    {"who": "Abuela Pilar", "text": "Tranquilos, que era en pesetas. Ya no vale nada.", "react": ["Sergio", "Nerea"]},
+    {"who": "Abuela Pilar", "text": "Pero ya que venís, arregladme la baldosa."}
+  ],
+  "outro": "¿Tú también habrías ido con la pala?"
+}
