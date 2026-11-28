@@ -1,79 +1,125 @@
 {
- "title": "El paquete del 2ºA",
+ "title": "¿Quién es La Pantera del gimnasio?",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
  "cast": null,
  "set": "cable",
+ "barrio": null,
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 23:47. Alguien escribe en el grupo de vecinos.",
+   "text": "Nadie en el gimnasio sabía quién era La Pantera... hasta esta noche.",
    "at": 0.35,
-   "dur": 3.751
+   "dur": 3.456
   },
   {
-   "who": "Encarna",
+   "who": "Vane",
    "mode": "normal",
-   "text": "¿Alguien ha visto el paquete ENORME que ha llegado al segundo A?",
-   "at": 4.831,
-   "dur": 3.331
+   "text": "Otra vez. Alguien ha levantado cien kilos y firma La Pantera en la pizarra.",
+   "at": 4.536,
+   "dur": 3.74
   },
   {
-   "who": "Maite",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Sí. Ponía FRÁGIL y se movía.",
-   "at": 8.892,
-   "dur": 1.707,
+   "text": "Es la quinta noche. Y nadie la ha visto entrar nunca.",
+   "at": 9.006,
+   "dur": 3.008
+  },
+  {
+   "who": "Vane",
+   "mode": "normal",
+   "text": "En la cámara solo se ve una sombra. Con rulos.",
+   "at": 12.744,
+   "dur": 2.441,
    "react": [
-    "Rubén"
+    "Óscar"
    ]
   },
   {
-   "who": "Rubén",
-   "mode": "shout",
-   "text": "¡¿Cómo que se movía?!",
-   "at": 11.479,
-   "dur": 1.044
-  },
-  {
-   "who": "Encarna",
-   "mode": "deleted",
-   "text": "Yo creo que es un cocodrilo.",
-   "at": 13.253,
-   "dur": 1.887
-  },
-  {
-   "who": "Maite",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Encarna, lo hemos visto todos.",
-   "at": 15.87,
-   "dur": 1.811
+   "text": "Me han dicho que es una culturista que vive escondida en la sauna.",
+   "at": 15.914,
+   "dur": 3.728
+  },
+  {
+   "who": "Vane",
+   "mode": "deleted",
+   "text": "Yo creo que es el monitor disfrazado.",
+   "at": 20.373,
+   "dur": 2.14
+  },
+  {
+   "who": "Óscar",
+   "mode": "shout",
+   "text": "¡¡Que hay una culturista viviendo en la sauna del gimnasio!!",
+   "at": 23.392,
+   "dur": 3.066,
+   "react": [
+    "Vane"
+   ]
+  },
+  {
+   "who": "Puri",
+   "mode": "normal",
+   "text": "Hijos, que no hay que alarmarse. La Pantera soy yo.",
+   "at": 27.189,
+   "dur": 2.96
+  },
+  {
+   "who": "Vane",
+   "mode": "normal",
+   "text": "¿Tú, Puri? ¡Si tienes ochenta y dos años!",
+   "at": 30.879,
+   "dur": 2.131
+  },
+  {
+   "who": "Puri",
+   "mode": "normal",
+   "text": "Desde que me jubilé no duermo. Vengo a las cinco y levanto un poquito.",
+   "at": 33.739,
+   "dur": 3.982
+  },
+  {
+   "who": "Óscar",
+   "mode": "normal",
+   "text": "Puri, ¿y los rulos?",
+   "at": 38.451,
+   "dur": 1.216
+  },
+  {
+   "who": "Puri",
+   "mode": "normal",
+   "text": "Para que no se me deshaga el moño. Mañana a las cinco, y traéis churros.",
+   "at": 40.397,
+   "dur": 4.056
   }
  ],
  "outro": {
-  "text": "¿Qué crees que había en el paquete?",
-  "at": 18.061
+  "text": "¿Tú entrenarías con Puri a las cinco?",
+  "at": 44.833
  },
- "duration": 21.05,
- "group": "Vecinos Portal 7",
- "theme": "chicle",
+ "duration": 48.04,
+ "group": "Gym Turno Madrugadores 💪",
+ "theme": "menta",
  "members": [
   {
-   "name": "Encarna",
-   "color": "#e0457a",
+   "name": "Vane",
+   "color": "#d6336c",
+   "voz": "chica"
+  },
+  {
+   "name": "Óscar",
+   "color": "#1c7ed6",
+   "voz": "hombre"
+  },
+  {
+   "name": "Puri",
+   "color": "#e8590c",
    "voz": "abuela"
-  },
-  {
-   "name": "Rubén",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Maite",
-   "color": "#1f8f6a",
-   "voz": "mujer"
   }
  ]
 }
