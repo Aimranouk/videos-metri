@@ -63,4 +63,8 @@ export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
     const { SeaScene } = await import('./sea/main');
     return canvas => new SeaScene(canvas);
   },
+  repisa: async () => {
+    const { RepisaScene } = await import('./repisa/main');
+    return canvas => new RepisaScene(canvas);
+  },
 };

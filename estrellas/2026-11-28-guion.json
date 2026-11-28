@@ -1,0 +1,22 @@
+{
+  "title": "La nueva de la ventana",
+  "slug": "repisa",
+  "voces": {"pincho": "chico", "rita": "chica", "aloe": "abuela", "vera": "mujer"},
+  "start": 0.3,
+  "cola": 2.2,
+  "lines": [
+    {"who": "narrador", "text": "La planta nueva lleva tres semanas sin beber. Ni una gota."},
+    {"who": "pincho", "mode": "whisper", "text": "Rita... la nueva no bebe, no crece, y no se mueve ni con el aire.", "gap": 0.1},
+    {"who": "rita", "mode": "shout", "text": "¡Eso es que es de plástico!", "gap": 0.15},
+    {"who": "aloe", "text": "De plástico no, hija. Esa es una espía de la dueña.", "gap": 0.1},
+    {"who": "pincho", "mode": "shout", "text": "¡¡Nos van a cambiar a todos por plantas falsas!!", "gap": 0.1},
+    {"who": "rita", "text": "¡Yo no me voy a la basura, que acabo de florecer!"},
+    {"who": "narrador", "text": "Y entonces, por primera vez, la nueva habló.", "pausa": 0.2},
+    {"who": "vera", "text": "Tranquilos. No soy de plástico.", "gap": 0.15},
+    {"who": "vera", "text": "Soy una vela. Hoy es el cumple de la dueña.", "gap": 0.6},
+    {"who": "pincho", "mode": "shout", "text": "¡¿Una vela?! ¡¡Que la encienden!!", "gap": 0.35},
+    {"who": "aloe", "text": "Rita, cariño... tu flor lleva tres años igual.", "gap": 0.2},
+    {"who": "aloe", "mode": "whisper", "text": "La de plástico eres tú.", "gap": 0.5},
+    {"who": "narrador", "text": "¿Y tú, tienes una Rita en casa?"}
+  ]
+}

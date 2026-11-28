@@ -1,0 +1,98 @@
+{
+ "duration": 34.87,
+ "lines": [
+  {
+   "who": "narrador",
+   "text": "La planta nueva lleva tres semanas sin beber. Ni una gota.",
+   "at": 0.3,
+   "dur": 3.2
+  },
+  {
+   "who": "pincho",
+   "mode": "whisper",
+   "text": "Rita... la nueva no bebe, no crece, y no se mueve ni con el aire.",
+   "gap": 0.1,
+   "at": 3.7,
+   "dur": 2.99
+  },
+  {
+   "who": "rita",
+   "mode": "shout",
+   "text": "¡Eso es que es de plástico!",
+   "gap": 0.15,
+   "at": 6.79,
+   "dur": 1.316
+  },
+  {
+   "who": "aloe",
+   "text": "De plástico no, hija. Esa es una espía de la dueña.",
+   "gap": 0.1,
+   "at": 8.257,
+   "dur": 3.078
+  },
+  {
+   "who": "pincho",
+   "mode": "shout",
+   "text": "¡¡Nos van a cambiar a todos por plantas falsas!!",
+   "gap": 0.1,
+   "at": 11.434,
+   "dur": 2.266
+  },
+  {
+   "who": "rita",
+   "text": "¡Yo no me voy a la basura, que acabo de florecer!",
+   "at": 13.8,
+   "dur": 2.38
+  },
+  {
+   "who": "narrador",
+   "text": "Y entonces, por primera vez, la nueva habló.",
+   "pausa": 0.2,
+   "at": 16.581,
+   "dur": 2.453
+  },
+  {
+   "who": "vera",
+   "text": "Tranquilos. No soy de plástico.",
+   "gap": 0.15,
+   "at": 19.234,
+   "dur": 1.749
+  },
+  {
+   "who": "vera",
+   "text": "Soy una vela. Hoy es el cumple de la dueña.",
+   "gap": 0.6,
+   "at": 21.133,
+   "dur": 2.176
+  },
+  {
+   "who": "pincho",
+   "mode": "shout",
+   "text": "¡¿Una vela?! ¡¡Que la encienden!!",
+   "gap": 0.35,
+   "at": 23.909,
+   "dur": 1.269
+  },
+  {
+   "who": "aloe",
+   "text": "Rita, cariño... tu flor lleva tres años igual.",
+   "gap": 0.2,
+   "at": 25.528,
+   "dur": 2.905
+  },
+  {
+   "who": "aloe",
+   "mode": "whisper",
+   "text": "La de plástico eres tú.",
+   "gap": 0.5,
+   "at": 28.633,
+   "dur": 1.524
+  },
+  {
+   "who": "narrador",
+   "text": "¿Y tú, tienes una Rita en casa?",
+   "at": 30.657,
+   "dur": 1.811
+  }
+ ]
+}
