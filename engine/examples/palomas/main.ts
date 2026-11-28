@@ -5,7 +5,7 @@ import {
 import { Pigeon, type PigeonLook } from '../chisme/Pigeon';
 import { drawFeather } from '../chisme/bubble';
 import data from './episode.json';
-import type { Episode, Line, Mood, Who } from './episode';
+import type { Episode, Line, Mood } from './episode';
 import { palomasSoundtrack } from './sound';
 
 const EP = data as unknown as Episode;
@@ -14,16 +14,23 @@ const SILL = 880;
 const WIRE_A = { x: 330, y: 1010 }, WIRE_B = { x: 1004, y: 986 };
 const SLOTS = [420, 520, 620, 720, 820, 920];
 
-type Bird = Exclude<Who, 'narrador'>;
-const BIRDS: Bird[] = ['paco', 'lola', 'mari'];
-const NAMES: Record<Bird, string> = { paco: 'Paco', lola: 'Lola', mari: 'Mari' };
-
-const LOOKS: Record<Bird, PigeonLook> = {
-  paco: { body: '#8f98b8', back: '#6c7497', belly: '#b6bdd6', wing: '#7f88ab', bar: '#3e4364', neckA: '#4fae8e', neckB: '#9a5fb0', rim: '#ffe6cc', tail: '#565c7e' },
-  lola: { body: '#c79bb8', back: '#a07894', belly: '#e6c8d8', wing: '#b388a6', bar: '#6a3f5c', neckA: '#58b7a0', neckB: '#d06f9c', rim: '#ffe6d6', tail: '#7d566f' },
-  mari: { body: '#d9b98f', back: '#b8946a', belly: '#f0ddbd', wing: '#c9a477', bar: '#7a5634', neckA: '#6fb39a', neckB: '#b07ab0', rim: '#fff0d0', tail: '#8f6c48' },
+type Acc = 'none' | 'gorra' | 'gafas' | 'sol' | 'flor' | 'lazo';
+interface CastMember { name: string; look: PigeonLook; strip: string; acc: Acc; accColor: string }
+const POOL: Record<string, CastMember> = {
+  paco: { name: 'Paco', strip: '#b9c6ff', acc: 'none', accColor: '', look: { body: '#8f98b8', back: '#6c7497', belly: '#b6bdd6', wing: '#7f88ab', bar: '#3e4364', neckA: '#4fae8e', neckB: '#9a5fb0', rim: '#ffe6cc', tail: '#565c7e' } },
+  lola: { name: 'Lola', strip: '#ffb8da', acc: 'lazo', accColor: '#ff3d6e', look: { body: '#c79bb8', back: '#a07894', belly: '#e6c8d8', wing: '#b388a6', bar: '#6a3f5c', neckA: '#58b7a0', neckB: '#d06f9c', rim: '#ffe6d6', tail: '#7d566f' } },
+  mari: { name: 'Mari', strip: '#ffe1a8', acc: 'flor', accColor: '#ff5a3c', look: { body: '#d9b98f', back: '#b8946a', belly: '#f0ddbd', wing: '#c9a477', bar: '#7a5634', neckA: '#6fb39a', neckB: '#b07ab0', rim: '#fff0d0', tail: '#8f6c48' } },
+  toni: { name: 'Toni', strip: '#c8f0ff', acc: 'sol', accColor: '#1a1a24', look: { body: '#f2f2f0', back: '#b9c3cc', belly: '#ffffff', wing: '#a9b4be', bar: '#4a5560', neckA: '#dfe6ea', neckB: '#c9d3da', rim: '#ffffff', tail: '#3a3f48' } },
+  rosi: { name: 'Rosi', strip: '#ffd0c4', acc: 'gafas', accColor: '#c4123e', look: { body: '#3a3a44', back: '#26262e', belly: '#f4f0ea', wing: '#4a4a56', bar: '#1a1a20', neckA: '#5fae9a', neckB: '#9a6ab8', rim: '#e6e0ff', tail: '#202028' } },
+  pepe: { name: 'Pepe', strip: '#d4f5c0', acc: 'gorra', accColor: '#2f6b3a', look: { body: '#6f6a78', back: '#57525f', belly: '#9a95a2', wing: '#625d6c', bar: '#2c2932', neckA: '#3f9a7c', neckB: '#7d4f99', rim: '#f0e6ff', tail: '#3f3b46' } },
+  carmen: { name: 'Carmen', strip: '#e6d0ff', acc: 'gafas', accColor: '#7a3fb0', look: { body: '#b9a6cf', back: '#9886b0', belly: '#ddd2ea', wing: '#a693bf', bar: '#5a4a72', neckA: '#5ab7a8', neckB: '#c86fa8', rim: '#f5ecff', tail: '#6f5f88' } },
 };
-const STRIP: Record<Who, string> = { narrador: '#fff6e6', paco: '#b9c6ff', lola: '#ffb8da', mari: '#ffe1a8' };
+const BIRDS: string[] = (EP_CAST().length === 3 ? EP_CAST() : ['paco', 'lola', 'mari']);
+function EP_CAST(): string[] { return ((data as unknown as Episode).cast ?? []).filter(c => c in POOL); }
+const SET = (data as unknown as Episode).set ?? 'cable';
+const NAMES: Record<string, string> = Object.fromEntries(BIRDS.map(b => [b, POOL[b].name]));
+const STRIP: Record<string, string> = { narrador: '#fff6e6', ...Object.fromEntries(BIRDS.map(b => [b, POOL[b].strip])) };
+const PERCH_Y: Record<string, number> = { cable: 0, tejado: 1000, balcon: 1004, parque: 1010 };
 
 interface Palette { sky: [number, string][]; sun: string; sunY: number; glow: string; layers: string[][]; lit: number[]; facade: string; brick: string; window: [string, string]; grade: [number, number, number] }
 const MOODS: Record<Mood, Palette> = {
@@ -36,7 +43,7 @@ type Shot = { key: string; f: Framing; cut: boolean };
 
 export class PalomasScene extends Stage {
   private readonly cam = new Camera(W / 2, { width: W, height: H, stiffness: 7, damping: 5.5, handheld: 3, ease: 3 });
-  private readonly birds: Record<Bird, Pigeon>;
+  private readonly birds: Record<string, Pigeon>;
   private readonly feathers = new Particles({ seed: 7, gravity: 90, drag: 2.2, flow: (_x, y) => ({ x: 30 + Math.sin(y * 0.01) * 25, y: 20 }) });
   private readonly sky: PropSet[];
   private readonly pal: Palette;
@@ -48,11 +55,8 @@ export class PalomasScene extends Stage {
     super(canvas, { duration: EP.duration, width: W, height: H, preroll: 0.6 });
     this.pal = MOODS[EP.mood] ?? MOODS.atardecer;
     this.paper.light = { x: 0.55, y: 0.75 };
-    this.birds = {
-      paco: new Pigeon(430, 0, LOOKS.paco, 1000, 1, blinkTimes(1, EP.duration)),
-      lola: new Pigeon(630, 0, LOOKS.lola, 2000, -1, blinkTimes(2, EP.duration)),
-      mari: new Pigeon(830, 0, LOOKS.mari, 3000, -1, blinkTimes(3, EP.duration)),
-    };
+    this.birds = Object.fromEntries(BIRDS.map((b, i) => [b, new Pigeon([430, 630, 830][i], 0, POOL[b].look, 1000 * (i + 1), i === 0 ? 1 : -1, blinkTimes(i + 1, EP.duration))]));
+    BIRDS.forEach((b, i) => { this.facing[b] = i === 0 ? 1 : -1; });
     for (const b of Object.values(this.birds)) b.y = this.wire(b.x);
     this.sky = this.pal.layers.map((colors, i) => {
       const d = [0.2, 0.42, 0.66][i];
@@ -64,6 +68,11 @@ export class PalomasScene extends Stage {
   }
 
   wire(x: number): number {
+    if (SET !== 'cable') {
+      let y = PERCH_Y[SET];
+      for (const b of Object.values(this.birds ?? {})) if (b.perched && Math.abs(b.x - x) < 60) y += b.bounce.pos.x * 0.05;
+      return y;
+    }
     const { x: ax, y: ay } = WIRE_A, { x: bx, y: by } = WIRE_B;
     const cx = Math.min(bx, Math.max(ax, x)), u = (cx - ax) / (bx - ax);
     let y = ay + (by - ay) * u + 22 * 4 * u * (1 - u);
@@ -116,7 +125,7 @@ export class PalomasScene extends Stage {
 
     // idle: chat among themselves lightly
     if (idx < 0) {
-      this.birds.paco.intent.face = 1; this.birds.lola.intent.face = -1; this.birds.mari.intent.face = -1;
+      BIRDS.forEach((b, i) => { this.birds[b].intent.face = i === 0 ? 1 : -1; });
     } else {
       const l = EP.lines[idx];
       // default facing: keep previous facing (intent.face carries over via rest())
@@ -135,7 +144,7 @@ export class PalomasScene extends Stage {
         this.birds[r].intent.shock = Math.max(this.birds[r].intent.shock, k); this.birds[r].intent.beak = Math.max(this.birds[r].intent.beak, k * 0.7);
         if (l.mode === 'shout') this.birds[r].intent.lean = -0.5;
       }
-      if (!settle) for (const r of l.react ?? []) if (this.cross(l.at + l.dur * 0.55, t)) this.cue('gasp', { gain: 0.6, pan: (this.birds[r].x - 540) / 600, data: { pitch: r === 'mari' ? 1.4 : r === 'lola' ? 1.2 : 1 } });
+      if (!settle) for (const r of l.react ?? []) if (this.cross(l.at + l.dur * 0.55, t)) this.cue('gasp', { gain: 0.6, pan: (this.birds[r].x - 540) / 600, data: { pitch: 1 + BIRDS.indexOf(r) * 0.2 } });
       if (!settle && l.bubble && this.cross(l.at + 0.15, t)) this.cue('pop', { gain: 0.7, pan: (this.birds[l.bubble.over].x - 540) / 600 });
       if (!settle && l.mode === 'shout' && this.cross(l.at + 0.05, t)) {
         this.cue('shout', { gain: 0.8, pan: 0 });
@@ -143,7 +152,7 @@ export class PalomasScene extends Stage {
       }
       void since;
     }
-    if (t >= EP.outro.at) for (const b of BIRDS) { this.birds[b].intent.face = b === 'paco' ? 1 : -1; this.birds[b].intent.look = 0; }
+    if (t >= EP.outro.at) for (const b of BIRDS) { this.birds[b].intent.face = b === BIRDS[0] ? 1 : -1; this.birds[b].intent.look = 0; }
 
     for (const b of BIRDS) {
       const p = this.birds[b];
@@ -155,7 +164,7 @@ export class PalomasScene extends Stage {
     if (!settle) this.prev = t;
   }
 
-  private readonly facing: Record<Bird, number> = { paco: 1, lola: -1, mari: -1 };
+  private readonly facing: Record<string, number> = {};
 
   /** Line starts: turn speaker and listener toward each other; a whisper walks over first. */
   private beginLine(l: Line, t: number): void {
@@ -227,7 +236,155 @@ export class PalomasScene extends Stage {
   }
 
   private drawSet(t: number): void {
+    const { paper } = this;
+    if (SET === 'tejado') this.drawRoof();
+    else if (SET === 'balcon') this.drawBalcony(t);
+    else if (SET === 'parque') this.drawPark(t);
+    else this.drawCable(t);
+    for (const b of BIRDS) { this.birds[b].draw(paper, t); this.accessory(this.birds[b], POOL[b]); }
+    this.feathers.draw((p, u) => drawFeather(paper, p, p.size, p.seed * 6 + p.age * (p.seed > 0.5 ? 3 : -3), ['#e9e4f0', '#c9b6d2', '#d8c4aa'][Math.floor(p.seed * 3)], Math.floor(p.seed * 1e4), 1 - smoothstep(0.75, 1, u)));
+    EP.lines.forEach((l, i) => {
+      if (!l.bubble) return;
+      const next = EP.lines[i + 1];
+      const until = next ? next.at + next.dur : l.at + l.dur + 1;
+      this.textBubble(l.bubble.text, this.birds[l.bubble.over], t, l.at + 0.15, Math.min(until, l.at + l.dur + 2.2), i, l.mode === 'shout');
+    });
+  }
+
+  private textBubble(text: string, owner: Pigeon, t: number, at: number, until: number, seed: number, hot: boolean): void {
+    if (t < at || t > until + 0.3) return;
+    const { paper, ctx } = this;
+    const s = Math.max(0, overshoot(Math.min(1, (t - at) / 0.3), 2.2)) * (1 - smoothstep(until, until + 0.3, t));
+    if (s < 0.01) return;
+    const head = owner.head;
+    const font = `800 ${hot ? 38 : 34}px Montserrat, sans-serif`;
+    const lines = wrap(ctx, text.toUpperCase(), font, 300);
+    const w = Math.max(...lines.map(l => textWidth(ctx, l, font))) + 70, h = lines.length * (hot ? 44 : 40) + 46;
+    const c = { x: Math.min(900, Math.max(260, head.x + (owner.x > 700 ? -30 : 30))), y: head.y - 70 - h / 2 };
+    const S = (p: V): V => ({ x: c.x + (p.x - c.x) * s, y: c.y + (p.y - c.y) * s });
+    const ring: V[] = [];
+    for (let i = 0; i < 16; i++) { const a = (i / 16) * Math.PI * 2, wob = 1 + 0.06 * Math.sin(a * 7 + seed); ring.push({ x: c.x + Math.cos(a) * (w / 2 + 16) * wob, y: c.y + Math.sin(a) * (h / 2 + 10) * wob }); }
+    paper.sheet({ shadow: 10, rim: { color: '#ffffff', width: 3 }, shade: { color: 'rgba(80,40,90,0.18)', width: 10 } }, () => {
+      paper.piece(smoothClosed(ring, 6).map(S), hot ? '#ffd34a' : '#fffaf0', { seed: 900 + seed, tear: 1.6 });
+      for (let n = 0; n < 3; n++) {
+        const u = 0.3 + n * 0.25, p = { x: c.x + (head.x - c.x) * (0.55 + u * 0.4), y: c.y + (head.y - c.y) * (0.55 + u * 0.4) };
+        paper.piece(circlePoly(S(p), (14 - n * 4) * s, 12), hot ? '#ffd34a' : '#fffaf0', { seed: 910 + seed + n, tear: 0.6 });
+      }
+    });
+    ctx.save(); ctx.translate(c.x, c.y); ctx.scale(s, s); ctx.rotate(Math.sin(seed) * 0.04);
+    const lh = hot ? 44 : 40;
+    lines.forEach((ln, i) => paper.text(ln, { x: 0, y: (i - (lines.length - 1) / 2) * lh + 15 }, { font, color: hot ? '#5a0f1c' : '#2a1e2e', align: 'center', sheet: { shadow: 0, edge: false } }));
+    ctx.restore();
+  }
+
+  private drawRoof(): void {
     const { paper } = this, P = this.pal;
+    paper.sheet({ shadow: 14, rim: { color: '#ffc59a', width: 4 }, shade: { color: 'rgba(40,10,30,0.35)', width: 16 } }, () => {
+      paper.piece([{ x: 160, y: 1000 }, { x: 1100, y: 1000 }, { x: 1300, y: 2700 }, { x: -100, y: 2700 }], '#b5503a', { seed: 400, tear: 1.6 });
+      paper.inside(() => {
+        for (let r = 0; r < 30; r++) for (let c = 0; c < 14; c++) {
+          const y = 1010 + r * 38, x = 120 + c * 80 + (r % 2) * 40 - r * 8;
+          paper.blob([{ x, y }, { x: x + 70, y }, { x: x + 66, y: y + 34 }, { x: x + 35, y: y + 40 }, { x: x + 4, y: y + 34 }], (r + c) % 3 ? '#c45c42' : '#a9462f', { seed: 410 + r * 20 + c, tear: 0.6, shadow: 3 });
+        }
+      });
+    });
+    paper.piece([{ x: 150, y: 990 }, { x: 1110, y: 990 }, { x: 1110, y: 1012 }, { x: 150, y: 1012 }], '#8a3626', { seed: 401, tear: 0.8, shadow: 6 });
+    paper.sheet({ shadow: 12, rim: { color: '#ffd0b0', width: 3 } }, () => {
+      paper.piece([{ x: 190, y: 760 }, { x: 290, y: 760 }, { x: 290, y: 1000 }, { x: 190, y: 1000 }], P.facade, { seed: 402, tear: 1 });
+      paper.piece([{ x: 176, y: 740 }, { x: 304, y: 740 }, { x: 304, y: 768 }, { x: 176, y: 768 }], P.brick, { seed: 403, tear: 0.6 });
+    });
+    paper.layer(0.5, () => { for (let i = 0; i < 3; i++) paper.piece(circlePoly({ x: 250 + i * 20 + Math.sin(i) * 10, y: 700 - i * 60 }, 26 + i * 10, 14), '#dcd6e8', { seed: 404 + i, tear: 2, shadow: 0, edge: false }); });
+    paper.sheet({ shadow: 8, rim: { color: '#ffffff', width: 2 } }, () => {
+      paper.tube([{ x: 960, y: 1000 }, { x: 960, y: 640 }], 6, 5, '#5b5f6e', { seed: 405, tear: 0.2 });
+      for (const [i, y, w] of [[0, 680, 120], [1, 730, 90], [2, 780, 60]] as const) paper.tube([{ x: 960 - w, y }, { x: 960 + w, y: y - 6 }], 4, 4, '#5b5f6e', { seed: 406 + i, tear: 0.2 });
+      paper.piece(circlePoly({ x: 820, y: 940 }, 40, 20, 16), '#e9e6f0', { seed: 409, tear: 0.6 });
+    });
+  }
+
+  private drawBalcony(t: number): void {
+    const { paper } = this, P = this.pal;
+    // clothesline across the top
+    const sway = Math.sin(t * 1.4) * 6;
+    const line = (x: number) => 640 + 30 * Math.sin(((x - 120) / 860) * Math.PI);
+    paper.line(Array.from({ length: 30 }, (_, i) => { const x = 120 + i * 30; return { x, y: line(x) }; }), '#f4eee6', 3);
+    const clothes: [number, number, number, string][] = [[220, 90, 110, '#ff6b8a'], [360, 70, 150, '#5fb7ff'], [500, 110, 90, '#ffd34a'], [680, 80, 130, '#7fe0a0'], [830, 95, 100, '#c48bff']];
+    clothes.forEach(([x, w, h, c], i) => {
+      const y = line(x), sw = sway * (i % 2 ? 1 : -1);
+      paper.sheet({ shadow: 8, rim: { color: '#ffffff', width: 2 } }, () => {
+        paper.blob([{ x: x - w / 2, y }, { x: x + w / 2, y }, { x: x + w / 2 + sw, y: y + h }, { x: x - w / 2 + sw, y: y + h * 0.96 }], c, { seed: 420 + i, tear: 1 });
+        paper.piece([{ x: x - 8, y: y - 6 }, { x: x + 8, y: y - 6 }, { x: x + 6, y: y + 12 }, { x: x - 6, y: y + 12 }], '#b07a4a', { seed: 430 + i, tear: 0.2, shadow: 2 });
+      });
+    });
+    // balcony floor slab, railing (the perch) and balusters
+    paper.sheet({ shadow: 14, rim: { color: '#ffe8d0', width: 3 }, shade: { color: 'rgba(30,10,30,0.3)', width: 12 } }, () => {
+      paper.piece([{ x: 100, y: 1300 }, { x: 1080, y: 1300 }, { x: 1080, y: 1350 }, { x: 100, y: 1350 }], '#e3d2bd', { seed: 440, tear: 1 });
+      for (let x = 150; x < 1060; x += 70) paper.piece([{ x: x - 9, y: 1012 }, { x: x + 9, y: 1012 }, { x: x + 7, y: 1300 }, { x: x - 7, y: 1300 }], '#3c3a48', { seed: 441 + x, tear: 0.3 });
+      paper.piece([{ x: 100, y: 996 }, { x: 1080, y: 996 }, { x: 1080, y: 1016 }, { x: 100, y: 1016 }], '#2f2d3a', { seed: 499, tear: 0.4 });
+    });
+    paper.piece([{ x: 100, y: 1350 }, { x: 1080, y: 1350 }, { x: 1080, y: 2700 }, { x: 100, y: 2700 }], P.facade, { seed: 500, tear: 1.4, shadow: 10 });
+    // potted plants on the slab
+    for (const [i, x] of [[0, 180], [1, 980]] as const) paper.sheet({ shadow: 8, rim: { color: '#ffd9b0', width: 2 } }, () => {
+      for (let k = 0; k < 5; k++) { const a = -Math.PI / 2 + (k - 2) * 0.4; paper.ribbon([{ x, y: 1240 }, { x: x + Math.cos(a) * 60, y: 1240 + Math.sin(a) * 60 }, { x: x + Math.cos(a) * 100, y: 1240 + Math.sin(a) * 100 }], u => 12 * Math.sin(Math.PI * u) + 1, '#4f8a4a', { seed: 510 + i * 10 + k, tear: 0.5 }); }
+      paper.piece([{ x: x - 40, y: 1230 }, { x: x + 40, y: 1230 }, { x: x + 30, y: 1300 }, { x: x - 30, y: 1300 }], '#c9683f', { seed: 520 + i, tear: 0.6 });
+    });
+  }
+
+  private drawPark(t: number): void {
+    const { paper } = this, P = this.pal, night = EP.mood === 'noche';
+    paper.piece([{ x: -400, y: 1240 }, { x: 1500, y: 1220 }, { x: 1500, y: 2700 }, { x: -400, y: 2700 }], night ? '#2f5a3e' : '#6fbf6a', { seed: 600, tear: 2, shadow: 8 });
+    for (const [i, x, r] of [[0, 120, 190], [1, 1020, 170], [2, 560, 140]] as const) {
+      paper.sheet({ shadow: 12, rim: { color: '#e6ffd0', width: 3 } }, () => {
+        paper.tube([{ x, y: 1260 }, { x: x + 6, y: 900 }], 24, 18, '#7a5236', { seed: 610 + i, tear: 0.8 });
+        paper.blob(Array.from({ length: 10 }, (_, k) => { const a = (k / 10) * Math.PI * 2; return { x: x + Math.cos(a) * r * (0.85 + 0.15 * Math.sin(k * 3)), y: 800 - i * 40 + Math.sin(a) * r * 0.8 }; }), night ? ['#2e6b46', '#2a6040', '#336f4a'][i] : ['#4fa85a', '#5ab866', '#46a052'][i], { seed: 620 + i, tear: 2 });
+      });
+    }
+    // lamp post
+    paper.sheet({ shadow: 10, rim: { color: '#ffffff', width: 2 } }, () => {
+      paper.tube([{ x: 960, y: 1300 }, { x: 960, y: 760 }], 10, 8, '#2c2b36', { seed: 630, tear: 0.2 });
+      paper.piece([{ x: 925, y: 720 }, { x: 995, y: 720 }, { x: 985, y: 770 }, { x: 935, y: 770 }], '#2c2b36', { seed: 631, tear: 0.2 });
+      paper.piece([{ x: 935, y: 730 }, { x: 985, y: 730 }, { x: 980, y: 762 }, { x: 940, y: 762 }], '#ffe9a0', { seed: 632, tear: 0.2 });
+    });
+    if (night) paper.layer(0.5 + 0.05 * Math.sin(t * 7), () => {
+      const g = paper.context.createRadialGradient(960, 745, 10, 960, 745, 360);
+      g.addColorStop(0, 'rgba(255,230,150,0.9)'); g.addColorStop(1, 'rgba(255,200,100,0)');
+      paper.context.fillStyle = g; paper.context.fillRect(560, 380, 800, 800);
+    }, 'screen');
+    // bench: the backrest top rail is the perch
+    paper.sheet({ shadow: 14, rim: { color: '#ffe0b8', width: 3 }, shade: { color: 'rgba(30,10,10,0.3)', width: 10 } }, () => {
+      for (const x of [340, 860]) paper.piece([{ x: x - 10, y: 1012 }, { x: x + 10, y: 1012 }, { x: x + 12, y: 1300 }, { x: x - 12, y: 1300 }], '#3a2f2a', { seed: 640 + x, tear: 0.3 });
+      for (const [k, y] of [[0, 1000], [1, 1056], [2, 1112]] as const) paper.piece([{ x: 300, y: y - 8 }, { x: 960, y: y - 10 }, { x: 960, y: y + 22 }, { x: 300, y: y + 24 }], k === 0 ? '#b06a3a' : '#c27a46', { seed: 650 + k, tear: 0.8 });
+      paper.piece([{ x: 280, y: 1180 }, { x: 980, y: 1176 }, { x: 990, y: 1214 }, { x: 270, y: 1218 }], '#c27a46', { seed: 660, tear: 0.8 });
+    });
+    void P;
+  }
+
+  private accessory(p: Pigeon, c: CastMember): void {
+    if (c.acc === 'none') return;
+    const { paper } = this, h = p.head, f = Math.sign(p.facing.pos.x) || 1, s = p.s;
+    const H = (x: number, y: number): V => ({ x: h.x + x * f * s, y: h.y + y * s });
+    paper.sheet({ shadow: 5, rim: { color: '#ffffff', width: 1.6 * p.lens } }, () => {
+      if (c.acc === 'gorra') {
+        paper.blob([H(-17, -6), H(-14, -20), H(4, -24), H(16, -14), H(16, -6)], c.accColor, { seed: 700, tear: 0.4 });
+        paper.piece([H(10, -9), H(34, -6), H(30, -2), H(10, -4)], c.accColor, { seed: 701, tear: 0.3 });
+      } else if (c.acc === 'sol' || c.acc === 'gafas') {
+        const dark = c.acc === 'sol';
+        paper.piece(circlePoly(H(6, -4), 9 * s, 14), dark ? '#15151c' : 'rgba(200,235,255,0.35)', { seed: 702, tear: 0.2 });
+        paper.line([...circlePoly(H(6, -4), 9 * s, 14), H(6 + 9, -4)], c.accColor, 2.4 * s);
+        paper.line([H(-3, -5), H(-14, -8)], c.accColor, 2.4 * s);
+      } else if (c.acc === 'flor') {
+        for (let k = 0; k < 5; k++) { const a = (k / 5) * Math.PI * 2; paper.piece(circlePoly(H(-6 + Math.cos(a) * 7, -18 + Math.sin(a) * 7), 5.5 * s, 10), c.accColor, { seed: 703 + k, tear: 0.3 }); }
+        paper.piece(circlePoly(H(-6, -18), 4 * s, 10), '#ffd34a', { seed: 709, tear: 0.2 });
+      } else if (c.acc === 'lazo') {
+        paper.piece([H(-4, -18), H(-18, -28), H(-16, -10)], c.accColor, { seed: 710, tear: 0.3 });
+        paper.piece([H(-4, -18), H(10, -28), H(8, -10)], c.accColor, { seed: 711, tear: 0.3 });
+        paper.piece(circlePoly(H(-4, -18), 4 * s, 8), c.accColor, { seed: 712, tear: 0.2 });
+      }
+    });
+  }
+
+  private drawCable(t: number): void {
+    const { paper } = this, P = this.pal;
+    void t;
     paper.sheet({ shadow: 14, rim: { color: '#ffc59a', width: 4 }, shade: { color: 'rgba(40,10,30,0.3)', width: 18 } }, () => {
       paper.piece([{ x: -700, y: 110 }, { x: 330, y: 110 }, { x: 330, y: 2700 }, { x: -700, y: 2700 }], P.facade, { seed: 100, tear: 2 });
       paper.piece([{ x: -700, y: 80 }, { x: 352, y: 80 }, { x: 352, y: 128 }, { x: -700, y: 128 }], P.brick, { seed: 101, tear: 1.5 });
@@ -272,40 +429,6 @@ export class PalomasScene extends Stage {
     const pts: V[] = [];
     for (let x = WIRE_A.x; x <= WIRE_B.x; x += 8) pts.push({ x, y: this.wire(x) });
     paper.line(pts, '#2a1f30', 3.4 * this.cam.zoom ** -0.4);
-    for (const b of BIRDS) this.birds[b].draw(paper, t);
-    this.feathers.draw((p, u) => drawFeather(paper, p, p.size, p.seed * 6 + p.age * (p.seed > 0.5 ? 3 : -3), ['#e9e4f0', '#c9b6d2', '#d8c4aa'][Math.floor(p.seed * 3)], Math.floor(p.seed * 1e4), 1 - smoothstep(0.75, 1, u)));
-    EP.lines.forEach((l, i) => {
-      if (!l.bubble) return;
-      const next = EP.lines[i + 1];
-      const until = next ? next.at + next.dur : l.at + l.dur + 1;
-      this.textBubble(l.bubble.text, this.birds[l.bubble.over], t, l.at + 0.15, Math.min(until, l.at + l.dur + 2.2), i, l.mode === 'shout');
-    });
-  }
-
-  private textBubble(text: string, owner: Pigeon, t: number, at: number, until: number, seed: number, hot: boolean): void {
-    if (t < at || t > until + 0.3) return;
-    const { paper, ctx } = this;
-    const s = Math.max(0, overshoot(Math.min(1, (t - at) / 0.3), 2.2)) * (1 - smoothstep(until, until + 0.3, t));
-    if (s < 0.01) return;
-    const head = owner.head;
-    const font = `800 ${hot ? 38 : 34}px Montserrat, sans-serif`;
-    const lines = wrap(ctx, text.toUpperCase(), font, 300);
-    const w = Math.max(...lines.map(l => textWidth(ctx, l, font))) + 70, h = lines.length * (hot ? 44 : 40) + 46;
-    const c = { x: Math.min(900, Math.max(260, head.x + (owner.x > 700 ? -30 : 30))), y: head.y - 70 - h / 2 };
-    const S = (p: V): V => ({ x: c.x + (p.x - c.x) * s, y: c.y + (p.y - c.y) * s });
-    const ring: V[] = [];
-    for (let i = 0; i < 16; i++) { const a = (i / 16) * Math.PI * 2, wob = 1 + 0.06 * Math.sin(a * 7 + seed); ring.push({ x: c.x + Math.cos(a) * (w / 2 + 16) * wob, y: c.y + Math.sin(a) * (h / 2 + 10) * wob }); }
-    paper.sheet({ shadow: 10, rim: { color: '#ffffff', width: 3 }, shade: { color: 'rgba(80,40,90,0.18)', width: 10 } }, () => {
-      paper.piece(smoothClosed(ring, 6).map(S), hot ? '#ffd34a' : '#fffaf0', { seed: 900 + seed, tear: 1.6 });
-      for (let n = 0; n < 3; n++) {
-        const u = 0.3 + n * 0.25, p = { x: c.x + (head.x - c.x) * (0.55 + u * 0.4), y: c.y + (head.y - c.y) * (0.55 + u * 0.4) };
-        paper.piece(circlePoly(S(p), (14 - n * 4) * s, 12), hot ? '#ffd34a' : '#fffaf0', { seed: 910 + seed + n, tear: 0.6 });
-      }
-    });
-    ctx.save(); ctx.translate(c.x, c.y); ctx.scale(s, s); ctx.rotate(Math.sin(seed) * 0.04);
-    const lh = hot ? 44 : 40;
-    lines.forEach((ln, i) => paper.text(ln, { x: 0, y: (i - (lines.length - 1) / 2) * lh + 15 }, { font, color: hot ? '#5a0f1c' : '#2a1e2e', align: 'center', sheet: { shadow: 0, edge: false } }));
-    ctx.restore();
   }
 
   private shuttered(y: number, h: number): void {

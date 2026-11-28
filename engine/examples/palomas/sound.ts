@@ -20,6 +20,8 @@ export function palomasSoundtrack(cues: readonly Cue[], length: number, sr: numb
 
   const fx: Record<string, (c: Cue) => [string, Float32Array]> = {
     whoosh: c => ['sfx', voice.noise({ duration: 0.3, seed: c.seed, filter: 'bandpass', freq: t => 500 + t * 6000, q: 0.8, attack: 0.1, decay: 0.08 }, sr)],
+    ping: () => ['sfx', layer(sr, { buffer: instrument.chime(note('E6'), sr, { decay: 0.25 }), gain: 0.5 }, { buffer: instrument.chime(note('B6'), sr, { decay: 0.3 }), gain: 0.4, delay: 0.08 })],
+    typing: c => ['sfx', layer(sr, ...Array.from({ length: 5 }, (_, i) => ({ buffer: voice.noise({ duration: 0.03, seed: c.seed + i, filter: 'bandpass', freq: 3500, q: 2, crackle: 0.5, decay: 0.008 }, sr), gain: 0.5, delay: i * 0.09 })))],
     letter: c => ['sfx', voice.thump({ duration: 0.3, seed: c.seed, from: 240, to: 90, sweep: 0.03, decay: 0.12, click: 0.5 }, sr)],
     coo: c => ['sfx', coo(c.seed, 1)],
     hop: c => ['sfx', flaps(c.seed, 3, 0.07)],

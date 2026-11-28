@@ -43,6 +43,10 @@ export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
     const { SnowScene } = await import('./snow/main');
     return canvas => new SnowScene(canvas);
   },
+  chat: async () => {
+    const { ChatScene } = await import('./chat/main');
+    return canvas => new ChatScene(canvas);
+  },
   palomas: async () => {
     const { PalomasScene } = await import('./palomas/main');
     return canvas => new PalomasScene(canvas);

@@ -1,112 +1,41 @@
 {
- "title": "La boda del 3ºB",
+ "title": "Prueba parque",
  "subtitle": null,
  "mood": "noche",
  "handle": null,
+ "cast": [
+  "pepe",
+  "mari",
+  "rosi"
+ ],
+ "set": "parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme dio la vuelta al barrio en diez minutos.",
+   "text": "Prueba de escenario.",
    "at": 0.35,
-   "dur": 2.727
+   "dur": 1.19
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Lola... la del tercero B se casa el sábado.",
-   "at": 3.607,
-   "dur": 2.29,
-   "to": "lola",
-   "bubble": {
-    "text": "¡SE CASA!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Con el del gimnasio?",
-   "at": 6.078,
-   "dur": 1.096,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "No. Con el hermano del novio.",
-   "at": 7.353,
-   "dur": 1.5,
-   "to": "lola",
-   "bubble": {
-    "text": "¡CON EL HERMANO!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Mari... que la del tercero deja al novio por su hermano.",
-   "at": 9.383,
-   "dur": 2.601,
+   "text": "Oye, ¿te has enterado?",
+   "at": 2.07,
+   "dur": 1.461,
    "to": "mari",
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Y el novio se ha enterado en mitad de la boda!!",
-   "at": 12.314,
-   "dur": 2.061,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
+    "text": "¡NOTICIÓN!",
     "over": "mari"
    },
    "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Eh... chicas. Lo de la boda era una peli. La vi en la tele de la vecina.",
-   "at": 14.556,
-   "dur": 3.344,
-   "to": "mari",
-   "react": [
-    "lola",
     "mari"
    ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Y ahora qué hacemos?",
-   "at": 18.08,
-   "dur": 1.08,
-   "to": "paco"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Pues contarlo igual.",
-   "at": 19.34,
-   "dur": 1.146,
-   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú también lo habrías contado?",
-  "at": 20.865
+  "text": "¿Qué opinas?",
+  "at": 3.91
  },
- "duration": 23.84
+ "duration": 6.71
 }
