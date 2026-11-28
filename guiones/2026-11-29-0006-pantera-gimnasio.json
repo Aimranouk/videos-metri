@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "¿Quién es La Pantera del gimnasio?",
+  "group": "Gym Turno Madrugadores 💪",
+  "theme": "menta",
+  "members": [
+    {"name": "Vane", "color": "#d6336c", "voz": "chica"},
+    {"name": "Óscar", "color": "#1c7ed6", "voz": "hombre"},
+    {"name": "Puri", "color": "#e8590c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el gimnasio sabía quién era La Pantera... hasta esta noche."},
+    {"who": "Vane", "text": "Otra vez. Alguien ha levantado cien kilos y firma La Pantera en la pizarra."},
+    {"who": "Óscar", "text": "Es la quinta noche. Y nadie la ha visto entrar nunca."},
+    {"who": "Vane", "text": "En la cámara solo se ve una sombra. Con rulos.", "react": ["Óscar"]},
+    {"who": "Óscar", "text": "Me han dicho que es una culturista que vive escondida en la sauna."},
+    {"who": "Vane", "mode": "deleted", "text": "Yo creo que es el monitor disfrazado."},
+    {"who": "Óscar", "mode": "shout", "text": "¡¡Que hay una culturista viviendo en la sauna del gimnasio!!", "react": ["Vane"]},
+    {"who": "Puri", "text": "Hijos, que no hay que alarmarse. La Pantera soy yo."},
+    {"who": "Vane", "text": "¿Tú, Puri? ¡Si tienes ochenta y dos años!"},
+    {"who": "Puri", "text": "Desde que me jubilé no duermo. Vengo a las cinco y levanto un poquito."},
+    {"who": "Óscar", "text": "Puri, ¿y los rulos?"},
+    {"who": "Puri", "text": "Para que no se me deshaga el moño. Mañana a las cinco, y traéis churros."}
+  ],
+  "outro": "¿Tú entrenarías con Puri a las cinco?"
+}
