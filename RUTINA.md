@@ -15,7 +15,7 @@ Cada ejecución hace exactamente esto, de principio a fin, sin preguntar nada:
    - `youtubeData`: `{"title": "<título gancho, máx 70 caracteres> #shorts", "type": "short", "privacy": "public", "madeForKids": false, "category": "COMEDY", "tags": ["chisme","shorts","animacion","humor","palomas"]}`
    - `text`: descripción de 1–2 líneas + `#shorts #chisme #animacion #humor`
    - `autoPublish`: true, `publicationDate.timezone`: `Europe/Madrid`
-8. **Limpiar**: si hay más de 48 vídeos en `videos/`, borra los más antiguos (ya publicados) con `git rm`, commit y push.
+8. **Limpiar**: cuando Metricool devuelva el post con `media` en `static.metricool.com` (ya tiene su copia), borra el MP4 del repo: `git rm videos/<archivo>.mp4 && git commit -m "limpieza" && git push`. El guion se queda en `guiones/` como historial.
 
 Si algo falla (render, push o Metricool), no reintentes en bucle: un reintento como mucho y termina dejando escrito qué falló.
 
