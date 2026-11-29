@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La cabeza de barro en el horno de la profe",
+  "group": "Cerámica de los Jueves 🏺",
+  "theme": "cielo",
+  "members": [
+    {"name": "Inma", "color": "#c2255c", "voz": "chica"},
+    {"name": "Toño", "color": "#1971c2", "voz": "chico"},
+    {"name": "Doña Asun", "color": "#2f9e44", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 21:40. Alguien abre el horno de la clase de cerámica. Y ve una cara."},
+    {"who": "Inma", "text": "¿Habéis visto lo que hay en el horno de la profe? ¡Una cabeza!"},
+    {"who": "Toño", "text": "Será un busto de barro, Inma. No exageres."},
+    {"who": "Inma", "text": "Es la cara de Julián. El de la mesa del fondo. Clavadito."},
+    {"who": "Toño", "text": "Julián lleva dos semanas sin venir... y la profe suspira cuando lo nombran."},
+    {"who": "Inma", "mode": "deleted", "text": "Esa está coladita por Julián y lo tiene ahí, a fuego lento."},
+    {"who": "Toño", "mode": "shout", "text": "¡¡La profe acaba de poner en su estado: por fin te tengo para siempre!!", "react": ["Inma"]},
+    {"who": "Doña Asun", "text": "Ay, criaturas. Esa cabeza la he hecho yo."},
+    {"who": "Doña Asun", "text": "Julián es mi nieto. Se ha ido de Erasmus y lo echo de menos."},
+    {"who": "Inma", "text": "¿Y lo del estado de la profe, Asun?"},
+    {"who": "Doña Asun", "text": "Es por el horno nuevo. Lleva diez años ahorrando para él."},
+    {"who": "Doña Asun", "text": "Por cierto, Inma: ya sé quién me rompió la jarra el jueves pasado."}
+  ],
+  "outro": "¿Tú también habrías pensado mal de la profe?"
+}
