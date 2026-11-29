@@ -1,54 +1,47 @@
 {
- "title": "La herencia de la señora Remedios",
+ "title": "Los calzoncillos misteriosos de doña Fina",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "rosi",
-  "toni",
+  "paco",
+  "lola",
   "mari"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme dio la vuelta al pueblo antes de que sonaran las campanas.",
+   "text": "Esta noche, en el balcón del cuarto, apareció algo que nadie podía explicar.",
    "at": 0.35,
-   "dur": 3.598
+   "dur": 4.302
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni... la señora Remedios ha ido al notario. Con peineta y todo.",
-   "at": 4.478,
-   "dur": 3.488,
-   "to": "toni",
+   "text": "Lola... en el tendedero de doña Fina hay calzoncillos de hombre.",
+   "at": 5.182,
+   "dur": 3.14,
+   "to": "lola",
    "bubble": {
-    "text": "¡AL NOTARIO!",
-    "over": "toni"
+    "text": "¡DE HOMBRE!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Eso es testamento. Y a los sobrinos no los traga.",
-   "at": 8.146,
-   "dur": 2.584
-  },
-  {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari... Remedios lo deja todo. Y a los sobrinos, ni un duro.",
-   "at": 11.259,
-   "dur": 2.893,
+   "text": "Mari, doña Fina tiene novio. Y encima le lava la ropa.",
+   "at": 8.852,
+   "dur": 2.817,
    "to": "mari",
    "bubble": {
-    "text": "¡NI UN DURO!",
+    "text": "¡NOVIO!",
     "over": "mari"
    },
    "react": [
@@ -58,89 +51,87 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Si tiene tres casas, un olivar y un colchón lleno de billetes.",
-   "at": 14.332,
-   "dur": 3.133
+   "text": "Novio no. Marido secreto. Talla enorme y con corazones.",
+   "at": 11.849,
+   "dur": 2.826,
+   "to": "paco",
+   "bubble": {
+    "text": "CORAZONES",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Dicen que es un camionero y que lo esconde en el armario.",
+   "at": 14.855,
+   "dur": 2.918,
+   "to": "lola",
+   "bubble": {
+    "text": "¡EN EL ARMARIO!",
+    "over": "lola"
+   }
   },
   {
    "who": "mari",
-   "mode": "whisper",
-   "text": "Rosi... dicen que se lo deja todo al cartero. Que le guiña el ojo.",
-   "at": 17.995,
-   "dur": 2.875,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡AL CARTERO!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi",
-    "toni"
-   ]
-  },
-  {
-   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que Remedios le deja tres casas y un colchón de billetes al cartero!!",
-   "at": 21.2,
-   "dur": 3.586,
+   "text": "¡¡Doña Fina se ha casado en secreto y no nos ha invitado!!",
+   "at": 18.103,
+   "dur": 2.616,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "mari"
+    "paco",
+    "lola"
    ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Callad, que sale Remedios del notario. Y viene derecha a la fuente.",
-   "at": 24.966,
-   "dur": 3.511
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Remedios no ha hecho testamento. Es al revés: la que hereda es ella.",
-   "at": 28.657,
-   "dur": 3.578
+   "text": "Entonces doña Fina salió al balcón con la escoba y lo explicó todo.",
+   "at": 20.899,
+   "dur": 3.541
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Heredar? ¿De quién? Si no le queda familia.",
-   "at": 32.415,
-   "dur": 1.785
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "De un primo de Argentina. Cuarenta cabras. Llegan mañana a la plaza.",
-   "at": 34.379,
-   "dur": 3.582,
-   "to": "rosi",
+   "text": "Dice que los cuelga para espantar a las palomas cotillas.",
+   "at": 24.62,
+   "dur": 2.844,
+   "to": "mari",
    "bubble": {
-    "text": "¡40 CABRAS!",
-    "over": "rosi"
+    "text": "¡A NOSOTROS!",
+    "over": "mari"
    },
    "react": [
-    "rosi",
+    "lola",
     "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues ya sé por qué le guiña el ojo al cartero. Se las va a repartir él.",
-   "at": 38.142,
-   "dur": 3.804
+   "text": "¿Espantarnos? Si llevamos toda la noche aquí mirándolos.",
+   "at": 27.644,
+   "dur": 2.865,
+   "to": "paco"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues que se rinda. Yo me pido los de corazones para el nido.",
+   "at": 30.689,
+   "dur": 2.833
   }
  ],
  "outro": {
-  "text": "¿Tú a quién le dejarías tu herencia?",
-  "at": 42.326
+  "text": "¿Tú qué habrías pensado al ver esos calzoncillos?",
+  "at": 33.902
  },
- "duration": 45.38
+ "duration": 37.75
 }
