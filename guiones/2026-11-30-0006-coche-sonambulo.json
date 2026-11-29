@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "¿Quién mueve el coche de la plaza 3 por las noches?",
+  "group": "Garaje Edificio Olmos 🚗",
+  "theme": "menta",
+  "members": [
+    {"name": "Germán", "color": "#e8590c", "voz": "hombre"},
+    {"name": "Pilar", "color": "#7048e8", "voz": "mujer"},
+    {"name": "Don Anselmo", "color": "#0c8599", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 23:58. Alguien escribe en el grupo del garaje. Y adjunta una foto."},
+    {"who": "Germán", "text": "¿Quién me mueve el coche por las noches? Hoy estaba en la plaza veinte."},
+    {"who": "Pilar", "text": "Germán, tu plaza es la tres. ¿Seguro que no lo dejaste tú ahí?"},
+    {"who": "Germán", "text": "Segurísimo. Y ayer apareció en la rampa. Mirando hacia la calle."},
+    {"who": "Pilar", "text": "Pues alguien tiene tu llave. Anoche oí un motor a las cuatro."},
+    {"who": "Don Anselmo", "text": "Yo lo he visto. Uno en pijama de rayas. Con gorro y todo."},
+    {"who": "Pilar", "mode": "deleted", "text": "Eso es el del cuarto, que tiene novia en el barrio de al lado."},
+    {"who": "Germán", "mode": "shout", "text": "¡¡He visto la cámara y el del pijama lleva MI gorro!!", "react": ["Pilar"]},
+    {"who": "Don Anselmo", "text": "Germán, hijo... ¿de qué color es tu pijama?"},
+    {"who": "Germán", "text": "De rayas. Azul. Con gorro a juego."},
+    {"who": "Germán", "text": "Vale. Que nadie diga nada. Soy sonámbulo."},
+    {"who": "Germán", "text": "Y lo peor: aparco mejor dormido que despierto."}
+  ],
+  "outro": "¿Tú qué harías si tu vecino conduce dormido por el garaje?"
+}
