@@ -1,156 +1,153 @@
 {
- "title": "La campanada trece de la torre",
+ "title": "La alfombra voladora del mercadillo",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "carmen",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el casco antiguo sabía por qué el reloj daba trece campanadas.",
+   "text": "En el mercadillo del domingo, un rumor voló más rápido que las ofertas.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 3.968
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... anoche el reloj de la torre volvió a dar trece.",
-   "at": 4.805,
-   "dur": 2.766,
-   "to": "carmen",
+   "text": "Lola... el de las alfombras dice que tiene una que vuela.",
+   "at": 4.848,
+   "dur": 2.827,
+   "to": "lola",
    "bubble": {
-    "text": "¡TRECE!",
-    "over": "carmen"
+    "text": "¡VUELA!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe, dice Rosi que la torre está embrujada desde el martes.",
-   "at": 8.101,
-   "dur": 3.253,
-   "to": "pepe",
+   "text": "Mari, que el de las alfombras se va a su pueblo volando.",
+   "at": 8.205,
+   "dur": 2.69,
+   "to": "mari",
    "bubble": {
-    "text": "¡EMBRUJADA!",
-    "over": "pepe"
+    "text": "¡SE VA!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Embrujada? Si el relojero sube cada noche con una cesta.",
-   "at": 11.535,
-   "dur": 3.253,
-   "to": "rosi",
+   "text": "Dicen que despega esta noche desde el puesto de los melones.",
+   "at": 11.075,
+   "dur": 2.887,
+   "to": "paco",
    "bubble": {
-    "text": "¿UNA CESTA?",
-    "over": "rosi"
+    "text": "¡ESTA NOCHE!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y que cobra diez euros por llevarte de pasajero.",
+   "at": 14.142,
+   "dur": 2.619,
+   "bubble": {
+    "text": "¡PASAJEROS!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Una cesta con mantita y termo. Ese esconde una novia arriba.",
-   "at": 15.318,
-   "dur": 3.36,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡UNA NOVIA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues yo me apunto. Volar sin alas tiene que ser comodísimo.",
+   "at": 16.941,
+   "dur": 3.196
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Y la campanada trece es la señal para que ella suba.",
-   "at": 19.208,
-   "dur": 3.01,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡LA SEÑAL!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
+   "who": "mari",
+   "mode": "normal",
+   "text": "Lola, hija, que tú tienes alas.",
+   "at": 20.317,
+   "dur": 1.59,
+   "to": "lola"
   },
   {
-   "who": "pepe",
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Y de repente, una ráfaga de viento barrió el mercadillo.",
+   "at": 22.087,
+   "dur": 3.006
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Pues esta noche me cuelo en el campanario y los pillo!!",
-   "at": 22.547,
-   "dur": 2.881,
+   "text": "¡¡Mirad, la alfombra va volando sola hacia el tejado!!",
+   "at": 25.423,
+   "dur": 2.572,
    "bubble": {
-    "text": "¡AL ATAQUE!",
-    "over": "pepe"
+    "text": "¡¡QUE VUELA!!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las tres en punto, Pepe entró en la torre. Y encontró unas gafas lilas.",
-   "at": 25.609,
-   "dur": 3.925
+   "text": "El de las alfombras subió detrás por una escalera, rojo como un tomate.",
+   "at": 28.175,
+   "dur": 3.857
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Vale... la trece la doy yo. Me choco con la campana al volver de bailar.",
-   "at": 29.714,
-   "dur": 3.858,
-   "to": "pepe",
+   "text": "No volaba. Se la llevó el aire. La usaba para echarse la siesta.",
+   "at": 32.212,
+   "dur": 3.187,
    "bubble": {
-    "text": "¡ERA ELLA!",
-    "over": "pepe"
+    "text": "¡EL AIRE!",
+    "over": "mari"
+   }
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿La de los flecos? Pues dormíamos ahí todas las tardes. Era nuestra.",
+   "at": 35.579,
+   "dur": 3.471,
+   "bubble": {
+    "text": "¡NUESTRA!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "pepe"
+    "paco"
    ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Y el relojero con la cesta y la mantita?",
-   "at": 33.752,
-   "dur": 2.125,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Me sube tila. Dice que así por lo menos vuelvo antes de las dos.",
-   "at": 36.057,
-   "dur": 3.659
   }
  ],
  "outro": {
-  "text": "¿Tú habrías subido a la torre a pillarlos?",
-  "at": 40.097
+  "text": "¿Tú te habrías montado en la alfombra?",
+  "at": 39.43
  },
- "duration": 43.45
+ "duration": 42.57
 }
