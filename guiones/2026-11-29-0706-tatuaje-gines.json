@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El tatuaje secreto del marinero Ginés",
+  "mood": "atardecer",
+  "barrio": "el-puerto",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el puerto sabía lo del pecho de Ginés... hasta esta tarde."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... Ginés se ha tatuado un nombre de mujer en el pecho.", "bubble": "¡UN NOMBRE!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco, pone Dolores. Y su mujer se llama Encarna.", "bubble": "¡DOLORES!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Pues dicen que se va con la tal Dolores en un carguero.", "bubble": "¡SE FUGA!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "¿En un carguero? Entre contenedores, como los de las pelis."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Y le ha comprado un barco entero. Con su nombre pintado.", "bubble": "¡UN BARCO!", "react": ["lola"]},
+    {"who": "narrador", "text": "Entonces Encarna bajó al muelle y leyó el nombre del barco."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que Encarna está aplaudiendo!! ¡¡Y le da un beso!!", "bubble": "¡¿QUÉ?!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Dolores es la suegra. Encarna eligió el nombre del barco y del tatuaje."},
+    {"who": "lola", "text": "Dice que así su madre ya no se queja en las comidas de los domingos."},
+    {"who": "paco", "text": "Tatuarse a la suegra en el pecho. Eso no es amor, es pánico."}
+  ],
+  "outro": "¿Tú te tatuarías el nombre de tu suegra?"
+}
