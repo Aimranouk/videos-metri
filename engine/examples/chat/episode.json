@@ -1,5 +1,5 @@
 {
- "title": "La nota de amor escondida en el libro del club",
+ "title": "La calabaza gigante que desapareció",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 22:14. Alguien encuentra una nota dentro del libro del club.",
+   "text": "Hoy, 7:12. La calabaza más grande del huerto ha desaparecido.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 3.881
   },
   {
-   "who": "Lourdes",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Chicos, en la página cien del libro había una nota escrita a mano.",
-   "at": 5.347,
-   "dur": 3.371
+   "text": "¡¿Quién se ha llevado mi calabaza?! ¡Pesaba noventa kilos!",
+   "at": 4.961,
+   "dur": 3.31
   },
   {
-   "who": "Lourdes",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "Pone: «Te espero en el banco de la plaza a las ocho. Que no se entere nadie.»",
-   "at": 9.447,
-   "dur": 3.819,
+   "text": "Yo he visto huellas enormes en la parcela tres.",
+   "at": 9.0,
+   "dur": 2.475,
    "react": [
-    "Quique"
+    "Fermín"
    ]
   },
   {
-   "who": "Quique",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Ese libro solo lo hemos tenido nosotros tres. Aquí hay un culpable.",
-   "at": 13.996,
-   "dur": 3.696
+   "text": "Eso es un jabalí. Clarísimo. Se la ha comido entera.",
+   "at": 12.205,
+   "dur": 2.738
   },
   {
-   "who": "Quique",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "La letra es redondita y con tinta azul. Investigo.",
-   "at": 18.422,
-   "dur": 2.696
+   "text": "¿Un jabalí? ¿Noventa kilos? Habrá explotado, el pobre.",
+   "at": 15.673,
+   "dur": 3.264
   },
   {
-   "who": "Lourdes",
+   "who": "Yolanda",
    "mode": "deleted",
-   "text": "Yo creo que es Amparo y el del quiosco.",
-   "at": 21.848,
-   "dur": 2.111
+   "text": "A ver si ha sido el de la parcela siete, que tiene envidia.",
+   "at": 19.667,
+   "dur": 2.901
   },
   {
-   "who": "Quique",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Lourdes, lo hemos leído todos antes de que lo borraras.",
-   "at": 24.689,
-   "dur": 2.716
+   "text": "Yolanda, que lo hemos leído todos.",
+   "at": 23.299,
+   "dur": 1.823
   },
   {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "La letra es mía, sí. Para qué voy a mentir.",
-   "at": 28.135,
-   "dur": 2.393
-  },
-  {
-   "who": "Lourdes",
+   "who": "Fermín",
    "mode": "shout",
-   "text": "¡¿Amparo, que tienes una cita secreta en la plaza?!",
-   "at": 31.408,
-   "dur": 2.517,
+   "text": "¡¡Me presento con ella al concurso del sábado!! ¡¡Que aparezca ya!!",
+   "at": 26.001,
+   "dur": 3.614
+  },
+  {
+   "who": "Iker",
+   "mode": "normal",
+   "text": "Fermín... baja a la plaza. Ahora mismo.",
+   "at": 30.345,
+   "dur": 2.014,
    "react": [
-    "Quique"
+    "Yolanda"
    ]
   },
   {
-   "who": "Amparo",
+   "who": "narrador",
    "mode": "normal",
-   "text": "La tuve. En mil novecientos setenta y nueve. Con mi Andrés.",
-   "at": 34.655,
-   "dur": 3.314
+   "text": "La calabaza rodó cuesta abajo toda la noche y paró en mitad de la plaza.",
+   "at": 32.539,
+   "dur": 3.904
   },
   {
-   "who": "Amparo",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "El libro es de la biblioteca. Lo devolví sin sacar la nota.",
-   "at": 38.699,
-   "dur": 3.487
+   "text": "El ayuntamiento le ha puesto un cartel. Dice que es una escultura.",
+   "at": 37.173,
+   "dur": 3.456
   },
   {
-   "who": "Amparo",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Y que conste que él llegó tarde. Cuarenta y siete años casados y sigue llegando tarde.",
-   "at": 42.916,
-   "dur": 5.108
+   "text": "Pues ahora sí que no gano. Contra el arte moderno no se puede.",
+   "at": 41.359,
+   "dur": 3.742
   }
  ],
  "outro": {
-  "text": "¿Tú a quién habrías culpado de la nota?",
-  "at": 48.404
+  "text": "¿Tú quién crees que la empujó?",
+  "at": 45.481
  },
- "duration": 51.61,
- "group": "Club de Lectura los Jueves 📚",
- "theme": "cielo",
+ "duration": 48.28,
+ "group": "Huerto Vecinal La Acequia 🥕",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lourdes",
-   "color": "#c2410c",
+   "name": "Fermín",
+   "color": "#d9731f",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Yolanda",
+   "color": "#8a3fd1",
    "voz": "mujer"
   },
   {
-   "name": "Quique",
+   "name": "Iker",
    "color": "#2d7be0",
    "voz": "chico"
-  },
-  {
-   "name": "Amparo",
-   "color": "#9333ea",
-   "voz": "abuela"
   }
  ]
 }
