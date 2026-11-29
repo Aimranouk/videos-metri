@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El tesoro dentro de la merluza",
+  "mood": "manana",
+  "barrio": "la-lonja",
+  "cast": ["rosi", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Seis de la mañana en la lonja. Alguien encontró algo dentro de un pez."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen... Braulio, el subastador, ha abierto una merluza y brillaba.", "bubble": "¡BRILLABA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni, dicen que dentro de la merluza había un anillo de oro.", "bubble": "¡ORO!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "¿Un anillo? A mí me han dicho un diamante como un garbanzo.", "bubble": "¡DIAMANTE!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Y que Braulio ya ha pedido un yate. Con jacuzzi y todo.", "bubble": "¡UN YATE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "La pescadera jura que es su anillo de boda. Lo perdió hace treinta años.", "bubble": "¡SU BODA!", "react": ["toni", "rosi"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Y que el marido lo tiró al mar a propósito!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Entonces Braulio levantó el tesoro delante de toda la lonja."},
+    {"who": "toni", "text": "Ay... eso no es un diamante. Es mi chapa de gaseosa.", "bubble": "¡SU CHAPA!", "react": ["rosi", "carmen"]},
+    {"who": "carmen", "to": "toni", "text": "¿Y qué hacía tu chapa dentro de una merluza?"},
+    {"who": "toni", "to": "carmen", "text": "La escondí en la caja del pescado. Era el sitio más seguro del puerto."},
+    {"who": "toni", "text": "Y que me la devuelvan, que es de edición limitada."}
+  ],
+  "outro": "¿Tú qué habrías hecho con el tesoro?"
+}
