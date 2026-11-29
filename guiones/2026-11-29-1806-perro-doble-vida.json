@@ -1,0 +1,22 @@
+{
+  "format": "chat",
+  "title": "El perro de la familia tiene una doble vida",
+  "group": "Los de Casa 🏠",
+  "theme": "noche",
+  "members": [{"name": "Tía Merche", "color": "#d9534f", "voz": "mujer"}, {"name": "Javi", "color": "#3a8fd9", "voz": "chico"}, {"name": "Abuela Pili", "color": "#9b59b6", "voz": "abuela"}],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 19:40. En el grupo de la familia, alguien sospecha del perro."},
+    {"who": "Tía Merche", "text": "¿Nadie ha notado que Toby vuelve cada tarde con un lazo rojo?"},
+    {"who": "Javi", "text": "Y oliendo a colonia de señora. Y sin hambre. Este perro cena fuera."},
+    {"who": "Tía Merche", "text": "Toby tiene otra familia. Os lo digo yo."},
+    {"who": "Javi", "text": "Le he puesto mi móvil viejo en el collar. Ubicación en directo."},
+    {"who": "Javi", "text": "Hogar del jubilado. Lleva ahí dos horas. Rodeado de señoras."},
+    {"who": "Tía Merche", "mode": "deleted", "text": "Seguro que allí lo quieren más que nosotros."},
+    {"who": "Javi", "mode": "shout", "text": "¡¡Me ha llegado una foto!! ¡¡Sale la abuela con él!!", "react": ["Tía Merche"]},
+    {"who": "Abuela Pili", "text": "Hola, familia. Sí, soy yo. Toby es mi compañero de mus."},
+    {"who": "Abuela Pili", "text": "Se sienta detrás de las rivales. Si mueve la cola, tienen buenas cartas."},
+    {"who": "Tía Merche", "text": "Mamá... ¿estás haciendo trampas con el perro?"},
+    {"who": "Abuela Pili", "text": "Tres meses sin perder. Y el lazo es el trofeo. Ni una palabra en el hogar."}
+  ],
+  "outro": "¿Tu mascota también tiene vida secreta?"
+}
