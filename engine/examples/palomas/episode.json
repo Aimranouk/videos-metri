@@ -1,148 +1,157 @@
 {
- "title": "El viudo del ático que espía con prismáticos",
+ "title": "El panadero que cava de noche en la alameda",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "rosi",
-  "carmen",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada atardecer, el viudo del ático saca unos prismáticos. Y apunta al edificio de enfrente.",
+   "text": "Tres de la mañana en la alameda. Y el panadero del pueblo, con una linterna.",
    "at": 0.35,
-   "dur": 5.141
+   "dur": 3.84
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... Benigno, el del ático, otra vez espiando a la del cuarto.",
-   "at": 6.021,
-   "dur": 3.337,
-   "to": "carmen",
+   "text": "Lola... Fermín, el panadero, viene cada noche con una pala.",
+   "at": 4.72,
+   "dur": 3.017,
+   "to": "lola",
    "bubble": {
-    "text": "¡ESPIANDO!",
-    "over": "carmen"
+    "text": "¡UNA PALA!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Eso es amor, Rosi. Un viudo, una viuda y vistas al mar.",
-   "at": 9.538,
-   "dur": 3.29,
-   "to": "rosi",
+   "text": "Y cuenta los árboles. Uno, dos, tres... y lo apunta en una libreta.",
+   "at": 7.917,
+   "dur": 3.404,
+   "to": "mari",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "rosi"
+    "text": "¡LIBRETA!",
+    "over": "mari"
    }
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Amor? Ese señor es espía. Lleva gafas de sol de noche, como yo.",
-   "at": 13.008,
-   "dur": 3.418,
+   "text": "Pala, libreta, de madrugada... Caso claro: está cavando algo.",
+   "at": 11.501,
+   "dur": 3.02,
    "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "toni"
+    "text": "¡CAVANDO!",
+    "over": "mari"
    }
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues yo digo que la vigila porque le debe dinero.",
-   "at": 16.606,
-   "dur": 2.568,
+   "text": "Y esta mañana el pan sabía a tierra. Yo no digo nada.",
+   "at": 14.701,
+   "dur": 2.859,
    "bubble": {
-    "text": "¡DEUDA!",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Votación. ¿Amor, espía o deuda?",
-   "at": 19.354,
-   "dur": 1.987,
-   "bubble": {
-    "text": "¡VOTAD!",
-    "over": "carmen"
+    "text": "¡TIERRA!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "rosi"
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari... la alameda acaba justo detrás del banco del pueblo.",
+   "at": 18.089,
+   "dur": 2.834,
+   "to": "mari",
+   "bubble": {
+    "text": "¡EL BANCO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Fermín está haciendo un túnel para atracar el banco!!",
+   "at": 21.253,
+   "dur": 2.338,
+   "bubble": {
+    "text": "¡¡ATRACO!!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, la del cuarto sale al balcón con una toalla de rayas.",
-   "at": 21.52,
-   "dur": 3.426
+   "text": "Las tres palomas bajan en picado. Y encuentran a Fermín... en un banco.",
+   "at": 23.771,
+   "dur": 3.947
   },
   {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Le está haciendo señas con la toalla!! ¡¡Esto es una cita!!",
-   "at": 25.277,
-   "dur": 2.694,
+   "who": "paco",
+   "mode": "normal",
+   "text": "En este banco. El de madera. Tallando un corazón con la pala.",
+   "at": 27.898,
+   "dur": 3.114,
    "bubble": {
-    "text": "¡SEÑAS!",
-    "over": "toni"
+    "text": "¡UN CORAZÓN!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Esperad... toalla de rayas, alfil a la casilla cinco. ¡Es ajedrez!",
-   "at": 28.151,
-   "dur": 3.424,
+   "text": "Cincuenta años con la Pura. ¡Es la sorpresa de su aniversario!",
+   "at": 31.192,
+   "dur": 3.419,
    "bubble": {
-    "text": "¡AJEDREZ!",
-    "over": "rosi"
+    "text": "¡QUÉ AMOR!",
+    "over": "lola"
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Precioso. Pero que alguien le diga que esa pala es la del horno.",
+   "at": 34.791,
+   "dur": 3.136,
+   "bubble": {
+    "text": "¡LA DEL HORNO!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "paco"
    ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Una partida de balcón a balcón? ¿Y los prismáticos?",
-   "at": 31.754,
-   "dur": 2.741
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Para ver la jugada. Llevan un mes y van por el movimiento seis.",
-   "at": 34.676,
-   "dur": 3.266
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues a este ritmo, la boda la celebran en la residencia.",
-   "at": 38.122,
-   "dur": 2.897
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías votado: amor, espía o deuda?",
-  "at": 41.399
+  "text": "¿Tú también habrías pensado en un atraco?",
+  "at": 38.307
  },
- "duration": 45.05
+ "duration": 41.66
 }
