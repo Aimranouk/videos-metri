@@ -1,5 +1,5 @@
 {
- "title": "La red wifi que lo sabe todo",
+ "title": "El amigo invisible que alguien abrió antes",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 01:12. En el piso compartido aparece una red wifi que da miedo.",
+   "text": "Hoy, 08:58. En la oficina alguien ha abierto un regalo del amigo invisible.",
    "at": 0.35,
-   "dur": 4.416
+   "dur": 5.248
   },
   {
-   "who": "Nuria",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Chicos, ¿habéis visto la red wifi nueva? Se llama TE ESTOY OYENDO.",
-   "at": 5.496,
-   "dur": 3.52
+   "text": "¿Quién ha roto el papel del regalo que había con MI nombre?",
+   "at": 6.328,
+   "dur": 2.944
   },
   {
-   "who": "Kike",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Acabo de mirar. Ahora se llama SÉ LO DE ANOCHE.",
-   "at": 9.746,
-   "dur": 2.387,
+   "text": "Yo solo he visto el papel tirado. Y purpurina por toda la moqueta.",
+   "at": 10.002,
+   "dur": 3.669,
    "react": [
-    "Sole"
+    "Paqui"
    ]
   },
   {
-   "who": "Sole",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "¿Lo de anoche? Si anoche solo tocaste la guitarra un ratito, Kike.",
-   "at": 12.863,
-   "dur": 3.334
+   "text": "La caja pesaba muchísimo. Ahí dentro había algo carísimo, os lo digo yo.",
+   "at": 14.401,
+   "dur": 4.202
   },
   {
-   "who": "Kike",
-   "mode": "normal",
-   "text": "Activo modo detective. Recorro el pasillo midiendo la señal con el móvil.",
-   "at": 16.927,
-   "dur": 3.948
-  },
-  {
-   "who": "Kike",
-   "mode": "normal",
-   "text": "Cocina, flojita. Baño, regular. Pared del salón: tres rayitas.",
-   "at": 21.605,
-   "dur": 3.387
-  },
-  {
-   "who": "Nuria",
-   "mode": "normal",
-   "text": "La pared del salón da al cuarto C. El señor del bastón.",
-   "at": 25.722,
-   "dur": 3.257
-  },
-  {
-   "who": "Nuria",
+   "who": "Raúl",
    "mode": "deleted",
-   "text": "Yo siempre he dicho que ese hombre es espía retirado.",
-   "at": 29.709,
-   "dur": 2.901
+   "text": "Yo creo que era un jamón entero con su jamonero.",
+   "at": 19.333,
+   "dur": 2.732
   },
   {
-   "who": "Kike",
+   "who": "Paqui",
+   "mode": "normal",
+   "text": "He mirado la cámara del pasillo. A las siete entra alguien con gorro de Papá Noel.",
+   "at": 22.795,
+   "dur": 4.612
+  },
+  {
+   "who": "Raúl",
+   "mode": "normal",
+   "text": "Ese gorro solo lo lleva una persona. La de contabilidad.",
+   "at": 28.136,
+   "dur": 3.271
+  },
+  {
+   "who": "Begoña",
    "mode": "shout",
-   "text": "¡Ha cambiado otra vez! ¡Ahora pone nuestros nombres!",
-   "at": 33.49,
-   "dur": 2.519,
+   "text": "¡¿Cómo que la de contabilidad?! ¡La de contabilidad soy YO!",
+   "at": 32.287,
+   "dur": 3.179,
    "react": [
-    "Nuria",
-    "Sole"
+    "Raúl",
+    "Paqui"
    ]
   },
   {
-   "who": "Sole",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "¿Y qué pone exactamente? Me estoy tapando con la manta.",
-   "at": 36.739,
-   "dur": 2.914
+   "text": "Vale. Confieso. Lo abrí yo. No podía esperar al viernes.",
+   "at": 36.196,
+   "dur": 3.157
   },
   {
-   "who": "Kike",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "NURIA KIKE SOLE: BAJAD LA GUITARRA, QUE SON LAS DOS.",
-   "at": 40.383,
-   "dur": 2.772
+   "text": "Pues tu amiga invisible soy yo. Y era una plancha para el pelo. Por eso pesaba.",
+   "at": 40.083,
+   "dur": 4.529
   },
   {
-   "who": "Nuria",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Kike, cambia nuestra red a LO SENTIMOS ANTONIO. Y la guitarra, al trastero.",
-   "at": 43.885,
-   "dur": 4.306
+   "text": "Entonces, ¿de quién es toda la purpurina de la moqueta?",
+   "at": 45.342,
+   "dur": 2.873
+  },
+  {
+   "who": "Paqui",
+   "mode": "normal",
+   "text": "Del jefe. Ha abierto el suyo a las seis y lleva toda la mañana brillando.",
+   "at": 48.945,
+   "dur": 4.072
   }
  ],
  "outro": {
-  "text": "¿Qué nombre le pondrías tú a tu wifi para quejarte?",
-  "at": 48.57
+  "text": "¿Tú abrirías el regalo del amigo invisible antes de tiempo?",
+  "at": 53.396
  },
- "duration": 52.42,
- "group": "Piso Compartido Olmo 🛋️",
- "theme": "chicle",
+ "duration": 57.91,
+ "group": "Oficina Planta 3 💼",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Nuria",
-   "color": "#c2410c",
+   "name": "Begoña",
+   "color": "#0e7490",
    "voz": "mujer"
   },
   {
-   "name": "Kike",
-   "color": "#2563eb",
-   "voz": "chico"
+   "name": "Raúl",
+   "color": "#b91c1c",
+   "voz": "hombre"
   },
   {
-   "name": "Sole",
-   "color": "#7c3aed",
-   "voz": "chica"
+   "name": "Paqui",
+   "color": "#a16207",
+   "voz": "abuela"
   }
  ]
 }
