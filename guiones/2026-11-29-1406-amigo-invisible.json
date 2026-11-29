@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El amigo invisible que alguien abrió antes",
+  "group": "Oficina Planta 3 💼",
+  "theme": "cielo",
+  "members": [
+    {"name": "Begoña", "color": "#0e7490", "voz": "mujer"},
+    {"name": "Raúl", "color": "#b91c1c", "voz": "hombre"},
+    {"name": "Paqui", "color": "#a16207", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 08:58. En la oficina alguien ha abierto un regalo del amigo invisible."},
+    {"who": "Begoña", "text": "¿Quién ha roto el papel del regalo que había con MI nombre?"},
+    {"who": "Raúl", "text": "Yo solo he visto el papel tirado. Y purpurina por toda la moqueta.", "react": ["Paqui"]},
+    {"who": "Begoña", "text": "La caja pesaba muchísimo. Ahí dentro había algo carísimo, os lo digo yo."},
+    {"who": "Raúl", "mode": "deleted", "text": "Yo creo que era un jamón entero con su jamonero."},
+    {"who": "Paqui", "text": "He mirado la cámara del pasillo. A las siete entra alguien con gorro de Papá Noel."},
+    {"who": "Raúl", "text": "Ese gorro solo lo lleva una persona. La de contabilidad."},
+    {"who": "Begoña", "mode": "shout", "text": "¡¿Cómo que la de contabilidad?! ¡La de contabilidad soy YO!", "react": ["Raúl", "Paqui"]},
+    {"who": "Begoña", "text": "Vale. Confieso. Lo abrí yo. No podía esperar al viernes."},
+    {"who": "Paqui", "text": "Pues tu amiga invisible soy yo. Y era una plancha para el pelo. Por eso pesaba."},
+    {"who": "Raúl", "text": "Entonces, ¿de quién es toda la purpurina de la moqueta?"},
+    {"who": "Paqui", "text": "Del jefe. Ha abierto el suyo a las seis y lleva toda la mañana brillando."}
+  ],
+  "outro": "¿Tú abrirías el regalo del amigo invisible antes de tiempo?"
+}
