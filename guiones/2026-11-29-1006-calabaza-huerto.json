@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La calabaza gigante que desapareció",
+  "group": "Huerto Vecinal La Acequia 🥕",
+  "theme": "menta",
+  "members": [
+    {"name": "Fermín", "color": "#d9731f", "voz": "abuelo"},
+    {"name": "Yolanda", "color": "#8a3fd1", "voz": "mujer"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 7:12. La calabaza más grande del huerto ha desaparecido."},
+    {"who": "Fermín", "text": "¡¿Quién se ha llevado mi calabaza?! ¡Pesaba noventa kilos!"},
+    {"who": "Yolanda", "text": "Yo he visto huellas enormes en la parcela tres.", "react": ["Fermín"]},
+    {"who": "Iker", "text": "Eso es un jabalí. Clarísimo. Se la ha comido entera."},
+    {"who": "Fermín", "text": "¿Un jabalí? ¿Noventa kilos? Habrá explotado, el pobre."},
+    {"who": "Yolanda", "mode": "deleted", "text": "A ver si ha sido el de la parcela siete, que tiene envidia."},
+    {"who": "Iker", "text": "Yolanda, que lo hemos leído todos."},
+    {"who": "Fermín", "mode": "shout", "text": "¡¡Me presento con ella al concurso del sábado!! ¡¡Que aparezca ya!!"},
+    {"who": "Iker", "text": "Fermín... baja a la plaza. Ahora mismo.", "react": ["Yolanda"]},
+    {"who": "narrador", "text": "La calabaza rodó cuesta abajo toda la noche y paró en mitad de la plaza."},
+    {"who": "Yolanda", "text": "El ayuntamiento le ha puesto un cartel. Dice que es una escultura."},
+    {"who": "Fermín", "text": "Pues ahora sí que no gano. Contra el arte moderno no se puede."}
+  ],
+  "outro": "¿Tú quién crees que la empujó?"
+}
