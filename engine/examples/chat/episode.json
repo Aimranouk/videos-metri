@@ -1,5 +1,5 @@
 {
- "title": "¿Quién es La Pantera del gimnasio?",
+ "title": "La nota de amor escondida en el libro del club",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el gimnasio sabía quién era La Pantera... hasta esta noche.",
+   "text": "Hoy, 22:14. Alguien encuentra una nota dentro del libro del club.",
    "at": 0.35,
-   "dur": 3.456
+   "dur": 4.267
   },
   {
-   "who": "Vane",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Otra vez. Alguien ha levantado cien kilos y firma La Pantera en la pizarra.",
-   "at": 4.536,
-   "dur": 3.74
+   "text": "Chicos, en la página cien del libro había una nota escrita a mano.",
+   "at": 5.347,
+   "dur": 3.371
   },
   {
-   "who": "Óscar",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Es la quinta noche. Y nadie la ha visto entrar nunca.",
-   "at": 9.006,
-   "dur": 3.008
-  },
-  {
-   "who": "Vane",
-   "mode": "normal",
-   "text": "En la cámara solo se ve una sombra. Con rulos.",
-   "at": 12.744,
-   "dur": 2.441,
+   "text": "Pone: «Te espero en el banco de la plaza a las ocho. Que no se entere nadie.»",
+   "at": 9.447,
+   "dur": 3.819,
    "react": [
-    "Óscar"
+    "Quique"
    ]
   },
   {
-   "who": "Óscar",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Me han dicho que es una culturista que vive escondida en la sauna.",
-   "at": 15.914,
-   "dur": 3.728
+   "text": "Ese libro solo lo hemos tenido nosotros tres. Aquí hay un culpable.",
+   "at": 13.996,
+   "dur": 3.696
   },
   {
-   "who": "Vane",
+   "who": "Quique",
+   "mode": "normal",
+   "text": "La letra es redondita y con tinta azul. Investigo.",
+   "at": 18.422,
+   "dur": 2.696
+  },
+  {
+   "who": "Lourdes",
    "mode": "deleted",
-   "text": "Yo creo que es el monitor disfrazado.",
-   "at": 20.373,
-   "dur": 2.14
+   "text": "Yo creo que es Amparo y el del quiosco.",
+   "at": 21.848,
+   "dur": 2.111
   },
   {
-   "who": "Óscar",
+   "who": "Quique",
+   "mode": "normal",
+   "text": "Lourdes, lo hemos leído todos antes de que lo borraras.",
+   "at": 24.689,
+   "dur": 2.716
+  },
+  {
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "La letra es mía, sí. Para qué voy a mentir.",
+   "at": 28.135,
+   "dur": 2.393
+  },
+  {
+   "who": "Lourdes",
    "mode": "shout",
-   "text": "¡¡Que hay una culturista viviendo en la sauna del gimnasio!!",
-   "at": 23.392,
-   "dur": 3.066,
+   "text": "¡¿Amparo, que tienes una cita secreta en la plaza?!",
+   "at": 31.408,
+   "dur": 2.517,
    "react": [
-    "Vane"
+    "Quique"
    ]
   },
   {
-   "who": "Puri",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Hijos, que no hay que alarmarse. La Pantera soy yo.",
-   "at": 27.189,
-   "dur": 2.96
+   "text": "La tuve. En mil novecientos setenta y nueve. Con mi Andrés.",
+   "at": 34.655,
+   "dur": 3.314
   },
   {
-   "who": "Vane",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "¿Tú, Puri? ¡Si tienes ochenta y dos años!",
-   "at": 30.879,
-   "dur": 2.131
+   "text": "El libro es de la biblioteca. Lo devolví sin sacar la nota.",
+   "at": 38.699,
+   "dur": 3.487
   },
   {
-   "who": "Puri",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Desde que me jubilé no duermo. Vengo a las cinco y levanto un poquito.",
-   "at": 33.739,
-   "dur": 3.982
-  },
-  {
-   "who": "Óscar",
-   "mode": "normal",
-   "text": "Puri, ¿y los rulos?",
-   "at": 38.451,
-   "dur": 1.216
-  },
-  {
-   "who": "Puri",
-   "mode": "normal",
-   "text": "Para que no se me deshaga el moño. Mañana a las cinco, y traéis churros.",
-   "at": 40.397,
-   "dur": 4.056
+   "text": "Y que conste que él llegó tarde. Cuarenta y siete años casados y sigue llegando tarde.",
+   "at": 42.916,
+   "dur": 5.108
   }
  ],
  "outro": {
-  "text": "¿Tú entrenarías con Puri a las cinco?",
-  "at": 44.833
+  "text": "¿Tú a quién habrías culpado de la nota?",
+  "at": 48.404
  },
- "duration": 48.04,
- "group": "Gym Turno Madrugadores 💪",
- "theme": "menta",
+ "duration": 51.61,
+ "group": "Club de Lectura los Jueves 📚",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Vane",
-   "color": "#d6336c",
-   "voz": "chica"
+   "name": "Lourdes",
+   "color": "#c2410c",
+   "voz": "mujer"
   },
   {
-   "name": "Óscar",
-   "color": "#1c7ed6",
-   "voz": "hombre"
+   "name": "Quique",
+   "color": "#2d7be0",
+   "voz": "chico"
   },
   {
-   "name": "Puri",
-   "color": "#e8590c",
+   "name": "Amparo",
+   "color": "#9333ea",
    "voz": "abuela"
   }
  ]
