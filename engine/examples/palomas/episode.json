@@ -1,155 +1,147 @@
 {
- "title": "El hombre que le grita al mar cada medianoche",
+ "title": "Los gnomos que aparecen solos en el descampado",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "carmen",
+  "paco"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada medianoche, un señor del paseo le grita al mar. Y nadie sabe por qué.",
+   "text": "Cada mañana aparece un gnomo nuevo en el descampado. Ya van cuarenta y tres.",
    "at": 0.35,
-   "dur": 4.201
+   "dur": 4.307
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari... Anselmo, el del quiosco, otra vez en la barandilla.",
-   "at": 5.081,
-   "dur": 2.742,
-   "to": "mari",
+   "text": "Carmen, esto lo resuelvo yo. Tengo gafas de detective.",
+   "at": 5.187,
+   "dur": 3.016,
+   "to": "carmen",
    "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "mari"
+    "text": "¡DETECTIVE!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pista uno: todos miran hacia el bloque de enfrente. Hacia el sexto.",
+   "at": 8.383,
+   "dur": 3.72,
+   "to": "toni",
+   "bubble": {
+    "text": "¡EL SEXTO!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "paco",
    "mode": "whisper",
-   "text": "Paco, dice que su mujer se le fue por el mar hace un mes.",
-   "at": 8.353,
-   "dur": 2.708,
+   "text": "En el sexto vive Eusebio. Viudo, callado y con furgoneta.",
+   "at": 12.632,
+   "dur": 3.298,
+   "to": "toni",
+   "bubble": {
+    "text": "¡FURGONETA!",
+    "over": "toni"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Viudo con furgoneta y gnomos. Eso es una secta, Paco.",
+   "at": 16.111,
+   "dur": 3.093,
    "to": "paco",
    "bubble": {
-    "text": "¡SE FUE!",
+    "text": "¡UNA SECTA!",
     "over": "paco"
    },
    "react": [
+    "paco",
+    "carmen"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "De madrugada, a las seis en punto, se oyen pasos en la valla.",
+   "at": 19.384,
+   "dur": 3.371
+  },
+  {
+   "who": "carmen",
+   "mode": "shout",
+   "text": "¡¡Ahí está!! ¡¡Con un gnomo bajo el brazo y en pijama!!",
+   "at": 23.085,
+   "dur": 2.443,
+   "bubble": {
+    "text": "¡PILLADO!",
+    "over": "carmen"
+   },
+   "react": [
+    "toni",
     "paco"
    ]
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "¿Por el mar? A mí me han dicho que en un velero. Con un francés.",
-   "at": 11.241,
-   "dur": 2.815,
-   "to": "lola",
+   "text": "Anda... si va con sus nietos. Y le están aplaudiendo.",
+   "at": 25.708,
+   "dur": 2.692,
    "bubble": {
-    "text": "¡UN FRANCÉS!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Y que el francés tiene bigote y una pescadería en Marsella.",
-   "at": 14.586,
-   "dur": 2.942,
-   "to": "paco",
-   "bubble": {
-    "text": "¡BIGOTE!",
+    "text": "¿APLAUSOS?",
     "over": "paco"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "narrador",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Medianoche en punto. Anselmo se agarra a la barandilla.",
-   "at": 17.708,
-   "dur": 2.965
+   "text": "El médico le mandó andar. Y solo sale si tiene una misión.",
+   "at": 28.58,
+   "dur": 3.357,
+   "to": "toni"
   },
   {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Callad, que ya grita!! ¡¡Vuelve, Conchi, que te perdono!!",
-   "at": 21.004,
-   "dur": 2.357,
-   "bubble": {
-    "text": "¡TE PERDONO!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "narrador",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y del agua sale una cabeza con gorro de flores.",
-   "at": 23.54,
-   "dur": 2.624
+   "text": "¿Y los nietos le compran un gnomo al día para que camine?",
+   "at": 32.117,
+   "dur": 2.893,
+   "to": "carmen"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Anda... si es Conchi. Nadando. A sus ochenta y dos años.",
-   "at": 26.344,
-   "dur": 2.857,
-   "bubble": {
-    "text": "¡ES CONCHI!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Y qué le tiene que perdonar Anselmo?",
-   "at": 29.382,
-   "dur": 1.897,
-   "to": "paco"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Que se zampó su flan. Y no sale del agua hasta que él se disculpe.",
-   "at": 31.458,
-   "dur": 3.296,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Un mes en remojo por un flan. Esa mujer es mi ídola.",
-   "at": 34.935,
-   "dur": 2.786
+   "text": "Cuarenta y tres gnomos, ocho kilos menos. Mañana le toca un flamenco.",
+   "at": 35.189,
+   "dur": 3.723
   }
  ],
  "outro": {
-  "text": "¿Tú habrías perdonado lo del flan?",
-  "at": 38.101
+  "text": "¿Tú qué misión necesitarías para salir a andar?",
+  "at": 39.292
  },
- "duration": 41.24
+ "duration": 43.09
 }
