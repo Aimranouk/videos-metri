@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El bote vacío de la peña ciclista",
+  "group": "Peña Los Pedales 🚴",
+  "theme": "chicle",
+  "members": [
+    {"name": "Lourdes", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Nacho", "color": "#1c7ed6", "voz": "hombre"},
+    {"name": "Don Cipriano", "color": "#2b8a3e", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 07:15. En el grupo de la peña ciclista falta dinero. Mucho dinero."},
+    {"who": "Lourdes", "text": "¿Alguien sabe por qué el bote de la peña está a CERO euros?"},
+    {"who": "Nacho", "text": "La única llave del bote la tiene Rafa. El tesorero."},
+    {"who": "Lourdes", "text": "Y Rafa lleva tres domingos sin venir a rodar. Qué casualidad."},
+    {"who": "Nacho", "text": "Ayer lo vi salir de la tienda de bicis. Con una caja enorme."},
+    {"who": "Lourdes", "mode": "deleted", "text": "Ese se ha comprado una bici de carbono con nuestras cuotas."},
+    {"who": "Nacho", "mode": "shout", "text": "¡¡Rafa se ha cambiado la foto de perfil!! ¡¡Sale con una bici nueva!!", "react": ["Lourdes"]},
+    {"who": "Don Cipriano", "text": "Calmaos, chavales. Esa bici es mía."},
+    {"who": "Don Cipriano", "text": "Rafa me la compró con el bote. Por mis noventa años. Era sorpresa."},
+    {"who": "Lourdes", "text": "Ay, Cipriano... ¿y por qué no venía Rafa a rodar?"},
+    {"who": "Don Cipriano", "text": "Porque es eléctrica. Y el muy pillo se la ha estado probando él."},
+    {"who": "Don Cipriano", "text": "Mañana salimos. El último en subir la cuesta paga los almuerzos."}
+  ],
+  "outro": "¿Tú habrías sospechado del tesorero?"
+}
