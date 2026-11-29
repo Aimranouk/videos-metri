@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Los calzoncillos misteriosos de doña Fina",
+  "mood": "noche",
+  "barrio": "el-cuarto",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Esta noche, en el balcón del cuarto, apareció algo que nadie podía explicar."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... en el tendedero de doña Fina hay calzoncillos de hombre.", "bubble": "¡DE HOMBRE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, doña Fina tiene novio. Y encima le lava la ropa.", "bubble": "¡NOVIO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Novio no. Marido secreto. Talla enorme y con corazones.", "bubble": "CORAZONES", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Dicen que es un camionero y que lo esconde en el armario.", "bubble": "¡EN EL ARMARIO!"},
+    {"who": "mari", "mode": "shout", "text": "¡¡Doña Fina se ha casado en secreto y no nos ha invitado!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Entonces doña Fina salió al balcón con la escoba y lo explicó todo."},
+    {"who": "paco", "to": "mari", "text": "Dice que los cuelga para espantar a las palomas cotillas.", "bubble": "¡A NOSOTROS!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "paco", "text": "¿Espantarnos? Si llevamos toda la noche aquí mirándolos."},
+    {"who": "mari", "text": "Pues que se rinda. Yo me pido los de corazones para el nido."}
+  ],
+  "outro": "¿Tú qué habrías pensado al ver esos calzoncillos?"
+}
