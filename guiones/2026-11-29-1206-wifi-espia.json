@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La red wifi que lo sabe todo",
+  "group": "Piso Compartido Olmo 🛋️",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nuria", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Kike", "color": "#2563eb", "voz": "chico"},
+    {"name": "Sole", "color": "#7c3aed", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 01:12. En el piso compartido aparece una red wifi que da miedo."},
+    {"who": "Nuria", "text": "Chicos, ¿habéis visto la red wifi nueva? Se llama TE ESTOY OYENDO."},
+    {"who": "Kike", "text": "Acabo de mirar. Ahora se llama SÉ LO DE ANOCHE.", "react": ["Sole"]},
+    {"who": "Sole", "text": "¿Lo de anoche? Si anoche solo tocaste la guitarra un ratito, Kike."},
+    {"who": "Kike", "text": "Activo modo detective. Recorro el pasillo midiendo la señal con el móvil."},
+    {"who": "Kike", "text": "Cocina, flojita. Baño, regular. Pared del salón: tres rayitas."},
+    {"who": "Nuria", "text": "La pared del salón da al cuarto C. El señor del bastón."},
+    {"who": "Nuria", "mode": "deleted", "text": "Yo siempre he dicho que ese hombre es espía retirado."},
+    {"who": "Kike", "mode": "shout", "text": "¡Ha cambiado otra vez! ¡Ahora pone nuestros nombres!", "react": ["Nuria", "Sole"]},
+    {"who": "Sole", "text": "¿Y qué pone exactamente? Me estoy tapando con la manta."},
+    {"who": "Kike", "text": "NURIA KIKE SOLE: BAJAD LA GUITARRA, QUE SON LAS DOS."},
+    {"who": "Nuria", "text": "Kike, cambia nuestra red a LO SENTIMOS ANTONIO. Y la guitarra, al trastero."}
+  ],
+  "outro": "¿Qué nombre le pondrías tú a tu wifi para quejarte?"
+}
