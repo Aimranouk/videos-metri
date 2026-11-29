@@ -1,5 +1,5 @@
 {
- "title": "La calabaza gigante que desapareció",
+ "title": "La red wifi que lo sabe todo",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 7:12. La calabaza más grande del huerto ha desaparecido.",
+   "text": "Hoy, 01:12. En el piso compartido aparece una red wifi que da miedo.",
    "at": 0.35,
-   "dur": 3.881
+   "dur": 4.416
   },
   {
-   "who": "Fermín",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "¡¿Quién se ha llevado mi calabaza?! ¡Pesaba noventa kilos!",
-   "at": 4.961,
-   "dur": 3.31
+   "text": "Chicos, ¿habéis visto la red wifi nueva? Se llama TE ESTOY OYENDO.",
+   "at": 5.496,
+   "dur": 3.52
   },
   {
-   "who": "Yolanda",
+   "who": "Kike",
    "mode": "normal",
-   "text": "Yo he visto huellas enormes en la parcela tres.",
-   "at": 9.0,
-   "dur": 2.475,
+   "text": "Acabo de mirar. Ahora se llama SÉ LO DE ANOCHE.",
+   "at": 9.746,
+   "dur": 2.387,
    "react": [
-    "Fermín"
+    "Sole"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Eso es un jabalí. Clarísimo. Se la ha comido entera.",
-   "at": 12.205,
-   "dur": 2.738
+   "text": "¿Lo de anoche? Si anoche solo tocaste la guitarra un ratito, Kike.",
+   "at": 12.863,
+   "dur": 3.334
   },
   {
-   "who": "Fermín",
+   "who": "Kike",
    "mode": "normal",
-   "text": "¿Un jabalí? ¿Noventa kilos? Habrá explotado, el pobre.",
-   "at": 15.673,
-   "dur": 3.264
+   "text": "Activo modo detective. Recorro el pasillo midiendo la señal con el móvil.",
+   "at": 16.927,
+   "dur": 3.948
   },
   {
-   "who": "Yolanda",
+   "who": "Kike",
+   "mode": "normal",
+   "text": "Cocina, flojita. Baño, regular. Pared del salón: tres rayitas.",
+   "at": 21.605,
+   "dur": 3.387
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "La pared del salón da al cuarto C. El señor del bastón.",
+   "at": 25.722,
+   "dur": 3.257
+  },
+  {
+   "who": "Nuria",
    "mode": "deleted",
-   "text": "A ver si ha sido el de la parcela siete, que tiene envidia.",
-   "at": 19.667,
+   "text": "Yo siempre he dicho que ese hombre es espía retirado.",
+   "at": 29.709,
    "dur": 2.901
   },
   {
-   "who": "Iker",
-   "mode": "normal",
-   "text": "Yolanda, que lo hemos leído todos.",
-   "at": 23.299,
-   "dur": 1.823
-  },
-  {
-   "who": "Fermín",
+   "who": "Kike",
    "mode": "shout",
-   "text": "¡¡Me presento con ella al concurso del sábado!! ¡¡Que aparezca ya!!",
-   "at": 26.001,
-   "dur": 3.614
-  },
-  {
-   "who": "Iker",
-   "mode": "normal",
-   "text": "Fermín... baja a la plaza. Ahora mismo.",
-   "at": 30.345,
-   "dur": 2.014,
+   "text": "¡Ha cambiado otra vez! ¡Ahora pone nuestros nombres!",
+   "at": 33.49,
+   "dur": 2.519,
    "react": [
-    "Yolanda"
+    "Nuria",
+    "Sole"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Sole",
    "mode": "normal",
-   "text": "La calabaza rodó cuesta abajo toda la noche y paró en mitad de la plaza.",
-   "at": 32.539,
-   "dur": 3.904
+   "text": "¿Y qué pone exactamente? Me estoy tapando con la manta.",
+   "at": 36.739,
+   "dur": 2.914
   },
   {
-   "who": "Yolanda",
+   "who": "Kike",
    "mode": "normal",
-   "text": "El ayuntamiento le ha puesto un cartel. Dice que es una escultura.",
-   "at": 37.173,
-   "dur": 3.456
+   "text": "NURIA KIKE SOLE: BAJAD LA GUITARRA, QUE SON LAS DOS.",
+   "at": 40.383,
+   "dur": 2.772
   },
   {
-   "who": "Fermín",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Pues ahora sí que no gano. Contra el arte moderno no se puede.",
-   "at": 41.359,
-   "dur": 3.742
+   "text": "Kike, cambia nuestra red a LO SENTIMOS ANTONIO. Y la guitarra, al trastero.",
+   "at": 43.885,
+   "dur": 4.306
   }
  ],
  "outro": {
-  "text": "¿Tú quién crees que la empujó?",
-  "at": 45.481
+  "text": "¿Qué nombre le pondrías tú a tu wifi para quejarte?",
+  "at": 48.57
  },
- "duration": 48.28,
- "group": "Huerto Vecinal La Acequia 🥕",
- "theme": "menta",
+ "duration": 52.42,
+ "group": "Piso Compartido Olmo 🛋️",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Fermín",
-   "color": "#d9731f",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Yolanda",
-   "color": "#8a3fd1",
+   "name": "Nuria",
+   "color": "#c2410c",
    "voz": "mujer"
   },
   {
-   "name": "Iker",
-   "color": "#2d7be0",
+   "name": "Kike",
+   "color": "#2563eb",
    "voz": "chico"
+  },
+  {
+   "name": "Sole",
+   "color": "#7c3aed",
+   "voz": "chica"
   }
  ]
 }
