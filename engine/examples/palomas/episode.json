@@ -1,164 +1,155 @@
 {
- "title": "El tesoro dentro de la merluza",
+ "title": "El hombre que le grita al mar cada medianoche",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "rosi",
-  "carmen",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Seis de la mañana en la lonja. Alguien encontró algo dentro de un pez.",
+   "text": "Cada medianoche, un señor del paseo le grita al mar. Y nadie sabe por qué.",
    "at": 0.35,
-   "dur": 3.753
+   "dur": 4.201
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen... Braulio, el subastador, ha abierto una merluza y brillaba.",
-   "at": 4.633,
-   "dur": 3.534,
-   "to": "carmen",
+   "text": "Mari... Anselmo, el del quiosco, otra vez en la barandilla.",
+   "at": 5.081,
+   "dur": 2.742,
+   "to": "mari",
    "bubble": {
-    "text": "¡BRILLABA!",
-    "over": "carmen"
+    "text": "¡OTRA VEZ!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Toni, dicen que dentro de la merluza había un anillo de oro.",
-   "at": 8.696,
-   "dur": 3.403,
-   "to": "toni",
+   "text": "Paco, dice que su mujer se le fue por el mar hace un mes.",
+   "at": 8.353,
+   "dur": 2.708,
+   "to": "paco",
    "bubble": {
-    "text": "¡ORO!",
-    "over": "toni"
+    "text": "¡SE FUE!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Un anillo? A mí me han dicho un diamante como un garbanzo.",
-   "at": 12.279,
-   "dur": 2.768,
-   "to": "rosi",
+   "text": "¿Por el mar? A mí me han dicho que en un velero. Con un francés.",
+   "at": 11.241,
+   "dur": 2.815,
+   "to": "lola",
    "bubble": {
-    "text": "¡DIAMANTE!",
-    "over": "rosi"
+    "text": "¡UN FRANCÉS!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Y que Braulio ya ha pedido un yate. Con jacuzzi y todo.",
-   "at": 15.577,
-   "dur": 3.037,
-   "to": "carmen",
+   "text": "Y que el francés tiene bigote y una pescadería en Marsella.",
+   "at": 14.586,
+   "dur": 2.942,
+   "to": "paco",
    "bubble": {
-    "text": "¡UN YATE!",
-    "over": "carmen"
+    "text": "¡BIGOTE!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "La pescadera jura que es su anillo de boda. Lo perdió hace treinta años.",
-   "at": 18.794,
-   "dur": 4.282,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡SU BODA!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡Y que el marido lo tiró al mar a propósito!!",
-   "at": 23.407,
-   "dur": 2.338,
-   "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni",
-    "carmen"
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Braulio levantó el tesoro delante de toda la lonja.",
-   "at": 25.924,
-   "dur": 3.52
+   "text": "Medianoche en punto. Anselmo se agarra a la barandilla.",
+   "at": 17.708,
+   "dur": 2.965
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Ay... eso no es un diamante. Es mi chapa de gaseosa.",
-   "at": 29.624,
-   "dur": 2.643,
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Callad, que ya grita!! ¡¡Vuelve, Conchi, que te perdono!!",
+   "at": 21.004,
+   "dur": 2.357,
    "bubble": {
-    "text": "¡SU CHAPA!",
-    "over": "toni"
+    "text": "¡TE PERDONO!",
+    "over": "mari"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "narrador",
    "mode": "normal",
-   "text": "¿Y qué hacía tu chapa dentro de una merluza?",
-   "at": 32.447,
-   "dur": 2.442,
-   "to": "toni"
+   "text": "Y del agua sale una cabeza con gorro de flores.",
+   "at": 23.54,
+   "dur": 2.624
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "La escondí en la caja del pescado. Era el sitio más seguro del puerto.",
-   "at": 35.069,
-   "dur": 3.739,
-   "to": "carmen"
+   "text": "Anda... si es Conchi. Nadando. A sus ochenta y dos años.",
+   "at": 26.344,
+   "dur": 2.857,
+   "bubble": {
+    "text": "¡ES CONCHI!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y que me la devuelvan, que es de edición limitada.",
-   "at": 38.988,
-   "dur": 2.446
+   "text": "¿Y qué le tiene que perdonar Anselmo?",
+   "at": 29.382,
+   "dur": 1.897,
+   "to": "paco"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Que se zampó su flan. Y no sale del agua hasta que él se disculpe.",
+   "at": 31.458,
+   "dur": 3.296,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Un mes en remojo por un flan. Esa mujer es mi ídola.",
+   "at": 34.935,
+   "dur": 2.786
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías hecho con el tesoro?",
-  "at": 41.815
+  "text": "¿Tú habrías perdonado lo del flan?",
+  "at": 38.101
  },
- "duration": 44.96
+ "duration": 41.24
 }
