@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La herencia de la señora Remedios",
+  "mood": "atardecer",
+  "barrio": "fuente-pueblo",
+  "cast": ["rosi", "toni", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme dio la vuelta al pueblo antes de que sonaran las campanas."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni... la señora Remedios ha ido al notario. Con peineta y todo.", "bubble": "¡AL NOTARIO!", "react": ["toni"]},
+    {"who": "toni", "text": "Eso es testamento. Y a los sobrinos no los traga."},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Mari... Remedios lo deja todo. Y a los sobrinos, ni un duro.", "bubble": "¡NI UN DURO!", "react": ["mari"]},
+    {"who": "mari", "text": "Si tiene tres casas, un olivar y un colchón lleno de billetes."},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi... dicen que se lo deja todo al cartero. Que le guiña el ojo.", "bubble": "¡AL CARTERO!", "react": ["rosi", "toni"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que Remedios le deja tres casas y un colchón de billetes al cartero!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "mari"]},
+    {"who": "toni", "text": "Callad, que sale Remedios del notario. Y viene derecha a la fuente."},
+    {"who": "narrador", "text": "Remedios no ha hecho testamento. Es al revés: la que hereda es ella."},
+    {"who": "mari", "text": "¿Heredar? ¿De quién? Si no le queda familia."},
+    {"who": "toni", "to": "rosi", "text": "De un primo de Argentina. Cuarenta cabras. Llegan mañana a la plaza.", "bubble": "¡40 CABRAS!", "react": ["rosi", "mari"]},
+    {"who": "rosi", "text": "Pues ya sé por qué le guiña el ojo al cartero. Se las va a repartir él."}
+  ],
+  "outro": "¿Tú a quién le dejarías tu herencia?"
+}
