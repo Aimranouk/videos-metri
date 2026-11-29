@@ -1,59 +1,54 @@
 {
- "title": "Las cajas secretas del farero",
+ "title": "La herencia de la señora Remedios",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
+  "rosi",
+  "toni",
   "mari"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el puerto sabía qué escondía el farero... hasta esta tarde.",
+   "text": "Este chisme dio la vuelta al pueblo antes de que sonaran las campanas.",
    "at": 0.35,
-   "dur": 3.605
+   "dur": 3.598
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... el farero sube cajas al faro todas las noches. A escondidas.",
-   "at": 4.485,
-   "dur": 3.493,
-   "to": "lola",
+   "text": "Toni... la señora Remedios ha ido al notario. Con peineta y todo.",
+   "at": 4.478,
+   "dur": 3.488,
+   "to": "toni",
    "bubble": {
-    "text": "¡CAJAS!",
-    "over": "lola"
+    "text": "¡AL NOTARIO!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Cajas? Ese hombre tiene una novia escondida ahí arriba.",
-   "at": 8.159,
-   "dur": 2.722,
-   "to": "paco",
-   "bubble": {
-    "text": "¡NOVIA!",
-    "over": "paco"
-   }
+   "text": "Eso es testamento. Y a los sobrinos no los traga.",
+   "at": 8.146,
+   "dur": 2.584
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari... el farero tiene una novia y un tesoro pirata en el faro.",
-   "at": 11.41,
-   "dur": 2.898,
+   "text": "Mari... Remedios lo deja todo. Y a los sobrinos, ni un duro.",
+   "at": 11.259,
+   "dur": 2.893,
    "to": "mari",
    "bubble": {
-    "text": "¡TESORO!",
+    "text": "¡NI UN DURO!",
     "over": "mari"
    },
    "react": [
@@ -63,66 +58,89 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Un tesoro? Eso es que se va. Se lo lleva todo esta noche.",
-   "at": 14.489,
-   "dur": 2.887,
-   "to": "paco"
+   "text": "Si tiene tres casas, un olivar y un colchón lleno de billetes.",
+   "at": 14.332,
+   "dur": 3.133
   },
   {
-   "who": "paco",
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Rosi... dicen que se lo deja todo al cartero. Que le guiña el ojo.",
+   "at": 17.995,
+   "dur": 2.875,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡AL CARTERO!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi",
+    "toni"
+   ]
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que el farero se fuga con la novia, el tesoro y la bombilla del faro!!",
-   "at": 17.706,
-   "dur": 3.455,
+   "text": "¡¡Que Remedios le deja tres casas y un colchón de billetes al cartero!!",
+   "at": 21.2,
+   "dur": 3.586,
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "paco"
+    "text": "¡ESCÁNDALO!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
+    "toni",
     "mari"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Esperad. Que he mirado dentro de una caja.",
-   "at": 21.341,
-   "dur": 1.994
+   "text": "Callad, que sale Remedios del notario. Y viene derecha a la fuente.",
+   "at": 24.966,
+   "dur": 3.511
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Remedios no ha hecho testamento. Es al revés: la que hereda es ella.",
+   "at": 28.657,
+   "dur": 3.578
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Es pan duro. Y paja. Nos está haciendo un palomar arriba del todo.",
-   "at": 23.515,
-   "dur": 3.236,
+   "text": "¿Heredar? ¿De quién? Si no le queda familia.",
+   "at": 32.415,
+   "dur": 1.785
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "De un primo de Argentina. Cuarenta cabras. Llegan mañana a la plaza.",
+   "at": 34.379,
+   "dur": 3.582,
+   "to": "rosi",
    "bubble": {
-    "text": "¡PALOMAR!",
-    "over": "mari"
+    "text": "¡40 CABRAS!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "rosi",
+    "mari"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Un palomar? ¿Para nosotros? Qué vergüenza, con lo que hemos dicho.",
-   "at": 26.93,
-   "dur": 3.195
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Yo me pido el piso de arriba. Con luz incluida.",
-   "at": 30.305,
-   "dur": 2.465
+   "text": "Pues ya sé por qué le guiña el ojo al cartero. Se las va a repartir él.",
+   "at": 38.142,
+   "dur": 3.804
   }
  ],
  "outro": {
-  "text": "¿Tú te mudarías al faro con estas tres?",
-  "at": 33.15
+  "text": "¿Tú a quién le dejarías tu herencia?",
+  "at": 42.326
  },
- "duration": 36.68
+ "duration": 45.38
 }
