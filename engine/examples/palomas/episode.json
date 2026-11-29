@@ -1,153 +1,164 @@
 {
- "title": "La alfombra voladora del mercadillo",
+ "title": "El tesoro dentro de la merluza",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el mercadillo del domingo, un rumor voló más rápido que las ofertas.",
+   "text": "Seis de la mañana en la lonja. Alguien encontró algo dentro de un pez.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 3.753
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... el de las alfombras dice que tiene una que vuela.",
-   "at": 4.848,
-   "dur": 2.827,
-   "to": "lola",
+   "text": "Carmen... Braulio, el subastador, ha abierto una merluza y brillaba.",
+   "at": 4.633,
+   "dur": 3.534,
+   "to": "carmen",
    "bubble": {
-    "text": "¡VUELA!",
-    "over": "lola"
+    "text": "¡BRILLABA!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari, que el de las alfombras se va a su pueblo volando.",
-   "at": 8.205,
-   "dur": 2.69,
-   "to": "mari",
+   "text": "Toni, dicen que dentro de la merluza había un anillo de oro.",
+   "at": 8.696,
+   "dur": 3.403,
+   "to": "toni",
    "bubble": {
-    "text": "¡SE VA!",
-    "over": "mari"
+    "text": "¡ORO!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Dicen que despega esta noche desde el puesto de los melones.",
-   "at": 11.075,
-   "dur": 2.887,
-   "to": "paco",
+   "text": "¿Un anillo? A mí me han dicho un diamante como un garbanzo.",
+   "at": 12.279,
+   "dur": 2.768,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ESTA NOCHE!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y que cobra diez euros por llevarte de pasajero.",
-   "at": 14.142,
-   "dur": 2.619,
-   "bubble": {
-    "text": "¡PASAJEROS!",
-    "over": "paco"
+    "text": "¡DIAMANTE!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Pues yo me apunto. Volar sin alas tiene que ser comodísimo.",
-   "at": 16.941,
-   "dur": 3.196
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Y que Braulio ya ha pedido un yate. Con jacuzzi y todo.",
+   "at": 15.577,
+   "dur": 3.037,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡UN YATE!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Lola, hija, que tú tienes alas.",
-   "at": 20.317,
-   "dur": 1.59,
-   "to": "lola"
+   "text": "La pescadera jura que es su anillo de boda. Lo perdió hace treinta años.",
+   "at": 18.794,
+   "dur": 4.282,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡SU BODA!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni",
+    "rosi"
+   ]
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Y de repente, una ráfaga de viento barrió el mercadillo.",
-   "at": 22.087,
-   "dur": 3.006
-  },
-  {
-   "who": "paco",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Mirad, la alfombra va volando sola hacia el tejado!!",
-   "at": 25.423,
-   "dur": 2.572,
+   "text": "¡¡Y que el marido lo tiró al mar a propósito!!",
+   "at": 23.407,
+   "dur": 2.338,
    "bubble": {
-    "text": "¡¡QUE VUELA!!",
-    "over": "paco"
+    "text": "¡ESCÁNDALO!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El de las alfombras subió detrás por una escalera, rojo como un tomate.",
-   "at": 28.175,
-   "dur": 3.857
+   "text": "Entonces Braulio levantó el tesoro delante de toda la lonja.",
+   "at": 25.924,
+   "dur": 3.52
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "No volaba. Se la llevó el aire. La usaba para echarse la siesta.",
-   "at": 32.212,
-   "dur": 3.187,
+   "text": "Ay... eso no es un diamante. Es mi chapa de gaseosa.",
+   "at": 29.624,
+   "dur": 2.643,
    "bubble": {
-    "text": "¡EL AIRE!",
-    "over": "mari"
-   }
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿La de los flecos? Pues dormíamos ahí todas las tardes. Era nuestra.",
-   "at": 35.579,
-   "dur": 3.471,
-   "bubble": {
-    "text": "¡NUESTRA!",
-    "over": "lola"
+    "text": "¡SU CHAPA!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "rosi",
+    "carmen"
    ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Y qué hacía tu chapa dentro de una merluza?",
+   "at": 32.447,
+   "dur": 2.442,
+   "to": "toni"
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "La escondí en la caja del pescado. Era el sitio más seguro del puerto.",
+   "at": 35.069,
+   "dur": 3.739,
+   "to": "carmen"
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y que me la devuelvan, que es de edición limitada.",
+   "at": 38.988,
+   "dur": 2.446
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías montado en la alfombra?",
-  "at": 39.43
+  "text": "¿Tú qué habrías hecho con el tesoro?",
+  "at": 41.815
  },
- "duration": 42.57
+ "duration": 44.96
 }
