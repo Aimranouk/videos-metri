@@ -1,7 +1,7 @@
 {
- "title": "Los calzoncillos misteriosos de doña Fina",
+ "title": "El tatuaje secreto del marinero Ginés",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
   "paco",
@@ -9,39 +9,24 @@
   "mari"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche, en el balcón del cuarto, apareció algo que nadie podía explicar.",
+   "text": "Nadie en el puerto sabía lo del pecho de Ginés... hasta esta tarde.",
    "at": 0.35,
-   "dur": 4.302
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Lola... en el tendedero de doña Fina hay calzoncillos de hombre.",
-   "at": 5.182,
-   "dur": 3.14,
-   "to": "lola",
-   "bubble": {
-    "text": "¡DE HOMBRE!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
+   "dur": 3.371
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari, doña Fina tiene novio. Y encima le lava la ropa.",
-   "at": 8.852,
-   "dur": 2.817,
+   "text": "Mari... Ginés se ha tatuado un nombre de mujer en el pecho.",
+   "at": 4.251,
+   "dur": 2.692,
    "to": "mari",
    "bubble": {
-    "text": "¡NOVIO!",
+    "text": "¡UN NOMBRE!",
     "over": "mari"
    },
    "react": [
@@ -50,13 +35,13 @@
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "Novio no. Marido secreto. Talla enorme y con corazones.",
-   "at": 11.849,
-   "dur": 2.826,
+   "mode": "whisper",
+   "text": "Paco, pone Dolores. Y su mujer se llama Encarna.",
+   "at": 7.473,
+   "dur": 2.634,
    "to": "paco",
    "bubble": {
-    "text": "CORAZONES",
+    "text": "¡DOLORES!",
     "over": "paco"
    },
    "react": [
@@ -66,47 +51,13 @@
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Dicen que es un camionero y que lo esconde en el armario.",
-   "at": 14.855,
-   "dur": 2.918,
+   "text": "Pues dicen que se va con la tal Dolores en un carguero.",
+   "at": 10.287,
+   "dur": 2.902,
    "to": "lola",
    "bubble": {
-    "text": "¡EN EL ARMARIO!",
+    "text": "¡SE FUGA!",
     "over": "lola"
-   }
-  },
-  {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Doña Fina se ha casado en secreto y no nos ha invitado!!",
-   "at": 18.103,
-   "dur": 2.616,
-   "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Entonces doña Fina salió al balcón con la escoba y lo explicó todo.",
-   "at": 20.899,
-   "dur": 3.541
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Dice que los cuelga para espantar a las palomas cotillas.",
-   "at": 24.62,
-   "dur": 2.844,
-   "to": "mari",
-   "bubble": {
-    "text": "¡A NOSOTROS!",
-    "over": "mari"
    },
    "react": [
     "lola",
@@ -116,22 +67,72 @@
   {
    "who": "lola",
    "mode": "normal",
-   "text": "¿Espantarnos? Si llevamos toda la noche aquí mirándolos.",
-   "at": 27.644,
-   "dur": 2.865,
-   "to": "paco"
+   "text": "¿En un carguero? Entre contenedores, como los de las pelis.",
+   "at": 13.368,
+   "dur": 2.864
   },
   {
    "who": "mari",
+   "mode": "whisper",
+   "text": "Y le ha comprado un barco entero. Con su nombre pintado.",
+   "at": 16.762,
+   "dur": 2.829,
+   "to": "lola",
+   "bubble": {
+    "text": "¡UN BARCO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "narrador",
    "mode": "normal",
-   "text": "Pues que se rinda. Yo me pido los de corazones para el nido.",
-   "at": 30.689,
-   "dur": 2.833
+   "text": "Entonces Encarna bajó al muelle y leyó el nombre del barco.",
+   "at": 19.771,
+   "dur": 3.388
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡Que Encarna está aplaudiendo!! ¡¡Y le da un beso!!",
+   "at": 23.489,
+   "dur": 2.299,
+   "bubble": {
+    "text": "¡¿QUÉ?!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Dolores es la suegra. Encarna eligió el nombre del barco y del tatuaje.",
+   "at": 25.967,
+   "dur": 3.947
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Dice que así su madre ya no se queja en las comidas de los domingos.",
+   "at": 30.094,
+   "dur": 3.515
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Tatuarse a la suegra en el pecho. Eso no es amor, es pánico.",
+   "at": 33.789,
+   "dur": 3.232
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías pensado al ver esos calzoncillos?",
-  "at": 33.902
+  "text": "¿Tú te tatuarías el nombre de tu suegra?",
+  "at": 37.401
  },
- "duration": 37.75
+ "duration": 40.84
 }
