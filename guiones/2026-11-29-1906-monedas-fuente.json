@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "¿Quién roba las monedas de la fuente de la plaza?",
+  "mood": "manana",
+  "barrio": "plaza-mayor",
+  "cast": ["lola", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche desaparecen las monedas de la fuente. Y nadie sabe quién es."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... anoche vi a don Anselmo rondando la fuente con un cubo.", "bubble": "¡UN CUBO!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pepe, que don Anselmo se lleva las monedas a cubos.", "bubble": "¡A CUBOS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "Dicen que ya tiene tanto que se va a comprar un yate.", "bubble": "¡UN YATE!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "pepe", "text": "¡Pero si a don Anselmo le marea hasta el columpio!"},
+    {"who": "narrador", "text": "Esa noche, los tres se esconden detrás de la farola."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Ahí hay alguien metido en la fuente!! ¡¡Con las monedas en la boca!!", "bubble": "¡PILLADO!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "Un momento... ese es tu bolso de flores, Mari.", "bubble": "¿MARI?", "react": ["pepe"]},
+    {"who": "mari", "to": "lola", "text": "Vale, soy yo. Brillan muchísimo y me hago un nido precioso."},
+    {"who": "pepe", "to": "mari", "text": "¿Y lo de don Anselmo y el cubo?"},
+    {"who": "mari", "text": "Riega los geranios. Y yo me voy a dormir a un nido de catorce euros."}
+  ],
+  "outro": "¿Tú qué harías con las monedas de una fuente?"
+}
