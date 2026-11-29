@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El viudo del ático que espía con prismáticos",
+  "mood": "atardecer",
+  "barrio": "apartamentos-playa",
+  "cast": ["rosi", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Cada atardecer, el viudo del ático saca unos prismáticos. Y apunta al edificio de enfrente."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen... Benigno, el del ático, otra vez espiando a la del cuarto.", "bubble": "¡ESPIANDO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Eso es amor, Rosi. Un viudo, una viuda y vistas al mar.", "bubble": "¡AMOR!"},
+    {"who": "toni", "text": "¿Amor? Ese señor es espía. Lleva gafas de sol de noche, como yo.", "bubble": "¡ESPÍA!"},
+    {"who": "rosi", "text": "Pues yo digo que la vigila porque le debe dinero.", "bubble": "¡DEUDA!"},
+    {"who": "carmen", "text": "Votación. ¿Amor, espía o deuda?", "bubble": "¡VOTAD!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Y entonces, la del cuarto sale al balcón con una toalla de rayas."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Le está haciendo señas con la toalla!! ¡¡Esto es una cita!!", "bubble": "¡SEÑAS!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "text": "Esperad... toalla de rayas, alfil a la casilla cinco. ¡Es ajedrez!", "bubble": "¡AJEDREZ!", "react": ["toni"]},
+    {"who": "carmen", "text": "¿Una partida de balcón a balcón? ¿Y los prismáticos?"},
+    {"who": "rosi", "text": "Para ver la jugada. Llevan un mes y van por el movimiento seis."},
+    {"who": "toni", "text": "Pues a este ritmo, la boda la celebran en la residencia."}
+  ],
+  "outro": "¿Tú qué habrías votado: amor, espía o deuda?"
+}
