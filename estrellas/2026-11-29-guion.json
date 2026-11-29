@@ -1,0 +1,22 @@
+{
+  "title": "El calcetín que se fugó en el centrifugado",
+  "slug": "tambor",
+  "voces": {"lucia": "chica", "rombo": "chico", "media": "abuela", "rafa": "hombre"},
+  "start": 0.25,
+  "cola": 2.2,
+  "lines": [
+    {"who": "lucia", "mode": "shout", "text": "¡Rafa ha desaparecido en pleno centrifugado!", "gap": 0.1},
+    {"who": "narrador", "text": "Lavadora tres, programa algodón. Aquí el chisme corre más que el agua.", "gap": 0.1},
+    {"who": "rombo", "mode": "whisper", "text": "Dicen que se ha fugado con una media de rejilla.", "gap": 0.1},
+    {"who": "media", "text": "Qué va, hija. Yo lo vi colarse en la funda nórdica. Con una camiseta.", "gap": 0.1},
+    {"who": "lucia", "mode": "shout", "text": "¡¿Con una camiseta?! ¡¡Si me juró que éramos pareja fija!!", "gap": 0.1},
+    {"who": "narrador", "text": "Y entonces, la funda nórdica se movió.", "pausa": 0.15, "gap": 0.1},
+    {"who": "rafa", "mode": "shout", "text": "¡Lucía! ¡Llevo tres lavados atrapado aquí dentro!", "gap": 0.1},
+    {"who": "rombo", "mode": "shout", "text": "¡¡Pero si has salido rosa!!", "gap": 0.15},
+    {"who": "rafa", "text": "Claro. Porque alguien destiñe. Lucía... mírate los lunares.", "gap": 0.2},
+    {"who": "lucia", "mode": "whisper", "text": "¿La que destiñe... soy yo?", "gap": 0.3},
+    {"who": "narrador", "text": "Pip, pip. Se abre la puerta. Y la dueña, sin mirar, empareja a Rafa... con la media.", "pausa": 0.1, "gap": 0.15},
+    {"who": "media", "text": "Ay, hijo. Pareja fija, ¿no?", "gap": 0.3},
+    {"who": "narrador", "text": "¿Y tú, con qué calcetín has acabado?"}
+  ]
+}

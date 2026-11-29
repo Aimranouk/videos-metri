@@ -1,0 +1,103 @@
+{
+ "duration": 38.71,
+ "lines": [
+  {
+   "who": "lucia",
+   "mode": "shout",
+   "text": "¡Rafa ha desaparecido en pleno centrifugado!",
+   "gap": 0.1,
+   "at": 0.25,
+   "dur": 2.255
+  },
+  {
+   "who": "narrador",
+   "text": "Lavadora tres, programa algodón. Aquí el chisme corre más que el agua.",
+   "gap": 0.1,
+   "at": 2.605,
+   "dur": 3.776
+  },
+  {
+   "who": "rombo",
+   "mode": "whisper",
+   "text": "Dicen que se ha fugado con una media de rejilla.",
+   "gap": 0.1,
+   "at": 6.481,
+   "dur": 2.566
+  },
+  {
+   "who": "media",
+   "text": "Qué va, hija. Yo lo vi colarse en la funda nórdica. Con una camiseta.",
+   "gap": 0.1,
+   "at": 9.147,
+   "dur": 3.869
+  },
+  {
+   "who": "lucia",
+   "mode": "shout",
+   "text": "¡¿Con una camiseta?! ¡¡Si me juró que éramos pareja fija!!",
+   "gap": 0.1,
+   "at": 13.115,
+   "dur": 2.711
+  },
+  {
+   "who": "narrador",
+   "text": "Y entonces, la funda nórdica se movió.",
+   "pausa": 0.15,
+   "gap": 0.1,
+   "at": 16.076,
+   "dur": 2.24
+  },
+  {
+   "who": "rafa",
+   "mode": "shout",
+   "text": "¡Lucía! ¡Llevo tres lavados atrapado aquí dentro!",
+   "gap": 0.1,
+   "at": 18.416,
+   "dur": 2.603
+  },
+  {
+   "who": "rombo",
+   "mode": "shout",
+   "text": "¡¡Pero si has salido rosa!!",
+   "gap": 0.15,
+   "at": 21.119,
+   "dur": 1.374
+  },
+  {
+   "who": "rafa",
+   "text": "Claro. Porque alguien destiñe. Lucía... mírate los lunares.",
+   "gap": 0.2,
+   "at": 22.643,
+   "dur": 3.301
+  },
+  {
+   "who": "lucia",
+   "mode": "whisper",
+   "text": "¿La que destiñe... soy yo?",
+   "gap": 0.3,
+   "at": 26.144,
+   "dur": 1.338
+  },
+  {
+   "who": "narrador",
+   "text": "Pip, pip. Se abre la puerta. Y la dueña, sin mirar, empareja a Rafa... con la media.",
+   "pausa": 0.1,
+   "gap": 0.15,
+   "at": 27.882,
+   "dur": 4.267
+  },
+  {
+   "who": "media",
+   "text": "Ay, hijo. Pareja fija, ¿no?",
+   "gap": 0.3,
+   "at": 32.299,
+   "dur": 1.619
+  },
+  {
+   "who": "narrador",
+   "text": "¿Y tú, con qué calcetín has acabado?",
+   "at": 34.218,
+   "dur": 2.091
+  }
+ ]
+}
