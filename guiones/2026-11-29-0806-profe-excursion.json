@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "¿Se ha fugado el profe con el dinero de la excursión?",
+  "group": "Padres 4ºB Cole 🎒",
+  "theme": "noche",
+  "members": [
+    {"name": "Montse", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Javi", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Charo", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 21:38. Una madre ve algo raro en la puerta del colegio."},
+    {"who": "Montse", "text": "Acabo de ver al profe Álvaro metiendo los sobres de la excursión en su coche."},
+    {"who": "Javi", "text": "¿Los sobres del viaje a Portugal? Ahí hay casi dos mil euros.", "react": ["Montse"]},
+    {"who": "Montse", "text": "Y llevaba gafas de sol. De noche. Yo lo dejo ahí."},
+    {"who": "Javi", "mode": "deleted", "text": "Seguro que se ha comprado una caravana y se va a vivir a la playa."},
+    {"who": "Abuela Charo", "text": "Mi nieta dice que hoy se ha despedido de la clase muy emocionado."},
+    {"who": "Javi", "mode": "shout", "text": "¡¿Que el profe se ha fugado con el dinero de la excursión?!", "react": ["Montse", "Abuela Charo"]},
+    {"who": "Abuela Charo", "text": "Montse, hija, ¿tú no eras la tesorera?"},
+    {"who": "Abuela Charo", "text": "Los sobres de Álvaro son los dibujos de los niños. Para la expo del lunes."},
+    {"who": "Montse", "text": "Ay. Vale. El dinero lo tengo yo en el bolso. Desde el martes."},
+    {"who": "Montse", "text": "Bueno, mil novecientos ochenta. Que el miércoles invité a churros."}
+  ],
+  "outro": "¿Tú también habrías acusado al profe?"
+}
