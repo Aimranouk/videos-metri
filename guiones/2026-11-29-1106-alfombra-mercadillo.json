@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La alfombra voladora del mercadillo",
+  "mood": "atardecer",
+  "barrio": "el-mercadillo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En el mercadillo del domingo, un rumor voló más rápido que las ofertas."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el de las alfombras dice que tiene una que vuela.", "bubble": "¡VUELA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que el de las alfombras se va a su pueblo volando.", "bubble": "¡SE VA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Dicen que despega esta noche desde el puesto de los melones.", "bubble": "¡ESTA NOCHE!"},
+    {"who": "paco", "text": "Y que cobra diez euros por llevarte de pasajero.", "bubble": "¡PASAJEROS!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "Pues yo me apunto. Volar sin alas tiene que ser comodísimo."},
+    {"who": "mari", "to": "lola", "text": "Lola, hija, que tú tienes alas."},
+    {"who": "narrador", "text": "Y de repente, una ráfaga de viento barrió el mercadillo."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Mirad, la alfombra va volando sola hacia el tejado!!", "bubble": "¡¡QUE VUELA!!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "El de las alfombras subió detrás por una escalera, rojo como un tomate."},
+    {"who": "mari", "text": "No volaba. Se la llevó el aire. La usaba para echarse la siesta.", "bubble": "¡EL AIRE!"},
+    {"who": "lola", "text": "¿La de los flecos? Pues dormíamos ahí todas las tardes. Era nuestra.", "bubble": "¡NUESTRA!", "react": ["paco"]}
+  ],
+  "outro": "¿Tú te habrías montado en la alfombra?"
+}
