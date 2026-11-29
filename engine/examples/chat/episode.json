@@ -1,5 +1,5 @@
 {
- "title": "La cabeza de barro en el horno de la profe",
+ "title": "¿Quién mueve el coche de la plaza 3 por las noches?",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 21:40. Alguien abre el horno de la clase de cerámica. Y ve una cara.",
+   "text": "Hoy, 23:58. Alguien escribe en el grupo del garaje. Y adjunta una foto.",
    "at": 0.35,
-   "dur": 4.731
+   "dur": 4.895
   },
   {
-   "who": "Inma",
+   "who": "Germán",
    "mode": "normal",
-   "text": "¿Habéis visto lo que hay en el horno de la profe? ¡Una cabeza!",
-   "at": 5.811,
-   "dur": 2.93
+   "text": "¿Quién me mueve el coche por las noches? Hoy estaba en la plaza veinte.",
+   "at": 5.975,
+   "dur": 3.669
   },
   {
-   "who": "Toño",
+   "who": "Pilar",
    "mode": "normal",
-   "text": "Será un busto de barro, Inma. No exageres.",
-   "at": 9.471,
-   "dur": 2.264
+   "text": "Germán, tu plaza es la tres. ¿Seguro que no lo dejaste tú ahí?",
+   "at": 10.374,
+   "dur": 3.371
   },
   {
-   "who": "Inma",
+   "who": "Germán",
    "mode": "normal",
-   "text": "Es la cara de Julián. El de la mesa del fondo. Clavadito.",
-   "at": 12.464,
-   "dur": 2.815
+   "text": "Segurísimo. Y ayer apareció en la rampa. Mirando hacia la calle.",
+   "at": 14.475,
+   "dur": 3.473
   },
   {
-   "who": "Toño",
+   "who": "Pilar",
    "mode": "normal",
-   "text": "Julián lleva dos semanas sin venir... y la profe suspira cuando lo nombran.",
-   "at": 16.009,
-   "dur": 3.771
+   "text": "Pues alguien tiene tu llave. Anoche oí un motor a las cuatro.",
+   "at": 18.678,
+   "dur": 3.282
   },
   {
-   "who": "Inma",
+   "who": "Don Anselmo",
+   "mode": "normal",
+   "text": "Yo lo he visto. Uno en pijama de rayas. Con gorro y todo.",
+   "at": 22.69,
+   "dur": 3.371
+  },
+  {
+   "who": "Pilar",
    "mode": "deleted",
-   "text": "Esa está coladita por Julián y lo tiene ahí, a fuego lento.",
-   "at": 20.51,
-   "dur": 2.929
+   "text": "Eso es el del cuarto, que tiene novia en el barrio de al lado.",
+   "at": 26.791,
+   "dur": 3.007
   },
   {
-   "who": "Toño",
+   "who": "Germán",
    "mode": "shout",
-   "text": "¡¡La profe acaba de poner en su estado: por fin te tengo para siempre!!",
-   "at": 24.318,
-   "dur": 3.461,
+   "text": "¡¡He visto la cámara y el del pijama lleva MI gorro!!",
+   "at": 30.678,
+   "dur": 2.749,
    "react": [
-    "Inma"
+    "Pilar"
    ]
   },
   {
-   "who": "Doña Asun",
+   "who": "Don Anselmo",
    "mode": "normal",
-   "text": "Ay, criaturas. Esa cabeza la he hecho yo.",
-   "at": 28.509,
-   "dur": 2.584
+   "text": "Germán, hijo... ¿de qué color es tu pijama?",
+   "at": 34.157,
+   "dur": 2.501
   },
   {
-   "who": "Doña Asun",
+   "who": "Germán",
    "mode": "normal",
-   "text": "Julián es mi nieto. Se ha ido de Erasmus y lo echo de menos.",
-   "at": 31.823,
-   "dur": 3.436
+   "text": "De rayas. Azul. Con gorro a juego.",
+   "at": 37.388,
+   "dur": 1.963
   },
   {
-   "who": "Inma",
+   "who": "Germán",
    "mode": "normal",
-   "text": "¿Y lo del estado de la profe, Asun?",
-   "at": 35.989,
-   "dur": 1.781
+   "text": "Vale. Que nadie diga nada. Soy sonámbulo.",
+   "at": 40.081,
+   "dur": 2.308
   },
   {
-   "who": "Doña Asun",
+   "who": "Germán",
    "mode": "normal",
-   "text": "Es por el horno nuevo. Lleva diez años ahorrando para él.",
-   "at": 38.5,
-   "dur": 3.286
-  },
-  {
-   "who": "Doña Asun",
-   "mode": "normal",
-   "text": "Por cierto, Inma: ya sé quién me rompió la jarra el jueves pasado.",
-   "at": 42.516,
-   "dur": 3.821
+   "text": "Y lo peor: aparco mejor dormido que despierto.",
+   "at": 43.119,
+   "dur": 2.706
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado mal de la profe?",
-  "at": 46.717
+  "text": "¿Tú qué harías si tu vecino conduce dormido por el garaje?",
+  "at": 46.205
  },
- "duration": 50.18,
- "group": "Cerámica de los Jueves 🏺",
- "theme": "cielo",
+ "duration": 50.46,
+ "group": "Garaje Edificio Olmos 🚗",
+ "theme": "menta",
  "members": [
   {
-   "name": "Inma",
-   "color": "#c2255c",
-   "voz": "chica"
+   "name": "Germán",
+   "color": "#e8590c",
+   "voz": "hombre"
   },
   {
-   "name": "Toño",
-   "color": "#1971c2",
-   "voz": "chico"
+   "name": "Pilar",
+   "color": "#7048e8",
+   "voz": "mujer"
   },
   {
-   "name": "Doña Asun",
-   "color": "#2f9e44",
-   "voz": "abuela"
+   "name": "Don Anselmo",
+   "color": "#0c8599",
+   "voz": "abuelo"
   }
  ]
 }
