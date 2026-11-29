@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El panadero que cava de noche en la alameda",
+  "mood": "noche",
+  "barrio": "la-alameda",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Tres de la mañana en la alameda. Y el panadero del pueblo, con una linterna."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Fermín, el panadero, viene cada noche con una pala.", "bubble": "¡UNA PALA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Y cuenta los árboles. Uno, dos, tres... y lo apunta en una libreta.", "bubble": "¡LIBRETA!"},
+    {"who": "mari", "text": "Pala, libreta, de madrugada... Caso claro: está cavando algo.", "bubble": "¡CAVANDO!"},
+    {"who": "paco", "text": "Y esta mañana el pan sabía a tierra. Yo no digo nada.", "bubble": "¡TIERRA!", "react": ["mari"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... la alameda acaba justo detrás del banco del pueblo.", "bubble": "¡EL BANCO!", "react": ["paco", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Fermín está haciendo un túnel para atracar el banco!!", "bubble": "¡¡ATRACO!!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Las tres palomas bajan en picado. Y encuentran a Fermín... en un banco."},
+    {"who": "paco", "text": "En este banco. El de madera. Tallando un corazón con la pala.", "bubble": "¡UN CORAZÓN!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "Cincuenta años con la Pura. ¡Es la sorpresa de su aniversario!", "bubble": "¡QUÉ AMOR!"},
+    {"who": "mari", "text": "Precioso. Pero que alguien le diga que esa pala es la del horno.", "bubble": "¡LA DEL HORNO!", "react": ["paco"]}
+  ],
+  "outro": "¿Tú también habrías pensado en un atraco?"
+}
