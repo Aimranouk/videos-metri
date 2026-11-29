@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La voz del patio que grita «¡que viene mi marido!»",
+  "group": "Comunidad Portal 4 🔑",
+  "theme": "chicle",
+  "members": [
+    {"name": "Merche", "color": "#db2777", "voz": "mujer"},
+    {"name": "Don Tomás", "color": "#0f766e", "voz": "abuelo"},
+    {"name": "Dani", "color": "#4f46e5", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 03:58. Alguien del portal cuatro no puede dormir."},
+    {"who": "Merche", "text": "¿Lo habéis oído? Otra vez en el patio: «¡Andrés, que viene mi marido!»", "react": ["Dani"]},
+    {"who": "Dani", "text": "Tercera noche seguida. Siempre a las cuatro menos cinco."},
+    {"who": "Don Tomás", "text": "Andrés solo hay uno en el edificio. El presidente de la comunidad."},
+    {"who": "Merche", "text": "Pues he apuntado ventanas. La voz sale del tercero o del cuarto."},
+    {"who": "Merche", "mode": "deleted", "text": "Yo siempre dije que la del tercero C le miraba raro en las juntas."},
+    {"who": "Dani", "text": "Acabo de bajar al patio con la linterna. Viene del cuarto A."},
+    {"who": "Don Tomás", "mode": "shout", "text": "¡¡El cuarto A es la casa del presidente!!", "react": ["Merche", "Dani"]},
+    {"who": "Dani", "text": "Y hay una jaula en la ventana. Con un loro verde dentro."},
+    {"who": "Merche", "text": "Ahora lo entiendo. Su mujer ve la telenovela de madrugada a todo volumen."},
+    {"who": "Don Tomás", "text": "Pues en la próxima junta votamos: o cambian de canal, o el loro paga cuota."}
+  ],
+  "outro": "¿Qué frase crees que repetiría un loro en tu casa?"
+}
