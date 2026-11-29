@@ -1,138 +1,156 @@
 {
- "title": "El tatuaje secreto del marinero Ginés",
+ "title": "La campanada trece de la torre",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el puerto sabía lo del pecho de Ginés... hasta esta tarde.",
+   "text": "Nadie en el casco antiguo sabía por qué el reloj daba trece campanadas.",
    "at": 0.35,
-   "dur": 3.371
+   "dur": 3.925
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari... Ginés se ha tatuado un nombre de mujer en el pecho.",
-   "at": 4.251,
-   "dur": 2.692,
-   "to": "mari",
+   "text": "Carmen... anoche el reloj de la torre volvió a dar trece.",
+   "at": 4.805,
+   "dur": 2.766,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN NOMBRE!",
-    "over": "mari"
+    "text": "¡TRECE!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Paco, pone Dolores. Y su mujer se llama Encarna.",
-   "at": 7.473,
-   "dur": 2.634,
-   "to": "paco",
+   "text": "Pepe, dice Rosi que la torre está embrujada desde el martes.",
+   "at": 8.101,
+   "dur": 3.253,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DOLORES!",
-    "over": "paco"
+    "text": "¡EMBRUJADA!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues dicen que se va con la tal Dolores en un carguero.",
-   "at": 10.287,
-   "dur": 2.902,
-   "to": "lola",
+   "text": "¿Embrujada? Si el relojero sube cada noche con una cesta.",
+   "at": 11.535,
+   "dur": 3.253,
+   "to": "rosi",
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "lola"
+    "text": "¿UNA CESTA?",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿En un carguero? Entre contenedores, como los de las pelis.",
-   "at": 13.368,
-   "dur": 2.864
-  },
-  {
-   "who": "mari",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Y le ha comprado un barco entero. Con su nombre pintado.",
-   "at": 16.762,
-   "dur": 2.829,
-   "to": "lola",
+   "text": "Una cesta con mantita y termo. Ese esconde una novia arriba.",
+   "at": 15.318,
+   "dur": 3.36,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN BARCO!",
-    "over": "lola"
+    "text": "¡UNA NOVIA!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Entonces Encarna bajó al muelle y leyó el nombre del barco.",
-   "at": 19.771,
-   "dur": 3.388
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Y la campanada trece es la señal para que ella suba.",
+   "at": 19.208,
+   "dur": 3.01,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡LA SEÑAL!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que Encarna está aplaudiendo!! ¡¡Y le da un beso!!",
-   "at": 23.489,
-   "dur": 2.299,
+   "text": "¡¡Pues esta noche me cuelo en el campanario y los pillo!!",
+   "at": 22.547,
+   "dur": 2.881,
    "bubble": {
-    "text": "¡¿QUÉ?!",
-    "over": "paco"
+    "text": "¡AL ATAQUE!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Dolores es la suegra. Encarna eligió el nombre del barco y del tatuaje.",
-   "at": 25.967,
-   "dur": 3.947
+   "text": "A las tres en punto, Pepe entró en la torre. Y encontró unas gafas lilas.",
+   "at": 25.609,
+   "dur": 3.925
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Dice que así su madre ya no se queja en las comidas de los domingos.",
-   "at": 30.094,
-   "dur": 3.515
+   "text": "Vale... la trece la doy yo. Me choco con la campana al volver de bailar.",
+   "at": 29.714,
+   "dur": 3.858,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡ERA ELLA!",
+    "over": "pepe"
+   },
+   "react": [
+    "rosi",
+    "pepe"
+   ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Tatuarse a la suegra en el pecho. Eso no es amor, es pánico.",
-   "at": 33.789,
-   "dur": 3.232
+   "text": "¿Y el relojero con la cesta y la mantita?",
+   "at": 33.752,
+   "dur": 2.125,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Me sube tila. Dice que así por lo menos vuelvo antes de las dos.",
+   "at": 36.057,
+   "dur": 3.659
   }
  ],
  "outro": {
-  "text": "¿Tú te tatuarías el nombre de tu suegra?",
-  "at": 37.401
+  "text": "¿Tú habrías subido a la torre a pillarlos?",
+  "at": 40.097
  },
- "duration": 40.84
+ "duration": 43.45
 }
