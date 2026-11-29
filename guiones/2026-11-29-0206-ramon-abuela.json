@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La abuela tiene a «Ramón» en su cama",
+  "group": "Familia Ortega 🏡",
+  "theme": "noche",
+  "members": [
+    {"name": "Abuela Pili", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Sergio", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Nerea", "color": "#9333ea", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 01:12. La abuela escribe algo que nadie esperaba."},
+    {"who": "Abuela Pili", "text": "Hijos, os lo tengo que contar. Ya no duermo sola."},
+    {"who": "Sergio", "text": "¿Cómo que no duermes sola, mamá?", "react": ["Nerea"]},
+    {"who": "Abuela Pili", "text": "Se llama Ramón. Me lo traje del pueblo el martes."},
+    {"who": "Nerea", "text": "Abuela, ¿Ramón el del bar? ¿El viudo del bigote?"},
+    {"who": "Abuela Pili", "mode": "deleted", "text": "Es calentito y me abraza toda la noche."},
+    {"who": "Sergio", "mode": "shout", "text": "¡¡Mamá, mañana a primera hora estoy en tu casa!!", "react": ["Nerea"]},
+    {"who": "Abuela Pili", "text": "Ven, ven. Así os presento. Está enchufado."},
+    {"who": "Nerea", "text": "¿Enchufado? Abuela... ¿Ramón es la manta eléctrica?"},
+    {"who": "Abuela Pili", "text": "Pues claro. Le puse nombre porque es lo único que no ronca."},
+    {"who": "Abuela Pili", "text": "Y nunca me quita el mando. Ya quisiera tu padre."}
+  ],
+  "outro": "¿Tú también le has puesto nombre a algo de casa?"
+}
