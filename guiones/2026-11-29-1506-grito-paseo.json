@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El hombre que le grita al mar cada medianoche",
+  "mood": "noche",
+  "barrio": "paseo-maritimo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada medianoche, un señor del paseo le grita al mar. Y nadie sabe por qué."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... Anselmo, el del quiosco, otra vez en la barandilla.", "bubble": "¡OTRA VEZ!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco, dice que su mujer se le fue por el mar hace un mes.", "bubble": "¡SE FUE!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "¿Por el mar? A mí me han dicho que en un velero. Con un francés.", "bubble": "¡UN FRANCÉS!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Y que el francés tiene bigote y una pescadería en Marsella.", "bubble": "¡BIGOTE!", "react": ["mari"]},
+    {"who": "narrador", "text": "Medianoche en punto. Anselmo se agarra a la barandilla."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Callad, que ya grita!! ¡¡Vuelve, Conchi, que te perdono!!", "bubble": "¡TE PERDONO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Y del agua sale una cabeza con gorro de flores."},
+    {"who": "paco", "text": "Anda... si es Conchi. Nadando. A sus ochenta y dos años.", "bubble": "¡ES CONCHI!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "paco", "text": "¿Y qué le tiene que perdonar Anselmo?"},
+    {"who": "mari", "to": "lola", "text": "Que se zampó su flan. Y no sale del agua hasta que él se disculpe."},
+    {"who": "lola", "text": "Un mes en remojo por un flan. Esa mujer es mi ídola."}
+  ],
+  "outro": "¿Tú habrías perdonado lo del flan?"
+}
