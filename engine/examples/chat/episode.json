@@ -1,5 +1,5 @@
 {
- "title": "El amigo invisible que alguien abrió antes",
+ "title": "El bote vacío de la peña ciclista",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 08:58. En la oficina alguien ha abierto un regalo del amigo invisible.",
+   "text": "Hoy, 07:15. En el grupo de la peña ciclista falta dinero. Mucho dinero.",
    "at": 0.35,
-   "dur": 5.248
+   "dur": 4.651
   },
   {
-   "who": "Begoña",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "¿Quién ha roto el papel del regalo que había con MI nombre?",
-   "at": 6.328,
-   "dur": 2.944
+   "text": "¿Alguien sabe por qué el bote de la peña está a CERO euros?",
+   "at": 5.731,
+   "dur": 3.027
   },
   {
-   "who": "Raúl",
+   "who": "Nacho",
    "mode": "normal",
-   "text": "Yo solo he visto el papel tirado. Y purpurina por toda la moqueta.",
-   "at": 10.002,
-   "dur": 3.669,
-   "react": [
-    "Paqui"
-   ]
+   "text": "La única llave del bote la tiene Rafa. El tesorero.",
+   "at": 9.488,
+   "dur": 2.987
   },
   {
-   "who": "Begoña",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "La caja pesaba muchísimo. Ahí dentro había algo carísimo, os lo digo yo.",
-   "at": 14.401,
-   "dur": 4.202
+   "text": "Y Rafa lleva tres domingos sin venir a rodar. Qué casualidad.",
+   "at": 13.204,
+   "dur": 3.264
   },
   {
-   "who": "Raúl",
+   "who": "Nacho",
+   "mode": "normal",
+   "text": "Ayer lo vi salir de la tienda de bicis. Con una caja enorme.",
+   "at": 17.198,
+   "dur": 3.306
+  },
+  {
+   "who": "Lourdes",
    "mode": "deleted",
-   "text": "Yo creo que era un jamón entero con su jamonero.",
-   "at": 19.333,
-   "dur": 2.732
+   "text": "Ese se ha comprado una bici de carbono con nuestras cuotas.",
+   "at": 21.234,
+   "dur": 3.029
   },
   {
-   "who": "Paqui",
-   "mode": "normal",
-   "text": "He mirado la cámara del pasillo. A las siete entra alguien con gorro de Papá Noel.",
-   "at": 22.795,
-   "dur": 4.612
-  },
-  {
-   "who": "Raúl",
-   "mode": "normal",
-   "text": "Ese gorro solo lo lleva una persona. La de contabilidad.",
-   "at": 28.136,
-   "dur": 3.271
-  },
-  {
-   "who": "Begoña",
+   "who": "Nacho",
    "mode": "shout",
-   "text": "¡¿Cómo que la de contabilidad?! ¡La de contabilidad soy YO!",
-   "at": 32.287,
-   "dur": 3.179,
+   "text": "¡¡Rafa se ha cambiado la foto de perfil!! ¡¡Sale con una bici nueva!!",
+   "at": 25.143,
+   "dur": 3.476,
    "react": [
-    "Raúl",
-    "Paqui"
+    "Lourdes"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Don Cipriano",
    "mode": "normal",
-   "text": "Vale. Confieso. Lo abrí yo. No podía esperar al viernes.",
-   "at": 36.196,
-   "dur": 3.157
+   "text": "Calmaos, chavales. Esa bici es mía.",
+   "at": 29.35,
+   "dur": 2.33
   },
   {
-   "who": "Paqui",
+   "who": "Don Cipriano",
    "mode": "normal",
-   "text": "Pues tu amiga invisible soy yo. Y era una plancha para el pelo. Por eso pesaba.",
-   "at": 40.083,
-   "dur": 4.529
+   "text": "Rafa me la compró con el bote. Por mis noventa años. Era sorpresa.",
+   "at": 32.41,
+   "dur": 4.034
   },
   {
-   "who": "Raúl",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Entonces, ¿de quién es toda la purpurina de la moqueta?",
-   "at": 45.342,
-   "dur": 2.873
+   "text": "Ay, Cipriano... ¿y por qué no venía Rafa a rodar?",
+   "at": 37.173,
+   "dur": 2.475
   },
   {
-   "who": "Paqui",
+   "who": "Don Cipriano",
    "mode": "normal",
-   "text": "Del jefe. Ha abierto el suyo a las seis y lleva toda la mañana brillando.",
-   "at": 48.945,
-   "dur": 4.072
+   "text": "Porque es eléctrica. Y el muy pillo se la ha estado probando él.",
+   "at": 40.378,
+   "dur": 3.693
+  },
+  {
+   "who": "Don Cipriano",
+   "mode": "normal",
+   "text": "Mañana salimos. El último en subir la cuesta paga los almuerzos.",
+   "at": 44.801,
+   "dur": 4.107
   }
  ],
  "outro": {
-  "text": "¿Tú abrirías el regalo del amigo invisible antes de tiempo?",
-  "at": 53.396
+  "text": "¿Tú habrías sospechado del tesorero?",
+  "at": 49.288
  },
- "duration": 57.91,
- "group": "Oficina Planta 3 💼",
- "theme": "cielo",
+ "duration": 52.51,
+ "group": "Peña Los Pedales 🚴",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#0e7490",
+   "name": "Lourdes",
+   "color": "#d6336c",
    "voz": "mujer"
   },
   {
-   "name": "Raúl",
-   "color": "#b91c1c",
+   "name": "Nacho",
+   "color": "#1c7ed6",
    "voz": "hombre"
   },
   {
-   "name": "Paqui",
-   "color": "#a16207",
-   "voz": "abuela"
+   "name": "Don Cipriano",
+   "color": "#2b8a3e",
+   "voz": "abuelo"
   }
  ]
 }
