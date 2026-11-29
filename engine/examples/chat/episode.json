@@ -1,5 +1,5 @@
 {
- "title": "El bote vacío de la peña ciclista",
+ "title": "La cabeza de barro en el horno de la profe",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 07:15. En el grupo de la peña ciclista falta dinero. Mucho dinero.",
+   "text": "Hoy, 21:40. Alguien abre el horno de la clase de cerámica. Y ve una cara.",
    "at": 0.35,
-   "dur": 4.651
+   "dur": 4.731
   },
   {
-   "who": "Lourdes",
+   "who": "Inma",
    "mode": "normal",
-   "text": "¿Alguien sabe por qué el bote de la peña está a CERO euros?",
-   "at": 5.731,
-   "dur": 3.027
+   "text": "¿Habéis visto lo que hay en el horno de la profe? ¡Una cabeza!",
+   "at": 5.811,
+   "dur": 2.93
   },
   {
-   "who": "Nacho",
+   "who": "Toño",
    "mode": "normal",
-   "text": "La única llave del bote la tiene Rafa. El tesorero.",
-   "at": 9.488,
-   "dur": 2.987
+   "text": "Será un busto de barro, Inma. No exageres.",
+   "at": 9.471,
+   "dur": 2.264
   },
   {
-   "who": "Lourdes",
+   "who": "Inma",
    "mode": "normal",
-   "text": "Y Rafa lleva tres domingos sin venir a rodar. Qué casualidad.",
-   "at": 13.204,
-   "dur": 3.264
+   "text": "Es la cara de Julián. El de la mesa del fondo. Clavadito.",
+   "at": 12.464,
+   "dur": 2.815
   },
   {
-   "who": "Nacho",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Ayer lo vi salir de la tienda de bicis. Con una caja enorme.",
-   "at": 17.198,
-   "dur": 3.306
+   "text": "Julián lleva dos semanas sin venir... y la profe suspira cuando lo nombran.",
+   "at": 16.009,
+   "dur": 3.771
   },
   {
-   "who": "Lourdes",
+   "who": "Inma",
    "mode": "deleted",
-   "text": "Ese se ha comprado una bici de carbono con nuestras cuotas.",
-   "at": 21.234,
-   "dur": 3.029
+   "text": "Esa está coladita por Julián y lo tiene ahí, a fuego lento.",
+   "at": 20.51,
+   "dur": 2.929
   },
   {
-   "who": "Nacho",
+   "who": "Toño",
    "mode": "shout",
-   "text": "¡¡Rafa se ha cambiado la foto de perfil!! ¡¡Sale con una bici nueva!!",
-   "at": 25.143,
-   "dur": 3.476,
+   "text": "¡¡La profe acaba de poner en su estado: por fin te tengo para siempre!!",
+   "at": 24.318,
+   "dur": 3.461,
    "react": [
-    "Lourdes"
+    "Inma"
    ]
   },
   {
-   "who": "Don Cipriano",
+   "who": "Doña Asun",
    "mode": "normal",
-   "text": "Calmaos, chavales. Esa bici es mía.",
-   "at": 29.35,
-   "dur": 2.33
+   "text": "Ay, criaturas. Esa cabeza la he hecho yo.",
+   "at": 28.509,
+   "dur": 2.584
   },
   {
-   "who": "Don Cipriano",
+   "who": "Doña Asun",
    "mode": "normal",
-   "text": "Rafa me la compró con el bote. Por mis noventa años. Era sorpresa.",
-   "at": 32.41,
-   "dur": 4.034
+   "text": "Julián es mi nieto. Se ha ido de Erasmus y lo echo de menos.",
+   "at": 31.823,
+   "dur": 3.436
   },
   {
-   "who": "Lourdes",
+   "who": "Inma",
    "mode": "normal",
-   "text": "Ay, Cipriano... ¿y por qué no venía Rafa a rodar?",
-   "at": 37.173,
-   "dur": 2.475
+   "text": "¿Y lo del estado de la profe, Asun?",
+   "at": 35.989,
+   "dur": 1.781
   },
   {
-   "who": "Don Cipriano",
+   "who": "Doña Asun",
    "mode": "normal",
-   "text": "Porque es eléctrica. Y el muy pillo se la ha estado probando él.",
-   "at": 40.378,
-   "dur": 3.693
+   "text": "Es por el horno nuevo. Lleva diez años ahorrando para él.",
+   "at": 38.5,
+   "dur": 3.286
   },
   {
-   "who": "Don Cipriano",
+   "who": "Doña Asun",
    "mode": "normal",
-   "text": "Mañana salimos. El último en subir la cuesta paga los almuerzos.",
-   "at": 44.801,
-   "dur": 4.107
+   "text": "Por cierto, Inma: ya sé quién me rompió la jarra el jueves pasado.",
+   "at": 42.516,
+   "dur": 3.821
   }
  ],
  "outro": {
-  "text": "¿Tú habrías sospechado del tesorero?",
-  "at": 49.288
+  "text": "¿Tú también habrías pensado mal de la profe?",
+  "at": 46.717
  },
- "duration": 52.51,
- "group": "Peña Los Pedales 🚴",
- "theme": "chicle",
+ "duration": 50.18,
+ "group": "Cerámica de los Jueves 🏺",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Lourdes",
-   "color": "#d6336c",
-   "voz": "mujer"
+   "name": "Inma",
+   "color": "#c2255c",
+   "voz": "chica"
   },
   {
-   "name": "Nacho",
-   "color": "#1c7ed6",
-   "voz": "hombre"
+   "name": "Toño",
+   "color": "#1971c2",
+   "voz": "chico"
   },
   {
-   "name": "Don Cipriano",
-   "color": "#2b8a3e",
-   "voz": "abuelo"
+   "name": "Doña Asun",
+   "color": "#2f9e44",
+   "voz": "abuela"
   }
  ]
 }
