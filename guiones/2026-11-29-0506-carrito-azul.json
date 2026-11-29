@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El bebé del carrito azul",
+  "mood": "manana",
+  "barrio": "parque-infantil",
+  "cast": ["pepe", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el parque había visto nunca al bebé del carrito azul."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen... la del carrito azul siempre lo tapa con una manta.", "bubble": "¡SIEMPRE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni, dicen que ese bebé no llora nunca. Ni una vez.", "bubble": "¡NI UNA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Normal. Yo la he visto darle de comer harina y agua.", "bubble": "¿HARINA?", "react": ["pepe", "carmen"]},
+    {"who": "pepe", "text": "¿Harina? Eso no es un bebé, eso es un experimento."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Y le canta nanas a las seis de la mañana. Bajito.", "bubble": "¡NANAS!", "react": ["pepe"]},
+    {"who": "narrador", "text": "Esa mañana, una ráfaga de viento levantó la manta."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que ahí dentro no hay ningún bebé!! ¡¡Hay un tarro!!", "bubble": "¡UN TARRO!", "react": ["pepe", "carmen"]},
+    {"who": "narrador", "text": "Era masa madre. Se llama Bernardo y tiene tres años."},
+    {"who": "carmen", "text": "Dice que al sol sube mejor que con la calefacción."},
+    {"who": "pepe", "text": "Y yo guardándole miguitas. Ahora entiendo por qué me miraba mal."}
+  ],
+  "outro": "¿Qué creías tú que había en el carrito?"
+}
