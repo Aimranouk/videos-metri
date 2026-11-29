@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Los boleros de las 3 de la mañana en el ascensor",
+  "group": "Vecinos Almendro 12 🛗",
+  "theme": "menta",
+  "members": [
+    {"name": "Rocío", "color": "#c026d3", "voz": "chica"},
+    {"name": "Marcos", "color": "#2563eb", "voz": "chico"},
+    {"name": "Don Evaristo", "color": "#b45309", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 03:12. Alguien escribe en el grupo de vecinos. Y no puede dormir."},
+    {"who": "Rocío", "text": "¿Nadie más oye a un hombre cantando boleros DENTRO del ascensor?"},
+    {"who": "Marcos", "text": "Yo sí. Y siempre se para en el quinto. Justo en el de Marisa.", "react": ["Rocío"]},
+    {"who": "Rocío", "text": "Marisa, la viuda. Ahí hay un romance secreto, os lo digo yo."},
+    {"who": "Marcos", "mode": "deleted", "text": "A lo mejor es el cartero, que le trae paquetes cada día."},
+    {"who": "Don Evaristo", "text": "He bajado a mirar. El ascensor está parado entre el cuarto y el quinto."},
+    {"who": "Marcos", "text": "¿Encerrado de madrugada y cantando? Eso es amor del bueno."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¿Y si es el difunto marido de Marisa?! ¡¡Que ha vuelto!!", "react": ["Marcos", "Don Evaristo"]},
+    {"who": "Don Evaristo", "text": "Tranquila. He preguntado por la rendija. Es Fulgencio, el del segundo."},
+    {"who": "Don Evaristo", "text": "Para el ascensor él solito. Su mujer no le deja cantar en casa."},
+    {"who": "Marcos", "text": "¿Y por qué siempre al lado del quinto?"},
+    {"who": "Don Evaristo", "text": "Porque Marisa le pide canciones por la puerta. Ya van por el disco dos."}
+  ],
+  "outro": "¿Tú qué harías si tu vecino te cantara boleros en el ascensor?"
+}
