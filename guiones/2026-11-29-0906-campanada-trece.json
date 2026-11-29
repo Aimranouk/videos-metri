@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La campanada trece de la torre",
+  "mood": "noche",
+  "barrio": "las-torres",
+  "cast": ["rosi", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el casco antiguo sabía por qué el reloj daba trece campanadas."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen... anoche el reloj de la torre volvió a dar trece.", "bubble": "¡TRECE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe, dice Rosi que la torre está embrujada desde el martes.", "bubble": "¡EMBRUJADA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "¿Embrujada? Si el relojero sube cada noche con una cesta.", "bubble": "¿UNA CESTA?", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Una cesta con mantita y termo. Ese esconde una novia arriba.", "bubble": "¡UNA NOVIA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Y la campanada trece es la señal para que ella suba.", "bubble": "¡LA SEÑAL!", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Pues esta noche me cuelo en el campanario y los pillo!!", "bubble": "¡AL ATAQUE!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "A las tres en punto, Pepe entró en la torre. Y encontró unas gafas lilas."},
+    {"who": "carmen", "to": "pepe", "text": "Vale... la trece la doy yo. Me choco con la campana al volver de bailar.", "bubble": "¡ERA ELLA!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "to": "carmen", "text": "¿Y el relojero con la cesta y la mantita?"},
+    {"who": "carmen", "text": "Me sube tila. Dice que así por lo menos vuelvo antes de las dos."}
+  ],
+  "outro": "¿Tú habrías subido a la torre a pillarlos?"
+}
