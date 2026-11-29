@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Los gnomos que aparecen solos en el descampado",
+  "mood": "atardecer",
+  "barrio": "el-descampado",
+  "cast": ["toni", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana aparece un gnomo nuevo en el descampado. Ya van cuarenta y tres."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen, esto lo resuelvo yo. Tengo gafas de detective.", "bubble": "¡DETECTIVE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "Pista uno: todos miran hacia el bloque de enfrente. Hacia el sexto.", "bubble": "¡EL SEXTO!", "react": ["toni"]},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "En el sexto vive Eusebio. Viudo, callado y con furgoneta.", "bubble": "¡FURGONETA!", "react": ["carmen"]},
+    {"who": "toni", "to": "paco", "text": "Viudo con furgoneta y gnomos. Eso es una secta, Paco.", "bubble": "¡UNA SECTA!", "react": ["paco", "carmen"]},
+    {"who": "narrador", "text": "De madrugada, a las seis en punto, se oyen pasos en la valla."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Ahí está!! ¡¡Con un gnomo bajo el brazo y en pijama!!", "bubble": "¡PILLADO!", "react": ["toni", "paco"]},
+    {"who": "paco", "text": "Anda... si va con sus nietos. Y le están aplaudiendo.", "bubble": "¿APLAUSOS?", "react": ["toni"]},
+    {"who": "carmen", "to": "toni", "text": "El médico le mandó andar. Y solo sale si tiene una misión."},
+    {"who": "toni", "to": "carmen", "text": "¿Y los nietos le compran un gnomo al día para que camine?"},
+    {"who": "paco", "text": "Cuarenta y tres gnomos, ocho kilos menos. Mañana le toca un flamenco."}
+  ],
+  "outro": "¿Tú qué misión necesitarías para salir a andar?"
+}
