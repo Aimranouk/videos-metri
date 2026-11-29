@@ -1,147 +1,140 @@
 {
- "title": "Los gnomos que aparecen solos en el descampado",
+ "title": "¿Quién roba las monedas de la fuente de la plaza?",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "carmen",
-  "paco"
+  "lola",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana aparece un gnomo nuevo en el descampado. Ya van cuarenta y tres.",
+   "text": "Cada noche desaparecen las monedas de la fuente. Y nadie sabe quién es.",
    "at": 0.35,
-   "dur": 4.307
+   "dur": 4.075
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen, esto lo resuelvo yo. Tengo gafas de detective.",
-   "at": 5.187,
-   "dur": 3.016,
-   "to": "carmen",
+   "text": "Mari... anoche vi a don Anselmo rondando la fuente con un cubo.",
+   "at": 4.955,
+   "dur": 2.99,
+   "to": "mari",
    "bubble": {
-    "text": "¡DETECTIVE!",
-    "over": "carmen"
+    "text": "¡UN CUBO!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pista uno: todos miran hacia el bloque de enfrente. Hacia el sexto.",
-   "at": 8.383,
-   "dur": 3.72,
-   "to": "toni",
-   "bubble": {
-    "text": "¡EL SEXTO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "mari",
    "mode": "whisper",
-   "text": "En el sexto vive Eusebio. Viudo, callado y con furgoneta.",
-   "at": 12.632,
-   "dur": 3.298,
-   "to": "toni",
+   "text": "Pepe, que don Anselmo se lleva las monedas a cubos.",
+   "at": 8.474,
+   "dur": 2.59,
+   "to": "pepe",
    "bubble": {
-    "text": "¡FURGONETA!",
-    "over": "toni"
+    "text": "¡A CUBOS!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Viudo con furgoneta y gnomos. Eso es una secta, Paco.",
-   "at": 16.111,
-   "dur": 3.093,
-   "to": "paco",
+   "text": "Dicen que ya tiene tanto que se va a comprar un yate.",
+   "at": 11.244,
+   "dur": 3.085,
+   "to": "lola",
    "bubble": {
-    "text": "¡UNA SECTA!",
-    "over": "paco"
+    "text": "¡UN YATE!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "carmen"
+    "lola",
+    "mari"
    ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¡Pero si a don Anselmo le marea hasta el columpio!",
+   "at": 14.509,
+   "dur": 2.487,
+   "to": "pepe"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "De madrugada, a las seis en punto, se oyen pasos en la valla.",
-   "at": 19.384,
-   "dur": 3.371
+   "text": "Esa noche, los tres se esconden detrás de la farola.",
+   "at": 17.175,
+   "dur": 2.795
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Ahí está!! ¡¡Con un gnomo bajo el brazo y en pijama!!",
-   "at": 23.085,
-   "dur": 2.443,
+   "text": "¡¡Ahí hay alguien metido en la fuente!! ¡¡Con las monedas en la boca!!",
+   "at": 20.3,
+   "dur": 3.384,
    "bubble": {
     "text": "¡PILLADO!",
-    "over": "carmen"
+    "over": "pepe"
    },
    "react": [
-    "toni",
-    "paco"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Anda... si va con sus nietos. Y le están aplaudiendo.",
-   "at": 25.708,
-   "dur": 2.692,
+   "text": "Un momento... ese es tu bolso de flores, Mari.",
+   "at": 23.865,
+   "dur": 2.196,
    "bubble": {
-    "text": "¿APLAUSOS?",
-    "over": "paco"
+    "text": "¿MARI?",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "El médico le mandó andar. Y solo sale si tiene una misión.",
-   "at": 28.58,
-   "dur": 3.357,
-   "to": "toni"
+   "text": "Vale, soy yo. Brillan muchísimo y me hago un nido precioso.",
+   "at": 26.241,
+   "dur": 2.912,
+   "to": "lola"
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Y los nietos le compran un gnomo al día para que camine?",
-   "at": 32.117,
-   "dur": 2.893,
-   "to": "carmen"
+   "text": "¿Y lo de don Anselmo y el cubo?",
+   "at": 29.333,
+   "dur": 1.86,
+   "to": "mari"
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Cuarenta y tres gnomos, ocho kilos menos. Mañana le toca un flamenco.",
-   "at": 35.189,
-   "dur": 3.723
+   "text": "Riega los geranios. Y yo me voy a dormir a un nido de catorce euros.",
+   "at": 31.373,
+   "dur": 3.386
   }
  ],
  "outro": {
-  "text": "¿Tú qué misión necesitarías para salir a andar?",
-  "at": 39.292
+  "text": "¿Tú qué harías con las monedas de una fuente?",
+  "at": 35.139
  },
- "duration": 43.09
+ "duration": 38.71
 }
