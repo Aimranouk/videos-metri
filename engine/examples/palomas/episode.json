@@ -1,140 +1,148 @@
 {
- "title": "¿Quién roba las monedas de la fuente de la plaza?",
+ "title": "El viudo del ático que espía con prismáticos",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "pepe"
+  "rosi",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche desaparecen las monedas de la fuente. Y nadie sabe quién es.",
+   "text": "Cada atardecer, el viudo del ático saca unos prismáticos. Y apunta al edificio de enfrente.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 5.141
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari... anoche vi a don Anselmo rondando la fuente con un cubo.",
-   "at": 4.955,
-   "dur": 2.99,
-   "to": "mari",
+   "text": "Carmen... Benigno, el del ático, otra vez espiando a la del cuarto.",
+   "at": 6.021,
+   "dur": 3.337,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN CUBO!",
-    "over": "mari"
+    "text": "¡ESPIANDO!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Pepe, que don Anselmo se lleva las monedas a cubos.",
-   "at": 8.474,
-   "dur": 2.59,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡A CUBOS!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Dicen que ya tiene tanto que se va a comprar un yate.",
-   "at": 11.244,
-   "dur": 3.085,
-   "to": "lola",
+   "text": "Eso es amor, Rosi. Un viudo, una viuda y vistas al mar.",
+   "at": 9.538,
+   "dur": 3.29,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UN YATE!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
+    "text": "¡AMOR!",
+    "over": "rosi"
+   }
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "¡Pero si a don Anselmo le marea hasta el columpio!",
-   "at": 14.509,
-   "dur": 2.487,
-   "to": "pepe"
+   "text": "¿Amor? Ese señor es espía. Lleva gafas de sol de noche, como yo.",
+   "at": 13.008,
+   "dur": 3.418,
+   "bubble": {
+    "text": "¡ESPÍA!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues yo digo que la vigila porque le debe dinero.",
+   "at": 16.606,
+   "dur": 2.568,
+   "bubble": {
+    "text": "¡DEUDA!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Votación. ¿Amor, espía o deuda?",
+   "at": 19.354,
+   "dur": 1.987,
+   "bubble": {
+    "text": "¡VOTAD!",
+    "over": "carmen"
+   },
+   "react": [
+    "toni",
+    "rosi"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, los tres se esconden detrás de la farola.",
-   "at": 17.175,
-   "dur": 2.795
+   "text": "Y entonces, la del cuarto sale al balcón con una toalla de rayas.",
+   "at": 21.52,
+   "dur": 3.426
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Ahí hay alguien metido en la fuente!! ¡¡Con las monedas en la boca!!",
-   "at": 20.3,
-   "dur": 3.384,
+   "text": "¡¡Le está haciendo señas con la toalla!! ¡¡Esto es una cita!!",
+   "at": 25.277,
+   "dur": 2.694,
    "bubble": {
-    "text": "¡PILLADO!",
-    "over": "pepe"
+    "text": "¡SEÑAS!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Un momento... ese es tu bolso de flores, Mari.",
-   "at": 23.865,
-   "dur": 2.196,
+   "text": "Esperad... toalla de rayas, alfil a la casilla cinco. ¡Es ajedrez!",
+   "at": 28.151,
+   "dur": 3.424,
    "bubble": {
-    "text": "¿MARI?",
-    "over": "lola"
+    "text": "¡AJEDREZ!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Vale, soy yo. Brillan muchísimo y me hago un nido precioso.",
-   "at": 26.241,
-   "dur": 2.912,
-   "to": "lola"
+   "text": "¿Una partida de balcón a balcón? ¿Y los prismáticos?",
+   "at": 31.754,
+   "dur": 2.741
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Y lo de don Anselmo y el cubo?",
-   "at": 29.333,
-   "dur": 1.86,
-   "to": "mari"
+   "text": "Para ver la jugada. Llevan un mes y van por el movimiento seis.",
+   "at": 34.676,
+   "dur": 3.266
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Riega los geranios. Y yo me voy a dormir a un nido de catorce euros.",
-   "at": 31.373,
-   "dur": 3.386
+   "text": "Pues a este ritmo, la boda la celebran en la residencia.",
+   "at": 38.122,
+   "dur": 2.897
   }
  ],
  "outro": {
-  "text": "¿Tú qué harías con las monedas de una fuente?",
-  "at": 35.139
+  "text": "¿Tú qué habrías votado: amor, espía o deuda?",
+  "at": 41.399
  },
- "duration": 38.71
+ "duration": 45.05
 }
