@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La nota de amor escondida en el libro del club",
+  "group": "Club de Lectura los Jueves 📚",
+  "theme": "cielo",
+  "members": [
+    {"name": "Lourdes", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Quique", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Amparo", "color": "#9333ea", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 22:14. Alguien encuentra una nota dentro del libro del club."},
+    {"who": "Lourdes", "text": "Chicos, en la página cien del libro había una nota escrita a mano."},
+    {"who": "Lourdes", "text": "Pone: «Te espero en el banco de la plaza a las ocho. Que no se entere nadie.»", "react": ["Quique"]},
+    {"who": "Quique", "text": "Ese libro solo lo hemos tenido nosotros tres. Aquí hay un culpable."},
+    {"who": "Quique", "text": "La letra es redondita y con tinta azul. Investigo."},
+    {"who": "Lourdes", "mode": "deleted", "text": "Yo creo que es Amparo y el del quiosco."},
+    {"who": "Quique", "text": "Lourdes, lo hemos leído todos antes de que lo borraras."},
+    {"who": "Amparo", "text": "La letra es mía, sí. Para qué voy a mentir."},
+    {"who": "Lourdes", "mode": "shout", "text": "¡¿Amparo, que tienes una cita secreta en la plaza?!", "react": ["Quique"]},
+    {"who": "Amparo", "text": "La tuve. En mil novecientos setenta y nueve. Con mi Andrés."},
+    {"who": "Amparo", "text": "El libro es de la biblioteca. Lo devolví sin sacar la nota."},
+    {"who": "Amparo", "text": "Y que conste que él llegó tarde. Cuarenta y siete años casados y sigue llegando tarde."}
+  ],
+  "outro": "¿Tú a quién habrías culpado de la nota?"
+}
