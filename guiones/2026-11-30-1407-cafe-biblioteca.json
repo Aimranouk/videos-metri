@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El café con corazón que aparece en la biblioteca",
+  "group": "Opositores Sala 2 📖",
+  "theme": "cielo",
+  "members": [
+    {"name": "Lucía", "color": "#d6336c", "voz": "chica"},
+    {"name": "Sergio", "color": "#1c7ed6", "voz": "chico"},
+    {"name": "Amparo", "color": "#e8590c", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, ocho y diez. En la biblioteca alguien deja un café... y no es para cualquiera."},
+    {"who": "Lucía", "text": "Otra vez. Tercer café en mi mesa. Con un corazón dibujado en la tapa."},
+    {"who": "Amparo", "text": "¿Tercero? Lucía, eso es un admirador. Y de los serios.", "react": ["Sergio"]},
+    {"who": "Sergio", "text": "Yo lo he visto. El de la mesa catorce. El del jersey de rombos."},
+    {"who": "Amparo", "text": "¿El que se sabe la Constitución de memoria? Ese es un partidazo."},
+    {"who": "Lucía", "mode": "deleted", "text": "Pues a mí el jersey me parece de mi abuelo."},
+    {"who": "Sergio", "text": "Y hoy ha dejado una nota. Pone: «Por favor, no puedo más»."},
+    {"who": "Amparo", "mode": "shout", "text": "¡¡Que está enamorado hasta las trancas!!", "react": ["Lucía", "Sergio"]},
+    {"who": "Lucía", "text": "Voy a hablar con él ahora mismo. Deseadme suerte."},
+    {"who": "Lucía", "text": "Vale. No es amor. Dice que ronco encima del temario."},
+    {"who": "Lucía", "text": "Los cafés son para que no me duerma. Lleva un mes sin poder estudiar."},
+    {"who": "Sergio", "text": "Pues que conste: yo creía que el ruido era la fotocopiadora."}
+  ],
+  "outro": "¿Tú le habrías dejado un café o unos tapones?"
+}
