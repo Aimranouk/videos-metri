@@ -1,134 +1,140 @@
 {
- "title": "La abuela Felisa vende la casa y se fuga del pueblo",
+ "title": "El carrito de bebé que Doña Amparo tapa cada tarde",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
-  "paco",
-  "lola"
+  "toni",
+  "rosi",
+  "mari"
  ],
  "set": "cable",
- "barrio": "tejados-pueblo",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En este pueblo nadie vende su casa. Hasta que apareció el cartel en la de Felisa.",
+   "text": "Doña Amparo tiene setenta años. Y cada tarde pasea un carrito de bebé.",
    "at": 0.35,
-   "dur": 4.331
+   "dur": 4.095
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Paco... la abuela Felisa ha puesto la casa en venta.",
-   "at": 5.211,
-   "dur": 2.834,
-   "to": "paco",
+   "text": "Toni... el carrito va tapado. Siempre tapado.",
+   "at": 4.975,
+   "dur": 2.344,
+   "to": "toni",
    "bubble": {
-    "text": "¡SE VENDE!",
-    "over": "paco"
+    "text": "¿TAPADO?",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Felisa? Si lleva ochenta años sin salir del pueblo.",
-   "at": 8.225,
-   "dur": 2.808
+   "text": "Yo he oído que dentro hay un nieto secreto.",
+   "at": 7.499,
+   "dur": 2.27,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡NIETO!",
+    "over": "rosi"
+   }
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Lola, dicen que Felisa se va. Y con billete solo de ida.",
-   "at": 11.563,
-   "dur": 2.97,
-   "to": "lola",
+   "text": "Nieto no. Que me lo ha dicho la del quiosco: es suyo.",
+   "at": 10.299,
+   "dur": 2.367,
+   "to": "toni",
    "bubble": {
-    "text": "¡SOLO IDA!",
-    "over": "lola"
+    "text": "¡SUYO!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "rosi",
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues yo la vi anoche hablando con un chico guapísimo en la puerta.",
-   "at": 14.714,
-   "dur": 3.291,
-   "react": [
-    "carmen",
-    "paco"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Un chico de la ciudad. Con maleta. Y le dio un beso en la mano.",
-   "at": 18.535,
-   "dur": 3.407,
-   "to": "lola",
+   "text": "¿A los setenta? Pues el carrito pesa como para tres.",
+   "at": 12.846,
+   "dur": 2.61,
    "bubble": {
-    "text": "¡UN BESO!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "paco"
-   ]
+    "text": "¿TRES?",
+    "over": "rosi"
+   }
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que Felisa se fuga con un novio cincuenta años más joven!!",
-   "at": 22.272,
-   "dur": 2.957,
+   "text": "¡¡Trillizos!! ¡¡Doña Amparo ha tenido trillizos!!",
+   "at": 15.786,
+   "dur": 2.283,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "lola"
+    "text": "¡TRILLIZOS!",
+    "over": "toni"
    },
    "react": [
-    "carmen",
-    "paco"
+    "rosi",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, Felisa sube al coche del chico. Con su maleta. Y sonríe.",
-   "at": 25.409,
-   "dur": 3.947
+   "text": "Entonces sopla el viento. Y la manta sale volando.",
+   "at": 18.249,
+   "dur": 2.795
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Ese chico es Álex. Su nieto. Se la lleva a vivir con él.",
-   "at": 29.535,
-   "dur": 2.965
+   "text": "Rosi... eso no son bebés. Son tres barras de pan.",
+   "at": 21.223,
+   "dur": 2.446,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡PAN!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y no vende la casa. La ha alquilado para turistas, a cien euros la noche.",
-   "at": 32.681,
-   "dur": 4.109
+   "text": "Y mira adónde va. Al parque de enfrente. A darle de comer a otras palomas.",
+   "at": 23.85,
+   "dur": 4.014,
+   "bubble": {
+    "text": "¡TRAICIÓN!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni",
+    "mari"
+   ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Ochenta años callada y nos ha ganado a todas en el negocio.",
-   "at": 36.97,
-   "dur": 3.189
+   "text": "Treinta años de migas... y nos pone los cuernos con las del otro parque.",
+   "at": 28.043,
+   "dur": 3.571
   }
  ],
  "outro": {
-  "text": "¿Tú qué harías con la casa del pueblo de tu abuela?",
-  "at": 40.539
+  "text": "¿Tú perdonarías a Doña Amparo?",
+  "at": 31.994
  },
- "duration": 44.34
+ "duration": 35.07
 }
