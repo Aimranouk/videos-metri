@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "«¡Nos ha tocado!» gritó la panadera de la cuesta",
+  "mood": "manana",
+  "barrio": "la-cuesta",
+  "cast": ["carmen", "pepe", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Un solo grito desde la panadería, y la cuesta entera perdió la cabeza."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... la Puri ha gritado «¡nos ha tocado!» con el delantal puesto.", "bubble": "¡NOS HA TOCADO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "¿La lotería? ¡Si media cuesta lleva participaciones de su panadería!", "bubble": "¡LA LOTERÍA!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Pues Tomás ha dejado la furgoneta del butano en mitad de la cuesta.", "bubble": "¡SE JUBILA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "Y la Encarni ha llamado a su jefe para cantarle las cuarenta.", "bubble": "¡DIMITE!", "react": ["pepe", "lola"]},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Yo he encargado un jamón entero. Del caro, del de pata negra.", "bubble": "¡JAMÓN!", "react": ["lola"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que el cura ha tocado las campanas y ha soltado palomas!!", "bubble": "¡FIESTA!", "react": ["carmen", "pepe"]},
+    {"who": "narrador", "text": "Entonces la Puri salió a la puerta con un papel del ayuntamiento."},
+    {"who": "carmen", "to": "pepe", "text": "Dice que nos ha tocado... organizar la cabalgata de Reyes. A toda la cuesta.", "bubble": "¡LA CABALGATA!", "react": ["pepe", "lola"]},
+    {"who": "pepe", "to": "carmen", "text": "¿Y la lotería? Ni un euro. Ni la pedrea.", "bubble": "¡NADA!", "react": ["lola"]},
+    {"who": "lola", "to": "pepe", "text": "Pues Tomás va de Baltasar. Y la Encarni, de camello, que ahora tiene tiempo."}
+  ],
+  "outro": "¿Qué es lo primero que harías tú si te tocara?"
+}
