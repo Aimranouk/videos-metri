@@ -1,144 +1,141 @@
 {
- "title": "El zapatero cierra «por motivos de corazón»",
+ "title": "La frutera le habla a un melón cada noche",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "carmen",
+  "paco"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta tarde, un cartel en la calle Mayor ha dejado a todo el cable sin respirar.",
+   "text": "Llevamos una semana vigilando a la frutera. Y lo de anoche no tiene nombre.",
    "at": 0.35,
-   "dur": 4.395
+   "dur": 3.968
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... el zapatero cierra. Pone: «por motivos de corazón».",
-   "at": 5.275,
-   "dur": 2.874,
-   "to": "lola",
+   "text": "Carmen, apunta. Al cerrar, saca un melón y le habla bajito.",
+   "at": 4.848,
+   "dur": 3.198,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CIERRA!",
-    "over": "lola"
+    "text": "¡AL MELÓN!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, el zapatero se va por amor. Lo pone en el cristal.",
-   "at": 8.678,
-   "dur": 2.959,
-   "to": "mari",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Ese melón no lo vende nunca. Lo tiene apartado con un lazo.",
+   "at": 8.226,
+   "dur": 3.586,
+   "to": "rosi",
    "bubble": {
-    "text": "¡POR AMOR!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
+    "text": "¡CON LAZO!",
+    "over": "rosi"
+   }
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Por amor? Si lleva cuarenta años casado con las suelas.",
-   "at": 11.817,
-   "dur": 2.723,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Pues la florista de enfrente le guiña el ojo cada mañana.",
-   "at": 14.721,
-   "dur": 2.896,
-   "to": "mari",
-   "bubble": {
-    "text": "¡LA FLORISTA!",
-    "over": "mari"
-   },
+   "text": "Y anoche le dijo: «mañana es el gran día, no me falles».",
+   "at": 11.992,
+   "dur": 3.059,
+   "to": "paco",
    "react": [
     "paco"
    ]
   },
   {
    "who": "paco",
-   "mode": "normal",
-   "text": "Y ayer le regaló un clavel. Un clavel, Mari. Rojo.",
-   "at": 17.796,
-   "dur": 2.668,
-   "to": "mari",
+   "mode": "whisper",
+   "text": "Yo la vi darle un beso. En la corteza, Rosi. Con los ojos cerrados.",
+   "at": 15.581,
+   "dur": 3.429,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡UN BESO!",
+    "over": "rosi"
+   },
    "react": [
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pista final: el pescadero de enfrente se ha puesto colonia.",
+   "at": 19.19,
+   "dur": 3.292
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que se fugan juntos esta noche en la furgoneta del pan!!",
-   "at": 20.794,
-   "dur": 2.739,
+   "text": "¡¡Caso resuelto: la frutera deja al pescadero por un melón!!",
+   "at": 22.812,
+   "dur": 3.193,
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "mari"
+    "text": "¡POR UN MELÓN!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "carmen",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Mari bajó a leer el cartel de cerca. Esta vez, con gafas.",
-   "at": 23.713,
-   "dur": 3.279
+   "text": "A la mañana siguiente, la frutera se arrodilló delante del puesto de pescado.",
+   "at": 26.186,
+   "dur": 4.088
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Paco... pone «por motivos de colchón». Va a vender colchones.",
-   "at": 27.173,
-   "dur": 2.892,
-   "to": "paco",
+   "text": "Rosi... le ha pedido matrimonio. El melón lleva el anillo dentro.",
+   "at": 30.454,
+   "dur": 3.535,
+   "to": "rosi",
    "bubble": {
-    "text": "¡COLCHÓN!",
-    "over": "paco"
+    "text": "¡LE PIDE!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "rosi",
+    "paco"
    ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "O sea, que el melón era el ensayo.",
+   "at": 34.168,
+   "dur": 1.846,
+   "to": "carmen"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Es que yo sin gafas leo lo que me da la gana.",
-   "at": 30.245,
-   "dur": 2.45,
-   "to": "mari"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Pues la florista, que se lo creyó, ya ha hecho la maleta.",
-   "at": 32.875,
-   "dur": 2.773
+   "text": "Pues el pescadero lleva un mes ensayando el «sí» con una merluza.",
+   "at": 36.194,
+   "dur": 3.364
   }
  ],
  "outro": {
-  "text": "¿Tú también lo habrías leído así?",
-  "at": 36.027
+  "text": "¿Tú con qué ensayarías una pedida?",
+  "at": 39.939
  },
- "duration": 39.15
+ "duration": 43.14
 }
