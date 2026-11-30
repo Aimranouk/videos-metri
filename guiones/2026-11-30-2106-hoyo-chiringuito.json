@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del chiringuito cava un hoyo cada mañana",
+  "mood": "manana",
+  "barrio": "el-chiringuito",
+  "cast": ["toni", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, antes de abrir, el del chiringuito cava un hoyo en la arena."},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Mari... el del chiringuito esconde algo bajo la arena.", "bubble": "¡ESCONDE ALGO!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pepe, que el del chiringuito entierra la caja registradora.", "bubble": "¡LA CAJA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "text": "¿La caja entera? Ese no ha declarado un euro en su vida.", "bubble": "¡NI UN EURO!"},
+    {"who": "mari", "to": "toni", "text": "Toni, dice Pepe que lo buscan los inspectores de medio país.", "bubble": "¡INSPECTORES!", "react": ["toni"]},
+    {"who": "pepe", "text": "Y hoy ha cavado el doble de hondo. Con pala nueva.", "bubble": "¡PALA NUEVA!", "react": ["toni", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que debajo del chiringuito hay un tesoro enterrado!!", "bubble": "¡UN TESORO!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "Entonces Toni se quitó las gafas de sol. Y carraspeó."},
+    {"who": "toni", "to": "mari", "text": "Chicos... el que entierra cosas soy yo. Él solo las desentierra.", "bubble": "¡ERAS TÚ!", "react": ["mari", "pepe"]},
+    {"who": "pepe", "to": "toni", "text": "¿Y se puede saber qué escondes ahí abajo, Toni?"},
+    {"who": "toni", "text": "Patatas fritas de las mesas. Y el tío se las come con kétchup."}
+  ],
+  "outro": "¿Tú qué habrías escondido en la arena?"
+}
