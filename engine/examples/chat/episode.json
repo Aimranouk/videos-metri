@@ -1,5 +1,5 @@
 {
- "title": "El cantante secreto de las fiestas del pueblo",
+ "title": "El señor de la sauna que nunca suda",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 7:52. Llega un audio misterioso al grupo de las fiestas.",
+   "text": "Hoy, siete y doce de la mañana. En el grupo del gimnasio salta la alarma.",
    "at": 0.35,
-   "dur": 4.051
+   "dur": 4.053
   },
   {
-   "who": "Rocío",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "¿Lo habéis oído? El alcalde trae un cantante secreto a las fiestas.",
-   "at": 5.131,
-   "dur": 3.731
+   "text": "¿Nadie se ha fijado en el señor de la sauna? Está ahí desde las seis.",
+   "at": 5.133,
+   "dur": 3.496
   },
   {
-   "who": "Quique",
+   "who": "Chema",
    "mode": "normal",
-   "text": "¡¿Secreto?! Seguro que es alguien de la tele.",
-   "at": 9.592,
-   "dur": 2.141,
+   "text": "Siempre está. Mañana, tarde y noche. Con el mismo albornoz.",
+   "at": 9.359,
+   "dur": 3.349
+  },
+  {
+   "who": "Vanesa",
+   "mode": "normal",
+   "text": "Y no suda. NUNCA. Yo salgo hecha un caldo y él fresco como una lechuga.",
+   "at": 13.439,
+   "dur": 3.788,
    "react": [
-    "Rocío"
+    "Chema"
    ]
   },
   {
-   "who": "Rocío",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "Dicen que llega en helicóptero y aterriza en la era.",
-   "at": 12.463,
-   "dur": 2.686
+   "text": "Yo le di los buenos días tres veces y ni me miró.",
+   "at": 17.957,
+   "dur": 2.539
   },
   {
-   "who": "Quique",
+   "who": "Chema",
    "mode": "normal",
-   "text": "Mi primo dice que cobra lo que vale el polideportivo entero.",
-   "at": 15.879,
-   "dur": 3.168
+   "text": "¿Y si es un espía del gimnasio de enfrente?",
+   "at": 21.226,
+   "dur": 2.256
   },
   {
-   "who": "Rocío",
+   "who": "Vanesa",
    "mode": "deleted",
-   "text": "Yo he oído que es el ex de la alcaldesa.",
-   "at": 19.777,
-   "dur": 2.111
+   "text": "Yo creo que es un fantasma con abono anual.",
+   "at": 24.212,
+   "dur": 2.365
   },
   {
-   "who": "Quique",
+   "who": "Lorena",
+   "mode": "normal",
+   "text": "Acabo de entrar. Le he tocado el hombro. Está duro. Y frío.",
+   "at": 27.307,
+   "dur": 3.153
+  },
+  {
+   "who": "Chema",
    "mode": "shout",
-   "text": "¡¡Han vendido el tractor del ayuntamiento para pagarle!!",
-   "at": 22.768,
-   "dur": 2.613,
+   "text": "¡¡¿Cómo que frío?!! ¡¡¿Pero está vivo?!!",
+   "at": 31.341,
+   "dur": 1.749,
    "react": [
-    "Rocío",
-    "Abuelo Eusebio"
+    "Vanesa",
+    "Lorena"
    ]
   },
   {
-   "who": "Abuelo Eusebio",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "A ver, criaturas. El audio era mío.",
-   "at": 26.111,
-   "dur": 2.325
+   "text": "Es un maniquí. Lo puso el dueño para que la sauna pareciera llena.",
+   "at": 33.82,
+   "dur": 3.349
   },
   {
-   "who": "Abuelo Eusebio",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "El cantante soy yo. El alcalde me deja cantar una ranchera.",
-   "at": 29.166,
-   "dur": 3.721
+   "text": "Llevo dos meses metiendo tripa delante de un muñeco.",
+   "at": 37.899,
+   "dur": 2.969
   },
   {
-   "who": "Abuelo Eusebio",
+   "who": "Chema",
    "mode": "normal",
-   "text": "El helicóptero es el de mi nieto, teledirigido. Y el tractor está en el taller.",
-   "at": 33.616,
-   "dur": 4.57
-  },
-  {
-   "who": "Rocío",
-   "mode": "normal",
-   "text": "Ay, Eusebio... que ya he vendido doscientas entradas a cinco euros.",
-   "at": 38.916,
-   "dur": 3.541
+   "text": "Pues mi madre le ha dejado su número en la taquilla.",
+   "at": 41.598,
+   "dur": 2.77
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pagado por ver al cantante secreto?",
-  "at": 42.837
+  "text": "¿Tú habrías descubierto que era un maniquí?",
+  "at": 44.748
  },
- "duration": 46.66,
- "group": "Comisión Fiestas 🎉",
- "theme": "menta",
+ "duration": 48.27,
+ "group": "Gym Titanes 💪 Madrugadores",
+ "theme": "noche",
  "members": [
   {
-   "name": "Rocío",
-   "color": "#d6336c",
+   "name": "Vanesa",
+   "color": "#c2255c",
+   "voz": "chica"
+  },
+  {
+   "name": "Chema",
+   "color": "#e8590c",
+   "voz": "hombre"
+  },
+  {
+   "name": "Lorena",
+   "color": "#5f3dc4",
    "voz": "mujer"
-  },
-  {
-   "name": "Quique",
-   "color": "#1c7ed6",
-   "voz": "chico"
-  },
-  {
-   "name": "Abuelo Eusebio",
-   "color": "#2b8a3e",
-   "voz": "abuelo"
   }
  ]
 }
