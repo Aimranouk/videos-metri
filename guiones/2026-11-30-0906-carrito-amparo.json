@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "El carrito de bebé que Doña Amparo tapa cada tarde",
+  "mood": "atardecer",
+  "barrio": "el-parque",
+  "cast": ["toni", "rosi", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Doña Amparo tiene setenta años. Y cada tarde pasea un carrito de bebé."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni... el carrito va tapado. Siempre tapado.", "bubble": "¿TAPADO?", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Yo he oído que dentro hay un nieto secreto.", "bubble": "¡NIETO!"},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Nieto no. Que me lo ha dicho la del quiosco: es suyo.", "bubble": "¡SUYO!", "react": ["rosi", "toni"]},
+    {"who": "rosi", "text": "¿A los setenta? Pues el carrito pesa como para tres.", "bubble": "¿TRES?"},
+    {"who": "toni", "mode": "shout", "text": "¡¡Trillizos!! ¡¡Doña Amparo ha tenido trillizos!!", "bubble": "¡TRILLIZOS!", "react": ["rosi", "mari"]},
+    {"who": "narrador", "text": "Entonces sopla el viento. Y la manta sale volando."},
+    {"who": "mari", "to": "rosi", "text": "Rosi... eso no son bebés. Son tres barras de pan.", "bubble": "¡PAN!", "react": ["toni"]},
+    {"who": "rosi", "text": "Y mira adónde va. Al parque de enfrente. A darle de comer a otras palomas.", "bubble": "¡TRAICIÓN!", "react": ["toni", "mari"]},
+    {"who": "toni", "text": "Treinta años de migas... y nos pone los cuernos con las del otro parque."}
+  ],
+  "outro": "¿Tú perdonarías a Doña Amparo?"
+}
