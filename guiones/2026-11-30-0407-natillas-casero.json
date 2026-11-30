@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Pusimos una cámara para pillar al ladrón de natillas",
+  "group": "Piso Calle Olivo 4ºB 🔑",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nerea", "color": "#d6336c", "voz": "chica"},
+    {"name": "Dani", "color": "#1c7ed6", "voz": "chico"},
+    {"name": "Óscar", "color": "#2b8a3e", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 08:03. En el piso compartido alguien ha cruzado la línea."},
+    {"who": "Nerea", "text": "¿Quién se ha comido MIS natillas? Tenían mi nombre puesto."},
+    {"who": "Dani", "text": "Yo no. A mí me falta medio queso desde el lunes.", "react": ["Óscar"]},
+    {"who": "Óscar", "text": "Y alguien usa mi pijama. Huele a colonia de señor mayor."},
+    {"who": "Nerea", "text": "Vale. He escondido una cámara en el salón. Esta noche lo pillamos."},
+    {"who": "Dani", "mode": "deleted", "text": "Óscar, confiesa ya, que te he visto rondando la nevera."},
+    {"who": "Óscar", "text": "Dani, que lo he leído. Yo ceno a las siete, como los abuelos."},
+    {"who": "Nerea", "mode": "shout", "text": "¡¡A las tres entra alguien con llave y se tumba en el sofá!!", "react": ["Dani", "Óscar"]},
+    {"who": "Nerea", "text": "Es el casero. Con el pijama de Óscar. Y con mis natillas."},
+    {"who": "Dani", "text": "Pues me acaba de escribir: el mes que viene sube el alquiler."},
+    {"who": "Óscar", "text": "Normal, chicos. Ahora somos cuatro en el piso."}
+  ],
+  "outro": "¿Qué le haríais vosotros al casero?"
+}
