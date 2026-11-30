@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La libreta secreta del club de lectura",
+  "group": "Club Libros y Pastas 📚",
+  "theme": "noche",
+  "members": [
+    {"name": "Maribel", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Gonzalo", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Iker", "color": "#1f8f6a", "voz": "chico"},
+    {"name": "Charo", "color": "#c77d12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, diez y cuarto de la noche. Alguien sube una foto al grupo del club de lectura."},
+    {"who": "Maribel", "text": "Charo se ha dejado su libreta en la biblioteca. Salimos todos."},
+    {"who": "Maribel", "text": "Y al lado de cada nombre pone: «su secreto»."},
+    {"who": "Iker", "text": "Al mío le pone: «no se ha leído un libro en dos años».", "react": ["Maribel"]},
+    {"who": "Gonzalo", "text": "Y al mío: «el del bigote postizo». ¡Calumnias!"},
+    {"who": "Maribel", "mode": "deleted", "text": "Gonzalo, que el bigote se te cayó en la sopa en Navidad."},
+    {"who": "Iker", "text": "Última página: «El sábado, todo saldrá a la luz»."},
+    {"who": "Gonzalo", "mode": "shout", "text": "¡Nos va a dejar en ridículo delante de toda la biblioteca!", "react": ["Maribel", "Iker"]},
+    {"who": "Charo", "text": "Hola, chicos. ¿Alguien ha visto mi libreta? Es mi novela de misterio."},
+    {"who": "Charo", "text": "Salís todos de personajes. El sábado la presento."},
+    {"who": "Gonzalo", "text": "Ah, bueno. Entonces lo del bigote es inventado, ¿no?"},
+    {"who": "Charo", "text": "No, Gonzalo. Eso es lo único que no me he inventado."}
+  ],
+  "outro": "¿Qué secreto pondría de ti la libreta?"
+}
