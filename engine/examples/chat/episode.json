@@ -1,5 +1,5 @@
 {
- "title": "El señor de la sauna que nunca suda",
+ "title": "Alguien ha tocado el belén de la abuela",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, siete y doce de la mañana. En el grupo del gimnasio salta la alarma.",
+   "text": "Hoy, a las doce menos dos. Llega una foto al grupo de los primos.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 3.392
   },
   {
-   "who": "Vanesa",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "¿Nadie se ha fijado en el señor de la sauna? Está ahí desde las seis.",
-   "at": 5.133,
-   "dur": 3.496
+   "text": "¿Quién ha tocado el belén de la abuela? Mirad bien la foto.",
+   "at": 4.472,
+   "dur": 2.855
   },
   {
-   "who": "Chema",
+   "who": "Adri",
    "mode": "normal",
-   "text": "Siempre está. Mañana, tarde y noche. Con el mismo albornoz.",
-   "at": 9.359,
-   "dur": 3.349
+   "text": "Pero si está como siempre... Ay, no. El camello.",
+   "at": 8.057,
+   "dur": 2.269
   },
   {
-   "who": "Vanesa",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "Y no suda. NUNCA. Yo salgo hecha un caldo y él fresco como una lechuga.",
-   "at": 13.439,
-   "dur": 3.788,
+   "text": "El camello es un dinosaurio. Y el niño Jesús lleva casco.",
+   "at": 11.055,
+   "dur": 3.328,
    "react": [
-    "Chema"
+    "Adri"
    ]
   },
   {
-   "who": "Lorena",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Yo le di los buenos días tres veces y ni me miró.",
-   "at": 17.957,
-   "dur": 2.539
+   "text": "Cuarenta años montándolo igual. Si se entera, nos deshereda a todos.",
+   "at": 15.113,
+   "dur": 4.248
   },
   {
-   "who": "Chema",
+   "who": "Adri",
    "mode": "normal",
-   "text": "¿Y si es un espía del gimnasio de enfrente?",
-   "at": 21.226,
-   "dur": 2.256
+   "text": "Yo digo que fue el primo Rober. El año pasado se comió el musgo.",
+   "at": 20.091,
+   "dur": 3.518
   },
   {
-   "who": "Vanesa",
+   "who": "Marisa",
    "mode": "deleted",
-   "text": "Yo creo que es un fantasma con abono anual.",
-   "at": 24.212,
-   "dur": 2.365
+   "text": "Yo creo que fue la tía Concha, que no ve tres en un burro.",
+   "at": 24.339,
+   "dur": 2.965
   },
   {
-   "who": "Lorena",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Acabo de entrar. Le he tocado el hombro. Está duro. Y frío.",
-   "at": 27.307,
-   "dur": 3.153
+   "text": "Te he leído, Marisa. Lo he leído todo.",
+   "at": 28.034,
+   "dur": 2.261
   },
   {
-   "who": "Chema",
+   "who": "Adri",
    "mode": "shout",
-   "text": "¡¡¿Cómo que frío?!! ¡¡¿Pero está vivo?!!",
-   "at": 31.341,
-   "dur": 1.749,
+   "text": "¡¡Que los Reyes Magos ahora van en patinete!!",
+   "at": 31.175,
+   "dur": 2.354,
    "react": [
-    "Vanesa",
-    "Lorena"
+    "Marisa",
+    "Tía Concha"
    ]
   },
   {
-   "who": "Lorena",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Es un maniquí. Lo puso el dueño para que la sauna pareciera llena.",
-   "at": 33.82,
-   "dur": 3.349
+   "text": "He llamado a la abuela. Dice que ha sido ella, que se aburría.",
+   "at": 34.259,
+   "dur": 3.388
   },
   {
-   "who": "Vanesa",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Llevo dos meses metiendo tripa delante de un muñeco.",
-   "at": 37.899,
-   "dur": 2.969
+   "text": "Lo ha presentado al concurso del ayuntamiento. Y va primera.",
+   "at": 38.378,
+   "dur": 3.521
   },
   {
-   "who": "Chema",
+   "who": "Adri",
    "mode": "normal",
-   "text": "Pues mi madre le ha dejado su número en la taquilla.",
-   "at": 41.598,
-   "dur": 2.77
+   "text": "Vale. Pues devuelvo el buey, que lo llevo de llavero desde dos mil diecinueve.",
+   "at": 42.629,
+   "dur": 3.715
   }
  ],
  "outro": {
-  "text": "¿Tú habrías descubierto que era un maniquí?",
-  "at": 44.748
+  "text": "¿Tú habrías dejado el belén moderno de la abuela?",
+  "at": 46.723
  },
- "duration": 48.27,
- "group": "Gym Titanes 💪 Madrugadores",
- "theme": "noche",
+ "duration": 50.56,
+ "group": "Primos Navidad 🎄",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Vanesa",
-   "color": "#c2255c",
-   "voz": "chica"
-  },
-  {
-   "name": "Chema",
-   "color": "#e8590c",
-   "voz": "hombre"
-  },
-  {
-   "name": "Lorena",
-   "color": "#5f3dc4",
+   "name": "Marisa",
+   "color": "#c92a2a",
    "voz": "mujer"
+  },
+  {
+   "name": "Adri",
+   "color": "#1971c2",
+   "voz": "chico"
+  },
+  {
+   "name": "Tía Concha",
+   "color": "#2f9e44",
+   "voz": "abuela"
   }
  ]
 }
