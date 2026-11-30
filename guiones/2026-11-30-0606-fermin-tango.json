@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Pillamos a Fermín en la academia de enfrente",
+  "group": "Salsa los Jueves 💃",
+  "theme": "cielo",
+  "members": [
+    {"name": "Toñi", "color": "#c2255c", "voz": "mujer"},
+    {"name": "Puri", "color": "#e8590c", "voz": "abuela"},
+    {"name": "Josete", "color": "#1971c2", "voz": "chico"},
+    {"name": "Yolanda", "color": "#5f3dc4", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 22:41. Alguien de la clase de salsa manda una foto borrosa."},
+    {"who": "Toñi", "text": "Mi pareja de baile, Fermín, lleva tres jueves faltando. Mirad dónde estaba."},
+    {"who": "Puri", "text": "¡Ay, Dios! Entrando en la academia de enfrente. La de tango.", "react": ["Josete"]},
+    {"who": "Josete", "text": "Eso es traición, Toñi. En salsa eso no se perdona."},
+    {"who": "Puri", "mode": "deleted", "text": "Yo siempre dije que Fermín tenía caderas de tango."},
+    {"who": "Toñi", "text": "Esta noche le sigo. Con gafas de sol y gorro."},
+    {"who": "Josete", "text": "Voy contigo. Llevo los prismáticos de mi abuelo."},
+    {"who": "Toñi", "mode": "shout", "text": "¡¡Está bailando tango PEGADITO a la profesora de enfrente!!", "react": ["Puri", "Josete"]},
+    {"who": "Josete", "text": "Toñi... esa profesora lleva peluca. Y las zapatillas de Yolanda."},
+    {"who": "Yolanda", "text": "Vale. Soy yo. Los martes salsa, los jueves tango. Doble sueldo."},
+    {"who": "Yolanda", "text": "Y Fermín aprende tango para sorprenderte en el concurso. Disimula."},
+    {"who": "Toñi", "text": "Pues llega tarde. Yo llevo un mes yendo a bachata a escondidas."}
+  ],
+  "outro": "¿Tú le habrías seguido con prismáticos?"
+}
