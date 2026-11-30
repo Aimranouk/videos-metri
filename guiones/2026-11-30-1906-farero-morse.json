@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El farero manda mensajes secretos cada tarde",
+  "mood": "atardecer",
+  "barrio": "el-faro",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, a las siete en punto, el faro empieza a parpadear raro."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el farero está mandando mensajes con la luz.", "bubble": "¡MENSAJES!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que el farero le manda mensajes a un barco.", "bubble": "¡A UN BARCO!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "¿Un barco? Eso es un barco pirata, fijo. Lleva tres días sin afeitarse."},
+    {"who": "lola", "to": "paco", "text": "Paco, dice Mari que se fuga con unos piratas.", "bubble": "¡PIRATAS!", "react": ["paco"]},
+    {"who": "paco", "text": "Y ayer compró una maleta. Y un loro.", "bubble": "¡UN LORO!", "react": ["lola", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡El farero se escapa esta noche a abordar barcos!!", "bubble": "¡SE FUGA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Paco, que de joven hizo la mili en transmisiones, por fin leyó los destellos."},
+    {"who": "paco", "to": "mari", "text": "Mari... le está dictando la receta de croquetas al farero de la isla.", "bubble": "¡CROQUETAS!", "react": ["lola", "mari"]},
+    {"who": "mari", "to": "paco", "text": "¿Y cuál es el ingrediente secreto?"},
+    {"who": "paco", "text": "Ni idea. Justo al llegar ahí, se ha fundido la bombilla."}
+  ],
+  "outro": "¿Cuál crees que era el ingrediente secreto?"
+}
