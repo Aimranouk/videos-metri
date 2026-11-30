@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La abuela Felisa vende la casa y se fuga del pueblo",
+  "mood": "manana",
+  "barrio": "tejados-pueblo",
+  "cast": ["carmen", "paco", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "En este pueblo nadie vende su casa. Hasta que apareció el cartel en la de Felisa."},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Paco... la abuela Felisa ha puesto la casa en venta.", "bubble": "¡SE VENDE!", "react": ["paco"]},
+    {"who": "paco", "text": "¿Felisa? Si lleva ochenta años sin salir del pueblo."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, dicen que Felisa se va. Y con billete solo de ida.", "bubble": "¡SOLO IDA!", "react": ["lola"]},
+    {"who": "lola", "text": "Pues yo la vi anoche hablando con un chico guapísimo en la puerta.", "react": ["carmen", "paco"]},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Un chico de la ciudad. Con maleta. Y le dio un beso en la mano.", "bubble": "¡UN BESO!", "react": ["lola", "paco"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que Felisa se fuga con un novio cincuenta años más joven!!", "bubble": "¡ESCÁNDALO!", "react": ["carmen", "paco"]},
+    {"who": "narrador", "text": "Esta mañana, Felisa sube al coche del chico. Con su maleta. Y sonríe."},
+    {"who": "paco", "text": "Ese chico es Álex. Su nieto. Se la lleva a vivir con él."},
+    {"who": "carmen", "text": "Y no vende la casa. La ha alquilado para turistas, a cien euros la noche."},
+    {"who": "lola", "text": "Ochenta años callada y nos ha ganado a todas en el negocio."}
+  ],
+  "outro": "¿Tú qué harías con la casa del pueblo de tu abuela?"
+}
