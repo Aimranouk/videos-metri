@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El profe de autoescuela y la señora de los churros",
+  "group": "Autoescuela Tía Pili 🚗",
+  "theme": "menta",
+  "members": [
+    {"name": "Begoña", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Jonathan", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Profe Luismi", "color": "#1f8f6a", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, once de la noche. En el grupo de la autoescuela alguien suelta una bomba."},
+    {"who": "Begoña", "text": "Chicos, ¿sabéis con quién practica el profe Luismi por las noches?"},
+    {"who": "Jonathan", "text": "¿Practicar qué? Si ese hombre aparca con los ojos cerrados."},
+    {"who": "Begoña", "text": "En el aparcamiento del súper. Todas las noches. Con una señora de pelo blanco."},
+    {"who": "Jonathan", "text": "¡Yo los vi el jueves! Ella le gritaba y él le traía churros.", "react": ["Begoña"]},
+    {"who": "Begoña", "text": "Dicen que la ha suspendido siete veces para seguir viéndola."},
+    {"who": "Jonathan", "mode": "deleted", "text": "Eso es amor del bueno. O del muy raro."},
+    {"who": "Begoña", "mode": "shout", "text": "¡Siete suspensos por amor y a mí no me da ni una clase extra!", "react": ["Jonathan"]},
+    {"who": "Profe Luismi", "text": "Buenas noches. Veo que ha salido el tema."},
+    {"who": "Profe Luismi", "text": "La señora es mi madre. Ochenta y dos años y cabezota como ella sola."},
+    {"who": "Profe Luismi", "text": "Esta mañana ha aprobado el práctico. A la primera."},
+    {"who": "Begoña", "text": "¿A la primera? ¿Y los siete suspensos?"},
+    {"who": "Profe Luismi", "text": "Esos son los tuyos, Begoña."}
+  ],
+  "outro": "¿Cuántas veces suspendiste tú el práctico?"
+}
