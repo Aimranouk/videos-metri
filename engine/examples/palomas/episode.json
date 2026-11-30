@@ -1,152 +1,149 @@
 {
- "title": "El del chiringuito cava un hoyo cada mañana",
+ "title": "La piscina secreta del chalet 4",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "mari",
-  "pepe"
+  "lola",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana, antes de abrir, el del chiringuito cava un hoyo en la arena.",
+   "text": "En la urbanización nadie duerme desde que la del chalet cuatro hizo una piscina.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 4.156
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari... el del chiringuito esconde algo bajo la arena.",
-   "at": 4.699,
-   "dur": 2.546,
-   "to": "mari",
+   "text": "Rosi... piscina nueva, con luces, y nunca se baña nadie.",
+   "at": 5.036,
+   "dur": 2.933,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ESCONDE ALGO!",
-    "over": "mari"
+    "text": "¡NADIE!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Pepe, que el del chiringuito entierra la caja registradora.",
-   "at": 7.775,
-   "dur": 2.782,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡LA CAJA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿La caja entera? Ese no ha declarado un euro en su vida.",
-   "at": 10.737,
-   "dur": 2.978,
-   "to": "mari",
+   "text": "Pues está clarísimo. Ahí dentro cría peces carísimos.",
+   "at": 8.149,
+   "dur": 3.158,
+   "to": "lola",
    "bubble": {
-    "text": "¡NI UN EURO!",
-    "over": "mari"
+    "text": "¡PECES!",
+    "over": "lola"
    }
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Toni, dice Pepe que lo buscan los inspectores de medio país.",
-   "at": 13.895,
-   "dur": 2.847,
-   "to": "toni",
+   "text": "¿Peces? Por favor. Eso es para un cocodrilo, Rosi.",
+   "at": 11.486,
+   "dur": 2.743,
+   "to": "rosi",
    "bubble": {
-    "text": "¡INSPECTORES!",
-    "over": "toni"
+    "text": "¡COCODRILO!",
+    "over": "rosi"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Y hoy ha cavado el doble de hondo. Con pala nueva.",
-   "at": 16.922,
-   "dur": 2.565,
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Y anoche midió el agua con una regla. Dos veces.",
+   "at": 14.759,
+   "dur": 2.617,
+   "to": "carmen",
    "bubble": {
-    "text": "¡PALA NUEVA!",
-    "over": "pepe"
+    "text": "¡DOS VECES!",
+    "over": "carmen"
    },
    "react": [
-    "toni",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Eso es que va a ser una piscina olímpica. Para el marido.",
+   "at": 17.556,
+   "dur": 2.871,
+   "bubble": {
+    "text": "¡OLÍMPICA!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que debajo del chiringuito hay un tesoro enterrado!!",
-   "at": 19.817,
-   "dur": 2.407,
+   "text": "¡¡Que no, que la llena para huir del barrio en submarino!!",
+   "at": 20.757,
+   "dur": 2.616,
    "bubble": {
-    "text": "¡UN TESORO!",
-    "over": "mari"
+    "text": "¡SUBMARINO!",
+    "over": "carmen"
    },
    "react": [
-    "toni",
-    "pepe"
+    "lola",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Toni se quitó las gafas de sol. Y carraspeó.",
-   "at": 22.404,
-   "dur": 3.072
+   "text": "Entonces la vecina salió al jardín. Y colgó un cartel junto al agua.",
+   "at": 23.553,
+   "dur": 3.858
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Chicos... el que entierra cosas soy yo. Él solo las desentierra.",
-   "at": 25.656,
-   "dur": 3.214,
-   "to": "mari",
+   "text": "Carmen... pone «Solo palomas. Y dejad en paz mis enanitos».",
+   "at": 27.591,
+   "dur": 2.993,
+   "to": "carmen",
    "bubble": {
-    "text": "¡ERAS TÚ!",
-    "over": "mari"
+    "text": "¡PARA NOSOTRAS!",
+    "over": "carmen"
    },
    "react": [
-    "mari",
-    "pepe"
+    "rosi",
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Y se puede saber qué escondes ahí abajo, Toni?",
-   "at": 29.05,
-   "dur": 2.578,
-   "to": "toni"
+   "text": "O sea, que la ha hecho para que no nos bañemos en su fuente.",
+   "at": 30.764,
+   "dur": 2.967,
+   "to": "lola"
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Patatas fritas de las mesas. Y el tío se las come con kétchup.",
-   "at": 31.807,
-   "dur": 3.291
+   "text": "Pues yo sin flotador no me meto. Que eso cubre un dedo entero.",
+   "at": 33.911,
+   "dur": 3.533
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías escondido en la arena?",
-  "at": 35.479
+  "text": "¿Y tú, qué creías que había en la piscina?",
+  "at": 37.823
  },
- "duration": 38.64
+ "duration": 41.18
 }
