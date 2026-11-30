@@ -1,5 +1,5 @@
 {
- "title": "El profe de autoescuela y la señora de los churros",
+ "title": "El abuelo falta al cocido: abrimos investigación",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,123 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, once de la noche. En el grupo de la autoescuela alguien suelta una bomba.",
+   "text": "Domingo, diez de la noche. La nieta abre una investigación en el grupo familiar.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.452
   },
   {
-   "who": "Begoña",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "Chicos, ¿sabéis con quién practica el profe Luismi por las noches?",
-   "at": 5.325,
-   "dur": 3.541
+   "text": "Familia, el abuelo lleva tres domingos sin venir al cocido.",
+   "at": 5.532,
+   "dur": 3.114
   },
   {
-   "who": "Jonathan",
+   "who": "Tía Reme",
    "mode": "normal",
-   "text": "¿Practicar qué? Si ese hombre aparca con los ojos cerrados.",
-   "at": 9.597,
-   "dur": 2.981
+   "text": "Dice que tiene reuniones. Noventa años y reuniones.",
+   "at": 9.376,
+   "dur": 2.965
   },
   {
-   "who": "Begoña",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "En el aparcamiento del súper. Todas las noches. Con una señora de pelo blanco.",
-   "at": 13.308,
-   "dur": 4.006
+   "text": "Pista uno: se ha comprado una americana con coderas.",
+   "at": 13.071,
+   "dur": 2.748
   },
   {
-   "who": "Jonathan",
+   "who": "Tía Reme",
    "mode": "normal",
-   "text": "¡Yo los vi el jueves! Ella le gritaba y él le traía churros.",
-   "at": 18.043,
-   "dur": 2.941,
+   "text": "Pista dos: la vecina le oye gritar por la ventana a las tantas.",
+   "at": 16.549,
+   "dur": 3.456,
    "react": [
-    "Begoña"
+    "Yaiza"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "Dicen que la ha suspendido siete veces para seguir viéndola.",
-   "at": 21.715,
-   "dur": 3.029
+   "text": "Pista tres: me pidió que le enseñara a ponerse cascos con micro.",
+   "at": 20.734,
+   "dur": 3.316
   },
   {
-   "who": "Jonathan",
+   "who": "Tía Reme",
    "mode": "deleted",
-   "text": "Eso es amor del bueno. O del muy raro.",
-   "at": 25.474,
-   "dur": 2.04
+   "text": "Yo creo que tiene novia. O dos. O un club.",
+   "at": 24.78,
+   "dur": 2.325
   },
   {
-   "who": "Begoña",
+   "who": "Yaiza",
    "mode": "shout",
-   "text": "¡Siete suspensos por amor y a mí no me da ni una clase extra!",
-   "at": 28.394,
-   "dur": 3.132,
+   "text": "¡¡El abuelo tiene una vida secreta y nos ha cambiado por ella!!",
+   "at": 27.986,
+   "dur": 2.94,
    "react": [
-    "Jonathan"
+    "Tía Reme"
    ]
   },
   {
-   "who": "Profe Luismi",
+   "who": "Abuelo Cipriano",
    "mode": "normal",
-   "text": "Buenas noches. Veo que ha salido el tema.",
-   "at": 32.256,
-   "dur": 2.368
+   "text": "Buenas noches. Me ha llegado todo esto en plena partida.",
+   "at": 31.656,
+   "dur": 3.319
   },
   {
-   "who": "Profe Luismi",
+   "who": "Abuelo Cipriano",
    "mode": "normal",
-   "text": "La señora es mi madre. Ochenta y dos años y cabezota como ella sola.",
-   "at": 35.354,
-   "dur": 4.245
+   "text": "Soy campeón regional de mus por internet. Las reuniones son los torneos.",
+   "at": 35.705,
+   "dur": 4.48
   },
   {
-   "who": "Profe Luismi",
+   "who": "Tía Reme",
    "mode": "normal",
-   "text": "Esta mañana ha aprobado el práctico. A la primera.",
-   "at": 40.329,
-   "dur": 2.816
+   "text": "¿Y por qué gritas a las tantas, papá?",
+   "at": 40.915,
+   "dur": 1.982
   },
   {
-   "who": "Begoña",
+   "who": "Abuelo Cipriano",
    "mode": "normal",
-   "text": "¿A la primera? ¿Y los siete suspensos?",
-   "at": 43.875,
-   "dur": 1.92
-  },
-  {
-   "who": "Profe Luismi",
-   "mode": "normal",
-   "text": "Esos son los tuyos, Begoña.",
-   "at": 46.525,
-   "dur": 1.681
+   "text": "Porque mi rival va de farol. Es tu marido, Reme. «Haciendo horas extra».",
+   "at": 43.627,
+   "dur": 4.244
   }
  ],
  "outro": {
-  "text": "¿Cuántas veces suspendiste tú el práctico?",
-  "at": 48.586
+  "text": "¿Quién crees que ganó la partida?",
+  "at": 48.251
  },
- "duration": 52.15,
- "group": "Autoescuela Tía Pili 🚗",
- "theme": "menta",
+ "duration": 51.31,
+ "group": "Familia Cascales 🍲",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Begoña",
+   "name": "Yaiza",
+   "color": "#8a3fd1",
+   "voz": "chica"
+  },
+  {
+   "name": "Tía Reme",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Jonathan",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Profe Luismi",
-   "color": "#1f8f6a",
-   "voz": "hombre"
+   "name": "Abuelo Cipriano",
+   "color": "#d9822b",
+   "voz": "abuelo"
   }
  ]
 }
