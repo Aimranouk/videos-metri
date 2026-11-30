@@ -1,32 +1,47 @@
 {
- "title": "La única casa rosa del pueblo blanco",
+ "title": "«¡Nos ha tocado!» gritó la panadera de la cuesta",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "pepe",
+  "lola"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En un pueblo donde todo es blanco, una casa amaneció rosa chicle.",
+   "text": "Un solo grito desde la panadería, y la cuesta entera perdió la cabeza.",
    "at": 0.35,
-   "dur": 3.731
+   "dur": 3.755
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... la casa de la Engracia. Rosa. De la noche a la mañana.",
-   "at": 4.611,
-   "dur": 2.943,
+   "text": "Pepe... la Puri ha gritado «¡nos ha tocado!» con el delantal puesto.",
+   "at": 4.635,
+   "dur": 3.499,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡NOS HA TOCADO!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿La lotería? ¡Si media cuesta lleva participaciones de su panadería!",
+   "at": 8.314,
+   "dur": 3.781,
    "to": "lola",
    "bubble": {
-    "text": "¡ROSA!",
+    "text": "¡LA LOTERÍA!",
     "over": "lola"
    },
    "react": [
@@ -36,43 +51,44 @@
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari, la Engracia ha pintado la casa. Eso es que deja al Ramiro.",
-   "at": 8.084,
-   "dur": 3.324,
-   "to": "mari",
+   "text": "Pues Tomás ha dejado la furgoneta del butano en mitad de la cuesta.",
+   "at": 12.625,
+   "dur": 3.52,
+   "to": "carmen",
    "bubble": {
-    "text": "¡LO DEJA!",
-    "over": "mari"
+    "text": "¡SE JUBILA!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Dejarlo es poco. El rosa es reclamo. Va a abrir un bar en casa.",
-   "at": 11.588,
-   "dur": 3.21,
-   "to": "paco",
+   "text": "Y la Encarni ha llamado a su jefe para cantarle las cuarenta.",
+   "at": 16.325,
+   "dur": 3.49,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UN BAR!",
-    "over": "paco"
+    "text": "¡DIMITE!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe",
+    "lola"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Un bar? Pues me han dicho que con karaoke y todo.",
-   "at": 14.978,
-   "dur": 2.321,
-   "to": "mari",
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Yo he encargado un jamón entero. Del caro, del de pata negra.",
+   "at": 20.345,
+   "dur": 3.421,
+   "to": "lola",
    "bubble": {
-    "text": "¡KARAOKE!",
-    "over": "mari"
+    "text": "¡JAMÓN!",
+    "over": "lola"
    },
    "react": [
     "lola"
@@ -81,76 +97,68 @@
   {
    "who": "lola",
    "mode": "shout",
-   "text": "¡¡Y el Ramiro lleva tres noches durmiendo en el gallinero!!",
-   "at": 17.629,
-   "dur": 2.769,
+   "text": "¡¡Que el cura ha tocado las campanas y ha soltado palomas!!",
+   "at": 24.097,
+   "dur": 2.809,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
+    "text": "¡FIESTA!",
     "over": "lola"
    },
    "react": [
-    "paco",
-    "mari"
+    "carmen",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la Engracia sale a la puerta con un cubo de pintura.",
-   "at": 20.578,
-   "dur": 3.456
+   "text": "Entonces la Puri salió a la puerta con un papel del ayuntamiento.",
+   "at": 27.086,
+   "dur": 3.581
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Paco, pregúntale tú, que tienes más cara que espalda.",
-   "at": 24.564,
-   "dur": 2.656,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Dice que el Ramiro rompió las gafas y no encuentra su casa.",
-   "at": 27.4,
-   "dur": 3.067,
-   "to": "lola",
+   "text": "Dice que nos ha tocado... organizar la cabalgata de Reyes. A toda la cuesta.",
+   "at": 30.847,
+   "dur": 4.167,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SIN GAFAS!",
-    "over": "lola"
+    "text": "¡LA CABALGATA!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "pepe",
+    "lola"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Y la lotería? Ni un euro. Ni la pedrea.",
+   "at": 35.193,
+   "dur": 2.185,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡NADA!",
+    "over": "carmen"
+   },
+   "react": [
+    "lola"
    ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "¿Y lo del gallinero?",
-   "at": 30.647,
-   "dur": 1.019,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Que se metió en el de la vecina creyendo que era su cama.",
-   "at": 31.846,
-   "dur": 2.794,
-   "to": "lola"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Cuarenta años casados y prefiere pintar la casa a ir a la óptica.",
-   "at": 34.82,
-   "dur": 3.427
+   "text": "Pues Tomás va de Baltasar. Y la Encarni, de camello, que ahora tiene tiempo.",
+   "at": 37.559,
+   "dur": 3.794,
+   "to": "pepe"
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías pensado de la casa rosa?",
-  "at": 38.627
+  "text": "¿Qué es lo primero que harías tú si te tocara?",
+  "at": 41.733
  },
- "duration": 42.02
+ "duration": 45.32
 }
