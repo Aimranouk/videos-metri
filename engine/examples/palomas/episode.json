@@ -1,47 +1,32 @@
 {
- "title": "El farero manda mensajes secretos cada tarde",
+ "title": "El del chiringuito cava un hoyo cada mañana",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, a las siete en punto, el faro empieza a parpadear raro.",
+   "text": "Cada mañana, antes de abrir, el del chiringuito cava un hoyo en la arena.",
    "at": 0.35,
-   "dur": 3.77
+   "dur": 3.819
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... el farero está mandando mensajes con la luz.",
-   "at": 4.65,
-   "dur": 2.659,
-   "to": "lola",
-   "bubble": {
-    "text": "¡MENSAJES!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, que el farero le manda mensajes a un barco.",
-   "at": 7.839,
-   "dur": 2.463,
+   "text": "Mari... el del chiringuito esconde algo bajo la arena.",
+   "at": 4.699,
+   "dur": 2.546,
    "to": "mari",
    "bubble": {
-    "text": "¡A UN BARCO!",
+    "text": "¡ESCONDE ALGO!",
     "over": "mari"
    },
    "react": [
@@ -50,99 +35,118 @@
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "¿Un barco? Eso es un barco pirata, fijo. Lleva tres días sin afeitarse.",
-   "at": 10.482,
-   "dur": 3.741,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Paco, dice Mari que se fuga con unos piratas.",
-   "at": 14.404,
-   "dur": 2.494,
-   "to": "paco",
+   "mode": "whisper",
+   "text": "Pepe, que el del chiringuito entierra la caja registradora.",
+   "at": 7.775,
+   "dur": 2.782,
+   "to": "pepe",
    "bubble": {
-    "text": "¡PIRATAS!",
-    "over": "paco"
+    "text": "¡LA CAJA!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y ayer compró una maleta. Y un loro.",
-   "at": 17.078,
-   "dur": 1.983,
+   "text": "¿La caja entera? Ese no ha declarado un euro en su vida.",
+   "at": 10.737,
+   "dur": 2.978,
+   "to": "mari",
    "bubble": {
-    "text": "¡UN LORO!",
-    "over": "paco"
+    "text": "¡NI UN EURO!",
+    "over": "mari"
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Toni, dice Pepe que lo buscan los inspectores de medio país.",
+   "at": 13.895,
+   "dur": 2.847,
+   "to": "toni",
+   "bubble": {
+    "text": "¡INSPECTORES!",
+    "over": "toni"
    },
    "react": [
-    "lola",
+    "toni"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Y hoy ha cavado el doble de hondo. Con pala nueva.",
+   "at": 16.922,
+   "dur": 2.565,
+   "bubble": {
+    "text": "¡PALA NUEVA!",
+    "over": "pepe"
+   },
+   "react": [
+    "toni",
     "mari"
    ]
   },
   {
    "who": "mari",
    "mode": "shout",
-   "text": "¡¡El farero se escapa esta noche a abordar barcos!!",
-   "at": 19.391,
-   "dur": 2.464,
+   "text": "¡¡Que debajo del chiringuito hay un tesoro enterrado!!",
+   "at": 19.817,
+   "dur": 2.407,
    "bubble": {
-    "text": "¡SE FUGA!",
+    "text": "¡UN TESORO!",
     "over": "mari"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Paco, que de joven hizo la mili en transmisiones, por fin leyó los destellos.",
-   "at": 22.035,
-   "dur": 4.075
+   "text": "Entonces Toni se quitó las gafas de sol. Y carraspeó.",
+   "at": 22.404,
+   "dur": 3.072
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Mari... le está dictando la receta de croquetas al farero de la isla.",
-   "at": 26.289,
-   "dur": 3.45,
+   "text": "Chicos... el que entierra cosas soy yo. Él solo las desentierra.",
+   "at": 25.656,
+   "dur": 3.214,
    "to": "mari",
    "bubble": {
-    "text": "¡CROQUETAS!",
+    "text": "¡ERAS TÚ!",
     "over": "mari"
    },
    "react": [
-    "lola",
-    "mari"
+    "mari",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Y cuál es el ingrediente secreto?",
-   "at": 29.919,
-   "dur": 1.738,
-   "to": "paco"
+   "text": "¿Y se puede saber qué escondes ahí abajo, Toni?",
+   "at": 29.05,
+   "dur": 2.578,
+   "to": "toni"
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Ni idea. Justo al llegar ahí, se ha fundido la bombilla.",
-   "at": 31.838,
-   "dur": 2.715
+   "text": "Patatas fritas de las mesas. Y el tío se las come con kétchup.",
+   "at": 31.807,
+   "dur": 3.291
   }
  ],
  "outro": {
-  "text": "¿Cuál crees que era el ingrediente secreto?",
-  "at": 34.933
+  "text": "¿Tú qué habrías escondido en la arena?",
+  "at": 35.479
  },
- "duration": 38.5
+ "duration": 38.64
 }
