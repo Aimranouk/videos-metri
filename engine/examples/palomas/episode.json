@@ -1,134 +1,134 @@
 {
- "title": "El coche que da 40 vueltas a la rotonda cada noche",
+ "title": "La abuela Felisa vende la casa y se fuga del pueblo",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "mari",
-  "toni",
-  "pepe"
+  "carmen",
+  "paco",
+  "lola"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Son las tres de la mañana. Un coche lleva cuarenta vueltas a la rotonda.",
+   "text": "En este pueblo nadie vende su casa. Hasta que apareció el cartel en la de Felisa.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.331
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Toni... el coche gris otra vez. Cuarenta vueltas, que las he contado.",
-   "at": 4.848,
-   "dur": 3.173,
-   "to": "toni",
+   "text": "Paco... la abuela Felisa ha puesto la casa en venta.",
+   "at": 5.211,
+   "dur": 2.834,
+   "to": "paco",
    "bubble": {
-    "text": "¡40 VUELTAS!",
-    "over": "toni"
+    "text": "¡SE VENDE!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Eso es que se ha perdido. A mi primo le pasa con el GPS.",
-   "at": 8.201,
-   "dur": 3.167
+   "text": "¿Felisa? Si lleva ochenta años sin salir del pueblo.",
+   "at": 8.225,
+   "dur": 2.808
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe, dicen que el del coche gris va huyendo de alguien.",
-   "at": 11.898,
-   "dur": 2.829,
-   "to": "pepe",
+   "text": "Lola, dicen que Felisa se va. Y con billete solo de ida.",
+   "at": 11.563,
+   "dur": 2.97,
+   "to": "lola",
    "bubble": {
-    "text": "¡HUYE!",
-    "over": "pepe"
+    "text": "¡SOLO IDA!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Huyendo? Yo he oído que esconde algo en el asiento de atrás.",
-   "at": 14.907,
-   "dur": 3.158,
+   "text": "Pues yo la vi anoche hablando con un chico guapísimo en la puerta.",
+   "at": 14.714,
+   "dur": 3.291,
    "react": [
-    "mari",
-    "toni"
+    "carmen",
+    "paco"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lleva una manta... y debajo hay algo que llora.",
-   "at": 18.595,
-   "dur": 2.153,
-   "to": "pepe",
+   "text": "Un chico de la ciudad. Con maleta. Y le dio un beso en la mano.",
+   "at": 18.535,
+   "dur": 3.407,
+   "to": "lola",
    "bubble": {
-    "text": "¡ALGO LLORA!",
-    "over": "pepe"
+    "text": "¡UN BESO!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "toni"
+    "lola",
+    "paco"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que lleva a alguien escondido en el coche, que lo pare alguien!!",
-   "at": 21.078,
-   "dur": 3.166,
+   "text": "¡¡Que Felisa se fuga con un novio cincuenta años más joven!!",
+   "at": 22.272,
+   "dur": 2.957,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "pepe"
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "toni"
+    "carmen",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El coche para junto a la fuente. Se baja el conductor. En pijama.",
-   "at": 24.424,
-   "dur": 3.52
+   "text": "Esta mañana, Felisa sube al coche del chico. Con su maleta. Y sonríe.",
+   "at": 25.409,
+   "dur": 3.947
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Es Ramiro, el del cuarto. Y lo que llora... es su bebé.",
-   "at": 28.124,
-   "dur": 2.595
+   "text": "Ese chico es Álex. Su nieto. Se la lleva a vivir con él.",
+   "at": 29.535,
+   "dur": 2.965
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Dice que el niño solo se duerme dando vueltas a la rotonda.",
-   "at": 30.899,
-   "dur": 3.022
+   "text": "Y no vende la casa. La ha alquilado para turistas, a cien euros la noche.",
+   "at": 32.681,
+   "dur": 4.109
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues el niño ya duerme. El que no duerme es todo el barrio.",
-   "at": 34.101,
-   "dur": 3.369
+   "text": "Ochenta años callada y nos ha ganado a todas en el negocio.",
+   "at": 36.97,
+   "dur": 3.189
   }
  ],
  "outro": {
-  "text": "¿Tú también has dado vueltas en coche para dormir a un bebé?",
-  "at": 37.85
+  "text": "¿Tú qué harías con la casa del pueblo de tu abuela?",
+  "at": 40.539
  },
- "duration": 42.29
+ "duration": 44.34
 }
