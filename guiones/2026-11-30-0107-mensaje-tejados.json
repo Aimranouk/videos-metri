@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El mensaje gigante que aparece en los tejados",
+  "mood": "atardecer",
+  "barrio": "los-tejados",
+  "cast": ["rosi", "pepe", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Alguien está escribiendo un mensaje gigante en los tejados. Una letra cada noche."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... el del ático pinta una letra enorme cada noche. Ya van tres.", "bubble": "¡TRES LETRAS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "text": "Pe, a, ele... Yo digo que es para su ex. Se llamaba Palmira.", "bubble": "¡PALMIRA!"},
+    {"who": "paco", "text": "¿Palmira? Si esa se fugó con el del butano hace diez años.", "bubble": "¡EL DEL BUTANO!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Pues anoche pintó una o y una eme. Enormes.", "bubble": "¡O... EME!", "react": ["paco"]},
+    {"who": "pepe", "text": "Pe, a, ele, o, eme... ¡Paloma! La del quinto. ¡La casada!", "bubble": "¡LA CASADA!", "react": ["rosi", "paco"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Le va a declarar su amor pintado en el tejado del marido!!", "bubble": "¡¡ESCÁNDALO!!", "react": ["rosi", "paco"]},
+    {"who": "narrador", "text": "A la noche siguiente, el mensaje está terminado. Los tres suben a leerlo."},
+    {"who": "paco", "text": "Pone... PALOMAS FUERA. Con una flecha. Apuntándonos a nosotros.", "bubble": "¡FUERA!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "text": "O sea, que el chisme de la semana... éramos nosotros.", "bubble": "¡ÉRAMOS NOSOTROS!"},
+    {"who": "pepe", "text": "Pues nada. Mañana le dejo un regalito encima de cada letra.", "bubble": "¡UN REGALITO!", "react": ["paco", "rosi"]}
+  ],
+  "outro": "¿Tú qué le dejarías en el tejado?"
+}
