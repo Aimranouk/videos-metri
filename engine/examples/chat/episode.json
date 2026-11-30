@@ -1,5 +1,5 @@
 {
- "title": "El café con corazón que aparece en la biblioteca",
+ "title": "El profe de autoescuela y la señora de los churros",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,123 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, ocho y diez. En la biblioteca alguien deja un café... y no es para cualquiera.",
+   "text": "Martes, once de la noche. En el grupo de la autoescuela alguien suelta una bomba.",
    "at": 0.35,
-   "dur": 4.416
+   "dur": 4.245
   },
   {
-   "who": "Lucía",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Otra vez. Tercer café en mi mesa. Con un corazón dibujado en la tapa.",
-   "at": 5.496,
-   "dur": 3.661
+   "text": "Chicos, ¿sabéis con quién practica el profe Luismi por las noches?",
+   "at": 5.325,
+   "dur": 3.541
   },
   {
-   "who": "Amparo",
+   "who": "Jonathan",
    "mode": "normal",
-   "text": "¿Tercero? Lucía, eso es un admirador. Y de los serios.",
-   "at": 9.887,
-   "dur": 2.837,
+   "text": "¿Practicar qué? Si ese hombre aparca con los ojos cerrados.",
+   "at": 9.597,
+   "dur": 2.981
+  },
+  {
+   "who": "Begoña",
+   "mode": "normal",
+   "text": "En el aparcamiento del súper. Todas las noches. Con una señora de pelo blanco.",
+   "at": 13.308,
+   "dur": 4.006
+  },
+  {
+   "who": "Jonathan",
+   "mode": "normal",
+   "text": "¡Yo los vi el jueves! Ella le gritaba y él le traía churros.",
+   "at": 18.043,
+   "dur": 2.941,
    "react": [
-    "Sergio"
+    "Begoña"
    ]
   },
   {
-   "who": "Sergio",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Yo lo he visto. El de la mesa catorce. El del jersey de rombos.",
-   "at": 13.454,
-   "dur": 3.184
+   "text": "Dicen que la ha suspendido siete veces para seguir viéndola.",
+   "at": 21.715,
+   "dur": 3.029
   },
   {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "¿El que se sabe la Constitución de memoria? Ese es un partidazo.",
-   "at": 17.368,
-   "dur": 3.328
-  },
-  {
-   "who": "Lucía",
+   "who": "Jonathan",
    "mode": "deleted",
-   "text": "Pues a mí el jersey me parece de mi abuelo.",
-   "at": 21.426,
-   "dur": 2.16
+   "text": "Eso es amor del bueno. O del muy raro.",
+   "at": 25.474,
+   "dur": 2.04
   },
   {
-   "who": "Sergio",
-   "mode": "normal",
-   "text": "Y hoy ha dejado una nota. Pone: «Por favor, no puedo más».",
-   "at": 24.316,
-   "dur": 3.007
-  },
-  {
-   "who": "Amparo",
+   "who": "Begoña",
    "mode": "shout",
-   "text": "¡¡Que está enamorado hasta las trancas!!",
-   "at": 28.202,
-   "dur": 2.027,
+   "text": "¡Siete suspensos por amor y a mí no me da ni una clase extra!",
+   "at": 28.394,
+   "dur": 3.132,
    "react": [
-    "Lucía",
-    "Sergio"
+    "Jonathan"
    ]
   },
   {
-   "who": "Lucía",
+   "who": "Profe Luismi",
    "mode": "normal",
-   "text": "Voy a hablar con él ahora mismo. Deseadme suerte.",
-   "at": 30.959,
-   "dur": 2.622
+   "text": "Buenas noches. Veo que ha salido el tema.",
+   "at": 32.256,
+   "dur": 2.368
   },
   {
-   "who": "Lucía",
+   "who": "Profe Luismi",
    "mode": "normal",
-   "text": "Vale. No es amor. Dice que ronco encima del temario.",
-   "at": 34.311,
-   "dur": 2.789
+   "text": "La señora es mi madre. Ochenta y dos años y cabezota como ella sola.",
+   "at": 35.354,
+   "dur": 4.245
   },
   {
-   "who": "Lucía",
+   "who": "Profe Luismi",
    "mode": "normal",
-   "text": "Los cafés son para que no me duerma. Lleva un mes sin poder estudiar.",
-   "at": 37.83,
-   "dur": 3.548
+   "text": "Esta mañana ha aprobado el práctico. A la primera.",
+   "at": 40.329,
+   "dur": 2.816
   },
   {
-   "who": "Sergio",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Pues que conste: yo creía que el ruido era la fotocopiadora.",
-   "at": 42.108,
-   "dur": 3.186
+   "text": "¿A la primera? ¿Y los siete suspensos?",
+   "at": 43.875,
+   "dur": 1.92
+  },
+  {
+   "who": "Profe Luismi",
+   "mode": "normal",
+   "text": "Esos son los tuyos, Begoña.",
+   "at": 46.525,
+   "dur": 1.681
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías dejado un café o unos tapones?",
-  "at": 45.674
+  "text": "¿Cuántas veces suspendiste tú el práctico?",
+  "at": 48.586
  },
- "duration": 49.41,
- "group": "Opositores Sala 2 📖",
- "theme": "cielo",
+ "duration": 52.15,
+ "group": "Autoescuela Tía Pili 🚗",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lucía",
-   "color": "#d6336c",
-   "voz": "chica"
+   "name": "Begoña",
+   "color": "#e0457a",
+   "voz": "mujer"
   },
   {
-   "name": "Sergio",
-   "color": "#1c7ed6",
+   "name": "Jonathan",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Amparo",
-   "color": "#e8590c",
-   "voz": "mujer"
+   "name": "Profe Luismi",
+   "color": "#1f8f6a",
+   "voz": "hombre"
   }
  ]
 }
