@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La piscina secreta del chalet 4",
+  "mood": "noche",
+  "barrio": "la-urba",
+  "cast": ["lola", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En la urbanización nadie duerme desde que la del chalet cuatro hizo una piscina."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... piscina nueva, con luces, y nunca se baña nadie.", "bubble": "¡NADIE!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "text": "Pues está clarísimo. Ahí dentro cría peces carísimos.", "bubble": "¡PECES!"},
+    {"who": "carmen", "to": "rosi", "text": "¿Peces? Por favor. Eso es para un cocodrilo, Rosi.", "bubble": "¡COCODRILO!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Y anoche midió el agua con una regla. Dos veces.", "bubble": "¡DOS VECES!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "text": "Eso es que va a ser una piscina olímpica. Para el marido.", "bubble": "¡OLÍMPICA!"},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que no, que la llena para huir del barrio en submarino!!", "bubble": "¡SUBMARINO!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Entonces la vecina salió al jardín. Y colgó un cartel junto al agua."},
+    {"who": "lola", "to": "carmen", "text": "Carmen... pone «Solo palomas. Y dejad en paz mis enanitos».", "bubble": "¡PARA NOSOTRAS!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "to": "lola", "text": "O sea, que la ha hecho para que no nos bañemos en su fuente."},
+    {"who": "carmen", "text": "Pues yo sin flotador no me meto. Que eso cubre un dedo entero."}
+  ],
+  "outro": "¿Y tú, qué creías que había en la piscina?"
+}
