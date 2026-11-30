@@ -1,5 +1,5 @@
 {
- "title": "Alguien ha tocado el belén de la abuela",
+ "title": "El café con corazón que aparece en la biblioteca",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, a las doce menos dos. Llega una foto al grupo de los primos.",
+   "text": "Lunes, ocho y diez. En la biblioteca alguien deja un café... y no es para cualquiera.",
    "at": 0.35,
-   "dur": 3.392
+   "dur": 4.416
   },
   {
-   "who": "Marisa",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "¿Quién ha tocado el belén de la abuela? Mirad bien la foto.",
-   "at": 4.472,
-   "dur": 2.855
+   "text": "Otra vez. Tercer café en mi mesa. Con un corazón dibujado en la tapa.",
+   "at": 5.496,
+   "dur": 3.661
   },
   {
-   "who": "Adri",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Pero si está como siempre... Ay, no. El camello.",
-   "at": 8.057,
-   "dur": 2.269
-  },
-  {
-   "who": "Marisa",
-   "mode": "normal",
-   "text": "El camello es un dinosaurio. Y el niño Jesús lleva casco.",
-   "at": 11.055,
-   "dur": 3.328,
+   "text": "¿Tercero? Lucía, eso es un admirador. Y de los serios.",
+   "at": 9.887,
+   "dur": 2.837,
    "react": [
-    "Adri"
+    "Sergio"
    ]
   },
   {
-   "who": "Tía Concha",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "Cuarenta años montándolo igual. Si se entera, nos deshereda a todos.",
-   "at": 15.113,
-   "dur": 4.248
+   "text": "Yo lo he visto. El de la mesa catorce. El del jersey de rombos.",
+   "at": 13.454,
+   "dur": 3.184
   },
   {
-   "who": "Adri",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Yo digo que fue el primo Rober. El año pasado se comió el musgo.",
-   "at": 20.091,
-   "dur": 3.518
+   "text": "¿El que se sabe la Constitución de memoria? Ese es un partidazo.",
+   "at": 17.368,
+   "dur": 3.328
   },
   {
-   "who": "Marisa",
+   "who": "Lucía",
    "mode": "deleted",
-   "text": "Yo creo que fue la tía Concha, que no ve tres en un burro.",
-   "at": 24.339,
-   "dur": 2.965
+   "text": "Pues a mí el jersey me parece de mi abuelo.",
+   "at": 21.426,
+   "dur": 2.16
   },
   {
-   "who": "Tía Concha",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "Te he leído, Marisa. Lo he leído todo.",
-   "at": 28.034,
-   "dur": 2.261
+   "text": "Y hoy ha dejado una nota. Pone: «Por favor, no puedo más».",
+   "at": 24.316,
+   "dur": 3.007
   },
   {
-   "who": "Adri",
+   "who": "Amparo",
    "mode": "shout",
-   "text": "¡¡Que los Reyes Magos ahora van en patinete!!",
-   "at": 31.175,
-   "dur": 2.354,
+   "text": "¡¡Que está enamorado hasta las trancas!!",
+   "at": 28.202,
+   "dur": 2.027,
    "react": [
-    "Marisa",
-    "Tía Concha"
+    "Lucía",
+    "Sergio"
    ]
   },
   {
-   "who": "Tía Concha",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "He llamado a la abuela. Dice que ha sido ella, que se aburría.",
-   "at": 34.259,
-   "dur": 3.388
+   "text": "Voy a hablar con él ahora mismo. Deseadme suerte.",
+   "at": 30.959,
+   "dur": 2.622
   },
   {
-   "who": "Tía Concha",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Lo ha presentado al concurso del ayuntamiento. Y va primera.",
-   "at": 38.378,
-   "dur": 3.521
+   "text": "Vale. No es amor. Dice que ronco encima del temario.",
+   "at": 34.311,
+   "dur": 2.789
   },
   {
-   "who": "Adri",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Vale. Pues devuelvo el buey, que lo llevo de llavero desde dos mil diecinueve.",
-   "at": 42.629,
-   "dur": 3.715
+   "text": "Los cafés son para que no me duerma. Lleva un mes sin poder estudiar.",
+   "at": 37.83,
+   "dur": 3.548
+  },
+  {
+   "who": "Sergio",
+   "mode": "normal",
+   "text": "Pues que conste: yo creía que el ruido era la fotocopiadora.",
+   "at": 42.108,
+   "dur": 3.186
   }
  ],
  "outro": {
-  "text": "¿Tú habrías dejado el belén moderno de la abuela?",
-  "at": 46.723
+  "text": "¿Tú le habrías dejado un café o unos tapones?",
+  "at": 45.674
  },
- "duration": 50.56,
- "group": "Primos Navidad 🎄",
- "theme": "chicle",
+ "duration": 49.41,
+ "group": "Opositores Sala 2 📖",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Marisa",
-   "color": "#c92a2a",
-   "voz": "mujer"
+   "name": "Lucía",
+   "color": "#d6336c",
+   "voz": "chica"
   },
   {
-   "name": "Adri",
-   "color": "#1971c2",
+   "name": "Sergio",
+   "color": "#1c7ed6",
    "voz": "chico"
   },
   {
-   "name": "Tía Concha",
-   "color": "#2f9e44",
-   "voz": "abuela"
+   "name": "Amparo",
+   "color": "#e8590c",
+   "voz": "mujer"
   }
  ]
 }
