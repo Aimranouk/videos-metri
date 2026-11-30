@@ -1,0 +1,91 @@
+{
+  "title": "La reina que desaparecía cada noche",
+  "slug": "tablero",
+  "voces": {
+    "pili": "chica",
+    "torre": "abuela",
+    "caballo": "chico",
+    "rey": "hombre",
+    "reina": "mujer"
+  },
+  "start": 0.2,
+  "cola": 1.3,
+  "lines": [
+    {
+      "who": "pili",
+      "mode": "shout",
+      "text": "¡La reina blanca lleva tres noches sin dormir en el tablero!",
+      "gap": 0.1
+    },
+    {
+      "who": "narrador",
+      "text": "Bar del pueblo, dos de la mañana. Las piezas no duermen. Cotillean.",
+      "gap": 0.1
+    },
+    {
+      "who": "torre",
+      "mode": "whisper",
+      "text": "Yo la vi. Se subió a la barra montada en el caballo.",
+      "gap": 0.1
+    },
+    {
+      "who": "caballo",
+      "text": "¡Eh, que yo solo hago de taxi! En ele, como siempre.",
+      "gap": 0.1
+    },
+    {
+      "who": "pili",
+      "mode": "whisper",
+      "text": "Dicen que va a la mesa del dominó. A ver al seis doble.",
+      "gap": 0.1
+    },
+    {
+      "who": "rey",
+      "mode": "shout",
+      "text": "¡¿Con el seis doble?! ¡¡Si ese encaja con cualquiera!!",
+      "gap": 0.15
+    },
+    {
+      "who": "narrador",
+      "text": "Y justo entonces, por la barra, volvió la reina.",
+      "pausa": 0.1,
+      "gap": 0.1
+    },
+    {
+      "who": "reina",
+      "text": "Tranquilo, cariño. No tengo un lío. Tengo una racha.",
+      "gap": 0.1
+    },
+    {
+      "who": "torre",
+      "text": "¿Una racha de qué?",
+      "gap": 0.1
+    },
+    {
+      "who": "reina",
+      "text": "De dominó. Llevo tres noches ganando a los abuelos del bar.",
+      "gap": 0.1
+    },
+    {
+      "who": "rey",
+      "text": "¿Y qué apostabas, si tú no tienes dinero?",
+      "gap": 0.15
+    },
+    {
+      "who": "reina",
+      "mode": "whisper",
+      "text": "Pues... a ti. Y esta noche he perdido.",
+      "gap": 0.25
+    },
+    {
+      "who": "narrador",
+      "text": "Y desde hoy, en ese tablero, el rey blanco... es una chapa.",
+      "pausa": 0.1,
+      "gap": 0.2
+    },
+    {
+      "who": "narrador",
+      "text": "¿En tu casa qué pieza es una chapa?"
+    }
+  ]
+}

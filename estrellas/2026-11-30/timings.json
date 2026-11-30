@@ -1,0 +1,109 @@
+{
+ "duration": 40.25,
+ "lines": [
+  {
+   "who": "pili",
+   "mode": "shout",
+   "text": "¡La reina blanca lleva tres noches sin dormir en el tablero!",
+   "gap": 0.1,
+   "at": 0.2,
+   "dur": 2.956
+  },
+  {
+   "who": "narrador",
+   "text": "Bar del pueblo, dos de la mañana. Las piezas no duermen. Cotillean.",
+   "gap": 0.1,
+   "at": 3.256,
+   "dur": 3.706
+  },
+  {
+   "who": "torre",
+   "mode": "whisper",
+   "text": "Yo la vi. Se subió a la barra montada en el caballo.",
+   "gap": 0.1,
+   "at": 7.062,
+   "dur": 2.855
+  },
+  {
+   "who": "caballo",
+   "text": "¡Eh, que yo solo hago de taxi! En ele, como siempre.",
+   "gap": 0.1,
+   "at": 10.017,
+   "dur": 2.57
+  },
+  {
+   "who": "pili",
+   "mode": "whisper",
+   "text": "Dicen que va a la mesa del dominó. A ver al seis doble.",
+   "gap": 0.1,
+   "at": 12.687,
+   "dur": 2.913
+  },
+  {
+   "who": "rey",
+   "mode": "shout",
+   "text": "¡¿Con el seis doble?! ¡¡Si ese encaja con cualquiera!!",
+   "gap": 0.15,
+   "at": 15.7,
+   "dur": 2.726
+  },
+  {
+   "who": "narrador",
+   "text": "Y justo entonces, por la barra, volvió la reina.",
+   "pausa": 0.1,
+   "gap": 0.1,
+   "at": 18.676,
+   "dur": 2.577
+  },
+  {
+   "who": "reina",
+   "text": "Tranquilo, cariño. No tengo un lío. Tengo una racha.",
+   "gap": 0.1,
+   "at": 21.353,
+   "dur": 2.833
+  },
+  {
+   "who": "torre",
+   "text": "¿Una racha de qué?",
+   "gap": 0.1,
+   "at": 24.285,
+   "dur": 1.176
+  },
+  {
+   "who": "reina",
+   "text": "De dominó. Llevo tres noches ganando a los abuelos del bar.",
+   "gap": 0.1,
+   "at": 25.562,
+   "dur": 3.176
+  },
+  {
+   "who": "rey",
+   "text": "¿Y qué apostabas, si tú no tienes dinero?",
+   "gap": 0.15,
+   "at": 28.838,
+   "dur": 2.197
+  },
+  {
+   "who": "reina",
+   "mode": "whisper",
+   "text": "Pues... a ti. Y esta noche he perdido.",
+   "gap": 0.25,
+   "at": 31.185,
+   "dur": 1.915
+  },
+  {
+   "who": "narrador",
+   "text": "Y desde hoy, en ese tablero, el rey blanco... es una chapa.",
+   "pausa": 0.1,
+   "gap": 0.2,
+   "at": 33.451,
+   "dur": 3.072
+  },
+  {
+   "who": "narrador",
+   "text": "¿En tu casa qué pieza es una chapa?",
+   "at": 36.723,
+   "dur": 2.027
+  }
+ ]
+}
