@@ -1,140 +1,156 @@
 {
- "title": "El carrito de bebé que Doña Amparo tapa cada tarde",
+ "title": "La única casa rosa del pueblo blanco",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
+  "paco",
+  "lola",
   "mari"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Doña Amparo tiene setenta años. Y cada tarde pasea un carrito de bebé.",
+   "text": "En un pueblo donde todo es blanco, una casa amaneció rosa chicle.",
    "at": 0.35,
-   "dur": 4.095
+   "dur": 3.731
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni... el carrito va tapado. Siempre tapado.",
-   "at": 4.975,
-   "dur": 2.344,
-   "to": "toni",
+   "text": "Lola... la casa de la Engracia. Rosa. De la noche a la mañana.",
+   "at": 4.611,
+   "dur": 2.943,
+   "to": "lola",
    "bubble": {
-    "text": "¿TAPADO?",
-    "over": "toni"
+    "text": "¡ROSA!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Yo he oído que dentro hay un nieto secreto.",
-   "at": 7.499,
-   "dur": 2.27,
-   "to": "rosi",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, la Engracia ha pintado la casa. Eso es que deja al Ramiro.",
+   "at": 8.084,
+   "dur": 3.324,
+   "to": "mari",
    "bubble": {
-    "text": "¡NIETO!",
-    "over": "rosi"
-   }
+    "text": "¡LO DEJA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
    "who": "mari",
-   "mode": "whisper",
-   "text": "Nieto no. Que me lo ha dicho la del quiosco: es suyo.",
-   "at": 10.299,
-   "dur": 2.367,
-   "to": "toni",
+   "mode": "normal",
+   "text": "Dejarlo es poco. El rosa es reclamo. Va a abrir un bar en casa.",
+   "at": 11.588,
+   "dur": 3.21,
+   "to": "paco",
    "bubble": {
-    "text": "¡SUYO!",
-    "over": "toni"
+    "text": "¡UN BAR!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿A los setenta? Pues el carrito pesa como para tres.",
-   "at": 12.846,
-   "dur": 2.61,
+   "text": "¿Un bar? Pues me han dicho que con karaoke y todo.",
+   "at": 14.978,
+   "dur": 2.321,
+   "to": "mari",
    "bubble": {
-    "text": "¿TRES?",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Trillizos!! ¡¡Doña Amparo ha tenido trillizos!!",
-   "at": 15.786,
-   "dur": 2.283,
-   "bubble": {
-    "text": "¡TRILLIZOS!",
-    "over": "toni"
+    "text": "¡KARAOKE!",
+    "over": "mari"
    },
    "react": [
-    "rosi",
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "shout",
+   "text": "¡¡Y el Ramiro lleva tres noches durmiendo en el gallinero!!",
+   "at": 17.629,
+   "dur": 2.769,
+   "bubble": {
+    "text": "¡ESCÁNDALO!",
+    "over": "lola"
+   },
+   "react": [
+    "paco",
     "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces sopla el viento. Y la manta sale volando.",
-   "at": 18.249,
-   "dur": 2.795
+   "text": "Entonces la Engracia sale a la puerta con un cubo de pintura.",
+   "at": 20.578,
+   "dur": 3.456
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "Rosi... eso no son bebés. Son tres barras de pan.",
-   "at": 21.223,
-   "dur": 2.446,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡PAN!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni"
-   ]
+   "mode": "whisper",
+   "text": "Paco, pregúntale tú, que tienes más cara que espalda.",
+   "at": 24.564,
+   "dur": 2.656,
+   "to": "paco"
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y mira adónde va. Al parque de enfrente. A darle de comer a otras palomas.",
-   "at": 23.85,
-   "dur": 4.014,
+   "text": "Dice que el Ramiro rompió las gafas y no encuentra su casa.",
+   "at": 27.4,
+   "dur": 3.067,
+   "to": "lola",
    "bubble": {
-    "text": "¡TRAICIÓN!",
-    "over": "rosi"
+    "text": "¡SIN GAFAS!",
+    "over": "lola"
    },
    "react": [
-    "toni",
+    "lola",
     "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Treinta años de migas... y nos pone los cuernos con las del otro parque.",
-   "at": 28.043,
-   "dur": 3.571
+   "text": "¿Y lo del gallinero?",
+   "at": 30.647,
+   "dur": 1.019,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Que se metió en el de la vecina creyendo que era su cama.",
+   "at": 31.846,
+   "dur": 2.794,
+   "to": "lola"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Cuarenta años casados y prefiere pintar la casa a ir a la óptica.",
+   "at": 34.82,
+   "dur": 3.427
   }
  ],
  "outro": {
-  "text": "¿Tú perdonarías a Doña Amparo?",
-  "at": 31.994
+  "text": "¿Tú qué habrías pensado de la casa rosa?",
+  "at": 38.627
  },
- "duration": 35.07
+ "duration": 42.02
 }
