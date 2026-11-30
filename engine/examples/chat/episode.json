@@ -1,5 +1,5 @@
 {
- "title": "Pillamos a Fermín en la academia de enfrente",
+ "title": "El cantante secreto de las fiestas del pueblo",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 22:41. Alguien de la clase de salsa manda una foto borrosa.",
+   "text": "Hoy, 7:52. Llega un audio misterioso al grupo de las fiestas.",
    "at": 0.35,
-   "dur": 4.693
+   "dur": 4.051
   },
   {
-   "who": "Toñi",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Mi pareja de baile, Fermín, lleva tres jueves faltando. Mirad dónde estaba.",
-   "at": 5.773,
-   "dur": 4.224
+   "text": "¿Lo habéis oído? El alcalde trae un cantante secreto a las fiestas.",
+   "at": 5.131,
+   "dur": 3.731
   },
   {
-   "who": "Puri",
+   "who": "Quique",
    "mode": "normal",
-   "text": "¡Ay, Dios! Entrando en la academia de enfrente. La de tango.",
-   "at": 10.727,
-   "dur": 3.328,
+   "text": "¡¿Secreto?! Seguro que es alguien de la tele.",
+   "at": 9.592,
+   "dur": 2.141,
    "react": [
-    "Josete"
+    "Rocío"
    ]
   },
   {
-   "who": "Josete",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Eso es traición, Toñi. En salsa eso no se perdona.",
-   "at": 14.785,
-   "dur": 2.808
+   "text": "Dicen que llega en helicóptero y aterriza en la era.",
+   "at": 12.463,
+   "dur": 2.686
   },
   {
-   "who": "Puri",
+   "who": "Quique",
+   "mode": "normal",
+   "text": "Mi primo dice que cobra lo que vale el polideportivo entero.",
+   "at": 15.879,
+   "dur": 3.168
+  },
+  {
+   "who": "Rocío",
    "mode": "deleted",
-   "text": "Yo siempre dije que Fermín tenía caderas de tango.",
-   "at": 18.323,
-   "dur": 3.025
+   "text": "Yo he oído que es el ex de la alcaldesa.",
+   "at": 19.777,
+   "dur": 2.111
   },
   {
-   "who": "Toñi",
-   "mode": "normal",
-   "text": "Esta noche le sigo. Con gafas de sol y gorro.",
-   "at": 22.078,
-   "dur": 2.411
-  },
-  {
-   "who": "Josete",
-   "mode": "normal",
-   "text": "Voy contigo. Llevo los prismáticos de mi abuelo.",
-   "at": 25.219,
-   "dur": 2.617
-  },
-  {
-   "who": "Toñi",
+   "who": "Quique",
    "mode": "shout",
-   "text": "¡¡Está bailando tango PEGADITO a la profesora de enfrente!!",
-   "at": 28.716,
-   "dur": 2.987,
+   "text": "¡¡Han vendido el tractor del ayuntamiento para pagarle!!",
+   "at": 22.768,
+   "dur": 2.613,
    "react": [
-    "Puri",
-    "Josete"
+    "Rocío",
+    "Abuelo Eusebio"
    ]
   },
   {
-   "who": "Josete",
+   "who": "Abuelo Eusebio",
    "mode": "normal",
-   "text": "Toñi... esa profesora lleva peluca. Y las zapatillas de Yolanda.",
-   "at": 32.433,
-   "dur": 3.321
+   "text": "A ver, criaturas. El audio era mío.",
+   "at": 26.111,
+   "dur": 2.325
   },
   {
-   "who": "Yolanda",
+   "who": "Abuelo Eusebio",
    "mode": "normal",
-   "text": "Vale. Soy yo. Los martes salsa, los jueves tango. Doble sueldo.",
-   "at": 36.484,
-   "dur": 3.104
+   "text": "El cantante soy yo. El alcalde me deja cantar una ranchera.",
+   "at": 29.166,
+   "dur": 3.721
   },
   {
-   "who": "Yolanda",
+   "who": "Abuelo Eusebio",
    "mode": "normal",
-   "text": "Y Fermín aprende tango para sorprenderte en el concurso. Disimula.",
-   "at": 40.318,
-   "dur": 3.613
+   "text": "El helicóptero es el de mi nieto, teledirigido. Y el tractor está en el taller.",
+   "at": 33.616,
+   "dur": 4.57
   },
   {
-   "who": "Toñi",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Pues llega tarde. Yo llevo un mes yendo a bachata a escondidas.",
-   "at": 44.661,
-   "dur": 3.307
+   "text": "Ay, Eusebio... que ya he vendido doscientas entradas a cinco euros.",
+   "at": 38.916,
+   "dur": 3.541
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías seguido con prismáticos?",
-  "at": 48.348
+  "text": "¿Tú habrías pagado por ver al cantante secreto?",
+  "at": 42.837
  },
- "duration": 51.68,
- "group": "Salsa los Jueves 💃",
- "theme": "cielo",
+ "duration": 46.66,
+ "group": "Comisión Fiestas 🎉",
+ "theme": "menta",
  "members": [
   {
-   "name": "Toñi",
-   "color": "#c2255c",
+   "name": "Rocío",
+   "color": "#d6336c",
    "voz": "mujer"
   },
   {
-   "name": "Puri",
-   "color": "#e8590c",
-   "voz": "abuela"
-  },
-  {
-   "name": "Josete",
-   "color": "#1971c2",
+   "name": "Quique",
+   "color": "#1c7ed6",
    "voz": "chico"
   },
   {
-   "name": "Yolanda",
-   "color": "#5f3dc4",
-   "voz": "chica"
+   "name": "Abuelo Eusebio",
+   "color": "#2b8a3e",
+   "voz": "abuelo"
   }
  ]
 }
