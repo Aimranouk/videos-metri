@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Confesión en el grupo del curro: el táper de Ramón",
+  "group": "Curro 3ª planta 💼",
+  "theme": "noche",
+  "members": [
+    {"name": "Noelia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Andrés", "color": "#1f8f6a", "voz": "hombre"},
+    {"name": "Ramón", "color": "#2d7be0", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Medianoche. Alguien confiesa un crimen en el grupo del trabajo."},
+    {"who": "Noelia", "text": "Tengo que confesar algo. El táper de lentejas que falta... fui yo."},
+    {"who": "Andrés", "text": "¿El de Ramón? ¡Si lleva una semana revisando las cámaras!", "react": ["Noelia"]},
+    {"who": "Noelia", "text": "Y no solo ese. Llevo dos años comiéndome sus tápers."},
+    {"who": "Andrés", "text": "¿Dos años? Ramón decía que su mujer le ponía poquita comida."},
+    {"who": "Noelia", "mode": "deleted", "text": "Es que su mujer cocina de restaurante, Andrés."},
+    {"who": "Andrés", "text": "Noelia... Ramón está en este grupo. Y está escribiendo."},
+    {"who": "Andrés", "mode": "shout", "text": "¡¡Ramón ha leído todo y está escribiendo!!", "react": ["Noelia"]},
+    {"who": "Ramón", "text": "Lo sé desde el primer táper, Noelia."},
+    {"who": "Ramón", "text": "Por eso mi mujer lleva dos años cocinando para dos."},
+    {"who": "Ramón", "text": "Mañana toca cocido. Y esta vez, el pan lo traes tú."}
+  ],
+  "outro": "¿Tú le habrías perdonado los tápers a Noelia?"
+}
