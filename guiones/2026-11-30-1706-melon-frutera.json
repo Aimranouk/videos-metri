@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La frutera le habla a un melón cada noche",
+  "mood": "noche",
+  "barrio": "el-mercado",
+  "cast": ["rosi", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Llevamos una semana vigilando a la frutera. Y lo de anoche no tiene nombre."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen, apunta. Al cerrar, saca un melón y le habla bajito.", "bubble": "¡AL MELÓN!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Ese melón no lo vende nunca. Lo tiene apartado con un lazo.", "bubble": "¡CON LAZO!"},
+    {"who": "rosi", "to": "paco", "text": "Y anoche le dijo: «mañana es el gran día, no me falles».", "react": ["paco"]},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Yo la vi darle un beso. En la corteza, Rosi. Con los ojos cerrados.", "bubble": "¡UN BESO!", "react": ["rosi", "carmen"]},
+    {"who": "carmen", "text": "Pista final: el pescadero de enfrente se ha puesto colonia."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Caso resuelto: la frutera deja al pescadero por un melón!!", "bubble": "¡POR UN MELÓN!", "react": ["carmen", "paco"]},
+    {"who": "narrador", "text": "A la mañana siguiente, la frutera se arrodilló delante del puesto de pescado."},
+    {"who": "carmen", "to": "rosi", "text": "Rosi... le ha pedido matrimonio. El melón lleva el anillo dentro.", "bubble": "¡LE PIDE!", "react": ["rosi", "paco"]},
+    {"who": "rosi", "to": "carmen", "text": "O sea, que el melón era el ensayo."},
+    {"who": "paco", "text": "Pues el pescadero lleva un mes ensayando el «sí» con una merluza."}
+  ],
+  "outro": "¿Tú con qué ensayarías una pedida?"
+}
