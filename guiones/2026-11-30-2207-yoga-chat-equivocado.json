@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La profe de yoga se equivoca de chat",
+  "group": "Yoga Centro Cívico 🧘",
+  "theme": "cielo",
+  "members": [
+    {"name": "Gema", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Paqui", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Rubén", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Siete de la mañana. La profe de yoga escribe... en el chat equivocado."},
+    {"who": "Gema", "text": "Ya está decidido. Mañana se lo digo a Rubén: lo nuestro se acaba."},
+    {"who": "Paqui", "text": "Gema, cariño... que esto es el grupo de yoga.", "react": ["Rubén"]},
+    {"who": "Gema", "mode": "deleted", "text": "Ay, perdón, era para mi hermana."},
+    {"who": "Rubén", "text": "Ya lo he leído, Gema. ¿Qué es eso de lo nuestro?"},
+    {"who": "Paqui", "text": "Rubén, un mes poniendo las esterillas juntas. Lo sabe todo el centro cívico."},
+    {"who": "Rubén", "text": "¡Que yo solo voy por el estiramiento de espalda!"},
+    {"who": "Paqui", "mode": "shout", "text": "¡¡Gema deja a Rubén y ni sabíamos que salían!!", "react": ["Rubén"]},
+    {"who": "Gema", "text": "Que no, Paqui. Lo que se acaba es su clase de prueba gratis."},
+    {"who": "Gema", "text": "Rubén lleva seis meses viniendo y no ha pagado ni una cuota."},
+    {"who": "Rubén", "text": "Hombre... yo pensaba que era una prueba muy larga."},
+    {"who": "Paqui", "text": "Tranquila, Gema. Yo tampoco pago. Vengo solo por Rubén."}
+  ],
+  "outro": "¿Tú habrías pagado la cuota de Rubén?"
+}
