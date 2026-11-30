@@ -1,7 +1,7 @@
 {
- "title": "El panadero que cava de noche en la alameda",
+ "title": "El portero que dice «amore mío» cada mañana",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
   "paco",
@@ -9,24 +9,24 @@
   "mari"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres de la mañana en la alameda. Y el panadero del pueblo, con una linterna.",
+   "text": "Cada mañana a las ocho, el portero sale al balcón y susurra lo mismo.",
    "at": 0.35,
-   "dur": 3.84
+   "dur": 3.87
   },
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Lola... Fermín, el panadero, viene cada noche con una pala.",
-   "at": 4.72,
-   "dur": 3.017,
+   "text": "Lola... Don Julián sale al balcón y dice «amore mío». Todos los días.",
+   "at": 4.75,
+   "dur": 3.587,
    "to": "lola",
    "bubble": {
-    "text": "¡UNA PALA!",
+    "text": "¡AMORE!",
     "over": "lola"
    },
    "react": [
@@ -36,87 +36,39 @@
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Y cuenta los árboles. Uno, dos, tres... y lo apunta en una libreta.",
-   "at": 7.917,
-   "dur": 3.404,
+   "text": "¿Amore? Si Don Julián lleva cuarenta años soltero.",
+   "at": 8.517,
+   "dur": 2.567,
    "to": "mari",
    "bubble": {
-    "text": "¡LIBRETA!",
+    "text": "¡SOLTERO!",
     "over": "mari"
    }
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Pala, libreta, de madrugada... Caso claro: está cavando algo.",
-   "at": 11.501,
-   "dur": 3.02,
+   "text": "Y se ha comprado un sombrero. Y colonia. Del bote grande.",
+   "at": 11.264,
+   "dur": 2.835,
    "bubble": {
-    "text": "¡CAVANDO!",
+    "text": "¡COLONIA!",
     "over": "mari"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y esta mañana el pan sabía a tierra. Yo no digo nada.",
-   "at": 14.701,
-   "dur": 2.859,
-   "bubble": {
-    "text": "¡TIERRA!",
-    "over": "paco"
    },
    "react": [
-    "mari"
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari... la alameda acaba justo detrás del banco del pueblo.",
-   "at": 18.089,
-   "dur": 2.834,
+   "text": "Y ayer le oí decir: «el sábado nos vamos juntos a Nápoles».",
+   "at": 14.63,
+   "dur": 3.258,
    "to": "mari",
    "bubble": {
-    "text": "¡EL BANCO!",
+    "text": "¡NÁPOLES!",
     "over": "mari"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Fermín está haciendo un túnel para atracar el banco!!",
-   "at": 21.253,
-   "dur": 2.338,
-   "bubble": {
-    "text": "¡¡ATRACO!!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Las tres palomas bajan en picado. Y encuentran a Fermín... en un banco.",
-   "at": 23.771,
-   "dur": 3.947
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "En este banco. El de madera. Tallando un corazón con la pala.",
-   "at": 27.898,
-   "dur": 3.114,
-   "bubble": {
-    "text": "¡UN CORAZÓN!",
-    "over": "paco"
    },
    "react": [
     "lola",
@@ -125,33 +77,87 @@
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Cincuenta años con la Pura. ¡Es la sorpresa de su aniversario!",
-   "at": 31.192,
-   "dur": 3.419,
+   "mode": "shout",
+   "text": "¡¡Don Julián se fuga a Italia con una amante secreta!!",
+   "at": 18.217,
+   "dur": 2.663,
    "bubble": {
-    "text": "¡QUÉ AMOR!",
+    "text": "¡¡SE FUGA!!",
     "over": "lola"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "El sábado, Don Julián sale del portal con una maleta. Y una jaula vacía.",
+   "at": 21.06,
+   "dur": 4.096
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Una jaula? ¿Para qué quiere una jaula para irse a Nápoles?",
+   "at": 25.336,
+   "dur": 2.852,
+   "bubble": {
+    "text": "¡UNA JAULA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Vale, lo confieso. Amore es una paloma mensajera. Y es mi prima.",
+   "at": 28.368,
+   "dur": 3.238,
+   "bubble": {
+    "text": "¡MI PRIMA!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Tu prima se va a Italia con el portero y tú callada?",
+   "at": 31.786,
+   "dur": 2.763,
+   "to": "mari",
+   "bubble": {
+    "text": "¡TRAIDORA!",
+    "over": "mari"
    }
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Precioso. Pero que alguien le diga que esa pala es la del horno.",
-   "at": 34.791,
-   "dur": 3.136,
+   "text": "Hombre, ella ha pillado portero con pensión. Y yo sigo aquí con vosotros.",
+   "at": 34.729,
+   "dur": 3.582,
    "bubble": {
-    "text": "¡LA DEL HORNO!",
+    "text": "¡CON PENSIÓN!",
     "over": "mari"
    },
    "react": [
-    "paco"
+    "paco",
+    "lola"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado en un atraco?",
-  "at": 38.307
+  "text": "¿Tú te irías a Nápoles con el portero?",
+  "at": 38.691
  },
- "duration": 41.66
+ "duration": 42.0
 }
