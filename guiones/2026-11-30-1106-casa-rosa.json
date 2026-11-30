@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La única casa rosa del pueblo blanco",
+  "mood": "noche",
+  "barrio": "pueblo-blanco",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En un pueblo donde todo es blanco, una casa amaneció rosa chicle."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... la casa de la Engracia. Rosa. De la noche a la mañana.", "bubble": "¡ROSA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, la Engracia ha pintado la casa. Eso es que deja al Ramiro.", "bubble": "¡LO DEJA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Dejarlo es poco. El rosa es reclamo. Va a abrir un bar en casa.", "bubble": "¡UN BAR!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "¿Un bar? Pues me han dicho que con karaoke y todo.", "bubble": "¡KARAOKE!", "react": ["lola"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Y el Ramiro lleva tres noches durmiendo en el gallinero!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Entonces la Engracia sale a la puerta con un cubo de pintura."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco, pregúntale tú, que tienes más cara que espalda."},
+    {"who": "paco", "to": "lola", "text": "Dice que el Ramiro rompió las gafas y no encuentra su casa.", "bubble": "¡SIN GAFAS!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "paco", "text": "¿Y lo del gallinero?"},
+    {"who": "paco", "to": "lola", "text": "Que se metió en el de la vecina creyendo que era su cama."},
+    {"who": "mari", "text": "Cuarenta años casados y prefiere pintar la casa a ir a la óptica."}
+  ],
+  "outro": "¿Tú qué habrías pensado de la casa rosa?"
+}
