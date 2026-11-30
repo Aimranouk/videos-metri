@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El coche que da 40 vueltas a la rotonda cada noche",
+  "mood": "noche",
+  "barrio": "la-rotonda",
+  "cast": ["mari", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Son las tres de la mañana. Un coche lleva cuarenta vueltas a la rotonda."},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Toni... el coche gris otra vez. Cuarenta vueltas, que las he contado.", "bubble": "¡40 VUELTAS!", "react": ["toni"]},
+    {"who": "toni", "text": "Eso es que se ha perdido. A mi primo le pasa con el GPS."},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe, dicen que el del coche gris va huyendo de alguien.", "bubble": "¡HUYE!", "react": ["pepe"]},
+    {"who": "pepe", "text": "¿Huyendo? Yo he oído que esconde algo en el asiento de atrás.", "react": ["mari", "toni"]},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Lleva una manta... y debajo hay algo que llora.", "bubble": "¡ALGO LLORA!", "react": ["pepe", "toni"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que lleva a alguien escondido en el coche, que lo pare alguien!!", "bubble": "¡ESCÁNDALO!", "react": ["mari", "toni"]},
+    {"who": "narrador", "text": "El coche para junto a la fuente. Se baja el conductor. En pijama."},
+    {"who": "toni", "text": "Es Ramiro, el del cuarto. Y lo que llora... es su bebé."},
+    {"who": "mari", "text": "Dice que el niño solo se duerme dando vueltas a la rotonda."},
+    {"who": "pepe", "text": "Pues el niño ya duerme. El que no duerme es todo el barrio."}
+  ],
+  "outro": "¿Tú también has dado vueltas en coche para dormir a un bebé?"
+}
