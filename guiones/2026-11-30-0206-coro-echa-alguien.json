@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La directora del coro va a echar a alguien mañana",
+  "group": "Coro Las Golondrinas 🎶",
+  "theme": "noche",
+  "members": [
+    {"name": "Celia", "color": "#c2255c", "voz": "mujer"},
+    {"name": "Sonia", "color": "#1971c2", "voz": "chica"},
+    {"name": "Luismi", "color": "#2f9e44", "voz": "chico"},
+    {"name": "Reme", "color": "#e67700", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 01:12. La directora del coro escribe en el grupo. Y se desconecta."},
+    {"who": "Celia", "text": "Mañana, antes del ensayo, os digo quién se va del coro. Lo siento."},
+    {"who": "Sonia", "text": "¿Cómo que quién se va? ¿Nos va a echar a alguien?", "react": ["Reme"]},
+    {"who": "Luismi", "text": "Ayer la vi sacando algo enorme del local. Tapado con una sábana."},
+    {"who": "Reme", "text": "Ay, que es por mí. Desde que me cambié la dentadura, silbo."},
+    {"who": "Sonia", "mode": "deleted", "text": "Es Luismi. Llega tarde y se come los caramelos del atril."},
+    {"who": "Luismi", "text": "Sonia, que lo he leído. Los caramelos se los come Reme."},
+    {"who": "Reme", "mode": "shout", "text": "¡¡Me ha llamado un señor preguntando si se lo llevan hoy o mañana!!", "react": ["Sonia", "Luismi"]},
+    {"who": "Celia", "text": "Perdonad, que me había dormido. El que se va es el piano. Lo he vendido."},
+    {"who": "Celia", "text": "Desde mañana cantamos sin acompañamiento. A pelo."},
+    {"who": "Reme", "text": "Pues sin el piano tapándonos... la que se va soy yo."}
+  ],
+  "outro": "¿Quién creías que se iba del coro?"
+}
