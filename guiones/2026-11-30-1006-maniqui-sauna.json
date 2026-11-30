@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El señor de la sauna que nunca suda",
+  "group": "Gym Titanes 💪 Madrugadores",
+  "theme": "noche",
+  "members": [
+    {"name": "Vanesa", "color": "#c2255c", "voz": "chica"},
+    {"name": "Chema", "color": "#e8590c", "voz": "hombre"},
+    {"name": "Lorena", "color": "#5f3dc4", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, siete y doce de la mañana. En el grupo del gimnasio salta la alarma."},
+    {"who": "Vanesa", "text": "¿Nadie se ha fijado en el señor de la sauna? Está ahí desde las seis."},
+    {"who": "Chema", "text": "Siempre está. Mañana, tarde y noche. Con el mismo albornoz."},
+    {"who": "Vanesa", "text": "Y no suda. NUNCA. Yo salgo hecha un caldo y él fresco como una lechuga.", "react": ["Chema"]},
+    {"who": "Lorena", "text": "Yo le di los buenos días tres veces y ni me miró."},
+    {"who": "Chema", "text": "¿Y si es un espía del gimnasio de enfrente?"},
+    {"who": "Vanesa", "mode": "deleted", "text": "Yo creo que es un fantasma con abono anual."},
+    {"who": "Lorena", "text": "Acabo de entrar. Le he tocado el hombro. Está duro. Y frío."},
+    {"who": "Chema", "mode": "shout", "text": "¡¡¿Cómo que frío?!! ¡¡¿Pero está vivo?!!", "react": ["Vanesa", "Lorena"]},
+    {"who": "Lorena", "text": "Es un maniquí. Lo puso el dueño para que la sauna pareciera llena."},
+    {"who": "Vanesa", "text": "Llevo dos meses metiendo tripa delante de un muñeco."},
+    {"who": "Chema", "text": "Pues mi madre le ha dejado su número en la taquilla."}
+  ],
+  "outro": "¿Tú habrías descubierto que era un maniquí?"
+}
