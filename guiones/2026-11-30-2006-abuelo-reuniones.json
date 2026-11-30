@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El abuelo falta al cocido: abrimos investigación",
+  "group": "Familia Cascales 🍲",
+  "theme": "chicle",
+  "members": [
+    {"name": "Yaiza", "color": "#8a3fd1", "voz": "chica"},
+    {"name": "Tía Reme", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Abuelo Cipriano", "color": "#d9822b", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, diez de la noche. La nieta abre una investigación en el grupo familiar."},
+    {"who": "Yaiza", "text": "Familia, el abuelo lleva tres domingos sin venir al cocido."},
+    {"who": "Tía Reme", "text": "Dice que tiene reuniones. Noventa años y reuniones."},
+    {"who": "Yaiza", "text": "Pista uno: se ha comprado una americana con coderas."},
+    {"who": "Tía Reme", "text": "Pista dos: la vecina le oye gritar por la ventana a las tantas.", "react": ["Yaiza"]},
+    {"who": "Yaiza", "text": "Pista tres: me pidió que le enseñara a ponerse cascos con micro."},
+    {"who": "Tía Reme", "mode": "deleted", "text": "Yo creo que tiene novia. O dos. O un club."},
+    {"who": "Yaiza", "mode": "shout", "text": "¡¡El abuelo tiene una vida secreta y nos ha cambiado por ella!!", "react": ["Tía Reme"]},
+    {"who": "Abuelo Cipriano", "text": "Buenas noches. Me ha llegado todo esto en plena partida."},
+    {"who": "Abuelo Cipriano", "text": "Soy campeón regional de mus por internet. Las reuniones son los torneos."},
+    {"who": "Tía Reme", "text": "¿Y por qué gritas a las tantas, papá?"},
+    {"who": "Abuelo Cipriano", "text": "Porque mi rival va de farol. Es tu marido, Reme. «Haciendo horas extra»."}
+  ],
+  "outro": "¿Quién crees que ganó la partida?"
+}
