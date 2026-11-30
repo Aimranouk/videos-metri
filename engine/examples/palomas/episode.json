@@ -1,141 +1,148 @@
 {
- "title": "La frutera le habla a un melón cada noche",
+ "title": "El farero manda mensajes secretos cada tarde",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "carmen",
-  "paco"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Llevamos una semana vigilando a la frutera. Y lo de anoche no tiene nombre.",
+   "text": "Cada tarde, a las siete en punto, el faro empieza a parpadear raro.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 3.77
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen, apunta. Al cerrar, saca un melón y le habla bajito.",
-   "at": 4.848,
-   "dur": 3.198,
-   "to": "carmen",
+   "text": "Lola... el farero está mandando mensajes con la luz.",
+   "at": 4.65,
+   "dur": 2.659,
+   "to": "lola",
    "bubble": {
-    "text": "¡AL MELÓN!",
-    "over": "carmen"
+    "text": "¡MENSAJES!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Ese melón no lo vende nunca. Lo tiene apartado con un lazo.",
-   "at": 8.226,
-   "dur": 3.586,
-   "to": "rosi",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, que el farero le manda mensajes a un barco.",
+   "at": 7.839,
+   "dur": 2.463,
+   "to": "mari",
    "bubble": {
-    "text": "¡CON LAZO!",
-    "over": "rosi"
-   }
+    "text": "¡A UN BARCO!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y anoche le dijo: «mañana es el gran día, no me falles».",
-   "at": 11.992,
-   "dur": 3.059,
+   "text": "¿Un barco? Eso es un barco pirata, fijo. Lleva tres días sin afeitarse.",
+   "at": 10.482,
+   "dur": 3.741,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Paco, dice Mari que se fuga con unos piratas.",
+   "at": 14.404,
+   "dur": 2.494,
    "to": "paco",
+   "bubble": {
+    "text": "¡PIRATAS!",
+    "over": "paco"
+   },
    "react": [
     "paco"
    ]
   },
   {
    "who": "paco",
-   "mode": "whisper",
-   "text": "Yo la vi darle un beso. En la corteza, Rosi. Con los ojos cerrados.",
-   "at": 15.581,
-   "dur": 3.429,
-   "to": "rosi",
+   "mode": "normal",
+   "text": "Y ayer compró una maleta. Y un loro.",
+   "at": 17.078,
+   "dur": 1.983,
    "bubble": {
-    "text": "¡UN BESO!",
-    "over": "rosi"
+    "text": "¡UN LORO!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pista final: el pescadero de enfrente se ha puesto colonia.",
-   "at": 19.19,
-   "dur": 3.292
-  },
-  {
-   "who": "rosi",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Caso resuelto: la frutera deja al pescadero por un melón!!",
-   "at": 22.812,
-   "dur": 3.193,
+   "text": "¡¡El farero se escapa esta noche a abordar barcos!!",
+   "at": 19.391,
+   "dur": 2.464,
    "bubble": {
-    "text": "¡POR UN MELÓN!",
-    "over": "rosi"
+    "text": "¡SE FUGA!",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "paco"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, la frutera se arrodilló delante del puesto de pescado.",
-   "at": 26.186,
-   "dur": 4.088
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Rosi... le ha pedido matrimonio. El melón lleva el anillo dentro.",
-   "at": 30.454,
-   "dur": 3.535,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡LE PIDE!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi",
-    "paco"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "O sea, que el melón era el ensayo.",
-   "at": 34.168,
-   "dur": 1.846,
-   "to": "carmen"
+   "text": "Paco, que de joven hizo la mili en transmisiones, por fin leyó los destellos.",
+   "at": 22.035,
+   "dur": 4.075
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Pues el pescadero lleva un mes ensayando el «sí» con una merluza.",
-   "at": 36.194,
-   "dur": 3.364
+   "text": "Mari... le está dictando la receta de croquetas al farero de la isla.",
+   "at": 26.289,
+   "dur": 3.45,
+   "to": "mari",
+   "bubble": {
+    "text": "¡CROQUETAS!",
+    "over": "mari"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Y cuál es el ingrediente secreto?",
+   "at": 29.919,
+   "dur": 1.738,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Ni idea. Justo al llegar ahí, se ha fundido la bombilla.",
+   "at": 31.838,
+   "dur": 2.715
   }
  ],
  "outro": {
-  "text": "¿Tú con qué ensayarías una pedida?",
-  "at": 39.939
+  "text": "¿Cuál crees que era el ingrediente secreto?",
+  "at": 34.933
  },
- "duration": 43.14
+ "duration": 38.5
 }
