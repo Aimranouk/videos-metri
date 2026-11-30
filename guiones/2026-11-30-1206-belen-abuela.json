@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien ha tocado el belén de la abuela",
+  "group": "Primos Navidad 🎄",
+  "theme": "chicle",
+  "members": [
+    {"name": "Marisa", "color": "#c92a2a", "voz": "mujer"},
+    {"name": "Adri", "color": "#1971c2", "voz": "chico"},
+    {"name": "Tía Concha", "color": "#2f9e44", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, a las doce menos dos. Llega una foto al grupo de los primos."},
+    {"who": "Marisa", "text": "¿Quién ha tocado el belén de la abuela? Mirad bien la foto."},
+    {"who": "Adri", "text": "Pero si está como siempre... Ay, no. El camello."},
+    {"who": "Marisa", "text": "El camello es un dinosaurio. Y el niño Jesús lleva casco.", "react": ["Adri"]},
+    {"who": "Tía Concha", "text": "Cuarenta años montándolo igual. Si se entera, nos deshereda a todos."},
+    {"who": "Adri", "text": "Yo digo que fue el primo Rober. El año pasado se comió el musgo."},
+    {"who": "Marisa", "mode": "deleted", "text": "Yo creo que fue la tía Concha, que no ve tres en un burro."},
+    {"who": "Tía Concha", "text": "Te he leído, Marisa. Lo he leído todo."},
+    {"who": "Adri", "mode": "shout", "text": "¡¡Que los Reyes Magos ahora van en patinete!!", "react": ["Marisa", "Tía Concha"]},
+    {"who": "Tía Concha", "text": "He llamado a la abuela. Dice que ha sido ella, que se aburría."},
+    {"who": "Tía Concha", "text": "Lo ha presentado al concurso del ayuntamiento. Y va primera."},
+    {"who": "Adri", "text": "Vale. Pues devuelvo el buey, que lo llevo de llavero desde dos mil diecinueve."}
+  ],
+  "outro": "¿Tú habrías dejado el belén moderno de la abuela?"
+}
