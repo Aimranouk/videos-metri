@@ -1,5 +1,5 @@
 {
- "title": "¿Quién mueve el coche de la plaza 3 por las noches?",
+ "title": "Pusimos una cámara para pillar al ladrón de natillas",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 23:58. Alguien escribe en el grupo del garaje. Y adjunta una foto.",
+   "text": "Hoy, 08:03. En el piso compartido alguien ha cruzado la línea.",
    "at": 0.35,
-   "dur": 4.895
+   "dur": 4.245
   },
   {
-   "who": "Germán",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "¿Quién me mueve el coche por las noches? Hoy estaba en la plaza veinte.",
-   "at": 5.975,
-   "dur": 3.669
+   "text": "¿Quién se ha comido MIS natillas? Tenían mi nombre puesto.",
+   "at": 5.325,
+   "dur": 3.234
   },
   {
-   "who": "Pilar",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Germán, tu plaza es la tres. ¿Seguro que no lo dejaste tú ahí?",
-   "at": 10.374,
-   "dur": 3.371
-  },
-  {
-   "who": "Germán",
-   "mode": "normal",
-   "text": "Segurísimo. Y ayer apareció en la rampa. Mirando hacia la calle.",
-   "at": 14.475,
-   "dur": 3.473
-  },
-  {
-   "who": "Pilar",
-   "mode": "normal",
-   "text": "Pues alguien tiene tu llave. Anoche oí un motor a las cuatro.",
-   "at": 18.678,
-   "dur": 3.282
-  },
-  {
-   "who": "Don Anselmo",
-   "mode": "normal",
-   "text": "Yo lo he visto. Uno en pijama de rayas. Con gorro y todo.",
-   "at": 22.69,
-   "dur": 3.371
-  },
-  {
-   "who": "Pilar",
-   "mode": "deleted",
-   "text": "Eso es el del cuarto, que tiene novia en el barrio de al lado.",
-   "at": 26.791,
-   "dur": 3.007
-  },
-  {
-   "who": "Germán",
-   "mode": "shout",
-   "text": "¡¡He visto la cámara y el del pijama lleva MI gorro!!",
-   "at": 30.678,
-   "dur": 2.749,
+   "text": "Yo no. A mí me falta medio queso desde el lunes.",
+   "at": 9.29,
+   "dur": 2.515,
    "react": [
-    "Pilar"
+    "Óscar"
    ]
   },
   {
-   "who": "Don Anselmo",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Germán, hijo... ¿de qué color es tu pijama?",
-   "at": 34.157,
-   "dur": 2.501
+   "text": "Y alguien usa mi pijama. Huele a colonia de señor mayor.",
+   "at": 12.535,
+   "dur": 3.291
   },
   {
-   "who": "Germán",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "De rayas. Azul. Con gorro a juego.",
-   "at": 37.388,
-   "dur": 1.963
+   "text": "Vale. He escondido una cámara en el salón. Esta noche lo pillamos.",
+   "at": 16.555,
+   "dur": 3.219
   },
   {
-   "who": "Germán",
-   "mode": "normal",
-   "text": "Vale. Que nadie diga nada. Soy sonámbulo.",
-   "at": 40.081,
-   "dur": 2.308
+   "who": "Dani",
+   "mode": "deleted",
+   "text": "Óscar, confiesa ya, que te he visto rondando la nevera.",
+   "at": 20.505,
+   "dur": 2.892
   },
   {
-   "who": "Germán",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Y lo peor: aparco mejor dormido que despierto.",
-   "at": 43.119,
-   "dur": 2.706
+   "text": "Dani, que lo he leído. Yo ceno a las siete, como los abuelos.",
+   "at": 24.127,
+   "dur": 3.349
+  },
+  {
+   "who": "Nerea",
+   "mode": "shout",
+   "text": "¡¡A las tres entra alguien con llave y se tumba en el sofá!!",
+   "at": 28.356,
+   "dur": 2.813,
+   "react": [
+    "Dani",
+    "Óscar"
+   ]
+  },
+  {
+   "who": "Nerea",
+   "mode": "normal",
+   "text": "Es el casero. Con el pijama de Óscar. Y con mis natillas.",
+   "at": 31.899,
+   "dur": 2.93
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Pues me acaba de escribir: el mes que viene sube el alquiler.",
+   "at": 35.559,
+   "dur": 3.187
+  },
+  {
+   "who": "Óscar",
+   "mode": "normal",
+   "text": "Normal, chicos. Ahora somos cuatro en el piso.",
+   "at": 39.477,
+   "dur": 2.688
   }
  ],
  "outro": {
-  "text": "¿Tú qué harías si tu vecino conduce dormido por el garaje?",
-  "at": 46.205
+  "text": "¿Qué le haríais vosotros al casero?",
+  "at": 42.545
  },
- "duration": 50.46,
- "group": "Garaje Edificio Olmos 🚗",
- "theme": "menta",
+ "duration": 45.71,
+ "group": "Piso Calle Olivo 4ºB 🔑",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Germán",
-   "color": "#e8590c",
+   "name": "Nerea",
+   "color": "#d6336c",
+   "voz": "chica"
+  },
+  {
+   "name": "Dani",
+   "color": "#1c7ed6",
+   "voz": "chico"
+  },
+  {
+   "name": "Óscar",
+   "color": "#2b8a3e",
    "voz": "hombre"
-  },
-  {
-   "name": "Pilar",
-   "color": "#7048e8",
-   "voz": "mujer"
-  },
-  {
-   "name": "Don Anselmo",
-   "color": "#0c8599",
-   "voz": "abuelo"
   }
  ]
 }
