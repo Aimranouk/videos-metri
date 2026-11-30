@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El portero que dice «amore mío» cada mañana",
+  "mood": "manana",
+  "barrio": "casco-antiguo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana a las ocho, el portero sale al balcón y susurra lo mismo."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Don Julián sale al balcón y dice «amore mío». Todos los días.", "bubble": "¡AMORE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "¿Amore? Si Don Julián lleva cuarenta años soltero.", "bubble": "¡SOLTERO!"},
+    {"who": "mari", "text": "Y se ha comprado un sombrero. Y colonia. Del bote grande.", "bubble": "¡COLONIA!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Y ayer le oí decir: «el sábado nos vamos juntos a Nápoles».", "bubble": "¡NÁPOLES!", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Don Julián se fuga a Italia con una amante secreta!!", "bubble": "¡¡SE FUGA!!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "El sábado, Don Julián sale del portal con una maleta. Y una jaula vacía."},
+    {"who": "paco", "text": "¿Una jaula? ¿Para qué quiere una jaula para irse a Nápoles?", "bubble": "¡UNA JAULA!", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "Vale, lo confieso. Amore es una paloma mensajera. Y es mi prima.", "bubble": "¡MI PRIMA!", "react": ["paco", "lola"]},
+    {"who": "lola", "to": "mari", "text": "¿Tu prima se va a Italia con el portero y tú callada?", "bubble": "¡TRAIDORA!"},
+    {"who": "mari", "text": "Hombre, ella ha pillado portero con pensión. Y yo sigo aquí con vosotros.", "bubble": "¡CON PENSIÓN!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú te irías a Nápoles con el portero?"
+}
