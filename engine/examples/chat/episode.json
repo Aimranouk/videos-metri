@@ -1,5 +1,5 @@
 {
- "title": "La profe de yoga se equivoca de chat",
+ "title": "Confesión en el grupo del curro: el táper de Ramón",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Siete de la mañana. La profe de yoga escribe... en el chat equivocado.",
+   "text": "Medianoche. Alguien confiesa un crimen en el grupo del trabajo.",
    "at": 0.35,
-   "dur": 3.627
+   "dur": 3.349
   },
   {
-   "who": "Gema",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Ya está decidido. Mañana se lo digo a Rubén: lo nuestro se acaba.",
-   "at": 4.707,
+   "text": "Tengo que confesar algo. El táper de lentejas que falta... fui yo.",
+   "at": 4.429,
+   "dur": 3.492
+  },
+  {
+   "who": "Andrés",
+   "mode": "normal",
+   "text": "¿El de Ramón? ¡Si lleva una semana revisando las cámaras!",
+   "at": 8.652,
+   "dur": 3.025,
+   "react": [
+    "Noelia"
+   ]
+  },
+  {
+   "who": "Noelia",
+   "mode": "normal",
+   "text": "Y no solo ese. Llevo dos años comiéndome sus tápers.",
+   "at": 12.406,
+   "dur": 2.836
+  },
+  {
+   "who": "Andrés",
+   "mode": "normal",
+   "text": "¿Dos años? Ramón decía que su mujer le ponía poquita comida.",
+   "at": 15.973,
    "dur": 3.499
   },
   {
-   "who": "Paqui",
-   "mode": "normal",
-   "text": "Gema, cariño... que esto es el grupo de yoga.",
-   "at": 8.935,
-   "dur": 2.509,
-   "react": [
-    "Rubén"
-   ]
-  },
-  {
-   "who": "Gema",
+   "who": "Noelia",
    "mode": "deleted",
-   "text": "Ay, perdón, era para mi hermana.",
-   "at": 12.174,
-   "dur": 1.766
+   "text": "Es que su mujer cocina de restaurante, Andrés.",
+   "at": 20.201,
+   "dur": 2.457
   },
   {
-   "who": "Rubén",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Ya lo he leído, Gema. ¿Qué es eso de lo nuestro?",
-   "at": 14.67,
-   "dur": 2.389
+   "text": "Noelia... Ramón está en este grupo. Y está escribiendo.",
+   "at": 23.388,
+   "dur": 2.88
   },
   {
-   "who": "Paqui",
-   "mode": "normal",
-   "text": "Rubén, un mes poniendo las esterillas juntas. Lo sabe todo el centro cívico.",
-   "at": 17.789,
-   "dur": 4.459
-  },
-  {
-   "who": "Rubén",
-   "mode": "normal",
-   "text": "¡Que yo solo voy por el estiramiento de espalda!",
-   "at": 22.978,
-   "dur": 2.416
-  },
-  {
-   "who": "Paqui",
+   "who": "Andrés",
    "mode": "shout",
-   "text": "¡¡Gema deja a Rubén y ni sabíamos que salían!!",
-   "at": 26.274,
-   "dur": 2.674,
+   "text": "¡¡Ramón ha leído todo y está escribiendo!!",
+   "at": 27.148,
+   "dur": 2.14,
    "react": [
-    "Rubén"
+    "Noelia"
    ]
   },
   {
-   "who": "Gema",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Que no, Paqui. Lo que se acaba es su clase de prueba gratis.",
-   "at": 29.678,
-   "dur": 3.027
+   "text": "Lo sé desde el primer táper, Noelia.",
+   "at": 30.018,
+   "dur": 2.112
   },
   {
-   "who": "Gema",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Rubén lleva seis meses viniendo y no ha pagado ni una cuota.",
-   "at": 33.435,
-   "dur": 3.2
+   "text": "Por eso mi mujer lleva dos años cocinando para dos.",
+   "at": 32.86,
+   "dur": 3.288
   },
   {
-   "who": "Rubén",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Hombre... yo pensaba que era una prueba muy larga.",
-   "at": 37.365,
-   "dur": 2.463
-  },
-  {
-   "who": "Paqui",
-   "mode": "normal",
-   "text": "Tranquila, Gema. Yo tampoco pago. Vengo solo por Rubén.",
-   "at": 40.558,
-   "dur": 3.379
+   "text": "Mañana toca cocido. Y esta vez, el pan lo traes tú.",
+   "at": 36.878,
+   "dur": 3.264
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pagado la cuota de Rubén?",
-  "at": 44.317
+  "text": "¿Tú le habrías perdonado los tápers a Noelia?",
+  "at": 40.523
  },
- "duration": 47.57,
- "group": "Yoga Centro Cívico 🧘",
- "theme": "cielo",
+ "duration": 44.13,
+ "group": "Curro 3ª planta 💼",
+ "theme": "noche",
  "members": [
   {
-   "name": "Gema",
-   "color": "#1f8f6a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Paqui",
+   "name": "Noelia",
    "color": "#e0457a",
-   "voz": "abuela"
+   "voz": "chica"
   },
   {
-   "name": "Rubén",
+   "name": "Andrés",
+   "color": "#1f8f6a",
+   "voz": "hombre"
+  },
+  {
+   "name": "Ramón",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "abuelo"
   }
  ]
 }
