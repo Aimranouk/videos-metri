@@ -1,163 +1,134 @@
 {
- "title": "El portero que dice «amore mío» cada mañana",
+ "title": "El coche que da 40 vueltas a la rotonda cada noche",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "mari",
+  "toni",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana a las ocho, el portero sale al balcón y susurra lo mismo.",
+   "text": "Son las tres de la mañana. Un coche lleva cuarenta vueltas a la rotonda.",
    "at": 0.35,
-   "dur": 3.87
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Lola... Don Julián sale al balcón y dice «amore mío». Todos los días.",
-   "at": 4.75,
-   "dur": 3.587,
-   "to": "lola",
-   "bubble": {
-    "text": "¡AMORE!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Amore? Si Don Julián lleva cuarenta años soltero.",
-   "at": 8.517,
-   "dur": 2.567,
-   "to": "mari",
-   "bubble": {
-    "text": "¡SOLTERO!",
-    "over": "mari"
-   }
+   "dur": 3.968
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "Y se ha comprado un sombrero. Y colonia. Del bote grande.",
-   "at": 11.264,
-   "dur": 2.835,
-   "bubble": {
-    "text": "¡COLONIA!",
-    "over": "mari"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
    "mode": "whisper",
-   "text": "Y ayer le oí decir: «el sábado nos vamos juntos a Nápoles».",
-   "at": 14.63,
-   "dur": 3.258,
-   "to": "mari",
+   "text": "Toni... el coche gris otra vez. Cuarenta vueltas, que las he contado.",
+   "at": 4.848,
+   "dur": 3.173,
+   "to": "toni",
    "bubble": {
-    "text": "¡NÁPOLES!",
-    "over": "mari"
+    "text": "¡40 VUELTAS!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Don Julián se fuga a Italia con una amante secreta!!",
-   "at": 18.217,
-   "dur": 2.663,
+   "who": "toni",
+   "mode": "normal",
+   "text": "Eso es que se ha perdido. A mi primo le pasa con el GPS.",
+   "at": 8.201,
+   "dur": 3.167
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Pepe, dicen que el del coche gris va huyendo de alguien.",
+   "at": 11.898,
+   "dur": 2.829,
+   "to": "pepe",
    "bubble": {
-    "text": "¡¡SE FUGA!!",
-    "over": "lola"
+    "text": "¡HUYE!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Huyendo? Yo he oído que esconde algo en el asiento de atrás.",
+   "at": 14.907,
+   "dur": 3.158,
+   "react": [
+    "mari",
+    "toni"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Lleva una manta... y debajo hay algo que llora.",
+   "at": 18.595,
+   "dur": 2.153,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡ALGO LLORA!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe",
+    "toni"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Que lleva a alguien escondido en el coche, que lo pare alguien!!",
+   "at": 21.078,
+   "dur": 3.166,
+   "bubble": {
+    "text": "¡ESCÁNDALO!",
+    "over": "pepe"
+   },
+   "react": [
+    "mari",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El sábado, Don Julián sale del portal con una maleta. Y una jaula vacía.",
-   "at": 21.06,
-   "dur": 4.096
+   "text": "El coche para junto a la fuente. Se baja el conductor. En pijama.",
+   "at": 24.424,
+   "dur": 3.52
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Una jaula? ¿Para qué quiere una jaula para irse a Nápoles?",
-   "at": 25.336,
-   "dur": 2.852,
-   "bubble": {
-    "text": "¡UNA JAULA!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
+   "text": "Es Ramiro, el del cuarto. Y lo que llora... es su bebé.",
+   "at": 28.124,
+   "dur": 2.595
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Vale, lo confieso. Amore es una paloma mensajera. Y es mi prima.",
-   "at": 28.368,
-   "dur": 3.238,
-   "bubble": {
-    "text": "¡MI PRIMA!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
+   "text": "Dice que el niño solo se duerme dando vueltas a la rotonda.",
+   "at": 30.899,
+   "dur": 3.022
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Tu prima se va a Italia con el portero y tú callada?",
-   "at": 31.786,
-   "dur": 2.763,
-   "to": "mari",
-   "bubble": {
-    "text": "¡TRAIDORA!",
-    "over": "mari"
-   }
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Hombre, ella ha pillado portero con pensión. Y yo sigo aquí con vosotros.",
-   "at": 34.729,
-   "dur": 3.582,
-   "bubble": {
-    "text": "¡CON PENSIÓN!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
+   "text": "Pues el niño ya duerme. El que no duerme es todo el barrio.",
+   "at": 34.101,
+   "dur": 3.369
   }
  ],
  "outro": {
-  "text": "¿Tú te irías a Nápoles con el portero?",
-  "at": 38.691
+  "text": "¿Tú también has dado vueltas en coche para dormir a un bebé?",
+  "at": 37.85
  },
- "duration": 42.0
+ "duration": 42.29
 }
