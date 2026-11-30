@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El zapatero cierra «por motivos de corazón»",
+  "mood": "atardecer",
+  "barrio": "calle-mayor",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Esta tarde, un cartel en la calle Mayor ha dejado a todo el cable sin respirar."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el zapatero cierra. Pone: «por motivos de corazón».", "bubble": "¡CIERRA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, el zapatero se va por amor. Lo pone en el cristal.", "bubble": "¡POR AMOR!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "¿Por amor? Si lleva cuarenta años casado con las suelas."},
+    {"who": "lola", "to": "mari", "text": "Pues la florista de enfrente le guiña el ojo cada mañana.", "bubble": "¡LA FLORISTA!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Y ayer le regaló un clavel. Un clavel, Mari. Rojo.", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que se fugan juntos esta noche en la furgoneta del pan!!", "bubble": "¡SE FUGAN!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Mari bajó a leer el cartel de cerca. Esta vez, con gafas."},
+    {"who": "mari", "to": "paco", "text": "Paco... pone «por motivos de colchón». Va a vender colchones.", "bubble": "¡COLCHÓN!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "Es que yo sin gafas leo lo que me da la gana."},
+    {"who": "lola", "text": "Pues la florista, que se lo creyó, ya ha hecho la maleta."}
+  ],
+  "outro": "¿Tú también lo habrías leído así?"
+}

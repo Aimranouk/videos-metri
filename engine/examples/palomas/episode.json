@@ -1,47 +1,32 @@
 {
- "title": "«¡Nos ha tocado!» gritó la panadera de la cuesta",
+ "title": "El zapatero cierra «por motivos de corazón»",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "lola"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un solo grito desde la panadería, y la cuesta entera perdió la cabeza.",
+   "text": "Esta tarde, un cartel en la calle Mayor ha dejado a todo el cable sin respirar.",
    "at": 0.35,
-   "dur": 3.755
+   "dur": 4.395
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe... la Puri ha gritado «¡nos ha tocado!» con el delantal puesto.",
-   "at": 4.635,
-   "dur": 3.499,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡NOS HA TOCADO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿La lotería? ¡Si media cuesta lleva participaciones de su panadería!",
-   "at": 8.314,
-   "dur": 3.781,
+   "text": "Lola... el zapatero cierra. Pone: «por motivos de corazón».",
+   "at": 5.275,
+   "dur": 2.874,
    "to": "lola",
    "bubble": {
-    "text": "¡LA LOTERÍA!",
+    "text": "¡CIERRA!",
     "over": "lola"
    },
    "react": [
@@ -51,114 +36,109 @@
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Pues Tomás ha dejado la furgoneta del butano en mitad de la cuesta.",
-   "at": 12.625,
-   "dur": 3.52,
-   "to": "carmen",
+   "text": "Mari, el zapatero se va por amor. Lo pone en el cristal.",
+   "at": 8.678,
+   "dur": 2.959,
+   "to": "mari",
    "bubble": {
-    "text": "¡SE JUBILA!",
-    "over": "carmen"
+    "text": "¡POR AMOR!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y la Encarni ha llamado a su jefe para cantarle las cuarenta.",
-   "at": 16.325,
-   "dur": 3.49,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡DIMITE!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe",
-    "lola"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Yo he encargado un jamón entero. Del caro, del de pata negra.",
-   "at": 20.345,
-   "dur": 3.421,
-   "to": "lola",
-   "bubble": {
-    "text": "¡JAMÓN!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
+   "text": "¿Por amor? Si lleva cuarenta años casado con las suelas.",
+   "at": 11.817,
+   "dur": 2.723,
+   "to": "lola"
   },
   {
    "who": "lola",
+   "mode": "normal",
+   "text": "Pues la florista de enfrente le guiña el ojo cada mañana.",
+   "at": 14.721,
+   "dur": 2.896,
+   "to": "mari",
+   "bubble": {
+    "text": "¡LA FLORISTA!",
+    "over": "mari"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y ayer le regaló un clavel. Un clavel, Mari. Rojo.",
+   "at": 17.796,
+   "dur": 2.668,
+   "to": "mari",
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que el cura ha tocado las campanas y ha soltado palomas!!",
-   "at": 24.097,
-   "dur": 2.809,
+   "text": "¡¡Que se fugan juntos esta noche en la furgoneta del pan!!",
+   "at": 20.794,
+   "dur": 2.739,
    "bubble": {
-    "text": "¡FIESTA!",
-    "over": "lola"
+    "text": "¡SE FUGAN!",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la Puri salió a la puerta con un papel del ayuntamiento.",
-   "at": 27.086,
-   "dur": 3.581
+   "text": "Mari bajó a leer el cartel de cerca. Esta vez, con gafas.",
+   "at": 23.713,
+   "dur": 3.279
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Dice que nos ha tocado... organizar la cabalgata de Reyes. A toda la cuesta.",
-   "at": 30.847,
-   "dur": 4.167,
-   "to": "pepe",
+   "text": "Paco... pone «por motivos de colchón». Va a vender colchones.",
+   "at": 27.173,
+   "dur": 2.892,
+   "to": "paco",
    "bubble": {
-    "text": "¡LA CABALGATA!",
-    "over": "pepe"
+    "text": "¡COLCHÓN!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
+    "paco",
     "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Y la lotería? Ni un euro. Ni la pedrea.",
-   "at": 35.193,
-   "dur": 2.185,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡NADA!",
-    "over": "carmen"
-   },
-   "react": [
-    "lola"
-   ]
+   "text": "Es que yo sin gafas leo lo que me da la gana.",
+   "at": 30.245,
+   "dur": 2.45,
+   "to": "mari"
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Pues Tomás va de Baltasar. Y la Encarni, de camello, que ahora tiene tiempo.",
-   "at": 37.559,
-   "dur": 3.794,
-   "to": "pepe"
+   "text": "Pues la florista, que se lo creyó, ya ha hecho la maleta.",
+   "at": 32.875,
+   "dur": 2.773
   }
  ],
  "outro": {
-  "text": "¿Qué es lo primero que harías tú si te tocara?",
-  "at": 41.733
+  "text": "¿Tú también lo habrías leído así?",
+  "at": 36.027
  },
- "duration": 45.32
+ "duration": 39.15
 }
