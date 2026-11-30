@@ -1,5 +1,5 @@
 {
- "title": "Pusimos una cámara para pillar al ladrón de natillas",
+ "title": "Pillamos a Fermín en la academia de enfrente",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 08:03. En el piso compartido alguien ha cruzado la línea.",
+   "text": "Hoy, 22:41. Alguien de la clase de salsa manda una foto borrosa.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.693
   },
   {
-   "who": "Nerea",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "¿Quién se ha comido MIS natillas? Tenían mi nombre puesto.",
-   "at": 5.325,
-   "dur": 3.234
+   "text": "Mi pareja de baile, Fermín, lleva tres jueves faltando. Mirad dónde estaba.",
+   "at": 5.773,
+   "dur": 4.224
   },
   {
-   "who": "Dani",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Yo no. A mí me falta medio queso desde el lunes.",
-   "at": 9.29,
-   "dur": 2.515,
+   "text": "¡Ay, Dios! Entrando en la academia de enfrente. La de tango.",
+   "at": 10.727,
+   "dur": 3.328,
    "react": [
-    "Óscar"
+    "Josete"
    ]
   },
   {
-   "who": "Óscar",
+   "who": "Josete",
    "mode": "normal",
-   "text": "Y alguien usa mi pijama. Huele a colonia de señor mayor.",
-   "at": 12.535,
-   "dur": 3.291
+   "text": "Eso es traición, Toñi. En salsa eso no se perdona.",
+   "at": 14.785,
+   "dur": 2.808
   },
   {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Vale. He escondido una cámara en el salón. Esta noche lo pillamos.",
-   "at": 16.555,
-   "dur": 3.219
-  },
-  {
-   "who": "Dani",
+   "who": "Puri",
    "mode": "deleted",
-   "text": "Óscar, confiesa ya, que te he visto rondando la nevera.",
-   "at": 20.505,
-   "dur": 2.892
+   "text": "Yo siempre dije que Fermín tenía caderas de tango.",
+   "at": 18.323,
+   "dur": 3.025
   },
   {
-   "who": "Óscar",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Dani, que lo he leído. Yo ceno a las siete, como los abuelos.",
-   "at": 24.127,
-   "dur": 3.349
+   "text": "Esta noche le sigo. Con gafas de sol y gorro.",
+   "at": 22.078,
+   "dur": 2.411
   },
   {
-   "who": "Nerea",
+   "who": "Josete",
+   "mode": "normal",
+   "text": "Voy contigo. Llevo los prismáticos de mi abuelo.",
+   "at": 25.219,
+   "dur": 2.617
+  },
+  {
+   "who": "Toñi",
    "mode": "shout",
-   "text": "¡¡A las tres entra alguien con llave y se tumba en el sofá!!",
-   "at": 28.356,
-   "dur": 2.813,
+   "text": "¡¡Está bailando tango PEGADITO a la profesora de enfrente!!",
+   "at": 28.716,
+   "dur": 2.987,
    "react": [
-    "Dani",
-    "Óscar"
+    "Puri",
+    "Josete"
    ]
   },
   {
-   "who": "Nerea",
+   "who": "Josete",
    "mode": "normal",
-   "text": "Es el casero. Con el pijama de Óscar. Y con mis natillas.",
-   "at": 31.899,
-   "dur": 2.93
+   "text": "Toñi... esa profesora lleva peluca. Y las zapatillas de Yolanda.",
+   "at": 32.433,
+   "dur": 3.321
   },
   {
-   "who": "Dani",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "Pues me acaba de escribir: el mes que viene sube el alquiler.",
-   "at": 35.559,
-   "dur": 3.187
+   "text": "Vale. Soy yo. Los martes salsa, los jueves tango. Doble sueldo.",
+   "at": 36.484,
+   "dur": 3.104
   },
   {
-   "who": "Óscar",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "Normal, chicos. Ahora somos cuatro en el piso.",
-   "at": 39.477,
-   "dur": 2.688
+   "text": "Y Fermín aprende tango para sorprenderte en el concurso. Disimula.",
+   "at": 40.318,
+   "dur": 3.613
+  },
+  {
+   "who": "Toñi",
+   "mode": "normal",
+   "text": "Pues llega tarde. Yo llevo un mes yendo a bachata a escondidas.",
+   "at": 44.661,
+   "dur": 3.307
   }
  ],
  "outro": {
-  "text": "¿Qué le haríais vosotros al casero?",
-  "at": 42.545
+  "text": "¿Tú le habrías seguido con prismáticos?",
+  "at": 48.348
  },
- "duration": 45.71,
- "group": "Piso Calle Olivo 4ºB 🔑",
- "theme": "chicle",
+ "duration": 51.68,
+ "group": "Salsa los Jueves 💃",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Nerea",
-   "color": "#d6336c",
-   "voz": "chica"
+   "name": "Toñi",
+   "color": "#c2255c",
+   "voz": "mujer"
   },
   {
-   "name": "Dani",
-   "color": "#1c7ed6",
+   "name": "Puri",
+   "color": "#e8590c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Josete",
+   "color": "#1971c2",
    "voz": "chico"
   },
   {
-   "name": "Óscar",
-   "color": "#2b8a3e",
-   "voz": "hombre"
+   "name": "Yolanda",
+   "color": "#5f3dc4",
+   "voz": "chica"
   }
  ]
 }
