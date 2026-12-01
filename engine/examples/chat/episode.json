@@ -1,5 +1,5 @@
 {
- "title": "¿El profe de inglés se ha fugado a Londres?",
+ "title": "¿Por qué Lucas pasea un perro distinto cada día?",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,107 +10,107 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres semanas sin clase. Y el profe de inglés no contesta a nadie.",
+   "text": "Nadie en el parque sabía lo de Lucas... hasta esta noche.",
    "at": 0.35,
-   "dur": 3.581
+   "dur": 2.901
   },
   {
-   "who": "Puri",
+   "who": "Loli",
    "mode": "normal",
-   "text": "Mi cuñada ha visto su coche en el aparcamiento del aeropuerto.",
-   "at": 4.661,
-   "dur": 3.407
+   "text": "¿Os habéis fijado? Lucas sale cada día con un perro distinto.",
+   "at": 3.981,
+   "dur": 3.713
   },
   {
-   "who": "Celia",
+   "who": "Bea",
    "mode": "normal",
-   "text": "Y en su perfil ha puesto una foto de un autobús rojo.",
-   "at": 8.798,
-   "dur": 2.668,
+   "text": "Lunes un galgo. Martes un salchicha. Hoy, un caniche con lazo.",
+   "at": 8.424,
+   "dur": 3.392,
    "react": [
-    "Puri"
+    "Marcos"
    ]
   },
   {
-   "who": "Óscar",
+   "who": "Marcos",
    "mode": "normal",
-   "text": "Esperad. ¿Quién tiene el dinero de la excursión a Londres?",
-   "at": 12.196,
-   "dur": 2.765
+   "text": "Y a su Toby no lo saca nadie. Lo oigo llorar desde el balcón.",
+   "at": 12.546,
+   "dur": 3.344
   },
   {
-   "who": "Celia",
-   "mode": "normal",
-   "text": "Él. Seiscientos euros. En un sobre. Con un corazón.",
-   "at": 15.691,
-   "dur": 2.551
-  },
-  {
-   "who": "Puri",
+   "who": "Loli",
    "mode": "deleted",
-   "text": "Yo siempre dije que ese acento era demasiado bueno.",
-   "at": 18.972,
-   "dur": 3.277
+   "text": "Yo creo que los roba y los vende en el pueblo.",
+   "at": 16.62,
+   "dur": 2.54
   },
   {
-   "who": "Óscar",
+   "who": "Bea",
+   "mode": "normal",
+   "text": "Le he seguido. Cada tarde abre un portal distinto. Con llave.",
+   "at": 19.89,
+   "dur": 3.371
+  },
+  {
+   "who": "Marcos",
    "mode": "shout",
-   "text": "¡¿Que se ha ido a Londres con nuestro dinero?!",
-   "at": 23.129,
-   "dur": 2.082,
+   "text": "¡¿Que tiene llaves de medio barrio?!",
+   "at": 24.141,
+   "dur": 1.734,
    "react": [
-    "Puri",
-    "Celia"
+    "Loli",
+    "Bea"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, Míster Ramírez se conecta. Escribiendo...",
-   "at": 25.391,
-   "dur": 2.92
+   "text": "Y entonces, Lucas, que seguía en el grupo, escribe.",
+   "at": 26.055,
+   "dur": 2.682
   },
   {
-   "who": "Míster Ramírez",
+   "who": "Lucas",
    "mode": "normal",
-   "text": "Estoy en Londres, sí. Es la primera vez que salgo de Albacete.",
-   "at": 29.041,
-   "dur": 3.451
+   "text": "Me quedé sin trabajo en septiembre. Ahora paseo perros. Doce euros la hora.",
+   "at": 29.467,
+   "dur": 4.117
   },
   {
-   "who": "Míster Ramírez",
+   "who": "Lucas",
    "mode": "normal",
-   "text": "Aquí no me entiende nadie. Os devuelvo el dinero y empezamos todos en el nivel uno.",
-   "at": 33.222,
-   "dur": 4.626
+   "text": "Y Loli, el caniche del lazo es el tuyo. Me llama tu marido cuando te vas al bingo.",
+   "at": 34.314,
+   "dur": 4.752
   }
  ],
  "outro": {
-  "text": "¿Tú le darías otra oportunidad al profe?",
-  "at": 38.228
+  "text": "¿Tú le darías las llaves de casa a Lucas?",
+  "at": 39.446
  },
- "duration": 41.86,
- "group": "Inglés B1 · Academia Sol 📚",
- "theme": "cielo",
+ "duration": 42.93,
+ "group": "Perretes Parque Sur 🐾",
+ "theme": "noche",
  "members": [
   {
-   "name": "Puri",
-   "color": "#c2410c",
+   "name": "Loli",
+   "color": "#7c3aed",
    "voz": "abuela"
   },
   {
-   "name": "Celia",
+   "name": "Bea",
    "color": "#e0457a",
-   "voz": "chica"
+   "voz": "mujer"
   },
   {
-   "name": "Óscar",
+   "name": "Marcos",
    "color": "#1f8f6a",
    "voz": "chico"
   },
   {
-   "name": "Míster Ramírez",
-   "color": "#2d7be0",
+   "name": "Lucas",
+   "color": "#d97706",
    "voz": "hombre"
   }
  ]
