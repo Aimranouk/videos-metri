@@ -1,136 +1,146 @@
 {
- "title": "La subastadora de la lonja ha vendido a su marido",
+ "title": "La señora de la bata que apunta nombres en el paseo",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "carmen",
-  "toni"
+  "paco",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la lonja se subasta de todo. Pero lo de esta tarde no tenía precio.",
+   "text": "Dos de la mañana en el paseo. Una señora en bata le habla al mar. Cada noche.",
    "at": 0.35,
-   "dur": 3.881
+   "dur": 4.096
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... la Pura, la subastadora, acaba de vender a su marido.",
-   "at": 4.761,
-   "dur": 3.114,
-   "to": "carmen",
+   "text": "Mari... la de la bata ha vuelto. Y hoy trae una libreta.",
+   "at": 4.976,
+   "dur": 2.597,
+   "to": "mari",
    "bubble": {
-    "text": "¡VENDIDO!",
-    "over": "carmen"
+    "text": "¡LIBRETA!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Al Julián? ¿Al de los bigotes y la boina?",
-   "at": 8.055,
-   "dur": 2.204,
-   "to": "lola"
+   "text": "Está fatal. Le habla a las olas como si le contestaran.",
+   "at": 7.753,
+   "dur": 2.698,
+   "to": "paco"
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Lo he oído desde el cable: «Julián, veinte euros. ¡Adjudicado!»",
-   "at": 10.439,
-   "dur": 3.048
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Veinte euros por el Julián... si ese hombre come por tres.",
-   "at": 13.667,
-   "dur": 3.045,
-   "to": "carmen",
+   "text": "Qué va. Es una espía. Apunta quién vuelve tarde al edificio.",
+   "at": 10.63,
+   "dur": 3.46,
+   "to": "mari",
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues el que se lo ha llevado es el de la furgoneta del hielo.",
-   "at": 16.891,
-   "dur": 3.081
+   "text": "Que no, que es escritora. Y el asesino de su novela es el socorrista.",
+   "at": 14.27,
+   "dur": 3.713,
+   "to": "pepe"
   },
   {
-   "who": "lola",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Callad, callad... está leyendo nombres en voz alta. ¡Ha dicho «Paco»!",
+   "at": 18.163,
+   "dur": 3.136,
+   "bubble": {
+    "text": "¡PACO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "pepe"
+   ]
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que la Pura se ha quedado sin marido por veinte euros!!",
-   "at": 20.302,
-   "dur": 2.489,
+   "text": "¡¡Que me tiene fichado una señora en bata a las dos de la mañana!!",
+   "at": 21.629,
+   "dur": 3.039,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "lola"
+    "text": "¡FICHADO!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "toni"
+    "mari",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, en el muelle, alguien arrancó un motor.",
-   "at": 22.971,
-   "dur": 2.752
+   "text": "Entonces la señora se giró. Y miró directamente a la barandilla.",
+   "at": 24.848,
+   "dur": 3.776
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Julián es el barco. La Pura le puso el nombre de su marido.",
-   "at": 25.903,
-   "dur": 3.099
+   "text": "Chicos... lo apunta todo porque yo le cuento lo que decís.",
+   "at": 28.804,
+   "dur": 3.09
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Barco viejo, veinte euros. Ganga. ¿Y el marido de verdad?",
-   "at": 29.183,
-   "dur": 3.137,
+   "text": "¿Tú? ¿Nos vendes a una señora en bata? ¿A cambio de qué?",
+   "at": 32.074,
+   "dur": 2.59,
+   "to": "pepe",
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Echándose la siesta dentro del barco. Rumbo a alta mar.",
-   "at": 32.5,
-   "dur": 3.044
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "O sea, que sí lo ha vendido. Y con el barco de regalo.",
-   "at": 35.723,
-   "dur": 2.62,
+   "text": "Media barra de pan cada noche. Y lo vuestro da para tres libros.",
+   "at": 34.844,
+   "dur": 3.754,
    "bubble": {
-    "text": "¡GANGA!",
-    "over": "lola"
+    "text": "¡TRAIDOR!",
+    "over": "pepe"
    },
    "react": [
-    "carmen",
-    "toni"
+    "mari",
+    "paco"
    ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pues dile que mañana se lo cuento yo. Por la barra entera.",
+   "at": 38.779,
+   "dur": 3.014
   }
  ],
  "outro": {
-  "text": "¿Tú habrías despertado al Julián?",
-  "at": 38.724
+  "text": "¿Por cuánto pan venderías tú los chismes de tus amigos?",
+  "at": 42.172
  },
- "duration": 41.82
+ "duration": 46.23
 }
