@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Rafa lleva tres domingos sin venir al pádel",
+  "group": "Pádel Domingos 9:00 🎾",
+  "theme": "chicle",
+  "members": [
+    {"name": "Marga", "color": "#c2185b", "voz": "mujer"},
+    {"name": "Javi", "color": "#1e88e5", "voz": "chico"},
+    {"name": "Tere", "color": "#2e7d32", "voz": "abuela"},
+    {"name": "Rafa", "color": "#ef6c00", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, nueve menos ocho. Falta uno en la pista y nadie sabe por qué."},
+    {"who": "Marga", "text": "¿Alguien sabe por qué Rafa lleva tres domingos sin venir?"},
+    {"who": "Javi", "text": "Me han dicho que ha vendido la pala. Y las zapatillas."},
+    {"who": "Tere", "text": "La del quiosco le vio entrar en un club con cristales tintados.", "react": ["Marga"]},
+    {"who": "Marga", "text": "¿Cristales tintados? Eso es que juega con otros. Nos ha cambiado."},
+    {"who": "Javi", "mode": "deleted", "text": "Yo creo que se ha apuntado al golf con su cuñado."},
+    {"who": "Tere", "mode": "shout", "text": "¡¡Que Rafa nos ha dejado por el club de los pijos!!", "react": ["Javi", "Marga"]},
+    {"who": "narrador", "text": "Entonces, alguien que llevaba años callado escribe."},
+    {"who": "Rafa", "text": "Chicos... llevo tres domingos en la pista del fondo. Me he dejado bigote.", "react": ["Marga", "Javi", "Tere"]},
+    {"who": "Marga", "text": "¿El del bigote eras tú? ¡Si te pedimos la pelota por favor!"},
+    {"who": "Tere", "text": "Pues yo le invité a merendar el domingo pasado. Y vino. Y repitió bizcocho."}
+  ],
+  "outro": "¿Tú habrías reconocido a Rafa con bigote?"
+}
