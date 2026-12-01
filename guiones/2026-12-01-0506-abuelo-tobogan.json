@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El abuelo que viene al parque sin nietos",
+  "mood": "manana",
+  "barrio": "parque-infantil",
+  "cast": ["lola", "rosi", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el parque infantil sabía lo del abuelo del tobogán. Hasta hoy."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... hay un abuelo que viene cada mañana al parque. Sin nietos.", "bubble": "¡SIN NIETOS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "text": "Y trae un cronómetro y una libreta. Lo apunta todo.", "bubble": "¡LIBRETA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Las madres dicen que mide el tobogán. Con metro y todo.", "bubble": "¡LO MIDE!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Yo he oído que quieren quitar el parque y poner un aparcamiento.", "bubble": "¡APARCAMIENTO!", "react": ["rosi", "paco"]},
+    {"who": "rosi", "text": "Pues esta mañana se ha subido arriba del todo. Y se ha atascado.", "bubble": "¡ATASCADO!", "react": ["lola"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Lo han sacado entre cuatro madres y un carrito de bebé!!", "bubble": "¡RESCATE!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Y entonces el abuelo abrió la libreta y lo explicó todo."},
+    {"who": "lola", "to": "rosi", "text": "Su nieto llega el sábado del extranjero. Y le prometió tirarse con él.", "bubble": "¡PROMESA!", "react": ["rosi", "paco"]},
+    {"who": "rosi", "to": "paco", "text": "Ay, qué bonito. ¿Y cuántos intentos lleva?"},
+    {"who": "paco", "text": "Cuarenta y dos. El cronómetro es para ver cuánto tardan en sacarlo."}
+  ],
+  "outro": "¿Tú te tirarías por el tobogán con tu abuelo?"
+}
