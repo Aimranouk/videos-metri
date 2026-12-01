@@ -1,133 +1,139 @@
 {
- "title": "La herencia de doña Herminia",
+ "title": "Las bolsas negras del puesto 14",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "lola",
-  "mari"
+  "paco",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche, en los tejados del casco antiguo, ha estallado la herencia del siglo.",
+   "text": "Cada martes, en el puesto catorce, alguien pide «lo de siempre».",
    "at": 0.35,
-   "dur": 4.306
+   "dur": 3.371
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... doña Herminia, la del ático, ha hecho testamento. Lo he visto por la ventana.",
-   "at": 5.186,
-   "dur": 4.152,
-   "to": "lola",
+   "text": "Paco, el de las mantas da bolsas negras por debajo de la mesa.",
+   "at": 4.251,
+   "dur": 3.441,
+   "to": "paco",
    "bubble": {
-    "text": "¡TESTAMENTO!",
-    "over": "lola"
+    "text": "¡BOLSAS!",
+    "over": "paco"
    },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari, que la del ático se lo deja todo a alguien de este tejado.",
-   "at": 9.869,
-   "dur": 3.152,
-   "to": "mari",
+   "text": "Pepe, cobra en billetes y nunca da tique. Yo lo he visto.",
+   "at": 8.222,
+   "dur": 2.895,
+   "to": "pepe",
    "bubble": {
-    "text": "¿A QUIÉN?",
-    "over": "mari"
+    "text": "¡SIN TIQUE!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿De este tejado? Si aquí solo estamos nosotros y la antena.",
-   "at": 13.201,
-   "dur": 3.043,
-   "to": "lola"
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Ha dicho: a quien me despierta cada mañana, con cariño.",
-   "at": 16.424,
-   "dur": 2.879
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Eso es el notario. Dicen que sube cada noche con un ramo.",
-   "at": 19.833,
-   "dur": 3.028,
-   "to": "toni",
+   "text": "Y la señora del carrito sale mirando a los lados. Como en las pelis.",
+   "at": 11.297,
+   "dur": 3.706,
+   "to": "rosi",
    "bubble": {
-    "text": "¡EL NOTARIO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni",
-    "lola"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Se casa con el notario y le deja el ático entero!!",
-   "at": 23.191,
-   "dur": 2.641,
-   "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "toni"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Chicos... la que la despierta cada mañana soy yo. Le picoteo el cristal.",
-   "at": 26.012,
-   "dur": 3.707,
-   "react": [
-    "toni",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Me deja el ático. Con una condición: que no entre ni una paloma.",
-   "at": 29.899,
-   "dur": 3.249,
-   "bubble": {
-    "text": "¿QUÉ?",
-    "over": "lola"
+    "text": "¡SOSPECHOSO!",
+    "over": "rosi"
    }
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues enhorabuena, Lola. Ya tienes casa... y no puedes entrar.",
-   "at": 33.328,
-   "dur": 3.15,
-   "to": "lola"
+   "text": "Pues hoy lo pillamos. Yo vigilo el toldo, tú la furgoneta.",
+   "at": 15.183,
+   "dur": 2.897,
+   "bubble": {
+    "text": "¡OPERACIÓN!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Ha abierto una bolsa... hay cosas blandas... y de colores.",
+   "at": 18.61,
+   "dur": 2.896,
+   "to": "rosi",
+   "react": [
+    "rosi",
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Lo tengo claro: tiene un negocio clandestino montado en el mercadillo!!",
+   "at": 21.836,
+   "dur": 3.807,
+   "bubble": {
+    "text": "¡CLANDESTINO!",
+    "over": "pepe"
+   },
+   "react": [
+    "paco",
+    "rosi"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "El señor de las mantas carraspea. Y lo explica todo.",
+   "at": 25.823,
+   "dur": 2.795
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Vende calcetines desparejados. Para los que pierden uno en la lavadora.",
+   "at": 28.798,
+   "dur": 3.739,
+   "bubble": {
+    "text": "¡CALCETINES!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y le da vergüenza ponerlo en el cartel. Por eso la bolsa negra.",
+   "at": 32.717,
+   "dur": 3.302
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Pues apúntame uno. Que yo perdí el mío hace tres inviernos.",
+   "at": 36.199,
+   "dur": 3.529
   }
  ],
  "outro": {
-  "text": "¿Tú aceptarías la herencia con esa condición?",
-  "at": 36.858
+  "text": "¿Tú a dónde crees que van los calcetines perdidos?",
+  "at": 40.108
  },
- "duration": 40.66
+ "duration": 44.06
 }
