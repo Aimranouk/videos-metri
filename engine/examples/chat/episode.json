@@ -1,5 +1,5 @@
 {
- "title": "La nota «Lo sé todo» en la nevera de la oficina",
+ "title": "¿El profe de inglés se ha fugado a Londres?",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,99 +10,108 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, ocho y dos. En la nevera de la oficina aparece una nota: «Lo sé todo».",
+   "text": "Tres semanas sin clase. Y el profe de inglés no contesta a nadie.",
    "at": 0.35,
-   "dur": 4.296
+   "dur": 3.581
   },
   {
-   "who": "Leire",
+   "who": "Puri",
    "mode": "normal",
-   "text": "¿Habéis visto la nota de la nevera? Pone «Lo sé todo». Firmado: A.",
-   "at": 5.376,
-   "dur": 3.176
+   "text": "Mi cuñada ha visto su coche en el aparcamiento del aeropuerto.",
+   "at": 4.661,
+   "dur": 3.407
   },
   {
-   "who": "Gonzalo",
+   "who": "Celia",
    "mode": "normal",
-   "text": "A de Amparo. La de contabilidad. Esa mujer lo ve todo.",
-   "at": 9.283,
-   "dur": 2.944
-  },
-  {
-   "who": "Leire",
-   "mode": "normal",
-   "text": "Vale, confieso. Los yogures con nombre... me los como yo.",
-   "at": 12.957,
-   "dur": 2.886
-  },
-  {
-   "who": "Gonzalo",
-   "mode": "normal",
-   "text": "Yo duermo la siesta en el archivo. Detrás de las cajas de dos mil doce.",
-   "at": 16.573,
-   "dur": 3.968
-  },
-  {
-   "who": "Leire",
-   "mode": "deleted",
-   "text": "Y la grapadora dorada del jefe la tiene Gonzalo en el cajón.",
-   "at": 21.271,
-   "dur": 3.171
-  },
-  {
-   "who": "Gonzalo",
-   "mode": "shout",
-   "text": "¡¿Y si se lo cuenta al jefe?! ¡Nos echan a todos!",
-   "at": 25.322,
-   "dur": 2.517,
+   "text": "Y en su perfil ha puesto una foto de un autobús rojo.",
+   "at": 8.798,
+   "dur": 2.668,
    "react": [
-    "Leire"
+    "Puri"
+   ]
+  },
+  {
+   "who": "Óscar",
+   "mode": "normal",
+   "text": "Esperad. ¿Quién tiene el dinero de la excursión a Londres?",
+   "at": 12.196,
+   "dur": 2.765
+  },
+  {
+   "who": "Celia",
+   "mode": "normal",
+   "text": "Él. Seiscientos euros. En un sobre. Con un corazón.",
+   "at": 15.691,
+   "dur": 2.551
+  },
+  {
+   "who": "Puri",
+   "mode": "deleted",
+   "text": "Yo siempre dije que ese acento era demasiado bueno.",
+   "at": 18.972,
+   "dur": 3.277
+  },
+  {
+   "who": "Óscar",
+   "mode": "shout",
+   "text": "¡¿Que se ha ido a Londres con nuestro dinero?!",
+   "at": 23.129,
+   "dur": 2.082,
+   "react": [
+    "Puri",
+    "Celia"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, Amparo entra en el grupo.",
-   "at": 28.019,
-   "dur": 2.132
+   "text": "Y entonces, Míster Ramírez se conecta. Escribiendo...",
+   "at": 25.391,
+   "dur": 2.92
   },
   {
-   "who": "Amparo",
+   "who": "Míster Ramírez",
    "mode": "normal",
-   "text": "«Lo sé todo» es el bar de abajo. Era su menú del día.",
-   "at": 30.882,
-   "dur": 2.752
+   "text": "Estoy en Londres, sí. Es la primera vez que salgo de Albacete.",
+   "at": 29.041,
+   "dur": 3.451
   },
   {
-   "who": "Amparo",
+   "who": "Míster Ramírez",
    "mode": "normal",
-   "text": "Pero ya que estamos: Leire, me debes catorce yogures. Gonzalo, la grapadora.",
-   "at": 34.364,
-   "dur": 4.203
+   "text": "Aquí no me entiende nadie. Os devuelvo el dinero y empezamos todos en el nivel uno.",
+   "at": 33.222,
+   "dur": 4.626
   }
  ],
  "outro": {
-  "text": "¿Qué habrías confesado tú?",
-  "at": 38.946
+  "text": "¿Tú le darías otra oportunidad al profe?",
+  "at": 38.228
  },
- "duration": 41.75,
- "group": "Oficina 3ª planta ☕",
- "theme": "menta",
+ "duration": 41.86,
+ "group": "Inglés B1 · Academia Sol 📚",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Leire",
+   "name": "Puri",
+   "color": "#c2410c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Celia",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Gonzalo",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Óscar",
+   "color": "#1f8f6a",
+   "voz": "chico"
   },
   {
-   "name": "Amparo",
-   "color": "#1f8f6a",
-   "voz": "mujer"
+   "name": "Míster Ramírez",
+   "color": "#2d7be0",
+   "voz": "hombre"
   }
  ]
 }
