@@ -1,5 +1,5 @@
 {
- "title": "El secreto de los tomates de Remedios",
+ "title": "La nota «Lo sé todo» en la nevera de la oficina",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,106 +10,99 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el huerto sabía el secreto de los tomates de Remedios... hasta hoy.",
+   "text": "Lunes, ocho y dos. En la nevera de la oficina aparece una nota: «Lo sé todo».",
    "at": 0.35,
-   "dur": 3.838
+   "dur": 4.296
   },
   {
-   "who": "Nuria",
+   "who": "Leire",
    "mode": "normal",
-   "text": "Remedios ha vuelto a ganar el concurso de tomates. Ocho años seguidos.",
-   "at": 4.918,
-   "dur": 3.712
+   "text": "¿Habéis visto la nota de la nevera? Pone «Lo sé todo». Firmado: A.",
+   "at": 5.376,
+   "dur": 3.176
   },
   {
-   "who": "Iván",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Yo la vi anoche en el huerto. A las tres. Con linterna.",
-   "at": 9.36,
-   "dur": 2.764
+   "text": "A de Amparo. La de contabilidad. Esa mujer lo ve todo.",
+   "at": 9.283,
+   "dur": 2.944
   },
   {
-   "who": "Nuria",
+   "who": "Leire",
    "mode": "normal",
-   "text": "¿A las tres de la mañana? ¿Haciendo qué?",
-   "at": 12.854,
-   "dur": 1.98
+   "text": "Vale, confieso. Los yogures con nombre... me los como yo.",
+   "at": 12.957,
+   "dur": 2.886
   },
   {
-   "who": "Iván",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Hablándoles. Y con un altavoz pegado a cada mata.",
-   "at": 15.564,
-   "dur": 2.538
+   "text": "Yo duermo la siesta en el archivo. Detrás de las cajas de dos mil doce.",
+   "at": 16.573,
+   "dur": 3.968
   },
   {
-   "who": "Nuria",
+   "who": "Leire",
    "mode": "deleted",
-   "text": "Eso es dopaje de tomates, que lo sepáis.",
-   "at": 18.833,
-   "dur": 2.128
+   "text": "Y la grapadora dorada del jefe la tiene Gonzalo en el cajón.",
+   "at": 21.271,
+   "dur": 3.171
   },
   {
-   "who": "Iván",
-   "mode": "normal",
-   "text": "Y luego se reía sola. Muy fuerte. Daba miedo.",
-   "at": 21.691,
-   "dur": 2.737
-  },
-  {
-   "who": "Nuria",
+   "who": "Gonzalo",
    "mode": "shout",
-   "text": "¡¿Les pone cosas a los tomates?! ¡Esto lo llevo a la asociación!",
-   "at": 25.308,
-   "dur": 3.109,
+   "text": "¡¿Y si se lo cuenta al jefe?! ¡Nos echan a todos!",
+   "at": 25.322,
+   "dur": 2.517,
    "react": [
-    "Iván"
+    "Leire"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, por primera vez en ocho años, escribe Remedios.",
-   "at": 28.597,
-   "dur": 3.301
+   "text": "Y entonces, Amparo entra en el grupo.",
+   "at": 28.019,
+   "dur": 2.132
   },
   {
-   "who": "Remedios",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Les leo este grupo en voz alta todas las noches.",
-   "at": 32.628,
-   "dur": 3.029
+   "text": "«Lo sé todo» es el bar de abajo. Era su menú del día.",
+   "at": 30.882,
+   "dur": 2.752
   },
   {
-   "who": "Remedios",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Por eso se ponen tan rojos, hija. De vergüenza ajena.",
-   "at": 36.387,
-   "dur": 3.31
+   "text": "Pero ya que estamos: Leire, me debes catorce yogures. Gonzalo, la grapadora.",
+   "at": 34.364,
+   "dur": 4.203
   }
  ],
  "outro": {
-  "text": "¿Qué le leerías tú a tus tomates?",
-  "at": 40.077
+  "text": "¿Qué habrías confesado tú?",
+  "at": 38.946
  },
- "duration": 43.11,
- "group": "Huerto Las Acacias 🍅",
- "theme": "noche",
+ "duration": 41.75,
+ "group": "Oficina 3ª planta ☕",
+ "theme": "menta",
  "members": [
   {
-   "name": "Nuria",
+   "name": "Leire",
    "color": "#e0457a",
-   "voz": "mujer"
+   "voz": "chica"
   },
   {
-   "name": "Iván",
+   "name": "Gonzalo",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Remedios",
+   "name": "Amparo",
    "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "mujer"
   }
  ]
 }
