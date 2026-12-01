@@ -1,60 +1,33 @@
 {
- "title": "La piscina secreta del chalet 4",
+ "title": "La peluquera del pueblo lleva peluca desde hace 6 días",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
+  "paco",
   "lola",
-  "rosi",
-  "carmen"
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la urbanización nadie duerme desde que la del chalet cuatro hizo una piscina.",
+   "text": "En este pueblo nadie habla de otra cosa: la peluquera lleva peluca.",
    "at": 0.35,
-   "dur": 4.156
+   "dur": 3.707
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... piscina nueva, con luces, y nunca se baña nadie.",
-   "at": 5.036,
-   "dur": 2.933,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡NADIE!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pues está clarísimo. Ahí dentro cría peces carísimos.",
-   "at": 8.149,
-   "dur": 3.158,
+   "text": "Lola... Begoña, la de la peluquería, lleva seis días con peluca.",
+   "at": 4.587,
+   "dur": 3.299,
    "to": "lola",
    "bubble": {
-    "text": "¡PECES!",
+    "text": "¡PELUCA!",
     "over": "lola"
-   }
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Peces? Por favor. Eso es para un cocodrilo, Rosi.",
-   "at": 11.486,
-   "dur": 2.743,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡COCODRILO!",
-    "over": "rosi"
    },
    "react": [
     "lola"
@@ -62,88 +35,119 @@
   },
   {
    "who": "lola",
-   "mode": "whisper",
-   "text": "Y anoche midió el agua con una regla. Dos veces.",
-   "at": 14.759,
-   "dur": 2.617,
-   "to": "carmen",
+   "mode": "normal",
+   "text": "Eso es que se ha quedado calva de tanto secador.",
+   "at": 8.067,
+   "dur": 2.511,
+   "to": "mari",
    "bubble": {
-    "text": "¡DOS VECES!",
-    "over": "carmen"
+    "text": "¿CALVA?",
+    "over": "mari"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Eso es que va a ser una piscina olímpica. Para el marido.",
-   "at": 17.556,
-   "dur": 2.871,
+   "text": "Qué va. Yo digo que se ha fugado y esa es otra.",
+   "at": 10.758,
+   "dur": 2.267,
    "bubble": {
-    "text": "¡OLÍMPICA!",
-    "over": "rosi"
+    "text": "¡ES OTRA!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Otra? Pues corta el flequillo igual de torcido que la de antes.",
+   "at": 13.204,
+   "dur": 3.118,
+   "bubble": {
+    "text": "TORCIDO",
+    "over": "paco"
    }
   },
   {
-   "who": "carmen",
-   "mode": "shout",
-   "text": "¡¡Que no, que la llena para huir del barrio en submarino!!",
-   "at": 20.757,
-   "dur": 2.616,
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Y anoche la vi en la fuente lavándose la cabeza a escondidas.",
+   "at": 16.852,
+   "dur": 3.119,
+   "to": "mari",
    "bubble": {
-    "text": "¡SUBMARINO!",
-    "over": "carmen"
+    "text": "¡A ESCONDIDAS!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "rosi"
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Que no es calvicie, que es una espía del pueblo de al lado!!",
+   "at": 20.301,
+   "dur": 2.615,
+   "bubble": {
+    "text": "¡ESPÍA!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la vecina salió al jardín. Y colgó un cartel junto al agua.",
-   "at": 23.553,
-   "dur": 3.858
+   "text": "Esta tarde, una ráfaga de viento le voló la peluca delante de la fuente.",
+   "at": 23.096,
+   "dur": 3.879
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Debajo tenía el pelo... verde. Verde pistacho.",
+   "at": 27.155,
+   "dur": 2.62,
+   "bubble": {
+    "text": "¡VERDE!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Carmen... pone «Solo palomas. Y dejad en paz mis enanitos».",
-   "at": 27.591,
-   "dur": 2.993,
-   "to": "carmen",
+   "text": "Se tiñó ella sola para las fiestas y le salió del color de la fuente.",
+   "at": 29.955,
+   "dur": 3.441
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y ahora medio pueblo le está pidiendo cita para el verde pistacho.",
+   "at": 33.576,
+   "dur": 3.274,
    "bubble": {
-    "text": "¡PARA NOSOTRAS!",
-    "over": "carmen"
-   },
-   "react": [
-    "rosi",
-    "carmen"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "O sea, que la ha hecho para que no nos bañemos en su fuente.",
-   "at": 30.764,
-   "dur": 2.967,
-   "to": "lola"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pues yo sin flotador no me meto. Que eso cubre un dedo entero.",
-   "at": 33.911,
-   "dur": 3.533
+    "text": "¡DE MODA!",
+    "over": "mari"
+   }
   }
  ],
  "outro": {
-  "text": "¿Y tú, qué creías que había en la piscina?",
-  "at": 37.823
+  "text": "¿Tú te pondrías el pelo verde pistacho?",
+  "at": 37.23
  },
- "duration": 41.18
+ "duration": 40.8
 }
