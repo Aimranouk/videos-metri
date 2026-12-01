@@ -1,0 +1,24 @@
+{
+  "format": "chat",
+  "title": "La nota «Lo sé todo» en la nevera de la oficina",
+  "group": "Oficina 3ª planta ☕",
+  "theme": "menta",
+  "members": [
+    {"name": "Leire", "color": "#e0457a", "voz": "chica"},
+    {"name": "Gonzalo", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Amparo", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, ocho y dos. En la nevera de la oficina aparece una nota: «Lo sé todo»."},
+    {"who": "Leire", "text": "¿Habéis visto la nota de la nevera? Pone «Lo sé todo». Firmado: A."},
+    {"who": "Gonzalo", "text": "A de Amparo. La de contabilidad. Esa mujer lo ve todo."},
+    {"who": "Leire", "text": "Vale, confieso. Los yogures con nombre... me los como yo."},
+    {"who": "Gonzalo", "text": "Yo duermo la siesta en el archivo. Detrás de las cajas de dos mil doce."},
+    {"who": "Leire", "mode": "deleted", "text": "Y la grapadora dorada del jefe la tiene Gonzalo en el cajón."},
+    {"who": "Gonzalo", "mode": "shout", "text": "¡¿Y si se lo cuenta al jefe?! ¡Nos echan a todos!", "react": ["Leire"]},
+    {"who": "narrador", "text": "Y entonces, Amparo entra en el grupo."},
+    {"who": "Amparo", "text": "«Lo sé todo» es el bar de abajo. Era su menú del día."},
+    {"who": "Amparo", "text": "Pero ya que estamos: Leire, me debes catorce yogures. Gonzalo, la grapadora."}
+  ],
+  "outro": "¿Qué habrías confesado tú?"
+}
