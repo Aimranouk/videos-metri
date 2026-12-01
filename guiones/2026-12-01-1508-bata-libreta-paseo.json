@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La señora de la bata que apunta nombres en el paseo",
+  "mood": "noche",
+  "barrio": "paseo-maritimo",
+  "cast": ["paco", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Dos de la mañana en el paseo. Una señora en bata le habla al mar. Cada noche."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... la de la bata ha vuelto. Y hoy trae una libreta.", "bubble": "¡LIBRETA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Está fatal. Le habla a las olas como si le contestaran."},
+    {"who": "pepe", "to": "mari", "text": "Qué va. Es una espía. Apunta quién vuelve tarde al edificio.", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "text": "Que no, que es escritora. Y el asesino de su novela es el socorrista."},
+    {"who": "mari", "text": "Callad, callad... está leyendo nombres en voz alta. ¡Ha dicho «Paco»!", "bubble": "¡PACO!", "react": ["paco", "pepe"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que me tiene fichado una señora en bata a las dos de la mañana!!", "bubble": "¡FICHADO!", "react": ["mari", "pepe"]},
+    {"who": "narrador", "text": "Entonces la señora se giró. Y miró directamente a la barandilla."},
+    {"who": "pepe", "text": "Chicos... lo apunta todo porque yo le cuento lo que decís."},
+    {"who": "mari", "to": "pepe", "text": "¿Tú? ¿Nos vendes a una señora en bata? ¿A cambio de qué?", "react": ["paco"]},
+    {"who": "pepe", "text": "Media barra de pan cada noche. Y lo vuestro da para tres libros.", "bubble": "¡TRAIDOR!", "react": ["mari", "paco"]},
+    {"who": "paco", "text": "Pues dile que mañana se lo cuento yo. Por la barra entera."}
+  ],
+  "outro": "¿Por cuánto pan venderías tú los chismes de tus amigos?"
+}
