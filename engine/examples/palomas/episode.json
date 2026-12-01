@@ -1,32 +1,32 @@
 {
- "title": "La cuenta atrás en el tendedero del 4º",
+ "title": "La gruista del puerto: «Esta noche lo suelto»",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
+  "mari",
   "carmen",
-  "pepe"
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Una sábana, un número cada noche. Y nadie sabe qué pasa al llegar a cero.",
+   "text": "Tres palabras de la gruista pusieron el puerto patas arriba.",
    "at": 0.35,
-   "dur": 4.02
+   "dur": 3.282
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Carmen... en el tendedero del cuarto han colgado un cinco gigante.",
-   "at": 4.9,
-   "dur": 3.27,
+   "text": "Carmen... la Remedios ha dicho por la radio: «Esta noche lo suelto».",
+   "at": 4.162,
+   "dur": 3.192,
    "to": "carmen",
    "bubble": {
-    "text": "¡UN CINCO!",
+    "text": "¡LO SUELTA!",
     "over": "carmen"
    },
    "react": [
@@ -36,111 +36,121 @@
   {
    "who": "carmen",
    "mode": "normal",
-   "text": "Ayer era un seis. Anteayer, un siete. Eso es una cuenta atrás.",
-   "at": 8.35,
-   "dur": 3.457,
-   "to": "toni",
+   "text": "Que no aguanta más. Que lo deja. ¡Al marido, Paco!",
+   "at": 7.534,
+   "dur": 2.653,
+   "to": "paco",
    "bubble": {
-    "text": "¡CUENTA ATRÁS!",
-    "over": "toni"
+    "text": "¡LO DEJA!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Y lleva una semana preparando un contenedor ella solita.",
+   "at": 10.717,
+   "dur": 3.056,
+   "to": "mari",
+   "bubble": {
+    "text": "¡CONTENEDOR!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
    "mode": "normal",
-   "text": "Y yo he visto al del cuarto midiendo la barandilla con un metro.",
-   "at": 11.987,
-   "dur": 3.382,
-   "to": "carmen"
+   "text": "Con agujeritos para respirar. Y una manta dentro.",
+   "at": 13.953,
+   "dur": 2.357,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡AGUJERITOS!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen",
+    "paco"
+   ]
   },
   {
    "who": "carmen",
-   "mode": "whisper",
-   "text": "Mide el balcón y cuenta los días... Ese se muda a escondidas.",
-   "at": 15.899,
-   "dur": 3.38,
-   "to": "toni",
-   "bubble": {
-    "text": "¡SE MUDA!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Pepe, dicen que se fuga de noche sin pagarle al casero.",
-   "at": 19.809,
-   "dur": 3.006,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Y esta mañana ha subido una caja enorme llena de pinchos!!",
-   "at": 23.145,
-   "dur": 3.235,
+   "text": "¡¡Que lo mete en la caja y lo manda a otro continente!!",
+   "at": 16.64,
+   "dur": 2.83,
    "bubble": {
-    "text": "¡PINCHOS!",
-    "over": "pepe"
+    "text": "¡AL EXTRANJERO!",
+    "over": "carmen"
    },
    "react": [
-    "toni",
-    "carmen"
+    "mari",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres bajan al balcón a leer la etiqueta de la caja.",
-   "at": 26.56,
-   "dur": 3.179
+   "text": "A las ocho, la grúa levantó la caja. Y la abrió en el aire.",
+   "at": 19.65,
+   "dur": 3.157
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Era una gaviota. Con el ala vendada. Se llama Ramiro.",
+   "at": 22.987,
+   "dur": 2.721,
+   "to": "mari",
+   "bubble": {
+    "text": "¡UNA GAVIOTA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari",
+    "carmen"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Se la encontró herida en el muelle y la ha curado en la cabina.",
+   "at": 25.888,
+   "dur": 2.869,
+   "to": "carmen"
   },
   {
    "who": "carmen",
    "mode": "normal",
-   "text": "Aquí pone: «Kit antipalomas. Se monta cuando la sábana llegue a cero».",
-   "at": 29.918,
-   "dur": 4.053,
-   "bubble": {
-    "text": "¡ANTIPALOMAS!",
-    "over": "carmen"
-   },
-   "react": [
-    "toni",
-    "pepe"
-   ]
+   "text": "¿Y el marido?",
+   "at": 28.937,
+   "dur": 0.885,
+   "to": "paco"
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "O sea, que la cuenta atrás... era para nosotras.",
-   "at": 34.152,
-   "dur": 2.453
+   "text": "Abajo, llorando a moco tendido. Le había cogido cariño al Ramiro.",
+   "at": 30.003,
+   "dur": 3.602
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Tranquilas. Lo monta su cuñado. El mismo que nos echa pan los domingos.",
-   "at": 36.785,
-   "dur": 4.016
+   "text": "Una semana de manta y sardinas... y a nosotras ni una miga.",
+   "at": 33.785,
+   "dur": 2.869
   }
  ],
  "outro": {
-  "text": "¿Qué harías tú si te ponen pinchos en tu balcón favorito?",
-  "at": 41.181
+  "text": "¿Tú qué pensabas que había en la caja?",
+  "at": 37.034
  },
- "duration": 45.51
+ "duration": 40.24
 }
