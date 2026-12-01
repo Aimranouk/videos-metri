@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "¿Van a quitar la fuente de la plaza?",
+  "mood": "noche",
+  "barrio": "plaza-mayor",
+  "cast": ["mari", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Esta noche, en la plaza mayor, alguien estaba midiendo la fuente a escondidas."},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Toni... Benito, el del quiosco, lleva una hora midiendo la fuente.", "bubble": "¡MIDIENDO!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Y esta mañana ha colgado un cartel en el quiosco: «Cerrado por obras».", "bubble": "¿OBRAS?"},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Obras... Eso es que ha vendido la fuente. Me lo ha dicho el churrero.", "bubble": "¡VENDIDA!", "react": ["mari"]},
+    {"who": "mari", "to": "toni", "text": "¿Vendida? Dicen que van a hacer un parking de tres plantas.", "bubble": "¡PARKING!", "react": ["toni"]},
+    {"who": "toni", "text": "¿Y nosotras dónde bebemos? ¿En un charco de aceite?"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que quitan la fuente, el banco y hasta la estatua del abuelo!!", "bubble": "¡NI LA ESTATUA!", "react": ["mari", "toni"]},
+    {"who": "narrador", "text": "A medianoche, Benito abrió la furgoneta... y sacó un pesebre de tres metros."},
+    {"who": "toni", "text": "Era el belén de Navidad. Lo monta alrededor de la fuente. Con río de verdad.", "bubble": "¡UN BELÉN!"},
+    {"who": "mari", "to": "pepe", "text": "Pues a mí ya me ha dado papel. Y a vosotros también."},
+    {"who": "pepe", "to": "mari", "text": "¿De ángeles?"},
+    {"who": "mari", "text": "De ovejas. Dice que de lejos ni se nota.", "bubble": "¡BEEE!"}
+  ],
+  "outro": "¿Tú habrías salido de oveja en el belén?"
+}
