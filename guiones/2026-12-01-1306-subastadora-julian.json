@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La subastadora de la lonja ha vendido a su marido",
+  "mood": "atardecer",
+  "barrio": "la-lonja",
+  "cast": ["lola", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En la lonja se subasta de todo. Pero lo de esta tarde no tenía precio."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... la Pura, la subastadora, acaba de vender a su marido.", "bubble": "¡VENDIDO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "¿Al Julián? ¿Al de los bigotes y la boina?"},
+    {"who": "lola", "text": "Lo he oído desde el cable: «Julián, veinte euros. ¡Adjudicado!»"},
+    {"who": "toni", "to": "carmen", "text": "Veinte euros por el Julián... si ese hombre come por tres.", "react": ["lola"]},
+    {"who": "carmen", "text": "Pues el que se lo ha llevado es el de la furgoneta del hielo."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que la Pura se ha quedado sin marido por veinte euros!!", "bubble": "¡ESCÁNDALO!", "react": ["carmen", "toni"]},
+    {"who": "narrador", "text": "Y entonces, en el muelle, alguien arrancó un motor."},
+    {"who": "toni", "text": "Julián es el barco. La Pura le puso el nombre de su marido."},
+    {"who": "carmen", "text": "Barco viejo, veinte euros. Ganga. ¿Y el marido de verdad?", "react": ["lola"]},
+    {"who": "toni", "text": "Echándose la siesta dentro del barco. Rumbo a alta mar."},
+    {"who": "lola", "text": "O sea, que sí lo ha vendido. Y con el barco de regalo.", "bubble": "¡GANGA!", "react": ["carmen", "toni"]}
+  ],
+  "outro": "¿Tú habrías despertado al Julián?"
+}
