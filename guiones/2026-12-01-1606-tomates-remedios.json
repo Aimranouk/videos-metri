@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El secreto de los tomates de Remedios",
+  "group": "Huerto Las Acacias 🍅",
+  "theme": "noche",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Remedios", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el huerto sabía el secreto de los tomates de Remedios... hasta hoy."},
+    {"who": "Nuria", "text": "Remedios ha vuelto a ganar el concurso de tomates. Ocho años seguidos."},
+    {"who": "Iván", "text": "Yo la vi anoche en el huerto. A las tres. Con linterna."},
+    {"who": "Nuria", "text": "¿A las tres de la mañana? ¿Haciendo qué?"},
+    {"who": "Iván", "text": "Hablándoles. Y con un altavoz pegado a cada mata."},
+    {"who": "Nuria", "mode": "deleted", "text": "Eso es dopaje de tomates, que lo sepáis."},
+    {"who": "Iván", "text": "Y luego se reía sola. Muy fuerte. Daba miedo."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¿Les pone cosas a los tomates?! ¡Esto lo llevo a la asociación!", "react": ["Iván"]},
+    {"who": "narrador", "text": "Y entonces, por primera vez en ocho años, escribe Remedios."},
+    {"who": "Remedios", "text": "Les leo este grupo en voz alta todas las noches."},
+    {"who": "Remedios", "text": "Por eso se ponen tan rojos, hija. De vergüenza ajena."}
+  ],
+  "outro": "¿Qué le leerías tú a tus tomates?"
+}
