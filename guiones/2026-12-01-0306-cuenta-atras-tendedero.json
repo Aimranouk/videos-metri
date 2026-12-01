@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La cuenta atrás en el tendedero del 4º",
+  "mood": "noche",
+  "barrio": "el-cuarto",
+  "cast": ["toni", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Una sábana, un número cada noche. Y nadie sabe qué pasa al llegar a cero."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... en el tendedero del cuarto han colgado un cinco gigante.", "bubble": "¡UN CINCO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "Ayer era un seis. Anteayer, un siete. Eso es una cuenta atrás.", "bubble": "¡CUENTA ATRÁS!", "react": ["toni"]},
+    {"who": "pepe", "to": "carmen", "text": "Y yo he visto al del cuarto midiendo la barandilla con un metro."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Mide el balcón y cuenta los días... Ese se muda a escondidas.", "bubble": "¡SE MUDA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe, dicen que se fuga de noche sin pagarle al casero.", "bubble": "¡SE FUGA!", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Y esta mañana ha subido una caja enorme llena de pinchos!!", "bubble": "¡PINCHOS!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Las tres bajan al balcón a leer la etiqueta de la caja."},
+    {"who": "carmen", "text": "Aquí pone: «Kit antipalomas. Se monta cuando la sábana llegue a cero».", "bubble": "¡ANTIPALOMAS!", "react": ["toni", "pepe"]},
+    {"who": "toni", "text": "O sea, que la cuenta atrás... era para nosotras."},
+    {"who": "pepe", "text": "Tranquilas. Lo monta su cuñado. El mismo que nos echa pan los domingos."}
+  ],
+  "outro": "¿Qué harías tú si te ponen pinchos en tu balcón favorito?"
+}
