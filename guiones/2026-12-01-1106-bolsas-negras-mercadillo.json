@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Las bolsas negras del puesto 14",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["paco", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada martes, en el puesto catorce, alguien pide «lo de siempre»."},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Paco, el de las mantas da bolsas negras por debajo de la mesa.", "bubble": "¡BOLSAS!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Pepe, cobra en billetes y nunca da tique. Yo lo he visto.", "bubble": "¡SIN TIQUE!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Y la señora del carrito sale mirando a los lados. Como en las pelis.", "bubble": "¡SOSPECHOSO!"},
+    {"who": "rosi", "text": "Pues hoy lo pillamos. Yo vigilo el toldo, tú la furgoneta.", "bubble": "¡OPERACIÓN!"},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Ha abierto una bolsa... hay cosas blandas... y de colores.", "react": ["rosi", "pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Lo tengo claro: tiene un negocio clandestino montado en el mercadillo!!", "bubble": "¡CLANDESTINO!", "react": ["paco", "rosi"]},
+    {"who": "narrador", "text": "El señor de las mantas carraspea. Y lo explica todo."},
+    {"who": "rosi", "text": "Vende calcetines desparejados. Para los que pierden uno en la lavadora.", "bubble": "¡CALCETINES!"},
+    {"who": "paco", "text": "Y le da vergüenza ponerlo en el cartel. Por eso la bolsa negra."},
+    {"who": "pepe", "text": "Pues apúntame uno. Que yo perdí el mío hace tres inviernos."}
+  ],
+  "outro": "¿Tú a dónde crees que van los calcetines perdidos?"
+}
