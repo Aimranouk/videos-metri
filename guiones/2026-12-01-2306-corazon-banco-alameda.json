@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "F + M: el corazón grabado en el banco de la alameda",
+  "mood": "manana",
+  "barrio": "la-alameda",
+  "cast": ["lola", "mari", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana, en la alameda, apareció un corazón grabado en el banco."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... pone «F más M». Y en el pueblo solo hay un F.", "bubble": "¡F + M!", "react": ["mari"]},
+    {"who": "mari", "to": "toni", "text": "Fermín. El alcalde. ¡Y su mujer se llama Rosario!", "bubble": "¡EL ALCALDE!", "react": ["lola", "toni"]},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "M de Maruja, la del estanco. Le fía el tabaco desde hace años."},
+    {"who": "lola", "to": "toni", "text": "Dicen que se ven aquí al amanecer. Y que él le trae churros.", "bubble": "¡CHURROS!", "react": ["mari"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que el alcalde se fuga con la del estanco en fiestas!!", "bubble": "¡SE FUGA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces llegó el alcalde con su mujer. Ella acarició el corazón y sonrió."},
+    {"who": "lola", "to": "mari", "text": "Lo grabó él en el setenta. M de Mari Rosario. Su mujer.", "bubble": "¡ERA ELLA!", "react": ["toni"]},
+    {"who": "mari", "to": "toni", "text": "El ayuntamiento lijó el banco ayer. Y salió de debajo de la pintura."},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Por cierto, Toni... yo he grabado otro al lado. «M más T».", "bubble": "¡M + T!", "react": ["toni", "lola"]},
+    {"who": "toni", "to": "mari", "text": "Ay, Mari... ¿T de Toni?"},
+    {"who": "mari", "to": "toni", "text": "De Tomás, el palomo de la iglesia. Tú solo eres el testigo."}
+  ],
+  "outro": "¿Tú también habrías pensado mal del alcalde?"
+}
