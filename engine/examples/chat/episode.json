@@ -1,5 +1,5 @@
 {
- "title": "El Rulo vuelve a la cena de antiguos alumnos",
+ "title": "¿La seño se fuga a Francia en tractor?",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 21:12. En el grupo de antiguos alumnos alguien suelta una bomba.",
+   "text": "Grupo de padres de primero B. Seis de la tarde. Alguien suelta la bomba.",
    "at": 0.35,
-   "dur": 4.373
+   "dur": 3.797
   },
   {
-   "who": "Itziar",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Chicos... el Rulo ha confirmado que viene a la cena de los veinte años.",
-   "at": 5.453,
-   "dur": 3.563
+   "text": "¿Sabéis que a la seño Rocío la recoge un señor en tractor?",
+   "at": 4.877,
+   "dur": 3.178
   },
   {
-   "who": "Borja",
+   "who": "Iván",
    "mode": "normal",
-   "text": "¿EL RULO? ¿El que desapareció en segundo sin despedirse?",
-   "at": 9.746,
-   "dur": 2.91,
+   "text": "Mi hijo dice que le da un beso antes de subir. Todos los días.",
+   "at": 8.785,
+   "dur": 3.52,
    "react": [
-    "Merche"
+    "Pura"
    ]
   },
   {
-   "who": "Merche",
+   "who": "Pura",
    "mode": "normal",
-   "text": "Dicen que se fue a Australia y que ahora es millonario.",
-   "at": 13.386,
-   "dur": 2.715
+   "text": "Mi nieta dice que hablan de irse juntos a Francia.",
+   "at": 13.035,
+   "dur": 3.03
   },
   {
-   "who": "Itziar",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Mi prima dice que viene en helicóptero. Y con guardaespaldas.",
-   "at": 16.83,
-   "dur": 3.179
+   "text": "¿A Francia? ¿Y nos deja a los niños a mitad de curso?",
+   "at": 16.795,
+   "dur": 2.728
   },
   {
-   "who": "Borja",
+   "who": "Iván",
    "mode": "deleted",
-   "text": "Yo le debo cinco euros desde el viaje de fin de curso.",
-   "at": 20.739,
-   "dur": 2.937
+   "text": "Yo siempre dije que la seño tenía pinta de fugarse.",
+   "at": 20.253,
+   "dur": 2.944
   },
   {
-   "who": "Merche",
+   "who": "Pura",
    "mode": "shout",
-   "text": "¡¿Y si viene a cobrarnos a todos?!",
-   "at": 24.556,
-   "dur": 1.722,
+   "text": "¡¡Que la seño se fuga a Francia en tractor!!",
+   "at": 24.077,
+   "dur": 2.184,
    "react": [
-    "Itziar",
-    "Borja"
+    "Noelia",
+    "Iván"
    ]
   },
   {
-   "who": "Rulo",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Hola. Que estoy en el grupo desde el principio, ¿eh?",
-   "at": 27.008,
-   "dur": 2.624,
+   "text": "Entonces, la madre que nunca escribe, escribe.",
+   "at": 26.441,
+   "dur": 2.557
+  },
+  {
+   "who": "Celia",
+   "mode": "normal",
+   "text": "El del tractor es mi padre. La seño es mi hermana.",
+   "at": 29.728,
+   "dur": 2.597,
    "react": [
-    "Itziar",
-    "Borja",
-    "Merche"
+    "Noelia",
+    "Iván",
+    "Pura"
    ]
   },
   {
-   "who": "Rulo",
+   "who": "Celia",
    "mode": "normal",
-   "text": "No me fui a Australia. Os cambiasteis de aula vosotros y nadie me avisó.",
-   "at": 30.362,
-   "dur": 4.243
+   "text": "Y Francia es la vaca. Hoy la llevaban juntos al veterinario.",
+   "at": 33.055,
+   "dur": 3.21
   },
   {
-   "who": "Borja",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Rulo... ¿y lo del helicóptero?",
-   "at": 35.335,
-   "dur": 1.436
-  },
-  {
-   "who": "Rulo",
-   "mode": "normal",
-   "text": "Es mi furgoneta de helados. Y sí, Borja: los cinco euros siguen corriendo.",
-   "at": 37.501,
-   "dur": 3.968
+   "text": "Pues yo ya le había comprado un diccionario de francés de despedida.",
+   "at": 36.996,
+   "dur": 3.605
   }
  ],
  "outro": {
-  "text": "¿Tú irías a esa cena de antiguos alumnos?",
-  "at": 41.849
+  "text": "¿Tú también te habrías creído lo de Francia?",
+  "at": 40.981
  },
- "duration": 45.5,
- "group": "Promo 2006 · Cena 20 años 🎓",
- "theme": "menta",
+ "duration": 44.53,
+ "group": "Papis 1ºB 🎒",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Itziar",
-   "color": "#d1495b",
+   "name": "Noelia",
+   "color": "#d81b60",
    "voz": "mujer"
   },
   {
-   "name": "Borja",
-   "color": "#3a6ea5",
-   "voz": "chico"
-  },
-  {
-   "name": "Merche",
-   "color": "#8e44ad",
-   "voz": "chica"
-  },
-  {
-   "name": "Rulo",
-   "color": "#e67e22",
+   "name": "Iván",
+   "color": "#1565c0",
    "voz": "hombre"
+  },
+  {
+   "name": "Pura",
+   "color": "#6a1b9a",
+   "voz": "abuela"
+  },
+  {
+   "name": "Celia",
+   "color": "#00897b",
+   "voz": "chica"
   }
  ]
 }
