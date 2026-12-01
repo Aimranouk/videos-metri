@@ -1,5 +1,5 @@
 {
- "title": "El loro del quinto grita «¡que no se entere Pili!»",
+ "title": "El paquete que pita en el portal",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,108 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un loro sabía el secreto de la escalera B. Y no se calló.",
+   "text": "Un paquete pita en el portal. Y la escalera entera se pone a investigar.",
    "at": 0.35,
-   "dur": 3.072
+   "dur": 3.819
   },
   {
-   "who": "Yeray",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "¿Habéis oído al loro del quinto? Grita «¡que no se entere Pili!»",
-   "at": 4.152,
-   "dur": 3.234
+   "text": "Ha llegado un paquete para el del bajo B. Y pita cada diez minutos.",
+   "at": 4.899,
+   "dur": 3.559
   },
   {
-   "who": "Pili",
+   "who": "Íñigo",
    "mode": "normal",
-   "text": "¿Pili? ¿Yo? ¿Qué es lo que no me tengo que enterar?",
-   "at": 8.116,
-   "dur": 2.257,
+   "text": "¿El del bajo B? Si ese no recibe ni propaganda.",
+   "at": 9.188,
+   "dur": 2.414
+  },
+  {
+   "who": "Lourdes",
+   "mode": "normal",
+   "text": "Pone «frágil, no agitar». Yo lo he agitado un poquito.",
+   "at": 12.332,
+   "dur": 3.108,
    "react": [
-    "Yeray"
+    "Rocío"
    ]
   },
   {
-   "who": "Yeray",
+   "who": "Íñigo",
    "mode": "normal",
-   "text": "Y luego dice «la mesa es para veinte» y «tu marido lo sabe».",
-   "at": 11.103,
-   "dur": 3.017
+   "text": "Si pita y no se puede agitar, eso es un detector de mentiras.",
+   "at": 16.17,
+   "dur": 3.213
   },
   {
-   "who": "Pili",
-   "mode": "normal",
-   "text": "¿Mi marido? Lleva un mes yendo al quinto todas las tardes...",
-   "at": 14.85,
-   "dur": 2.854
-  },
-  {
-   "who": "Yeray",
+   "who": "Lourdes",
    "mode": "deleted",
-   "text": "Yo creo que se está separando y no sabe cómo decírtelo.",
-   "at": 18.434,
-   "dur": 3.114
+   "text": "Será para pillar a su mujer, que llega muy tarde.",
+   "at": 20.112,
+   "dur": 2.78
   },
   {
-   "who": "Pili",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Agustín, tu loro y tú tenéis mucho que explicar.",
-   "at": 22.278,
-   "dur": 2.688
+   "text": "Ahora además habla. Ha dicho «queda poco». Dos veces.",
+   "at": 23.623,
+   "dur": 2.704
   },
   {
-   "who": "Pili",
+   "who": "Íñigo",
    "mode": "shout",
-   "text": "¡¡Agustín, contesta ya o subo con la escoba!!",
-   "at": 25.846,
-   "dur": 2.347,
+   "text": "¡¡Que el paquete habla y dice que queda poco!!",
+   "at": 27.206,
+   "dur": 2.162
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces el del bajo B baja en pijama a por él.",
+   "at": 29.548,
+   "dur": 2.707
+  },
+  {
+   "who": "Benito",
+   "mode": "normal",
+   "text": "Es una mascota de bolsillo para mi nieta. Lleva tres días pidiendo comer.",
+   "at": 32.986,
+   "dur": 4.483,
    "react": [
-    "Yeray"
+    "Íñigo",
+    "Lourdes"
    ]
   },
   {
-   "who": "Agustín",
+   "who": "Benito",
    "mode": "normal",
-   "text": "Pili, tu marido sube a ensayar el discurso de tus cincuenta.",
-   "at": 28.923,
-   "dur": 3.507
+   "text": "Y lo de «queda poco» es la pila, no el fin del mundo.",
+   "at": 38.199,
+   "dur": 2.926
   },
   {
-   "who": "Agustín",
+   "who": "Benito",
    "mode": "normal",
-   "text": "Fiesta sorpresa, sábado, veinte invitados. El loro se lo ha aprendido entero.",
-   "at": 33.16,
-   "dur": 4.679
-  },
-  {
-   "who": "Agustín",
-   "mode": "normal",
-   "text": "La sorpresa ya no existe. Pero el loro va de padrino.",
-   "at": 38.569,
-   "dur": 3.307
+   "text": "Pero Lourdes, la has agitado tanto que ahora te llama mamá.",
+   "at": 41.855,
+   "dur": 3.344
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías dejado al loro venir a la fiesta?",
-  "at": 42.256
+  "text": "¿Qué habrías pensado tú que había dentro?",
+  "at": 45.578
  },
- "duration": 46.12,
- "group": "Escalera B Calle Pinar 🦜",
- "theme": "menta",
+ "duration": 48.93,
+ "group": "Vecinos Portal 9 📦",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Yeray",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Pili",
+   "name": "Rocío",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Agustín",
-   "color": "#c7781a",
+   "name": "Íñigo",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Lourdes",
+   "color": "#1f8f6a",
+   "voz": "abuela"
+  },
+  {
+   "name": "Benito",
+   "color": "#c46a12",
    "voz": "abuelo"
   }
  ]
