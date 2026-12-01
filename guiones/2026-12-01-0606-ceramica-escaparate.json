@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El jarrón torcido que apareció en un escaparate",
+  "group": "Cerámica los jueves 🏺",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nerea", "color": "#d1495b", "voz": "chica"},
+    {"name": "Fausto", "color": "#2b6cb0", "voz": "abuelo"},
+    {"name": "Consuelo", "color": "#7b4bb7", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la clase de cerámica sabía adónde iban las piezas feas. Hasta hoy."},
+    {"who": "Nerea", "text": "¿Alguien ha visto mi jarrón? El torcido. Lo dejé secando el jueves."},
+    {"who": "Fausto", "text": "El mío también ha volado. Mi cenicero con forma de pato."},
+    {"who": "Consuelo", "text": "Yo creo que el profe las tira cuando no miramos."},
+    {"who": "Nerea", "text": "Pues acabo de ver MI jarrón en un escaparate del centro.", "react": ["Fausto"]},
+    {"who": "Fausto", "text": "¿Y cuánto piden por semejante cosa?"},
+    {"who": "Nerea", "mode": "shout", "text": "¡¡Trescientos euros y un cartel que pone arte moderno!!", "react": ["Fausto", "Consuelo"]},
+    {"who": "Fausto", "mode": "deleted", "text": "Yo sabía que el profe tenía cara de traficante de botijos."},
+    {"who": "narrador", "text": "Entonces Consuelo escribe. Y tarda muchísimo en escribir."},
+    {"who": "Consuelo", "text": "La tienda es de mi sobrino. Rescato vuestras piezas de la basura.", "react": ["Nerea", "Fausto"]},
+    {"who": "Consuelo", "text": "Se vende todo. Cuanto más torcido, más pagan."},
+    {"who": "Consuelo", "text": "Fausto, tu pato ha sido lo más caro. Lo venden como lámpara."}
+  ],
+  "outro": "¿Cuánto pagarías tú por el pato de Fausto?"
+}
