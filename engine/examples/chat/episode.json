@@ -1,5 +1,5 @@
 {
- "title": "El jarrón torcido que apareció en un escaparate",
+ "title": "El novio compra un billete solo de ida",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en la clase de cerámica sabía adónde iban las piezas feas. Hasta hoy.",
+   "text": "Faltan tres días para la boda. Y la madre de la novia suelta una bomba.",
    "at": 0.35,
-   "dur": 4.263
+   "dur": 3.857
   },
   {
-   "who": "Nerea",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "¿Alguien ha visto mi jarrón? El torcido. Lo dejé secando el jueves.",
-   "at": 5.343,
-   "dur": 3.397
+   "text": "He visto a Kike en la agencia de viajes. Billete solo de ida.",
+   "at": 4.937,
+   "dur": 3.264
   },
   {
-   "who": "Fausto",
+   "who": "Vane",
    "mode": "normal",
-   "text": "El mío también ha volado. Mi cenicero con forma de pato.",
-   "at": 9.47,
-   "dur": 3.439
-  },
-  {
-   "who": "Consuelo",
-   "mode": "normal",
-   "text": "Yo creo que el profe las tira cuando no miramos.",
-   "at": 13.639,
-   "dur": 2.453
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Pues acabo de ver MI jarrón en un escaparate del centro.",
-   "at": 16.822,
-   "dur": 3.044,
+   "text": "¿Solo de ida? ¿Y a dónde?",
+   "at": 8.931,
+   "dur": 1.222,
    "react": [
-    "Fausto"
+    "Dani"
    ]
   },
   {
-   "who": "Fausto",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "¿Y cuánto piden por semejante cosa?",
-   "at": 20.596,
-   "dur": 2.338
+   "text": "Al Polo Norte. Con un gorro de pompón en la mano.",
+   "at": 10.883,
+   "dur": 2.606
   },
   {
-   "who": "Nerea",
-   "mode": "shout",
-   "text": "¡¡Trescientos euros y un cartel que pone arte moderno!!",
-   "at": 23.814,
-   "dur": 2.72,
-   "react": [
-    "Fausto",
-    "Consuelo"
-   ]
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Pues lleva toda la semana preguntándome cuánto se tarda en trineo.",
+   "at": 14.219,
+   "dur": 3.519
   },
   {
-   "who": "Fausto",
+   "who": "Vane",
    "mode": "deleted",
-   "text": "Yo sabía que el profe tenía cara de traficante de botijos.",
-   "at": 27.264,
-   "dur": 3.583
+   "text": "Yo siempre dije que ese se nos escapaba.",
+   "at": 18.468,
+   "dur": 2.303
   },
   {
-   "who": "narrador",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Entonces Consuelo escribe. Y tarda muchísimo en escribir.",
-   "at": 31.027,
-   "dur": 3.371
+   "text": "Y ha preguntado si allí puedes ir sin la familia de la novia.",
+   "at": 21.5,
+   "dur": 3.277
   },
   {
-   "who": "Consuelo",
-   "mode": "normal",
-   "text": "La tienda es de mi sobrino. Rescato vuestras piezas de la basura.",
-   "at": 35.128,
-   "dur": 3.52,
+   "who": "Dani",
+   "mode": "shout",
+   "text": "¡¡Se fuga antes de la boda!!",
+   "at": 25.657,
+   "dur": 1.372,
    "react": [
-    "Nerea",
-    "Fausto"
+    "Vane",
+    "Maruja"
    ]
   },
   {
-   "who": "Consuelo",
+   "who": "Sandra",
    "mode": "normal",
-   "text": "Se vende todo. Cuanto más torcido, más pagan.",
-   "at": 39.378,
-   "dur": 2.624
+   "text": "Mamá... el billete es para ti. Tu regalo por los sesenta.",
+   "at": 27.759,
+   "dur": 2.88
   },
   {
-   "who": "Consuelo",
+   "who": "Sandra",
    "mode": "normal",
-   "text": "Fausto, tu pato ha sido lo más caro. Lo venden como lámpara.",
-   "at": 42.732,
-   "dur": 3.179
+   "text": "Lo de solo ida fue idea mía. Kike quería de vuelta.",
+   "at": 31.369,
+   "dur": 2.773
+  },
+  {
+   "who": "Maruja",
+   "mode": "normal",
+   "text": "Pues me lo quedo. Y el gorro de pompón también.",
+   "at": 34.872,
+   "dur": 2.433
   }
  ],
  "outro": {
-  "text": "¿Cuánto pagarías tú por el pato de Fausto?",
-  "at": 46.29
+  "text": "¿Tú le habrías regalado el billete de vuelta?",
+  "at": 37.685
  },
- "duration": 49.83,
- "group": "Cerámica los jueves 🏺",
- "theme": "cielo",
+ "duration": 41.34,
+ "group": "Boda Sandra y Kike 💍",
+ "theme": "noche",
  "members": [
   {
-   "name": "Nerea",
-   "color": "#d1495b",
+   "name": "Maruja",
+   "color": "#d9534f",
+   "voz": "abuela"
+  },
+  {
+   "name": "Dani",
+   "color": "#2d9ae0",
+   "voz": "chico"
+  },
+  {
+   "name": "Vane",
+   "color": "#9b59d0",
    "voz": "chica"
   },
   {
-   "name": "Fausto",
-   "color": "#2b6cb0",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Consuelo",
-   "color": "#7b4bb7",
+   "name": "Sandra",
+   "color": "#1f8f6a",
    "voz": "mujer"
   }
  ]
