@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "¿El profe de inglés se ha fugado a Londres?",
+  "group": "Inglés B1 · Academia Sol 📚",
+  "theme": "cielo",
+  "members": [
+    {"name": "Puri", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Celia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Óscar", "color": "#1f8f6a", "voz": "chico"},
+    {"name": "Míster Ramírez", "color": "#2d7be0", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres semanas sin clase. Y el profe de inglés no contesta a nadie."},
+    {"who": "Puri", "text": "Mi cuñada ha visto su coche en el aparcamiento del aeropuerto."},
+    {"who": "Celia", "text": "Y en su perfil ha puesto una foto de un autobús rojo.", "react": ["Puri"]},
+    {"who": "Óscar", "text": "Esperad. ¿Quién tiene el dinero de la excursión a Londres?"},
+    {"who": "Celia", "text": "Él. Seiscientos euros. En un sobre. Con un corazón."},
+    {"who": "Puri", "mode": "deleted", "text": "Yo siempre dije que ese acento era demasiado bueno."},
+    {"who": "Óscar", "mode": "shout", "text": "¡¿Que se ha ido a Londres con nuestro dinero?!", "react": ["Puri", "Celia"]},
+    {"who": "narrador", "text": "Y entonces, Míster Ramírez se conecta. Escribiendo..."},
+    {"who": "Míster Ramírez", "text": "Estoy en Londres, sí. Es la primera vez que salgo de Albacete."},
+    {"who": "Míster Ramírez", "text": "Aquí no me entiende nadie. Os devuelvo el dinero y empezamos todos en el nivel uno."}
+  ],
+  "outro": "¿Tú le darías otra oportunidad al profe?"
+}
