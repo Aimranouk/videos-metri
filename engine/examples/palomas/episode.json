@@ -1,62 +1,47 @@
 {
- "title": "La gruista del puerto: «Esta noche lo suelto»",
+ "title": "La herencia de doña Herminia",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "mari",
-  "carmen",
-  "paco"
+  "toni",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres palabras de la gruista pusieron el puerto patas arriba.",
+   "text": "Esta noche, en los tejados del casco antiguo, ha estallado la herencia del siglo.",
    "at": 0.35,
-   "dur": 3.282
+   "dur": 4.306
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Carmen... la Remedios ha dicho por la radio: «Esta noche lo suelto».",
-   "at": 4.162,
-   "dur": 3.192,
-   "to": "carmen",
+   "text": "Lola... doña Herminia, la del ático, ha hecho testamento. Lo he visto por la ventana.",
+   "at": 5.186,
+   "dur": 4.152,
+   "to": "lola",
    "bubble": {
-    "text": "¡LO SUELTA!",
-    "over": "carmen"
+    "text": "¡TESTAMENTO!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Que no aguanta más. Que lo deja. ¡Al marido, Paco!",
-   "at": 7.534,
-   "dur": 2.653,
-   "to": "paco",
-   "bubble": {
-    "text": "¡LO DEJA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Y lleva una semana preparando un contenedor ella solita.",
-   "at": 10.717,
-   "dur": 3.056,
+   "text": "Mari, que la del ático se lo deja todo a alguien de este tejado.",
+   "at": 9.869,
+   "dur": 3.152,
    "to": "mari",
    "bubble": {
-    "text": "¡CONTENEDOR!",
+    "text": "¿A QUIÉN?",
     "over": "mari"
    },
    "react": [
@@ -66,91 +51,83 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Con agujeritos para respirar. Y una manta dentro.",
-   "at": 13.953,
-   "dur": 2.357,
-   "to": "carmen",
+   "text": "¿De este tejado? Si aquí solo estamos nosotros y la antena.",
+   "at": 13.201,
+   "dur": 3.043,
+   "to": "lola"
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Ha dicho: a quien me despierta cada mañana, con cariño.",
+   "at": 16.424,
+   "dur": 2.879
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Eso es el notario. Dicen que sube cada noche con un ramo.",
+   "at": 19.833,
+   "dur": 3.028,
+   "to": "toni",
    "bubble": {
-    "text": "¡AGUJERITOS!",
-    "over": "carmen"
+    "text": "¡EL NOTARIO!",
+    "over": "toni"
    },
    "react": [
-    "carmen",
-    "paco"
+    "toni",
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que lo mete en la caja y lo manda a otro continente!!",
-   "at": 16.64,
-   "dur": 2.83,
+   "text": "¡¡Se casa con el notario y le deja el ático entero!!",
+   "at": 23.191,
+   "dur": 2.641,
    "bubble": {
-    "text": "¡AL EXTRANJERO!",
-    "over": "carmen"
+    "text": "¡ESCÁNDALO!",
+    "over": "toni"
    },
    "react": [
-    "mari",
-    "paco"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "narrador",
+   "who": "lola",
    "mode": "normal",
-   "text": "A las ocho, la grúa levantó la caja. Y la abrió en el aire.",
-   "at": 19.65,
-   "dur": 3.157
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Era una gaviota. Con el ala vendada. Se llama Ramiro.",
-   "at": 22.987,
-   "dur": 2.721,
-   "to": "mari",
-   "bubble": {
-    "text": "¡UNA GAVIOTA!",
-    "over": "mari"
-   },
+   "text": "Chicos... la que la despierta cada mañana soy yo. Le picoteo el cristal.",
+   "at": 26.012,
+   "dur": 3.707,
    "react": [
-    "mari",
-    "carmen"
+    "toni",
+    "mari"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Se la encontró herida en el muelle y la ha curado en la cabina.",
-   "at": 25.888,
-   "dur": 2.869,
-   "to": "carmen"
+   "text": "Me deja el ático. Con una condición: que no entre ni una paloma.",
+   "at": 29.899,
+   "dur": 3.249,
+   "bubble": {
+    "text": "¿QUÉ?",
+    "over": "lola"
+   }
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Y el marido?",
-   "at": 28.937,
-   "dur": 0.885,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Abajo, llorando a moco tendido. Le había cogido cariño al Ramiro.",
-   "at": 30.003,
-   "dur": 3.602
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Una semana de manta y sardinas... y a nosotras ni una miga.",
-   "at": 33.785,
-   "dur": 2.869
+   "text": "Pues enhorabuena, Lola. Ya tienes casa... y no puedes entrar.",
+   "at": 33.328,
+   "dur": 3.15,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú qué pensabas que había en la caja?",
-  "at": 37.034
+  "text": "¿Tú aceptarías la herencia con esa condición?",
+  "at": 36.858
  },
- "duration": 40.24
+ "duration": 40.66
 }
