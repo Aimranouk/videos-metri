@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "¿La seño se fuga a Francia en tractor?",
+  "group": "Papis 1ºB 🎒",
+  "theme": "cielo",
+  "members": [
+    {"name": "Noelia", "color": "#d81b60", "voz": "mujer"},
+    {"name": "Iván", "color": "#1565c0", "voz": "hombre"},
+    {"name": "Pura", "color": "#6a1b9a", "voz": "abuela"},
+    {"name": "Celia", "color": "#00897b", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo de padres de primero B. Seis de la tarde. Alguien suelta la bomba."},
+    {"who": "Noelia", "text": "¿Sabéis que a la seño Rocío la recoge un señor en tractor?"},
+    {"who": "Iván", "text": "Mi hijo dice que le da un beso antes de subir. Todos los días.", "react": ["Pura"]},
+    {"who": "Pura", "text": "Mi nieta dice que hablan de irse juntos a Francia."},
+    {"who": "Noelia", "text": "¿A Francia? ¿Y nos deja a los niños a mitad de curso?"},
+    {"who": "Iván", "mode": "deleted", "text": "Yo siempre dije que la seño tenía pinta de fugarse."},
+    {"who": "Pura", "mode": "shout", "text": "¡¡Que la seño se fuga a Francia en tractor!!", "react": ["Noelia", "Iván"]},
+    {"who": "narrador", "text": "Entonces, la madre que nunca escribe, escribe."},
+    {"who": "Celia", "text": "El del tractor es mi padre. La seño es mi hermana.", "react": ["Noelia", "Iván", "Pura"]},
+    {"who": "Celia", "text": "Y Francia es la vaca. Hoy la llevaban juntos al veterinario."},
+    {"who": "Noelia", "text": "Pues yo ya le había comprado un diccionario de francés de despedida."}
+  ],
+  "outro": "¿Tú también te habrías creído lo de Francia?"
+}
