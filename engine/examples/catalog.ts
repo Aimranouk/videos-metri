@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  trastero: async () => {
+    const { TrasteroScene } = await import('./trastero/main');
+    return canvas => new TrasteroScene(canvas);
+  },
   tablero: async () => {
     const { TableroScene } = await import('./tablero/main');
     return canvas => new TableroScene(canvas);

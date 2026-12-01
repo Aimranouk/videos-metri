@@ -1,0 +1,28 @@
+{
+  "title": "La bola dorada salió de la caja con un hijo",
+  "slug": "trastero",
+  "voces": {
+    "rubi": "chica",
+    "angel": "abuela",
+    "luces": "chico",
+    "dorada": "mujer"
+  },
+  "start": 0.2,
+  "cola": 1.2,
+  "lines": [
+    {"who": "rubi", "mode": "shout", "text": "¡La bola dorada ha salido de la caja... con un hijo!", "gap": 0.1},
+    {"who": "narrador", "text": "Uno de diciembre, la caja del trastero. Once meses a oscuras dan para mucho.", "gap": 0.1},
+    {"who": "luces", "text": "¡Imposible! El año pasado en esta caja no había ningún bolito.", "gap": 0.1},
+    {"who": "angel", "mode": "whisper", "text": "Pues yo sospecho de ti, que te enrollas con todas.", "gap": 0.1},
+    {"who": "luces", "mode": "shout", "text": "¡¿Yo?! ¡Si llevo once meses con una bombilla fundida!", "gap": 0.15},
+    {"who": "rubi", "mode": "whisper", "text": "Es redondito, dorado... y brilla igualito que ella.", "gap": 0.1},
+    {"who": "narrador", "text": "Y entonces, por fin, Dorada habló.", "pausa": 0.1, "gap": 0.1},
+    {"who": "dorada", "text": "No es mío. Rodó a la caja el año pasado y nadie lo reclamó.", "gap": 0.1},
+    {"who": "angel", "text": "¿Y cómo se llama la criatura?", "gap": 0.1},
+    {"who": "dorada", "text": "No lo sé. Solo sé que huele a avellana.", "gap": 0.25},
+    {"who": "narrador", "text": "Justo entonces bajó la mano del niño de la casa.", "gap": 0.1},
+    {"who": "rubi", "mode": "shout", "text": "¡¡Que lo está desenvolviendo!!", "gap": 0.3},
+    {"who": "narrador", "text": "Era un bombón. Y ahora el niño mira a Dorada... con hambre.", "pausa": 0.1, "gap": 0.2},
+    {"who": "narrador", "text": "¿Tú también te comías los adornos de chocolate?"}
+  ]
+}

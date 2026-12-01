@@ -1,0 +1,109 @@
+{
+ "duration": 40.98,
+ "lines": [
+  {
+   "who": "rubi",
+   "mode": "shout",
+   "text": "¡La bola dorada ha salido de la caja... con un hijo!",
+   "gap": 0.1,
+   "at": 0.2,
+   "dur": 2.447
+  },
+  {
+   "who": "narrador",
+   "text": "Uno de diciembre, la caja del trastero. Once meses a oscuras dan para mucho.",
+   "gap": 0.1,
+   "at": 2.747,
+   "dur": 4.449
+  },
+  {
+   "who": "luces",
+   "text": "¡Imposible! El año pasado en esta caja no había ningún bolito.",
+   "gap": 0.1,
+   "at": 7.296,
+   "dur": 3.346
+  },
+  {
+   "who": "angel",
+   "mode": "whisper",
+   "text": "Pues yo sospecho de ti, que te enrollas con todas.",
+   "gap": 0.1,
+   "at": 10.742,
+   "dur": 2.936
+  },
+  {
+   "who": "luces",
+   "mode": "shout",
+   "text": "¡¿Yo?! ¡Si llevo once meses con una bombilla fundida!",
+   "gap": 0.15,
+   "at": 13.778,
+   "dur": 2.589
+  },
+  {
+   "who": "rubi",
+   "mode": "whisper",
+   "text": "Es redondito, dorado... y brilla igualito que ella.",
+   "gap": 0.1,
+   "at": 16.517,
+   "dur": 2.635
+  },
+  {
+   "who": "narrador",
+   "text": "Y entonces, por fin, Dorada habló.",
+   "pausa": 0.1,
+   "gap": 0.1,
+   "at": 19.352,
+   "dur": 1.941
+  },
+  {
+   "who": "dorada",
+   "text": "No es mío. Rodó a la caja el año pasado y nadie lo reclamó.",
+   "gap": 0.1,
+   "at": 21.393,
+   "dur": 3.243
+  },
+  {
+   "who": "angel",
+   "text": "¿Y cómo se llama la criatura?",
+   "gap": 0.1,
+   "at": 24.736,
+   "dur": 1.887
+  },
+  {
+   "who": "dorada",
+   "text": "No lo sé. Solo sé que huele a avellana.",
+   "gap": 0.25,
+   "at": 26.723,
+   "dur": 2.027
+  },
+  {
+   "who": "narrador",
+   "text": "Justo entonces bajó la mano del niño de la casa.",
+   "gap": 0.1,
+   "at": 28.999,
+   "dur": 2.832
+  },
+  {
+   "who": "rubi",
+   "mode": "shout",
+   "text": "¡¡Que lo está desenvolviendo!!",
+   "gap": 0.3,
+   "at": 31.932,
+   "dur": 1.357
+  },
+  {
+   "who": "narrador",
+   "text": "Era un bombón. Y ahora el niño mira a Dorada... con hambre.",
+   "pausa": 0.1,
+   "gap": 0.2,
+   "at": 33.688,
+   "dur": 2.982
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú también te comías los adornos de chocolate?",
+   "at": 36.87,
+   "dur": 2.707
+  }
+ ]
+}
