@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La del 8ºB grita al mar cada tarde: «¡Vuelve, Andrés!»",
+  "mood": "atardecer",
+  "barrio": "apartamentos-playa",
+  "cast": ["paco", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada atardecer, la del octavo B sale al balcón y le grita al mar."},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Rosi... grita «¡Vuelve, Andrés!». Y Andrés es su marido.", "bubble": "¡VUELVE!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen, que su marido se fue en barca y no ha vuelto.", "bubble": "¡SE FUE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "En el chiringuito dicen que se fue con la socorrista.", "bubble": "¡CON OTRA!", "react": ["paco", "rosi"]},
+    {"who": "paco", "to": "rosi", "text": "¿Con la socorrista? A mí me han dicho que ahora vive en una isla.", "bubble": "¡UNA ISLA!"},
+    {"who": "rosi", "mode": "shout", "text": "¡¡En una isla, con la socorrista, cinco hijos y un velero!!", "bubble": "¡CINCO HIJOS!", "react": ["paco", "carmen"]},
+    {"who": "narrador", "text": "Entonces Carmen se ajustó las gafas... y miró hacia el agua."},
+    {"who": "carmen", "text": "Chicos... Andrés está ahí. Encima de una tabla. A veinte metros.", "bubble": "¡ESTÁ AHÍ!", "react": ["paco", "rosi"]},
+    {"who": "paco", "to": "carmen", "text": "¿Y por qué no vuelve?"},
+    {"who": "carmen", "to": "paco", "text": "Está aprendiendo a remar. Y la corriente lo lleva para atrás."},
+    {"who": "rosi", "to": "carmen", "text": "¿Y desde cuándo?"},
+    {"who": "carmen", "text": "Desde agosto. Y sigue en la misma boya.", "bubble": "¡DESDE AGOSTO!"}
+  ],
+  "outro": "¿Tú habrías ido a rescatar a Andrés?"
+}
