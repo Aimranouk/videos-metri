@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El Rulo vuelve a la cena de antiguos alumnos",
+  "group": "Promo 2006 · Cena 20 años 🎓",
+  "theme": "menta",
+  "members": [
+    {"name": "Itziar", "color": "#d1495b", "voz": "mujer"},
+    {"name": "Borja", "color": "#3a6ea5", "voz": "chico"},
+    {"name": "Merche", "color": "#8e44ad", "voz": "chica"},
+    {"name": "Rulo", "color": "#e67e22", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 21:12. En el grupo de antiguos alumnos alguien suelta una bomba."},
+    {"who": "Itziar", "text": "Chicos... el Rulo ha confirmado que viene a la cena de los veinte años."},
+    {"who": "Borja", "text": "¿EL RULO? ¿El que desapareció en segundo sin despedirse?", "react": ["Merche"]},
+    {"who": "Merche", "text": "Dicen que se fue a Australia y que ahora es millonario."},
+    {"who": "Itziar", "text": "Mi prima dice que viene en helicóptero. Y con guardaespaldas."},
+    {"who": "Borja", "mode": "deleted", "text": "Yo le debo cinco euros desde el viaje de fin de curso."},
+    {"who": "Merche", "mode": "shout", "text": "¡¿Y si viene a cobrarnos a todos?!", "react": ["Itziar", "Borja"]},
+    {"who": "Rulo", "text": "Hola. Que estoy en el grupo desde el principio, ¿eh?", "react": ["Itziar", "Borja", "Merche"]},
+    {"who": "Rulo", "text": "No me fui a Australia. Os cambiasteis de aula vosotros y nadie me avisó."},
+    {"who": "Borja", "text": "Rulo... ¿y lo del helicóptero?"},
+    {"who": "Rulo", "text": "Es mi furgoneta de helados. Y sí, Borja: los cinco euros siguen corriendo."}
+  ],
+  "outro": "¿Tú irías a esa cena de antiguos alumnos?"
+}
