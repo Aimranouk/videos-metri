@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La caravana misteriosa del descampado",
+  "mood": "manana",
+  "barrio": "el-descampado",
+  "cast": ["lola", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Hace tres días apareció una caravana en el descampado. Con las cortinas cerradas."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Lola... el de la caravana sale a las seis. Con una cámara enorme.", "bubble": "¡CÁMARA!", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "text": "Yo le he seguido. Apunta cosas en un cuaderno y nos mira fijamente."},
+    {"who": "carmen", "text": "Pues yo he mirado dentro. Tiene fotos nuestras pegadas en la pared.", "bubble": "¡FOTOS!", "react": ["lola", "rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Con flechas rojas. Y una lista: gris, blanca, lila... ¡con precios!", "react": ["lola"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que nos quiere vender al peso, Rosi!! ¡¡Al peso!!", "bubble": "¡AL PESO!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "Esa tarde, el hombre abrió la caravana. Y colgó un cartel en la valla."},
+    {"who": "rosi", "text": "Pone... «Calendario Palomas del Barrio. Cinco euros».", "bubble": "¡CALENDARIO!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "text": "¿Un calendario? Carmen... ¿tú sabías algo de esto?"},
+    {"who": "carmen", "to": "lola", "text": "Hombre, claro. Llevo tres semanas posando en la valla a las seis."},
+    {"who": "carmen", "text": "Soy Miss Diciembre. El mes que más se vende, bonitas.", "bubble": "¡MISS!", "react": ["lola", "rosi"]}
+  ],
+  "outro": "¿Qué mes del calendario serías tú?"
+}
