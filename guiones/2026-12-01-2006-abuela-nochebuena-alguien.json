@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La abuela trae a «alguien» a Nochebuena",
+  "group": "Familia Ortega 🎄",
+  "theme": "chicle",
+  "members": [
+    {"name": "Abuela Concha", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Yoli", "color": "#e0457a", "voz": "chica"},
+    {"name": "Tía Maripaz", "color": "#7c3aed", "voz": "mujer"},
+    {"name": "Sergio", "color": "#2d7be0", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Once de la noche. La abuela escribe en el grupo. La abuela nunca escribe."},
+    {"who": "Abuela Concha", "text": "Este año en Nochebuena traigo a alguien. Ya era hora de que lo conocierais."},
+    {"who": "Yoli", "text": "¿¿Perdona?? ¿La abuela tiene NOVIO?", "react": ["Tía Maripaz"]},
+    {"who": "Tía Maripaz", "text": "Lo sabía. Lleva un mes yendo a la peluquería los martes."},
+    {"who": "Sergio", "text": "Y se ha comprado un móvil nuevo. Con fundita de corazones."},
+    {"who": "Tía Maripaz", "mode": "deleted", "text": "Seguro que es el viudo del quinto. El que baila en las fiestas."},
+    {"who": "Yoli", "text": "Yo digo que se casan en Nochevieja. Ya me veo de dama de honor."},
+    {"who": "Sergio", "mode": "shout", "text": "¡¿Y si se va con él, quién hace el cordero?!", "react": ["Yoli", "Tía Maripaz"]},
+    {"who": "narrador", "text": "La abuela tarda tres minutos en contestar. Nadie respira."},
+    {"who": "Abuela Concha", "text": "Es un cocinero, hijos. Llevo cuarenta Nochebuenas fregando. Este año, no."},
+    {"who": "Abuela Concha", "text": "Sale a treinta euros por cabeza. Sergio, tú pagas doble, que repites cordero."}
+  ],
+  "outro": "¿Tú le pagarías el cocinero a la abuela?"
+}
