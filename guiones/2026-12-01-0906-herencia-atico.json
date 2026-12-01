@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "La herencia de doña Herminia",
+  "mood": "noche",
+  "barrio": "las-torres",
+  "cast": ["toni", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Esta noche, en los tejados del casco antiguo, ha estallado la herencia del siglo."},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Lola... doña Herminia, la del ático, ha hecho testamento. Lo he visto por la ventana.", "bubble": "¡TESTAMENTO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que la del ático se lo deja todo a alguien de este tejado.", "bubble": "¿A QUIÉN?", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "¿De este tejado? Si aquí solo estamos nosotros y la antena."},
+    {"who": "toni", "text": "Ha dicho: a quien me despierta cada mañana, con cariño."},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Eso es el notario. Dicen que sube cada noche con un ramo.", "bubble": "¡EL NOTARIO!", "react": ["toni", "lola"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Se casa con el notario y le deja el ático entero!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "Chicos... la que la despierta cada mañana soy yo. Le picoteo el cristal.", "react": ["toni", "mari"]},
+    {"who": "lola", "text": "Me deja el ático. Con una condición: que no entre ni una paloma.", "bubble": "¿QUÉ?"},
+    {"who": "toni", "to": "lola", "text": "Pues enhorabuena, Lola. Ya tienes casa... y no puedes entrar."}
+  ],
+  "outro": "¿Tú aceptarías la herencia con esa condición?"
+}
