@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La gruista del puerto: «Esta noche lo suelto»",
+  "mood": "atardecer",
+  "barrio": "el-puerto",
+  "cast": ["mari", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Tres palabras de la gruista pusieron el puerto patas arriba."},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen... la Remedios ha dicho por la radio: «Esta noche lo suelto».", "bubble": "¡LO SUELTA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Que no aguanta más. Que lo deja. ¡Al marido, Paco!", "bubble": "¡LO DEJA!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Y lleva una semana preparando un contenedor ella solita.", "bubble": "¡CONTENEDOR!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "text": "Con agujeritos para respirar. Y una manta dentro.", "bubble": "¡AGUJERITOS!", "react": ["carmen", "paco"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que lo mete en la caja y lo manda a otro continente!!", "bubble": "¡AL EXTRANJERO!", "react": ["mari", "paco"]},
+    {"who": "narrador", "text": "A las ocho, la grúa levantó la caja. Y la abrió en el aire."},
+    {"who": "paco", "to": "mari", "text": "Era una gaviota. Con el ala vendada. Se llama Ramiro.", "bubble": "¡UNA GAVIOTA!", "react": ["mari", "carmen"]},
+    {"who": "mari", "to": "carmen", "text": "Se la encontró herida en el muelle y la ha curado en la cabina."},
+    {"who": "carmen", "to": "paco", "text": "¿Y el marido?"},
+    {"who": "paco", "text": "Abajo, llorando a moco tendido. Le había cogido cariño al Ramiro."},
+    {"who": "mari", "text": "Una semana de manta y sardinas... y a nosotras ni una miga."}
+  ],
+  "outro": "¿Tú qué pensabas que había en la caja?"
+}
