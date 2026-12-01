@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El paquete que pita en el portal",
+  "group": "Vecinos Portal 9 📦",
+  "theme": "chicle",
+  "members": [
+    {"name": "Rocío", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Íñigo", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Lourdes", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Benito", "color": "#c46a12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Un paquete pita en el portal. Y la escalera entera se pone a investigar."},
+    {"who": "Rocío", "text": "Ha llegado un paquete para el del bajo B. Y pita cada diez minutos."},
+    {"who": "Íñigo", "text": "¿El del bajo B? Si ese no recibe ni propaganda."},
+    {"who": "Lourdes", "text": "Pone «frágil, no agitar». Yo lo he agitado un poquito.", "react": ["Rocío"]},
+    {"who": "Íñigo", "text": "Si pita y no se puede agitar, eso es un detector de mentiras."},
+    {"who": "Lourdes", "mode": "deleted", "text": "Será para pillar a su mujer, que llega muy tarde."},
+    {"who": "Rocío", "text": "Ahora además habla. Ha dicho «queda poco». Dos veces."},
+    {"who": "Íñigo", "mode": "shout", "text": "¡¡Que el paquete habla y dice que queda poco!!"},
+    {"who": "narrador", "text": "Entonces el del bajo B baja en pijama a por él."},
+    {"who": "Benito", "text": "Es una mascota de bolsillo para mi nieta. Lleva tres días pidiendo comer.", "react": ["Íñigo", "Lourdes"]},
+    {"who": "Benito", "text": "Y lo de «queda poco» es la pila, no el fin del mundo."},
+    {"who": "Benito", "text": "Pero Lourdes, la has agitado tanto que ahora te llama mamá."}
+  ],
+  "outro": "¿Qué habrías pensado tú que había dentro?"
+}
