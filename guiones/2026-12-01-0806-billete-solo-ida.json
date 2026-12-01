@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El novio compra un billete solo de ida",
+  "group": "Boda Sandra y Kike 💍",
+  "theme": "noche",
+  "members": [
+    {"name": "Maruja", "color": "#d9534f", "voz": "abuela"},
+    {"name": "Dani", "color": "#2d9ae0", "voz": "chico"},
+    {"name": "Vane", "color": "#9b59d0", "voz": "chica"},
+    {"name": "Sandra", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan tres días para la boda. Y la madre de la novia suelta una bomba."},
+    {"who": "Maruja", "text": "He visto a Kike en la agencia de viajes. Billete solo de ida."},
+    {"who": "Vane", "text": "¿Solo de ida? ¿Y a dónde?", "react": ["Dani"]},
+    {"who": "Maruja", "text": "Al Polo Norte. Con un gorro de pompón en la mano."},
+    {"who": "Dani", "text": "Pues lleva toda la semana preguntándome cuánto se tarda en trineo."},
+    {"who": "Vane", "mode": "deleted", "text": "Yo siempre dije que ese se nos escapaba."},
+    {"who": "Maruja", "text": "Y ha preguntado si allí puedes ir sin la familia de la novia."},
+    {"who": "Dani", "mode": "shout", "text": "¡¡Se fuga antes de la boda!!", "react": ["Vane", "Maruja"]},
+    {"who": "Sandra", "text": "Mamá... el billete es para ti. Tu regalo por los sesenta."},
+    {"who": "Sandra", "text": "Lo de solo ida fue idea mía. Kike quería de vuelta."},
+    {"who": "Maruja", "text": "Pues me lo quedo. Y el gorro de pompón también."}
+  ],
+  "outro": "¿Tú le habrías regalado el billete de vuelta?"
+}
