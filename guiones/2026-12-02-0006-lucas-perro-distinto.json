@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "¿Por qué Lucas pasea un perro distinto cada día?",
+  "group": "Perretes Parque Sur 🐾",
+  "theme": "noche",
+  "members": [
+    {"name": "Loli", "color": "#7c3aed", "voz": "abuela"},
+    {"name": "Bea", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Marcos", "color": "#1f8f6a", "voz": "chico"},
+    {"name": "Lucas", "color": "#d97706", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el parque sabía lo de Lucas... hasta esta noche."},
+    {"who": "Loli", "text": "¿Os habéis fijado? Lucas sale cada día con un perro distinto."},
+    {"who": "Bea", "text": "Lunes un galgo. Martes un salchicha. Hoy, un caniche con lazo.", "react": ["Marcos"]},
+    {"who": "Marcos", "text": "Y a su Toby no lo saca nadie. Lo oigo llorar desde el balcón."},
+    {"who": "Loli", "mode": "deleted", "text": "Yo creo que los roba y los vende en el pueblo."},
+    {"who": "Bea", "text": "Le he seguido. Cada tarde abre un portal distinto. Con llave."},
+    {"who": "Marcos", "mode": "shout", "text": "¡¿Que tiene llaves de medio barrio?!", "react": ["Loli", "Bea"]},
+    {"who": "narrador", "text": "Y entonces, Lucas, que seguía en el grupo, escribe."},
+    {"who": "Lucas", "text": "Me quedé sin trabajo en septiembre. Ahora paseo perros. Doce euros la hora."},
+    {"who": "Lucas", "text": "Y Loli, el caniche del lazo es el tuyo. Me llama tu marido cuando te vas al bingo."}
+  ],
+  "outro": "¿Tú le darías las llaves de casa a Lucas?"
+}
