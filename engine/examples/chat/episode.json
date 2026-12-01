@@ -1,5 +1,5 @@
 {
- "title": "El paquete que pita en el portal",
+ "title": "El jarrón torcido que apareció en un escaparate",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un paquete pita en el portal. Y la escalera entera se pone a investigar.",
+   "text": "Nadie en la clase de cerámica sabía adónde iban las piezas feas. Hasta hoy.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 4.263
   },
   {
-   "who": "Rocío",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Ha llegado un paquete para el del bajo B. Y pita cada diez minutos.",
-   "at": 4.899,
-   "dur": 3.559
+   "text": "¿Alguien ha visto mi jarrón? El torcido. Lo dejé secando el jueves.",
+   "at": 5.343,
+   "dur": 3.397
   },
   {
-   "who": "Íñigo",
+   "who": "Fausto",
    "mode": "normal",
-   "text": "¿El del bajo B? Si ese no recibe ni propaganda.",
-   "at": 9.188,
-   "dur": 2.414
+   "text": "El mío también ha volado. Mi cenicero con forma de pato.",
+   "at": 9.47,
+   "dur": 3.439
   },
   {
-   "who": "Lourdes",
+   "who": "Consuelo",
    "mode": "normal",
-   "text": "Pone «frágil, no agitar». Yo lo he agitado un poquito.",
-   "at": 12.332,
-   "dur": 3.108,
+   "text": "Yo creo que el profe las tira cuando no miramos.",
+   "at": 13.639,
+   "dur": 2.453
+  },
+  {
+   "who": "Nerea",
+   "mode": "normal",
+   "text": "Pues acabo de ver MI jarrón en un escaparate del centro.",
+   "at": 16.822,
+   "dur": 3.044,
    "react": [
-    "Rocío"
+    "Fausto"
    ]
   },
   {
-   "who": "Íñigo",
+   "who": "Fausto",
    "mode": "normal",
-   "text": "Si pita y no se puede agitar, eso es un detector de mentiras.",
-   "at": 16.17,
-   "dur": 3.213
+   "text": "¿Y cuánto piden por semejante cosa?",
+   "at": 20.596,
+   "dur": 2.338
   },
   {
-   "who": "Lourdes",
-   "mode": "deleted",
-   "text": "Será para pillar a su mujer, que llega muy tarde.",
-   "at": 20.112,
-   "dur": 2.78
-  },
-  {
-   "who": "Rocío",
-   "mode": "normal",
-   "text": "Ahora además habla. Ha dicho «queda poco». Dos veces.",
-   "at": 23.623,
-   "dur": 2.704
-  },
-  {
-   "who": "Íñigo",
+   "who": "Nerea",
    "mode": "shout",
-   "text": "¡¡Que el paquete habla y dice que queda poco!!",
-   "at": 27.206,
-   "dur": 2.162
+   "text": "¡¡Trescientos euros y un cartel que pone arte moderno!!",
+   "at": 23.814,
+   "dur": 2.72,
+   "react": [
+    "Fausto",
+    "Consuelo"
+   ]
+  },
+  {
+   "who": "Fausto",
+   "mode": "deleted",
+   "text": "Yo sabía que el profe tenía cara de traficante de botijos.",
+   "at": 27.264,
+   "dur": 3.583
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces el del bajo B baja en pijama a por él.",
-   "at": 29.548,
-   "dur": 2.707
+   "text": "Entonces Consuelo escribe. Y tarda muchísimo en escribir.",
+   "at": 31.027,
+   "dur": 3.371
   },
   {
-   "who": "Benito",
+   "who": "Consuelo",
    "mode": "normal",
-   "text": "Es una mascota de bolsillo para mi nieta. Lleva tres días pidiendo comer.",
-   "at": 32.986,
-   "dur": 4.483,
+   "text": "La tienda es de mi sobrino. Rescato vuestras piezas de la basura.",
+   "at": 35.128,
+   "dur": 3.52,
    "react": [
-    "Íñigo",
-    "Lourdes"
+    "Nerea",
+    "Fausto"
    ]
   },
   {
-   "who": "Benito",
+   "who": "Consuelo",
    "mode": "normal",
-   "text": "Y lo de «queda poco» es la pila, no el fin del mundo.",
-   "at": 38.199,
-   "dur": 2.926
+   "text": "Se vende todo. Cuanto más torcido, más pagan.",
+   "at": 39.378,
+   "dur": 2.624
   },
   {
-   "who": "Benito",
+   "who": "Consuelo",
    "mode": "normal",
-   "text": "Pero Lourdes, la has agitado tanto que ahora te llama mamá.",
-   "at": 41.855,
-   "dur": 3.344
+   "text": "Fausto, tu pato ha sido lo más caro. Lo venden como lámpara.",
+   "at": 42.732,
+   "dur": 3.179
   }
  ],
  "outro": {
-  "text": "¿Qué habrías pensado tú que había dentro?",
-  "at": 45.578
+  "text": "¿Cuánto pagarías tú por el pato de Fausto?",
+  "at": 46.29
  },
- "duration": 48.93,
- "group": "Vecinos Portal 9 📦",
- "theme": "chicle",
+ "duration": 49.83,
+ "group": "Cerámica los jueves 🏺",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Rocío",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Nerea",
+   "color": "#d1495b",
+   "voz": "chica"
   },
   {
-   "name": "Íñigo",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Lourdes",
-   "color": "#1f8f6a",
-   "voz": "abuela"
-  },
-  {
-   "name": "Benito",
-   "color": "#c46a12",
+   "name": "Fausto",
+   "color": "#2b6cb0",
    "voz": "abuelo"
+  },
+  {
+   "name": "Consuelo",
+   "color": "#7b4bb7",
+   "voz": "mujer"
   }
  ]
 }
