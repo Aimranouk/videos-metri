@@ -1,146 +1,143 @@
 {
- "title": "La señora de la bata que apunta nombres en el paseo",
+ "title": "La caravana misteriosa del descampado",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "pepe"
+  "lola",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Dos de la mañana en el paseo. Una señora en bata le habla al mar. Cada noche.",
+   "text": "Hace tres días apareció una caravana en el descampado. Con las cortinas cerradas.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 4.587
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari... la de la bata ha vuelto. Y hoy trae una libreta.",
-   "at": 4.976,
-   "dur": 2.597,
-   "to": "mari",
+   "text": "Lola... el de la caravana sale a las seis. Con una cámara enorme.",
+   "at": 5.467,
+   "dur": 3.293,
+   "to": "lola",
    "bubble": {
-    "text": "¡LIBRETA!",
-    "over": "mari"
+    "text": "¡CÁMARA!",
+    "over": "lola"
    },
    "react": [
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Está fatal. Le habla a las olas como si le contestaran.",
-   "at": 7.753,
-   "dur": 2.698,
-   "to": "paco"
+   "text": "Yo le he seguido. Apunta cosas en un cuaderno y nos mira fijamente.",
+   "at": 8.94,
+   "dur": 3.621,
+   "to": "rosi"
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Qué va. Es una espía. Apunta quién vuelve tarde al edificio.",
-   "at": 10.63,
-   "dur": 3.46,
-   "to": "mari",
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Que no, que es escritora. Y el asesino de su novela es el socorrista.",
-   "at": 14.27,
-   "dur": 3.713,
-   "to": "pepe"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Callad, callad... está leyendo nombres en voz alta. ¡Ha dicho «Paco»!",
-   "at": 18.163,
-   "dur": 3.136,
+   "text": "Pues yo he mirado dentro. Tiene fotos nuestras pegadas en la pared.",
+   "at": 12.741,
+   "dur": 3.888,
    "bubble": {
-    "text": "¡PACO!",
-    "over": "mari"
+    "text": "¡FOTOS!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "pepe"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Con flechas rojas. Y una lista: gris, blanca, lila... ¡con precios!",
+   "at": 16.809,
+   "dur": 3.553,
+   "to": "carmen",
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que me tiene fichado una señora en bata a las dos de la mañana!!",
-   "at": 21.629,
-   "dur": 3.039,
+   "text": "¡¡Que nos quiere vender al peso, Rosi!! ¡¡Al peso!!",
+   "at": 20.693,
+   "dur": 2.296,
    "bubble": {
-    "text": "¡FICHADO!",
-    "over": "paco"
+    "text": "¡AL PESO!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "pepe"
+    "rosi",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la señora se giró. Y miró directamente a la barandilla.",
-   "at": 24.848,
-   "dur": 3.776
+   "text": "Esa tarde, el hombre abrió la caravana. Y colgó un cartel en la valla.",
+   "at": 23.169,
+   "dur": 3.755
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Chicos... lo apunta todo porque yo le cuento lo que decís.",
-   "at": 28.804,
-   "dur": 3.09
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿Tú? ¿Nos vendes a una señora en bata? ¿A cambio de qué?",
-   "at": 32.074,
-   "dur": 2.59,
-   "to": "pepe",
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Media barra de pan cada noche. Y lo vuestro da para tres libros.",
-   "at": 34.844,
-   "dur": 3.754,
+   "text": "Pone... «Calendario Palomas del Barrio. Cinco euros».",
+   "at": 27.103,
+   "dur": 2.555,
    "bubble": {
-    "text": "¡TRAIDOR!",
-    "over": "pepe"
+    "text": "¡CALENDARIO!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
-    "paco"
+    "lola"
    ]
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues dile que mañana se lo cuento yo. Por la barra entera.",
-   "at": 38.779,
-   "dur": 3.014
+   "text": "¿Un calendario? Carmen... ¿tú sabías algo de esto?",
+   "at": 29.839,
+   "dur": 2.565,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Hombre, claro. Llevo tres semanas posando en la valla a las seis.",
+   "at": 32.584,
+   "dur": 3.529,
+   "to": "lola"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Soy Miss Diciembre. El mes que más se vende, bonitas.",
+   "at": 36.293,
+   "dur": 3.06,
+   "bubble": {
+    "text": "¡MISS!",
+    "over": "carmen"
+   },
+   "react": [
+    "lola",
+    "rosi"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Por cuánto pan venderías tú los chismes de tus amigos?",
-  "at": 42.172
+  "text": "¿Qué mes del calendario serías tú?",
+  "at": 39.733
  },
- "duration": 46.23
+ "duration": 42.83
 }
