@@ -1,5 +1,5 @@
 {
- "title": "¿La seño se fuga a Francia en tractor?",
+ "title": "El secreto de los tomates de Remedios",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,106 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo de padres de primero B. Seis de la tarde. Alguien suelta la bomba.",
+   "text": "Nadie en el huerto sabía el secreto de los tomates de Remedios... hasta hoy.",
    "at": 0.35,
-   "dur": 3.797
+   "dur": 3.838
   },
   {
-   "who": "Noelia",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "¿Sabéis que a la seño Rocío la recoge un señor en tractor?",
-   "at": 4.877,
-   "dur": 3.178
+   "text": "Remedios ha vuelto a ganar el concurso de tomates. Ocho años seguidos.",
+   "at": 4.918,
+   "dur": 3.712
   },
   {
    "who": "Iván",
    "mode": "normal",
-   "text": "Mi hijo dice que le da un beso antes de subir. Todos los días.",
-   "at": 8.785,
-   "dur": 3.52,
-   "react": [
-    "Pura"
-   ]
+   "text": "Yo la vi anoche en el huerto. A las tres. Con linterna.",
+   "at": 9.36,
+   "dur": 2.764
   },
   {
-   "who": "Pura",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Mi nieta dice que hablan de irse juntos a Francia.",
-   "at": 13.035,
-   "dur": 3.03
-  },
-  {
-   "who": "Noelia",
-   "mode": "normal",
-   "text": "¿A Francia? ¿Y nos deja a los niños a mitad de curso?",
-   "at": 16.795,
-   "dur": 2.728
+   "text": "¿A las tres de la mañana? ¿Haciendo qué?",
+   "at": 12.854,
+   "dur": 1.98
   },
   {
    "who": "Iván",
+   "mode": "normal",
+   "text": "Hablándoles. Y con un altavoz pegado a cada mata.",
+   "at": 15.564,
+   "dur": 2.538
+  },
+  {
+   "who": "Nuria",
    "mode": "deleted",
-   "text": "Yo siempre dije que la seño tenía pinta de fugarse.",
-   "at": 20.253,
-   "dur": 2.944
+   "text": "Eso es dopaje de tomates, que lo sepáis.",
+   "at": 18.833,
+   "dur": 2.128
   },
   {
-   "who": "Pura",
+   "who": "Iván",
+   "mode": "normal",
+   "text": "Y luego se reía sola. Muy fuerte. Daba miedo.",
+   "at": 21.691,
+   "dur": 2.737
+  },
+  {
+   "who": "Nuria",
    "mode": "shout",
-   "text": "¡¡Que la seño se fuga a Francia en tractor!!",
-   "at": 24.077,
-   "dur": 2.184,
+   "text": "¡¿Les pone cosas a los tomates?! ¡Esto lo llevo a la asociación!",
+   "at": 25.308,
+   "dur": 3.109,
    "react": [
-    "Noelia",
     "Iván"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces, la madre que nunca escribe, escribe.",
-   "at": 26.441,
-   "dur": 2.557
+   "text": "Y entonces, por primera vez en ocho años, escribe Remedios.",
+   "at": 28.597,
+   "dur": 3.301
   },
   {
-   "who": "Celia",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "El del tractor es mi padre. La seño es mi hermana.",
-   "at": 29.728,
-   "dur": 2.597,
-   "react": [
-    "Noelia",
-    "Iván",
-    "Pura"
-   ]
+   "text": "Les leo este grupo en voz alta todas las noches.",
+   "at": 32.628,
+   "dur": 3.029
   },
   {
-   "who": "Celia",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Y Francia es la vaca. Hoy la llevaban juntos al veterinario.",
-   "at": 33.055,
-   "dur": 3.21
-  },
-  {
-   "who": "Noelia",
-   "mode": "normal",
-   "text": "Pues yo ya le había comprado un diccionario de francés de despedida.",
-   "at": 36.996,
-   "dur": 3.605
+   "text": "Por eso se ponen tan rojos, hija. De vergüenza ajena.",
+   "at": 36.387,
+   "dur": 3.31
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías creído lo de Francia?",
-  "at": 40.981
+  "text": "¿Qué le leerías tú a tus tomates?",
+  "at": 40.077
  },
- "duration": 44.53,
- "group": "Papis 1ºB 🎒",
- "theme": "cielo",
+ "duration": 43.11,
+ "group": "Huerto Las Acacias 🍅",
+ "theme": "noche",
  "members": [
   {
-   "name": "Noelia",
-   "color": "#d81b60",
+   "name": "Nuria",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
    "name": "Iván",
-   "color": "#1565c0",
-   "voz": "hombre"
+   "color": "#2d7be0",
+   "voz": "chico"
   },
   {
-   "name": "Pura",
-   "color": "#6a1b9a",
+   "name": "Remedios",
+   "color": "#1f8f6a",
    "voz": "abuela"
-  },
-  {
-   "name": "Celia",
-   "color": "#00897b",
-   "voz": "chica"
   }
  ]
 }
