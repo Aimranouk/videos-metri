@@ -1,143 +1,158 @@
 {
- "title": "La caravana misteriosa del descampado",
+ "title": "F + M: el corazón grabado en el banco de la alameda",
  "subtitle": null,
  "mood": "manana",
  "handle": null,
  "cast": [
   "lola",
-  "rosi",
-  "carmen"
+  "mari",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hace tres días apareció una caravana en el descampado. Con las cortinas cerradas.",
+   "text": "Esta mañana, en la alameda, apareció un corazón grabado en el banco.",
    "at": 0.35,
-   "dur": 4.587
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Lola... el de la caravana sale a las seis. Con una cámara enorme.",
-   "at": 5.467,
-   "dur": 3.293,
-   "to": "lola",
-   "bubble": {
-    "text": "¡CÁMARA!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
+   "dur": 3.558
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Yo le he seguido. Apunta cosas en un cuaderno y nos mira fijamente.",
-   "at": 8.94,
-   "dur": 3.621,
-   "to": "rosi"
+   "mode": "whisper",
+   "text": "Mari... pone «F más M». Y en el pueblo solo hay un F.",
+   "at": 4.438,
+   "dur": 2.707,
+   "to": "mari",
+   "bubble": {
+    "text": "¡F + M!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues yo he mirado dentro. Tiene fotos nuestras pegadas en la pared.",
-   "at": 12.741,
-   "dur": 3.888,
+   "text": "Fermín. El alcalde. ¡Y su mujer se llama Rosario!",
+   "at": 7.325,
+   "dur": 2.58,
+   "to": "toni",
    "bubble": {
-    "text": "¡FOTOS!",
-    "over": "carmen"
+    "text": "¡EL ALCALDE!",
+    "over": "toni"
    },
    "react": [
     "lola",
-    "rosi"
+    "toni"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Con flechas rojas. Y una lista: gris, blanca, lila... ¡con precios!",
-   "at": 16.809,
-   "dur": 3.553,
-   "to": "carmen",
-   "react": [
-    "lola"
-   ]
+   "who": "toni",
+   "mode": "whisper",
+   "text": "M de Maruja, la del estanco. Le fía el tabaco desde hace años.",
+   "at": 10.435,
+   "dur": 3.461,
+   "to": "lola"
   },
   {
    "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Que nos quiere vender al peso, Rosi!! ¡¡Al peso!!",
-   "at": 20.693,
-   "dur": 2.296,
+   "mode": "normal",
+   "text": "Dicen que se ven aquí al amanecer. Y que él le trae churros.",
+   "at": 14.076,
+   "dur": 2.901,
+   "to": "toni",
    "bubble": {
-    "text": "¡AL PESO!",
-    "over": "lola"
+    "text": "¡CHURROS!",
+    "over": "toni"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "mari"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "shout",
+   "text": "¡¡Que el alcalde se fuga con la del estanco en fiestas!!",
+   "at": 17.307,
+   "dur": 2.564,
+   "bubble": {
+    "text": "¡SE FUGA!",
+    "over": "toni"
+   },
+   "react": [
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa tarde, el hombre abrió la caravana. Y colgó un cartel en la valla.",
-   "at": 23.169,
-   "dur": 3.755
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pone... «Calendario Palomas del Barrio. Cinco euros».",
-   "at": 27.103,
-   "dur": 2.555,
-   "bubble": {
-    "text": "¡CALENDARIO!",
-    "over": "rosi"
-   },
-   "react": [
-    "lola"
-   ]
+   "text": "Entonces llegó el alcalde con su mujer. Ella acarició el corazón y sonrió.",
+   "at": 20.051,
+   "dur": 4.331
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "¿Un calendario? Carmen... ¿tú sabías algo de esto?",
-   "at": 29.839,
-   "dur": 2.565,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Hombre, claro. Llevo tres semanas posando en la valla a las seis.",
-   "at": 32.584,
-   "dur": 3.529,
-   "to": "lola"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Soy Miss Diciembre. El mes que más se vende, bonitas.",
-   "at": 36.293,
-   "dur": 3.06,
+   "text": "Lo grabó él en el setenta. M de Mari Rosario. Su mujer.",
+   "at": 24.562,
+   "dur": 3.068,
+   "to": "mari",
    "bubble": {
-    "text": "¡MISS!",
-    "over": "carmen"
+    "text": "¡ERA ELLA!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "rosi"
+    "toni"
    ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "El ayuntamiento lijó el banco ayer. Y salió de debajo de la pintura.",
+   "at": 27.81,
+   "dur": 3.299,
+   "to": "toni"
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Por cierto, Toni... yo he grabado otro al lado. «M más T».",
+   "at": 31.639,
+   "dur": 2.836,
+   "to": "toni",
+   "bubble": {
+    "text": "¡M + T!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "lola"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Ay, Mari... ¿T de Toni?",
+   "at": 34.655,
+   "dur": 1.195,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "De Tomás, el palomo de la iglesia. Tú solo eres el testigo.",
+   "at": 36.03,
+   "dur": 3.02,
+   "to": "toni"
   }
  ],
  "outro": {
-  "text": "¿Qué mes del calendario serías tú?",
-  "at": 39.733
+  "text": "¿Tú también habrías pensado mal del alcalde?",
+  "at": 39.43
  },
- "duration": 42.83
+ "duration": 42.93
 }
