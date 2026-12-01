@@ -1,139 +1,136 @@
 {
- "title": "Las bolsas negras del puesto 14",
+ "title": "La subastadora de la lonja ha vendido a su marido",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "rosi",
-  "pepe"
+  "lola",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada martes, en el puesto catorce, alguien pide «lo de siempre».",
+   "text": "En la lonja se subasta de todo. Pero lo de esta tarde no tenía precio.",
    "at": 0.35,
-   "dur": 3.371
+   "dur": 3.881
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Paco, el de las mantas da bolsas negras por debajo de la mesa.",
-   "at": 4.251,
-   "dur": 3.441,
-   "to": "paco",
+   "text": "Carmen... la Pura, la subastadora, acaba de vender a su marido.",
+   "at": 4.761,
+   "dur": 3.114,
+   "to": "carmen",
    "bubble": {
-    "text": "¡BOLSAS!",
-    "over": "paco"
+    "text": "¡VENDIDO!",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Pepe, cobra en billetes y nunca da tique. Yo lo he visto.",
-   "at": 8.222,
-   "dur": 2.895,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡SIN TIQUE!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y la señora del carrito sale mirando a los lados. Como en las pelis.",
-   "at": 11.297,
-   "dur": 3.706,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡SOSPECHOSO!",
-    "over": "rosi"
-   }
+   "text": "¿Al Julián? ¿Al de los bigotes y la boina?",
+   "at": 8.055,
+   "dur": 2.204,
+   "to": "lola"
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues hoy lo pillamos. Yo vigilo el toldo, tú la furgoneta.",
-   "at": 15.183,
-   "dur": 2.897,
-   "bubble": {
-    "text": "¡OPERACIÓN!",
-    "over": "rosi"
-   }
+   "text": "Lo he oído desde el cable: «Julián, veinte euros. ¡Adjudicado!»",
+   "at": 10.439,
+   "dur": 3.048
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Ha abierto una bolsa... hay cosas blandas... y de colores.",
-   "at": 18.61,
-   "dur": 2.896,
-   "to": "rosi",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Veinte euros por el Julián... si ese hombre come por tres.",
+   "at": 13.667,
+   "dur": 3.045,
+   "to": "carmen",
    "react": [
-    "rosi",
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pues el que se lo ha llevado es el de la furgoneta del hielo.",
+   "at": 16.891,
+   "dur": 3.081
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Lo tengo claro: tiene un negocio clandestino montado en el mercadillo!!",
-   "at": 21.836,
-   "dur": 3.807,
+   "text": "¡¡Que la Pura se ha quedado sin marido por veinte euros!!",
+   "at": 20.302,
+   "dur": 2.489,
    "bubble": {
-    "text": "¡CLANDESTINO!",
-    "over": "pepe"
+    "text": "¡ESCÁNDALO!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "rosi"
+    "carmen",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El señor de las mantas carraspea. Y lo explica todo.",
-   "at": 25.823,
-   "dur": 2.795
+   "text": "Y entonces, en el muelle, alguien arrancó un motor.",
+   "at": 22.971,
+   "dur": 2.752
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "normal",
-   "text": "Vende calcetines desparejados. Para los que pierden uno en la lavadora.",
-   "at": 28.798,
-   "dur": 3.739,
+   "text": "Julián es el barco. La Pura le puso el nombre de su marido.",
+   "at": 25.903,
+   "dur": 3.099
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Barco viejo, veinte euros. Ganga. ¿Y el marido de verdad?",
+   "at": 29.183,
+   "dur": 3.137,
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Echándose la siesta dentro del barco. Rumbo a alta mar.",
+   "at": 32.5,
+   "dur": 3.044
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "O sea, que sí lo ha vendido. Y con el barco de regalo.",
+   "at": 35.723,
+   "dur": 2.62,
    "bubble": {
-    "text": "¡CALCETINES!",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y le da vergüenza ponerlo en el cartel. Por eso la bolsa negra.",
-   "at": 32.717,
-   "dur": 3.302
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Pues apúntame uno. Que yo perdí el mío hace tres inviernos.",
-   "at": 36.199,
-   "dur": 3.529
+    "text": "¡GANGA!",
+    "over": "lola"
+   },
+   "react": [
+    "carmen",
+    "toni"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú a dónde crees que van los calcetines perdidos?",
-  "at": 40.108
+  "text": "¿Tú habrías despertado al Julián?",
+  "at": 38.724
  },
- "duration": 44.06
+ "duration": 41.82
 }
