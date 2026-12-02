@@ -1,154 +1,164 @@
 {
- "title": "Alguien rellena el crucigrama del señor Julián",
+ "title": "La escalera en la ventana de la Paca",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
-  "toni",
-  "carmen"
+  "pepe",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, alguien resuelve el crucigrama del señor Julián antes que él. Rosi abrió investigación.",
+   "text": "Cada mañana aparece una escalera en la ventana de la Paca. Y nadie sabe por qué.",
    "at": 0.35,
-   "dur": 5.675
+   "dur": 4.373
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Toni, caso abierto. Alguien rellena el crucigrama de Julián cada tarde.",
-   "at": 6.555,
-   "dur": 4.02,
-   "to": "toni",
-   "bubble": {
-    "text": "¡CASO ABIERTO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Yo sospecho del jardinero. Lleva un boli en la oreja. Siempre.",
-   "at": 11.105,
-   "dur": 3.22,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡SOSPECHOSO!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues las palabras de hoy forman un mensaje: «Julián, te vigilo».",
-   "at": 14.505,
-   "dur": 3.437,
-   "to": "rosi",
+   "text": "Mari, otra vez la escalera. Apoyada en la ventana de la Paca.",
+   "at": 4.903,
+   "dur": 3.532,
+   "to": "mari",
    "bubble": {
-    "text": "¡TE VIGILO!",
-    "over": "rosi"
+    "text": "¡OTRA VEZ!",
+    "over": "mari"
    },
    "react": [
-    "rosi",
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pista nueva: el periódico huele a lavanda. Como la viuda del cinco.",
-   "at": 18.121,
-   "dur": 3.596,
-   "to": "toni"
-  },
-  {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Carmen... dicen que la viuda y Julián fueron novios en la mili.",
-   "at": 22.248,
-   "dur": 2.915,
-   "to": "carmen",
+   "text": "Eso es un novio, Paco. Le sube serenatas de madrugada.",
+   "at": 8.966,
+   "dur": 2.9,
+   "to": "paco",
    "bubble": {
-    "text": "¡NOVIOS!",
-    "over": "carmen"
+    "text": "¡UN NOVIO!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Novio? Mari, que la Paca tiene noventa años. Eso es un ladrón.",
+   "at": 12.046,
+   "dur": 3.361,
+   "to": "mari",
+   "bubble": {
+    "text": "¡LADRÓN!",
+    "over": "mari"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Ladrón no. Ayer la escalera olía a colonia de caballero. De la buena.",
+   "at": 15.586,
+   "dur": 3.81,
+   "to": "paco",
+   "bubble": {
+    "text": "¡COLONIA!",
+    "over": "paco"
+   },
+   "react": [
+    "mari",
+    "paco"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Y hoy había un pétalo rojo en el tercer escalón. Rojo pasión.",
+   "at": 19.926,
+   "dur": 3.067,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡PASIÓN!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Y el crucigrama de hoy pone: CÁSATE CONMIGO, JULIÁN!!",
-   "at": 25.493,
-   "dur": 2.839,
+   "text": "¡¡A la Paca la ronda medio pueblo y nosotros sin enterarnos!!",
+   "at": 23.324,
+   "dur": 2.873,
    "bubble": {
-    "text": "¡CÁSATE!",
-    "over": "carmen"
+    "text": "¡ESCÁNDALO!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "toni"
+    "pepe",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al atardecer, Julián llega al banco con un martillo y una tabla.",
-   "at": 28.512,
-   "dur": 3.392
+   "text": "A las seis y media se abre la ventana. Y por la escalera baja... la Paca.",
+   "at": 26.376,
+   "dur": 3.797
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Esperad... que llevaba las gafas de lejos. No pone «cásate conmigo».",
-   "at": 32.084,
-   "dur": 3.658,
+   "text": "En camisón, con la colonia del difunto y unas tijeras de podar.",
+   "at": 30.354,
+   "dur": 3.552,
+   "to": "mari",
    "bubble": {
-    "text": "¿¡CÓMO!?",
-    "over": "carmen"
+    "text": "¡TIJERAS!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pone «caseta con migas». Nos está haciendo una casa. Y lo escribe él.",
-   "at": 35.922,
-   "dur": 3.847,
+   "text": "Va casa por casa cortando geranios. Por eso gana el concurso de balcones.",
+   "at": 34.086,
+   "dur": 3.933,
+   "to": "paco",
    "bubble": {
-    "text": "¡CASETA!",
-    "over": "carmen"
+    "text": "¡LADRONA!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "toni"
+    "paco",
+    "pepe"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Caso cerrado. Pero al jardinero lo vigilo igual. Ese boli no es normal.",
-   "at": 39.949,
-   "dur": 3.851
+   "text": "Y mi balcón, pelado desde marzo. Y yo echándole la culpa al gato.",
+   "at": 38.199,
+   "dur": 3.515
   }
  ],
  "outro": {
-  "text": "¿Tú habrías leído lo mismo que Carmen?",
-  "at": 44.18
+  "text": "¿Tú denunciarías a la Paca o le pedirías esquejes?",
+  "at": 42.094
  },
- "duration": 47.54
+ "duration": 46.15
 }
