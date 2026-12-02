@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El peluquero cuelga «Cerrado por amor» y desaparece",
+  "mood": "atardecer",
+  "barrio": "calle-mayor",
+  "cast": ["paco", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Treinta años sin cerrar ni un día. Y hoy Ramiro, el peluquero, cuelga un cartel."},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Toni... pone «Cerrado por amor». Ramiro. Enamorado. A los setenta.", "bubble": "¡POR AMOR!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Pepe, que Ramiro se ha enamorado. Dicen que de la de la mercería.", "bubble": "¡LA MERCERA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Y se han ido juntos. Esta mañana. Con dos maletas y un secador.", "bubble": "¡SE FUGAN!", "react": ["paco"]},
+    {"who": "paco", "to": "toni", "text": "Pues la mercería también está cerrada. Lo he visto yo con estos ojos.", "bubble": "¡CERRADA!"},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Y el marido de la mercera lleva toda la tarde buscándola.", "bubble": "¡EL MARIDO!", "react": ["pepe", "paco"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡El peluquero se ha fugado con la mercera y no vuelve nunca!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "toni"]},
+    {"who": "narrador", "text": "Entonces sopla el viento y levanta la esquina doblada del cartel."},
+    {"who": "narrador", "text": "Pone: «Cerrado por amortiguadores. La moto. Vuelvo el lunes»."},
+    {"who": "paco", "to": "toni", "text": "Y la mercera ha ido con él al taller. Que le lleva de paquete.", "bubble": "¡AL TALLER!", "react": ["toni"]},
+    {"who": "pepe", "text": "Pues yo ya les he mandado un ramo de flores. A nombre de los dos.", "bubble": "¡OPS!", "react": ["paco", "toni"]}
+  ],
+  "outro": "¿Tú también habrías leído solo la mitad del cartel?"
+}
