@@ -1,158 +1,145 @@
 {
- "title": "F + M: el corazón grabado en el banco de la alameda",
+ "title": "El portero sube al tejado con dos copas cada noche",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "toni"
+  "paco",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, en la alameda, apareció un corazón grabado en el banco.",
+   "text": "En estos tejados, cada medianoche pasa algo que nadie sabe explicar.",
    "at": 0.35,
-   "dur": 3.558
+   "dur": 3.901
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari... pone «F más M». Y en el pueblo solo hay un F.",
-   "at": 4.438,
-   "dur": 2.707,
-   "to": "mari",
+   "text": "Pepe... el portero sube aquí cada noche con dos copas.",
+   "at": 4.781,
+   "dur": 2.703,
+   "to": "pepe",
    "bubble": {
-    "text": "¡F + M!",
-    "over": "mari"
+    "text": "¡DOS COPAS!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Fermín. El alcalde. ¡Y su mujer se llama Rosario!",
-   "at": 7.325,
-   "dur": 2.58,
-   "to": "toni",
+   "text": "¿Dos copas? Eso es una cita. Y su mujer durmiendo abajo.",
+   "at": 7.664,
+   "dur": 3.191,
+   "to": "paco",
    "bubble": {
-    "text": "¡EL ALCALDE!",
-    "over": "toni"
-   },
-   "react": [
-    "lola",
-    "toni"
-   ]
+    "text": "¡UNA CITA!",
+    "over": "paco"
+   }
   },
   {
-   "who": "toni",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y pone velas. Y una silla vacía enfrente, con cojín.",
+   "at": 11.035,
+   "dur": 2.867,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "M de Maruja, la del estanco. Le fía el tabaco desde hace años.",
-   "at": 10.435,
-   "dur": 3.461,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Dicen que se ven aquí al amanecer. Y que él le trae churros.",
-   "at": 14.076,
-   "dur": 2.901,
-   "to": "toni",
+   "text": "Rosi, el portero tiene una amante secreta en el tejado.",
+   "at": 14.433,
+   "dur": 3.095,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CHURROS!",
-    "over": "toni"
+    "text": "¡AMANTE!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Anoche le oí decir: «Te quiero desde el primer día».",
+   "at": 17.707,
+   "dur": 2.745,
+   "to": "rosi"
+  },
+  {
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que el alcalde se fuga con la del estanco en fiestas!!",
-   "at": 17.307,
-   "dur": 2.564,
+   "text": "¡¡Se le está declarando a un fantasma en pleno tejado!!",
+   "at": 20.783,
+   "dur": 2.733,
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "toni"
+    "text": "¡FANTASMA!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "paco",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces llegó el alcalde con su mujer. Ella acarició el corazón y sonrió.",
-   "at": 20.051,
-   "dur": 4.331
+   "text": "Y entonces Rosi carraspea.",
+   "at": 23.696,
+   "dur": 1.792
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Lo grabó él en el setenta. M de Mari Rosario. Su mujer.",
-   "at": 24.562,
-   "dur": 3.068,
-   "to": "mari",
+   "text": "A ver... la de la silla soy yo. Me pone patatas fritas.",
+   "at": 25.668,
+   "dur": 2.811,
+   "to": "pepe",
    "bubble": {
-    "text": "¡ERA ELLA!",
-    "over": "mari"
+    "text": "¡SOY YO!",
+    "over": "pepe"
    },
    "react": [
-    "toni"
+    "paco",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "El ayuntamiento lijó el banco ayer. Y salió de debajo de la pintura.",
-   "at": 27.81,
-   "dur": 3.299,
-   "to": "toni"
+   "text": "Ensaya conmigo cómo pedirle matrimonio a la presidenta de la comunidad.",
+   "at": 28.659,
+   "dur": 3.782
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Por cierto, Toni... yo he grabado otro al lado. «M más T».",
-   "at": 31.639,
-   "dur": 2.836,
-   "to": "toni",
-   "bubble": {
-    "text": "¡M + T!",
-    "over": "toni"
-   },
-   "react": [
-    "toni",
-    "lola"
-   ]
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Y por qué no nos lo habías contado?",
+   "at": 32.621,
+   "dur": 1.815,
+   "to": "rosi"
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Ay, Mari... ¿T de Toni?",
-   "at": 34.655,
-   "dur": 1.195,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "De Tomás, el palomo de la iglesia. Tú solo eres el testigo.",
-   "at": 36.03,
-   "dur": 3.02,
-   "to": "toni"
+   "text": "Porque las patatas eran solo para mí, cariño.",
+   "at": 34.616,
+   "dur": 2.445
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado mal del alcalde?",
-  "at": 39.43
+  "text": "¿Tú le habrías guardado el secreto al portero?",
+  "at": 37.442
  },
- "duration": 42.93
+ "duration": 41.09
 }
