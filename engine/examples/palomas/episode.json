@@ -1,47 +1,67 @@
 {
- "title": "El camarero del chiringuito escribe un nombre de mujer cada tarde",
+ "title": "El del chalet 9 levantó una valla de 3 metros en una noche",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
+  "pepe",
+  "carmen",
   "paco"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, el camarero del chiringuito escribe un nombre de mujer en la pizarra.",
+   "text": "Ayer la urba tenía vallitas blancas de un metro. Hoy el nueve tiene una de tres.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.285
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari... hoy en la pizarra pone «Reme». Con corazón y todo.",
-   "at": 5.125,
-   "dur": 2.677,
-   "to": "mari",
+   "text": "Carmen... el del nueve la ha levantado él solo. De madrugada.",
+   "at": 5.165,
+   "dur": 3.107,
+   "to": "carmen",
    "bubble": {
-    "text": "¡REME!",
-    "over": "mari"
+    "text": "¡DE NOCHE!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Paco, ayer ponía «Encarni». Y anteayer, «Loli». Este hombre no para.",
-   "at": 7.983,
-   "dur": 3.281,
+   "text": "Paco, nadie pone tres metros de valla por gusto. Ese esconde algo.",
+   "at": 8.453,
+   "dur": 3.956,
    "to": "paco",
    "bubble": {
-    "text": "¡OTRA!",
+    "text": "ESCONDE ALGO",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y ha comprado un candado enorme. Y una cámara. Y un perro de plástico.",
+   "at": 12.589,
+   "dur": 3.488,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Dicen que por las noches cava. Un agujero así de grande.",
+   "at": 16.607,
+   "dur": 3.128,
+   "to": "paco",
+   "bubble": {
+    "text": "¡UN AGUJERO!",
     "over": "paco"
    },
    "react": [
@@ -49,115 +69,69 @@
    ]
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Las cita aquí, al atardecer. Con sardinas y vistas al mar.",
-   "at": 11.794,
-   "dur": 3.163,
-   "to": "lola",
-   "bubble": {
-    "text": "¡CITAS!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y a todas les dibuja el mismo corazón. Ni se molesta en cambiarlo.",
-   "at": 15.136,
-   "dur": 3.568,
-   "to": "paco",
-   "bubble": {
-    "text": "¡SINVERGÜENZA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+   "text": "Un túnel, Paco. Hasta la sucursal del banco de la plaza.",
+   "at": 19.915,
+   "dur": 3.168,
+   "to": "paco"
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Tiene una novia para cada día de la semana!!",
-   "at": 19.035,
-   "dur": 2.06,
+   "text": "¡¡El del nueve está preparando el atraco del siglo!!",
+   "at": 23.413,
+   "dur": 2.362,
    "bubble": {
-    "text": "¡SIETE NOVIAS!",
-    "over": "mari"
+    "text": "¡ATRACO!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "paco"
+    "pepe",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces llega la Reme. Y el camarero ni la mira a los ojos.",
-   "at": 21.275,
-   "dur": 3.305
+   "text": "Pepe se asoma por encima de la valla. Y se le cae la gorra.",
+   "at": 25.955,
+   "dur": 3.132
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Le planta un papel delante. Ciento veinte euros en cañas de todo el verano.",
-   "at": 24.76,
-   "dur": 4.156
+   "text": "No hay túnel. Hay un huerto de fresas. Y un cartel: «Paloma lila, te estoy viendo».",
+   "at": 29.267,
+   "dur": 4.053
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "No son novias. Es la lista de los que no pagan.",
-   "at": 29.096,
-   "dur": 2.261,
-   "to": "mari",
+   "text": "Carmen... ¿tú no traías cada mañana unas fresas riquísimas?",
+   "at": 33.501,
+   "dur": 3.255,
+   "to": "carmen",
    "bubble": {
-    "text": "¡MOROSOS!",
-    "over": "mari"
+    "text": "¿CARMEN?",
+    "over": "carmen"
    },
    "react": [
-    "mari",
     "paco"
    ]
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Paco... mañana en la pizarra pone «Paco».",
-   "at": 31.887,
-   "dur": 1.888,
-   "to": "paco",
-   "bubble": {
-    "text": "¡PACO!",
-    "over": "paco"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Yo? ¡Pero si las patatas que me llevo eran de cortesía!",
-   "at": 33.955,
-   "dur": 2.765,
-   "bubble": {
-    "text": "¡CORTESÍA!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
+   "text": "Eran de un amigo. Un amigo con huerto. Y con valla bajita, hasta ayer.",
+   "at": 36.935,
+   "dur": 3.759,
+   "to": "pepe"
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado que eran sus novias?",
-  "at": 37.1
+  "text": "¿Tú también le habrías puesto la valla a Carmen?",
+  "at": 41.074
  },
- "duration": 40.85
+ "duration": 44.71
 }
