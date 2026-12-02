@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Germán pita dos veces cada mañana en la misma casa",
+  "group": "Coche al curro 🚗",
+  "theme": "menta",
+  "members": [
+    {"name": "Ainhoa", "color": "#e0457a", "voz": "chica"},
+    {"name": "Loles", "color": "#7a4fd1", "voz": "mujer"},
+    {"name": "Germán", "color": "#2d7be0", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres compañeros comparten coche para ir al curro. Y uno lleva meses ocultando algo."},
+    {"who": "Ainhoa", "text": "¿Os habéis fijado? Germán se desvía cada mañana por la calle del Olmo."},
+    {"who": "Loles", "text": "Y para delante del número nueve. Dos pitidos. Siempre dos."},
+    {"who": "Ainhoa", "text": "Y se mueve la cortina del primero. Alguien le está esperando."},
+    {"who": "Loles", "text": "Hoy le he oído por teléfono: «Ya voy, cariño, ponte el café».", "react": ["Ainhoa"]},
+    {"who": "Ainhoa", "mode": "deleted", "text": "Yo digo que es una novia. Y que está casada."},
+    {"who": "Loles", "mode": "shout", "text": "¡¡Germán tiene otra vida en la calle del Olmo!!", "react": ["Ainhoa"]},
+    {"who": "narrador", "text": "Entonces escribe Germán. Se le había olvidado que estaba en el grupo."},
+    {"who": "Germán", "text": "Ahí vive mi madre. Pito dos veces para que sepa que paso."},
+    {"who": "Germán", "text": "Bueno, vivía. Se fue a Benidorm en marzo. La cortina la mueve el loro."},
+    {"who": "Germán", "text": "Y Loles... el loro ya dice tu nombre. De tanto oírte en el coche."}
+  ],
+  "outro": "¿Tú también habrías pensado mal de Germán?"
+}
