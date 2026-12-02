@@ -1,5 +1,5 @@
 {
- "title": "El hámster de clase pasó un finde en cada casa y lo apuntó todo",
+ "title": "El tío Ramiro deja la casa a quien cuide de Canelo",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,99 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Miércoles, 22:06. En el grupo de padres nadie va a dormir esta noche.",
+   "text": "Hoy, 22:15. Se lee el testamento del tío Ramiro... por el grupo de los primos.",
    "at": 0.35,
-   "dur": 4.651
+   "dur": 4.626
   },
   {
-   "who": "Bea",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "¿Habéis visto la nota? Mañana leen en voz alta el diario de Hugo.",
-   "at": 5.731,
-   "dur": 3.456
+   "text": "Lo ha dicho el notario: la casa del pueblo, para quien cuide de Canelo.",
+   "at": 5.706,
+   "dur": 3.52
   },
   {
-   "who": "Luis",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "¿Hugo el hámster? ¿El que se lleva cada finde una familia?",
-   "at": 9.917,
-   "dur": 2.965
+   "text": "¿Y quién es Canelo? Si el tío no tenía ni perro.",
+   "at": 9.956,
+   "dur": 2.622
   },
   {
-   "who": "Bea",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Ese. Y los niños han apuntado TODO lo que pasó en cada casa.",
-   "at": 13.612,
-   "dur": 3.221,
-   "react": [
-    "Abuela Charo"
-   ]
+   "text": "Canelo vive en su cocina desde hace treinta años.",
+   "at": 13.309,
+   "dur": 2.984
   },
   {
-   "who": "Abuela Charo",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Ay, Virgen. En mi casa vio a mi Paco bailando en calzoncillos.",
-   "at": 17.563,
-   "dur": 3.53
+   "text": "Pues me lo quedo yo. Que tengo jardín y paciencia.",
+   "at": 17.023,
+   "dur": 2.645
   },
   {
-   "who": "Luis",
+   "who": "Sergio",
    "mode": "deleted",
-   "text": "En la mía pedimos pizza y dijimos que la paella era casera.",
-   "at": 21.824,
-   "dur": 3.328
+   "text": "Yo ya tenía comprador para la casa el lunes.",
+   "at": 20.398,
+   "dur": 2.534
   },
   {
-   "who": "Bea",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Pues en la mía vio la bronca del sofá. Entera. Con portazo.",
-   "at": 25.881,
-   "dur": 3.051
+   "text": "Jardín no necesita. Harina, agua templada y cariño los domingos.",
+   "at": 23.663,
+   "dur": 4.066
   },
   {
-   "who": "Luis",
+   "who": "Sergio",
    "mode": "shout",
-   "text": "¡¡Hay que robar ese diario antes de las nueve!!",
-   "at": 29.812,
-   "dur": 2.407,
+   "text": "¡¿Canelo es la MASA MADRE del tío?!",
+   "at": 28.609,
+   "dur": 2.091,
    "react": [
-    "Bea",
-    "Abuela Charo"
+    "Rocío"
    ]
   },
   {
-   "who": "Abuela Charo",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Tranquilos, que mi nieta lo tiene en la mochila. Lo acabo de leer.",
-   "at": 32.949,
-   "dur": 3.511
+   "text": "Concha... ¿por qué tu pan sabe igual que el del tío desde hace un año?",
+   "at": 31.43,
+   "dur": 3.2
   },
   {
-   "who": "Abuela Charo",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Solo pone lo que comió Hugo. Zanahoria, pipas y lechuga.",
-   "at": 37.19,
-   "dur": 3.415
-  },
-  {
-   "who": "Bea",
-   "mode": "normal",
-   "text": "Menos mal... Oye, ¿la seño no estaba en este grupo?",
-   "at": 41.335,
-   "dur": 2.581
-  },
-  {
-   "who": "Seño Pilar",
-   "mode": "normal",
-   "text": "Sí. Y Luis: el viernes quiero probar esa paella casera. Con extra de queso.",
-   "at": 44.646,
-   "dur": 3.867
+   "text": "Porque Canelo vive en mi horno desde el verano. Y las llaves, en mi bolso.",
+   "at": 35.359,
+   "dur": 4.107
   }
  ],
  "outro": {
-  "text": "¿Qué habría apuntado el hámster en tu casa?",
-  "at": 48.893
+  "text": "¿Tú cuidarías de una masa madre por una casa?",
+  "at": 39.847
  },
- "duration": 52.31,
- "group": "Padres 2ºB 🎒",
- "theme": "cielo",
+ "duration": 43.56,
+ "group": "Primos Galindo 🌳",
+ "theme": "noche",
  "members": [
   {
-   "name": "Bea",
-   "color": "#e0457a",
+   "name": "Rocío",
+   "color": "#d9468f",
    "voz": "mujer"
   },
   {
-   "name": "Luis",
-   "color": "#2d7be0",
+   "name": "Sergio",
+   "color": "#2f7fd6",
    "voz": "hombre"
   },
   {
-   "name": "Abuela Charo",
-   "color": "#1f8f6a",
+   "name": "Tía Concha",
+   "color": "#1f9a6e",
    "voz": "abuela"
-  },
-  {
-   "name": "Seño Pilar",
-   "color": "#8e44ad",
-   "voz": "chica"
   }
  ]
 }
