@@ -1,5 +1,5 @@
 {
- "title": "Nacho entra al gimnasio antes de que abra",
+ "title": "Germán pita dos veces cada mañana en la misma casa",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,108 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sábado, seis y media. El grupo del gimnasio se despierta antes que el gimnasio.",
+   "text": "Tres compañeros comparten coche para ir al curro. Y uno lleva meses ocultando algo.",
    "at": 0.35,
-   "dur": 4.395
+   "dur": 4.881
   },
   {
-   "who": "Charo",
+   "who": "Ainhoa",
    "mode": "normal",
-   "text": "Chicos, Nacho estaba DENTRO del gimnasio. Y yo abro a las siete.",
-   "at": 5.475,
-   "dur": 3.541
+   "text": "¿Os habéis fijado? Germán se desvía cada mañana por la calle del Olmo.",
+   "at": 5.961,
+   "dur": 3.77
   },
   {
-   "who": "Iker",
+   "who": "Loles",
    "mode": "normal",
-   "text": "¿Dentro? ¿Cómo que dentro? Si las llaves solo las tienes tú.",
-   "at": 9.746,
-   "dur": 2.864
+   "text": "Y para delante del número nueve. Dos pitidos. Siempre dos.",
+   "at": 10.461,
+   "dur": 3.115
   },
   {
-   "who": "Begoña",
+   "who": "Ainhoa",
    "mode": "normal",
-   "text": "Yo lo vi el martes saliendo por la puerta de atrás. Con un cubo.",
-   "at": 13.34,
-   "dur": 3.606,
+   "text": "Y se mueve la cortina del primero. Alguien le está esperando.",
+   "at": 14.305,
+   "dur": 3.092
+  },
+  {
+   "who": "Loles",
+   "mode": "normal",
+   "text": "Hoy le he oído por teléfono: «Ya voy, cariño, ponte el café».",
+   "at": 18.127,
+   "dur": 3.179,
    "react": [
-    "Iker"
+    "Ainhoa"
    ]
   },
   {
-   "who": "Iker",
-   "mode": "normal",
-   "text": "Y el jueves había una manta en la sauna. Doblada. Lo juro.",
-   "at": 17.677,
-   "dur": 3.039
-  },
-  {
-   "who": "Charo",
-   "mode": "normal",
-   "text": "Lleva dos semanas así. Se ha separado y vive aquí, está clarísimo.",
-   "at": 21.445,
-   "dur": 3.627
-  },
-  {
-   "who": "Begoña",
-   "mode": "shout",
-   "text": "¡¿Que Nacho DUERME en la sauna?!",
-   "at": 25.952,
-   "dur": 1.762,
-   "react": [
-    "Charo",
-    "Iker"
-   ]
-  },
-  {
-   "who": "Iker",
+   "who": "Ainhoa",
    "mode": "deleted",
-   "text": "Pues ahora entiendo por qué se me acaba el champú.",
-   "at": 28.444,
-   "dur": 2.571
+   "text": "Yo digo que es una novia. Y que está casada.",
+   "at": 22.036,
+   "dur": 2.218
   },
   {
-   "who": "Nacho",
-   "mode": "normal",
-   "text": "Buenos días. No vivo en la sauna. La manta tapa la cinta tres.",
-   "at": 31.745,
-   "dur": 3.627
-  },
-  {
-   "who": "Nacho",
-   "mode": "normal",
-   "text": "La rompí en octubre. Vengo cada mañana a arreglarla sin que os enteréis.",
-   "at": 36.102,
-   "dur": 4.156
-  },
-  {
-   "who": "Nacho",
-   "mode": "normal",
-   "text": "Y Charo... la bici que chirría desde agosto, esa la rompiste tú.",
-   "at": 40.988,
-   "dur": 3.426,
+   "who": "Loles",
+   "mode": "shout",
+   "text": "¡¡Germán tiene otra vida en la calle del Olmo!!",
+   "at": 25.134,
+   "dur": 2.368,
    "react": [
-    "Begoña"
+    "Ainhoa"
    ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces escribe Germán. Se le había olvidado que estaba en el grupo.",
+   "at": 27.682,
+   "dur": 3.819
+  },
+  {
+   "who": "Germán",
+   "mode": "normal",
+   "text": "Ahí vive mi madre. Pito dos veces para que sepa que paso.",
+   "at": 32.231,
+   "dur": 3.371
+  },
+  {
+   "who": "Germán",
+   "mode": "normal",
+   "text": "Bueno, vivía. Se fue a Benidorm en marzo. La cortina la mueve el loro.",
+   "at": 36.331,
+   "dur": 3.813
+  },
+  {
+   "who": "Germán",
+   "mode": "normal",
+   "text": "Y Loles... el loro ya dice tu nombre. De tanto oírte en el coche.",
+   "at": 40.874,
+   "dur": 3.726
   }
  ],
  "outro": {
-  "text": "¿Tú habrías confesado lo de la cinta?",
-  "at": 44.794
+  "text": "¿Tú también habrías pensado mal de Germán?",
+  "at": 44.98
  },
- "duration": 48.04,
- "group": "Spinning 7:00 🚴",
- "theme": "cielo",
+ "duration": 48.4,
+ "group": "Coche al curro 🚗",
+ "theme": "menta",
  "members": [
   {
-   "name": "Charo",
-   "color": "#db2777",
+   "name": "Ainhoa",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Loles",
+   "color": "#7a4fd1",
    "voz": "mujer"
   },
   {
-   "name": "Iker",
-   "color": "#0e7490",
-   "voz": "chico"
-  },
-  {
-   "name": "Begoña",
-   "color": "#b45309",
-   "voz": "abuela"
-  },
-  {
-   "name": "Nacho",
-   "color": "#4d7c0f",
+   "name": "Germán",
+   "color": "#2d7be0",
    "voz": "hombre"
   }
  ]
