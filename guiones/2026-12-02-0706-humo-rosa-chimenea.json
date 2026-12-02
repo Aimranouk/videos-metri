@@ -1,0 +1,19 @@
+{
+  "title": "Humo rosa en la chimenea de la Benita",
+  "mood": "noche",
+  "barrio": "tejados-pueblo",
+  "cast": ["mari", "paco", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Anoche salió humo rosa de la chimenea de la Benita. Y el pueblo enloqueció."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... humo rosa en casa de la Benita. Rosa, Paco.", "bubble": "¡HUMO ROSA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, dicen que la Benita hace pociones de amor en la chimenea.", "bubble": "¡POCIONES!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Mari, que la Benita tiene novio secreto. ¡El del estanco!", "bubble": "¡NOVIO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Y el humo es la señal. Esta noche se fugan en la furgoneta del pan."},
+    {"who": "paco", "mode": "shout", "text": "¡¡La Benita, con ochenta y cuatro años, se nos fuga esta noche!!", "bubble": "¡SE FUGA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "A la mañana siguiente, la Benita sube al tejado a mirar la chimenea."},
+    {"who": "mari", "to": "lola", "text": "Lola, hija... ¿y tú por qué estás gris?", "bubble": "¿¡GRIS!?", "react": ["paco"]},
+    {"who": "lola", "text": "Anoche hacía un frío... Me senté en la chimenea y desteñí.", "bubble": "¡DESTEÑIDA!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Rosa natural de nacimiento, decía. Y era tinte del mercadillo."}
+  ],
+  "outro": "¿Quién del barrio es rosa de bote?"
+}
