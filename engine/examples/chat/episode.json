@@ -1,5 +1,5 @@
 {
- "title": "La soprano del coro se muda a escondidas",
+ "title": "Nacho entra al gimnasio antes de que abra",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Dos de la mañana. El grupo del coro echa humo.",
+   "text": "Sábado, seis y media. El grupo del gimnasio se despierta antes que el gimnasio.",
    "at": 0.35,
-   "dur": 2.475
+   "dur": 4.395
   },
   {
-   "who": "Amparo",
+   "who": "Charo",
    "mode": "normal",
-   "text": "¿Habéis visto el camión de mudanzas en casa de Pura? ¡La soprano!",
-   "at": 3.555,
-   "dur": 3.605
+   "text": "Chicos, Nacho estaba DENTRO del gimnasio. Y yo abro a las siete.",
+   "at": 5.475,
+   "dur": 3.541
   },
   {
-   "who": "Nerea",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Se lleva hasta el piano. Y en el ensayo no dijo ni mu.",
-   "at": 7.89,
-   "dur": 2.612,
+   "text": "¿Dentro? ¿Cómo que dentro? Si las llaves solo las tienes tú.",
+   "at": 9.746,
+   "dur": 2.864
+  },
+  {
+   "who": "Begoña",
+   "mode": "normal",
+   "text": "Yo lo vi el martes saliendo por la puerta de atrás. Con un cubo.",
+   "at": 13.34,
+   "dur": 3.606,
    "react": [
-    "José Luis"
+    "Iker"
    ]
   },
   {
-   "who": "José Luis",
+   "who": "Iker",
    "mode": "normal",
-   "text": "El del camión dice que la dirección nueva es secreta.",
-   "at": 11.232,
-   "dur": 3.012
+   "text": "Y el jueves había una manta en la sauna. Doblada. Lo juro.",
+   "at": 17.677,
+   "dur": 3.039
   },
   {
-   "who": "Amparo",
-   "mode": "deleted",
-   "text": "Eso es que se fuga con el tenor del coro de enfrente.",
-   "at": 14.974,
-   "dur": 3.074
-  },
-  {
-   "who": "Nerea",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Y acaba de cancelar el solo de Navidad. «Por motivos personales».",
-   "at": 18.778,
-   "dur": 3.506
+   "text": "Lleva dos semanas así. Se ha separado y vive aquí, está clarísimo.",
+   "at": 21.445,
+   "dur": 3.627
   },
   {
-   "who": "José Luis",
+   "who": "Begoña",
    "mode": "shout",
-   "text": "¡¿Y sin Pura quién canta el Ave María?!",
-   "at": 23.164,
-   "dur": 2.094,
+   "text": "¡¿Que Nacho DUERME en la sauna?!",
+   "at": 25.952,
+   "dur": 1.762,
    "react": [
-    "Amparo",
-    "Nerea"
+    "Charo",
+    "Iker"
    ]
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Nerea consigue la hoja del camión. Y la copia en el grupo.",
-   "at": 25.439,
-   "dur": 3.006
+   "who": "Iker",
+   "mode": "deleted",
+   "text": "Pues ahora entiendo por qué se me acaba el champú.",
+   "at": 28.444,
+   "dur": 2.571
   },
   {
-   "who": "Nerea",
+   "who": "Nacho",
    "mode": "normal",
-   "text": "Recogida: calle Olmo, doce. Motivo: «vecina que canta a las siete».",
-   "at": 29.175,
-   "dur": 3.346
+   "text": "Buenos días. No vivo en la sauna. La manta tapa la cinta tres.",
+   "at": 31.745,
+   "dur": 3.627
   },
   {
-   "who": "José Luis",
+   "who": "Nacho",
    "mode": "normal",
-   "text": "Amparo... ¿tú no vivías en Olmo doce?",
-   "at": 33.251,
-   "dur": 2.183,
+   "text": "La rompí en octubre. Vengo cada mañana a arreglarla sin que os enteréis.",
+   "at": 36.102,
+   "dur": 4.156
+  },
+  {
+   "who": "Nacho",
+   "mode": "normal",
+   "text": "Y Charo... la bici que chirría desde agosto, esa la rompiste tú.",
+   "at": 40.988,
+   "dur": 3.426,
    "react": [
-    "Nerea"
+    "Begoña"
    ]
-  },
-  {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "Puerta con puerta. Le canto por la pared para que no pierda la voz.",
-   "at": 36.164,
-   "dur": 3.97
   }
  ],
  "outro": {
-  "text": "¿Tú también te mudarías huyendo de Amparo?",
-  "at": 40.515
+  "text": "¿Tú habrías confesado lo de la cinta?",
+  "at": 44.794
  },
- "duration": 44.04,
- "group": "Coro Santa Cecilia 🎶",
- "theme": "menta",
+ "duration": 48.04,
+ "group": "Spinning 7:00 🚴",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Amparo",
-   "color": "#c2410c",
+   "name": "Charo",
+   "color": "#db2777",
+   "voz": "mujer"
+  },
+  {
+   "name": "Iker",
+   "color": "#0e7490",
+   "voz": "chico"
+  },
+  {
+   "name": "Begoña",
+   "color": "#b45309",
    "voz": "abuela"
   },
   {
-   "name": "José Luis",
-   "color": "#2d7be0",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Nerea",
-   "color": "#be185d",
-   "voz": "chica"
+   "name": "Nacho",
+   "color": "#4d7c0f",
+   "voz": "hombre"
   }
  ]
 }
