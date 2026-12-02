@@ -1,5 +1,5 @@
 {
- "title": "¿Por qué Lucas pasea un perro distinto cada día?",
+ "title": "La soprano del coro se muda a escondidas",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,108 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el parque sabía lo de Lucas... hasta esta noche.",
+   "text": "Dos de la mañana. El grupo del coro echa humo.",
    "at": 0.35,
-   "dur": 2.901
+   "dur": 2.475
   },
   {
-   "who": "Loli",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "¿Os habéis fijado? Lucas sale cada día con un perro distinto.",
-   "at": 3.981,
-   "dur": 3.713
+   "text": "¿Habéis visto el camión de mudanzas en casa de Pura? ¡La soprano!",
+   "at": 3.555,
+   "dur": 3.605
   },
   {
-   "who": "Bea",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Lunes un galgo. Martes un salchicha. Hoy, un caniche con lazo.",
-   "at": 8.424,
-   "dur": 3.392,
+   "text": "Se lleva hasta el piano. Y en el ensayo no dijo ni mu.",
+   "at": 7.89,
+   "dur": 2.612,
    "react": [
-    "Marcos"
+    "José Luis"
    ]
   },
   {
-   "who": "Marcos",
+   "who": "José Luis",
    "mode": "normal",
-   "text": "Y a su Toby no lo saca nadie. Lo oigo llorar desde el balcón.",
-   "at": 12.546,
-   "dur": 3.344
+   "text": "El del camión dice que la dirección nueva es secreta.",
+   "at": 11.232,
+   "dur": 3.012
   },
   {
-   "who": "Loli",
+   "who": "Amparo",
    "mode": "deleted",
-   "text": "Yo creo que los roba y los vende en el pueblo.",
-   "at": 16.62,
-   "dur": 2.54
+   "text": "Eso es que se fuga con el tenor del coro de enfrente.",
+   "at": 14.974,
+   "dur": 3.074
   },
   {
-   "who": "Bea",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Le he seguido. Cada tarde abre un portal distinto. Con llave.",
-   "at": 19.89,
-   "dur": 3.371
+   "text": "Y acaba de cancelar el solo de Navidad. «Por motivos personales».",
+   "at": 18.778,
+   "dur": 3.506
   },
   {
-   "who": "Marcos",
+   "who": "José Luis",
    "mode": "shout",
-   "text": "¡¿Que tiene llaves de medio barrio?!",
-   "at": 24.141,
-   "dur": 1.734,
+   "text": "¡¿Y sin Pura quién canta el Ave María?!",
+   "at": 23.164,
+   "dur": 2.094,
    "react": [
-    "Loli",
-    "Bea"
+    "Amparo",
+    "Nerea"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, Lucas, que seguía en el grupo, escribe.",
-   "at": 26.055,
-   "dur": 2.682
+   "text": "Nerea consigue la hoja del camión. Y la copia en el grupo.",
+   "at": 25.439,
+   "dur": 3.006
   },
   {
-   "who": "Lucas",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Me quedé sin trabajo en septiembre. Ahora paseo perros. Doce euros la hora.",
-   "at": 29.467,
-   "dur": 4.117
+   "text": "Recogida: calle Olmo, doce. Motivo: «vecina que canta a las siete».",
+   "at": 29.175,
+   "dur": 3.346
   },
   {
-   "who": "Lucas",
+   "who": "José Luis",
    "mode": "normal",
-   "text": "Y Loli, el caniche del lazo es el tuyo. Me llama tu marido cuando te vas al bingo.",
-   "at": 34.314,
-   "dur": 4.752
+   "text": "Amparo... ¿tú no vivías en Olmo doce?",
+   "at": 33.251,
+   "dur": 2.183,
+   "react": [
+    "Nerea"
+   ]
+  },
+  {
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "Puerta con puerta. Le canto por la pared para que no pierda la voz.",
+   "at": 36.164,
+   "dur": 3.97
   }
  ],
  "outro": {
-  "text": "¿Tú le darías las llaves de casa a Lucas?",
-  "at": 39.446
+  "text": "¿Tú también te mudarías huyendo de Amparo?",
+  "at": 40.515
  },
- "duration": 42.93,
- "group": "Perretes Parque Sur 🐾",
- "theme": "noche",
+ "duration": 44.04,
+ "group": "Coro Santa Cecilia 🎶",
+ "theme": "menta",
  "members": [
   {
-   "name": "Loli",
-   "color": "#7c3aed",
+   "name": "Amparo",
+   "color": "#c2410c",
    "voz": "abuela"
   },
   {
-   "name": "Bea",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "José Luis",
+   "color": "#2d7be0",
+   "voz": "abuelo"
   },
   {
-   "name": "Marcos",
-   "color": "#1f8f6a",
-   "voz": "chico"
-  },
-  {
-   "name": "Lucas",
-   "color": "#d97706",
-   "voz": "hombre"
+   "name": "Nerea",
+   "color": "#be185d",
+   "voz": "chica"
   }
  ]
 }
