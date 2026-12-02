@@ -1,5 +1,5 @@
 {
- "title": "El piano que apareció en el rellano del 3º",
+ "title": "Damián escribe a medianoche: «Ha tocado»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Portal doce. Lunes, ocho de la mañana. Hay un piano en el rellano del tercero.",
+   "text": "Grupo de la peña de lotería. Doce menos dos de la noche. Un mensaje lo cambia todo.",
    "at": 0.35,
-   "dur": 4.351
+   "dur": 4.501
   },
   {
-   "who": "Reme",
+   "who": "Damián",
    "mode": "normal",
-   "text": "¿De quién es el piano del tercero? Que no paso con el carro de la compra.",
-   "at": 5.431,
-   "dur": 3.959
+   "text": "Chicos. Ha tocado. No me lo creo. Ha tocado.",
+   "at": 5.581,
+   "dur": 2.347
   },
   {
-   "who": "Quique",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Lo subieron anoche cuatro señores vestidos de negro. Sin decir ni pío.",
-   "at": 10.119,
-   "dur": 3.999
-  },
-  {
-   "who": "Pili",
-   "mode": "normal",
-   "text": "Y a las cuatro de la madrugada alguien tocaba algo tristísimo. Pero tristísimo.",
-   "at": 14.848,
-   "dur": 4.501,
+   "text": "¿Cómo que ha tocado? ¡Si el sorteo es el veintidós!",
+   "at": 8.658,
+   "dur": 2.518,
    "react": [
-    "Reme"
+    "Maruja"
    ]
   },
   {
-   "who": "Quique",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Para mí que es el del sexto. Ese señor tiene manos de pianista.",
-   "at": 20.08,
-   "dur": 3.511
+   "text": "Pues acaba de pagar una ronda para todo el bar. Él solito.",
+   "at": 11.906,
+   "dur": 3.285
   },
   {
-   "who": "Reme",
+   "who": "Vane",
+   "mode": "normal",
+   "text": "¿Damián pagando? Eso no pasa desde la boda de su prima.",
+   "at": 15.921,
+   "dur": 2.821
+  },
+  {
+   "who": "Maruja",
    "mode": "deleted",
-   "text": "Dicen que tocaba en un barco y se escapó por amor.",
-   "at": 24.321,
-   "dur": 2.942
+   "text": "Yo le he pillado mirando chalets con piscina en el móvil.",
+   "at": 19.472,
+   "dur": 3.074
   },
   {
-   "who": "Pili",
+   "who": "Vane",
+   "mode": "normal",
+   "text": "¿Y el coche rojo nuevo que hay en su puerta? ¿De quién es?",
+   "at": 23.276,
+   "dur": 2.786
+  },
+  {
+   "who": "Toño",
    "mode": "shout",
-   "text": "¡¡El del sexto se ha fugado de un crucero con un piano!!",
-   "at": 28.143,
-   "dur": 2.603,
+   "text": "¡¡Damián se ha comprado un descapotable con nuestro décimo!!",
+   "at": 26.942,
+   "dur": 3.27,
    "react": [
-    "Quique",
-    "Reme"
+    "Vane",
+    "Maruja"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Diez minutos después, el del sexto escribe en el grupo. Por primera vez en tres años.",
-   "at": 30.926,
-   "dur": 4.736
+   "text": "Damián tarda un minuto en contestar. El minuto más largo de la peña.",
+   "at": 30.392,
+   "dur": 3.797
   },
   {
-   "who": "Santi",
+   "who": "Damián",
    "mode": "normal",
-   "text": "Soy el del sexto. Yo no sé tocar ni el timbre.",
-   "at": 36.392,
-   "dur": 2.793
+   "text": "Ha tocado mi suegra. Al timbre. Se viene a vivir a casa.",
+   "at": 34.919,
+   "dur": 3.2
   },
   {
-   "who": "Pili",
+   "who": "Damián",
    "mode": "normal",
-   "text": "Vale... el piano es mío. Lo compré de segunda mano y no cabe por mi puerta.",
-   "at": 39.915,
-   "dur": 4.053
+   "text": "La ronda era de pena. Y el coche es de ella. No sabe aparcar.",
+   "at": 38.849,
+   "dur": 3.326
   },
   {
-   "who": "Pili",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Y lo de las cuatro era un vídeo del móvil. Para que pensarais que era yo.",
-   "at": 44.698,
-   "dur": 3.648
-  },
-  {
-   "who": "Santi",
-   "mode": "normal",
-   "text": "Pues yo no lo desmiento. Hoy la del cuarto me ha subido croquetas.",
-   "at": 49.076,
-   "dur": 3.863
+   "text": "Pues el décimo lo guardo yo. Que a ti hoy ya te ha tocado bastante.",
+   "at": 42.905,
+   "dur": 3.997
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías sospechado del señor del sexto?",
-  "at": 53.319
+  "text": "¿Tú también habrías pensado que les había tocado?",
+  "at": 47.281
  },
- "duration": 57.27,
- "group": "Vecinos Portal 12 🏠",
- "theme": "chicle",
+ "duration": 51.08,
+ "group": "Peña El Cruce 🎟️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Reme",
-   "color": "#d1453b",
+   "name": "Damián",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Vane",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Maruja",
+   "color": "#7c3aed",
    "voz": "abuela"
   },
   {
-   "name": "Quique",
-   "color": "#1f8f6a",
-   "voz": "chico"
-  },
-  {
-   "name": "Pili",
+   "name": "Toño",
    "color": "#c2410c",
-   "voz": "mujer"
-  },
-  {
-   "name": "Santi",
-   "color": "#2d7be0",
    "voz": "abuelo"
   }
  ]
