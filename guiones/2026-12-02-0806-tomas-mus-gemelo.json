@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Tomás, que nunca gana al mus, lleva seis seguidas",
+  "group": "Mus de los jueves 🃏",
+  "theme": "noche",
+  "members": [
+    {"name": "Fermín", "color": "#d9822b", "voz": "abuelo"},
+    {"name": "Ascen", "color": "#c2409a", "voz": "abuela"},
+    {"name": "Raúl", "color": "#3a8fd6", "voz": "hombre"},
+    {"name": "Tomás", "color": "#2e9e5b", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, once de la noche. En el grupo del mus ya nadie se fía de nadie."},
+    {"who": "Fermín", "text": "Tomás lleva seis partidas ganadas. Seis. Tomás, que no gana ni al parchís."},
+    {"who": "Ascen", "text": "Y ahora juega sin gafas. Él, que no encuentra ni la taza del café."},
+    {"who": "Raúl", "text": "Y pide manzanilla. Si lleva cuarenta años bebiendo sol y sombra."},
+    {"who": "Ascen", "text": "Le guiña el ojo a alguien de la barra. A ese le soplan las cartas."},
+    {"who": "Fermín", "text": "¡Y ayer se rió con un chiste mío! En cuarenta años, ni una vez.", "react": ["Ascen"]},
+    {"who": "Raúl", "mode": "shout", "text": "¡¡Ese no es Tomás!! ¡¡Nos han cambiado al Tomás!!", "react": ["Fermín", "Ascen"]},
+    {"who": "narrador", "text": "Entonces escribe Tomás. Desde un crucero por el Mediterráneo."},
+    {"who": "Tomás", "text": "Ese es Ramiro, mi gemelo. Campeón de mus de su pueblo. Os lo he dejado de suplente."},
+    {"who": "Tomás", "text": "Y Fermín... se rió porque ese chiste es suyo. Se lo robaste en la mili."}
+  ],
+  "outro": "¿Tú te habrías dado cuenta del cambiazo?"
+}
