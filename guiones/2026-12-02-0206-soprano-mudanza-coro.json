@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La soprano del coro se muda a escondidas",
+  "group": "Coro Santa Cecilia 🎶",
+  "theme": "menta",
+  "members": [
+    {"name": "Amparo", "color": "#c2410c", "voz": "abuela"},
+    {"name": "José Luis", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Nerea", "color": "#be185d", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Dos de la mañana. El grupo del coro echa humo."},
+    {"who": "Amparo", "text": "¿Habéis visto el camión de mudanzas en casa de Pura? ¡La soprano!"},
+    {"who": "Nerea", "text": "Se lleva hasta el piano. Y en el ensayo no dijo ni mu.", "react": ["José Luis"]},
+    {"who": "José Luis", "text": "El del camión dice que la dirección nueva es secreta."},
+    {"who": "Amparo", "mode": "deleted", "text": "Eso es que se fuga con el tenor del coro de enfrente."},
+    {"who": "Nerea", "text": "Y acaba de cancelar el solo de Navidad. «Por motivos personales»."},
+    {"who": "José Luis", "mode": "shout", "text": "¡¿Y sin Pura quién canta el Ave María?!", "react": ["Amparo", "Nerea"]},
+    {"who": "narrador", "text": "Nerea consigue la hoja del camión. Y la copia en el grupo."},
+    {"who": "Nerea", "text": "Recogida: calle Olmo, doce. Motivo: «vecina que canta a las siete»."},
+    {"who": "José Luis", "text": "Amparo... ¿tú no vivías en Olmo doce?", "react": ["Nerea"]},
+    {"who": "Amparo", "text": "Puerta con puerta. Le canto por la pared para que no pierda la voz."}
+  ],
+  "outro": "¿Tú también te mudarías huyendo de Amparo?"
+}
