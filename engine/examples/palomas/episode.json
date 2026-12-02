@@ -1,70 +1,47 @@
 {
- "title": "Las letras de flores de la rotonda",
+ "title": "Humo rosa en la chimenea de la Benita",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "pepe",
-  "toni",
+  "mari",
+  "paco",
   "lola"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Caso abierto: alguien escribe letras con flores en la rotonda. Una cada noche.",
+   "text": "Anoche salió humo rosa de la chimenea de la Benita. Y el pueblo enloqueció.",
    "at": 0.35,
-   "dur": 4.544
+   "dur": 3.925
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Toni, apunta. Lunes, una D. Martes, una A. Hoy, una R.",
-   "at": 5.424,
-   "dur": 2.921,
-   "to": "toni",
+   "text": "Paco... humo rosa en casa de la Benita. Rosa, Paco.",
+   "at": 4.805,
+   "dur": 2.537,
+   "to": "paco",
    "bubble": {
-    "text": "¡PISTAS!",
-    "over": "toni"
+    "text": "¡HUMO ROSA!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "D, A, R... Dar. Alguien quiere dar algo. ¿Pero qué?",
-   "at": 8.525,
-   "dur": 2.492,
-   "to": "pepe"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "El jardinero lleva tres noches plantando con linterna. Y silbando.",
-   "at": 11.198,
-   "dur": 3.645,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡SILBANDO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Dar el sí, Lola. El jardinero se le declara a la florista.",
-   "at": 15.372,
-   "dur": 2.981,
+   "text": "Lola, dicen que la Benita hace pociones de amor en la chimenea.",
+   "at": 7.872,
+   "dur": 3.289,
    "to": "lola",
    "bubble": {
-    "text": "¡AMOR!",
+    "text": "¡POCIONES!",
     "over": "lola"
    },
    "react": [
@@ -72,60 +49,91 @@
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Ya huele a boda. Y yo no tengo ni corbata.",
-   "at": 18.533,
-   "dur": 2.414
-  },
-  {
    "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Como ponga dar el sí, me tiro llorando a la fuente!!",
-   "at": 21.278,
-   "dur": 2.512,
+   "mode": "normal",
+   "text": "Mari, que la Benita tiene novio secreto. ¡El del estanco!",
+   "at": 11.341,
+   "dur": 2.825,
+   "to": "mari",
    "bubble": {
-    "text": "¡BODA!",
-    "over": "lola"
+    "text": "¡NOVIO!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "pepe"
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y el humo es la señal. Esta noche se fugan en la furgoneta del pan.",
+   "at": 14.346,
+   "dur": 3.444,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡La Benita, con ochenta y cuatro años, se nos fuga esta noche!!",
+   "at": 18.12,
+   "dur": 3.091,
+   "bubble": {
+    "text": "¡SE FUGA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Viernes por la mañana. La rotonda, por fin, terminada.",
-   "at": 23.969,
-   "dur": 3.179
+   "text": "A la mañana siguiente, la Benita sube al tejado a mirar la chimenea.",
+   "at": 21.391,
+   "dur": 3.755
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pone... no dar de comer a las palomas.",
-   "at": 27.328,
-   "dur": 1.896,
+   "text": "Lola, hija... ¿y tú por qué estás gris?",
+   "at": 25.326,
+   "dur": 1.783,
+   "to": "lola",
    "bubble": {
-    "text": "¿¡QUÉ!?",
-    "over": "toni"
+    "text": "¿¡GRIS!?",
+    "over": "lola"
    },
    "react": [
-    "lola",
-    "pepe"
+    "paco"
    ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Pues esta noche, la D nos la comemos nosotros.",
-   "at": 29.404,
-   "dur": 2.431
+   "text": "Anoche hacía un frío... Me senté en la chimenea y desteñí.",
+   "at": 27.289,
+   "dur": 3.024,
+   "bubble": {
+    "text": "¡DESTEÑIDA!",
+    "over": "lola"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Rosa natural de nacimiento, decía. Y era tinte del mercadillo.",
+   "at": 30.493,
+   "dur": 3.38
   }
  ],
  "outro": {
-  "text": "¿Qué pensabas tú que iba a poner?",
-  "at": 32.215
+  "text": "¿Quién del barrio es rosa de bote?",
+  "at": 34.254
  },
- "duration": 35.18
+ "duration": 37.33
 }
