@@ -1,145 +1,138 @@
 {
- "title": "El portero sube al tejado con dos copas cada noche",
+ "title": "El relojero ha parado el reloj de la torre",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "rosi",
-  "pepe"
+  "lola",
+  "mari",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En estos tejados, cada medianoche pasa algo que nadie sabe explicar.",
+   "text": "Hace tres días se paró el reloj de la torre. Y el relojero no abre.",
    "at": 0.35,
-   "dur": 3.901
+   "dur": 3.797
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe... el portero sube aquí cada noche con dos copas.",
-   "at": 4.781,
-   "dur": 2.703,
-   "to": "pepe",
+   "text": "Mari... marca las cinco y cuarto desde el lunes. Y don Eusebio ni se asoma.",
+   "at": 4.677,
+   "dur": 3.723,
+   "to": "mari",
    "bubble": {
-    "text": "¡DOS COPAS!",
-    "over": "pepe"
+    "text": "¡PARADO!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Dos copas? Eso es una cita. Y su mujer durmiendo abajo.",
-   "at": 7.664,
-   "dur": 3.191,
-   "to": "paco",
-   "bubble": {
-    "text": "¡UNA CITA!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y pone velas. Y una silla vacía enfrente, con cojín.",
-   "at": 11.035,
-   "dur": 2.867,
-   "to": "pepe"
-  },
-  {
-   "who": "pepe",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Rosi, el portero tiene una amante secreta en el tejado.",
-   "at": 14.433,
-   "dur": 3.095,
-   "to": "rosi",
+   "text": "Carmen, en su balcón han colgado un cartel. Pone «Se vende».",
+   "at": 8.93,
+   "dur": 2.942,
+   "to": "carmen",
    "bubble": {
-    "text": "¡AMANTE!",
-    "over": "rosi"
+    "text": "¡SE VENDE!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Anoche le oí decir: «Te quiero desde el primer día».",
-   "at": 17.707,
-   "dur": 2.745,
-   "to": "rosi"
+   "text": "Eso es el bingo. Se ha jugado hasta el péndulo.",
+   "at": 12.053,
+   "dur": 2.633,
+   "to": "lola",
+   "react": [
+    "lola"
+   ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
+   "mode": "normal",
+   "text": "A mí me han dicho que vende la torre entera a un hotel de lujo.",
+   "at": 14.866,
+   "dur": 2.912
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y que con el dinero se va al Caribe con la florista.",
+   "at": 17.958,
+   "dur": 2.614
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Se le está declarando a un fantasma en pleno tejado!!",
-   "at": 20.783,
-   "dur": 2.733,
+   "text": "¡¡Que vende la torre, el reloj y las campanas para irse al Caribe!!",
+   "at": 20.902,
+   "dur": 3.435,
    "bubble": {
-    "text": "¡FANTASMA!",
-    "over": "pepe"
+    "text": "¡ESCÁNDALO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "rosi"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces Rosi carraspea.",
-   "at": 23.696,
-   "dur": 1.792
+   "text": "Entonces don Eusebio salió al balcón. Con un bebé en brazos.",
+   "at": 24.517,
+   "dur": 3.426
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "A ver... la de la silla soy yo. Me pone patatas fritas.",
-   "at": 25.668,
-   "dur": 2.811,
-   "to": "pepe",
+   "text": "Es su primera nieta. Nació el lunes a las cinco y cuarto.",
+   "at": 28.124,
+   "dur": 2.989,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SOY YO!",
-    "over": "pepe"
-   },
-   "react": [
-    "paco",
-    "pepe"
-   ]
+    "text": "¡ABUELO!",
+    "over": "carmen"
+   }
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Ensaya conmigo cómo pedirle matrimonio a la presidenta de la comunidad.",
-   "at": 28.659,
-   "dur": 3.782
+   "text": "Paró el reloj para que las campanadas no la despierten. Y vende la moto.",
+   "at": 31.293,
+   "dur": 3.467
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Y por qué no nos lo habías contado?",
-   "at": 32.621,
-   "dur": 1.815,
-   "to": "rosi"
+   "text": "Carmen, ¿y tú por qué estás tan callada?",
+   "at": 34.94,
+   "dur": 2.1,
+   "to": "carmen"
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Porque las patatas eran solo para mí, cariño.",
-   "at": 34.616,
-   "dur": 2.445
+   "text": "Porque llevo tres días llegando tarde a todo... y echándole la culpa al reloj.",
+   "at": 37.22,
+   "dur": 4.407
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías guardado el secreto al portero?",
-  "at": 37.442
+  "text": "¿Tú también habrías pensado lo del Caribe?",
+  "at": 42.008
  },
- "duration": 41.09
+ "duration": 45.44
 }
