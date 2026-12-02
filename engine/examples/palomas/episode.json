@@ -1,139 +1,154 @@
 {
- "title": "Humo rosa en la chimenea de la Benita",
+ "title": "Alguien rellena el crucigrama del señor Julián",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "mari",
-  "paco",
-  "lola"
+  "rosi",
+  "toni",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "tejados-pueblo",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Anoche salió humo rosa de la chimenea de la Benita. Y el pueblo enloqueció.",
+   "text": "Cada tarde, alguien resuelve el crucigrama del señor Julián antes que él. Rosi abrió investigación.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 5.675
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Paco... humo rosa en casa de la Benita. Rosa, Paco.",
-   "at": 4.805,
-   "dur": 2.537,
-   "to": "paco",
+   "text": "Toni, caso abierto. Alguien rellena el crucigrama de Julián cada tarde.",
+   "at": 6.555,
+   "dur": 4.02,
+   "to": "toni",
    "bubble": {
-    "text": "¡HUMO ROSA!",
-    "over": "paco"
+    "text": "¡CASO ABIERTO!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola, dicen que la Benita hace pociones de amor en la chimenea.",
-   "at": 7.872,
-   "dur": 3.289,
-   "to": "lola",
+   "text": "Yo sospecho del jardinero. Lleva un boli en la oreja. Siempre.",
+   "at": 11.105,
+   "dur": 3.22,
+   "to": "carmen",
    "bubble": {
-    "text": "¡POCIONES!",
-    "over": "lola"
+    "text": "¡SOSPECHOSO!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Mari, que la Benita tiene novio secreto. ¡El del estanco!",
-   "at": 11.341,
-   "dur": 2.825,
-   "to": "mari",
+   "text": "Pues las palabras de hoy forman un mensaje: «Julián, te vigilo».",
+   "at": 14.505,
+   "dur": 3.437,
+   "to": "rosi",
    "bubble": {
-    "text": "¡NOVIO!",
-    "over": "mari"
+    "text": "¡TE VIGILO!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y el humo es la señal. Esta noche se fugan en la furgoneta del pan.",
-   "at": 14.346,
-   "dur": 3.444,
-   "to": "paco"
+   "text": "Pista nueva: el periódico huele a lavanda. Como la viuda del cinco.",
+   "at": 18.121,
+   "dur": 3.596,
+   "to": "toni"
   },
   {
-   "who": "paco",
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Carmen... dicen que la viuda y Julián fueron novios en la mili.",
+   "at": 22.248,
+   "dur": 2.915,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡NOVIOS!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡La Benita, con ochenta y cuatro años, se nos fuga esta noche!!",
-   "at": 18.12,
-   "dur": 3.091,
+   "text": "¡¡Y el crucigrama de hoy pone: CÁSATE CONMIGO, JULIÁN!!",
+   "at": 25.493,
+   "dur": 2.839,
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "paco"
+    "text": "¡CÁSATE!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, la Benita sube al tejado a mirar la chimenea.",
-   "at": 21.391,
-   "dur": 3.755
+   "text": "Al atardecer, Julián llega al banco con un martillo y una tabla.",
+   "at": 28.512,
+   "dur": 3.392
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Lola, hija... ¿y tú por qué estás gris?",
-   "at": 25.326,
-   "dur": 1.783,
-   "to": "lola",
+   "text": "Esperad... que llevaba las gafas de lejos. No pone «cásate conmigo».",
+   "at": 32.084,
+   "dur": 3.658,
    "bubble": {
-    "text": "¿¡GRIS!?",
-    "over": "lola"
+    "text": "¿¡CÓMO!?",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Anoche hacía un frío... Me senté en la chimenea y desteñí.",
-   "at": 27.289,
-   "dur": 3.024,
+   "text": "Pone «caseta con migas». Nos está haciendo una casa. Y lo escribe él.",
+   "at": 35.922,
+   "dur": 3.847,
    "bubble": {
-    "text": "¡DESTEÑIDA!",
-    "over": "lola"
+    "text": "¡CASETA!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "rosi",
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Rosa natural de nacimiento, decía. Y era tinte del mercadillo.",
-   "at": 30.493,
-   "dur": 3.38
+   "text": "Caso cerrado. Pero al jardinero lo vigilo igual. Ese boli no es normal.",
+   "at": 39.949,
+   "dur": 3.851
   }
  ],
  "outro": {
-  "text": "¿Quién del barrio es rosa de bote?",
-  "at": 34.254
+  "text": "¿Tú habrías leído lo mismo que Carmen?",
+  "at": 44.18
  },
- "duration": 37.33
+ "duration": 47.54
 }
