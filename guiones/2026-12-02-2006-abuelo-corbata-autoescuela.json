@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El abuelo sale cada tarde con corbata y nadie sabe adónde va",
+  "group": "Familia Ferrer 🏡",
+  "theme": "chicle",
+  "members": [
+    {"name": "Marta", "color": "#2d7be0", "voz": "mujer"},
+    {"name": "Tía Puri", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Dani", "color": "#c0392b", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Miércoles, 21:12. En el grupo de la familia salta la alarma."},
+    {"who": "Marta", "text": "¿Alguien sabe adónde va el abuelo cada tarde a las cinco?"},
+    {"who": "Dani", "text": "Ayer salió peinado, con colonia... y con corbata.", "react": ["Tía Puri"]},
+    {"who": "Tía Puri", "text": "¡Ramón no se pone corbata ni en las bodas!"},
+    {"who": "Dani", "text": "Le recoge un coche blanco. Conduce una tal Sonia. Cuarenta años."},
+    {"who": "Tía Puri", "mode": "deleted", "text": "Esa va a por el piso de la playa, os lo digo yo."},
+    {"who": "Marta", "text": "Dani, mañana le sigues. En bici. Y fotos de todo."},
+    {"who": "Dani", "mode": "shout", "text": "¡¡Les estoy siguiendo y se acaban de comer un contenedor!!", "react": ["Marta", "Tía Puri"]},
+    {"who": "Dani", "text": "Falsa alarma. El coche pone AUTOESCUELA. Conducía el abuelo."},
+    {"who": "Marta", "text": "¿El abuelo se está sacando el carnet? ¿A los setenta y ocho?"},
+    {"who": "Dani", "text": "Dice que el martes se examina por quinta vez. Y que la corbata da suerte."}
+  ],
+  "outro": "¿Aprueba el abuelo a la quinta?"
+}
