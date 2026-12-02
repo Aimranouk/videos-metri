@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El faro lleva toda la noche apagado y nadie sabe por qué",
+  "mood": "noche",
+  "barrio": "el-faro",
+  "cast": ["toni", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cuarenta años encendido sin fallar ni una noche. Y hoy el faro está a oscuras."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... el farero ha subido a las nueve. Y la luz no ha salido.", "bubble": "¡A OSCURAS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Carmen, el farero ha apagado el faro. Eso no lo hace un hombre feliz.", "bubble": "¡APAGADO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Le han echado. Le cambian por una máquina que no come bocadillos.", "bubble": "¡UNA MÁQUINA!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "Peor. Arriba se mueve algo blanco. Enorme. Como un fantasma.", "bubble": "¡UN FANTASMA!", "react": ["carmen", "rosi"]},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Y la farera lleva una semana sin salir de casa. Ni a por el pan.", "bubble": "¡LA FARERA!", "react": ["toni"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡La farera se ha vuelto fantasma y ha tapado el faro!!", "bubble": "¡SOCORRO!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Toni vuela hasta la cristalera. Y se le caen las gafas de sol."},
+    {"who": "narrador", "text": "Es una sábana. Y toallas. Toda la colada, tendida alrededor de la lámpara."},
+    {"who": "rosi", "to": "carmen", "text": "Claro. Una semana lloviendo. Y lo único calentito del pueblo es la bombilla.", "bubble": "¡LA COLADA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "¿Y los barcos, Toni? ¿Cómo se orientan esta noche?"},
+    {"who": "toni", "text": "Por los calzoncillos de lunares del farero. Brillan más que la bombilla.", "bubble": "¡LUNARES!", "react": ["rosi", "carmen"]}
+  ],
+  "outro": "¿Tú también habrías pensado que era un fantasma?"
+}
