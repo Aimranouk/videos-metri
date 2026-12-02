@@ -1,5 +1,5 @@
 {
- "title": "Alguien arrancó la última página del libro del club",
+ "title": "A dos días de la boda, la novia: «Tengo que contaros algo de Javi»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Club de lectura, diez y trece de la noche. Alguien ha cometido un crimen.",
+   "text": "Faltan dos días para la boda. Y la novia escribe a la una de la madrugada.",
    "at": 0.35,
-   "dur": 3.881
+   "dur": 3.925
   },
   {
-   "who": "Irene",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Al libro del mes le falta la última página. Arrancada. ¿Quién ha sido?",
-   "at": 4.961,
-   "dur": 3.545,
+   "text": "Tengo que contaros algo de Javi. No puedo más.",
+   "at": 5.005,
+   "dur": 2.588,
    "react": [
-    "Paquita"
+    "Tía Elvira"
    ]
   },
   {
-   "who": "Paquita",
+   "who": "Tía Elvira",
    "mode": "normal",
-   "text": "El libro ha pasado por todos. Que nadie se salga del grupo.",
-   "at": 9.236,
-   "dur": 3.376
+   "text": "Ay, hija. Yo lo sabía desde la pedida. Ese chico esconde algo.",
+   "at": 8.323,
+   "dur": 3.747
   },
   {
-   "who": "Vicente",
+   "who": "Kike",
    "mode": "normal",
-   "text": "Yo lo tuve el martes y estaba entero. Lo juro por mi boina.",
-   "at": 13.342,
-   "dur": 3.602
+   "text": "Yo le vi el jueves en una papelería. Comprando folios. Muchísimos.",
+   "at": 12.8,
+   "dur": 3.658
   },
   {
-   "who": "Paquita",
+   "who": "Tía Elvira",
    "mode": "normal",
-   "text": "Pues el miércoles lo tuvo Irene. Y me lo devolvió oliendo a churros.",
-   "at": 17.674,
-   "dur": 3.743,
+   "text": "¿Folios? Eso es para cartas de amor. A otra, claro.",
+   "at": 17.188,
+   "dur": 2.806,
    "react": [
-    "Vicente"
+    "Kike"
    ]
   },
   {
-   "who": "Irene",
-   "mode": "normal",
-   "text": "¡Eso fue mi abuela! Lo leyó a escondidas en la merienda.",
-   "at": 22.147,
-   "dur": 2.764
-  },
-  {
-   "who": "Vicente",
-   "mode": "normal",
-   "text": "Tu abuela... ¿la que va al bingo con Paquita cada jueves?",
-   "at": 25.641,
-   "dur": 3.121,
-   "react": [
-    "Irene"
-   ]
-  },
-  {
-   "who": "Paquita",
+   "who": "Nuria",
    "mode": "deleted",
-   "text": "Yo no sé nada de ningún bingo ni de ninguna página.",
-   "at": 29.492,
-   "dur": 3.035
+   "text": "Lleva tres meses escribiendo de noche, a escondidas.",
+   "at": 20.724,
+   "dur": 2.636
   },
   {
-   "who": "Irene",
+   "who": "Kike",
+   "mode": "normal",
+   "text": "¡Lo he leído antes de que lo borres! ¡Tres meses, Nuria!",
+   "at": 24.09,
+   "dur": 2.668
+  },
+  {
+   "who": "Tía Elvira",
    "mode": "shout",
-   "text": "¡¿Paquita, tú sabes quién mató al conde?!",
-   "at": 33.407,
-   "dur": 1.931,
+   "text": "¡¡Que se suspenda la boda ahora mismo!!",
+   "at": 27.638,
+   "dur": 2.2,
    "react": [
-    "Vicente"
+    "Nuria",
+    "Kike"
    ]
   },
   {
-   "who": "Paquita",
+   "who": "Javi",
    "mode": "normal",
-   "text": "El mayordomo. Me lo contó tu abuela entre cartón y cartón.",
-   "at": 36.069,
-   "dur": 3.407
+   "text": "Perdón, me acaban de meter en el grupo. Son mis votos.",
+   "at": 30.568,
+   "dur": 2.923
   },
   {
-   "who": "narrador",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Al día siguiente apareció la página. Envolviendo el bocadillo de la abuela.",
-   "at": 39.656,
-   "dur": 3.819
+   "text": "Cuarenta y siete folios, Javi. En verso. Y quiere leerlos enteros.",
+   "at": 34.22,
+   "dur": 3.342,
+   "react": [
+    "Tía Elvira"
+   ]
   },
   {
-   "who": "Paquita",
+   "who": "Tía Elvira",
    "mode": "normal",
-   "text": "Era el final o el chorizo, hija. Y el chorizo no espera.",
-   "at": 44.205,
-   "dur": 3.391
+   "text": "Hija, cásate. Pero yo me llevo bocadillo a la iglesia.",
+   "at": 38.293,
+   "dur": 3.163
   }
  ],
  "outro": {
-  "text": "¿Tú perdonarías a quien te destripa el final de un libro?",
-  "at": 47.976
+  "text": "¿Tú aguantarías cuarenta y siete folios de votos?",
+  "at": 41.835
  },
- "duration": 52.12,
- "group": "Club de lectura Los Jueves 📖",
- "theme": "noche",
+ "duration": 45.81,
+ "group": "Boda Nuria y Javi 💍",
+ "theme": "menta",
  "members": [
   {
-   "name": "Irene",
-   "color": "#d9483b",
+   "name": "Nuria",
+   "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Paquita",
+   "name": "Tía Elvira",
    "color": "#8e44ad",
    "voz": "abuela"
   },
   {
-   "name": "Vicente",
-   "color": "#1f8f6a",
-   "voz": "abuelo"
+   "name": "Kike",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Javi",
+   "color": "#d98a1f",
+   "voz": "hombre"
   }
  ]
 }
