@@ -1,5 +1,5 @@
 {
- "title": "Damián escribe a medianoche: «Ha tocado»",
+ "title": "Alguien arrancó la última página del libro del club",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo de la peña de lotería. Doce menos dos de la noche. Un mensaje lo cambia todo.",
+   "text": "Club de lectura, diez y trece de la noche. Alguien ha cometido un crimen.",
    "at": 0.35,
-   "dur": 4.501
+   "dur": 3.881
   },
   {
-   "who": "Damián",
+   "who": "Irene",
    "mode": "normal",
-   "text": "Chicos. Ha tocado. No me lo creo. Ha tocado.",
-   "at": 5.581,
-   "dur": 2.347
-  },
-  {
-   "who": "Vane",
-   "mode": "normal",
-   "text": "¿Cómo que ha tocado? ¡Si el sorteo es el veintidós!",
-   "at": 8.658,
-   "dur": 2.518,
+   "text": "Al libro del mes le falta la última página. Arrancada. ¿Quién ha sido?",
+   "at": 4.961,
+   "dur": 3.545,
    "react": [
-    "Maruja"
+    "Paquita"
    ]
   },
   {
-   "who": "Maruja",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Pues acaba de pagar una ronda para todo el bar. Él solito.",
-   "at": 11.906,
-   "dur": 3.285
+   "text": "El libro ha pasado por todos. Que nadie se salga del grupo.",
+   "at": 9.236,
+   "dur": 3.376
   },
   {
-   "who": "Vane",
+   "who": "Vicente",
    "mode": "normal",
-   "text": "¿Damián pagando? Eso no pasa desde la boda de su prima.",
-   "at": 15.921,
-   "dur": 2.821
+   "text": "Yo lo tuve el martes y estaba entero. Lo juro por mi boina.",
+   "at": 13.342,
+   "dur": 3.602
   },
   {
-   "who": "Maruja",
+   "who": "Paquita",
+   "mode": "normal",
+   "text": "Pues el miércoles lo tuvo Irene. Y me lo devolvió oliendo a churros.",
+   "at": 17.674,
+   "dur": 3.743,
+   "react": [
+    "Vicente"
+   ]
+  },
+  {
+   "who": "Irene",
+   "mode": "normal",
+   "text": "¡Eso fue mi abuela! Lo leyó a escondidas en la merienda.",
+   "at": 22.147,
+   "dur": 2.764
+  },
+  {
+   "who": "Vicente",
+   "mode": "normal",
+   "text": "Tu abuela... ¿la que va al bingo con Paquita cada jueves?",
+   "at": 25.641,
+   "dur": 3.121,
+   "react": [
+    "Irene"
+   ]
+  },
+  {
+   "who": "Paquita",
    "mode": "deleted",
-   "text": "Yo le he pillado mirando chalets con piscina en el móvil.",
-   "at": 19.472,
-   "dur": 3.074
+   "text": "Yo no sé nada de ningún bingo ni de ninguna página.",
+   "at": 29.492,
+   "dur": 3.035
   },
   {
-   "who": "Vane",
-   "mode": "normal",
-   "text": "¿Y el coche rojo nuevo que hay en su puerta? ¿De quién es?",
-   "at": 23.276,
-   "dur": 2.786
-  },
-  {
-   "who": "Toño",
+   "who": "Irene",
    "mode": "shout",
-   "text": "¡¡Damián se ha comprado un descapotable con nuestro décimo!!",
-   "at": 26.942,
-   "dur": 3.27,
+   "text": "¡¿Paquita, tú sabes quién mató al conde?!",
+   "at": 33.407,
+   "dur": 1.931,
    "react": [
-    "Vane",
-    "Maruja"
+    "Vicente"
    ]
+  },
+  {
+   "who": "Paquita",
+   "mode": "normal",
+   "text": "El mayordomo. Me lo contó tu abuela entre cartón y cartón.",
+   "at": 36.069,
+   "dur": 3.407
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Damián tarda un minuto en contestar. El minuto más largo de la peña.",
-   "at": 30.392,
-   "dur": 3.797
+   "text": "Al día siguiente apareció la página. Envolviendo el bocadillo de la abuela.",
+   "at": 39.656,
+   "dur": 3.819
   },
   {
-   "who": "Damián",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Ha tocado mi suegra. Al timbre. Se viene a vivir a casa.",
-   "at": 34.919,
-   "dur": 3.2
-  },
-  {
-   "who": "Damián",
-   "mode": "normal",
-   "text": "La ronda era de pena. Y el coche es de ella. No sabe aparcar.",
-   "at": 38.849,
-   "dur": 3.326
-  },
-  {
-   "who": "Toño",
-   "mode": "normal",
-   "text": "Pues el décimo lo guardo yo. Que a ti hoy ya te ha tocado bastante.",
-   "at": 42.905,
-   "dur": 3.997
+   "text": "Era el final o el chorizo, hija. Y el chorizo no espera.",
+   "at": 44.205,
+   "dur": 3.391
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado que les había tocado?",
-  "at": 47.281
+  "text": "¿Tú perdonarías a quien te destripa el final de un libro?",
+  "at": 47.976
  },
- "duration": 51.08,
- "group": "Peña El Cruce 🎟️",
- "theme": "cielo",
+ "duration": 52.12,
+ "group": "Club de lectura Los Jueves 📖",
+ "theme": "noche",
  "members": [
   {
-   "name": "Damián",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Vane",
-   "color": "#e0457a",
+   "name": "Irene",
+   "color": "#d9483b",
    "voz": "chica"
   },
   {
-   "name": "Maruja",
-   "color": "#7c3aed",
+   "name": "Paquita",
+   "color": "#8e44ad",
    "voz": "abuela"
   },
   {
-   "name": "Toño",
-   "color": "#c2410c",
+   "name": "Vicente",
+   "color": "#1f8f6a",
    "voz": "abuelo"
   }
  ]
