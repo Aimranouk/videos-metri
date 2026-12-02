@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La jefa avisa: «Mañana traed pañuelos»",
+  "group": "Curro · Planta 3",
+  "theme": "chicle",
+  "members": [
+    {"name": "Mercedes", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Álvaro", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Fini", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Tomi", "color": "#7c3aed", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, once menos dos de la noche. La jefa escribe al grupo. Y se lía."},
+    {"who": "Mercedes", "text": "Mañana a las nueve, todos en la sala grande. Traed pañuelos."},
+    {"who": "Álvaro", "text": "¿Pañuelos? ¿Para qué hacen falta pañuelos en una reunión?"},
+    {"who": "Fini", "text": "Yo he visto cajas en su despacho. Muchas. Cerradas con cinta."},
+    {"who": "Tomi", "text": "Y el de mantenimiento ha quitado la placa de su puerta.", "react": ["Álvaro"]},
+    {"who": "Fini", "text": "Me lo ha dicho la de recepción: hay despidos. Seguro."},
+    {"who": "Álvaro", "mode": "shout", "text": "¡¿Nos cierran la oficina antes de Navidad?!", "react": ["Fini", "Tomi"]},
+    {"who": "Tomi", "mode": "deleted", "text": "Yo ya he mandado currículums. Y me llevo la grapadora."},
+    {"who": "Mercedes", "text": "Calmaos. En las cajas hay cuarenta kilos de cebolla."},
+    {"who": "Mercedes", "text": "Mañana pelamos todos. Concurso de tortilla de empresa."},
+    {"who": "Mercedes", "text": "Y la placa nueva pone «Con cebolla». Que aquí mando yo."}
+  ],
+  "outro": "¿Tortilla con o sin cebolla?"
+}
