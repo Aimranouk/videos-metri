@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El camarero del chiringuito escribe un nombre de mujer cada tarde",
+  "mood": "atardecer",
+  "barrio": "el-chiringuito",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, el camarero del chiringuito escribe un nombre de mujer en la pizarra."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... hoy en la pizarra pone «Reme». Con corazón y todo.", "bubble": "¡REME!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Paco, ayer ponía «Encarni». Y anteayer, «Loli». Este hombre no para.", "bubble": "¡OTRA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Las cita aquí, al atardecer. Con sardinas y vistas al mar.", "bubble": "¡CITAS!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Y a todas les dibuja el mismo corazón. Ni se molesta en cambiarlo.", "bubble": "¡SINVERGÜENZA!", "react": ["paco", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Tiene una novia para cada día de la semana!!", "bubble": "¡SIETE NOVIAS!", "react": ["lola", "paco"]},
+    {"who": "narrador", "text": "Entonces llega la Reme. Y el camarero ni la mira a los ojos."},
+    {"who": "narrador", "text": "Le planta un papel delante. Ciento veinte euros en cañas de todo el verano."},
+    {"who": "lola", "to": "mari", "text": "No son novias. Es la lista de los que no pagan.", "bubble": "¡MOROSOS!", "react": ["mari", "paco"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... mañana en la pizarra pone «Paco».", "bubble": "¡PACO!", "react": ["lola"]},
+    {"who": "paco", "text": "¿Yo? ¡Pero si las patatas que me llevo eran de cortesía!", "bubble": "¡CORTESÍA!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿Tú también habrías pensado que eran sus novias?"
+}
