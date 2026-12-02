@@ -1,5 +1,5 @@
 {
- "title": "El abuelo sale cada tarde con corbata y nadie sabe adónde va",
+ "title": "El hámster de clase pasó un finde en cada casa y lo apuntó todo",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Miércoles, 21:12. En el grupo de la familia salta la alarma.",
+   "text": "Miércoles, 22:06. En el grupo de padres nadie va a dormir esta noche.",
    "at": 0.35,
-   "dur": 3.904
+   "dur": 4.651
   },
   {
-   "who": "Marta",
+   "who": "Bea",
    "mode": "normal",
-   "text": "¿Alguien sabe adónde va el abuelo cada tarde a las cinco?",
-   "at": 4.984,
-   "dur": 2.981
+   "text": "¿Habéis visto la nota? Mañana leen en voz alta el diario de Hugo.",
+   "at": 5.731,
+   "dur": 3.456
   },
   {
-   "who": "Dani",
+   "who": "Luis",
    "mode": "normal",
-   "text": "Ayer salió peinado, con colonia... y con corbata.",
-   "at": 8.695,
-   "dur": 2.613,
+   "text": "¿Hugo el hámster? ¿El que se lleva cada finde una familia?",
+   "at": 9.917,
+   "dur": 2.965
+  },
+  {
+   "who": "Bea",
+   "mode": "normal",
+   "text": "Ese. Y los niños han apuntado TODO lo que pasó en cada casa.",
+   "at": 13.612,
+   "dur": 3.221,
    "react": [
-    "Tía Puri"
+    "Abuela Charo"
    ]
   },
   {
-   "who": "Tía Puri",
+   "who": "Abuela Charo",
    "mode": "normal",
-   "text": "¡Ramón no se pone corbata ni en las bodas!",
-   "at": 12.039,
-   "dur": 2.494
+   "text": "Ay, Virgen. En mi casa vio a mi Paco bailando en calzoncillos.",
+   "at": 17.563,
+   "dur": 3.53
   },
   {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Le recoge un coche blanco. Conduce una tal Sonia. Cuarenta años.",
-   "at": 15.262,
-   "dur": 3.59
-  },
-  {
-   "who": "Tía Puri",
+   "who": "Luis",
    "mode": "deleted",
-   "text": "Esa va a por el piso de la playa, os lo digo yo.",
-   "at": 19.582,
-   "dur": 2.795
+   "text": "En la mía pedimos pizza y dijimos que la paella era casera.",
+   "at": 21.824,
+   "dur": 3.328
   },
   {
-   "who": "Marta",
+   "who": "Bea",
    "mode": "normal",
-   "text": "Dani, mañana le sigues. En bici. Y fotos de todo.",
-   "at": 23.107,
+   "text": "Pues en la mía vio la bronca del sofá. Entera. Con portazo.",
+   "at": 25.881,
+   "dur": 3.051
+  },
+  {
+   "who": "Luis",
+   "mode": "shout",
+   "text": "¡¡Hay que robar ese diario antes de las nueve!!",
+   "at": 29.812,
+   "dur": 2.407,
+   "react": [
+    "Bea",
+    "Abuela Charo"
+   ]
+  },
+  {
+   "who": "Abuela Charo",
+   "mode": "normal",
+   "text": "Tranquilos, que mi nieta lo tiene en la mochila. Lo acabo de leer.",
+   "at": 32.949,
+   "dur": 3.511
+  },
+  {
+   "who": "Abuela Charo",
+   "mode": "normal",
+   "text": "Solo pone lo que comió Hugo. Zanahoria, pipas y lechuga.",
+   "at": 37.19,
+   "dur": 3.415
+  },
+  {
+   "who": "Bea",
+   "mode": "normal",
+   "text": "Menos mal... Oye, ¿la seño no estaba en este grupo?",
+   "at": 41.335,
    "dur": 2.581
   },
   {
-   "who": "Dani",
-   "mode": "shout",
-   "text": "¡¡Les estoy siguiendo y se acaban de comer un contenedor!!",
-   "at": 26.568,
-   "dur": 2.846,
-   "react": [
-    "Marta",
-    "Tía Puri"
-   ]
-  },
-  {
-   "who": "Dani",
+   "who": "Seño Pilar",
    "mode": "normal",
-   "text": "Falsa alarma. El coche pone AUTOESCUELA. Conducía el abuelo.",
-   "at": 30.144,
-   "dur": 3.364
-  },
-  {
-   "who": "Marta",
-   "mode": "normal",
-   "text": "¿El abuelo se está sacando el carnet? ¿A los setenta y ocho?",
-   "at": 34.238,
-   "dur": 3.072
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Dice que el martes se examina por quinta vez. Y que la corbata da suerte.",
-   "at": 38.04,
-   "dur": 3.889
+   "text": "Sí. Y Luis: el viernes quiero probar esa paella casera. Con extra de queso.",
+   "at": 44.646,
+   "dur": 3.867
   }
  ],
  "outro": {
-  "text": "¿Aprueba el abuelo a la quinta?",
-  "at": 42.309
+  "text": "¿Qué habría apuntado el hámster en tu casa?",
+  "at": 48.893
  },
- "duration": 45.15,
- "group": "Familia Ferrer 🏡",
- "theme": "chicle",
+ "duration": 52.31,
+ "group": "Padres 2ºB 🎒",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Marta",
-   "color": "#2d7be0",
+   "name": "Bea",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Tía Puri",
+   "name": "Luis",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Abuela Charo",
    "color": "#1f8f6a",
    "voz": "abuela"
   },
   {
-   "name": "Dani",
-   "color": "#c0392b",
-   "voz": "chico"
+   "name": "Seño Pilar",
+   "color": "#8e44ad",
+   "voz": "chica"
   }
  ]
 }
