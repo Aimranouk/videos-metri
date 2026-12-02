@@ -1,0 +1,19 @@
+{
+  "title": "Las letras de flores de la rotonda",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["pepe", "toni", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Caso abierto: alguien escribe letras con flores en la rotonda. Una cada noche."},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Toni, apunta. Lunes, una D. Martes, una A. Hoy, una R.", "bubble": "¡PISTAS!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "D, A, R... Dar. Alguien quiere dar algo. ¿Pero qué?"},
+    {"who": "lola", "to": "pepe", "text": "El jardinero lleva tres noches plantando con linterna. Y silbando.", "bubble": "¡SILBANDO!", "react": ["pepe"]},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Dar el sí, Lola. El jardinero se le declara a la florista.", "bubble": "¡AMOR!", "react": ["lola"]},
+    {"who": "pepe", "text": "Ya huele a boda. Y yo no tengo ni corbata."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Como ponga dar el sí, me tiro llorando a la fuente!!", "bubble": "¡BODA!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "Viernes por la mañana. La rotonda, por fin, terminada."},
+    {"who": "toni", "text": "Pone... no dar de comer a las palomas.", "bubble": "¿¡QUÉ!?", "react": ["lola", "pepe"]},
+    {"who": "lola", "text": "Pues esta noche, la D nos la comemos nosotros."}
+  ],
+  "outro": "¿Qué pensabas tú que iba a poner?"
+}
