@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El relojero ha parado el reloj de la torre",
+  "mood": "atardecer",
+  "barrio": "casco-antiguo",
+  "cast": ["lola", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Hace tres días se paró el reloj de la torre. Y el relojero no abre."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... marca las cinco y cuarto desde el lunes. Y don Eusebio ni se asoma.", "bubble": "¡PARADO!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen, en su balcón han colgado un cartel. Pone «Se vende».", "bubble": "¡SE VENDE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "Eso es el bingo. Se ha jugado hasta el péndulo.", "react": ["lola"]},
+    {"who": "lola", "text": "A mí me han dicho que vende la torre entera a un hotel de lujo."},
+    {"who": "mari", "text": "Y que con el dinero se va al Caribe con la florista."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que vende la torre, el reloj y las campanas para irse al Caribe!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces don Eusebio salió al balcón. Con un bebé en brazos."},
+    {"who": "lola", "to": "carmen", "text": "Es su primera nieta. Nació el lunes a las cinco y cuarto.", "bubble": "¡ABUELO!"},
+    {"who": "mari", "text": "Paró el reloj para que las campanadas no la despierten. Y vende la moto."},
+    {"who": "lola", "to": "carmen", "text": "Carmen, ¿y tú por qué estás tan callada?"},
+    {"who": "carmen", "text": "Porque llevo tres días llegando tarde a todo... y echándole la culpa al reloj."}
+  ],
+  "outro": "¿Tú también habrías pensado lo del Caribe?"
+}
