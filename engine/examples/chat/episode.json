@@ -1,5 +1,5 @@
 {
- "title": "Germán pita dos veces cada mañana en la misma casa",
+ "title": "El piano que apareció en el rellano del 3º",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres compañeros comparten coche para ir al curro. Y uno lleva meses ocultando algo.",
+   "text": "Portal doce. Lunes, ocho de la mañana. Hay un piano en el rellano del tercero.",
    "at": 0.35,
-   "dur": 4.881
+   "dur": 4.351
   },
   {
-   "who": "Ainhoa",
+   "who": "Reme",
    "mode": "normal",
-   "text": "¿Os habéis fijado? Germán se desvía cada mañana por la calle del Olmo.",
-   "at": 5.961,
-   "dur": 3.77
+   "text": "¿De quién es el piano del tercero? Que no paso con el carro de la compra.",
+   "at": 5.431,
+   "dur": 3.959
   },
   {
-   "who": "Loles",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Y para delante del número nueve. Dos pitidos. Siempre dos.",
-   "at": 10.461,
-   "dur": 3.115
+   "text": "Lo subieron anoche cuatro señores vestidos de negro. Sin decir ni pío.",
+   "at": 10.119,
+   "dur": 3.999
   },
   {
-   "who": "Ainhoa",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Y se mueve la cortina del primero. Alguien le está esperando.",
-   "at": 14.305,
-   "dur": 3.092
-  },
-  {
-   "who": "Loles",
-   "mode": "normal",
-   "text": "Hoy le he oído por teléfono: «Ya voy, cariño, ponte el café».",
-   "at": 18.127,
-   "dur": 3.179,
+   "text": "Y a las cuatro de la madrugada alguien tocaba algo tristísimo. Pero tristísimo.",
+   "at": 14.848,
+   "dur": 4.501,
    "react": [
-    "Ainhoa"
+    "Reme"
    ]
   },
   {
-   "who": "Ainhoa",
-   "mode": "deleted",
-   "text": "Yo digo que es una novia. Y que está casada.",
-   "at": 22.036,
-   "dur": 2.218
+   "who": "Quique",
+   "mode": "normal",
+   "text": "Para mí que es el del sexto. Ese señor tiene manos de pianista.",
+   "at": 20.08,
+   "dur": 3.511
   },
   {
-   "who": "Loles",
+   "who": "Reme",
+   "mode": "deleted",
+   "text": "Dicen que tocaba en un barco y se escapó por amor.",
+   "at": 24.321,
+   "dur": 2.942
+  },
+  {
+   "who": "Pili",
    "mode": "shout",
-   "text": "¡¡Germán tiene otra vida en la calle del Olmo!!",
-   "at": 25.134,
-   "dur": 2.368,
+   "text": "¡¡El del sexto se ha fugado de un crucero con un piano!!",
+   "at": 28.143,
+   "dur": 2.603,
    "react": [
-    "Ainhoa"
+    "Quique",
+    "Reme"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces escribe Germán. Se le había olvidado que estaba en el grupo.",
-   "at": 27.682,
-   "dur": 3.819
+   "text": "Diez minutos después, el del sexto escribe en el grupo. Por primera vez en tres años.",
+   "at": 30.926,
+   "dur": 4.736
   },
   {
-   "who": "Germán",
+   "who": "Santi",
    "mode": "normal",
-   "text": "Ahí vive mi madre. Pito dos veces para que sepa que paso.",
-   "at": 32.231,
-   "dur": 3.371
+   "text": "Soy el del sexto. Yo no sé tocar ni el timbre.",
+   "at": 36.392,
+   "dur": 2.793
   },
   {
-   "who": "Germán",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Bueno, vivía. Se fue a Benidorm en marzo. La cortina la mueve el loro.",
-   "at": 36.331,
-   "dur": 3.813
+   "text": "Vale... el piano es mío. Lo compré de segunda mano y no cabe por mi puerta.",
+   "at": 39.915,
+   "dur": 4.053
   },
   {
-   "who": "Germán",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Y Loles... el loro ya dice tu nombre. De tanto oírte en el coche.",
-   "at": 40.874,
-   "dur": 3.726
+   "text": "Y lo de las cuatro era un vídeo del móvil. Para que pensarais que era yo.",
+   "at": 44.698,
+   "dur": 3.648
+  },
+  {
+   "who": "Santi",
+   "mode": "normal",
+   "text": "Pues yo no lo desmiento. Hoy la del cuarto me ha subido croquetas.",
+   "at": 49.076,
+   "dur": 3.863
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado mal de Germán?",
-  "at": 44.98
+  "text": "¿Tú también habrías sospechado del señor del sexto?",
+  "at": 53.319
  },
- "duration": 48.4,
- "group": "Coche al curro 🚗",
- "theme": "menta",
+ "duration": 57.27,
+ "group": "Vecinos Portal 12 🏠",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Ainhoa",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Reme",
+   "color": "#d1453b",
+   "voz": "abuela"
   },
   {
-   "name": "Loles",
-   "color": "#7a4fd1",
+   "name": "Quique",
+   "color": "#1f8f6a",
+   "voz": "chico"
+  },
+  {
+   "name": "Pili",
+   "color": "#c2410c",
    "voz": "mujer"
   },
   {
-   "name": "Germán",
+   "name": "Santi",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "abuelo"
   }
  ]
 }
