@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Alguien baja la cuesta en patines y en bata",
+  "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["lola", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las doce en punto, alguien baja la cuesta en patines. Y en bata."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... ¿lo has visto? Otra vez el de la bata, cuesta abajo.", "bubble": "¡EN BATA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Carmen, dicen que es el boticario. Que se escapa de su mujer.", "bubble": "¡SE ESCAPA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Qué va. Es la Encarna, la del bar. Entrena para las olimpiadas.", "bubble": "¡OLIMPIADAS!", "react": ["lola"]},
+    {"who": "rosi", "to": "lola", "text": "Pues yo he oído que lleva algo en el bolsillo de la bata. Algo que brilla.", "bubble": "¡BRILLA!"},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Joyas, Carmen. Las joyas de la condesa del cerro. Que no aparecen.", "bubble": "¡JOYAS!", "react": ["carmen", "rosi"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Un ladrón de joyas en patines bajando por nuestra cuesta!!", "bubble": "¡LADRÓN!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Esa noche esperan las tres en el cable. A las doce, se oyen las ruedas."},
+    {"who": "narrador", "text": "Es el señor Felipe, el cartero jubilado. Con una linterna... y una paloma en el hombro."},
+    {"who": "lola", "to": "rosi", "text": "Vale, lo confieso. La del hombro soy yo. Me baja a ver la verbena.", "bubble": "¡ERA YO!", "react": ["rosi", "carmen"]},
+    {"who": "carmen", "to": "lola", "text": "¿Y las joyas de la condesa, Lola?"},
+    {"who": "lola", "text": "Esas están en mi nido. Es que brillaban muchísimo.", "bubble": "¡OPS!", "react": ["rosi", "carmen"]}
+  ],
+  "outro": "¿Tú habrías devuelto las joyas?"
+}
