@@ -1,5 +1,5 @@
 {
- "title": "A dos días de la boda, la novia: «Tengo que contaros algo de Javi»",
+ "title": "El abuelo sale cada tarde con corbata y nadie sabe adónde va",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan dos días para la boda. Y la novia escribe a la una de la madrugada.",
+   "text": "Miércoles, 21:12. En el grupo de la familia salta la alarma.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 3.904
   },
   {
-   "who": "Nuria",
+   "who": "Marta",
    "mode": "normal",
-   "text": "Tengo que contaros algo de Javi. No puedo más.",
-   "at": 5.005,
-   "dur": 2.588,
+   "text": "¿Alguien sabe adónde va el abuelo cada tarde a las cinco?",
+   "at": 4.984,
+   "dur": 2.981
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Ayer salió peinado, con colonia... y con corbata.",
+   "at": 8.695,
+   "dur": 2.613,
    "react": [
-    "Tía Elvira"
+    "Tía Puri"
    ]
   },
   {
-   "who": "Tía Elvira",
+   "who": "Tía Puri",
    "mode": "normal",
-   "text": "Ay, hija. Yo lo sabía desde la pedida. Ese chico esconde algo.",
-   "at": 8.323,
-   "dur": 3.747
+   "text": "¡Ramón no se pone corbata ni en las bodas!",
+   "at": 12.039,
+   "dur": 2.494
   },
   {
-   "who": "Kike",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Yo le vi el jueves en una papelería. Comprando folios. Muchísimos.",
-   "at": 12.8,
-   "dur": 3.658
+   "text": "Le recoge un coche blanco. Conduce una tal Sonia. Cuarenta años.",
+   "at": 15.262,
+   "dur": 3.59
   },
   {
-   "who": "Tía Elvira",
-   "mode": "normal",
-   "text": "¿Folios? Eso es para cartas de amor. A otra, claro.",
-   "at": 17.188,
-   "dur": 2.806,
-   "react": [
-    "Kike"
-   ]
-  },
-  {
-   "who": "Nuria",
+   "who": "Tía Puri",
    "mode": "deleted",
-   "text": "Lleva tres meses escribiendo de noche, a escondidas.",
-   "at": 20.724,
-   "dur": 2.636
+   "text": "Esa va a por el piso de la playa, os lo digo yo.",
+   "at": 19.582,
+   "dur": 2.795
   },
   {
-   "who": "Kike",
+   "who": "Marta",
    "mode": "normal",
-   "text": "¡Lo he leído antes de que lo borres! ¡Tres meses, Nuria!",
-   "at": 24.09,
-   "dur": 2.668
+   "text": "Dani, mañana le sigues. En bici. Y fotos de todo.",
+   "at": 23.107,
+   "dur": 2.581
   },
   {
-   "who": "Tía Elvira",
+   "who": "Dani",
    "mode": "shout",
-   "text": "¡¡Que se suspenda la boda ahora mismo!!",
-   "at": 27.638,
-   "dur": 2.2,
+   "text": "¡¡Les estoy siguiendo y se acaban de comer un contenedor!!",
+   "at": 26.568,
+   "dur": 2.846,
    "react": [
-    "Nuria",
-    "Kike"
+    "Marta",
+    "Tía Puri"
    ]
   },
   {
-   "who": "Javi",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Perdón, me acaban de meter en el grupo. Son mis votos.",
-   "at": 30.568,
-   "dur": 2.923
+   "text": "Falsa alarma. El coche pone AUTOESCUELA. Conducía el abuelo.",
+   "at": 30.144,
+   "dur": 3.364
   },
   {
-   "who": "Nuria",
+   "who": "Marta",
    "mode": "normal",
-   "text": "Cuarenta y siete folios, Javi. En verso. Y quiere leerlos enteros.",
-   "at": 34.22,
-   "dur": 3.342,
-   "react": [
-    "Tía Elvira"
-   ]
+   "text": "¿El abuelo se está sacando el carnet? ¿A los setenta y ocho?",
+   "at": 34.238,
+   "dur": 3.072
   },
   {
-   "who": "Tía Elvira",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Hija, cásate. Pero yo me llevo bocadillo a la iglesia.",
-   "at": 38.293,
-   "dur": 3.163
+   "text": "Dice que el martes se examina por quinta vez. Y que la corbata da suerte.",
+   "at": 38.04,
+   "dur": 3.889
   }
  ],
  "outro": {
-  "text": "¿Tú aguantarías cuarenta y siete folios de votos?",
-  "at": 41.835
+  "text": "¿Aprueba el abuelo a la quinta?",
+  "at": 42.309
  },
- "duration": 45.81,
- "group": "Boda Nuria y Javi 💍",
- "theme": "menta",
+ "duration": 45.15,
+ "group": "Familia Ferrer 🏡",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Nuria",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Marta",
+   "color": "#2d7be0",
+   "voz": "mujer"
   },
   {
-   "name": "Tía Elvira",
-   "color": "#8e44ad",
+   "name": "Tía Puri",
+   "color": "#1f8f6a",
    "voz": "abuela"
   },
   {
-   "name": "Kike",
-   "color": "#2d7be0",
+   "name": "Dani",
+   "color": "#c0392b",
    "voz": "chico"
-  },
-  {
-   "name": "Javi",
-   "color": "#d98a1f",
-   "voz": "hombre"
   }
  ]
 }
