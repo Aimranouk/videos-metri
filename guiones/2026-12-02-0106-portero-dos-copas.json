@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El portero sube al tejado con dos copas cada noche",
+  "mood": "noche",
+  "barrio": "los-tejados",
+  "cast": ["paco", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "En estos tejados, cada medianoche pasa algo que nadie sabe explicar."},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Pepe... el portero sube aquí cada noche con dos copas.", "bubble": "¡DOS COPAS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "text": "¿Dos copas? Eso es una cita. Y su mujer durmiendo abajo.", "bubble": "¡UNA CITA!"},
+    {"who": "paco", "to": "pepe", "text": "Y pone velas. Y una silla vacía enfrente, con cojín."},
+    {"who": "pepe", "to": "rosi", "mode": "whisper", "text": "Rosi, el portero tiene una amante secreta en el tejado.", "bubble": "¡AMANTE!", "react": ["rosi"]},
+    {"who": "paco", "to": "rosi", "text": "Anoche le oí decir: «Te quiero desde el primer día»."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Se le está declarando a un fantasma en pleno tejado!!", "bubble": "¡FANTASMA!", "react": ["paco", "rosi"]},
+    {"who": "narrador", "text": "Y entonces Rosi carraspea."},
+    {"who": "rosi", "to": "pepe", "text": "A ver... la de la silla soy yo. Me pone patatas fritas.", "bubble": "¡SOY YO!", "react": ["paco", "pepe"]},
+    {"who": "rosi", "text": "Ensaya conmigo cómo pedirle matrimonio a la presidenta de la comunidad."},
+    {"who": "paco", "to": "rosi", "text": "¿Y por qué no nos lo habías contado?"},
+    {"who": "rosi", "text": "Porque las patatas eran solo para mí, cariño."}
+  ],
+  "outro": "¿Tú le habrías guardado el secreto al portero?"
+}
