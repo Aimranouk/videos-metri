@@ -1,168 +1,159 @@
 {
- "title": "Alguien baja la cuesta en patines y en bata",
+ "title": "El peluquero cuelga «Cerrado por amor» y desaparece",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "rosi",
-  "carmen"
+  "paco",
+  "toni",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las doce en punto, alguien baja la cuesta en patines. Y en bata.",
+   "text": "Treinta años sin cerrar ni un día. Y hoy Ramiro, el peluquero, cuelga un cartel.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.383
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... ¿lo has visto? Otra vez el de la bata, cuesta abajo.",
-   "at": 5.125,
-   "dur": 2.854,
-   "to": "rosi",
+   "text": "Toni... pone «Cerrado por amor». Ramiro. Enamorado. A los setenta.",
+   "at": 5.263,
+   "dur": 3.152,
+   "to": "toni",
    "bubble": {
-    "text": "¡EN BATA!",
-    "over": "rosi"
+    "text": "¡POR AMOR!",
+    "over": "toni"
    },
    "react": [
-    "rosi"
+    "toni"
    ]
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "normal",
-   "text": "Carmen, dicen que es el boticario. Que se escapa de su mujer.",
-   "at": 8.159,
-   "dur": 3.292,
-   "to": "carmen",
+   "text": "Pepe, que Ramiro se ha enamorado. Dicen que de la de la mercería.",
+   "at": 8.594,
+   "dur": 3.267,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SE ESCAPA!",
-    "over": "carmen"
+    "text": "¡LA MERCERA!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Qué va. Es la Encarna, la del bar. Entrena para las olimpiadas.",
-   "at": 11.981,
-   "dur": 3.439,
-   "to": "lola",
+   "text": "Y se han ido juntos. Esta mañana. Con dos maletas y un secador.",
+   "at": 12.391,
+   "dur": 3.581,
+   "to": "paco",
    "bubble": {
-    "text": "¡OLIMPIADAS!",
-    "over": "lola"
+    "text": "¡SE FUGAN!",
+    "over": "paco"
    },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues yo he oído que lleva algo en el bolsillo de la bata. Algo que brilla.",
-   "at": 15.6,
-   "dur": 3.644,
-   "to": "lola",
+   "text": "Pues la mercería también está cerrada. Lo he visto yo con estos ojos.",
+   "at": 16.152,
+   "dur": 3.728,
+   "to": "toni",
    "bubble": {
-    "text": "¡BRILLA!",
-    "over": "lola"
+    "text": "¡CERRADA!",
+    "over": "toni"
    }
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Joyas, Carmen. Las joyas de la condesa del cerro. Que no aparecen.",
-   "at": 19.775,
-   "dur": 3.37,
-   "to": "carmen",
+   "text": "Y el marido de la mercera lleva toda la tarde buscándola.",
+   "at": 20.41,
+   "dur": 2.972,
+   "to": "pepe",
    "bubble": {
-    "text": "¡JOYAS!",
-    "over": "carmen"
+    "text": "¡EL MARIDO!",
+    "over": "pepe"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "pepe",
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Un ladrón de joyas en patines bajando por nuestra cuesta!!",
-   "at": 23.474,
-   "dur": 3.21,
+   "text": "¡¡El peluquero se ha fugado con la mercera y no vuelve nunca!!",
+   "at": 23.712,
+   "dur": 3.253,
    "bubble": {
-    "text": "¡LADRÓN!",
-    "over": "carmen"
+    "text": "¡ESCÁNDALO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "rosi"
+    "paco",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche esperan las tres en el cable. A las doce, se oyen las ruedas.",
-   "at": 26.865,
-   "dur": 3.947
+   "text": "Entonces sopla el viento y levanta la esquina doblada del cartel.",
+   "at": 27.145,
+   "dur": 3.608
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Es el señor Felipe, el cartero jubilado. Con una linterna... y una paloma en el hombro.",
-   "at": 30.991,
-   "dur": 4.606
+   "text": "Pone: «Cerrado por amortiguadores. La moto. Vuelvo el lunes».",
+   "at": 30.933,
+   "dur": 3.179
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Vale, lo confieso. La del hombro soy yo. Me baja a ver la verbena.",
-   "at": 35.777,
-   "dur": 3.322,
-   "to": "rosi",
+   "text": "Y la mercera ha ido con él al taller. Que le lleva de paquete.",
+   "at": 34.291,
+   "dur": 3.002,
+   "to": "toni",
    "bubble": {
-    "text": "¡ERA YO!",
-    "over": "rosi"
+    "text": "¡AL TALLER!",
+    "over": "toni"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "toni"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Y las joyas de la condesa, Lola?",
-   "at": 39.279,
-   "dur": 1.928,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Esas están en mi nido. Es que brillaban muchísimo.",
-   "at": 41.387,
-   "dur": 2.67,
+   "text": "Pues yo ya les he mandado un ramo de flores. A nombre de los dos.",
+   "at": 37.473,
+   "dur": 3.467,
    "bubble": {
     "text": "¡OPS!",
-    "over": "lola"
+    "over": "pepe"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "paco",
+    "toni"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías devuelto las joyas?",
-  "at": 44.437
+  "text": "¿Tú también habrías leído solo la mitad del cartel?",
+  "at": 41.32
  },
- "duration": 47.47
+ "duration": 45.16
 }
