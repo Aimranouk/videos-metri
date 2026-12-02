@@ -1,62 +1,47 @@
 {
- "title": "El peluquero cuelga «Cerrado por amor» y desaparece",
+ "title": "Paga 50 € por un solo limón cada mañana",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "toni",
-  "pepe"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Treinta años sin cerrar ni un día. Y hoy Ramiro, el peluquero, cuelga un cartel.",
+   "text": "Cada mañana a las ocho, un señor con sombrero compra un solo limón.",
    "at": 0.35,
-   "dur": 4.383
+   "dur": 3.756
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni... pone «Cerrado por amor». Ramiro. Enamorado. A los setenta.",
-   "at": 5.263,
-   "dur": 3.152,
-   "to": "toni",
+   "text": "Mari... paga con un billete de cincuenta. Y no espera el cambio.",
+   "at": 4.636,
+   "dur": 3.048,
+   "to": "mari",
    "bubble": {
-    "text": "¡POR AMOR!",
-    "over": "toni"
+    "text": "¡CINCUENTA!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pepe, que Ramiro se ha enamorado. Dicen que de la de la mercería.",
-   "at": 8.594,
-   "dur": 3.267,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡LA MERCERA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Y se han ido juntos. Esta mañana. Con dos maletas y un secador.",
-   "at": 12.391,
-   "dur": 3.581,
+   "text": "Paco, un limón a cincuenta euros. Eso no es fruta. Es una clave.",
+   "at": 7.864,
+   "dur": 3.32,
    "to": "paco",
    "bubble": {
-    "text": "¡SE FUGAN!",
+    "text": "¡UNA CLAVE!",
     "over": "paco"
    },
    "react": [
@@ -65,95 +50,119 @@
   },
   {
    "who": "paco",
-   "mode": "normal",
-   "text": "Pues la mercería también está cerrada. Lo he visto yo con estos ojos.",
-   "at": 16.152,
-   "dur": 3.728,
-   "to": "toni",
+   "mode": "whisper",
+   "text": "Y Reme, la frutera, le guiña un ojo. Siempre el izquierdo.",
+   "at": 11.714,
+   "dur": 2.916,
+   "to": "lola",
    "bubble": {
-    "text": "¡CERRADA!",
-    "over": "toni"
+    "text": "¡EL GUIÑO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Ayer vi un mapa dentro del cucurucho. Con una equis roja.",
+   "at": 14.811,
+   "dur": 2.876,
+   "to": "paco",
+   "bubble": {
+    "text": "¡UN MAPA!",
+    "over": "paco"
    }
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Y el marido de la mercera lleva toda la tarde buscándola.",
-   "at": 20.41,
-   "dur": 2.972,
-   "to": "pepe",
+   "text": "Un tesoro, Paco. Están desenterrando algo debajo del mercado.",
+   "at": 18.216,
+   "dur": 3.364,
+   "to": "paco",
    "bubble": {
-    "text": "¡EL MARIDO!",
-    "over": "pepe"
+    "text": "¡UN TESORO!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡La frutera y el del sombrero son una banda de contrabandistas!!",
+   "at": 21.91,
+   "dur": 3.153,
+   "bubble": {
+    "text": "¡BANDA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Al día siguiente se esconden las tres bajo el toldo. Ocho en punto.",
+   "at": 25.243,
+   "dur": 3.706
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Llega el sombrero. Y le da a Reme un saco de limones de su huerto.",
+   "at": 29.129,
+   "dur": 3.392
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¡Pero si es al revés! El que vende es él. El billete es de ella.",
+   "at": 32.701,
+   "dur": 2.915,
+   "to": "lola",
+   "bubble": {
+    "text": "¡AL REVÉS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
     "paco"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡El peluquero se ha fugado con la mercera y no vuelve nunca!!",
-   "at": 23.712,
-   "dur": 3.253,
-   "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "pepe"
-   },
-   "react": [
-    "paco",
-    "toni"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Entonces sopla el viento y levanta la esquina doblada del cartel.",
-   "at": 27.145,
-   "dur": 3.608
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Pone: «Cerrado por amortiguadores. La moto. Vuelvo el lunes».",
-   "at": 30.933,
-   "dur": 3.179
-  },
-  {
    "who": "paco",
    "mode": "normal",
-   "text": "Y la mercera ha ido con él al taller. Que le lleva de paquete.",
-   "at": 34.291,
-   "dur": 3.002,
-   "to": "toni",
-   "bubble": {
-    "text": "¡AL TALLER!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
+   "text": "¿Y el mapa con la equis, Lola?",
+   "at": 35.797,
+   "dur": 1.624,
+   "to": "lola"
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues yo ya les he mandado un ramo de flores. A nombre de los dos.",
-   "at": 37.473,
-   "dur": 3.467,
+   "text": "Es el limonero de la plaza. Donde dormimos. Nos está vendiendo la casa a kilos.",
+   "at": 37.601,
+   "dur": 4.04,
    "bubble": {
     "text": "¡OPS!",
-    "over": "pepe"
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "toni"
+    "mari",
+    "paco"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías leído solo la mitad del cartel?",
-  "at": 41.32
+  "text": "¿Tú también habrías pensado que era una banda?",
+  "at": 42.021
  },
- "duration": 45.16
+ "duration": 45.63
 }
