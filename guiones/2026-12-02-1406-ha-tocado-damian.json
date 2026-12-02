@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Damián escribe a medianoche: «Ha tocado»",
+  "group": "Peña El Cruce 🎟️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Damián", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Vane", "color": "#e0457a", "voz": "chica"},
+    {"name": "Maruja", "color": "#7c3aed", "voz": "abuela"},
+    {"name": "Toño", "color": "#c2410c", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo de la peña de lotería. Doce menos dos de la noche. Un mensaje lo cambia todo."},
+    {"who": "Damián", "text": "Chicos. Ha tocado. No me lo creo. Ha tocado."},
+    {"who": "Vane", "text": "¿Cómo que ha tocado? ¡Si el sorteo es el veintidós!", "react": ["Maruja"]},
+    {"who": "Maruja", "text": "Pues acaba de pagar una ronda para todo el bar. Él solito."},
+    {"who": "Vane", "text": "¿Damián pagando? Eso no pasa desde la boda de su prima."},
+    {"who": "Maruja", "mode": "deleted", "text": "Yo le he pillado mirando chalets con piscina en el móvil."},
+    {"who": "Vane", "text": "¿Y el coche rojo nuevo que hay en su puerta? ¿De quién es?"},
+    {"who": "Toño", "mode": "shout", "text": "¡¡Damián se ha comprado un descapotable con nuestro décimo!!", "react": ["Vane", "Maruja"]},
+    {"who": "narrador", "text": "Damián tarda un minuto en contestar. El minuto más largo de la peña."},
+    {"who": "Damián", "text": "Ha tocado mi suegra. Al timbre. Se viene a vivir a casa."},
+    {"who": "Damián", "text": "La ronda era de pena. Y el coche es de ella. No sabe aparcar."},
+    {"who": "Toño", "text": "Pues el décimo lo guardo yo. Que a ti hoy ya te ha tocado bastante."}
+  ],
+  "outro": "¿Tú también habrías pensado que les había tocado?"
+}
