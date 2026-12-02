@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Paga 50 € por un solo limón cada mañana",
+  "mood": "manana",
+  "barrio": "el-mercado",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana a las ocho, un señor con sombrero compra un solo limón."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... paga con un billete de cincuenta. Y no espera el cambio.", "bubble": "¡CINCUENTA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Paco, un limón a cincuenta euros. Eso no es fruta. Es una clave.", "bubble": "¡UNA CLAVE!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Y Reme, la frutera, le guiña un ojo. Siempre el izquierdo.", "bubble": "¡EL GUIÑO!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Ayer vi un mapa dentro del cucurucho. Con una equis roja.", "bubble": "¡UN MAPA!"},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Un tesoro, Paco. Están desenterrando algo debajo del mercado.", "bubble": "¡UN TESORO!", "react": ["paco", "lola"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡La frutera y el del sombrero son una banda de contrabandistas!!", "bubble": "¡BANDA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Al día siguiente se esconden las tres bajo el toldo. Ocho en punto."},
+    {"who": "narrador", "text": "Llega el sombrero. Y le da a Reme un saco de limones de su huerto."},
+    {"who": "mari", "to": "lola", "text": "¡Pero si es al revés! El que vende es él. El billete es de ella.", "bubble": "¡AL REVÉS!", "react": ["lola", "paco"]},
+    {"who": "paco", "to": "lola", "text": "¿Y el mapa con la equis, Lola?"},
+    {"who": "lola", "text": "Es el limonero de la plaza. Donde dormimos. Nos está vendiendo la casa a kilos.", "bubble": "¡OPS!", "react": ["mari", "paco"]}
+  ],
+  "outro": "¿Tú también habrías pensado que era una banda?"
+}
