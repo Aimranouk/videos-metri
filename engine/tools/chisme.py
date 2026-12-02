@@ -65,6 +65,7 @@ def say(k, text, who, mode, path):
 CHAT_VOICES = {  # tipo de voz para los miembros del chat
     "mujer": ("ef_dora", 1.1, 1.0), "chica": ("ef_dora", 1.15, 1.15), "abuela": ("ef_dora", 0.95, 0.92),
     "hombre": ("em_santa", 1.05, 1.0), "chico": ("em_alex", 1.15, 1.12), "abuelo": ("em_santa", 0.95, 0.9),
+    "bicho": ("em_alex", 1.2, 1.45),  # vocecita de criatura diminuta
 }
 
 

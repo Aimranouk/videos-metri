@@ -1,0 +1,28 @@
+{
+  "title": "Lumi tiene novio secreto… y lo lleva pegado",
+  "slug": "abismo",
+  "voces": {
+    "gelia": "mujer",
+    "quique": "chico",
+    "ocho": "abuelo",
+    "lumi": "chica",
+    "tito": "bicho"
+  },
+  "start": 0.15,
+  "cola": 1.3,
+  "lines": [
+    {"who": "gelia", "mode": "shout", "text": "¡Última hora! Lumi, la del farolillo, tiene novio... ¡y nadie lo ha visto nunca!", "gap": 0.1},
+    {"who": "gelia", "text": "Conectamos en directo con la fosa. Quique, ¿qué se sabe?", "gap": 0.1},
+    {"who": "quique", "mode": "whisper", "text": "Gelia, lleva un mes con el farolillo en rosa. ¡Rosa!", "gap": 0.1},
+    {"who": "ocho", "text": "Y canta por las noches. Eso es amor, hijo, que lo sé yo.", "gap": 0.1},
+    {"who": "quique", "text": "Dicen que el novio vive con ella... pero nunca lo han visto salir.", "gap": 0.1},
+    {"who": "gelia", "mode": "shout", "text": "¡¿Lo tiene escondido en casa?!", "gap": 0.15},
+    {"who": "quique", "text": "Vamos a preguntarle. ¡Lumi! ¿Dónde está tu novio?", "gap": 0.1},
+    {"who": "lumi", "text": "¿Novio? ¡Pero si estoy más sola que la una!", "gap": 0.35},
+    {"who": "tito", "text": "Cari... estoy aquí abajo. Llevo tres años pegado a ti.", "gap": 0.1},
+    {"who": "lumi", "mode": "shout", "text": "¡¿Cómo que pegado?!", "gap": 0.2},
+    {"who": "narrador", "text": "Es real: el macho del pez abisal se queda pegado a la hembra. Para siempre.", "gap": 0.15},
+    {"who": "tito", "text": "Lo del farolillo rosa fui yo. Feliz aniversario, cari.", "gap": 0.3},
+    {"who": "narrador", "text": "¿Tú te habrías dado cuenta?"}
+  ]
+}

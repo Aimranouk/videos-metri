@@ -1,0 +1,99 @@
+{
+ "duration": 38.25,
+ "lines": [
+  {
+   "who": "gelia",
+   "mode": "shout",
+   "text": "¡Última hora! Lumi, la del farolillo, tiene novio... ¡y nadie lo ha visto nunca!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 3.819
+  },
+  {
+   "who": "gelia",
+   "text": "Conectamos en directo con la fosa. Quique, ¿qué se sabe?",
+   "gap": 0.1,
+   "at": 4.069,
+   "dur": 2.987
+  },
+  {
+   "who": "quique",
+   "mode": "whisper",
+   "text": "Gelia, lleva un mes con el farolillo en rosa. ¡Rosa!",
+   "gap": 0.1,
+   "at": 7.155,
+   "dur": 2.84
+  },
+  {
+   "who": "ocho",
+   "text": "Y canta por las noches. Eso es amor, hijo, que lo sé yo.",
+   "gap": 0.1,
+   "at": 10.095,
+   "dur": 3.477
+  },
+  {
+   "who": "quique",
+   "text": "Dicen que el novio vive con ella... pero nunca lo han visto salir.",
+   "gap": 0.1,
+   "at": 13.672,
+   "dur": 3.27
+  },
+  {
+   "who": "gelia",
+   "mode": "shout",
+   "text": "¡¿Lo tiene escondido en casa?!",
+   "gap": 0.15,
+   "at": 17.042,
+   "dur": 1.593
+  },
+  {
+   "who": "quique",
+   "text": "Vamos a preguntarle. ¡Lumi! ¿Dónde está tu novio?",
+   "gap": 0.1,
+   "at": 18.786,
+   "dur": 2.591
+  },
+  {
+   "who": "lumi",
+   "text": "¿Novio? ¡Pero si estoy más sola que la una!",
+   "gap": 0.35,
+   "at": 21.477,
+   "dur": 1.946
+  },
+  {
+   "who": "tito",
+   "text": "Cari... estoy aquí abajo. Llevo tres años pegado a ti.",
+   "gap": 0.1,
+   "at": 23.773,
+   "dur": 2.725
+  },
+  {
+   "who": "lumi",
+   "mode": "shout",
+   "text": "¡¿Cómo que pegado?!",
+   "gap": 0.2,
+   "at": 26.598,
+   "dur": 0.956
+  },
+  {
+   "who": "narrador",
+   "text": "Es real: el macho del pez abisal se queda pegado a la hembra. Para siempre.",
+   "gap": 0.15,
+   "at": 27.754,
+   "dur": 3.925
+  },
+  {
+   "who": "tito",
+   "text": "Lo del farolillo rosa fui yo. Feliz aniversario, cari.",
+   "gap": 0.3,
+   "at": 31.829,
+   "dur": 2.985
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú te habrías dado cuenta?",
+   "at": 35.114,
+   "dur": 1.636
+  }
+ ]
+}
