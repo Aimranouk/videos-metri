@@ -1,164 +1,168 @@
 {
- "title": "La escalera en la ventana de la Paca",
+ "title": "Alguien baja la cuesta en patines y en bata",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "pepe",
-  "mari",
-  "paco"
+  "lola",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana aparece una escalera en la ventana de la Paca. Y nadie sabe por qué.",
+   "text": "Cada noche, a las doce en punto, alguien baja la cuesta en patines. Y en bata.",
    "at": 0.35,
-   "dur": 4.373
+   "dur": 4.245
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Mari, otra vez la escalera. Apoyada en la ventana de la Paca.",
-   "at": 4.903,
-   "dur": 3.532,
-   "to": "mari",
-   "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Eso es un novio, Paco. Le sube serenatas de madrugada.",
-   "at": 8.966,
-   "dur": 2.9,
-   "to": "paco",
+   "text": "Rosi... ¿lo has visto? Otra vez el de la bata, cuesta abajo.",
+   "at": 5.125,
+   "dur": 2.854,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UN NOVIO!",
-    "over": "paco"
+    "text": "¡EN BATA!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Novio? Mari, que la Paca tiene noventa años. Eso es un ladrón.",
-   "at": 12.046,
-   "dur": 3.361,
-   "to": "mari",
+   "text": "Carmen, dicen que es el boticario. Que se escapa de su mujer.",
+   "at": 8.159,
+   "dur": 3.292,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡SE ESCAPA!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Qué va. Es la Encarna, la del bar. Entrena para las olimpiadas.",
+   "at": 11.981,
+   "dur": 3.439,
+   "to": "lola",
+   "bubble": {
+    "text": "¡OLIMPIADAS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues yo he oído que lleva algo en el bolsillo de la bata. Algo que brilla.",
+   "at": 15.6,
+   "dur": 3.644,
+   "to": "lola",
+   "bubble": {
+    "text": "¡BRILLA!",
+    "over": "lola"
+   }
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Joyas, Carmen. Las joyas de la condesa del cerro. Que no aparecen.",
+   "at": 19.775,
+   "dur": 3.37,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡JOYAS!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen",
+    "rosi"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "shout",
+   "text": "¡¡Un ladrón de joyas en patines bajando por nuestra cuesta!!",
+   "at": 23.474,
+   "dur": 3.21,
    "bubble": {
     "text": "¡LADRÓN!",
-    "over": "mari"
+    "over": "carmen"
    },
    "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Ladrón no. Ayer la escalera olía a colonia de caballero. De la buena.",
-   "at": 15.586,
-   "dur": 3.81,
-   "to": "paco",
-   "bubble": {
-    "text": "¡COLONIA!",
-    "over": "paco"
-   },
-   "react": [
-    "mari",
-    "paco"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Y hoy había un pétalo rojo en el tercer escalón. Rojo pasión.",
-   "at": 19.926,
-   "dur": 3.067,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡PASIÓN!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "shout",
-   "text": "¡¡A la Paca la ronda medio pueblo y nosotros sin enterarnos!!",
-   "at": 23.324,
-   "dur": 2.873,
-   "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "paco"
-   },
-   "react": [
-    "pepe",
-    "mari"
+    "lola",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las seis y media se abre la ventana. Y por la escalera baja... la Paca.",
-   "at": 26.376,
-   "dur": 3.797
+   "text": "Esa noche esperan las tres en el cable. A las doce, se oyen las ruedas.",
+   "at": 26.865,
+   "dur": 3.947
   },
   {
-   "who": "pepe",
+   "who": "narrador",
    "mode": "normal",
-   "text": "En camisón, con la colonia del difunto y unas tijeras de podar.",
-   "at": 30.354,
-   "dur": 3.552,
-   "to": "mari",
+   "text": "Es el señor Felipe, el cartero jubilado. Con una linterna... y una paloma en el hombro.",
+   "at": 30.991,
+   "dur": 4.606
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Vale, lo confieso. La del hombro soy yo. Me baja a ver la verbena.",
+   "at": 35.777,
+   "dur": 3.322,
+   "to": "rosi",
    "bubble": {
-    "text": "¡TIJERAS!",
-    "over": "mari"
+    "text": "¡ERA YO!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
-    "paco"
+    "rosi",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Va casa por casa cortando geranios. Por eso gana el concurso de balcones.",
-   "at": 34.086,
-   "dur": 3.933,
-   "to": "paco",
-   "bubble": {
-    "text": "¡LADRONA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "pepe"
-   ]
+   "text": "¿Y las joyas de la condesa, Lola?",
+   "at": 39.279,
+   "dur": 1.928,
+   "to": "lola"
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y mi balcón, pelado desde marzo. Y yo echándole la culpa al gato.",
-   "at": 38.199,
-   "dur": 3.515
+   "text": "Esas están en mi nido. Es que brillaban muchísimo.",
+   "at": 41.387,
+   "dur": 2.67,
+   "bubble": {
+    "text": "¡OPS!",
+    "over": "lola"
+   },
+   "react": [
+    "rosi",
+    "carmen"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú denunciarías a la Paca o le pedirías esquejes?",
-  "at": 42.094
+  "text": "¿Tú habrías devuelto las joyas?",
+  "at": 44.437
  },
- "duration": 46.15
+ "duration": 47.47
 }
