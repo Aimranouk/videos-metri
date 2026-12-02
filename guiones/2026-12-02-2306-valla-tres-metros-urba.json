@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del chalet 9 levantó una valla de 3 metros en una noche",
+  "mood": "manana",
+  "barrio": "la-urba",
+  "cast": ["pepe", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Ayer la urba tenía vallitas blancas de un metro. Hoy el nueve tiene una de tres."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen... el del nueve la ha levantado él solo. De madrugada.", "bubble": "¡DE NOCHE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Paco, nadie pone tres metros de valla por gusto. Ese esconde algo.", "bubble": "ESCONDE ALGO"},
+    {"who": "paco", "to": "pepe", "text": "Y ha comprado un candado enorme. Y una cámara. Y un perro de plástico."},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Dicen que por las noches cava. Un agujero así de grande.", "bubble": "¡UN AGUJERO!", "react": ["paco"]},
+    {"who": "carmen", "to": "paco", "text": "Un túnel, Paco. Hasta la sucursal del banco de la plaza."},
+    {"who": "paco", "mode": "shout", "text": "¡¡El del nueve está preparando el atraco del siglo!!", "bubble": "¡ATRACO!", "react": ["pepe", "carmen"]},
+    {"who": "narrador", "text": "Pepe se asoma por encima de la valla. Y se le cae la gorra."},
+    {"who": "narrador", "text": "No hay túnel. Hay un huerto de fresas. Y un cartel: «Paloma lila, te estoy viendo»."},
+    {"who": "pepe", "to": "carmen", "text": "Carmen... ¿tú no traías cada mañana unas fresas riquísimas?", "bubble": "¿CARMEN?", "react": ["paco"]},
+    {"who": "carmen", "to": "pepe", "text": "Eran de un amigo. Un amigo con huerto. Y con valla bajita, hasta ayer."}
+  ],
+  "outro": "¿Tú también le habrías puesto la valla a Carmen?"
+}
