@@ -1,0 +1,20 @@
+{
+  "title": "Alguien rellena el crucigrama del señor Julián",
+  "mood": "atardecer",
+  "barrio": "el-parque",
+  "cast": ["rosi", "toni", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, alguien resuelve el crucigrama del señor Julián antes que él. Rosi abrió investigación."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni, caso abierto. Alguien rellena el crucigrama de Julián cada tarde.", "bubble": "¡CASO ABIERTO!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Yo sospecho del jardinero. Lleva un boli en la oreja. Siempre.", "bubble": "¡SOSPECHOSO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Pues las palabras de hoy forman un mensaje: «Julián, te vigilo».", "bubble": "¡TE VIGILO!", "react": ["rosi", "toni"]},
+    {"who": "rosi", "to": "toni", "text": "Pista nueva: el periódico huele a lavanda. Como la viuda del cinco."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... dicen que la viuda y Julián fueron novios en la mili.", "bubble": "¡NOVIOS!", "react": ["carmen"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Y el crucigrama de hoy pone: CÁSATE CONMIGO, JULIÁN!!", "bubble": "¡CÁSATE!", "react": ["rosi", "toni"]},
+    {"who": "narrador", "text": "Al atardecer, Julián llega al banco con un martillo y una tabla."},
+    {"who": "carmen", "text": "Esperad... que llevaba las gafas de lejos. No pone «cásate conmigo».", "bubble": "¿¡CÓMO!?", "react": ["rosi"]},
+    {"who": "carmen", "text": "Pone «caseta con migas». Nos está haciendo una casa. Y lo escribe él.", "bubble": "¡CASETA!", "react": ["rosi", "toni"]},
+    {"who": "rosi", "text": "Caso cerrado. Pero al jardinero lo vigilo igual. Ese boli no es normal."}
+  ],
+  "outro": "¿Tú habrías leído lo mismo que Carmen?"
+}
