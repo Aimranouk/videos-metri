@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien arrancó la última página del libro del club",
+  "group": "Club de lectura Los Jueves 📖",
+  "theme": "noche",
+  "members": [
+    {"name": "Irene", "color": "#d9483b", "voz": "chica"},
+    {"name": "Paquita", "color": "#8e44ad", "voz": "abuela"},
+    {"name": "Vicente", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Club de lectura, diez y trece de la noche. Alguien ha cometido un crimen."},
+    {"who": "Irene", "text": "Al libro del mes le falta la última página. Arrancada. ¿Quién ha sido?", "react": ["Paquita"]},
+    {"who": "Paquita", "text": "El libro ha pasado por todos. Que nadie se salga del grupo."},
+    {"who": "Vicente", "text": "Yo lo tuve el martes y estaba entero. Lo juro por mi boina."},
+    {"who": "Paquita", "text": "Pues el miércoles lo tuvo Irene. Y me lo devolvió oliendo a churros.", "react": ["Vicente"]},
+    {"who": "Irene", "text": "¡Eso fue mi abuela! Lo leyó a escondidas en la merienda."},
+    {"who": "Vicente", "text": "Tu abuela... ¿la que va al bingo con Paquita cada jueves?", "react": ["Irene"]},
+    {"who": "Paquita", "mode": "deleted", "text": "Yo no sé nada de ningún bingo ni de ninguna página."},
+    {"who": "Irene", "mode": "shout", "text": "¡¿Paquita, tú sabes quién mató al conde?!", "react": ["Vicente"]},
+    {"who": "Paquita", "text": "El mayordomo. Me lo contó tu abuela entre cartón y cartón."},
+    {"who": "narrador", "text": "Al día siguiente apareció la página. Envolviendo el bocadillo de la abuela."},
+    {"who": "Paquita", "text": "Era el final o el chorizo, hija. Y el chorizo no espera."}
+  ],
+  "outro": "¿Tú perdonarías a quien te destripa el final de un libro?"
+}
