@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "A dos días de la boda, la novia: «Tengo que contaros algo de Javi»",
+  "group": "Boda Nuria y Javi 💍",
+  "theme": "menta",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "chica"},
+    {"name": "Tía Elvira", "color": "#8e44ad", "voz": "abuela"},
+    {"name": "Kike", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Javi", "color": "#d98a1f", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan dos días para la boda. Y la novia escribe a la una de la madrugada."},
+    {"who": "Nuria", "text": "Tengo que contaros algo de Javi. No puedo más.", "react": ["Tía Elvira"]},
+    {"who": "Tía Elvira", "text": "Ay, hija. Yo lo sabía desde la pedida. Ese chico esconde algo."},
+    {"who": "Kike", "text": "Yo le vi el jueves en una papelería. Comprando folios. Muchísimos."},
+    {"who": "Tía Elvira", "text": "¿Folios? Eso es para cartas de amor. A otra, claro.", "react": ["Kike"]},
+    {"who": "Nuria", "mode": "deleted", "text": "Lleva tres meses escribiendo de noche, a escondidas."},
+    {"who": "Kike", "text": "¡Lo he leído antes de que lo borres! ¡Tres meses, Nuria!"},
+    {"who": "Tía Elvira", "mode": "shout", "text": "¡¡Que se suspenda la boda ahora mismo!!", "react": ["Nuria", "Kike"]},
+    {"who": "Javi", "text": "Perdón, me acaban de meter en el grupo. Son mis votos."},
+    {"who": "Nuria", "text": "Cuarenta y siete folios, Javi. En verso. Y quiere leerlos enteros.", "react": ["Tía Elvira"]},
+    {"who": "Tía Elvira", "text": "Hija, cásate. Pero yo me llevo bocadillo a la iglesia."}
+  ],
+  "outro": "¿Tú aguantarías cuarenta y siete folios de votos?"
+}
