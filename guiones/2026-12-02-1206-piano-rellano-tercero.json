@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El piano que apareció en el rellano del 3º",
+  "group": "Vecinos Portal 12 🏠",
+  "theme": "chicle",
+  "members": [
+    {"name": "Reme", "color": "#d1453b", "voz": "abuela"},
+    {"name": "Quique", "color": "#1f8f6a", "voz": "chico"},
+    {"name": "Pili", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Santi", "color": "#2d7be0", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Portal doce. Lunes, ocho de la mañana. Hay un piano en el rellano del tercero."},
+    {"who": "Reme", "text": "¿De quién es el piano del tercero? Que no paso con el carro de la compra."},
+    {"who": "Quique", "text": "Lo subieron anoche cuatro señores vestidos de negro. Sin decir ni pío."},
+    {"who": "Pili", "text": "Y a las cuatro de la madrugada alguien tocaba algo tristísimo. Pero tristísimo.", "react": ["Reme"]},
+    {"who": "Quique", "text": "Para mí que es el del sexto. Ese señor tiene manos de pianista."},
+    {"who": "Reme", "mode": "deleted", "text": "Dicen que tocaba en un barco y se escapó por amor."},
+    {"who": "Pili", "mode": "shout", "text": "¡¡El del sexto se ha fugado de un crucero con un piano!!", "react": ["Quique", "Reme"]},
+    {"who": "narrador", "text": "Diez minutos después, el del sexto escribe en el grupo. Por primera vez en tres años."},
+    {"who": "Santi", "text": "Soy el del sexto. Yo no sé tocar ni el timbre."},
+    {"who": "Pili", "text": "Vale... el piano es mío. Lo compré de segunda mano y no cabe por mi puerta."},
+    {"who": "Pili", "text": "Y lo de las cuatro era un vídeo del móvil. Para que pensarais que era yo."},
+    {"who": "Santi", "text": "Pues yo no lo desmiento. Hoy la del cuarto me ha subido croquetas."}
+  ],
+  "outro": "¿Tú también habrías sospechado del señor del sexto?"
+}
