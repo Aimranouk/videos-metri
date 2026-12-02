@@ -1,170 +1,163 @@
 {
- "title": "El faro lleva toda la noche apagado y nadie sabe por qué",
+ "title": "El camarero del chiringuito escribe un nombre de mujer cada tarde",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "carmen"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuarenta años encendido sin fallar ni una noche. Y hoy el faro está a oscuras.",
+   "text": "Cada tarde, el camarero del chiringuito escribe un nombre de mujer en la pizarra.",
    "at": 0.35,
-   "dur": 4.224
+   "dur": 4.245
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... el farero ha subido a las nueve. Y la luz no ha salido.",
-   "at": 5.104,
-   "dur": 3.021,
-   "to": "rosi",
+   "text": "Mari... hoy en la pizarra pone «Reme». Con corazón y todo.",
+   "at": 5.125,
+   "dur": 2.677,
+   "to": "mari",
    "bubble": {
-    "text": "¡A OSCURAS!",
-    "over": "rosi"
+    "text": "¡REME!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Carmen, el farero ha apagado el faro. Eso no lo hace un hombre feliz.",
-   "at": 8.305,
-   "dur": 3.867,
-   "to": "carmen",
+   "text": "Paco, ayer ponía «Encarni». Y anteayer, «Loli». Este hombre no para.",
+   "at": 7.983,
+   "dur": 3.281,
+   "to": "paco",
    "bubble": {
-    "text": "¡APAGADO!",
-    "over": "carmen"
+    "text": "¡OTRA!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Le han echado. Le cambian por una máquina que no come bocadillos.",
-   "at": 12.702,
-   "dur": 3.616,
-   "to": "toni",
+   "text": "Las cita aquí, al atardecer. Con sardinas y vistas al mar.",
+   "at": 11.794,
+   "dur": 3.163,
+   "to": "lola",
    "bubble": {
-    "text": "¡UNA MÁQUINA!",
-    "over": "toni"
+    "text": "¡CITAS!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Peor. Arriba se mueve algo blanco. Enorme. Como un fantasma.",
-   "at": 16.498,
-   "dur": 3.148,
-   "to": "carmen",
+   "text": "Y a todas les dibuja el mismo corazón. Ni se molesta en cambiarlo.",
+   "at": 15.136,
+   "dur": 3.568,
+   "to": "paco",
    "bubble": {
-    "text": "¡UN FANTASMA!",
-    "over": "carmen"
+    "text": "¡SINVERGÜENZA!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Y la farera lleva una semana sin salir de casa. Ni a por el pan.",
-   "at": 20.176,
-   "dur": 3.529,
-   "to": "toni",
-   "bubble": {
-    "text": "¡LA FARERA!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡La farera se ha vuelto fantasma y ha tapado el faro!!",
-   "at": 24.035,
-   "dur": 2.841,
+   "text": "¡¡Tiene una novia para cada día de la semana!!",
+   "at": 19.035,
+   "dur": 2.06,
    "bubble": {
-    "text": "¡SOCORRO!",
-    "over": "carmen"
+    "text": "¡SIETE NOVIAS!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "lola",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Toni vuela hasta la cristalera. Y se le caen las gafas de sol.",
-   "at": 27.055,
-   "dur": 3.518
+   "text": "Entonces llega la Reme. Y el camarero ni la mira a los ojos.",
+   "at": 21.275,
+   "dur": 3.305
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Es una sábana. Y toallas. Toda la colada, tendida alrededor de la lámpara.",
-   "at": 30.753,
-   "dur": 3.989
+   "text": "Le planta un papel delante. Ciento veinte euros en cañas de todo el verano.",
+   "at": 24.76,
+   "dur": 4.156
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Claro. Una semana lloviendo. Y lo único calentito del pueblo es la bombilla.",
-   "at": 34.923,
-   "dur": 4.213,
-   "to": "carmen",
+   "text": "No son novias. Es la lista de los que no pagan.",
+   "at": 29.096,
+   "dur": 2.261,
+   "to": "mari",
    "bubble": {
-    "text": "¡LA COLADA!",
-    "over": "carmen"
+    "text": "¡MOROSOS!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Y los barcos, Toni? ¿Cómo se orientan esta noche?",
-   "at": 39.316,
-   "dur": 2.68,
-   "to": "toni"
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Por los calzoncillos de lunares del farero. Brillan más que la bombilla.",
-   "at": 42.175,
-   "dur": 3.621,
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Paco... mañana en la pizarra pone «Paco».",
+   "at": 31.887,
+   "dur": 1.888,
+   "to": "paco",
    "bubble": {
-    "text": "¡LUNARES!",
-    "over": "toni"
+    "text": "¡PACO!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Yo? ¡Pero si las patatas que me llevo eran de cortesía!",
+   "at": 33.955,
+   "dur": 2.765,
+   "bubble": {
+    "text": "¡CORTESÍA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado que era un fantasma?",
-  "at": 46.176
+  "text": "¿Tú también habrías pensado que eran sus novias?",
+  "at": 37.1
  },
- "duration": 49.85
+ "duration": 40.85
 }
