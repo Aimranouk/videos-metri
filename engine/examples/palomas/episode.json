@@ -1,168 +1,170 @@
 {
- "title": "Paga 50 € por un solo limón cada mañana",
+ "title": "El faro lleva toda la noche apagado y nadie sabe por qué",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "paco"
+  "toni",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana a las ocho, un señor con sombrero compra un solo limón.",
+   "text": "Cuarenta años encendido sin fallar ni una noche. Y hoy el faro está a oscuras.",
    "at": 0.35,
-   "dur": 3.756
+   "dur": 4.224
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari... paga con un billete de cincuenta. Y no espera el cambio.",
-   "at": 4.636,
-   "dur": 3.048,
-   "to": "mari",
+   "text": "Rosi... el farero ha subido a las nueve. Y la luz no ha salido.",
+   "at": 5.104,
+   "dur": 3.021,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CINCUENTA!",
-    "over": "mari"
+    "text": "¡A OSCURAS!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Paco, un limón a cincuenta euros. Eso no es fruta. Es una clave.",
-   "at": 7.864,
-   "dur": 3.32,
-   "to": "paco",
+   "text": "Carmen, el farero ha apagado el faro. Eso no lo hace un hombre feliz.",
+   "at": 8.305,
+   "dur": 3.867,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UNA CLAVE!",
-    "over": "paco"
+    "text": "¡APAGADO!",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Y Reme, la frutera, le guiña un ojo. Siempre el izquierdo.",
-   "at": 11.714,
-   "dur": 2.916,
-   "to": "lola",
+   "text": "Le han echado. Le cambian por una máquina que no come bocadillos.",
+   "at": 12.702,
+   "dur": 3.616,
+   "to": "toni",
    "bubble": {
-    "text": "¡EL GUIÑO!",
-    "over": "lola"
+    "text": "¡UNA MÁQUINA!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Ayer vi un mapa dentro del cucurucho. Con una equis roja.",
-   "at": 14.811,
-   "dur": 2.876,
-   "to": "paco",
+   "text": "Peor. Arriba se mueve algo blanco. Enorme. Como un fantasma.",
+   "at": 16.498,
+   "dur": 3.148,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN MAPA!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Un tesoro, Paco. Están desenterrando algo debajo del mercado.",
-   "at": 18.216,
-   "dur": 3.364,
-   "to": "paco",
-   "bubble": {
-    "text": "¡UN TESORO!",
-    "over": "paco"
+    "text": "¡UN FANTASMA!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "carmen",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Y la farera lleva una semana sin salir de casa. Ni a por el pan.",
+   "at": 20.176,
+   "dur": 3.529,
+   "to": "toni",
+   "bubble": {
+    "text": "¡LA FARERA!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡La frutera y el del sombrero son una banda de contrabandistas!!",
-   "at": 21.91,
-   "dur": 3.153,
+   "text": "¡¡La farera se ha vuelto fantasma y ha tapado el faro!!",
+   "at": 24.035,
+   "dur": 2.841,
    "bubble": {
-    "text": "¡BANDA!",
-    "over": "paco"
+    "text": "¡SOCORRO!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al día siguiente se esconden las tres bajo el toldo. Ocho en punto.",
-   "at": 25.243,
-   "dur": 3.706
+   "text": "Toni vuela hasta la cristalera. Y se le caen las gafas de sol.",
+   "at": 27.055,
+   "dur": 3.518
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Llega el sombrero. Y le da a Reme un saco de limones de su huerto.",
-   "at": 29.129,
-   "dur": 3.392
+   "text": "Es una sábana. Y toallas. Toda la colada, tendida alrededor de la lámpara.",
+   "at": 30.753,
+   "dur": 3.989
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¡Pero si es al revés! El que vende es él. El billete es de ella.",
-   "at": 32.701,
-   "dur": 2.915,
-   "to": "lola",
+   "text": "Claro. Una semana lloviendo. Y lo único calentito del pueblo es la bombilla.",
+   "at": 34.923,
+   "dur": 4.213,
+   "to": "carmen",
    "bubble": {
-    "text": "¡AL REVÉS!",
-    "over": "lola"
+    "text": "¡LA COLADA!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y el mapa con la equis, Lola?",
-   "at": 35.797,
-   "dur": 1.624,
-   "to": "lola"
+   "text": "¿Y los barcos, Toni? ¿Cómo se orientan esta noche?",
+   "at": 39.316,
+   "dur": 2.68,
+   "to": "toni"
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es el limonero de la plaza. Donde dormimos. Nos está vendiendo la casa a kilos.",
-   "at": 37.601,
-   "dur": 4.04,
+   "text": "Por los calzoncillos de lunares del farero. Brillan más que la bombilla.",
+   "at": 42.175,
+   "dur": 3.621,
    "bubble": {
-    "text": "¡OPS!",
-    "over": "lola"
+    "text": "¡LUNARES!",
+    "over": "toni"
    },
    "react": [
-    "mari",
-    "paco"
+    "rosi",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado que era una banda?",
-  "at": 42.021
+  "text": "¿Tú también habrías pensado que era un fantasma?",
+  "at": 46.176
  },
- "duration": 45.63
+ "duration": 49.85
 }
