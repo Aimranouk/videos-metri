@@ -1,0 +1,24 @@
+{
+  "format": "chat",
+  "title": "El tío Ramiro deja la casa a quien cuide de Canelo",
+  "group": "Primos Galindo 🌳",
+  "theme": "noche",
+  "members": [
+    {"name": "Rocío", "color": "#d9468f", "voz": "mujer"},
+    {"name": "Sergio", "color": "#2f7fd6", "voz": "hombre"},
+    {"name": "Tía Concha", "color": "#1f9a6e", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 22:15. Se lee el testamento del tío Ramiro... por el grupo de los primos."},
+    {"who": "Rocío", "text": "Lo ha dicho el notario: la casa del pueblo, para quien cuide de Canelo."},
+    {"who": "Sergio", "text": "¿Y quién es Canelo? Si el tío no tenía ni perro."},
+    {"who": "Tía Concha", "text": "Canelo vive en su cocina desde hace treinta años."},
+    {"who": "Rocío", "text": "Pues me lo quedo yo. Que tengo jardín y paciencia."},
+    {"who": "Sergio", "mode": "deleted", "text": "Yo ya tenía comprador para la casa el lunes."},
+    {"who": "Tía Concha", "text": "Jardín no necesita. Harina, agua templada y cariño los domingos."},
+    {"who": "Sergio", "mode": "shout", "text": "¡¿Canelo es la MASA MADRE del tío?!", "react": ["Rocío"]},
+    {"who": "Rocío", "text": "Concha... ¿por qué tu pan sabe igual que el del tío desde hace un año?"},
+    {"who": "Tía Concha", "text": "Porque Canelo vive en mi horno desde el verano. Y las llaves, en mi bolso."}
+  ],
+  "outro": "¿Tú cuidarías de una masa madre por una casa?"
+}
