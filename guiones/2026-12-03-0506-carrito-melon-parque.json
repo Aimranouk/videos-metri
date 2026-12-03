@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El papá nuevo del parque nunca destapa el carrito",
+  "mood": "manana",
+  "barrio": "parque-infantil",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En el parque infantil hay un carrito que nadie ha visto por dentro."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... el papá nuevo viene cada mañana y nunca destapa al bebé.", "bubble": "¡NUNCA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Lo he cronometrado. Lo columpia una hora exacta y se va.", "bubble": "¿UNA HORA?", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Y ayer le cantó una nana... a las once de la mañana.", "bubble": "¡UNA NANA!", "react": ["lola"]},
+    {"who": "lola", "text": "Se acabó. Misión carrito. Vosotros cubridme.", "bubble": "MISIÓN", "react": ["mari", "paco"]},
+    {"who": "narrador", "text": "Lola aterrizó en la capota del carrito. Y miró dentro."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Es un melón!! ¡¡Lleva un melón con gorrito!!", "bubble": "¡UN MELÓN!", "react": ["mari", "paco"]},
+    {"who": "mari", "to": "lola", "text": "¿Pero qué clase de padre pasea un melón por el parque?"},
+    {"who": "narrador", "text": "El melón llevaba una notita: «Ensayo número cuarenta. El de verdad llega en marzo»."},
+    {"who": "paco", "to": "mari", "text": "O sea, que está practicando para ser padre.", "bubble": "¡AAAH!", "react": ["mari"]},
+    {"who": "lola", "text": "Pues practica fatal. Esta mañana se le ha caído el melón y ha llorado él.", "bubble": "¡PLOF!", "react": ["mari", "paco"]}
+  ],
+  "outro": "¿Tú también habrías mirado dentro del carrito?"
+}
