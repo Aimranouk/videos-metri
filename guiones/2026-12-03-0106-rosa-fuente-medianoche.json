@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Alguien deja una rosa en la fuente cada medianoche",
+  "mood": "noche",
+  "barrio": "fuente-pueblo",
+  "cast": ["mari", "lola", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En el pueblo nadie duerme desde que aparecen rosas en la fuente."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... cada noche, a las doce, una rosa roja en el caño.", "bubble": "¡UNA ROSA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Eso es el cartero. Está loquito por la panadera."},
+    {"who": "toni", "text": "Pues esta noche montamos guardia. Yo vigilo.", "bubble": "¡GUARDIA!"},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Doce menos cinco... alguien viene con algo en el pico.", "react": ["lola"]},
+    {"who": "lola", "text": "¿En el pico? ¡Entonces no es el cartero, es una paloma!"},
+    {"who": "mari", "text": "Y lleva tarjeta: «Para la paloma más bonita de la fuente»."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que alguien de esta plaza tiene un admirador secreto!!", "bubble": "¡ADMIRADOR!", "react": ["mari", "toni"]},
+    {"who": "narrador", "text": "Y entonces, Toni se quitó las gafas de sol."},
+    {"who": "toni", "to": "lola", "text": "Lola... monté la guardia para que esta noche me vieras dejarla.", "bubble": "¡ERA ÉL!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "toni", "text": "¿Y las espinas, Toni?"},
+    {"who": "toni", "to": "lola", "text": "Se las quito con el pico. Una a una. Cada noche."}
+  ],
+  "outro": "¿Tú habrías aceptado la rosa?"
+}
