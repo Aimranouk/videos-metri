@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Desaparece la calabaza de 80 kilos del huerto",
+  "group": "Huerto Las Eras 🥕",
+  "theme": "noche",
+  "members": [
+    {"name": "Herminia", "color": "#d9822b", "voz": "abuela"},
+    {"name": "Jorge", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Sonia", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Pascual", "color": "#9b4dca", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Huerto municipal, seis de la mañana. Herminia escribe en el grupo."},
+    {"who": "Herminia", "text": "¡Me han robado la calabaza gorda! La de ochenta kilos."},
+    {"who": "Jorge", "text": "¿Ochenta kilos? Eso no se lo lleva uno solo."},
+    {"who": "Sonia", "text": "Hay marcas de carretilla hasta la puerta. Esto es una banda."},
+    {"who": "Herminia", "text": "Y anoche vi una linterna moviéndose entre los tomates.", "react": ["Jorge"]},
+    {"who": "Jorge", "text": "Tengo una cámara en el cobertizo. Voy a mirar la grabación."},
+    {"who": "Jorge", "mode": "shout", "text": "¡¡Es un señor en pijama de dinosaurio empujando la calabaza!!", "react": ["Herminia", "Sonia"]},
+    {"who": "Sonia", "text": "¿Pijama de dinosaurio? Solo conozco a uno en este huerto..."},
+    {"who": "Pascual", "mode": "deleted", "text": "Yo anoche dormí del tirón, lo juro."},
+    {"who": "Pascual", "text": "Vale, fui yo. La presenté al concurso del pueblo de al lado."},
+    {"who": "Pascual", "text": "Y ha ganado. Herminia, el premio es tuyo: un jamón entero."},
+    {"who": "Herminia", "text": "Pascual... la próxima vez llévate también las acelgas."}
+  ],
+  "outro": "¿Perdonarías a Pascual por un jamón?"
+}
