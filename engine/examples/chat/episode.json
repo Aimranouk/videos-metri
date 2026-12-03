@@ -1,5 +1,5 @@
 {
- "title": "Una voz de mujer sale cada noche del cuarto de Iker",
+ "title": "La maleta de Celes ronca en el autobús de la excursión",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,128 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres de la mañana. En este piso compartido nadie se atreve a salir al pasillo.",
+   "text": "Seis de la mañana. El autobús de la excursión sale en una hora. Y algo ronca dentro.",
    "at": 0.35,
-   "dur": 4.35
+   "dur": 4.47
   },
   {
-   "who": "Nerea",
+   "who": "Visi",
    "mode": "normal",
-   "text": "¿Vosotras también oís a una mujer en el cuarto de Iker?",
-   "at": 5.43,
-   "dur": 2.785
+   "text": "¿Habéis visto la maleta de Celes? Han hecho falta dos para subirla.",
+   "at": 5.55,
+   "dur": 3.841
   },
   {
-   "who": "Sandra",
+   "who": "Luciano",
    "mode": "normal",
-   "text": "Cada noche. A las tres en punto. Le dice: te quiero, mi amor.",
-   "at": 8.945,
-   "dur": 3.328
+   "text": "Y ronca. Os lo juro. La maleta ronca.",
+   "at": 10.121,
+   "dur": 2.43
   },
   {
-   "who": "Nerea",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Y él le contesta. Con voz de galán de telenovela.",
-   "at": 13.003,
-   "dur": 2.494
+   "text": "Luciano, serán los frenos del autobús.",
+   "at": 13.281,
+   "dur": 2.103
   },
   {
-   "who": "Sandra",
-   "mode": "deleted",
-   "text": "Yo he pegado un vaso a la pared. Para oír mejor.",
-   "at": 16.227,
-   "dur": 2.475
-  },
-  {
-   "who": "Nerea",
+   "who": "Luciano",
    "mode": "normal",
-   "text": "Ha comprado flores. Y velas. Iker, que no compra ni papel higiénico.",
-   "at": 19.431,
-   "dur": 3.658
+   "text": "Los frenos no dicen: Celes, apaga la luz.",
+   "at": 16.114,
+   "dur": 2.485
   },
   {
-   "who": "Sandra",
+   "who": "Visi",
    "mode": "normal",
-   "text": "La tiene escondida. Por eso no nos deja entrar a limpiar.",
-   "at": 23.819,
-   "dur": 3.072
+   "text": "Su Anselmo no tenía plaza. Se quedó en lista de espera.",
+   "at": 19.329,
+   "dur": 3.337
   },
   {
-   "who": "Nerea",
-   "mode": "shout",
-   "text": "¡¡Acaba de decirle que se casan en enero!!",
-   "at": 27.771,
-   "dur": 2.013,
+   "who": "Sole",
+   "mode": "normal",
+   "text": "¿Me estáis diciendo que lleva al marido en la maleta?",
+   "at": 23.396,
+   "dur": 2.707,
    "react": [
-    "Sandra"
+    "Visi"
+   ]
+  },
+  {
+   "who": "Luciano",
+   "mode": "shout",
+   "text": "¡¡La maleta acaba de estornudar!!",
+   "at": 26.983,
+   "dur": 1.895,
+   "react": [
+    "Sole"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, Iker escribe.",
-   "at": 29.964,
-   "dur": 1.619
+   "text": "Y entonces, Celes escribe desde el asiento del fondo.",
+   "at": 29.058,
+   "dur": 2.856
   },
   {
-   "who": "Iker",
+   "who": "Celes",
    "mode": "normal",
-   "text": "Es Giulia. La de la aplicación de italiano. Lección cuarenta: el amor.",
-   "at": 32.313,
-   "dur": 3.689
+   "text": "Es un altavoz. Con cincuenta años de ronquidos de Anselmo grabados.",
+   "at": 32.644,
+   "dur": 3.806
   },
   {
-   "who": "Iker",
+   "who": "Celes",
    "mode": "normal",
-   "text": "Practico a las tres porque es cuando dejo de oír roncar a alguien.",
-   "at": 36.732,
-   "dur": 3.454
+   "text": "Sin sus ronquidos no pego ojo. El estornudo es la versión de invierno.",
+   "at": 37.18,
+   "dur": 4.188
   },
   {
-   "who": "Iker",
+   "who": "Visi",
+   "mode": "deleted",
+   "text": "Pues yo ya le había guardado a Anselmo el sitio de mi lado.",
+   "at": 42.098,
+   "dur": 3.391
+  },
+  {
+   "who": "Celes",
    "mode": "normal",
-   "text": "Nerea, eres tú. Y Giulia ya sabe decirlo en italiano.",
-   "at": 40.916,
-   "dur": 2.97
+   "text": "Lo he visto, Visi. Anselmo se queda en casa. Durmiendo sin codazos.",
+   "at": 46.218,
+   "dur": 3.914
   }
  ],
  "outro": {
-  "text": "¿Tú habrías llamado a la puerta de Iker?",
-  "at": 44.266
+  "text": "¿Tú podrías dormir sin los ronquidos de alguien?",
+  "at": 50.512
  },
- "duration": 47.56,
- "group": "Piso 4ºC 🛋️",
- "theme": "menta",
+ "duration": 54.2,
+ "group": "Excursión Hogar del Jubilado 🚌",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Nerea",
-   "color": "#d6336c",
-   "voz": "chica"
+   "name": "Visi",
+   "color": "#c2255c",
+   "voz": "abuela"
   },
   {
-   "name": "Sandra",
-   "color": "#7048e8",
+   "name": "Luciano",
+   "color": "#1864ab",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Sole",
+   "color": "#2b8a3e",
    "voz": "mujer"
   },
   {
-   "name": "Iker",
-   "color": "#1971c2",
-   "voz": "chico"
+   "name": "Celes",
+   "color": "#e8590c",
+   "voz": "abuela"
   }
  ]
 }
