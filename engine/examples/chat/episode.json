@@ -1,5 +1,5 @@
 {
- "title": "Don Anselmo gana todas las partidas con un cable en la oreja",
+ "title": "Grupo secreto para el cumple de Nines… y Nines lo lee todo",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,126 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 20:12. En el grupo del club de ajedrez alguien suelta la bomba.",
+   "text": "Hoy, 21:14. Grupo secreto para los cuarenta de Nines. Nadie puede saber nada.",
    "at": 0.35,
-   "dur": 3.947
+   "dur": 4.882
   },
   {
-   "who": "Benja",
+   "who": "Rebeca",
    "mode": "normal",
-   "text": "Don Anselmo lleva veintitrés partidas sin perder. VEINTITRÉS.",
-   "at": 5.027,
-   "dur": 3.313
+   "text": "Alerta. Nines me ha preguntado qué hago el sábado.",
+   "at": 5.962,
+   "dur": 2.581
   },
   {
-   "who": "Reyes",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Y siempre con un cable blanco saliéndole de la oreja. ¿Nadie lo ha visto?",
-   "at": 9.07,
-   "dur": 3.776,
+   "text": "¿Y qué le has dicho? Dime que nada raro.",
+   "at": 9.273,
+   "dur": 2.219
+  },
+  {
+   "who": "Rebeca",
+   "mode": "normal",
+   "text": "Que tengo dentista. Un sábado. A las nueve de la noche.",
+   "at": 12.222,
+   "dur": 3.005,
    "react": [
-    "Paquita"
+    "Quique"
    ]
   },
   {
-   "who": "Paquita",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Yo sí. Y su nieto se pasa la partida en el bar mirando el móvil.",
-   "at": 13.576,
-   "dur": 3.605
+   "text": "Pues a mí me ha pedido el teléfono del de los globos.",
+   "at": 15.956,
+   "dur": 2.963,
+   "react": [
+    "Rebeca",
+    "Quique"
+   ]
   },
   {
-   "who": "Benja",
-   "mode": "normal",
-   "text": "¡Le dicta las jugadas! Ese chaval es un ordenador con patas.",
-   "at": 17.91,
-   "dur": 3.333
-  },
-  {
-   "who": "Reyes",
+   "who": "Quique",
    "mode": "deleted",
-   "text": "Yo pondría un detector de metales en la puerta del casino.",
-   "at": 21.973,
-   "dur": 3.004
+   "text": "Yo le conté lo de la tarta sin querer. Perdón.",
+   "at": 19.65,
+   "dur": 2.557
   },
   {
-   "who": "Paquita",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Hoy me he sentado a su lado y le he quitado el cable.",
-   "at": 25.707,
-   "dur": 2.929
+   "text": "Quique, hijo, lo hemos leído todos.",
+   "at": 22.937,
+   "dur": 2.137
   },
   {
-   "who": "Benja",
+   "who": "Rebeca",
    "mode": "shout",
-   "text": "¡¿Y qué estaba escuchando?!",
-   "at": 29.516,
-   "dur": 1.376,
+   "text": "¡¡Nines está escribiendo en ESTE grupo!!",
+   "at": 25.953,
+   "dur": 1.877,
    "react": [
-    "Reyes"
+    "Toñi",
+    "Quique"
    ]
   },
   {
-   "who": "Paquita",
+   "who": "Nines",
    "mode": "normal",
-   "text": "El fútbol del pueblo. Ni sabe cómo se mueve el caballo.",
-   "at": 31.622,
-   "dur": 3.228
+   "text": "Hola. Llevo aquí tres semanas. Me metió Quique el primer día.",
+   "at": 28.561,
+   "dur": 3.066
   },
   {
-   "who": "Reyes",
+   "who": "Nines",
    "mode": "normal",
-   "text": "¿Y entonces cómo gana veintitrés partidas?",
-   "at": 35.58,
-   "dur": 2.474
+   "text": "He cambiado la tarta, el DJ y el restaurante. De nada.",
+   "at": 32.356,
+   "dur": 3.099
   },
   {
-   "who": "Paquita",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Grita «¡GOL!» de repente y el rival tira la reina del susto.",
-   "at": 38.784,
-   "dur": 3.355
+   "text": "¿Y entonces qué sorpresa te damos, criatura?",
+   "at": 36.185,
+   "dur": 2.731
   },
   {
-   "who": "Benja",
+   "who": "Nines",
    "mode": "normal",
-   "text": "Pues mañana me llevo yo una radio. Y una bocina.",
-   "at": 42.869,
-   "dur": 2.461
+   "text": "Tranquilos. Llevo desde el martes ensayando la cara de sorpresa.",
+   "at": 39.646,
+   "dur": 3.362
   }
  ],
  "outro": {
-  "text": "¿Le darías el trofeo a Don Anselmo o lo descalificarías?",
-  "at": 45.71
+  "text": "¿Tú habrías salido del grupo o te habrías quedado callada?",
+  "at": 43.388
  },
- "duration": 50.15,
- "group": "Club Ajedrez El Casino ♟️",
- "theme": "chicle",
+ "duration": 47.72,
+ "group": "Sorpresa cuarenta Nines",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Benja",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Reyes",
-   "color": "#e0457a",
+   "name": "Rebeca",
+   "color": "#d2453b",
    "voz": "mujer"
   },
   {
-   "name": "Paquita",
+   "name": "Quique",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Toñi",
    "color": "#1f8f6a",
    "voz": "abuela"
+  },
+  {
+   "name": "Nines",
+   "color": "#9b4fd1",
+   "voz": "chica"
   }
  ]
 }
