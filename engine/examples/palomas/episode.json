@@ -1,170 +1,162 @@
 {
- "title": "Algo da golpes cada noche dentro del contenedor azul del puerto",
+ "title": "El campanero esconde una novia en la torre desde hace 40 años",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "pepe",
-  "rosi",
-  "paco"
+  "lola",
+  "mari",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche, en el puerto, el contenedor azul empezó a temblar.",
+   "text": "Nadie en el casco antiguo sabía lo del campanero... hasta esta tarde.",
    "at": 0.35,
-   "dur": 3.601
+   "dur": 3.627
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... cinco estibadores entran ahí cada noche. Y apagan la luz.",
-   "at": 4.481,
-   "dur": 3.546,
-   "to": "rosi",
+   "text": "Mari... el campanero tiene una novia escondida en la torre.",
+   "at": 4.507,
+   "dur": 2.664,
+   "to": "mari",
    "bubble": {
-    "text": "¡CINCO!",
-    "over": "rosi"
+    "text": "¡NOVIA!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Paco, dice Pepe que ahí dentro esconden algo enorme.",
-   "at": 8.557,
-   "dur": 2.744,
-   "to": "paco",
+   "text": "Carmen, dice Lola que la tiene allí arriba desde hace cuarenta años.",
+   "at": 7.701,
+   "dur": 3.188,
+   "to": "carmen",
    "bubble": {
-    "text": "¿ENORME?",
-    "over": "paco"
+    "text": "¡CUARENTA!",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Yo he oído golpes. Bum, bum, bum. Como algo saltando.",
-   "at": 11.481,
-   "dur": 3.034,
-   "to": "pepe",
+   "text": "Yo le oigo cada mañana. Le dice: buenos días, Remedios.",
+   "at": 11.069,
+   "dur": 3.485,
+   "to": "lola",
    "bubble": {
-    "text": "¡BUM!",
-    "over": "pepe"
+    "text": "¡REMEDIOS!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "rosi"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "¡Contrabando de canguros! Lo sabía. Lo vi en un documental.",
-   "at": 14.695,
-   "dur": 3.176,
+   "text": "¡Y esta noche se la lleva para siempre! Lo ha dicho él.",
+   "at": 14.734,
+   "dur": 2.535,
    "bubble": {
-    "text": "¿CANGUROS?",
-    "over": "rosi"
+    "text": "¡SE FUGAN!",
+    "over": "mari"
    },
    "react": [
-    "paco"
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Pepe se coló por una rendija. Y se le cayó la gorra.",
-   "at": 18.051,
-   "dur": 2.923
+   "text": "A medianoche, una grúa se paró delante de la torre.",
+   "at": 17.449,
+   "dur": 2.731
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Llevan tutú!! ¡¡Los cinco estibadores llevan tutú rosa!!",
-   "at": 21.304,
-   "dur": 2.89,
+   "text": "¡¡Se la llevan con una grúa!! ¡¡Remedios pesa media tonelada!!",
+   "at": 20.509,
+   "dur": 2.917,
    "bubble": {
-    "text": "¡TUTÚ!",
-    "over": "pepe"
+    "text": "¡MEDIA TONELADA!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "paco"
+    "mari",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Era la clase secreta de ballet del puerto. A oscuras, por vergüenza.",
-   "at": 24.374,
-   "dur": 3.708
+   "text": "Remedios era la campana vieja. El campanero se jubila y se la lleva.",
+   "at": 23.607,
+   "dur": 3.925
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Por eso los golpes. Era el grandote aterrizando de los saltos.",
-   "at": 28.262,
-   "dur": 3.192,
-   "to": "rosi",
+   "text": "Cuarenta años dándole los buenos días. Eso es amor del bueno.",
+   "at": 27.712,
+   "dur": 3.831,
+   "to": "mari",
    "bubble": {
-    "text": "¡PLOF!",
-    "over": "rosi"
+    "text": "¡AMOR!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues el jueves me apunto. Que nadie se entere.",
-   "at": 31.633,
-   "dur": 2.369,
+   "text": "¿Y ahora quién nos despierta a las siete, Lola?",
+   "at": 31.723,
+   "dur": 2.217,
+   "to": "lola",
    "bubble": {
-    "text": "¡ME APUNTO!",
-    "over": "rosi"
+    "text": "¿Y AHORA?",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Rosi, que tú no tienes tutú.",
-   "at": 34.183,
-   "dur": 1.667,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Tengo plumas, Pepe. Yo nací para hacer de cisne.",
-   "at": 36.03,
-   "dur": 2.554,
-   "to": "pepe",
+   "text": "Tranquila. La campana nueva es eléctrica... y toca reguetón.",
+   "at": 34.12,
+   "dur": 3.167,
+   "to": "mari",
    "bubble": {
-    "text": "¡CISNE!",
-    "over": "pepe"
+    "text": "¡REGUETÓN!",
+    "over": "mari"
    },
    "react": [
-    "pepe",
-    "paco"
+    "mari",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú te apuntarías a la clase secreta de ballet?",
-  "at": 38.963
+  "text": "¿Tú también te llevarías la campana a casa?",
+  "at": 37.667
  },
- "duration": 42.76
+ "duration": 41.36
 }
