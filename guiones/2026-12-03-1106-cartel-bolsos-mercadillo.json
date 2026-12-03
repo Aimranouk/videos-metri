@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La de los bolsos cuelga un cartel: «Lo vendo todo. Me voy»",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["toni", "rosi", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Treinta años en el mercadillo. Y hoy, la de los bolsos ha colgado un cartel."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni... pone: lo vendo todo, me voy. Y estaba llorando.", "bubble": "¡SE VA!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Esto lo investigo yo. Gafas puestas. Nadie se va sin motivo.", "bubble": "¡A INVESTIGAR!", "react": ["rosi"]},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Pista uno: ayer le compró una maleta enorme al de las maletas.", "bubble": "¡MALETA!", "react": ["toni", "rosi"]},
+    {"who": "rosi", "to": "paco", "text": "Pista dos: preguntó cuánto cuesta un mapa del mundo entero.", "bubble": "¡UN MAPA!", "react": ["paco"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Caso resuelto!! ¡¡Se va a Australia y no vuelve nunca!!", "bubble": "¡AUSTRALIA!", "react": ["rosi", "paco"]},
+    {"who": "narrador", "text": "A las dos, la señora recogió el puesto, cruzó el pasillo... y lo montó enfrente."},
+    {"who": "rosi", "to": "toni", "text": "¿Tres metros? ¿Toda esa despedida para mudarse tres metros?", "bubble": "¿TRES METROS?", "react": ["toni"]},
+    {"who": "paco", "to": "rosi", "text": "Dice que enfrente da la sombra. Y que el mapa es para un bolso nuevo.", "bubble": "¡SOMBRA!", "react": ["rosi"]},
+    {"who": "toni", "to": "paco", "text": "Pues lloró como si se fuera en barco.", "bubble": "¡DRAMA!", "react": ["rosi", "paco"]},
+    {"who": "paco", "to": "toni", "text": "Lloró por la cebolla, Toni. Se muda para huir del de las cebollas.", "bubble": "¡CEBOLLA!", "react": ["toni", "rosi"]}
+  ],
+  "outro": "¿Tú también te habrías ido a despedir?"
+}
