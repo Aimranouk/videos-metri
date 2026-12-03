@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Alguien nada de madrugada en la piscina helada de la urba",
+  "group": "Urba Los Almendros 🏊",
+  "theme": "menta",
+  "members": [
+    {"name": "Feli", "color": "#d9465f", "voz": "mujer"},
+    {"name": "Óscar", "color": "#2d6fd6", "voz": "hombre"},
+    {"name": "Merche", "color": "#8a4fc9", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Diciembre, seis y doce de la mañana. Llega un vídeo al grupo de la urba."},
+    {"who": "Feli", "text": "¿Alguien me explica quién está nadando en la piscina? ¡En diciembre!"},
+    {"who": "Óscar", "text": "El agua está a cuatro grados. Eso es un loco o un fugado.", "react": ["Feli"]},
+    {"who": "Feli", "text": "Lleva gorro de flores y hace largos. Llevo veinte contados."},
+    {"who": "Merche", "mode": "deleted", "text": "Será el del chalet cuatro, que desde que se separó no duerme."},
+    {"who": "Óscar", "text": "Ayer también había charcos en el bordillo. Esto viene de lejos."},
+    {"who": "Feli", "text": "¡Ahora ha salido y se está untando algo! ¡Huele a manteca!"},
+    {"who": "Óscar", "mode": "shout", "text": "¡¡Que alguien baje ya, que se nos congela un vecino!!", "react": ["Feli", "Merche"]},
+    {"who": "Merche", "text": "No bajéis. Soy yo. Entreno para la travesía de Año Nuevo."},
+    {"who": "Óscar", "text": "Merche, ¿y por qué a escondidas a las seis?"},
+    {"who": "Merche", "text": "Porque a las siete se levanta Feli. Y el gorro es suyo, del tendedero."}
+  ],
+  "outro": "¿Tú le devolverías el gorro a Merche?"
+}
