@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El campanero esconde una novia en la torre desde hace 40 años",
+  "mood": "atardecer",
+  "barrio": "las-torres",
+  "cast": ["lola", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el casco antiguo sabía lo del campanero... hasta esta tarde."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... el campanero tiene una novia escondida en la torre.", "bubble": "¡NOVIA!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen, dice Lola que la tiene allí arriba desde hace cuarenta años.", "bubble": "¡CUARENTA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "Yo le oigo cada mañana. Le dice: buenos días, Remedios.", "bubble": "¡REMEDIOS!", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "¡Y esta noche se la lleva para siempre! Lo ha dicho él.", "bubble": "¡SE FUGAN!", "react": ["carmen"]},
+    {"who": "narrador", "text": "A medianoche, una grúa se paró delante de la torre."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Se la llevan con una grúa!! ¡¡Remedios pesa media tonelada!!", "bubble": "¡MEDIA TONELADA!", "react": ["mari", "carmen"]},
+    {"who": "narrador", "text": "Remedios era la campana vieja. El campanero se jubila y se la lleva."},
+    {"who": "carmen", "to": "mari", "text": "Cuarenta años dándole los buenos días. Eso es amor del bueno.", "bubble": "¡AMOR!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "¿Y ahora quién nos despierta a las siete, Lola?", "bubble": "¿Y AHORA?", "react": ["carmen"]},
+    {"who": "lola", "to": "mari", "text": "Tranquila. La campana nueva es eléctrica... y toca reguetón.", "bubble": "¡REGUETÓN!", "react": ["mari", "carmen"]}
+  ],
+  "outro": "¿Tú también te llevarías la campana a casa?"
+}
