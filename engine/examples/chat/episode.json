@@ -1,5 +1,5 @@
 {
- "title": "Ernesto baila salsa con los ojos cerrados. Siempre.",
+ "title": "El conductor se desvía cada día a la misma pastelería",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,128 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo de la academia de salsa. Llevan un mes viendo algo raro en Ernesto.",
+   "text": "Lunes, 7:42. El autobús de las siete y cuarto se desvía. Otra vez.",
    "at": 0.35,
-   "dur": 4.045
+   "dur": 4.395
   },
   {
-   "who": "Maribel",
+   "who": "Montse",
    "mode": "normal",
-   "text": "¿Nadie se ha fijado? Ernesto baila con los ojos cerrados. Siempre.",
-   "at": 5.125,
-   "dur": 3.392
+   "text": "Tercer día que el conductor se sale de la ruta. Y para en la misma pastelería.",
+   "at": 5.475,
+   "dur": 4.075
   },
   {
-   "who": "Toño",
+   "who": "Pura",
    "mode": "normal",
-   "text": "Está enamorado de la profe. No puede ni mirarla, de lo que le gusta.",
-   "at": 9.247,
-   "dur": 3.648
-  },
-  {
-   "who": "Yaiza",
-   "mode": "normal",
-   "text": "Qué va. Es que no soporta a su pareja de baile.",
-   "at": 13.625,
-   "dur": 2.37
-  },
-  {
-   "who": "Maribel",
-   "mode": "normal",
-   "text": "Su pareja de baile soy yo, Yaiza.",
-   "at": 16.725,
-   "dur": 1.899,
+   "text": "Yo lo he visto. Entra, sale a los cinco minutos... sonriendo de oreja a oreja.",
+   "at": 10.279,
+   "dur": 4.445,
    "react": [
-    "Yaiza"
+    "Dani"
    ]
   },
   {
-   "who": "Toño",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Yo digo que se sabe la coreografía de memoria. Por chulo.",
-   "at": 19.354,
-   "dur": 3.051
+   "text": "Cinco minutos y sonriendo. Eso es amor, señoras.",
+   "at": 15.454,
+   "dur": 2.944
   },
   {
-   "who": "Yaiza",
+   "who": "Montse",
    "mode": "normal",
-   "text": "Hoy ha dado tres vueltas, se ha chocado con la columna y ha seguido.",
-   "at": 23.135,
-   "dur": 3.266
+   "text": "La pastelera es viuda. Y le guarda el cruasán más grande. Lo he visto yo.",
+   "at": 19.128,
+   "dur": 3.819
   },
   {
-   "who": "Toño",
+   "who": "Pura",
+   "mode": "deleted",
+   "text": "Dicen que en primavera se casan y él deja la línea.",
+   "at": 23.677,
+   "dur": 3.183
+  },
+  {
+   "who": "Dani",
    "mode": "shout",
-   "text": "¡¡Y ha acabado bailando con el perchero y ni se ha enterado!!",
-   "at": 27.281,
-   "dur": 2.975,
+   "text": "¡¿Nos quitan al único conductor que te espera si vas corriendo?!",
+   "at": 27.739,
+   "dur": 3.008,
    "react": [
-    "Maribel"
+    "Montse"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, Ernesto escribe.",
-   "at": 30.436,
-   "dur": 1.749
+   "text": "Al día siguiente, Pura se bajó en la pastelería. Y lo siguió hasta dentro.",
+   "at": 30.927,
+   "dur": 3.797
   },
   {
-   "who": "Ernesto",
+   "who": "Pura",
    "mode": "normal",
-   "text": "Soy vigilante de noche. Salgo de trabajar y vengo directo a la academia.",
-   "at": 32.915,
-   "dur": 4.488
+   "text": "Chicas, ya lo sé todo. No hay amor. Hay baño.",
+   "at": 35.455,
+   "dur": 2.585,
+   "react": [
+    "Dani",
+    "Montse"
+   ]
   },
   {
-   "who": "Ernesto",
+   "who": "Pura",
    "mode": "normal",
-   "text": "No bailo con los ojos cerrados. Bailo dormido. Desde el primer día.",
-   "at": 38.133,
-   "dur": 4.083
+   "text": "Es el único váter limpio de toda la ruta. El cruasán lo compra por educación.",
+   "at": 38.769,
+   "dur": 4.691
   },
   {
-   "who": "Maribel",
-   "mode": "deleted",
-   "text": "Y yo que pensaba que soñaba conmigo.",
-   "at": 42.946,
-   "dur": 2.176
-  },
-  {
-   "who": "Ernesto",
+   "who": "Montse",
    "mode": "normal",
-   "text": "Lo he leído, Maribel. Soñaba con el perchero. Ese no me pisa.",
-   "at": 45.852,
-   "dur": 3.675
+   "text": "¿Y la sonrisa de oreja a oreja?",
+   "at": 44.19,
+   "dur": 1.877
+  },
+  {
+   "who": "Pura",
+   "mode": "normal",
+   "text": "Hija, tú sal de un baño después de cuarenta paradas aguantando.",
+   "at": 46.798,
+   "dur": 3.813
   }
  ],
  "outro": {
-  "text": "¿Tú has hecho algo medio dormido sin darte cuenta?",
-  "at": 49.907
+  "text": "¿Tú también tienes un baño de confianza?",
+  "at": 50.99
  },
- "duration": 53.86,
- "group": "Salsa de los martes 💃",
- "theme": "cielo",
+ "duration": 54.45,
+ "group": "Bus de las 7:15 🚌",
+ "theme": "menta",
  "members": [
   {
-   "name": "Maribel",
-   "color": "#d6336c",
+   "name": "Pura",
+   "color": "#c2410c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Dani",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Montse",
+   "color": "#9b3fd1",
    "voz": "mujer"
-  },
-  {
-   "name": "Toño",
-   "color": "#1971c2",
-   "voz": "hombre"
-  },
-  {
-   "name": "Yaiza",
-   "color": "#7048e8",
-   "voz": "chica"
-  },
-  {
-   "name": "Ernesto",
-   "color": "#2f9e44",
-   "voz": "abuelo"
   }
  ]
 }
