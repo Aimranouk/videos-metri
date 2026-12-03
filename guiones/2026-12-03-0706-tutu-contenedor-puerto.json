@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Algo da golpes cada noche dentro del contenedor azul del puerto",
+  "mood": "noche",
+  "barrio": "el-puerto",
+  "cast": ["pepe", "rosi", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "A medianoche, en el puerto, el contenedor azul empezó a temblar."},
+    {"who": "pepe", "to": "rosi", "mode": "whisper", "text": "Rosi... cinco estibadores entran ahí cada noche. Y apagan la luz.", "bubble": "¡CINCO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Paco, dice Pepe que ahí dentro esconden algo enorme.", "bubble": "¿ENORME?", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "text": "Yo he oído golpes. Bum, bum, bum. Como algo saltando.", "bubble": "¡BUM!", "react": ["pepe", "rosi"]},
+    {"who": "rosi", "text": "¡Contrabando de canguros! Lo sabía. Lo vi en un documental.", "bubble": "¿CANGUROS?", "react": ["paco"]},
+    {"who": "narrador", "text": "Pepe se coló por una rendija. Y se le cayó la gorra."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Llevan tutú!! ¡¡Los cinco estibadores llevan tutú rosa!!", "bubble": "¡TUTÚ!", "react": ["rosi", "paco"]},
+    {"who": "narrador", "text": "Era la clase secreta de ballet del puerto. A oscuras, por vergüenza."},
+    {"who": "paco", "to": "rosi", "text": "Por eso los golpes. Era el grandote aterrizando de los saltos.", "bubble": "¡PLOF!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Pues el jueves me apunto. Que nadie se entere.", "bubble": "¡ME APUNTO!", "react": ["pepe", "paco"]},
+    {"who": "pepe", "to": "rosi", "text": "Rosi, que tú no tienes tutú."},
+    {"who": "rosi", "to": "pepe", "text": "Tengo plumas, Pepe. Yo nací para hacer de cisne.", "bubble": "¡CISNE!", "react": ["pepe", "paco"]}
+  ],
+  "outro": "¿Tú te apuntarías a la clase secreta de ballet?"
+}
