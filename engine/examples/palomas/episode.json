@@ -1,32 +1,32 @@
 {
- "title": "Aparece «PERDÓNAME» escrito con piedras en el descampado",
+ "title": "Una toalla aparece cada mañana en la playa… en diciembre",
  "subtitle": null,
  "mood": "manana",
  "handle": null,
  "cast": [
   "lola",
   "mari",
-  "pepe"
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, en mitad del descampado, apareció una palabra gigante hecha con piedras: PERDÓNAME.",
+   "text": "Diciembre. Playa vacía. Y cada mañana, la misma toalla de flores en primera fila.",
    "at": 0.35,
-   "dur": 5.291
+   "dur": 4.565
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari... eso lo ha escrito un hombre. Y la ha liado muy gorda.",
-   "at": 6.171,
-   "dur": 2.684,
+   "text": "Mari, alguien se baña en diciembre. Eso no es normal.",
+   "at": 5.445,
+   "dur": 2.682,
    "to": "mari",
    "bubble": {
-    "text": "¡LA HA LIADO!",
+    "text": "¡EN DICIEMBRE!",
     "over": "mari"
    },
    "react": [
@@ -36,28 +36,28 @@
   {
    "who": "mari",
    "mode": "whisper",
-   "text": "Pepe, dice Lola que el del bar engaña a su mujer con la del pan.",
-   "at": 9.385,
-   "dur": 3.091,
-   "to": "pepe",
+   "text": "Rosi, dice Lola que hay un nudista congelado en la orilla.",
+   "at": 8.657,
+   "dur": 2.751,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LA DEL PAN!",
-    "over": "pepe"
+    "text": "¡NUDISTA!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Con la del pan? ¡Si la del pan es su mujer!",
-   "at": 12.656,
-   "dur": 2.121,
-   "to": "mari",
+   "text": "¡Qué nudista! Esa toalla es una señal para un barco.",
+   "at": 11.589,
+   "dur": 2.784,
+   "to": "lola",
    "bubble": {
-    "text": "¿SU MUJER?",
-    "over": "mari"
+    "text": "¡UNA SEÑAL!",
+    "over": "lola"
    },
    "react": [
     "lola",
@@ -66,40 +66,51 @@
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Pues con la de los churros. Que siempre le pone dos de más.",
-   "at": 14.957,
-   "dur": 2.75,
-   "to": "pepe",
+   "mode": "whisper",
+   "text": "Contrabando. Por eso la del quinto tiene la terraza tan llena.",
+   "at": 14.902,
+   "dur": 3.023,
+   "to": "mari",
    "bubble": {
-    "text": "¡CHURRERA!",
-    "over": "pepe"
-   }
+    "text": "¡CONTRABANDO!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "A las seis de la mañana, las tres esperaron en la barandilla.",
+   "at": 18.106,
+   "dur": 3.179
   },
   {
    "who": "mari",
    "mode": "whisper",
-   "text": "Y las piedras solo se leen desde arriba. Es para alguien que vuela.",
-   "at": 18.237,
-   "dur": 3.275,
-   "to": "lola",
+   "text": "Mira, sale alguien del portal con bata y una sombrilla.",
+   "at": 21.815,
+   "dur": 2.893,
+   "to": "rosi",
    "bubble": {
-    "text": "¡DESDE ARRIBA!",
-    "over": "lola"
+    "text": "¡AHÍ VIENE!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
+    "rosi",
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡El del bar está liado con una azafata!!",
-   "at": 21.842,
-   "dur": 2.19,
+   "text": "¡¡Es doña Pura, del quinto, y está midiendo la arena con un metro!!",
+   "at": 25.037,
+   "dur": 3.149,
    "bubble": {
-    "text": "¡AZAFATA!",
-    "over": "pepe"
+    "text": "¡CON UN METRO!",
+    "over": "rosi"
    },
    "react": [
     "lola",
@@ -109,70 +120,45 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Lola se puso colorada. Y dijo algo que nadie esperaba.",
-   "at": 24.213,
-   "dur": 3.881
+   "text": "Doña Pura no se baña. Está guardando sitio para agosto.",
+   "at": 28.366,
+   "dur": 3.221
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Las piedras las he puesto yo. Una a una, con el pico. Toda la noche.",
-   "at": 28.273,
-   "dur": 3.545,
-   "to": "pepe",
+   "text": "¡Ocho meses de adelanto! Esa mujer es una profesional.",
+   "at": 31.767,
+   "dur": 2.89,
+   "to": "rosi",
    "bubble": {
-    "text": "¡HA SIDO ELLA!",
-    "over": "pepe"
+    "text": "¡OCHO MESES!",
+    "over": "rosi"
    },
    "react": [
-    "pepe",
-    "mari"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Tú? ¿Y qué me tienes que pedir perdón a mí?",
-   "at": 31.998,
-   "dur": 2.225,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "El churro que te robaron el lunes... no fue una gaviota.",
-   "at": 34.753,
-   "dur": 2.694,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡EL CHURRO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe",
     "mari"
    ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Nueve letras de piedra por un churro. Y aún le sobró una para la tilde.",
-   "at": 37.628,
-   "dur": 3.422,
-   "to": "pepe",
+   "text": "Pues llega tarde. El del tercero clavó su sombrilla en octubre.",
+   "at": 34.837,
+   "dur": 3.217,
+   "to": "lola",
    "bubble": {
-    "text": "¡CON TILDE!",
-    "over": "pepe"
+    "text": "¡EN OCTUBRE!",
+    "over": "lola"
    },
    "react": [
     "lola",
-    "pepe"
+    "rosi"
    ]
   }
  ],
  "outro": {
-  "text": "¿Qué es lo más tonto por lo que has pedido perdón?",
-  "at": 41.43
+  "text": "¿Tú cuánto antes guardarías sitio en la playa?",
+  "at": 38.435
  },
- "duration": 45.23
+ "duration": 42.19
 }
