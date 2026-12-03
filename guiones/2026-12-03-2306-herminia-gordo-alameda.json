@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Herminia aparece en la alameda con abrigo de piel… ¿le ha tocado el Gordo?",
+  "mood": "atardecer",
+  "barrio": "la-alameda",
+  "cast": ["pepe", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En este pueblo nadie gasta un duro… hasta que Herminia salió con abrigo de piel."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen, Herminia lleva abrigo de piel y gafas de sol. En diciembre.", "bubble": "¡DE PIEL!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni, dice Pepe que a Herminia le ha tocado la lotería.", "bubble": "¡LOTERÍA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "¡Qué lotería! Le ha tocado el Gordo entero. Se compra el pueblo.", "bubble": "¡EL GORDO!", "react": ["pepe", "carmen"]},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Y ha encargado un coche rojo. Mañana lo trae un camión.", "bubble": "¡UN CAMIÓN!", "react": ["carmen"]},
+    {"who": "narrador", "text": "Al día siguiente, medio pueblo esperaba en la alameda."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Mira, el camión. Y Herminia baja corriendo con el monedero.", "bubble": "¡AHÍ VIENE!", "react": ["toni", "pepe"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Es el camión de los melones y se ha comprado dos!!", "bubble": "¡DOS MELONES!", "react": ["pepe", "carmen"]},
+    {"who": "narrador", "text": "Herminia vende lotería. Con el rumor, hoy ha vendido todos los décimos."},
+    {"who": "pepe", "to": "toni", "text": "Pues yo le he comprado tres. Por si reparte suerte.", "bubble": "¡TRES!", "react": ["carmen"]},
+    {"who": "toni", "to": "pepe", "text": "Pepe, eres una paloma. ¿Con qué los has pagado?", "bubble": "¿CON QUÉ?", "react": ["carmen"]},
+    {"who": "pepe", "to": "toni", "text": "Con tus migas de todo el mes, Toni.", "bubble": "¡MIS MIGAS!", "react": ["toni", "carmen"]}
+  ],
+  "outro": "¿Tú le habrías comprado un décimo a Herminia?"
+}
