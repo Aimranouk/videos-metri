@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Las sillas del bar de la plaza amanecen en círculo cada mañana",
+  "mood": "noche",
+  "barrio": "plaza-mayor",
+  "cast": ["toni", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, las sillas del bar de la plaza aparecen en círculo. Doce sillas."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen, esto lo he visto en las películas. Es una secta.", "bubble": "¡SECTA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Paco, dice Toni que el camarero se reúne de noche con encapuchados.", "bubble": "¡ENCAPUCHADOS!", "react": ["paco"]},
+    {"who": "paco", "to": "toni", "text": "¿Encapuchados? Yo anoche vi a alguien con bata blanca.", "bubble": "¡BATA BLANCA!", "react": ["toni", "carmen"]},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "¡Hacen experimentos! Por eso el café de ese bar sabe tan raro.", "bubble": "¡EXPERIMENTOS!", "react": ["carmen"]},
+    {"who": "narrador", "text": "Esa noche, las tres se escondieron en la fuente a vigilar."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Ahí viene la bata blanca... ¡y se arrodilla delante de las sillas!", "bubble": "¡DE RODILLAS!", "react": ["toni", "paco"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Es la de la farmacia, y le pide matrimonio a doce sillas!!", "bubble": "¡A LAS SILLAS!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Ensaya cada noche para declararse al camarero. Con público de prueba."},
+    {"who": "toni", "to": "paco", "text": "Pues que se dé prisa. Él ensaya lo mismo en la farmacia.", "bubble": "¡LOS DOS!", "react": ["paco", "carmen"]},
+    {"who": "paco", "to": "toni", "text": "Sí, de rodillas delante de las cajas de tiritas.", "bubble": "¡TIRITAS!"},
+    {"who": "carmen", "to": "toni", "text": "Dos meses ensayando cada uno... y aún no se dan ni los buenos días.", "bubble": "¡NI HOLA!", "react": ["toni", "paco"]}
+  ],
+  "outro": "¿Tú ensayarías la declaración o te lanzarías sin más?"
+}
