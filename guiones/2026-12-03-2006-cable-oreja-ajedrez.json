@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Don Anselmo gana todas las partidas con un cable en la oreja",
+  "group": "Club Ajedrez El Casino ♟️",
+  "theme": "chicle",
+  "members": [
+    {"name": "Benja", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Reyes", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Paquita", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 20:12. En el grupo del club de ajedrez alguien suelta la bomba."},
+    {"who": "Benja", "text": "Don Anselmo lleva veintitrés partidas sin perder. VEINTITRÉS."},
+    {"who": "Reyes", "text": "Y siempre con un cable blanco saliéndole de la oreja. ¿Nadie lo ha visto?", "react": ["Paquita"]},
+    {"who": "Paquita", "text": "Yo sí. Y su nieto se pasa la partida en el bar mirando el móvil."},
+    {"who": "Benja", "text": "¡Le dicta las jugadas! Ese chaval es un ordenador con patas."},
+    {"who": "Reyes", "mode": "deleted", "text": "Yo pondría un detector de metales en la puerta del casino."},
+    {"who": "Paquita", "text": "Hoy me he sentado a su lado y le he quitado el cable."},
+    {"who": "Benja", "mode": "shout", "text": "¡¿Y qué estaba escuchando?!", "react": ["Reyes"]},
+    {"who": "Paquita", "text": "El fútbol del pueblo. Ni sabe cómo se mueve el caballo."},
+    {"who": "Reyes", "text": "¿Y entonces cómo gana veintitrés partidas?"},
+    {"who": "Paquita", "text": "Grita «¡GOL!» de repente y el rival tira la reina del susto."},
+    {"who": "Benja", "text": "Pues mañana me llevo yo una radio. Y una bocina."}
+  ],
+  "outro": "¿Le darías el trofeo a Don Anselmo o lo descalificarías?"
+}
