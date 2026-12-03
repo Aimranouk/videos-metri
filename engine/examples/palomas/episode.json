@@ -1,32 +1,32 @@
 {
- "title": "El campanero esconde una novia en la torre desde hace 40 años",
+ "title": "Aparece «PERDÓNAME» escrito con piedras en el descampado",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
   "lola",
   "mari",
-  "carmen"
+  "pepe"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el casco antiguo sabía lo del campanero... hasta esta tarde.",
+   "text": "Esta mañana, en mitad del descampado, apareció una palabra gigante hecha con piedras: PERDÓNAME.",
    "at": 0.35,
-   "dur": 3.627
+   "dur": 5.291
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari... el campanero tiene una novia escondida en la torre.",
-   "at": 4.507,
-   "dur": 2.664,
+   "text": "Mari... eso lo ha escrito un hombre. Y la ha liado muy gorda.",
+   "at": 6.171,
+   "dur": 2.684,
    "to": "mari",
    "bubble": {
-    "text": "¡NOVIA!",
+    "text": "¡LA HA LIADO!",
     "over": "mari"
    },
    "react": [
@@ -36,28 +36,28 @@
   {
    "who": "mari",
    "mode": "whisper",
-   "text": "Carmen, dice Lola que la tiene allí arriba desde hace cuarenta años.",
-   "at": 7.701,
-   "dur": 3.188,
-   "to": "carmen",
+   "text": "Pepe, dice Lola que el del bar engaña a su mujer con la del pan.",
+   "at": 9.385,
+   "dur": 3.091,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CUARENTA!",
-    "over": "carmen"
+    "text": "¡LA DEL PAN!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Yo le oigo cada mañana. Le dice: buenos días, Remedios.",
-   "at": 11.069,
-   "dur": 3.485,
-   "to": "lola",
+   "text": "¿Con la del pan? ¡Si la del pan es su mujer!",
+   "at": 12.656,
+   "dur": 2.121,
+   "to": "mari",
    "bubble": {
-    "text": "¡REMEDIOS!",
-    "over": "lola"
+    "text": "¿SU MUJER?",
+    "over": "mari"
    },
    "react": [
     "lola",
@@ -65,98 +65,114 @@
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¡Y esta noche se la lleva para siempre! Lo ha dicho él.",
-   "at": 14.734,
-   "dur": 2.535,
-   "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "mari"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "A medianoche, una grúa se paró delante de la torre.",
-   "at": 17.449,
-   "dur": 2.731
-  },
-  {
    "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Se la llevan con una grúa!! ¡¡Remedios pesa media tonelada!!",
-   "at": 20.509,
-   "dur": 2.917,
+   "mode": "normal",
+   "text": "Pues con la de los churros. Que siempre le pone dos de más.",
+   "at": 14.957,
+   "dur": 2.75,
+   "to": "pepe",
    "bubble": {
-    "text": "¡MEDIA TONELADA!",
+    "text": "¡CHURRERA!",
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Y las piedras solo se leen desde arriba. Es para alguien que vuela.",
+   "at": 18.237,
+   "dur": 3.275,
+   "to": "lola",
+   "bubble": {
+    "text": "¡DESDE ARRIBA!",
     "over": "lola"
    },
    "react": [
-    "mari",
-    "carmen"
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡El del bar está liado con una azafata!!",
+   "at": 21.842,
+   "dur": 2.19,
+   "bubble": {
+    "text": "¡AZAFATA!",
+    "over": "pepe"
+   },
+   "react": [
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Remedios era la campana vieja. El campanero se jubila y se la lleva.",
-   "at": 23.607,
-   "dur": 3.925
+   "text": "Entonces Lola se puso colorada. Y dijo algo que nadie esperaba.",
+   "at": 24.213,
+   "dur": 3.881
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Cuarenta años dándole los buenos días. Eso es amor del bueno.",
-   "at": 27.712,
-   "dur": 3.831,
-   "to": "mari",
+   "text": "Las piedras las he puesto yo. Una a una, con el pico. Toda la noche.",
+   "at": 28.273,
+   "dur": 3.545,
+   "to": "pepe",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "mari"
+    "text": "¡HA SIDO ELLA!",
+    "over": "pepe"
    },
    "react": [
+    "pepe",
+    "mari"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Tú? ¿Y qué me tienes que pedir perdón a mí?",
+   "at": 31.998,
+   "dur": 2.225,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "El churro que te robaron el lunes... no fue una gaviota.",
+   "at": 34.753,
+   "dur": 2.694,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡EL CHURRO!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe",
     "mari"
    ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Y ahora quién nos despierta a las siete, Lola?",
-   "at": 31.723,
-   "dur": 2.217,
-   "to": "lola",
+   "text": "Nueve letras de piedra por un churro. Y aún le sobró una para la tilde.",
+   "at": 37.628,
+   "dur": 3.422,
+   "to": "pepe",
    "bubble": {
-    "text": "¿Y AHORA?",
-    "over": "lola"
+    "text": "¡CON TILDE!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Tranquila. La campana nueva es eléctrica... y toca reguetón.",
-   "at": 34.12,
-   "dur": 3.167,
-   "to": "mari",
-   "bubble": {
-    "text": "¡REGUETÓN!",
-    "over": "mari"
-   },
-   "react": [
-    "mari",
-    "carmen"
+    "lola",
+    "pepe"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también te llevarías la campana a casa?",
-  "at": 37.667
+  "text": "¿Qué es lo más tonto por lo que has pedido perdón?",
+  "at": 41.43
  },
- "duration": 41.36
+ "duration": 45.23
 }
