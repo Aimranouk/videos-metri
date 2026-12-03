@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El portal amanece rosa chicle y nadie sabe quién ha sido",
+  "group": "Comunidad Portal 12 🔑",
+  "theme": "noche",
+  "members": [
+    {"name": "Inma", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Bruno", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Luisa", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Fulgencio", "color": "#c77d14", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Siete y cuarto de la mañana. El grupo del portal explota."},
+    {"who": "Inma", "text": "¿Habéis visto el portal? ¡Está ROSA CHICLE!"},
+    {"who": "Doña Luisa", "text": "Bajé a por el pan y casi me desmayo en el felpudo."},
+    {"who": "Bruno", "text": "Anoche a las tres oí una brocha. Ras, ras, ras."},
+    {"who": "Inma", "text": "En la junta votamos beige. Esto es una venganza.", "react": ["Doña Luisa"]},
+    {"who": "Doña Luisa", "text": "El del ático lleva las zapatillas manchadas de rosa. Lo digo y lo sostengo."},
+    {"who": "Bruno", "mode": "shout", "text": "¡¿Y por qué hay purpurina en el ascensor?!", "react": ["Inma"]},
+    {"who": "Inma", "text": "Esto es una investigación. Que nadie toque el pomo."},
+    {"who": "Fulgencio", "mode": "deleted", "text": "Es que en la tienda me dieron el bote equivocado."},
+    {"who": "Doña Luisa", "text": "Fulgencio... eres el presidente. Y lo hemos leído todos.", "react": ["Bruno"]},
+    {"who": "Fulgencio", "text": "Vale. Pero la purpurina fue idea mía y queda precioso."}
+  ],
+  "outro": "¿Tú le dejarías seguir de presidente?"
+}
