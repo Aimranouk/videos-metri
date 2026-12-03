@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Vive sola desde hace 20 años y hoy tiende camisas de hombre",
+  "mood": "atardecer",
+  "barrio": "el-cuarto",
+  "cast": ["pepe", "carmen", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Doña Amparo vive sola desde hace veinte años. Y hoy tiende camisas de hombre."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen... en el balcón de Amparo hay calcetines de caballero.", "bubble": "¡DE CABALLERO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Rosi, Amparo esconde un novio. Y calza un cuarenta y cinco.", "bubble": "¡UN NOVIO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "text": "Pues yo he visto un pijama de rayas. Ese hombre duerme ahí.", "bubble": "¡DUERME AHÍ!", "react": ["pepe", "carmen"]},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Y ahora una corbata de boda. Se casan esta semana a escondidas.", "bubble": "¡BODA SECRETA!", "react": ["carmen"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Amparo se casa en secreto y no nos ha invitado!!", "bubble": "¡ESCÁNDALO!", "react": ["pepe", "rosi"]},
+    {"who": "narrador", "text": "Entonces se abre el balcón de abajo."},
+    {"who": "rosi", "to": "pepe", "text": "Es don Anselmo, el del cuarto. Con un barreño vacío.", "bubble": "¡ANSELMO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Se le rompió la lavadora. Amparo le lava la ropa desde el lunes.", "bubble": "¡LA LAVADORA!", "react": ["carmen", "rosi"]},
+    {"who": "carmen", "text": "O sea, que no hay novio. Que es solo colada.", "bubble": "¿SOLO COLADA?"},
+    {"who": "rosi", "to": "carmen", "text": "Ella le lava las camisas, él le sube el pan. Eso es noviazgo.", "bubble": "¡NOVIAZGO!", "react": ["pepe", "carmen"]}
+  ],
+  "outro": "¿Colada o romance? Dímelo en comentarios."
+}
