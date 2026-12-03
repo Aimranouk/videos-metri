@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La abuela prepara cena para 32 y en la familia somos 9",
+  "group": "Familia Peñalver 🎄",
+  "theme": "cielo",
+  "members": [
+    {"name": "Lucía", "color": "#d6336c", "voz": "chica"},
+    {"name": "Andrés", "color": "#1c7ed6", "voz": "chico"},
+    {"name": "Tía Reme", "color": "#2b8a3e", "voz": "mujer"},
+    {"name": "Abuela Fina", "color": "#e8590c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan tres semanas para Nochebuena. Y en esta familia nadie duerme."},
+    {"who": "Lucía", "text": "He visto la lista de la abuela en la nevera. Cena para treinta y dos."},
+    {"who": "Andrés", "text": "¿Treinta y dos? Si somos nueve. Contando al perro.", "react": ["Tía Reme"]},
+    {"who": "Lucía", "text": "Y abajo pone, subrayado: «Que no se entere la familia»."},
+    {"who": "Tía Reme", "text": "Ayer la vi comprando un mantel de tres metros. Y velas. Muchas velas."},
+    {"who": "Tía Reme", "mode": "deleted", "text": "Yo creo que tiene otra familia. Con nietos más guapos."},
+    {"who": "Andrés", "mode": "shout", "text": "¡¡Ha pedido treinta y dos sillas prestadas a la parroquia!!", "react": ["Lucía", "Tía Reme"]},
+    {"who": "narrador", "text": "Entonces apareció en línea... la abuela."},
+    {"who": "Abuela Fina", "text": "Lo he leído todo. Hasta lo borrado, Reme. La cena es vuestra."},
+    {"who": "Lucía", "text": "¿Nuestra? Abuela, que somos nueve."},
+    {"who": "Abuela Fina", "text": "Por eso. Este año cocináis vosotros. Para los treinta y dos del hogar del jubilado."},
+    {"who": "Abuela Fina", "text": "Yo me siento con mis amigas. Delantales os traéis de casa."}
+  ],
+  "outro": "¿Tú cocinarías para treinta y dos jubilados?"
+}
