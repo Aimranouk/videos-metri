@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La suegra compra un billete solo de ida",
+  "group": "Los de la suegra 🍷",
+  "theme": "chicle",
+  "members": [
+    {"name": "Yoli", "color": "#d6336c", "voz": "chica"},
+    {"name": "Marisa", "color": "#7048e8", "voz": "mujer"},
+    {"name": "Fermín", "color": "#e8590c", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cuatro de la madrugada. La suegra ha hecho algo que no hizo en cuarenta años."},
+    {"who": "Yoli", "text": "Chicos. Mi suegra ha comprado un billete de avión. SOLO DE IDA."},
+    {"who": "Marisa", "text": "¿Doña Reme? ¿La que no sale del pueblo ni en fiestas?", "react": ["Fermín"]},
+    {"who": "Fermín", "text": "Ayer la vi en la peluquería. Se ha puesto mechas. MECHAS."},
+    {"who": "Marisa", "text": "Eso es que se va a vivir fuera. Y nos deja la casa del pueblo."},
+    {"who": "Yoli", "text": "Pues yo me pido el cuarto de la terraza."},
+    {"who": "Fermín", "mode": "deleted", "text": "Y yo el huerto. Y la tele grande. Y la vitrina."},
+    {"who": "Marisa", "mode": "shout", "text": "¡¡Me acaba de escribir ella!! ¡¡Y no se va sola!!", "react": ["Yoli", "Fermín"]},
+    {"who": "Yoli", "text": "¿Cómo que no se va sola? ¿Con quién?"},
+    {"who": "Marisa", "text": "Con Eusebio, el del dominó. Dice que gana siempre y que la hace reír."},
+    {"who": "Marisa", "text": "Y posdata: la casa la ha alquilado. A la madre de Eusebio."}
+  ],
+  "outro": "¿Tú qué te habrías pedido de la casa?"
+}
