@@ -1,0 +1,28 @@
+{
+  "format": "chat",
+  "title": "Ernesto baila salsa con los ojos cerrados. Siempre.",
+  "group": "Salsa de los martes 💃",
+  "theme": "cielo",
+  "members": [
+    {"name": "Maribel", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Toño", "color": "#1971c2", "voz": "hombre"},
+    {"name": "Yaiza", "color": "#7048e8", "voz": "chica"},
+    {"name": "Ernesto", "color": "#2f9e44", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo de la academia de salsa. Llevan un mes viendo algo raro en Ernesto."},
+    {"who": "Maribel", "text": "¿Nadie se ha fijado? Ernesto baila con los ojos cerrados. Siempre."},
+    {"who": "Toño", "text": "Está enamorado de la profe. No puede ni mirarla, de lo que le gusta."},
+    {"who": "Yaiza", "text": "Qué va. Es que no soporta a su pareja de baile."},
+    {"who": "Maribel", "text": "Su pareja de baile soy yo, Yaiza.", "react": ["Yaiza"]},
+    {"who": "Toño", "text": "Yo digo que se sabe la coreografía de memoria. Por chulo."},
+    {"who": "Yaiza", "text": "Hoy ha dado tres vueltas, se ha chocado con la columna y ha seguido."},
+    {"who": "Toño", "mode": "shout", "text": "¡¡Y ha acabado bailando con el perchero y ni se ha enterado!!", "react": ["Maribel"]},
+    {"who": "narrador", "text": "Y entonces, Ernesto escribe."},
+    {"who": "Ernesto", "text": "Soy vigilante de noche. Salgo de trabajar y vengo directo a la academia."},
+    {"who": "Ernesto", "text": "No bailo con los ojos cerrados. Bailo dormido. Desde el primer día."},
+    {"who": "Maribel", "mode": "deleted", "text": "Y yo que pensaba que soñaba conmigo."},
+    {"who": "Ernesto", "text": "Lo he leído, Maribel. Soñaba con el perchero. Ese no me pisa."}
+  ],
+  "outro": "¿Tú has hecho algo medio dormido sin darte cuenta?"
+}
