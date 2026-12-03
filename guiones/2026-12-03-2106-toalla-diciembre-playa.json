@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Una toalla aparece cada mañana en la playa… en diciembre",
+  "mood": "manana",
+  "barrio": "apartamentos-playa",
+  "cast": ["lola", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Diciembre. Playa vacía. Y cada mañana, la misma toalla de flores en primera fila."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, alguien se baña en diciembre. Eso no es normal.", "bubble": "¡EN DICIEMBRE!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi, dice Lola que hay un nudista congelado en la orilla.", "bubble": "¡NUDISTA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "text": "¡Qué nudista! Esa toalla es una señal para un barco.", "bubble": "¡UNA SEÑAL!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Contrabando. Por eso la del quinto tiene la terraza tan llena.", "bubble": "¡CONTRABANDO!", "react": ["mari"]},
+    {"who": "narrador", "text": "A las seis de la mañana, las tres esperaron en la barandilla."},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Mira, sale alguien del portal con bata y una sombrilla.", "bubble": "¡AHÍ VIENE!", "react": ["rosi", "lola"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Es doña Pura, del quinto, y está midiendo la arena con un metro!!", "bubble": "¡CON UN METRO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Doña Pura no se baña. Está guardando sitio para agosto."},
+    {"who": "lola", "to": "rosi", "text": "¡Ocho meses de adelanto! Esa mujer es una profesional.", "bubble": "¡OCHO MESES!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Pues llega tarde. El del tercero clavó su sombrilla en octubre.", "bubble": "¡EN OCTUBRE!", "react": ["lola", "rosi"]}
+  ],
+  "outro": "¿Tú cuánto antes guardarías sitio en la playa?"
+}
