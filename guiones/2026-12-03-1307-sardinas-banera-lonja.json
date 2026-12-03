@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La Ramona compra una caja de sardinas cada mañana en la lonja",
+  "mood": "noche",
+  "barrio": "la-lonja",
+  "cast": ["lola", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Una caja entera de sardinas. Cada mañana. Y la Ramona vive sola con su marido."},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "Pepe... de su ventana salen chapoteos toda la noche.", "bubble": "¡CHAPOTEOS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen, dice Lola que la Ramona llena la bañera de peces.", "bubble": "¡PECES!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "Y alguien canta canciones de marinero. A las tres de la mañana.", "bubble": "¡CANTA!", "react": ["lola", "pepe"]},
+    {"who": "lola", "to": "pepe", "text": "Sardinas, agua y cantos... Eso solo lo hace una cosa.", "bubble": "¿UNA COSA?", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡La Ramona tiene una sirena en la bañera!!", "bubble": "¡SIRENA!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Esa noche, las tres se asomaron a la ventana del baño."},
+    {"who": "carmen", "to": "lola", "text": "No es una sirena. Es Fermín. El marido. Con gorro de lana.", "bubble": "¡FERMÍN!", "react": ["lola", "pepe"]},
+    {"who": "lola", "to": "carmen", "text": "Cuarenta años pescando. Jubilado, en la cama se marea.", "bubble": "¡SE MAREA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "Duerme en la bañera, con un ventilador haciendo olas. Y desayuna sardinas.", "bubble": "¡OLEAJE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "Y la Ramona encantada: por fin tiene la cama entera para ella.", "bubble": "¡CAMA LIBRE!", "react": ["lola", "pepe"]}
+  ],
+  "outro": "¿Tú podrías dormir sin el sonido del mar?"
+}
