@@ -1,47 +1,47 @@
 {
- "title": "El papá nuevo del parque nunca destapa el carrito",
+ "title": "Algo da golpes cada noche dentro del contenedor azul del puerto",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
+  "pepe",
+  "rosi",
   "paco"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el parque infantil hay un carrito que nadie ha visto por dentro.",
+   "text": "A medianoche, en el puerto, el contenedor azul empezó a temblar.",
    "at": 0.35,
-   "dur": 3.431
+   "dur": 3.601
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari... el papá nuevo viene cada mañana y nunca destapa al bebé.",
-   "at": 4.311,
-   "dur": 3.042,
-   "to": "mari",
+   "text": "Rosi... cinco estibadores entran ahí cada noche. Y apagan la luz.",
+   "at": 4.481,
+   "dur": 3.546,
+   "to": "rosi",
    "bubble": {
-    "text": "¡NUNCA!",
-    "over": "mari"
+    "text": "¡CINCO!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Lo he cronometrado. Lo columpia una hora exacta y se va.",
-   "at": 7.533,
-   "dur": 2.858,
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Paco, dice Pepe que ahí dentro esconden algo enorme.",
+   "at": 8.557,
+   "dur": 2.744,
    "to": "paco",
    "bubble": {
-    "text": "¿UNA HORA?",
+    "text": "¿ENORME?",
     "over": "paco"
    },
    "react": [
@@ -50,105 +50,121 @@
   },
   {
    "who": "paco",
-   "mode": "whisper",
-   "text": "Y ayer le cantó una nana... a las once de la mañana.",
-   "at": 10.921,
-   "dur": 2.716,
-   "to": "lola",
+   "mode": "normal",
+   "text": "Yo he oído golpes. Bum, bum, bum. Como algo saltando.",
+   "at": 11.481,
+   "dur": 3.034,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UNA NANA!",
-    "over": "lola"
+    "text": "¡BUM!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe",
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Se acabó. Misión carrito. Vosotros cubridme.",
-   "at": 13.818,
-   "dur": 2.423,
+   "text": "¡Contrabando de canguros! Lo sabía. Lo vi en un documental.",
+   "at": 14.695,
+   "dur": 3.176,
    "bubble": {
-    "text": "MISIÓN",
-    "over": "lola"
+    "text": "¿CANGUROS?",
+    "over": "rosi"
    },
    "react": [
-    "mari",
     "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lola aterrizó en la capota del carrito. Y miró dentro.",
-   "at": 16.42,
-   "dur": 2.681
+   "text": "Pepe se coló por una rendija. Y se le cayó la gorra.",
+   "at": 18.051,
+   "dur": 2.923
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Es un melón!! ¡¡Lleva un melón con gorrito!!",
-   "at": 19.432,
-   "dur": 1.969,
+   "text": "¡¡Llevan tutú!! ¡¡Los cinco estibadores llevan tutú rosa!!",
+   "at": 21.304,
+   "dur": 2.89,
    "bubble": {
-    "text": "¡UN MELÓN!",
-    "over": "lola"
+    "text": "¡TUTÚ!",
+    "over": "pepe"
    },
    "react": [
-    "mari",
+    "rosi",
     "paco"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿Pero qué clase de padre pasea un melón por el parque?",
-   "at": 21.58,
-   "dur": 2.62,
-   "to": "lola"
-  },
-  {
    "who": "narrador",
    "mode": "normal",
-   "text": "El melón llevaba una notita: «Ensayo número cuarenta. El de verdad llega en marzo».",
-   "at": 24.381,
-   "dur": 4.483
+   "text": "Era la clase secreta de ballet del puerto. A oscuras, por vergüenza.",
+   "at": 24.374,
+   "dur": 3.708
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "O sea, que está practicando para ser padre.",
-   "at": 29.043,
-   "dur": 2.245,
-   "to": "mari",
+   "text": "Por eso los golpes. Era el grandote aterrizando de los saltos.",
+   "at": 28.262,
+   "dur": 3.192,
+   "to": "rosi",
    "bubble": {
-    "text": "¡AAAH!",
-    "over": "mari"
+    "text": "¡PLOF!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues practica fatal. Esta mañana se le ha caído el melón y ha llorado él.",
-   "at": 31.468,
-   "dur": 3.665,
+   "text": "Pues el jueves me apunto. Que nadie se entere.",
+   "at": 31.633,
+   "dur": 2.369,
    "bubble": {
-    "text": "¡PLOF!",
-    "over": "lola"
+    "text": "¡ME APUNTO!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
+    "pepe",
+    "paco"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Rosi, que tú no tienes tutú.",
+   "at": 34.183,
+   "dur": 1.667,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Tengo plumas, Pepe. Yo nací para hacer de cisne.",
+   "at": 36.03,
+   "dur": 2.554,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡CISNE!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe",
     "paco"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías mirado dentro del carrito?",
-  "at": 35.513
+  "text": "¿Tú te apuntarías a la clase secreta de ballet?",
+  "at": 38.963
  },
- "duration": 39.23
+ "duration": 42.76
 }
