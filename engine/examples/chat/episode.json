@@ -1,5 +1,5 @@
 {
- "title": "El tío Ramiro deja la casa a quien cuide de Canelo",
+ "title": "La suegra compra un billete solo de ida",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,99 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 22:15. Se lee el testamento del tío Ramiro... por el grupo de los primos.",
+   "text": "Cuatro de la madrugada. La suegra ha hecho algo que no hizo en cuarenta años.",
    "at": 0.35,
-   "dur": 4.626
+   "dur": 4.117
   },
   {
-   "who": "Rocío",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Lo ha dicho el notario: la casa del pueblo, para quien cuide de Canelo.",
-   "at": 5.706,
-   "dur": 3.52
+   "text": "Chicos. Mi suegra ha comprado un billete de avión. SOLO DE IDA.",
+   "at": 5.197,
+   "dur": 2.989
   },
   {
-   "who": "Sergio",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "¿Y quién es Canelo? Si el tío no tenía ni perro.",
-   "at": 9.956,
-   "dur": 2.622
-  },
-  {
-   "who": "Tía Concha",
-   "mode": "normal",
-   "text": "Canelo vive en su cocina desde hace treinta años.",
-   "at": 13.309,
-   "dur": 2.984
-  },
-  {
-   "who": "Rocío",
-   "mode": "normal",
-   "text": "Pues me lo quedo yo. Que tengo jardín y paciencia.",
-   "at": 17.023,
-   "dur": 2.645
-  },
-  {
-   "who": "Sergio",
-   "mode": "deleted",
-   "text": "Yo ya tenía comprador para la casa el lunes.",
-   "at": 20.398,
-   "dur": 2.534
-  },
-  {
-   "who": "Tía Concha",
-   "mode": "normal",
-   "text": "Jardín no necesita. Harina, agua templada y cariño los domingos.",
-   "at": 23.663,
-   "dur": 4.066
-  },
-  {
-   "who": "Sergio",
-   "mode": "shout",
-   "text": "¡¿Canelo es la MASA MADRE del tío?!",
-   "at": 28.609,
-   "dur": 2.091,
+   "text": "¿Doña Reme? ¿La que no sale del pueblo ni en fiestas?",
+   "at": 8.917,
+   "dur": 2.667,
    "react": [
-    "Rocío"
+    "Fermín"
    ]
   },
   {
-   "who": "Rocío",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Concha... ¿por qué tu pan sabe igual que el del tío desde hace un año?",
-   "at": 31.43,
-   "dur": 3.2
+   "text": "Ayer la vi en la peluquería. Se ha puesto mechas. MECHAS.",
+   "at": 12.313,
+   "dur": 3.093
   },
   {
-   "who": "Tía Concha",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "Porque Canelo vive en mi horno desde el verano. Y las llaves, en mi bolso.",
-   "at": 35.359,
-   "dur": 4.107
+   "text": "Eso es que se va a vivir fuera. Y nos deja la casa del pueblo.",
+   "at": 16.137,
+   "dur": 3.307
+  },
+  {
+   "who": "Yoli",
+   "mode": "normal",
+   "text": "Pues yo me pido el cuarto de la terraza.",
+   "at": 20.173,
+   "dur": 2.066
+  },
+  {
+   "who": "Fermín",
+   "mode": "deleted",
+   "text": "Y yo el huerto. Y la tele grande. Y la vitrina.",
+   "at": 22.969,
+   "dur": 2.539
+  },
+  {
+   "who": "Marisa",
+   "mode": "shout",
+   "text": "¡¡Me acaba de escribir ella!! ¡¡Y no se va sola!!",
+   "at": 26.388,
+   "dur": 2.325,
+   "react": [
+    "Yoli",
+    "Fermín"
+   ]
+  },
+  {
+   "who": "Yoli",
+   "mode": "normal",
+   "text": "¿Cómo que no se va sola? ¿Con quién?",
+   "at": 29.443,
+   "dur": 1.849
+  },
+  {
+   "who": "Marisa",
+   "mode": "normal",
+   "text": "Con Eusebio, el del dominó. Dice que gana siempre y que la hace reír.",
+   "at": 32.022,
+   "dur": 3.627
+  },
+  {
+   "who": "Marisa",
+   "mode": "normal",
+   "text": "Y posdata: la casa la ha alquilado. A la madre de Eusebio.",
+   "at": 36.379,
+   "dur": 3.115
   }
  ],
  "outro": {
-  "text": "¿Tú cuidarías de una masa madre por una casa?",
-  "at": 39.847
+  "text": "¿Tú qué te habrías pedido de la casa?",
+  "at": 39.874
  },
- "duration": 43.56,
- "group": "Primos Galindo 🌳",
- "theme": "noche",
+ "duration": 43.08,
+ "group": "Los de la suegra 🍷",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Rocío",
-   "color": "#d9468f",
+   "name": "Yoli",
+   "color": "#d6336c",
+   "voz": "chica"
+  },
+  {
+   "name": "Marisa",
+   "color": "#7048e8",
    "voz": "mujer"
   },
   {
-   "name": "Sergio",
-   "color": "#2f7fd6",
+   "name": "Fermín",
+   "color": "#e8590c",
    "voz": "hombre"
-  },
-  {
-   "name": "Tía Concha",
-   "color": "#1f9a6e",
-   "voz": "abuela"
   }
  ]
 }
