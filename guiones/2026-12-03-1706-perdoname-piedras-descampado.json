@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Aparece «PERDÓNAME» escrito con piedras en el descampado",
+  "mood": "manana",
+  "barrio": "el-descampado",
+  "cast": ["lola", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana, en mitad del descampado, apareció una palabra gigante hecha con piedras: PERDÓNAME."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... eso lo ha escrito un hombre. Y la ha liado muy gorda.", "bubble": "¡LA HA LIADO!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pepe, dice Lola que el del bar engaña a su mujer con la del pan.", "bubble": "¡LA DEL PAN!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "text": "¿Con la del pan? ¡Si la del pan es su mujer!", "bubble": "¿SU MUJER?", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "pepe", "text": "Pues con la de los churros. Que siempre le pone dos de más.", "bubble": "¡CHURRERA!"},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Y las piedras solo se leen desde arriba. Es para alguien que vuela.", "bubble": "¡DESDE ARRIBA!", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡El del bar está liado con una azafata!!", "bubble": "¡AZAFATA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces Lola se puso colorada. Y dijo algo que nadie esperaba."},
+    {"who": "lola", "to": "pepe", "text": "Las piedras las he puesto yo. Una a una, con el pico. Toda la noche.", "bubble": "¡HA SIDO ELLA!", "react": ["pepe", "mari"]},
+    {"who": "pepe", "to": "lola", "text": "¿Tú? ¿Y qué me tienes que pedir perdón a mí?"},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "El churro que te robaron el lunes... no fue una gaviota.", "bubble": "¡EL CHURRO!", "react": ["pepe", "mari"]},
+    {"who": "mari", "to": "pepe", "text": "Nueve letras de piedra por un churro. Y aún le sobró una para la tilde.", "bubble": "¡CON TILDE!", "react": ["lola", "pepe"]}
+  ],
+  "outro": "¿Qué es lo más tonto por lo que has pedido perdón?"
+}
