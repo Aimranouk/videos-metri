@@ -1,67 +1,47 @@
 {
- "title": "El del chalet 9 levantó una valla de 3 metros en una noche",
+ "title": "El papá nuevo del parque nunca destapa el carrito",
  "subtitle": null,
  "mood": "manana",
  "handle": null,
  "cast": [
-  "pepe",
-  "carmen",
+  "lola",
+  "mari",
   "paco"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ayer la urba tenía vallitas blancas de un metro. Hoy el nueve tiene una de tres.",
+   "text": "En el parque infantil hay un carrito que nadie ha visto por dentro.",
    "at": 0.35,
-   "dur": 4.285
+   "dur": 3.431
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen... el del nueve la ha levantado él solo. De madrugada.",
-   "at": 5.165,
-   "dur": 3.107,
-   "to": "carmen",
+   "text": "Mari... el papá nuevo viene cada mañana y nunca destapa al bebé.",
+   "at": 4.311,
+   "dur": 3.042,
+   "to": "mari",
    "bubble": {
-    "text": "¡DE NOCHE!",
-    "over": "carmen"
+    "text": "¡NUNCA!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Paco, nadie pone tres metros de valla por gusto. Ese esconde algo.",
-   "at": 8.453,
-   "dur": 3.956,
+   "text": "Lo he cronometrado. Lo columpia una hora exacta y se va.",
+   "at": 7.533,
+   "dur": 2.858,
    "to": "paco",
    "bubble": {
-    "text": "ESCONDE ALGO",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y ha comprado un candado enorme. Y una cámara. Y un perro de plástico.",
-   "at": 12.589,
-   "dur": 3.488,
-   "to": "pepe"
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Dicen que por las noches cava. Un agujero así de grande.",
-   "at": 16.607,
-   "dur": 3.128,
-   "to": "paco",
-   "bubble": {
-    "text": "¡UN AGUJERO!",
+    "text": "¿UNA HORA?",
     "over": "paco"
    },
    "react": [
@@ -69,69 +49,106 @@
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Un túnel, Paco. Hasta la sucursal del banco de la plaza.",
-   "at": 19.915,
-   "dur": 3.168,
-   "to": "paco"
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Y ayer le cantó una nana... a las once de la mañana.",
+   "at": 10.921,
+   "dur": 2.716,
+   "to": "lola",
+   "bubble": {
+    "text": "¡UNA NANA!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
   },
   {
-   "who": "paco",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Se acabó. Misión carrito. Vosotros cubridme.",
+   "at": 13.818,
+   "dur": 2.423,
+   "bubble": {
+    "text": "MISIÓN",
+    "over": "lola"
+   },
+   "react": [
+    "mari",
+    "paco"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Lola aterrizó en la capota del carrito. Y miró dentro.",
+   "at": 16.42,
+   "dur": 2.681
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡El del nueve está preparando el atraco del siglo!!",
-   "at": 23.413,
-   "dur": 2.362,
+   "text": "¡¡Es un melón!! ¡¡Lleva un melón con gorrito!!",
+   "at": 19.432,
+   "dur": 1.969,
    "bubble": {
-    "text": "¡ATRACO!",
-    "over": "paco"
+    "text": "¡UN MELÓN!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "carmen"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Pepe se asoma por encima de la valla. Y se le cae la gorra.",
-   "at": 25.955,
-   "dur": 3.132
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "No hay túnel. Hay un huerto de fresas. Y un cartel: «Paloma lila, te estoy viendo».",
-   "at": 29.267,
-   "dur": 4.053
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Carmen... ¿tú no traías cada mañana unas fresas riquísimas?",
-   "at": 33.501,
-   "dur": 3.255,
-   "to": "carmen",
-   "bubble": {
-    "text": "¿CARMEN?",
-    "over": "carmen"
-   },
-   "react": [
+    "mari",
     "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Eran de un amigo. Un amigo con huerto. Y con valla bajita, hasta ayer.",
-   "at": 36.935,
-   "dur": 3.759,
-   "to": "pepe"
+   "text": "¿Pero qué clase de padre pasea un melón por el parque?",
+   "at": 21.58,
+   "dur": 2.62,
+   "to": "lola"
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "El melón llevaba una notita: «Ensayo número cuarenta. El de verdad llega en marzo».",
+   "at": 24.381,
+   "dur": 4.483
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "O sea, que está practicando para ser padre.",
+   "at": 29.043,
+   "dur": 2.245,
+   "to": "mari",
+   "bubble": {
+    "text": "¡AAAH!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues practica fatal. Esta mañana se le ha caído el melón y ha llorado él.",
+   "at": 31.468,
+   "dur": 3.665,
+   "bubble": {
+    "text": "¡PLOF!",
+    "over": "lola"
+   },
+   "react": [
+    "mari",
+    "paco"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú también le habrías puesto la valla a Carmen?",
-  "at": 41.074
+  "text": "¿Tú también habrías mirado dentro del carrito?",
+  "at": 35.513
  },
- "duration": 44.71
+ "duration": 39.23
 }
