@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El jefe le habla al ficus diez minutos cada mañana",
+  "group": "Oficina 2ª planta 🖨️",
+  "theme": "noche",
+  "members": [
+    {"name": "Lorena", "color": "#e8590c", "voz": "chica"},
+    {"name": "Agustín", "color": "#1c7ed6", "voz": "hombre"},
+    {"name": "Pili", "color": "#c2255c", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, nueve menos ocho de la mañana. Grupo de la oficina. Y el jefe no está en el grupo."},
+    {"who": "Lorena", "text": "Chicos, el jefe le habla al ficus. Todas las mañanas. Diez minutos."},
+    {"who": "Agustín", "text": "Normal. Es la única de la planta que no le lleva la contraria."},
+    {"who": "Pili", "text": "Hoy le ha dicho al ficus: «Tú eres la única que me entiende».", "react": ["Lorena"]},
+    {"who": "Agustín", "text": "Pues dentro del ficus hay un micrófono. Nos está espiando."},
+    {"who": "Lorena", "text": "Por eso ascendieron a Ramírez. Hablaba bien del jefe al lado de la maceta."},
+    {"who": "Pili", "mode": "shout", "text": "¡¡Me ha pillado mirando y ha tapado el ficus con su chaqueta!!", "react": ["Agustín"]},
+    {"who": "narrador", "text": "A las nueve, Lorena entra en el despacho con unas fotocopias."},
+    {"who": "Lorena", "text": "Detrás del ficus hay una tablet. Clase de italiano. Con una profe de Nápoles.", "react": ["Pili"]},
+    {"who": "Lorena", "text": "Lo de «eres la única que me entiende» era la frase del ejercicio."},
+    {"who": "Pili", "mode": "deleted", "text": "Yo ya se lo había contado a todo Recursos Humanos."},
+    {"who": "Lorena", "text": "Y ahora en la pantalla pone: «Lección dos: le pettegole». Las cotillas, Pili."}
+  ],
+  "outro": "¿Tú con quién practicarías un idioma sin pasar vergüenza?"
+}
