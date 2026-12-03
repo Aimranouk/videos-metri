@@ -1,0 +1,28 @@
+{
+  "format": "chat",
+  "title": "La maleta de Celes ronca en el autobús de la excursión",
+  "group": "Excursión Hogar del Jubilado 🚌",
+  "theme": "chicle",
+  "members": [
+    {"name": "Visi", "color": "#c2255c", "voz": "abuela"},
+    {"name": "Luciano", "color": "#1864ab", "voz": "abuelo"},
+    {"name": "Sole", "color": "#2b8a3e", "voz": "mujer"},
+    {"name": "Celes", "color": "#e8590c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Seis de la mañana. El autobús de la excursión sale en una hora. Y algo ronca dentro."},
+    {"who": "Visi", "text": "¿Habéis visto la maleta de Celes? Han hecho falta dos para subirla."},
+    {"who": "Luciano", "text": "Y ronca. Os lo juro. La maleta ronca."},
+    {"who": "Sole", "text": "Luciano, serán los frenos del autobús."},
+    {"who": "Luciano", "text": "Los frenos no dicen: Celes, apaga la luz."},
+    {"who": "Visi", "text": "Su Anselmo no tenía plaza. Se quedó en lista de espera."},
+    {"who": "Sole", "text": "¿Me estáis diciendo que lleva al marido en la maleta?", "react": ["Visi"]},
+    {"who": "Luciano", "mode": "shout", "text": "¡¡La maleta acaba de estornudar!!", "react": ["Sole"]},
+    {"who": "narrador", "text": "Y entonces, Celes escribe desde el asiento del fondo."},
+    {"who": "Celes", "text": "Es un altavoz. Con cincuenta años de ronquidos de Anselmo grabados."},
+    {"who": "Celes", "text": "Sin sus ronquidos no pego ojo. El estornudo es la versión de invierno."},
+    {"who": "Visi", "mode": "deleted", "text": "Pues yo ya le había guardado a Anselmo el sitio de mi lado."},
+    {"who": "Celes", "text": "Lo he visto, Visi. Anselmo se queda en casa. Durmiendo sin codazos."}
+  ],
+  "outro": "¿Tú podrías dormir sin los ronquidos de alguien?"
+}
