@@ -1,5 +1,5 @@
 {
- "title": "La suegra compra un billete solo de ida",
+ "title": "Desaparece la calabaza de 80 kilos del huerto",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuatro de la madrugada. La suegra ha hecho algo que no hizo en cuarenta años.",
+   "text": "Huerto municipal, seis de la mañana. Herminia escribe en el grupo.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 3.52
   },
   {
-   "who": "Yoli",
+   "who": "Herminia",
    "mode": "normal",
-   "text": "Chicos. Mi suegra ha comprado un billete de avión. SOLO DE IDA.",
-   "at": 5.197,
-   "dur": 2.989
+   "text": "¡Me han robado la calabaza gorda! La de ochenta kilos.",
+   "at": 4.6,
+   "dur": 3.118
   },
   {
-   "who": "Marisa",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "¿Doña Reme? ¿La que no sale del pueblo ni en fiestas?",
-   "at": 8.917,
-   "dur": 2.667,
-   "react": [
-    "Fermín"
-   ]
-  },
-  {
-   "who": "Fermín",
-   "mode": "normal",
-   "text": "Ayer la vi en la peluquería. Se ha puesto mechas. MECHAS.",
-   "at": 12.313,
-   "dur": 3.093
-  },
-  {
-   "who": "Marisa",
-   "mode": "normal",
-   "text": "Eso es que se va a vivir fuera. Y nos deja la casa del pueblo.",
-   "at": 16.137,
-   "dur": 3.307
-  },
-  {
-   "who": "Yoli",
-   "mode": "normal",
-   "text": "Pues yo me pido el cuarto de la terraza.",
-   "at": 20.173,
-   "dur": 2.066
-  },
-  {
-   "who": "Fermín",
-   "mode": "deleted",
-   "text": "Y yo el huerto. Y la tele grande. Y la vitrina.",
-   "at": 22.969,
+   "text": "¿Ochenta kilos? Eso no se lo lleva uno solo.",
+   "at": 8.448,
    "dur": 2.539
   },
   {
-   "who": "Marisa",
-   "mode": "shout",
-   "text": "¡¡Me acaba de escribir ella!! ¡¡Y no se va sola!!",
-   "at": 26.388,
-   "dur": 2.325,
+   "who": "Sonia",
+   "mode": "normal",
+   "text": "Hay marcas de carretilla hasta la puerta. Esto es una banda.",
+   "at": 11.717,
+   "dur": 3.133
+  },
+  {
+   "who": "Herminia",
+   "mode": "normal",
+   "text": "Y anoche vi una linterna moviéndose entre los tomates.",
+   "at": 15.58,
+   "dur": 3.16,
    "react": [
-    "Yoli",
-    "Fermín"
+    "Jorge"
    ]
   },
   {
-   "who": "Yoli",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "¿Cómo que no se va sola? ¿Con quién?",
-   "at": 29.443,
-   "dur": 1.849
+   "text": "Tengo una cámara en el cobertizo. Voy a mirar la grabación.",
+   "at": 19.47,
+   "dur": 3.312
   },
   {
-   "who": "Marisa",
-   "mode": "normal",
-   "text": "Con Eusebio, el del dominó. Dice que gana siempre y que la hace reír.",
-   "at": 32.022,
-   "dur": 3.627
+   "who": "Jorge",
+   "mode": "shout",
+   "text": "¡¡Es un señor en pijama de dinosaurio empujando la calabaza!!",
+   "at": 23.661,
+   "dur": 3.264,
+   "react": [
+    "Herminia",
+    "Sonia"
+   ]
   },
   {
-   "who": "Marisa",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "Y posdata: la casa la ha alquilado. A la madre de Eusebio.",
-   "at": 36.379,
-   "dur": 3.115
+   "text": "¿Pijama de dinosaurio? Solo conozco a uno en este huerto...",
+   "at": 27.655,
+   "dur": 3.168
+  },
+  {
+   "who": "Pascual",
+   "mode": "deleted",
+   "text": "Yo anoche dormí del tirón, lo juro.",
+   "at": 31.554,
+   "dur": 2.301
+  },
+  {
+   "who": "Pascual",
+   "mode": "normal",
+   "text": "Vale, fui yo. La presenté al concurso del pueblo de al lado.",
+   "at": 34.585,
+   "dur": 3.662
+  },
+  {
+   "who": "Pascual",
+   "mode": "normal",
+   "text": "Y ha ganado. Herminia, el premio es tuyo: un jamón entero.",
+   "at": 38.977,
+   "dur": 3.473
+  },
+  {
+   "who": "Herminia",
+   "mode": "normal",
+   "text": "Pascual... la próxima vez llévate también las acelgas.",
+   "at": 43.18,
+   "dur": 3.081
   }
  ],
  "outro": {
-  "text": "¿Tú qué te habrías pedido de la casa?",
-  "at": 39.874
+  "text": "¿Perdonarías a Pascual por un jamón?",
+  "at": 46.641
  },
- "duration": 43.08,
- "group": "Los de la suegra 🍷",
- "theme": "chicle",
+ "duration": 50.0,
+ "group": "Huerto Las Eras 🥕",
+ "theme": "noche",
  "members": [
   {
-   "name": "Yoli",
-   "color": "#d6336c",
-   "voz": "chica"
+   "name": "Herminia",
+   "color": "#d9822b",
+   "voz": "abuela"
   },
   {
-   "name": "Marisa",
-   "color": "#7048e8",
+   "name": "Jorge",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Sonia",
+   "color": "#1f8f6a",
    "voz": "mujer"
   },
   {
-   "name": "Fermín",
-   "color": "#e8590c",
-   "voz": "hombre"
+   "name": "Pascual",
+   "color": "#9b4dca",
+   "voz": "abuelo"
   }
  ]
 }
