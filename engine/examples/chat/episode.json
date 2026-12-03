@@ -1,5 +1,5 @@
 {
- "title": "La maleta de Celes ronca en el autobús de la excursión",
+ "title": "Ernesto baila salsa con los ojos cerrados. Siempre.",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,128 +10,128 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Seis de la mañana. El autobús de la excursión sale en una hora. Y algo ronca dentro.",
+   "text": "Grupo de la academia de salsa. Llevan un mes viendo algo raro en Ernesto.",
    "at": 0.35,
-   "dur": 4.47
+   "dur": 4.045
   },
   {
-   "who": "Visi",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "¿Habéis visto la maleta de Celes? Han hecho falta dos para subirla.",
-   "at": 5.55,
-   "dur": 3.841
+   "text": "¿Nadie se ha fijado? Ernesto baila con los ojos cerrados. Siempre.",
+   "at": 5.125,
+   "dur": 3.392
   },
   {
-   "who": "Luciano",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Y ronca. Os lo juro. La maleta ronca.",
-   "at": 10.121,
-   "dur": 2.43
+   "text": "Está enamorado de la profe. No puede ni mirarla, de lo que le gusta.",
+   "at": 9.247,
+   "dur": 3.648
   },
   {
-   "who": "Sole",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "Luciano, serán los frenos del autobús.",
-   "at": 13.281,
-   "dur": 2.103
+   "text": "Qué va. Es que no soporta a su pareja de baile.",
+   "at": 13.625,
+   "dur": 2.37
   },
   {
-   "who": "Luciano",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "Los frenos no dicen: Celes, apaga la luz.",
-   "at": 16.114,
-   "dur": 2.485
-  },
-  {
-   "who": "Visi",
-   "mode": "normal",
-   "text": "Su Anselmo no tenía plaza. Se quedó en lista de espera.",
-   "at": 19.329,
-   "dur": 3.337
-  },
-  {
-   "who": "Sole",
-   "mode": "normal",
-   "text": "¿Me estáis diciendo que lleva al marido en la maleta?",
-   "at": 23.396,
-   "dur": 2.707,
+   "text": "Su pareja de baile soy yo, Yaiza.",
+   "at": 16.725,
+   "dur": 1.899,
    "react": [
-    "Visi"
+    "Yaiza"
    ]
   },
   {
-   "who": "Luciano",
+   "who": "Toño",
+   "mode": "normal",
+   "text": "Yo digo que se sabe la coreografía de memoria. Por chulo.",
+   "at": 19.354,
+   "dur": 3.051
+  },
+  {
+   "who": "Yaiza",
+   "mode": "normal",
+   "text": "Hoy ha dado tres vueltas, se ha chocado con la columna y ha seguido.",
+   "at": 23.135,
+   "dur": 3.266
+  },
+  {
+   "who": "Toño",
    "mode": "shout",
-   "text": "¡¡La maleta acaba de estornudar!!",
-   "at": 26.983,
-   "dur": 1.895,
+   "text": "¡¡Y ha acabado bailando con el perchero y ni se ha enterado!!",
+   "at": 27.281,
+   "dur": 2.975,
    "react": [
-    "Sole"
+    "Maribel"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, Celes escribe desde el asiento del fondo.",
-   "at": 29.058,
-   "dur": 2.856
+   "text": "Y entonces, Ernesto escribe.",
+   "at": 30.436,
+   "dur": 1.749
   },
   {
-   "who": "Celes",
+   "who": "Ernesto",
    "mode": "normal",
-   "text": "Es un altavoz. Con cincuenta años de ronquidos de Anselmo grabados.",
-   "at": 32.644,
-   "dur": 3.806
+   "text": "Soy vigilante de noche. Salgo de trabajar y vengo directo a la academia.",
+   "at": 32.915,
+   "dur": 4.488
   },
   {
-   "who": "Celes",
+   "who": "Ernesto",
    "mode": "normal",
-   "text": "Sin sus ronquidos no pego ojo. El estornudo es la versión de invierno.",
-   "at": 37.18,
-   "dur": 4.188
+   "text": "No bailo con los ojos cerrados. Bailo dormido. Desde el primer día.",
+   "at": 38.133,
+   "dur": 4.083
   },
   {
-   "who": "Visi",
+   "who": "Maribel",
    "mode": "deleted",
-   "text": "Pues yo ya le había guardado a Anselmo el sitio de mi lado.",
-   "at": 42.098,
-   "dur": 3.391
+   "text": "Y yo que pensaba que soñaba conmigo.",
+   "at": 42.946,
+   "dur": 2.176
   },
   {
-   "who": "Celes",
+   "who": "Ernesto",
    "mode": "normal",
-   "text": "Lo he visto, Visi. Anselmo se queda en casa. Durmiendo sin codazos.",
-   "at": 46.218,
-   "dur": 3.914
+   "text": "Lo he leído, Maribel. Soñaba con el perchero. Ese no me pisa.",
+   "at": 45.852,
+   "dur": 3.675
   }
  ],
  "outro": {
-  "text": "¿Tú podrías dormir sin los ronquidos de alguien?",
-  "at": 50.512
+  "text": "¿Tú has hecho algo medio dormido sin darte cuenta?",
+  "at": 49.907
  },
- "duration": 54.2,
- "group": "Excursión Hogar del Jubilado 🚌",
- "theme": "chicle",
+ "duration": 53.86,
+ "group": "Salsa de los martes 💃",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Visi",
-   "color": "#c2255c",
-   "voz": "abuela"
-  },
-  {
-   "name": "Luciano",
-   "color": "#1864ab",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Sole",
-   "color": "#2b8a3e",
+   "name": "Maribel",
+   "color": "#d6336c",
    "voz": "mujer"
   },
   {
-   "name": "Celes",
-   "color": "#e8590c",
-   "voz": "abuela"
+   "name": "Toño",
+   "color": "#1971c2",
+   "voz": "hombre"
+  },
+  {
+   "name": "Yaiza",
+   "color": "#7048e8",
+   "voz": "chica"
+  },
+  {
+   "name": "Ernesto",
+   "color": "#2f9e44",
+   "voz": "abuelo"
   }
  ]
 }
