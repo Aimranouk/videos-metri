@@ -1,0 +1,22 @@
+{
+  "format": "chat",
+  "title": "El conductor se desvía cada día a la misma pastelería",
+  "group": "Bus de las 7:15 🚌",
+  "theme": "menta",
+  "members": [{"name": "Pura", "color": "#c2410c", "voz": "abuela"}, {"name": "Dani", "color": "#2d7be0", "voz": "chico"}, {"name": "Montse", "color": "#9b3fd1", "voz": "mujer"}],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 7:42. El autobús de las siete y cuarto se desvía. Otra vez."},
+    {"who": "Montse", "text": "Tercer día que el conductor se sale de la ruta. Y para en la misma pastelería."},
+    {"who": "Pura", "text": "Yo lo he visto. Entra, sale a los cinco minutos... sonriendo de oreja a oreja.", "react": ["Dani"]},
+    {"who": "Dani", "text": "Cinco minutos y sonriendo. Eso es amor, señoras."},
+    {"who": "Montse", "text": "La pastelera es viuda. Y le guarda el cruasán más grande. Lo he visto yo."},
+    {"who": "Pura", "mode": "deleted", "text": "Dicen que en primavera se casan y él deja la línea."},
+    {"who": "Dani", "mode": "shout", "text": "¡¿Nos quitan al único conductor que te espera si vas corriendo?!", "react": ["Montse"]},
+    {"who": "narrador", "text": "Al día siguiente, Pura se bajó en la pastelería. Y lo siguió hasta dentro."},
+    {"who": "Pura", "text": "Chicas, ya lo sé todo. No hay amor. Hay baño.", "react": ["Dani", "Montse"]},
+    {"who": "Pura", "text": "Es el único váter limpio de toda la ruta. El cruasán lo compra por educación."},
+    {"who": "Montse", "text": "¿Y la sonrisa de oreja a oreja?"},
+    {"who": "Pura", "text": "Hija, tú sal de un baño después de cuarenta paradas aguantando."}
+  ],
+  "outro": "¿Tú también tienes un baño de confianza?"
+}
