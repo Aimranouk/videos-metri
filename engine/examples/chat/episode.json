@@ -1,5 +1,5 @@
 {
- "title": "Grupo secreto para el cumple de Nines… y Nines lo lee todo",
+ "title": "El portal amanece rosa chicle y nadie sabe quién ha sido",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,126 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 21:14. Grupo secreto para los cuarenta de Nines. Nadie puede saber nada.",
+   "text": "Siete y cuarto de la mañana. El grupo del portal explota.",
    "at": 0.35,
-   "dur": 4.882
+   "dur": 3.155
   },
   {
-   "who": "Rebeca",
+   "who": "Inma",
    "mode": "normal",
-   "text": "Alerta. Nines me ha preguntado qué hago el sábado.",
-   "at": 5.962,
-   "dur": 2.581
+   "text": "¿Habéis visto el portal? ¡Está ROSA CHICLE!",
+   "at": 4.235,
+   "dur": 2.261
   },
   {
-   "who": "Quique",
+   "who": "Doña Luisa",
    "mode": "normal",
-   "text": "¿Y qué le has dicho? Dime que nada raro.",
-   "at": 9.273,
-   "dur": 2.219
+   "text": "Bajé a por el pan y casi me desmayo en el felpudo.",
+   "at": 7.226,
+   "dur": 2.989
   },
   {
-   "who": "Rebeca",
+   "who": "Bruno",
    "mode": "normal",
-   "text": "Que tengo dentista. Un sábado. A las nueve de la noche.",
-   "at": 12.222,
-   "dur": 3.005,
+   "text": "Anoche a las tres oí una brocha. Ras, ras, ras.",
+   "at": 10.945,
+   "dur": 2.771
+  },
+  {
+   "who": "Inma",
+   "mode": "normal",
+   "text": "En la junta votamos beige. Esto es una venganza.",
+   "at": 14.446,
+   "dur": 2.709,
    "react": [
-    "Quique"
+    "Doña Luisa"
    ]
   },
   {
-   "who": "Toñi",
+   "who": "Doña Luisa",
    "mode": "normal",
-   "text": "Pues a mí me ha pedido el teléfono del de los globos.",
-   "at": 15.956,
-   "dur": 2.963,
-   "react": [
-    "Rebeca",
-    "Quique"
-   ]
+   "text": "El del ático lleva las zapatillas manchadas de rosa. Lo digo y lo sostengo.",
+   "at": 17.886,
+   "dur": 4.596
   },
   {
-   "who": "Quique",
-   "mode": "deleted",
-   "text": "Yo le conté lo de la tarta sin querer. Perdón.",
-   "at": 19.65,
-   "dur": 2.557
-  },
-  {
-   "who": "Toñi",
-   "mode": "normal",
-   "text": "Quique, hijo, lo hemos leído todos.",
-   "at": 22.937,
-   "dur": 2.137
-  },
-  {
-   "who": "Rebeca",
+   "who": "Bruno",
    "mode": "shout",
-   "text": "¡¡Nines está escribiendo en ESTE grupo!!",
-   "at": 25.953,
-   "dur": 1.877,
+   "text": "¡¿Y por qué hay purpurina en el ascensor?!",
+   "at": 23.361,
+   "dur": 1.966,
    "react": [
-    "Toñi",
-    "Quique"
+    "Inma"
    ]
   },
   {
-   "who": "Nines",
+   "who": "Inma",
    "mode": "normal",
-   "text": "Hola. Llevo aquí tres semanas. Me metió Quique el primer día.",
-   "at": 28.561,
-   "dur": 3.066
+   "text": "Esto es una investigación. Que nadie toque el pomo.",
+   "at": 26.057,
+   "dur": 2.709
   },
   {
-   "who": "Nines",
-   "mode": "normal",
-   "text": "He cambiado la tarta, el DJ y el restaurante. De nada.",
-   "at": 32.356,
-   "dur": 3.099
+   "who": "Fulgencio",
+   "mode": "deleted",
+   "text": "Es que en la tienda me dieron el bote equivocado.",
+   "at": 29.496,
+   "dur": 2.774
   },
   {
-   "who": "Toñi",
+   "who": "Doña Luisa",
    "mode": "normal",
-   "text": "¿Y entonces qué sorpresa te damos, criatura?",
-   "at": 36.185,
-   "dur": 2.731
+   "text": "Fulgencio... eres el presidente. Y lo hemos leído todos.",
+   "at": 33.0,
+   "dur": 3.337,
+   "react": [
+    "Bruno"
+   ]
   },
   {
-   "who": "Nines",
+   "who": "Fulgencio",
    "mode": "normal",
-   "text": "Tranquilos. Llevo desde el martes ensayando la cara de sorpresa.",
-   "at": 39.646,
-   "dur": 3.362
+   "text": "Vale. Pero la purpurina fue idea mía y queda precioso.",
+   "at": 37.067,
+   "dur": 3.196
   }
  ],
  "outro": {
-  "text": "¿Tú habrías salido del grupo o te habrías quedado callada?",
-  "at": 43.388
+  "text": "¿Tú le dejarías seguir de presidente?",
+  "at": 40.643
  },
- "duration": 47.72,
- "group": "Sorpresa cuarenta Nines",
- "theme": "cielo",
+ "duration": 43.85,
+ "group": "Comunidad Portal 12 🔑",
+ "theme": "noche",
  "members": [
   {
-   "name": "Rebeca",
-   "color": "#d2453b",
+   "name": "Inma",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Quique",
+   "name": "Bruno",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "chico"
   },
   {
-   "name": "Toñi",
+   "name": "Doña Luisa",
    "color": "#1f8f6a",
    "voz": "abuela"
   },
   {
-   "name": "Nines",
-   "color": "#9b4fd1",
-   "voz": "chica"
+   "name": "Fulgencio",
+   "color": "#c77d14",
+   "voz": "abuelo"
   }
  ]
 }
