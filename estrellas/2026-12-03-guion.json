@@ -1,0 +1,26 @@
+{
+  "title": "Saturno se ha quitado el anillo… ¿o no?",
+  "slug": "orbita",
+  "voces": {
+    "luna": "chica",
+    "marte": "chico",
+    "venus": "abuela",
+    "saturno": "abuelo",
+    "tierra": "mujer"
+  },
+  "start": 0.15,
+  "cola": 1.4,
+  "lines": [
+    {"who": "luna", "mode": "shout", "text": "¡¡Saturno se ha quitado el anillo!!", "gap": 0.1},
+    {"who": "narrador", "text": "Cuatro mil millones de años con él... y esta noche, nada.", "gap": 0.1},
+    {"who": "marte", "text": "Ya decía yo que últimamente daba vueltas sin rumbo.", "gap": 0.1},
+    {"who": "venus", "mode": "whisper", "text": "Pues a mí me han dicho que se lo ha regalado a otra.", "gap": 0.1},
+    {"who": "marte", "mode": "shout", "text": "¡¿A quién?!", "gap": 0.1},
+    {"who": "venus", "mode": "whisper", "text": "A la Tierra. Por eso está tan calentita últimamente.", "gap": 0.15},
+    {"who": "luna", "mode": "shout", "text": "¡¿A MI Tierra?! ¡Si llevo toda la vida dándole vueltas!", "gap": 0.3},
+    {"who": "saturno", "text": "¿Pero qué decís? ¡Si lo llevo puesto!", "gap": 0.2},
+    {"who": "saturno", "text": "Me estáis mirando de canto. ¡Cada quince años, el mismo drama!", "gap": 0.35},
+    {"who": "tierra", "text": "Vaya... pues yo ya le había dicho que sí.", "gap": 0.3},
+    {"who": "narrador", "text": "¿Tú también lo habías divorciado?"}
+  ]
+}
