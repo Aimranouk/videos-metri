@@ -1,164 +1,179 @@
 {
- "title": "Una toalla aparece cada mañana en la playa… en diciembre",
+ "title": "Herminia aparece en la alameda con abrigo de piel… ¿le ha tocado el Gordo?",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "rosi"
+  "pepe",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Diciembre. Playa vacía. Y cada mañana, la misma toalla de flores en primera fila.",
+   "text": "En este pueblo nadie gasta un duro… hasta que Herminia salió con abrigo de piel.",
    "at": 0.35,
-   "dur": 4.565
+   "dur": 4.162
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari, alguien se baña en diciembre. Eso no es normal.",
-   "at": 5.445,
-   "dur": 2.682,
-   "to": "mari",
+   "text": "Carmen, Herminia lleva abrigo de piel y gafas de sol. En diciembre.",
+   "at": 5.042,
+   "dur": 3.693,
+   "to": "carmen",
    "bubble": {
-    "text": "¡EN DICIEMBRE!",
-    "over": "mari"
+    "text": "¡DE PIEL!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Rosi, dice Lola que hay un nudista congelado en la orilla.",
-   "at": 8.657,
-   "dur": 2.751,
-   "to": "rosi",
+   "text": "Toni, dice Pepe que a Herminia le ha tocado la lotería.",
+   "at": 9.265,
+   "dur": 3.063,
+   "to": "toni",
    "bubble": {
-    "text": "¡NUDISTA!",
-    "over": "rosi"
+    "text": "¡LOTERÍA!",
+    "over": "toni"
    },
    "react": [
-    "rosi"
+    "toni"
    ]
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "normal",
-   "text": "¡Qué nudista! Esa toalla es una señal para un barco.",
-   "at": 11.589,
-   "dur": 2.784,
-   "to": "lola",
+   "text": "¡Qué lotería! Le ha tocado el Gordo entero. Se compra el pueblo.",
+   "at": 12.508,
+   "dur": 3.131,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UNA SEÑAL!",
-    "over": "lola"
+    "text": "¡EL GORDO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "pepe",
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Contrabando. Por eso la del quinto tiene la terraza tan llena.",
-   "at": 14.902,
-   "dur": 3.023,
-   "to": "mari",
+   "text": "Y ha encargado un coche rojo. Mañana lo trae un camión.",
+   "at": 16.17,
+   "dur": 3.176,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CONTRABANDO!",
-    "over": "mari"
+    "text": "¡UN CAMIÓN!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las seis de la mañana, las tres esperaron en la barandilla.",
-   "at": 18.106,
-   "dur": 3.179
+   "text": "Al día siguiente, medio pueblo esperaba en la alameda.",
+   "at": 19.526,
+   "dur": 2.833
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mira, sale alguien del portal con bata y una sombrilla.",
-   "at": 21.815,
-   "dur": 2.893,
-   "to": "rosi",
+   "text": "Mira, el camión. Y Herminia baja corriendo con el monedero.",
+   "at": 22.889,
+   "dur": 3.231,
+   "to": "toni",
    "bubble": {
     "text": "¡AHÍ VIENE!",
-    "over": "rosi"
+    "over": "toni"
    },
    "react": [
-    "rosi",
-    "lola"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Es doña Pura, del quinto, y está midiendo la arena con un metro!!",
-   "at": 25.037,
-   "dur": 3.149,
+   "text": "¡¡Es el camión de los melones y se ha comprado dos!!",
+   "at": 26.45,
+   "dur": 2.446,
    "bubble": {
-    "text": "¡CON UN METRO!",
-    "over": "rosi"
+    "text": "¡DOS MELONES!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "mari"
+    "pepe",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Doña Pura no se baña. Está guardando sitio para agosto.",
-   "at": 28.366,
-   "dur": 3.221
+   "text": "Herminia vende lotería. Con el rumor, hoy ha vendido todos los décimos.",
+   "at": 29.076,
+   "dur": 3.857
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¡Ocho meses de adelanto! Esa mujer es una profesional.",
-   "at": 31.767,
-   "dur": 2.89,
-   "to": "rosi",
+   "text": "Pues yo le he comprado tres. Por si reparte suerte.",
+   "at": 33.113,
+   "dur": 2.931,
+   "to": "toni",
    "bubble": {
-    "text": "¡OCHO MESES!",
-    "over": "rosi"
+    "text": "¡TRES!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues llega tarde. El del tercero clavó su sombrilla en octubre.",
-   "at": 34.837,
-   "dur": 3.217,
-   "to": "lola",
+   "text": "Pepe, eres una paloma. ¿Con qué los has pagado?",
+   "at": 36.224,
+   "dur": 2.426,
+   "to": "pepe",
    "bubble": {
-    "text": "¡EN OCTUBRE!",
-    "over": "lola"
+    "text": "¿CON QUÉ?",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "rosi"
+    "carmen"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Con tus migas de todo el mes, Toni.",
+   "at": 38.83,
+   "dur": 2.06,
+   "to": "toni",
+   "bubble": {
+    "text": "¡MIS MIGAS!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú cuánto antes guardarías sitio en la playa?",
-  "at": 38.435
+  "text": "¿Tú le habrías comprado un décimo a Herminia?",
+  "at": 41.27
  },
- "duration": 42.19
+ "duration": 44.84
 }
