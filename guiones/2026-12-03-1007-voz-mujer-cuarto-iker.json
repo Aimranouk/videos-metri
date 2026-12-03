@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Una voz de mujer sale cada noche del cuarto de Iker",
+  "group": "Piso 4ºC 🛋️",
+  "theme": "menta",
+  "members": [
+    {"name": "Nerea", "color": "#d6336c", "voz": "chica"},
+    {"name": "Sandra", "color": "#7048e8", "voz": "mujer"},
+    {"name": "Iker", "color": "#1971c2", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres de la mañana. En este piso compartido nadie se atreve a salir al pasillo."},
+    {"who": "Nerea", "text": "¿Vosotras también oís a una mujer en el cuarto de Iker?"},
+    {"who": "Sandra", "text": "Cada noche. A las tres en punto. Le dice: te quiero, mi amor."},
+    {"who": "Nerea", "text": "Y él le contesta. Con voz de galán de telenovela."},
+    {"who": "Sandra", "mode": "deleted", "text": "Yo he pegado un vaso a la pared. Para oír mejor."},
+    {"who": "Nerea", "text": "Ha comprado flores. Y velas. Iker, que no compra ni papel higiénico."},
+    {"who": "Sandra", "text": "La tiene escondida. Por eso no nos deja entrar a limpiar."},
+    {"who": "Nerea", "mode": "shout", "text": "¡¡Acaba de decirle que se casan en enero!!", "react": ["Sandra"]},
+    {"who": "narrador", "text": "Y entonces, Iker escribe."},
+    {"who": "Iker", "text": "Es Giulia. La de la aplicación de italiano. Lección cuarenta: el amor."},
+    {"who": "Iker", "text": "Practico a las tres porque es cuando dejo de oír roncar a alguien."},
+    {"who": "Iker", "text": "Nerea, eres tú. Y Giulia ya sabe decirlo en italiano."}
+  ],
+  "outro": "¿Tú habrías llamado a la puerta de Iker?"
+}
