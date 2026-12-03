@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Agita un pañuelo blanco al mar cada tarde a las siete",
+  "mood": "atardecer",
+  "barrio": "paseo-maritimo",
+  "cast": ["toni", "rosi", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde a las siete, la Puri agita un pañuelo blanco hacia el mar."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi, lo he cronometrado. A las siete en punto, ni un minuto más.", "bubble": "¡A LAS SIETE!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "text": "Eso es por un marinero. Un amor de juventud que nunca volvió.", "bubble": "¡UN MARINERO!"},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Qué marinero ni qué ocho cuartos. Le hace señales a alguien.", "bubble": "¡SEÑALES!", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "text": "Y alguien contesta. En el pueblo de enfrente se enciende una linterna."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Dos amantes separados por la bahía. Como en las novelas de mi madre.", "bubble": "¡AMANTES!", "react": ["paco"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Pues hoy ha tirado el pañuelo al suelo y se ha puesto a llorar!!", "bubble": "¡LLORA!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Al otro lado de la bahía: un señor, una linterna y un tablero de ajedrez."},
+    {"who": "toni", "to": "rosi", "text": "Llevan treinta años jugando al ajedrez a distancia. Una señal, un movimiento."},
+    {"who": "paco", "to": "rosi", "text": "Y hoy, después de treinta años, él le ha comido la reina.", "bubble": "¡JAQUE MATE!"},
+    {"who": "rosi", "text": "Pues ya ha pedido la revancha. Se ha comprado un pañuelo más grande."}
+  ],
+  "outro": "¿Tú aguantarías treinta años la misma partida?"
+}
