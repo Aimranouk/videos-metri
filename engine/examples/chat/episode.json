@@ -1,5 +1,5 @@
 {
- "title": "El conductor se desvía cada día a la misma pastelería",
+ "title": "Don Anselmo gana todas las partidas con un cable en la oreja",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 7:42. El autobús de las siete y cuarto se desvía. Otra vez.",
+   "text": "Hoy, 20:12. En el grupo del club de ajedrez alguien suelta la bomba.",
    "at": 0.35,
-   "dur": 4.395
+   "dur": 3.947
   },
   {
-   "who": "Montse",
+   "who": "Benja",
    "mode": "normal",
-   "text": "Tercer día que el conductor se sale de la ruta. Y para en la misma pastelería.",
-   "at": 5.475,
-   "dur": 4.075
+   "text": "Don Anselmo lleva veintitrés partidas sin perder. VEINTITRÉS.",
+   "at": 5.027,
+   "dur": 3.313
   },
   {
-   "who": "Pura",
+   "who": "Reyes",
    "mode": "normal",
-   "text": "Yo lo he visto. Entra, sale a los cinco minutos... sonriendo de oreja a oreja.",
-   "at": 10.279,
-   "dur": 4.445,
+   "text": "Y siempre con un cable blanco saliéndole de la oreja. ¿Nadie lo ha visto?",
+   "at": 9.07,
+   "dur": 3.776,
    "react": [
-    "Dani"
+    "Paquita"
    ]
   },
   {
-   "who": "Dani",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Cinco minutos y sonriendo. Eso es amor, señoras.",
-   "at": 15.454,
-   "dur": 2.944
+   "text": "Yo sí. Y su nieto se pasa la partida en el bar mirando el móvil.",
+   "at": 13.576,
+   "dur": 3.605
   },
   {
-   "who": "Montse",
+   "who": "Benja",
    "mode": "normal",
-   "text": "La pastelera es viuda. Y le guarda el cruasán más grande. Lo he visto yo.",
-   "at": 19.128,
-   "dur": 3.819
+   "text": "¡Le dicta las jugadas! Ese chaval es un ordenador con patas.",
+   "at": 17.91,
+   "dur": 3.333
   },
   {
-   "who": "Pura",
+   "who": "Reyes",
    "mode": "deleted",
-   "text": "Dicen que en primavera se casan y él deja la línea.",
-   "at": 23.677,
-   "dur": 3.183
+   "text": "Yo pondría un detector de metales en la puerta del casino.",
+   "at": 21.973,
+   "dur": 3.004
   },
   {
-   "who": "Dani",
+   "who": "Paquita",
+   "mode": "normal",
+   "text": "Hoy me he sentado a su lado y le he quitado el cable.",
+   "at": 25.707,
+   "dur": 2.929
+  },
+  {
+   "who": "Benja",
    "mode": "shout",
-   "text": "¡¿Nos quitan al único conductor que te espera si vas corriendo?!",
-   "at": 27.739,
-   "dur": 3.008,
+   "text": "¡¿Y qué estaba escuchando?!",
+   "at": 29.516,
+   "dur": 1.376,
    "react": [
-    "Montse"
+    "Reyes"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Al día siguiente, Pura se bajó en la pastelería. Y lo siguió hasta dentro.",
-   "at": 30.927,
-   "dur": 3.797
+   "text": "El fútbol del pueblo. Ni sabe cómo se mueve el caballo.",
+   "at": 31.622,
+   "dur": 3.228
   },
   {
-   "who": "Pura",
+   "who": "Reyes",
    "mode": "normal",
-   "text": "Chicas, ya lo sé todo. No hay amor. Hay baño.",
-   "at": 35.455,
-   "dur": 2.585,
-   "react": [
-    "Dani",
-    "Montse"
-   ]
+   "text": "¿Y entonces cómo gana veintitrés partidas?",
+   "at": 35.58,
+   "dur": 2.474
   },
   {
-   "who": "Pura",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Es el único váter limpio de toda la ruta. El cruasán lo compra por educación.",
-   "at": 38.769,
-   "dur": 4.691
+   "text": "Grita «¡GOL!» de repente y el rival tira la reina del susto.",
+   "at": 38.784,
+   "dur": 3.355
   },
   {
-   "who": "Montse",
+   "who": "Benja",
    "mode": "normal",
-   "text": "¿Y la sonrisa de oreja a oreja?",
-   "at": 44.19,
-   "dur": 1.877
-  },
-  {
-   "who": "Pura",
-   "mode": "normal",
-   "text": "Hija, tú sal de un baño después de cuarenta paradas aguantando.",
-   "at": 46.798,
-   "dur": 3.813
+   "text": "Pues mañana me llevo yo una radio. Y una bocina.",
+   "at": 42.869,
+   "dur": 2.461
   }
  ],
  "outro": {
-  "text": "¿Tú también tienes un baño de confianza?",
-  "at": 50.99
+  "text": "¿Le darías el trofeo a Don Anselmo o lo descalificarías?",
+  "at": 45.71
  },
- "duration": 54.45,
- "group": "Bus de las 7:15 🚌",
- "theme": "menta",
+ "duration": 50.15,
+ "group": "Club Ajedrez El Casino ♟️",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Pura",
-   "color": "#c2410c",
-   "voz": "abuela"
-  },
-  {
-   "name": "Dani",
+   "name": "Benja",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Montse",
-   "color": "#9b3fd1",
+   "name": "Reyes",
+   "color": "#e0457a",
    "voz": "mujer"
+  },
+  {
+   "name": "Paquita",
+   "color": "#1f8f6a",
+   "voz": "abuela"
   }
  ]
 }
