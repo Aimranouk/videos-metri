@@ -1,0 +1,93 @@
+{
+ "duration": 31.34,
+ "lines": [
+  {
+   "who": "remedios",
+   "mode": "shout",
+   "text": "¡¡Alguien se ha comido la lechuga campeona!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 2.129
+  },
+  {
+   "who": "narrador",
+   "text": "Juicio urgente en el huerto. Y solo hay un sospechoso.",
+   "gap": 0.1,
+   "at": 2.379,
+   "dur": 2.901
+  },
+  {
+   "who": "remedios",
+   "text": "Hay un rastro de baba desde la lechuga... ¡hasta la casa del acusado!",
+   "gap": 0.1,
+   "at": 5.38,
+   "dur": 3.432
+  },
+  {
+   "who": "ramon",
+   "mode": "shout",
+   "text": "¡Esa noche yo no dormí en casa, señoría!",
+   "gap": 0.1,
+   "at": 8.912,
+   "dur": 2.347
+  },
+  {
+   "who": "juez",
+   "text": "¿Ah, no? ¿Y dónde durmió usted, caracol?",
+   "gap": 0.1,
+   "at": 11.359,
+   "dur": 2.224
+  },
+  {
+   "who": "ramon",
+   "mode": "whisper",
+   "text": "En la col... con alguien.",
+   "gap": 0.15,
+   "at": 13.683,
+   "dur": 1.315
+  },
+  {
+   "who": "remedios",
+   "mode": "shout",
+   "text": "¡¿Con quién?!",
+   "gap": 0.1,
+   "at": 15.147,
+   "dur": 0.747
+  },
+  {
+   "who": "vanesa",
+   "text": "Conmigo. Su ex. La que se quedó sin casa en el divorcio.",
+   "gap": 0.15,
+   "at": 15.994,
+   "dur": 3.023
+  },
+  {
+   "who": "juez",
+   "mode": "shout",
+   "text": "¡Orden! ¡Orden en la sala!",
+   "gap": 0.15,
+   "at": 19.167,
+   "dur": 1.504
+  },
+  {
+   "who": "vanesa",
+   "text": "Y la lechuga no fue él. Mírele los dientes al juez.",
+   "gap": 0.3,
+   "at": 20.821,
+   "dur": 2.813
+  },
+  {
+   "who": "juez",
+   "text": "Ejem... caso cerrado. Y que nadie toque las zanahorias.",
+   "gap": 0.3,
+   "at": 23.934,
+   "dur": 3.103
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú también habrías condenado al caracol?",
+   "at": 27.337,
+   "dur": 2.302
+  }
+ ]
+}

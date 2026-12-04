@@ -32,6 +32,7 @@ export { layoutLetters, textWidth, type Letter } from './paper/type';
 export { drawShafts, type ShaftSpec } from './paper/shafts';
 export { darkness, type Glow } from './paper/darkness';
 export { frameSize, pixelScale, screenSpace } from './paper/resolution';
+export { sketch, sketchPoints, hatch, type SketchSpec } from './paper/sketch';
 
 export { Fire, type FireOpts } from './fx/Fire';
 

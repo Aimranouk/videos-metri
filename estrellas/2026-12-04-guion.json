@@ -1,0 +1,26 @@
+{
+  "title": "Juicio en el huerto: ¿quién se comió la lechuga?",
+  "slug": "huerto",
+  "voces": {
+    "remedios": "mujer",
+    "ramon": "hombre",
+    "juez": "abuelo",
+    "vanesa": "chica"
+  },
+  "start": 0.15,
+  "cola": 1.5,
+  "lines": [
+    {"who": "remedios", "mode": "shout", "text": "¡¡Alguien se ha comido la lechuga campeona!!", "gap": 0.1},
+    {"who": "narrador", "text": "Juicio urgente en el huerto. Y solo hay un sospechoso.", "gap": 0.1},
+    {"who": "remedios", "text": "Hay un rastro de baba desde la lechuga... ¡hasta la casa del acusado!", "gap": 0.1},
+    {"who": "ramon", "mode": "shout", "text": "¡Esa noche yo no dormí en casa, señoría!", "gap": 0.1},
+    {"who": "juez", "text": "¿Ah, no? ¿Y dónde durmió usted, caracol?", "gap": 0.1},
+    {"who": "ramon", "mode": "whisper", "text": "En la col... con alguien.", "gap": 0.15},
+    {"who": "remedios", "mode": "shout", "text": "¡¿Con quién?!", "gap": 0.1},
+    {"who": "vanesa", "text": "Conmigo. Su ex. La que se quedó sin casa en el divorcio.", "gap": 0.15},
+    {"who": "juez", "mode": "shout", "text": "¡Orden! ¡Orden en la sala!", "gap": 0.15},
+    {"who": "vanesa", "text": "Y la lechuga no fue él. Mírele los dientes al juez.", "gap": 0.3},
+    {"who": "juez", "text": "Ejem... caso cerrado. Y que nadie toque las zanahorias.", "gap": 0.3},
+    {"who": "narrador", "text": "¿Tú también habrías condenado al caracol?"}
+  ]
+}
