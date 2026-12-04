@@ -1,179 +1,159 @@
 {
- "title": "Herminia aparece en la alameda con abrigo de piel… ¿le ha tocado el Gordo?",
+ "title": "Alguien deja un plato de lentejas en el tejado cada noche",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "pepe",
-  "carmen",
-  "toni"
+  "rosi",
+  "lola",
+  "paco"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En este pueblo nadie gasta un duro… hasta que Herminia salió con abrigo de piel.",
+   "text": "Cada noche, a las doce, aparece un plato de lentejas en el tejado. Y por la mañana está vacío.",
    "at": 0.35,
-   "dur": 4.162
+   "dur": 5.326
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Carmen, Herminia lleva abrigo de piel y gafas de sol. En diciembre.",
-   "at": 5.042,
-   "dur": 3.693,
-   "to": "carmen",
+   "text": "Lola, lo deja la del ático. Calentito y con chorizo.",
+   "at": 6.206,
+   "dur": 2.892,
+   "to": "lola",
    "bubble": {
-    "text": "¡DE PIEL!",
-    "over": "carmen"
+    "text": "¡CON CHORIZO!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Toni, dice Pepe que a Herminia le ha tocado la lotería.",
-   "at": 9.265,
-   "dur": 3.063,
-   "to": "toni",
-   "bubble": {
-    "text": "¡LOTERÍA!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "¡Qué lotería! Le ha tocado el Gordo entero. Se compra el pueblo.",
-   "at": 12.508,
-   "dur": 3.131,
-   "to": "pepe",
+   "text": "Eso es para un hombre. Nadie cocina así para el gato.",
+   "at": 9.278,
+   "dur": 2.768,
+   "to": "rosi",
    "bubble": {
-    "text": "¡EL GORDO!",
-    "over": "pepe"
+    "text": "¡UN HOMBRE!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Paco, la del ático esconde un novio en el tejado.",
+   "at": 12.575,
+   "dur": 2.598,
+   "to": "paco",
+   "bubble": {
+    "text": "¡UN NOVIO!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
-    "carmen"
+    "paco"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Y ha encargado un coche rojo. Mañana lo trae un camión.",
-   "at": 16.17,
-   "dur": 3.176,
-   "to": "carmen",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Novio... o un fugitivo. Algo que no puede bajar a la calle.",
+   "at": 15.353,
+   "dur": 3.014,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UN CAMIÓN!",
-    "over": "carmen"
+    "text": "¡FUGITIVO!",
+    "over": "rosi"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al día siguiente, medio pueblo esperaba en la alameda.",
-   "at": 19.526,
-   "dur": 2.833
+   "text": "Rosi decidió hacer guardia toda la noche detrás de la chimenea.",
+   "at": 18.547,
+   "dur": 3.52
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mira, el camión. Y Herminia baja corriendo con el monedero.",
-   "at": 22.889,
-   "dur": 3.231,
-   "to": "toni",
+   "text": "Rosi, a las tres alguien se ha zampado el plato entero. Hasta el chorizo.",
+   "at": 22.597,
+   "dur": 3.619,
+   "to": "rosi",
    "bubble": {
-    "text": "¡AHÍ VIENE!",
-    "over": "toni"
+    "text": "¡ENTERO!",
+    "over": "rosi"
    },
    "react": [
-    "toni",
-    "pepe"
+    "rosi"
    ]
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Es el camión de los melones y se ha comprado dos!!",
-   "at": 26.45,
-   "dur": 2.446,
+   "text": "¡¡Hay alguien viviendo en este tejado y está gordísimo!!",
+   "at": 26.547,
+   "dur": 2.716,
    "bubble": {
-    "text": "¡DOS MELONES!",
-    "over": "toni"
+    "text": "¡GORDÍSIMO!",
+    "over": "rosi"
    },
    "react": [
-    "pepe",
-    "carmen"
+    "lola",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Herminia vende lotería. Con el rumor, hoy ha vendido todos los décimos.",
-   "at": 29.076,
-   "dur": 3.857
+   "text": "Las lentejas eran para las palomas. Y solo una sabía dónde estaban.",
+   "at": 29.442,
+   "dur": 3.776
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues yo le he comprado tres. Por si reparte suerte.",
-   "at": 33.113,
-   "dur": 2.931,
-   "to": "toni",
+   "text": "Paco... ¿por qué tienes una lenteja pegada en el pico?",
+   "at": 33.398,
+   "dur": 2.606,
+   "to": "paco",
    "bubble": {
-    "text": "¡TRES!",
-    "over": "toni"
+    "text": "¡PACO!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
+    "rosi"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pepe, eres una paloma. ¿Con qué los has pagado?",
-   "at": 36.224,
-   "dur": 2.426,
-   "to": "pepe",
+   "text": "No digáis nada. El viernes hace cocido.",
+   "at": 36.184,
+   "dur": 2.363,
+   "to": "lola",
    "bubble": {
-    "text": "¿CON QUÉ?",
-    "over": "pepe"
+    "text": "¡COCIDO!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Con tus migas de todo el mes, Toni.",
-   "at": 38.83,
-   "dur": 2.06,
-   "to": "toni",
-   "bubble": {
-    "text": "¡MIS MIGAS!",
-    "over": "toni"
-   },
-   "react": [
-    "toni",
-    "carmen"
+    "rosi",
+    "lola"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías comprado un décimo a Herminia?",
-  "at": 41.27
+  "text": "¿Tú le habrías chivado a la del ático quién se come las lentejas?",
+  "at": 38.928
  },
- "duration": 44.84
+ "duration": 43.45
 }
