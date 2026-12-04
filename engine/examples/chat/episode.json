@@ -1,5 +1,5 @@
 {
- "title": "Félix falta al pádel cinco domingos… y lo pillan en otra pista",
+ "title": "La tía Reme, 82 años, pone un anuncio: «Busco compañero de viaje»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 20:06. Félix cancela el pádel. Por quinto domingo seguido.",
+   "text": "Hoy, 23:58. Un sobrino encuentra algo pegado en la farmacia.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 4.523
   },
   {
-   "who": "Vane",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "Chicos, Félix dice que mañana no viene. Que se le ha muerto el pez.",
-   "at": 5.197,
-   "dur": 3.346
+   "text": "Primos. La tía Reme ha puesto un anuncio. «Busco compañero de viaje».",
+   "at": 5.603,
+   "dur": 3.605
   },
   {
-   "who": "Jorge",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "¿Otra vez? Si el pez se le murió hace tres domingos.",
-   "at": 9.273,
-   "dur": 2.673,
+   "text": "¿La tía Reme? ¿La que no sale ni a por el pan?",
+   "at": 9.938,
+   "dur": 2.313,
    "react": [
-    "Vane"
+    "Lorena"
    ]
   },
   {
-   "who": "Vane",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "Y antes la abuela. Que esa abuela ya la enterró en marzo.",
-   "at": 12.676,
-   "dur": 2.935
+   "text": "Y debajo pone: «Abstenerse sosos y los que roncan».",
+   "at": 12.981,
+   "dur": 2.795
   },
   {
-   "who": "Amparo",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Pues yo le vi el domingo en el club de enfrente. Con raqueta nueva.",
-   "at": 16.342,
-   "dur": 3.456,
-   "react": [
-    "Vane",
-    "Jorge"
-   ]
+   "text": "Me ha dicho la del quiosco que ya tiene cuarenta y siete respuestas.",
+   "at": 16.506,
+   "dur": 3.466
   },
   {
-   "who": "Vane",
-   "mode": "normal",
-   "text": "Y jugaba con tres señores mayores. Y le daban una paliza.",
-   "at": 20.528,
-   "dur": 3.251
-  },
-  {
-   "who": "Amparo",
-   "mode": "shout",
-   "text": "¡¡Félix nos pone los cuernos con jubilados!!",
-   "at": 24.658,
-   "dur": 2.254,
-   "react": [
-    "Vane",
-    "Jorge"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Vane manda una foto al grupo. Y Jorge tarda en contestar.",
-   "at": 27.093,
-   "dur": 3.243
-  },
-  {
-   "who": "Jorge",
-   "mode": "normal",
-   "text": "El del bigote y la cinta en la frente... es mi padre.",
-   "at": 31.065,
-   "dur": 2.719,
-   "react": [
-    "Vane",
-    "Amparo"
-   ]
-  },
-  {
-   "who": "Jorge",
+   "who": "Lorena",
    "mode": "deleted",
-   "text": "Mi padre me dice que los domingos va a misa.",
-   "at": 34.514,
-   "dur": 2.291
+   "text": "Cuarenta y siete más que yo en tres años.",
+   "at": 20.702,
+   "dur": 2.325
   },
   {
-   "who": "Amparo",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Pues yo me apunto a esa misa. Tiene mejor revés que tú.",
-   "at": 37.535,
-   "dur": 3.051
+   "text": "Y ha quedado mañana en el bar de la plaza. A las seis.",
+   "at": 23.757,
+   "dur": 2.765
+  },
+  {
+   "who": "Lorena",
+   "mode": "shout",
+   "text": "¡¿Con TRES a la vez y en la misma mesa?!",
+   "at": 27.402,
+   "dur": 2.003,
+   "react": [
+    "Óscar"
+   ]
+  },
+  {
+   "who": "Tía Reme",
+   "mode": "normal",
+   "text": "Con dos. El tercero es Óscar con un bigote postizo.",
+   "at": 30.135,
+   "dur": 3.117
+  },
+  {
+   "who": "Tía Reme",
+   "mode": "normal",
+   "text": "Te he reconocido por las faltas de ortografía, cariño.",
+   "at": 33.982,
+   "dur": 3.169
+  },
+  {
+   "who": "Tía Reme",
+   "mode": "normal",
+   "text": "Y me quedo contigo. Nos vamos a la playa el viernes. Pagas tú.",
+   "at": 37.881,
+   "dur": 3.682
   }
  ],
  "outro": {
-  "text": "¿Tú también has puesto excusas para no ir a algo?",
-  "at": 40.965
+  "text": "¿Tú te habrías apuntado a espiar a la tía Reme?",
+  "at": 41.943
  },
- "duration": 44.83,
- "group": "Pádel Domingos 10:00 🎾",
- "theme": "chicle",
+ "duration": 45.62,
+ "group": "Sobrinos de la Tía Reme 👵",
+ "theme": "noche",
  "members": [
   {
-   "name": "Vane",
+   "name": "Lorena",
    "color": "#e0457a",
-   "voz": "chica"
+   "voz": "mujer"
   },
   {
-   "name": "Jorge",
+   "name": "Óscar",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Amparo",
+   "name": "Tía Reme",
    "color": "#1f8f6a",
-   "voz": "mujer"
+   "voz": "abuela"
   }
  ]
 }
