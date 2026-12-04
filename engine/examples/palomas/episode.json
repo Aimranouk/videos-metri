@@ -1,155 +1,135 @@
 {
- "title": "La frutera canta ópera a las alcachofas cada tarde",
+ "title": "El farero vigila el pueblo con prismáticos y lo apunta TODO",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "pepe",
+  "rosi",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, al bajar la persiana, la frutera del mercado se pone a cantar ópera.",
+   "text": "Nadie en el puerto sabía por qué el farero ya no duerme. Hasta esta noche.",
    "at": 0.35,
-   "dur": 4.523
+   "dur": 3.857
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari... le canta a las alcachofas. Mirándolas a los ojos.",
-   "at": 5.403,
-   "dur": 2.985,
-   "to": "mari",
+   "text": "Rosi... el farero mira el pueblo con prismáticos toda la noche.",
+   "at": 4.737,
+   "dur": 3.363,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ÓPERA!",
-    "over": "mari"
+    "text": "¡PRISMÁTICOS!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Paco, y desde que canta, sus tomates son el doble de grandes.",
-   "at": 8.567,
-   "dur": 3.045,
-   "to": "paco",
+   "text": "Y lo apunta todo en una libreta negra. Página por página.",
+   "at": 8.28,
+   "dur": 3.137,
+   "to": "toni",
    "bubble": {
-    "text": "¡TOMATAZOS!",
-    "over": "paco"
+    "text": "¡LIBRETA!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Ayer vino un señor con traje y carpeta. Dicen que es de la tele.",
-   "at": 12.142,
-   "dur": 3.369,
-   "to": "lola",
-   "bubble": {
-    "text": "¡LA TELE!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
+   "text": "Pepe, eso es un espía. Sabe quién entra y quién sale de cada casa.",
+   "at": 11.947,
+   "dur": 3.698,
+   "to": "pepe"
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Si la fichan, cierra la frutería. Y el mercado se queda sin fruta.",
-   "at": 15.691,
-   "dur": 3.603,
-   "to": "mari",
-   "bubble": {
-    "text": "¡SIN FRUTA!",
-    "over": "mari"
-   },
+   "text": "Y ayer llamó a una editorial. Dijo: «Tengo material para un libro».",
+   "at": 15.825,
+   "dur": 3.681,
+   "to": "rosi",
    "react": [
-    "mari",
-    "paco"
+    "rosi",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Lo del panadero, lo de la vecina del cuarto, lo de la boya robada...",
+   "at": 19.686,
+   "dur": 3.365
+  },
+  {
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Se va de gira por el mundo y nos deja sin una mísera uva!!",
-   "at": 19.624,
-   "dur": 2.706,
+   "text": "¡¡El farero va a publicar los secretos de todo el pueblo!!",
+   "at": 23.381,
+   "dur": 2.744,
    "bubble": {
-    "text": "¡SE VA!",
-    "over": "mari"
+    "text": "¡ESCÁNDALO!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "paco"
+    "pepe",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al día siguiente vuelve el de la carpeta. Y apunta directamente al toldo.",
-   "at": 22.51,
-   "dur": 3.882
+   "text": "Pepe se cuela por la ventana del faro. Y abre la libreta.",
+   "at": 26.305,
+   "dur": 3.051
   },
   {
-   "who": "narrador",
+   "who": "pepe",
    "mode": "normal",
-   "text": "No era de la tele. Era el de las plagas. La frutera canta para espantar palomas.",
-   "at": 26.572,
-   "dur": 4.33
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Para espantarnos? ¡Pero si llevamos tres meses viniendo cada tarde!",
-   "at": 31.082,
-   "dur": 3.463,
-   "to": "mari",
+   "text": "Es una guía de aves. «Palomas del faro: tres. Muy cotillas.»",
+   "at": 29.536,
+   "dur": 3.133,
    "bubble": {
-    "text": "¡NOSOTRAS!",
-    "over": "mari"
+    "text": "¿NOSOTROS?",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "rosi",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Paco... ¿y tú por qué nunca te vas cuando canta?",
-   "at": 34.725,
-   "dur": 2.165,
-   "to": "paco"
+   "text": "¿Cotillas? ¿Qué más pone de mí? Léelo, léelo entero.",
+   "at": 32.849,
+   "dur": 2.539
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Porque me encanta. Las uvas son la excusa. Yo vengo al concierto.",
-   "at": 37.071,
-   "dur": 3.54,
-   "bubble": {
-    "text": "¡FAN!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
+   "text": "«La negra de gafas rojas: no deja hablar a nadie. Capítulo uno.»",
+   "at": 35.568,
+   "dur": 3.421
   }
  ],
  "outro": {
-  "text": "¿Tú también te quedarías al concierto?",
-  "at": 40.991
+  "text": "¿Qué pondría el farero de ti en su libreta?",
+  "at": 39.37
  },
- "duration": 44.42
+ "duration": 42.94
 }
