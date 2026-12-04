@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Mamá cambia el wifi a «Sé lo que hicisteis» y todos confiesan",
+  "group": "Los de casa 🏠",
+  "theme": "menta",
+  "members": [
+    {"name": "Mamá", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Lucía", "color": "#8a4fd6", "voz": "chica"},
+    {"name": "Papá", "color": "#c77d14", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Mamá cambió la contraseña del wifi. La familia cayó en cinco minutos."},
+    {"who": "Dani", "text": "¿Quién ha cambiado el wifi? ¡Estoy en mitad de una partida!"},
+    {"who": "Mamá", "text": "Yo. La contraseña nueva es: SÉ LO QUE HICISTEIS.", "react": ["Lucía"]},
+    {"who": "Lucía", "text": "Mamá... ¿y qué es lo que sabes exactamente?"},
+    {"who": "Mamá", "text": "Todo. Espero que alguien hable antes de la cena."},
+    {"who": "Dani", "text": "Vale, el bollo del coche fui yo. La farola salió de la nada.", "react": ["Papá"]},
+    {"who": "Papá", "text": "¡¿Mi coche?! Pues yo me comí tus bombones de Navidad."},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡El pez Bigotes no es Bigotes, es Bigotes TERCERO!!", "react": ["Mamá", "Dani"]},
+    {"who": "Mamá", "mode": "deleted", "text": "Lo puse porque salía en una peli. No sabía nada."},
+    {"who": "Mamá", "text": "Bueno. La contraseña nueva es BIGOTESTERCERO. Cena en diez minutos."}
+  ],
+  "outro": "¿Tú qué habrías confesado primero?"
+}
