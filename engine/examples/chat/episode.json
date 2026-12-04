@@ -1,5 +1,5 @@
 {
- "title": "Mamá cambia el wifi a «Sé lo que hicisteis» y todos confiesan",
+ "title": "La bici 7 del spinning amanece con 40 km… y el gimnasio abre a las 8",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Mamá cambió la contraseña del wifi. La familia cayó en cinco minutos.",
+   "text": "Hoy, 8:02. Alguien en el grupo del spinning ha encontrado una prueba.",
    "at": 0.35,
-   "dur": 4.001
+   "dur": 4.156
   },
   {
-   "who": "Dani",
+   "who": "Pili",
    "mode": "normal",
-   "text": "¿Quién ha cambiado el wifi? ¡Estoy en mitad de una partida!",
-   "at": 5.081,
-   "dur": 2.849
+   "text": "La bici siete marca cuarenta kilómetros. Y el gimnasio abre a las ocho.",
+   "at": 5.236,
+   "dur": 3.925
   },
   {
-   "who": "Mamá",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Yo. La contraseña nueva es: SÉ LO QUE HICISTEIS.",
-   "at": 8.66,
-   "dur": 2.448,
+   "text": "Ayer treinta y ocho. Anteayer cuarenta y uno. Lo tengo apuntado.",
+   "at": 9.891,
+   "dur": 3.519
+  },
+  {
+   "who": "Julián",
+   "mode": "normal",
+   "text": "Y el sillín estaba calentito. Lo he tocado con la mano, como los forenses.",
+   "at": 14.14,
+   "dur": 4.591
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "He dejado harina en el suelo. Hay huellas de zapatilla del cuarenta y seis.",
+   "at": 19.461,
+   "dur": 3.904
+  },
+  {
+   "who": "Vane",
+   "mode": "normal",
+   "text": "Y un pelo naranja en el manillar. Aquí nadie es pelirrojo.",
+   "at": 24.095,
+   "dur": 2.993,
    "react": [
-    "Lucía"
+    "Pili"
    ]
   },
   {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "Mamá... ¿y qué es lo que sabes exactamente?",
-   "at": 11.838,
-   "dur": 2.099
-  },
-  {
-   "who": "Mamá",
-   "mode": "normal",
-   "text": "Todo. Espero que alguien hable antes de la cena.",
-   "at": 14.667,
-   "dur": 2.581
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Vale, el bollo del coche fui yo. La farola salió de la nada.",
-   "at": 17.978,
-   "dur": 3.116,
-   "react": [
-    "Papá"
-   ]
-  },
-  {
-   "who": "Papá",
-   "mode": "normal",
-   "text": "¡¿Mi coche?! Pues yo me comí tus bombones de Navidad.",
-   "at": 21.825,
-   "dur": 2.865
-  },
-  {
-   "who": "Lucía",
+   "who": "Julián",
    "mode": "shout",
-   "text": "¡¡El pez Bigotes no es Bigotes, es Bigotes TERCERO!!",
-   "at": 25.57,
-   "dur": 2.654,
+   "text": "¡¡Alguien entra a pedalear de madrugada con llave!!",
+   "at": 27.968,
+   "dur": 2.779,
    "react": [
-    "Mamá",
-    "Dani"
+    "Pili",
+    "Vane"
    ]
   },
   {
-   "who": "Mamá",
+   "who": "Sergio (monitor)",
    "mode": "deleted",
-   "text": "Lo puse porque salía en una peli. No sabía nada.",
-   "at": 28.954,
-   "dur": 2.795
+   "text": "Es mi primo Rober. Lo apunto como cliente fantasma.",
+   "at": 31.477,
+   "dur": 3.093
   },
   {
-   "who": "Mamá",
+   "who": "Sergio (monitor)",
    "mode": "normal",
-   "text": "Bueno. La contraseña nueva es BIGOTESTERCERO. Cena en diez minutos.",
-   "at": 32.478,
-   "dur": 3.819
+   "text": "Vale. La bici siete está enchufada al cuadro de la luz.",
+   "at": 35.301,
+   "dur": 3.008
+  },
+  {
+   "who": "Sergio (monitor)",
+   "mode": "normal",
+   "text": "Mi primo pedalea cuatro horas y el dueño no paga la factura.",
+   "at": 39.038,
+   "dur": 3.328
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "O sea, que cuando vamos nosotras a las ocho…",
+   "at": 43.096,
+   "dur": 2.411
+  },
+  {
+   "who": "Sergio (monitor)",
+   "mode": "normal",
+   "text": "Exacto. Hoy toca subida fuerte: hay que cargar la nevera de los batidos.",
+   "at": 46.237,
+   "dur": 4.049
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías confesado primero?",
-  "at": 36.677
+  "text": "¿Tú pedalearías gratis para pagar la luz del gimnasio?",
+  "at": 50.666
  },
- "duration": 39.75,
- "group": "Los de casa 🏠",
- "theme": "menta",
+ "duration": 54.87,
+ "group": "Spinning 8:00 🚴",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Mamá",
+   "name": "Pili",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Dani",
+   "name": "Julián",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "abuelo"
   },
   {
-   "name": "Lucía",
-   "color": "#8a4fd6",
+   "name": "Vane",
+   "color": "#1f8f6a",
    "voz": "chica"
   },
   {
-   "name": "Papá",
+   "name": "Sergio (monitor)",
    "color": "#c77d14",
    "voz": "hombre"
   }
