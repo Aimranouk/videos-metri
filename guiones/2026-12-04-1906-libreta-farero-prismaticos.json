@@ -1,0 +1,20 @@
+{
+  "title": "El farero vigila el pueblo con prismáticos y lo apunta TODO",
+  "mood": "noche",
+  "barrio": "el-faro",
+  "cast": ["pepe", "rosi", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el puerto sabía por qué el farero ya no duerme. Hasta esta noche."},
+    {"who": "pepe", "to": "rosi", "mode": "whisper", "text": "Rosi... el farero mira el pueblo con prismáticos toda la noche.", "bubble": "¡PRISMÁTICOS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "Y lo apunta todo en una libreta negra. Página por página.", "bubble": "¡LIBRETA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe, eso es un espía. Sabe quién entra y quién sale de cada casa."},
+    {"who": "pepe", "to": "rosi", "text": "Y ayer llamó a una editorial. Dijo: «Tengo material para un libro».", "react": ["rosi", "toni"]},
+    {"who": "rosi", "text": "Lo del panadero, lo de la vecina del cuarto, lo de la boya robada..."},
+    {"who": "toni", "mode": "shout", "text": "¡¡El farero va a publicar los secretos de todo el pueblo!!", "bubble": "¡ESCÁNDALO!", "react": ["pepe", "rosi"]},
+    {"who": "narrador", "text": "Pepe se cuela por la ventana del faro. Y abre la libreta."},
+    {"who": "pepe", "text": "Es una guía de aves. «Palomas del faro: tres. Muy cotillas.»", "bubble": "¿NOSOTROS?", "react": ["rosi", "toni"]},
+    {"who": "rosi", "text": "¿Cotillas? ¿Qué más pone de mí? Léelo, léelo entero."},
+    {"who": "pepe", "text": "«La negra de gafas rojas: no deja hablar a nadie. Capítulo uno.»"}
+  ],
+  "outro": "¿Qué pondría el farero de ti en su libreta?"
+}
