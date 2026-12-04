@@ -1,135 +1,144 @@
 {
- "title": "El farero vigila el pueblo con prismáticos y lo apunta TODO",
+ "title": "El del chiringuito se mete en el mar helado cada mañana de diciembre",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "pepe",
-  "rosi",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el puerto sabía por qué el farero ya no duerme. Hasta esta noche.",
+   "text": "Cuatro grados en la playa. Y Manolo, el del chiringuito, en bañador.",
    "at": 0.35,
-   "dur": 3.857
+   "dur": 3.776
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... el farero mira el pueblo con prismáticos toda la noche.",
-   "at": 4.737,
-   "dur": 3.363,
-   "to": "rosi",
+   "text": "Lola... Manolo se mete en el mar cada mañana. En diciembre.",
+   "at": 4.656,
+   "dur": 2.902,
+   "to": "lola",
    "bubble": {
-    "text": "¡PRISMÁTICOS!",
-    "over": "rosi"
+    "text": "¡EN DICIEMBRE!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y lo apunta todo en una libreta negra. Página por página.",
-   "at": 8.28,
-   "dur": 3.137,
-   "to": "toni",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Y bucea. Mete la cabeza y está un minuto entero ahí abajo.",
+   "at": 8.088,
+   "dur": 3.147,
+   "to": "mari",
    "bubble": {
-    "text": "¡LIBRETA!",
-    "over": "toni"
+    "text": "¡BUCEA!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Dicen que busca algo. Algo que tiró al mar en verano.",
+   "at": 11.415,
+   "dur": 2.635,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe, eso es un espía. Sabe quién entra y quién sale de cada casa.",
-   "at": 11.947,
-   "dur": 3.698,
-   "to": "pepe"
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Y ayer llamó a una editorial. Dijo: «Tengo material para un libro».",
-   "at": 15.825,
-   "dur": 3.681,
-   "to": "rosi",
+   "text": "Un anillo, seguro. El de la novia que lo dejó plantado.",
+   "at": 14.579,
+   "dur": 2.848,
+   "to": "lola",
    "react": [
-    "rosi",
-    "toni"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Lo del panadero, lo de la vecina del cuarto, lo de la boya robada...",
-   "at": 19.686,
-   "dur": 3.365
+   "text": "O un cofre. Con la caja de todo el verano. ¡Billetes y billetes!",
+   "at": 17.608,
+   "dur": 3.336,
+   "to": "mari",
+   "bubble": {
+    "text": "¡UN COFRE!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡El farero va a publicar los secretos de todo el pueblo!!",
-   "at": 23.381,
-   "dur": 2.744,
+   "text": "¡¡Manolo tiene un tesoro escondido debajo del agua!!",
+   "at": 21.273,
+   "dur": 2.295,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "toni"
+    "text": "¡TESORO!",
+    "over": "mari"
    },
    "react": [
-    "pepe",
-    "rosi"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Pepe se cuela por la ventana del faro. Y abre la libreta.",
-   "at": 26.305,
-   "dur": 3.051
+   "text": "Hoy Manolo sale del agua. Con algo brillante en la mano. Y sonríe.",
+   "at": 23.749,
+   "dur": 3.626
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Es una guía de aves. «Palomas del faro: tres. Muy cotillas.»",
-   "at": 29.536,
-   "dur": 3.133,
+   "text": "Es su dentadura. Se le cayó en agosto saltando desde el muelle.",
+   "at": 27.555,
+   "dur": 3.381,
    "bubble": {
-    "text": "¿NOSOTROS?",
-    "over": "pepe"
+    "text": "¡LOS DIENTES!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "toni"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Cotillas? ¿Qué más pone de mí? Léelo, léelo entero.",
-   "at": 32.849,
-   "dur": 2.539
+   "text": "¿Cuatro meses buscando los dientes? ¿Y cómo comía?",
+   "at": 31.116,
+   "dur": 2.574
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "«La negra de gafas rojas: no deja hablar a nadie. Capítulo uno.»",
-   "at": 35.568,
-   "dur": 3.421
+   "text": "Purés. Por eso en el chiringuito todo venía triturado. Hasta la paella.",
+   "at": 33.87,
+   "dur": 3.337
   }
  ],
  "outro": {
-  "text": "¿Qué pondría el farero de ti en su libreta?",
-  "at": 39.37
+  "text": "¿Tú cuánto tiempo buscarías tus dientes en el mar?",
+  "at": 37.587
  },
- "duration": 42.94
+ "duration": 41.48
 }

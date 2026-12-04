@@ -1,0 +1,20 @@
+{
+  "title": "El del chiringuito se mete en el mar helado cada mañana de diciembre",
+  "mood": "manana",
+  "barrio": "el-chiringuito",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cuatro grados en la playa. Y Manolo, el del chiringuito, en bañador."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Manolo se mete en el mar cada mañana. En diciembre.", "bubble": "¡EN DICIEMBRE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Y bucea. Mete la cabeza y está un minuto entero ahí abajo.", "bubble": "¡BUCEA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Dicen que busca algo. Algo que tiró al mar en verano."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Un anillo, seguro. El de la novia que lo dejó plantado.", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "text": "O un cofre. Con la caja de todo el verano. ¡Billetes y billetes!", "bubble": "¡UN COFRE!", "react": ["paco", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Manolo tiene un tesoro escondido debajo del agua!!", "bubble": "¡TESORO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Hoy Manolo sale del agua. Con algo brillante en la mano. Y sonríe."},
+    {"who": "paco", "text": "Es su dentadura. Se le cayó en agosto saltando desde el muelle.", "bubble": "¡LOS DIENTES!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "¿Cuatro meses buscando los dientes? ¿Y cómo comía?"},
+    {"who": "mari", "text": "Purés. Por eso en el chiringuito todo venía triturado. Hasta la paella."}
+  ],
+  "outro": "¿Tú cuánto tiempo buscarías tus dientes en el mar?"
+}
