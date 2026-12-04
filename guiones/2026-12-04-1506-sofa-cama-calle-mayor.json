@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del 2ºD vende el sofá, la tele y hasta la cama en dos días",
+  "mood": "manana",
+  "barrio": "calle-mayor",
+  "cast": ["carmen", "paco", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme corrió por la calle Mayor antes que el camión de la basura."},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Paco... el del segundo D ha vendido el sofá. Y la tele. En dos días.", "bubble": "¡TODO!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "text": "Eso es divorcio. Cuando se vende el sofá, alguien se va.", "bubble": "¡DIVORCIO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Y esta mañana ha bajado la cama por la ventana. Con cuerdas.", "bubble": "¡LA CAMA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Y lleva tres días con gafas de sol. En diciembre.", "bubble": "¡SOSPECHOSO!", "react": ["paco", "pepe"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que se fuga del país y deja a la mujer sin un mueble!!", "bubble": "¡SE FUGA!", "react": ["carmen", "pepe"]},
+    {"who": "narrador", "text": "A mediodía, la mujer del segundo D sale al balcón. Y se pone a aplaudir."},
+    {"who": "pepe", "to": "carmen", "text": "Lo venden todo para irse al pueblo. A montar una granja de caracoles.", "bubble": "¡CARACOLES!", "react": ["carmen", "paco"]},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Es el sueño de ella. Las gafas son para que no le veas llorar a él.", "bubble": "¡LLORA ÉL!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "text": "Pues yo ya he dicho en toda la calle que se fugaba.", "bubble": "¡UPS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "text": "Tranquilo, Paco. Con caracoles, la fuga va a ser muy despacito.", "bubble": "¡JA!", "react": ["carmen", "paco"]}
+  ],
+  "outro": "¿Tú dejarías la ciudad por una granja de caracoles?"
+}
