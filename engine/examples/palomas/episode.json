@@ -1,157 +1,172 @@
 {
- "title": "Engracia, 88 años, sube la cuesta cada noche a las 3 con linterna",
+ "title": "El del 2ºD vende el sofá, la tele y hasta la cama en dos días",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "toni",
-  "rosi"
+  "carmen",
+  "paco",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el pueblo sabía por qué la Engracia sube la cuesta a las tres.",
+   "text": "Este chisme corrió por la calle Mayor antes que el camión de la basura.",
    "at": 0.35,
-   "dur": 3.601
+   "dur": 3.712
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Toni... ochenta y ocho años, linterna, y cuesta arriba. Todas las noches.",
-   "at": 4.481,
-   "dur": 3.641,
-   "to": "toni",
+   "text": "Paco... el del segundo D ha vendido el sofá. Y la tele. En dos días.",
+   "at": 4.592,
+   "dur": 3.657,
+   "to": "paco",
    "bubble": {
-    "text": "¡A LAS TRES!",
-    "over": "toni"
+    "text": "¡TODO!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Eso es un novio. Arriba solo vive el pastor. Y está viudo.",
-   "at": 8.302,
-   "dur": 2.937,
-   "to": "rosi",
+   "text": "Eso es divorcio. Cuando se vende el sofá, alguien se va.",
+   "at": 8.429,
+   "dur": 2.955,
+   "to": "pepe",
    "bubble": {
-    "text": "¿NOVIO?",
-    "over": "rosi"
+    "text": "¡DIVORCIO!",
+    "over": "pepe"
    },
    "react": [
-    "rosi"
+    "pepe"
    ]
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Y baja sonriendo. Con el móvil en la mano. Escribiendo.",
-   "at": 11.768,
-   "dur": 2.916,
-   "to": "lola",
+   "text": "Y esta mañana ha bajado la cama por la ventana. Con cuerdas.",
+   "at": 11.914,
+   "dur": 3.446,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SONRÍE!",
-    "over": "lola"
+    "text": "¡LA CAMA!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Anoche bajó con un paquete. Envuelto. Y pesaba.",
-   "at": 14.864,
-   "dur": 2.525,
-   "to": "toni",
+   "text": "Y lleva tres días con gafas de sol. En diciembre.",
+   "at": 15.54,
+   "dur": 2.806,
+   "to": "paco",
    "bubble": {
-    "text": "¡PAQUETE!",
-    "over": "toni"
+    "text": "¡SOSPECHOSO!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco",
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡La Engracia se casa con el pastor y se queda con las ovejas!!",
-   "at": 17.719,
-   "dur": 3.134,
+   "text": "¡¡Que se fuga del país y deja a la mujer sin un mueble!!",
+   "at": 18.676,
+   "dur": 2.641,
    "bubble": {
-    "text": "¡BODORRIO!",
-    "over": "toni"
+    "text": "¡SE FUGA!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "rosi"
+    "carmen",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche la siguen. Y arriba no hay pastor. Hay una piedra.",
-   "at": 21.033,
-   "dur": 3.029
+   "text": "A mediodía, la mujer del segundo D sale al balcón. Y se pone a aplaudir.",
+   "at": 21.497,
+   "dur": 4.006
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Es el único sitio del pueblo con cobertura. Se sube a la piedra y escribe.",
-   "at": 24.242,
-   "dur": 4.119,
-   "to": "lola",
+   "text": "Lo venden todo para irse al pueblo. A montar una granja de caracoles.",
+   "at": 25.683,
+   "dur": 4.01,
+   "to": "carmen",
    "bubble": {
-    "text": "¡COBERTURA!",
-    "over": "lola"
+    "text": "¡CARACOLES!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen",
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Es la que lleva el grupo de cotilleo del pueblo. Ella lo cuenta todo.",
-   "at": 28.892,
-   "dur": 3.197,
-   "to": "toni",
+   "text": "Es el sueño de ella. Las gafas son para que no le veas llorar a él.",
+   "at": 30.224,
+   "dur": 3.717,
+   "to": "paco",
    "bubble": {
-    "text": "¡ES ELLA!",
-    "over": "toni"
+    "text": "¡LLORA ÉL!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y el paquete era un ladrillo. Para subirse más alto. Esta noche cuenta lo nuestro.",
-   "at": 32.269,
-   "dur": 4.299,
-   "to": "rosi",
+   "text": "Pues yo ya he dicho en toda la calle que se fugaba.",
+   "at": 34.121,
+   "dur": 2.616,
+   "to": "pepe",
    "bubble": {
-    "text": "¡NOS PILLA!",
-    "over": "rosi"
+    "text": "¡UPS!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "rosi"
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Tranquilo, Paco. Con caracoles, la fuga va a ser muy despacito.",
+   "at": 36.917,
+   "dur": 3.634,
+   "to": "paco",
+   "bubble": {
+    "text": "¡JA!",
+    "over": "paco"
+   },
+   "react": [
+    "carmen",
+    "paco"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú subirías la cuesta por un chisme?",
-  "at": 36.948
+  "text": "¿Tú dejarías la ciudad por una granja de caracoles?",
+  "at": 40.931
  },
- "duration": 40.32
+ "duration": 44.88
 }
