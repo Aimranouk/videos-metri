@@ -1,5 +1,5 @@
 {
- "title": "La bici 7 del spinning amanece con 40 km… y el gimnasio abre a las 8",
+ "title": "Dicen que el del 5º ha subido una vaca en el ascensor",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 8:02. Alguien en el grupo del spinning ha encontrado una prueba.",
+   "text": "Hoy, 6:06. Un mensaje de ocho palabras incendia el grupo de la escalera.",
    "at": 0.35,
-   "dur": 4.156
+   "dur": 4.395
   },
   {
-   "who": "Pili",
+   "who": "Reme",
    "mode": "normal",
-   "text": "La bici siete marca cuarenta kilómetros. Y el gimnasio abre a las ocho.",
-   "at": 5.236,
-   "dur": 3.925
+   "text": "Al del quinto le han subido una baca. La he visto en el ascensor.",
+   "at": 5.475,
+   "dur": 3.504
   },
   {
-   "who": "Vane",
+   "who": "Aitor",
    "mode": "normal",
-   "text": "Ayer treinta y ocho. Anteayer cuarenta y uno. Lo tengo apuntado.",
-   "at": 9.891,
-   "dur": 3.519
+   "text": "¿¿Una vaca?? ¿En el ascensor? Si cabemos dos y apretados.",
+   "at": 9.708,
+   "dur": 2.907
   },
   {
-   "who": "Julián",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Y el sillín estaba calentito. Lo he tocado con la mano, como los forenses.",
-   "at": 14.14,
-   "dur": 4.591
+   "text": "Ya decía yo que anoche oí mugir. Pensé que roncaba el del tercero.",
+   "at": 13.345,
+   "dur": 3.627
   },
   {
-   "who": "Pili",
+   "who": "Aitor",
    "mode": "normal",
-   "text": "He dejado harina en el suelo. Hay huellas de zapatilla del cuarenta y seis.",
-   "at": 19.461,
-   "dur": 3.904
+   "text": "Se lo he dicho a mi madre. Dice que es para tener leche fresca.",
+   "at": 17.701,
+   "dur": 3.472
   },
   {
-   "who": "Vane",
+   "who": "Reme",
    "mode": "normal",
-   "text": "Y un pelo naranja en el manillar. Aquí nadie es pelirrojo.",
-   "at": 24.095,
-   "dur": 2.993,
+   "text": "En la panadería ya dicen que es un toro. Y que embiste.",
+   "at": 21.904,
+   "dur": 3.183
+  },
+  {
+   "who": "Sole",
+   "mode": "normal",
+   "text": "Y que lo tiene en la bañera. Por eso huele así el patio.",
+   "at": 25.817,
+   "dur": 2.88,
    "react": [
-    "Pili"
+    "Aitor"
    ]
   },
   {
-   "who": "Julián",
+   "who": "Aitor",
    "mode": "shout",
-   "text": "¡¡Alguien entra a pedalear de madrugada con llave!!",
-   "at": 27.968,
-   "dur": 2.779,
+   "text": "¡¡Abajo hay una furgoneta de la protectora con un veterinario!!",
+   "at": 29.576,
+   "dur": 2.954,
    "react": [
-    "Pili",
-    "Vane"
+    "Reme",
+    "Sole"
    ]
   },
   {
-   "who": "Sergio (monitor)",
+   "who": "Basilio 5º",
+   "mode": "normal",
+   "text": "Buenos días. Leo que tengo un toro en la bañera.",
+   "at": 33.26,
+   "dur": 2.978
+  },
+  {
+   "who": "Basilio 5º",
+   "mode": "normal",
+   "text": "Es una BACA. Con be. La que se pone encima del coche.",
+   "at": 36.968,
+   "dur": 3.118
+  },
+  {
+   "who": "Aitor",
    "mode": "deleted",
-   "text": "Es mi primo Rober. Lo apunto como cliente fantasma.",
-   "at": 31.477,
-   "dur": 3.093
+   "text": "Pues yo ya había vendido entradas a los del sexto.",
+   "at": 40.816,
+   "dur": 2.615
   },
   {
-   "who": "Sergio (monitor)",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Vale. La bici siete está enchufada al cuadro de la luz.",
-   "at": 35.301,
-   "dur": 3.008
-  },
-  {
-   "who": "Sergio (monitor)",
-   "mode": "normal",
-   "text": "Mi primo pedalea cuatro horas y el dueño no paga la factura.",
-   "at": 39.038,
-   "dur": 3.328
-  },
-  {
-   "who": "Pili",
-   "mode": "normal",
-   "text": "O sea, que cuando vamos nosotras a las ocho…",
-   "at": 43.096,
-   "dur": 2.411
-  },
-  {
-   "who": "Sergio (monitor)",
-   "mode": "normal",
-   "text": "Exacto. Hoy toca subida fuerte: hay que cargar la nevera de los batidos.",
-   "at": 46.237,
-   "dur": 4.049
+   "text": "Pues qué pena. Yo ya le había bajado un cubo y una banqueta.",
+   "at": 44.161,
+   "dur": 3.051
   }
  ],
  "outro": {
-  "text": "¿Tú pedalearías gratis para pagar la luz del gimnasio?",
-  "at": 50.666
+  "text": "¿Tú también habrías bajado con el cubo?",
+  "at": 47.591
  },
- "duration": 54.87,
- "group": "Spinning 8:00 🚴",
- "theme": "chicle",
+ "duration": 50.94,
+ "group": "Escalera B 🛗",
+ "theme": "noche",
  "members": [
   {
-   "name": "Pili",
-   "color": "#e0457a",
+   "name": "Reme",
+   "color": "#c2410c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Aitor",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Sole",
+   "color": "#9b3fd1",
    "voz": "mujer"
   },
   {
-   "name": "Julián",
-   "color": "#2d7be0",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Vane",
+   "name": "Basilio 5º",
    "color": "#1f8f6a",
-   "voz": "chica"
-  },
-  {
-   "name": "Sergio (monitor)",
-   "color": "#c77d14",
-   "voz": "hombre"
+   "voz": "abuelo"
   }
  ]
 }
