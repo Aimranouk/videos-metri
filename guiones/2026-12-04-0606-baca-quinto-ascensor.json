@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Dicen que el del 5º ha subido una vaca en el ascensor",
+  "group": "Escalera B 🛗",
+  "theme": "noche",
+  "members": [
+    {"name": "Reme", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Aitor", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Sole", "color": "#9b3fd1", "voz": "mujer"},
+    {"name": "Basilio 5º", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 6:06. Un mensaje de ocho palabras incendia el grupo de la escalera."},
+    {"who": "Reme", "text": "Al del quinto le han subido una baca. La he visto en el ascensor."},
+    {"who": "Aitor", "text": "¿¿Una vaca?? ¿En el ascensor? Si cabemos dos y apretados."},
+    {"who": "Sole", "text": "Ya decía yo que anoche oí mugir. Pensé que roncaba el del tercero."},
+    {"who": "Aitor", "text": "Se lo he dicho a mi madre. Dice que es para tener leche fresca."},
+    {"who": "Reme", "text": "En la panadería ya dicen que es un toro. Y que embiste."},
+    {"who": "Sole", "text": "Y que lo tiene en la bañera. Por eso huele así el patio.", "react": ["Aitor"]},
+    {"who": "Aitor", "mode": "shout", "text": "¡¡Abajo hay una furgoneta de la protectora con un veterinario!!", "react": ["Reme", "Sole"]},
+    {"who": "Basilio 5º", "text": "Buenos días. Leo que tengo un toro en la bañera."},
+    {"who": "Basilio 5º", "text": "Es una BACA. Con be. La que se pone encima del coche."},
+    {"who": "Aitor", "mode": "deleted", "text": "Pues yo ya había vendido entradas a los del sexto."},
+    {"who": "Sole", "text": "Pues qué pena. Yo ya le había bajado un cubo y una banqueta."}
+  ],
+  "outro": "¿Tú también habrías bajado con el cubo?"
+}
