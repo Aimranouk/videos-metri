@@ -1,5 +1,5 @@
 {
- "title": "El Papá Noel hinchable del portal desaparece cada noche",
+ "title": "La profe de cerámica entierra a «Ramón» de madrugada en el patio",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 8:06. En el grupo del edificio alguien pide un detective. Urgente.",
+   "text": "Hoy, 10:06. En el grupo de cerámica alguien escribe: «Tengo que contaros algo gordo».",
    "at": 0.35,
-   "dur": 4.456
+   "dur": 5.141
   },
   {
-   "who": "Charo 4ºB",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Atención. El Papá Noel hinchable del portal ha vuelto a desaparecer.",
-   "at": 5.536,
-   "dur": 3.774
+   "text": "Anoche vi a Amparo en el patio del taller. Cavando. Con linterna.",
+   "at": 6.221,
+   "dur": 3.715
   },
   {
-   "who": "Leandro",
+   "who": "Lidia",
    "mode": "normal",
-   "text": "¿Otra vez? El lunes apareció en la azotea. Saludando.",
-   "at": 10.04,
-   "dur": 2.92
+   "text": "¿Amparo cavando? Si no coge una pala ni para las macetas.",
+   "at": 10.666,
+   "dur": 3.11
   },
   {
-   "who": "Gema",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Y el martes en el ascensor. Casi me da algo a las siete.",
-   "at": 13.69,
-   "dur": 2.95
+   "text": "Metió algo grande envuelto en una sábana. Y lloraba, hija.",
+   "at": 14.506,
+   "dur": 3.53
   },
   {
-   "who": "Charo 4ºB",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "He echado harina en el portal. Hay huellas. Lo vamos a pillar.",
-   "at": 17.37,
-   "dur": 3.093
+   "text": "Puri, esto parece la novela de las cuatro de la tarde.",
+   "at": 18.766,
+   "dur": 2.7
   },
   {
-   "who": "Leandro",
+   "who": "Puri",
    "mode": "normal",
-   "text": "¿Huellas de qué? ¿De bota? ¿De reno?",
-   "at": 21.193,
-   "dur": 1.704
+   "text": "Luego clavó una cruz de palitos. Con un nombre escrito.",
+   "at": 22.197,
+   "dur": 3.111
   },
   {
-   "who": "Charo 4ºB",
+   "who": "Lidia",
    "mode": "normal",
-   "text": "De zapatilla de estar por casa. Con pompón.",
-   "at": 23.628,
-   "dur": 2.432,
-   "react": [
-    "Gema"
-   ]
+   "text": "¿Qué nombre? Puri, no me dejes así, que no desayuno.",
+   "at": 26.038,
+   "dur": 2.555
   },
   {
-   "who": "Leandro",
-   "mode": "normal",
-   "text": "A mí no me miréis. Yo voy en chanclas hasta en diciembre.",
-   "at": 26.79,
-   "dur": 3.221
-  },
-  {
-   "who": "Gema",
+   "who": "Puri",
    "mode": "shout",
-   "text": "¡¡Lo estoy viendo por la ventana del cuarto B, en el sofá y con manta!!",
-   "at": 30.891,
-   "dur": 3.213,
+   "text": "¡¡Aquí yace Ramón!! ¡¡Ponía aquí yace Ramón!!",
+   "at": 29.473,
+   "dur": 2.388,
    "react": [
-    "Leandro"
+    "Lidia",
+    "Óscar"
    ]
   },
   {
-   "who": "Charo 4ºB",
-   "mode": "deleted",
-   "text": "Es que en el portal pasaba mucho frío el pobre.",
-   "at": 34.834,
-   "dur": 2.475
+   "who": "Lidia",
+   "mode": "normal",
+   "text": "Ramón... Óscar, ¿tu jarrón no se llamaba Ramón?",
+   "at": 32.592,
+   "dur": 2.347
   },
   {
-   "who": "Charo 4ºB",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Bueno, sí. Lo subo yo. Pero lo del ascensor fue él solito.",
-   "at": 38.038,
-   "dur": 3.132
+   "text": "Sí. Lo dejé secando el martes. Tenía dos asas y media.",
+   "at": 35.668,
+   "dur": 2.993
+  },
+  {
+   "who": "Óscar",
+   "mode": "deleted",
+   "text": "Amparo dijo que daba miedo mirarlo de frente.",
+   "at": 39.391,
+   "dur": 2.611
+  },
+  {
+   "who": "Óscar",
+   "mode": "normal",
+   "text": "Pues el lunes le hago un hermano. Ramón segundo. Más grande.",
+   "at": 42.732,
+   "dur": 3.186
   }
  ],
  "outro": {
-  "text": "¿Quién crees que lo metió en el ascensor?",
-  "at": 41.55
+  "text": "¿Tú habrías enterrado a Ramón?",
+  "at": 46.298
  },
- "duration": 44.88,
- "group": "Edificio Olmo 12 🎄",
- "theme": "cielo",
+ "duration": 49.28,
+ "group": "Taller Cerámica Barro Fino 🏺",
+ "theme": "menta",
  "members": [
   {
-   "name": "Charo 4ºB",
+   "name": "Puri",
    "color": "#e0457a",
+   "voz": "abuela"
+  },
+  {
+   "name": "Lidia",
+   "color": "#1f8f6a",
    "voz": "mujer"
   },
   {
-   "name": "Leandro",
+   "name": "Óscar",
    "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Gema",
-   "color": "#1f8f6a",
-   "voz": "chica"
+   "voz": "chico"
   }
  ]
 }
