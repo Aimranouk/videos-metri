@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "La casa de la Paqui amanece azul en el pueblo blanco",
+  "mood": "atardecer",
+  "barrio": "pueblo-blanco",
+  "cast": ["carmen", "pepe", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En un pueblo todo blanco, una casa amaneció azul. Azul piscina."},
+    {"who": "carmen", "to": "pepe", "text": "Pepe, la casa de la Paqui. Azul. De la noche a la mañana.", "bubble": "¡AZUL!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Eso es que se divorcia. Aquí lo blanco es de casadas.", "bubble": "¿DIVORCIO?", "react": ["paco"]},
+    {"who": "carmen", "to": "paco", "text": "Pistas: huellas azules hasta la panadería. Y el panadero, con las manos azules.", "bubble": "¡PISTA!", "react": ["paco"]},
+    {"who": "paco", "to": "carmen", "mode": "whisper", "text": "Y el gato de la Paqui también ha salido azul.", "bubble": "¡GATO AZUL!", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡La Paqui y el panadero se fugan esta noche!!", "bubble": "¡SE FUGAN!", "react": ["carmen", "paco"]},
+    {"who": "narrador", "text": "Medio pueblo asomado. Y sale la Paqui, brocha en mano, a explicarlo."},
+    {"who": "paco", "to": "pepe", "text": "Su marido vuelve del dominó y siempre se mete en la casa equivocada.", "bubble": "¡AH!", "react": ["pepe"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Tres veces este mes. La última, cenó con la vecina. Y repitió.", "bubble": "¡REPITIÓ!", "react": ["paco"]},
+    {"who": "pepe", "to": "carmen", "text": "Pues funciona: anoche llegó a la primera. Y la vecina ha pintado la suya de rojo.", "bubble": "¡ROJO!", "react": ["carmen", "paco"]}
+  ],
+  "outro": "¿Tú de qué color pintarías la tuya?"
+}
