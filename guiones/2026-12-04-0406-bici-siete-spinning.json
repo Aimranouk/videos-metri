@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La bici 7 del spinning amanece con 40 km… y el gimnasio abre a las 8",
+  "group": "Spinning 8:00 🚴",
+  "theme": "chicle",
+  "members": [
+    {"name": "Pili", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Julián", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Vane", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Sergio (monitor)", "color": "#c77d14", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 8:02. Alguien en el grupo del spinning ha encontrado una prueba."},
+    {"who": "Pili", "text": "La bici siete marca cuarenta kilómetros. Y el gimnasio abre a las ocho."},
+    {"who": "Vane", "text": "Ayer treinta y ocho. Anteayer cuarenta y uno. Lo tengo apuntado."},
+    {"who": "Julián", "text": "Y el sillín estaba calentito. Lo he tocado con la mano, como los forenses."},
+    {"who": "Pili", "text": "He dejado harina en el suelo. Hay huellas de zapatilla del cuarenta y seis."},
+    {"who": "Vane", "text": "Y un pelo naranja en el manillar. Aquí nadie es pelirrojo.", "react": ["Pili"]},
+    {"who": "Julián", "mode": "shout", "text": "¡¡Alguien entra a pedalear de madrugada con llave!!", "react": ["Pili", "Vane"]},
+    {"who": "Sergio (monitor)", "mode": "deleted", "text": "Es mi primo Rober. Lo apunto como cliente fantasma."},
+    {"who": "Sergio (monitor)", "text": "Vale. La bici siete está enchufada al cuadro de la luz."},
+    {"who": "Sergio (monitor)", "text": "Mi primo pedalea cuatro horas y el dueño no paga la factura."},
+    {"who": "Pili", "text": "O sea, que cuando vamos nosotras a las ocho…"},
+    {"who": "Sergio (monitor)", "text": "Exacto. Hoy toca subida fuerte: hay que cargar la nevera de los batidos."}
+  ],
+  "outro": "¿Tú pedalearías gratis para pagar la luz del gimnasio?"
+}
