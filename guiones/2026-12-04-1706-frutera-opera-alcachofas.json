@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La frutera canta ópera a las alcachofas cada tarde",
+  "mood": "atardecer",
+  "barrio": "el-mercado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, al bajar la persiana, la frutera del mercado se pone a cantar ópera."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... le canta a las alcachofas. Mirándolas a los ojos.", "bubble": "¡ÓPERA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Paco, y desde que canta, sus tomates son el doble de grandes.", "bubble": "¡TOMATAZOS!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Ayer vino un señor con traje y carpeta. Dicen que es de la tele.", "bubble": "¡LA TELE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Si la fichan, cierra la frutería. Y el mercado se queda sin fruta.", "bubble": "¡SIN FRUTA!", "react": ["mari", "paco"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Se va de gira por el mundo y nos deja sin una mísera uva!!", "bubble": "¡SE VA!", "react": ["lola", "paco"]},
+    {"who": "narrador", "text": "Al día siguiente vuelve el de la carpeta. Y apunta directamente al toldo."},
+    {"who": "narrador", "text": "No era de la tele. Era el de las plagas. La frutera canta para espantar palomas."},
+    {"who": "lola", "to": "mari", "text": "¿Para espantarnos? ¡Pero si llevamos tres meses viniendo cada tarde!", "bubble": "¡NOSOTRAS!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Paco... ¿y tú por qué nunca te vas cuando canta?"},
+    {"who": "paco", "text": "Porque me encanta. Las uvas son la excusa. Yo vengo al concierto.", "bubble": "¡FAN!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿Tú también te quedarías al concierto?"
+}
