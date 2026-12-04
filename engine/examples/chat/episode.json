@@ -1,5 +1,5 @@
 {
- "title": "La profe de cerámica entierra a «Ramón» de madrugada en el patio",
+ "title": "El hámster de clase vuelve del finde… y ya no es el mismo",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 10:06. En el grupo de cerámica alguien escribe: «Tengo que contaros algo gordo».",
+   "text": "Lunes, 9:02. El hámster de clase vuelve de pasar el finde en casa de Txema.",
    "at": 0.35,
-   "dur": 5.141
+   "dur": 4.606
   },
   {
-   "who": "Puri",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Anoche vi a Amparo en el patio del taller. Cavando. Con linterna.",
-   "at": 6.221,
-   "dur": 3.715
+   "text": "Una cosa. Bigotes era gris. El que ha traído Txema es naranja.",
+   "at": 5.686,
+   "dur": 3.371
   },
   {
-   "who": "Lidia",
+   "who": "Abuela Feli",
    "mode": "normal",
-   "text": "¿Amparo cavando? Si no coge una pala ni para las macetas.",
-   "at": 10.666,
-   "dur": 3.11
-  },
-  {
-   "who": "Puri",
-   "mode": "normal",
-   "text": "Metió algo grande envuelto en una sábana. Y lloraba, hija.",
-   "at": 14.506,
-   "dur": 3.53
-  },
-  {
-   "who": "Óscar",
-   "mode": "normal",
-   "text": "Puri, esto parece la novela de las cuatro de la tarde.",
-   "at": 18.766,
-   "dur": 2.7
-  },
-  {
-   "who": "Puri",
-   "mode": "normal",
-   "text": "Luego clavó una cruz de palitos. Con un nombre escrito.",
-   "at": 22.197,
-   "dur": 3.111
-  },
-  {
-   "who": "Lidia",
-   "mode": "normal",
-   "text": "¿Qué nombre? Puri, no me dejes así, que no desayuno.",
-   "at": 26.038,
-   "dur": 2.555
-  },
-  {
-   "who": "Puri",
-   "mode": "shout",
-   "text": "¡¡Aquí yace Ramón!! ¡¡Ponía aquí yace Ramón!!",
-   "at": 29.473,
-   "dur": 2.388,
+   "text": "Y el de antes era chiquitín. Este parece un cobaya.",
+   "at": 9.787,
+   "dur": 3.112,
    "react": [
-    "Lidia",
-    "Óscar"
+    "Nuria"
    ]
   },
   {
-   "who": "Lidia",
+   "who": "Txema",
    "mode": "normal",
-   "text": "Ramón... Óscar, ¿tu jarrón no se llamaba Ramón?",
-   "at": 32.592,
-   "dur": 2.347
+   "text": "Es Bigotes. Le ha dado el sol en el balcón.",
+   "at": 13.628,
+   "dur": 2.368
   },
   {
-   "who": "Óscar",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Sí. Lo dejé secando el martes. Tenía dos asas y media.",
-   "at": 35.668,
-   "dur": 2.993
+   "text": "¿El sol? ¿En diciembre? ¿Y le ha crecido la cola también?",
+   "at": 16.726,
+   "dur": 2.773
   },
   {
-   "who": "Óscar",
+   "who": "Abuela Feli",
+   "mode": "normal",
+   "text": "Mi nieta dice que no sabe subir a la rueda. Que la mira con miedo.",
+   "at": 20.23,
+   "dur": 3.72
+  },
+  {
+   "who": "Txema",
    "mode": "deleted",
-   "text": "Amparo dijo que daba miedo mirarlo de frente.",
-   "at": 39.391,
-   "dur": 2.611
+   "text": "Vale, igual lo compré el sábado en la tienda de animales.",
+   "at": 24.679,
+   "dur": 2.98
   },
   {
-   "who": "Óscar",
+   "who": "Nuria",
+   "mode": "shout",
+   "text": "¡¡Txema, que lo hemos leído todos!!",
+   "at": 28.54,
+   "dur": 1.693,
+   "react": [
+    "Abuela Feli"
+   ]
+  },
+  {
+   "who": "narrador",
    "mode": "normal",
-   "text": "Pues el lunes le hago un hermano. Ramón segundo. Más grande.",
-   "at": 42.732,
-   "dur": 3.186
+   "text": "9:40. La profesora abre el cajón de su mesa para coger una tiza.",
+   "at": 30.412,
+   "dur": 4.117
+  },
+  {
+   "who": "Abuela Feli",
+   "mode": "normal",
+   "text": "Que ha aparecido Bigotes. En el cajón. Con siete crías.",
+   "at": 35.26,
+   "dur": 3.191
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "O sea, Txema se llevó la jaula vacía. Y Bigotes es Bigotas.",
+   "at": 39.181,
+   "dur": 3.499,
+   "react": [
+    "Txema"
+   ]
+  },
+  {
+   "who": "Txema",
+   "mode": "normal",
+   "text": "Pues este finde me toca llevármelos a todos. Nueve. Mi mujer aún no lo sabe.",
+   "at": 43.409,
+   "dur": 4.245
   }
  ],
  "outro": {
-  "text": "¿Tú habrías enterrado a Ramón?",
-  "at": 46.298
+  "text": "¿Tú habrías confesado o te habrías comprado otro hámster?",
+  "at": 48.035
  },
- "duration": 49.28,
- "group": "Taller Cerámica Barro Fino 🏺",
- "theme": "menta",
+ "duration": 52.35,
+ "group": "Familias 2ºB 🐹",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Puri",
+   "name": "Nuria",
    "color": "#e0457a",
-   "voz": "abuela"
-  },
-  {
-   "name": "Lidia",
-   "color": "#1f8f6a",
    "voz": "mujer"
   },
   {
-   "name": "Óscar",
+   "name": "Txema",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
+  },
+  {
+   "name": "Abuela Feli",
+   "color": "#1f8f6a",
+   "voz": "abuela"
   }
  ]
 }
