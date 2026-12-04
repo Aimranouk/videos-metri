@@ -1,5 +1,5 @@
 {
- "title": "Una nota dentro del libro: «Esta noche dejo a Benito»",
+ "title": "Félix falta al pádel cinco domingos… y lo pillan en otra pista",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 14:06. En el club de lectura nadie ha pasado de la página tres.",
+   "text": "Hoy, 20:06. Félix cancela el pádel. Por quinto domingo seguido.",
    "at": 0.35,
-   "dur": 4.373
+   "dur": 4.117
   },
   {
-   "who": "Rocío",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Chicos. En el libro que me pasó Remedios había una nota.",
-   "at": 5.453,
-   "dur": 2.965
+   "text": "Chicos, Félix dice que mañana no viene. Que se le ha muerto el pez.",
+   "at": 5.197,
+   "dur": 3.346
   },
   {
-   "who": "Guille",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "¿Una nota? ¿De amor? Léela, Rocío, por favor.",
-   "at": 9.149,
-   "dur": 2.335
-  },
-  {
-   "who": "Rocío",
-   "mode": "normal",
-   "text": "Pone: «Esta noche lo dejo. No aguanto más a Benito».",
-   "at": 12.214,
-   "dur": 2.708,
+   "text": "¿Otra vez? Si el pez se le murió hace tres domingos.",
+   "at": 9.273,
+   "dur": 2.673,
    "react": [
-    "Guille"
+    "Vane"
    ]
   },
   {
-   "who": "Guille",
+   "who": "Vane",
    "mode": "normal",
-   "text": "¿Benito? ¿Su Benito? ¿Cuarenta años casados y lo deja?",
-   "at": 15.652,
-   "dur": 2.889
+   "text": "Y antes la abuela. Que esa abuela ya la enterró en marzo.",
+   "at": 12.676,
+   "dur": 2.935
   },
   {
-   "who": "Rocío",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Y esta mañana la he visto en la parada con una maleta.",
-   "at": 19.271,
-   "dur": 2.795
+   "text": "Pues yo le vi el domingo en el club de enfrente. Con raqueta nueva.",
+   "at": 16.342,
+   "dur": 3.456,
+   "react": [
+    "Vane",
+    "Jorge"
+   ]
   },
   {
-   "who": "Guille",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Y el cartero le guiña el ojo desde hace un mes. Atar cabos.",
-   "at": 22.796,
-   "dur": 3.043
+   "text": "Y jugaba con tres señores mayores. Y le daban una paliza.",
+   "at": 20.528,
+   "dur": 3.251
   },
   {
-   "who": "Rocío",
+   "who": "Amparo",
    "mode": "shout",
-   "text": "¡¡Remedios deja a Benito y se fuga con el cartero!!",
-   "at": 26.719,
-   "dur": 2.557,
+   "text": "¡¡Félix nos pone los cuernos con jubilados!!",
+   "at": 24.658,
+   "dur": 2.254,
    "react": [
-    "Guille"
+    "Vane",
+    "Jorge"
    ]
   },
   {
-   "who": "Remedios",
+   "who": "narrador",
    "mode": "normal",
-   "text": "A ver. Benito es el protagonista del libro. Es insoportable.",
-   "at": 30.006,
-   "dur": 3.703
+   "text": "Vane manda una foto al grupo. Y Jorge tarda en contestar.",
+   "at": 27.093,
+   "dur": 3.243
   },
   {
-   "who": "Guille",
+   "who": "Jorge",
+   "mode": "normal",
+   "text": "El del bigote y la cinta en la frente... es mi padre.",
+   "at": 31.065,
+   "dur": 2.719,
+   "react": [
+    "Vane",
+    "Amparo"
+   ]
+  },
+  {
+   "who": "Jorge",
    "mode": "deleted",
-   "text": "Pues yo ya le había dicho a mi madre lo del cartero.",
-   "at": 34.439,
-   "dur": 2.613
+   "text": "Mi padre me dice que los domingos va a misa.",
+   "at": 34.514,
+   "dur": 2.291
   },
   {
-   "who": "Remedios",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "La maleta era para el mercadillo. Y el cartero tiene un tic.",
-   "at": 37.782,
-   "dur": 3.556
-  },
-  {
-   "who": "Remedios",
-   "mode": "normal",
-   "text": "Eso sí: el libro lo ha escrito mi marido. Con seudónimo. Esta noche se entera.",
-   "at": 42.068,
-   "dur": 4.609
+   "text": "Pues yo me apunto a esa misa. Tiene mejor revés que tú.",
+   "at": 37.535,
+   "dur": 3.051
   }
  ],
  "outro": {
-  "text": "¿Tú le dirías a tu pareja que su libro es un rollo?",
-  "at": 47.057
+  "text": "¿Tú también has puesto excusas para no ir a algo?",
+  "at": 40.965
  },
- "duration": 51.1,
- "group": "Club de Lectura Los Martes 📚",
- "theme": "noche",
+ "duration": 44.83,
+ "group": "Pádel Domingos 10:00 🎾",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Rocío",
+   "name": "Vane",
    "color": "#e0457a",
-   "voz": "mujer"
+   "voz": "chica"
   },
   {
-   "name": "Guille",
+   "name": "Jorge",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Remedios",
+   "name": "Amparo",
    "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "mujer"
   }
  ]
 }
