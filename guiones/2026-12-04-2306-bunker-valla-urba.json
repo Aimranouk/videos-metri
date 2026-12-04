@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Valla de 3 metros en la urba… y detrás, un búnker",
+  "mood": "noche",
+  "barrio": "la-urba",
+  "cast": ["carmen", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Una valla de tres metros en la urba. Y detrás, martillazos toda la noche."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni... el de la casa catorce ha comprado veinte sacos de cemento.", "bubble": "¡CEMENTO!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Y ha cavado un agujero enorme en el jardín. Lo he visto desde la farola."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Dicen que se está haciendo un búnker. Con latas para diez años.", "bubble": "¡UN BÚNKER!", "react": ["carmen", "toni"]},
+    {"who": "carmen", "text": "Y ha pedido por internet un kit de supervivencia. Para tres."},
+    {"who": "toni", "mode": "shout", "text": "¡¡El de la catorce sabe que se acaba el mundo y no avisa!!", "bubble": "¡EL FIN!", "react": ["carmen", "rosi"]},
+    {"who": "narrador", "text": "Esta mañana cae la valla. Y toda la urba se asoma a mirar."},
+    {"who": "narrador", "text": "No es un búnker. Es un palomar. Con tejadito, comederos y tres camitas."},
+    {"who": "carmen", "to": "toni", "text": "¿Tres camitas? Toni... nosotros somos tres.", "bubble": "¡TRES!", "react": ["toni"]},
+    {"who": "rosi", "text": "Vale, lo confieso. Le dejé yo una nota en el buzón pidiéndolo.", "bubble": "¡FUI YO!", "react": ["carmen", "toni"]},
+    {"who": "toni", "to": "rosi", "text": "¿Y lo del búnker, Rosi? ¿Y el fin del mundo?"},
+    {"who": "rosi", "text": "Me lo inventé. Así las de la fuente no se pillan la cama buena."}
+  ],
+  "outro": "¿Tú también te habrías pedido la cama buena?"
+}
