@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Una nota dentro del libro: «Esta noche dejo a Benito»",
+  "group": "Club de Lectura Los Martes 📚",
+  "theme": "noche",
+  "members": [
+    {"name": "Rocío", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Guille", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Remedios", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 14:06. En el club de lectura nadie ha pasado de la página tres."},
+    {"who": "Rocío", "text": "Chicos. En el libro que me pasó Remedios había una nota."},
+    {"who": "Guille", "text": "¿Una nota? ¿De amor? Léela, Rocío, por favor."},
+    {"who": "Rocío", "text": "Pone: «Esta noche lo dejo. No aguanto más a Benito».", "react": ["Guille"]},
+    {"who": "Guille", "text": "¿Benito? ¿Su Benito? ¿Cuarenta años casados y lo deja?"},
+    {"who": "Rocío", "text": "Y esta mañana la he visto en la parada con una maleta."},
+    {"who": "Guille", "text": "Y el cartero le guiña el ojo desde hace un mes. Atar cabos."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¡Remedios deja a Benito y se fuga con el cartero!!", "react": ["Guille"]},
+    {"who": "Remedios", "text": "A ver. Benito es el protagonista del libro. Es insoportable."},
+    {"who": "Guille", "mode": "deleted", "text": "Pues yo ya le había dicho a mi madre lo del cartero."},
+    {"who": "Remedios", "text": "La maleta era para el mercadillo. Y el cartero tiene un tic."},
+    {"who": "Remedios", "text": "Eso sí: el libro lo ha escrito mi marido. Con seudónimo. Esta noche se entera."}
+  ],
+  "outro": "¿Tú le dirías a tu pareja que su libro es un rollo?"
+}
