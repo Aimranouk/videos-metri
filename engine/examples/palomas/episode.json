@@ -1,144 +1,147 @@
 {
- "title": "El del chiringuito se mete en el mar helado cada mañana de diciembre",
+ "title": "Valla de 3 metros en la urba… y detrás, un búnker",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuatro grados en la playa. Y Manolo, el del chiringuito, en bañador.",
+   "text": "Una valla de tres metros en la urba. Y detrás, martillazos toda la noche.",
    "at": 0.35,
-   "dur": 3.776
+   "dur": 4.075
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... Manolo se mete en el mar cada mañana. En diciembre.",
-   "at": 4.656,
-   "dur": 2.902,
-   "to": "lola",
+   "text": "Toni... el de la casa catorce ha comprado veinte sacos de cemento.",
+   "at": 4.955,
+   "dur": 3.658,
+   "to": "toni",
    "bubble": {
-    "text": "¡EN DICIEMBRE!",
-    "over": "lola"
+    "text": "¡CEMENTO!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Y bucea. Mete la cabeza y está un minuto entero ahí abajo.",
-   "at": 8.088,
-   "dur": 3.147,
-   "to": "mari",
-   "bubble": {
-    "text": "¡BUCEA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Dicen que busca algo. Algo que tiró al mar en verano.",
-   "at": 11.415,
-   "dur": 2.635,
-   "to": "paco"
+   "text": "Y ha cavado un agujero enorme en el jardín. Lo he visto desde la farola.",
+   "at": 8.792,
+   "dur": 3.718,
+   "to": "rosi"
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Un anillo, seguro. El de la novia que lo dejó plantado.",
-   "at": 14.579,
-   "dur": 2.848,
-   "to": "lola",
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "O un cofre. Con la caja de todo el verano. ¡Billetes y billetes!",
-   "at": 17.608,
-   "dur": 3.336,
-   "to": "mari",
+   "text": "Dicen que se está haciendo un búnker. Con latas para diez años.",
+   "at": 13.04,
+   "dur": 3.265,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN COFRE!",
-    "over": "mari"
+    "text": "¡UN BÚNKER!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "carmen",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Y ha pedido por internet un kit de supervivencia. Para tres.",
+   "at": 16.485,
+   "dur": 3.36
+  },
+  {
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Manolo tiene un tesoro escondido debajo del agua!!",
-   "at": 21.273,
-   "dur": 2.295,
+   "text": "¡¡El de la catorce sabe que se acaba el mundo y no avisa!!",
+   "at": 20.175,
+   "dur": 2.786,
    "bubble": {
-    "text": "¡TESORO!",
-    "over": "mari"
+    "text": "¡EL FIN!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "lola"
+    "carmen",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy Manolo sale del agua. Con algo brillante en la mano. Y sonríe.",
-   "at": 23.749,
-   "dur": 3.626
+   "text": "Esta mañana cae la valla. Y toda la urba se asoma a mirar.",
+   "at": 23.141,
+   "dur": 3.221
   },
   {
-   "who": "paco",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Es su dentadura. Se le cayó en agosto saltando desde el muelle.",
-   "at": 27.555,
-   "dur": 3.381,
+   "text": "No es un búnker. Es un palomar. Con tejadito, comederos y tres camitas.",
+   "at": 26.542,
+   "dur": 3.819
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Tres camitas? Toni... nosotros somos tres.",
+   "at": 30.541,
+   "dur": 2.536,
+   "to": "toni",
    "bubble": {
-    "text": "¡LOS DIENTES!",
-    "over": "paco"
+    "text": "¡TRES!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Cuatro meses buscando los dientes? ¿Y cómo comía?",
-   "at": 31.116,
-   "dur": 2.574
+   "text": "Vale, lo confieso. Le dejé yo una nota en el buzón pidiéndolo.",
+   "at": 33.257,
+   "dur": 3.487,
+   "bubble": {
+    "text": "¡FUI YO!",
+    "over": "rosi"
+   },
+   "react": [
+    "carmen",
+    "toni"
+   ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Purés. Por eso en el chiringuito todo venía triturado. Hasta la paella.",
-   "at": 33.87,
-   "dur": 3.337
+   "text": "¿Y lo del búnker, Rosi? ¿Y el fin del mundo?",
+   "at": 36.924,
+   "dur": 2.142,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Me lo inventé. Así las de la fuente no se pillan la cama buena.",
+   "at": 39.246,
+   "dur": 3.174
   }
  ],
  "outro": {
-  "text": "¿Tú cuánto tiempo buscarías tus dientes en el mar?",
-  "at": 37.587
+  "text": "¿Tú también te habrías pedido la cama buena?",
+  "at": 42.8
  },
- "duration": 41.48
+ "duration": 46.39
 }
