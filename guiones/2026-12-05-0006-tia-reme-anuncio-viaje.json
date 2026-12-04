@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La tía Reme, 82 años, pone un anuncio: «Busco compañero de viaje»",
+  "group": "Sobrinos de la Tía Reme 👵",
+  "theme": "noche",
+  "members": [
+    {"name": "Lorena", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tía Reme", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 23:58. Un sobrino encuentra algo pegado en la farmacia."},
+    {"who": "Lorena", "text": "Primos. La tía Reme ha puesto un anuncio. «Busco compañero de viaje»."},
+    {"who": "Óscar", "text": "¿La tía Reme? ¿La que no sale ni a por el pan?", "react": ["Lorena"]},
+    {"who": "Lorena", "text": "Y debajo pone: «Abstenerse sosos y los que roncan»."},
+    {"who": "Óscar", "text": "Me ha dicho la del quiosco que ya tiene cuarenta y siete respuestas."},
+    {"who": "Lorena", "mode": "deleted", "text": "Cuarenta y siete más que yo en tres años."},
+    {"who": "Óscar", "text": "Y ha quedado mañana en el bar de la plaza. A las seis."},
+    {"who": "Lorena", "mode": "shout", "text": "¡¿Con TRES a la vez y en la misma mesa?!", "react": ["Óscar"]},
+    {"who": "Tía Reme", "text": "Con dos. El tercero es Óscar con un bigote postizo."},
+    {"who": "Tía Reme", "text": "Te he reconocido por las faltas de ortografía, cariño."},
+    {"who": "Tía Reme", "text": "Y me quedo contigo. Nos vamos a la playa el viernes. Pagas tú."}
+  ],
+  "outro": "¿Tú te habrías apuntado a espiar a la tía Reme?"
+}
