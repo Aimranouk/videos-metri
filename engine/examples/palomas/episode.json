@@ -1,32 +1,47 @@
 {
- "title": "El del 2ºD vende el sofá, la tele y hasta la cama en dos días",
+ "title": "La frutera canta ópera a las alcachofas cada tarde",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
   "paco",
-  "pepe"
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme corrió por la calle Mayor antes que el camión de la basura.",
+   "text": "Cada tarde, al bajar la persiana, la frutera del mercado se pone a cantar ópera.",
    "at": 0.35,
-   "dur": 3.712
+   "dur": 4.523
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Paco... el del segundo D ha vendido el sofá. Y la tele. En dos días.",
-   "at": 4.592,
-   "dur": 3.657,
+   "text": "Mari... le canta a las alcachofas. Mirándolas a los ojos.",
+   "at": 5.403,
+   "dur": 2.985,
+   "to": "mari",
+   "bubble": {
+    "text": "¡ÓPERA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Paco, y desde que canta, sus tomates son el doble de grandes.",
+   "at": 8.567,
+   "dur": 3.045,
    "to": "paco",
    "bubble": {
-    "text": "¡TODO!",
+    "text": "¡TOMATAZOS!",
     "over": "paco"
    },
    "react": [
@@ -35,138 +50,106 @@
   },
   {
    "who": "paco",
-   "mode": "normal",
-   "text": "Eso es divorcio. Cuando se vende el sofá, alguien se va.",
-   "at": 8.429,
-   "dur": 2.955,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡DIVORCIO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
    "mode": "whisper",
-   "text": "Y esta mañana ha bajado la cama por la ventana. Con cuerdas.",
-   "at": 11.914,
-   "dur": 3.446,
-   "to": "carmen",
+   "text": "Ayer vino un señor con traje y carpeta. Dicen que es de la tele.",
+   "at": 12.142,
+   "dur": 3.369,
+   "to": "lola",
    "bubble": {
-    "text": "¡LA CAMA!",
-    "over": "carmen"
+    "text": "¡LA TELE!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y lleva tres días con gafas de sol. En diciembre.",
-   "at": 15.54,
-   "dur": 2.806,
-   "to": "paco",
+   "text": "Si la fichan, cierra la frutería. Y el mercado se queda sin fruta.",
+   "at": 15.691,
+   "dur": 3.603,
+   "to": "mari",
    "bubble": {
-    "text": "¡SOSPECHOSO!",
-    "over": "paco"
+    "text": "¡SIN FRUTA!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "pepe"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que se fuga del país y deja a la mujer sin un mueble!!",
-   "at": 18.676,
-   "dur": 2.641,
+   "text": "¡¡Se va de gira por el mundo y nos deja sin una mísera uva!!",
+   "at": 19.624,
+   "dur": 2.706,
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "paco"
+    "text": "¡SE VA!",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "lola",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A mediodía, la mujer del segundo D sale al balcón. Y se pone a aplaudir.",
-   "at": 21.497,
-   "dur": 4.006
+   "text": "Al día siguiente vuelve el de la carpeta. Y apunta directamente al toldo.",
+   "at": 22.51,
+   "dur": 3.882
   },
   {
-   "who": "pepe",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Lo venden todo para irse al pueblo. A montar una granja de caracoles.",
-   "at": 25.683,
-   "dur": 4.01,
-   "to": "carmen",
+   "text": "No era de la tele. Era el de las plagas. La frutera canta para espantar palomas.",
+   "at": 26.572,
+   "dur": 4.33
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Para espantarnos? ¡Pero si llevamos tres meses viniendo cada tarde!",
+   "at": 31.082,
+   "dur": 3.463,
+   "to": "mari",
    "bubble": {
-    "text": "¡CARACOLES!",
-    "over": "carmen"
+    "text": "¡NOSOTRAS!",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "paco"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Es el sueño de ella. Las gafas son para que no le veas llorar a él.",
-   "at": 30.224,
-   "dur": 3.717,
-   "to": "paco",
-   "bubble": {
-    "text": "¡LLORA ÉL!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
+   "who": "mari",
+   "mode": "normal",
+   "text": "Paco... ¿y tú por qué nunca te vas cuando canta?",
+   "at": 34.725,
+   "dur": 2.165,
+   "to": "paco"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Pues yo ya he dicho en toda la calle que se fugaba.",
-   "at": 34.121,
-   "dur": 2.616,
-   "to": "pepe",
+   "text": "Porque me encanta. Las uvas son la excusa. Yo vengo al concierto.",
+   "at": 37.071,
+   "dur": 3.54,
    "bubble": {
-    "text": "¡UPS!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Tranquilo, Paco. Con caracoles, la fuga va a ser muy despacito.",
-   "at": 36.917,
-   "dur": 3.634,
-   "to": "paco",
-   "bubble": {
-    "text": "¡JA!",
+    "text": "¡FAN!",
     "over": "paco"
    },
    "react": [
-    "carmen",
-    "paco"
+    "lola",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú dejarías la ciudad por una granja de caracoles?",
-  "at": 40.931
+  "text": "¿Tú también te quedarías al concierto?",
+  "at": 40.991
  },
- "duration": 44.88
+ "duration": 44.42
 }
