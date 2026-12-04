@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Félix falta al pádel cinco domingos… y lo pillan en otra pista",
+  "group": "Pádel Domingos 10:00 🎾",
+  "theme": "chicle",
+  "members": [
+    {"name": "Vane", "color": "#e0457a", "voz": "chica"},
+    {"name": "Jorge", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Amparo", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 20:06. Félix cancela el pádel. Por quinto domingo seguido."},
+    {"who": "Vane", "text": "Chicos, Félix dice que mañana no viene. Que se le ha muerto el pez."},
+    {"who": "Jorge", "text": "¿Otra vez? Si el pez se le murió hace tres domingos.", "react": ["Vane"]},
+    {"who": "Vane", "text": "Y antes la abuela. Que esa abuela ya la enterró en marzo."},
+    {"who": "Amparo", "text": "Pues yo le vi el domingo en el club de enfrente. Con raqueta nueva.", "react": ["Vane", "Jorge"]},
+    {"who": "Vane", "text": "Y jugaba con tres señores mayores. Y le daban una paliza."},
+    {"who": "Amparo", "mode": "shout", "text": "¡¡Félix nos pone los cuernos con jubilados!!", "react": ["Vane", "Jorge"]},
+    {"who": "narrador", "text": "Vane manda una foto al grupo. Y Jorge tarda en contestar."},
+    {"who": "Jorge", "text": "El del bigote y la cinta en la frente... es mi padre.", "react": ["Vane", "Amparo"]},
+    {"who": "Jorge", "mode": "deleted", "text": "Mi padre me dice que los domingos va a misa."},
+    {"who": "Amparo", "text": "Pues yo me apunto a esa misa. Tiene mejor revés que tú."}
+  ],
+  "outro": "¿Tú también has puesto excusas para no ir a algo?"
+}
