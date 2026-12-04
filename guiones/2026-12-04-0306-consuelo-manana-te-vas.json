@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Doña Consuelo grita desde el balcón: «¡Mañana te vas, Fermín!»",
+  "mood": "manana",
+  "barrio": "casco-antiguo",
+  "cast": ["mari", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Todo el casco antiguo oyó el grito desde el balcón de doña Consuelo."},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen... Consuelo le ha gritado a Fermín: «¡Mañana te vas!»", "bubble": "¡TE VAS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Paco, que Consuelo echa a Fermín de casa. Cuarenta años casados.", "bubble": "¡LO ECHA!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Algo habrá hecho. Lleva una semana comprando calcetines nuevos."},
+    {"who": "mari", "mode": "whisper", "text": "Calcetines nuevos... eso es que se va con otra.", "bubble": "¡CON OTRA!", "react": ["carmen", "paco"]},
+    {"who": "narrador", "text": "A la mañana siguiente, las tres vigilaban el balcón desde el tejado de enfrente."},
+    {"who": "carmen", "to": "mari", "text": "Mirad, se abre la ventana. Y sale una maleta atada a una cuerda."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Lo está echando por el balcón con maleta y todo!!", "bubble": "¡POR EL BALCÓN!", "react": ["mari", "carmen"]},
+    {"who": "narrador", "text": "Fermín se iba quince días de excursión con los jubilados. Es sordo, y en el casco antiguo no hay ascensor."},
+    {"who": "mari", "to": "paco", "text": "O sea, que los calcetines eran para la playa."},
+    {"who": "paco", "text": "Y Consuelo, quince días sola, ya ha pedido tres pizzas y un karaoke."}
+  ],
+  "outro": "¿Tú también habrías pensado lo peor?"
+}
