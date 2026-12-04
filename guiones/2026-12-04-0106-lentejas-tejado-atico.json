@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Alguien deja un plato de lentejas en el tejado cada noche",
+  "mood": "noche",
+  "barrio": "los-tejados",
+  "cast": ["rosi", "lola", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las doce, aparece un plato de lentejas en el tejado. Y por la mañana está vacío."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Lola, lo deja la del ático. Calentito y con chorizo.", "bubble": "¡CON CHORIZO!", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "text": "Eso es para un hombre. Nadie cocina así para el gato.", "bubble": "¡UN HOMBRE!"},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Paco, la del ático esconde un novio en el tejado.", "bubble": "¡UN NOVIO!", "react": ["paco"]},
+    {"who": "paco", "to": "rosi", "text": "Novio... o un fugitivo. Algo que no puede bajar a la calle.", "bubble": "¡FUGITIVO!", "react": ["lola"]},
+    {"who": "narrador", "text": "Rosi decidió hacer guardia toda la noche detrás de la chimenea."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi, a las tres alguien se ha zampado el plato entero. Hasta el chorizo.", "bubble": "¡ENTERO!", "react": ["rosi"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Hay alguien viviendo en este tejado y está gordísimo!!", "bubble": "¡GORDÍSIMO!", "react": ["lola", "paco"]},
+    {"who": "narrador", "text": "Las lentejas eran para las palomas. Y solo una sabía dónde estaban."},
+    {"who": "lola", "to": "paco", "text": "Paco... ¿por qué tienes una lenteja pegada en el pico?", "bubble": "¡PACO!", "react": ["rosi"]},
+    {"who": "paco", "to": "lola", "text": "No digáis nada. El viernes hace cocido.", "bubble": "¡COCIDO!", "react": ["rosi", "lola"]}
+  ],
+  "outro": "¿Tú le habrías chivado a la del ático quién se come las lentejas?"
+}
