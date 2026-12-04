@@ -1,32 +1,47 @@
 {
- "title": "Un fantasma con sábana pasea cada noche por los tejados del pueblo",
+ "title": "Salen flores en el parque que dicen «PACO TE…»",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
-  "mari",
-  "carmen"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "tejados-pueblo",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres noches seguidas. Una sábana blanca cruzando los tejados del pueblo.",
+   "text": "Esta mañana, unas flores del parque han dejado al barrio sin habla.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 3.541
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Mari, lo he visto. Un fantasma, encima de la panadería.",
-   "at": 4.976,
-   "dur": 2.951,
+   "text": "Lola... junto al banco han salido flores. Y ponen «Paco te».",
+   "at": 4.421,
+   "dur": 2.745,
+   "to": "lola",
+   "bubble": {
+    "text": "¡PACO TE!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Paco te... quiero? ¡Alguien se le está declarando a Paco con flores!",
+   "at": 7.346,
+   "dur": 3.258,
    "to": "mari",
    "bubble": {
-    "text": "¡FANTASMA!",
+    "text": "¡CON FLORES!",
     "over": "mari"
    },
    "react": [
@@ -34,106 +49,91 @@
    ]
   },
   {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿A mí? Yo no sé nada. Llevo toda la semana en la farola.",
+   "at": 10.784,
+   "dur": 2.84
+  },
+  {
    "who": "mari",
    "mode": "whisper",
-   "text": "Carmen, dicen que es la tía Petra, que vuelve por la herencia.",
-   "at": 8.457,
-   "dur": 3.004,
-   "to": "carmen",
+   "text": "No disimules, Paco. Es el jardinero. Lleva semanas plantando solo para ti.",
+   "at": 14.154,
+   "dur": 4.072,
+   "to": "paco",
    "bubble": {
-    "text": "¡LA DIFUNTA!",
-    "over": "carmen"
+    "text": "¡PARA TI!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Yo he seguido las huellas. Lleva zapatillas de cuadros, como de casa.",
-   "at": 11.641,
-   "dur": 3.826
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Un fantasma en zapatillas? Eso es que es del pueblo.",
-   "at": 15.647,
-   "dur": 2.68,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Y huele a puro. A puro del bueno, de los de las bodas.",
-   "at": 18.507,
-   "dur": 2.764
-  },
-  {
-   "who": "mari",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que viene! ¡Está saltando al tejado del ayuntamiento!!",
-   "at": 21.601,
-   "dur": 2.462,
+   "text": "¡¡Que el jardinero está loco por Paco y se casan en primavera!!",
+   "at": 18.555,
+   "dur": 3.005,
    "bubble": {
-    "text": "¡AHÍ ESTÁ!",
-    "over": "mari"
+    "text": "¡BODA!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "paco",
+    "mari"
    ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¡Pero si ese hombre me tira la gorra cada vez que me ve!",
+   "at": 21.74,
+   "dur": 2.812
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El viento le levantó la sábana. Y debajo… el señor alcalde.",
-   "at": 24.243,
-   "dur": 3.371
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Mari… el fantasma es el alcalde. Con su banda y todo.",
-   "at": 28.144,
-   "dur": 3.071,
-   "to": "mari",
-   "bubble": {
-    "text": "¡EL ALCALDE!",
-    "over": "mari"
-   },
-   "react": [
-    "mari",
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Se lo ha inventado él. Para hacer la ruta del fantasma y atraer turistas.",
-   "at": 31.395,
-   "dur": 4.042
+   "text": "Dos días después, terminaron de salir las flores. El cartel entero decía...",
+   "at": 24.732,
+   "dur": 4.203
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Pues ya ha vendido cuarenta entradas… todas a los del pueblo de al lado.",
-   "at": 35.618,
-   "dur": 3.34,
+   "text": "«Paco, te vamos a pillar». Firmado: el jardinero.",
+   "at": 29.115,
+   "dur": 2.316,
+   "to": "paco",
    "bubble": {
-    "text": "¡NEGOCIO!",
-    "over": "mari"
+    "text": "¡TE PILLA!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "paco"
    ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Paco... ¿no te estabas comiendo tú las semillas del césped?",
+   "at": 31.611,
+   "dur": 2.849,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Alguna cayó. Y que conste: las de tulipán están sosísimas.",
+   "at": 34.64,
+   "dur": 3.34
   }
  ],
  "outro": {
-  "text": "¿Tú pagarías por ver al fantasma del alcalde?",
-  "at": 39.337
+  "text": "¿Qué cartel de flores le pondrías tú a Paco?",
+  "at": 38.361
  },
- "duration": 43.05
+ "duration": 41.86
 }
