@@ -1,155 +1,157 @@
 {
- "title": "La casa de la Paqui amanece azul en el pueblo blanco",
+ "title": "Engracia, 88 años, sube la cuesta cada noche a las 3 con linterna",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "paco"
+  "lola",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En un pueblo todo blanco, una casa amaneció azul. Azul piscina.",
+   "text": "Nadie en el pueblo sabía por qué la Engracia sube la cuesta a las tres.",
    "at": 0.35,
-   "dur": 3.541
+   "dur": 3.601
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pepe, la casa de la Paqui. Azul. De la noche a la mañana.",
-   "at": 4.071,
-   "dur": 3.166,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡AZUL!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Eso es que se divorcia. Aquí lo blanco es de casadas.",
-   "at": 7.767,
-   "dur": 3.009,
-   "to": "carmen",
+   "text": "Toni... ochenta y ocho años, linterna, y cuesta arriba. Todas las noches.",
+   "at": 4.481,
+   "dur": 3.641,
+   "to": "toni",
    "bubble": {
-    "text": "¿DIVORCIO?",
-    "over": "carmen"
+    "text": "¡A LAS TRES!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pistas: huellas azules hasta la panadería. Y el panadero, con las manos azules.",
-   "at": 10.956,
-   "dur": 4.657,
-   "to": "paco",
+   "text": "Eso es un novio. Arriba solo vive el pastor. Y está viudo.",
+   "at": 8.302,
+   "dur": 2.937,
+   "to": "rosi",
    "bubble": {
-    "text": "¡PISTA!",
-    "over": "paco"
+    "text": "¿NOVIO?",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Y el gato de la Paqui también ha salido azul.",
-   "at": 16.143,
-   "dur": 2.371,
-   "to": "carmen",
+   "text": "Y baja sonriendo. Con el móvil en la mano. Escribiendo.",
+   "at": 11.768,
+   "dur": 2.916,
+   "to": "lola",
    "bubble": {
-    "text": "¡GATO AZUL!",
-    "over": "carmen"
+    "text": "¡SONRÍE!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Anoche bajó con un paquete. Envuelto. Y pesaba.",
+   "at": 14.864,
+   "dur": 2.525,
+   "to": "toni",
+   "bubble": {
+    "text": "¡PAQUETE!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "rosi"
+   ]
+  },
+  {
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡La Paqui y el panadero se fugan esta noche!!",
-   "at": 18.844,
-   "dur": 2.49,
+   "text": "¡¡La Engracia se casa con el pastor y se queda con las ovejas!!",
+   "at": 17.719,
+   "dur": 3.134,
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "pepe"
+    "text": "¡BODORRIO!",
+    "over": "toni"
    },
    "react": [
-    "carmen",
-    "paco"
+    "lola",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medio pueblo asomado. Y sale la Paqui, brocha en mano, a explicarlo.",
-   "at": 21.514,
-   "dur": 3.819
+   "text": "Esta noche la siguen. Y arriba no hay pastor. Hay una piedra.",
+   "at": 21.033,
+   "dur": 3.029
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Su marido vuelve del dominó y siempre se mete en la casa equivocada.",
-   "at": 25.512,
-   "dur": 3.54,
-   "to": "pepe",
+   "text": "Es el único sitio del pueblo con cobertura. Se sube a la piedra y escribe.",
+   "at": 24.242,
+   "dur": 4.119,
+   "to": "lola",
    "bubble": {
-    "text": "¡AH!",
-    "over": "pepe"
+    "text": "¡COBERTURA!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Tres veces este mes. La última, cenó con la vecina. Y repitió.",
-   "at": 29.583,
-   "dur": 3.783,
-   "to": "pepe",
+   "text": "Es la que lleva el grupo de cotilleo del pueblo. Ella lo cuenta todo.",
+   "at": 28.892,
+   "dur": 3.197,
+   "to": "toni",
    "bubble": {
-    "text": "¡REPITIÓ!",
-    "over": "pepe"
+    "text": "¡ES ELLA!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues funciona: anoche llegó a la primera. Y la vecina ha pintado la suya de rojo.",
-   "at": 33.545,
-   "dur": 4.556,
-   "to": "carmen",
+   "text": "Y el paquete era un ladrillo. Para subirse más alto. Esta noche cuenta lo nuestro.",
+   "at": 32.269,
+   "dur": 4.299,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ROJO!",
-    "over": "carmen"
+    "text": "¡NOS PILLA!",
+    "over": "rosi"
    },
    "react": [
-    "carmen",
-    "paco"
+    "lola",
+    "rosi"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú de qué color pintarías la tuya?",
-  "at": 38.481
+  "text": "¿Tú subirías la cuesta por un chisme?",
+  "at": 36.948
  },
- "duration": 41.71
+ "duration": 40.32
 }
