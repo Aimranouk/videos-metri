@@ -1,139 +1,155 @@
 {
- "title": "Salen flores en el parque que dicen «PACO TE…»",
+ "title": "La casa de la Paqui amanece azul en el pueblo blanco",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "pepe",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, unas flores del parque han dejado al barrio sin habla.",
+   "text": "En un pueblo todo blanco, una casa amaneció azul. Azul piscina.",
    "at": 0.35,
    "dur": 3.541
   },
   {
-   "who": "mari",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pepe, la casa de la Paqui. Azul. De la noche a la mañana.",
+   "at": 4.071,
+   "dur": 3.166,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡AZUL!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Lola... junto al banco han salido flores. Y ponen «Paco te».",
-   "at": 4.421,
-   "dur": 2.745,
-   "to": "lola",
+   "text": "Eso es que se divorcia. Aquí lo blanco es de casadas.",
+   "at": 7.767,
+   "dur": 3.009,
+   "to": "carmen",
    "bubble": {
-    "text": "¡PACO TE!",
-    "over": "lola"
+    "text": "¿DIVORCIO?",
+    "over": "carmen"
    },
    "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Paco te... quiero? ¡Alguien se le está declarando a Paco con flores!",
-   "at": 7.346,
-   "dur": 3.258,
-   "to": "mari",
-   "bubble": {
-    "text": "¡CON FLORES!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿A mí? Yo no sé nada. Llevo toda la semana en la farola.",
-   "at": 10.784,
-   "dur": 2.84
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "No disimules, Paco. Es el jardinero. Lleva semanas plantando solo para ti.",
-   "at": 14.154,
-   "dur": 4.072,
-   "to": "paco",
-   "bubble": {
-    "text": "¡PARA TI!",
-    "over": "paco"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Que el jardinero está loco por Paco y se casan en primavera!!",
-   "at": 18.555,
-   "dur": 3.005,
-   "bubble": {
-    "text": "¡BODA!",
-    "over": "lola"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¡Pero si ese hombre me tira la gorra cada vez que me ve!",
-   "at": 21.74,
-   "dur": 2.812
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Dos días después, terminaron de salir las flores. El cartel entero decía...",
-   "at": 24.732,
-   "dur": 4.203
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "«Paco, te vamos a pillar». Firmado: el jardinero.",
-   "at": 29.115,
-   "dur": 2.316,
-   "to": "paco",
-   "bubble": {
-    "text": "¡TE PILLA!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
     "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Paco... ¿no te estabas comiendo tú las semillas del césped?",
-   "at": 31.611,
-   "dur": 2.849,
-   "to": "paco"
+   "text": "Pistas: huellas azules hasta la panadería. Y el panadero, con las manos azules.",
+   "at": 10.956,
+   "dur": 4.657,
+   "to": "paco",
+   "bubble": {
+    "text": "¡PISTA!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Y el gato de la Paqui también ha salido azul.",
+   "at": 16.143,
+   "dur": 2.371,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡GATO AZUL!",
+    "over": "carmen"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡La Paqui y el panadero se fugan esta noche!!",
+   "at": 18.844,
+   "dur": 2.49,
+   "bubble": {
+    "text": "¡SE FUGAN!",
+    "over": "pepe"
+   },
+   "react": [
+    "carmen",
+    "paco"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Medio pueblo asomado. Y sale la Paqui, brocha en mano, a explicarlo.",
+   "at": 21.514,
+   "dur": 3.819
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Alguna cayó. Y que conste: las de tulipán están sosísimas.",
-   "at": 34.64,
-   "dur": 3.34
+   "text": "Su marido vuelve del dominó y siempre se mete en la casa equivocada.",
+   "at": 25.512,
+   "dur": 3.54,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡AH!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Tres veces este mes. La última, cenó con la vecina. Y repitió.",
+   "at": 29.583,
+   "dur": 3.783,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡REPITIÓ!",
+    "over": "pepe"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Pues funciona: anoche llegó a la primera. Y la vecina ha pintado la suya de rojo.",
+   "at": 33.545,
+   "dur": 4.556,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡ROJO!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen",
+    "paco"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Qué cartel de flores le pondrías tú a Paco?",
-  "at": 38.361
+  "text": "¿Tú de qué color pintarías la tuya?",
+  "at": 38.481
  },
- "duration": 41.86
+ "duration": 41.71
 }
