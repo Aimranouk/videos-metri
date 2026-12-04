@@ -1,59 +1,47 @@
 {
- "title": "Alguien deja un plato de lentejas en el tejado cada noche",
+ "title": "Doña Consuelo grita desde el balcón: «¡Mañana te vas, Fermín!»",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
-  "lola",
+  "mari",
+  "carmen",
   "paco"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las doce, aparece un plato de lentejas en el tejado. Y por la mañana está vacío.",
+   "text": "Todo el casco antiguo oyó el grito desde el balcón de doña Consuelo.",
    "at": 0.35,
-   "dur": 5.326
+   "dur": 3.731
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Lola, lo deja la del ático. Calentito y con chorizo.",
-   "at": 6.206,
-   "dur": 2.892,
-   "to": "lola",
+   "text": "Carmen... Consuelo le ha gritado a Fermín: «¡Mañana te vas!»",
+   "at": 4.611,
+   "dur": 2.785,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CON CHORIZO!",
-    "over": "lola"
+    "text": "¡TE VAS!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Eso es para un hombre. Nadie cocina así para el gato.",
-   "at": 9.278,
-   "dur": 2.768,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡UN HOMBRE!",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Paco, la del ático esconde un novio en el tejado.",
-   "at": 12.575,
-   "dur": 2.598,
+   "text": "Paco, que Consuelo echa a Fermín de casa. Cuarenta años casados.",
+   "at": 7.926,
+   "dur": 3.955,
    "to": "paco",
    "bubble": {
-    "text": "¡UN NOVIO!",
+    "text": "¡LO ECHA!",
     "over": "paco"
    },
    "react": [
@@ -63,97 +51,82 @@
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Novio... o un fugitivo. Algo que no puede bajar a la calle.",
-   "at": 15.353,
-   "dur": 3.014,
-   "to": "rosi",
+   "text": "Algo habrá hecho. Lleva una semana comprando calcetines nuevos.",
+   "at": 12.061,
+   "dur": 3.605,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Calcetines nuevos... eso es que se va con otra.",
+   "at": 16.196,
+   "dur": 2.271,
    "bubble": {
-    "text": "¡FUGITIVO!",
-    "over": "rosi"
+    "text": "¡CON OTRA!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "carmen",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Rosi decidió hacer guardia toda la noche detrás de la chimenea.",
-   "at": 18.547,
-   "dur": 3.52
+   "text": "A la mañana siguiente, las tres vigilaban el balcón desde el tejado de enfrente.",
+   "at": 18.648,
+   "dur": 4.352
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Rosi, a las tres alguien se ha zampado el plato entero. Hasta el chorizo.",
-   "at": 22.597,
-   "dur": 3.619,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡ENTERO!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi"
-   ]
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Mirad, se abre la ventana. Y sale una maleta atada a una cuerda.",
+   "at": 23.18,
+   "dur": 3.808,
+   "to": "mari"
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Hay alguien viviendo en este tejado y está gordísimo!!",
-   "at": 26.547,
-   "dur": 2.716,
+   "text": "¡¡Lo está echando por el balcón con maleta y todo!!",
+   "at": 27.317,
+   "dur": 2.468,
    "bubble": {
-    "text": "¡GORDÍSIMO!",
-    "over": "rosi"
+    "text": "¡POR EL BALCÓN!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "paco"
+    "mari",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las lentejas eran para las palomas. Y solo una sabía dónde estaban.",
-   "at": 29.442,
-   "dur": 3.776
+   "text": "Fermín se iba quince días de excursión con los jubilados. Es sordo, y en el casco antiguo no hay ascensor.",
+   "at": 29.966,
+   "dur": 5.845
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Paco... ¿por qué tienes una lenteja pegada en el pico?",
-   "at": 33.398,
-   "dur": 2.606,
-   "to": "paco",
-   "bubble": {
-    "text": "¡PACO!",
-    "over": "paco"
-   },
-   "react": [
-    "rosi"
-   ]
+   "text": "O sea, que los calcetines eran para la playa.",
+   "at": 35.991,
+   "dur": 2.148,
+   "to": "paco"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "No digáis nada. El viernes hace cocido.",
-   "at": 36.184,
-   "dur": 2.363,
-   "to": "lola",
-   "bubble": {
-    "text": "¡COCIDO!",
-    "over": "lola"
-   },
-   "react": [
-    "rosi",
-    "lola"
-   ]
+   "text": "Y Consuelo, quince días sola, ya ha pedido tres pizzas y un karaoke.",
+   "at": 38.319,
+   "dur": 3.76
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías chivado a la del ático quién se come las lentejas?",
-  "at": 38.928
+  "text": "¿Tú también habrías pensado lo peor?",
+  "at": 42.459
  },
- "duration": 43.45
+ "duration": 45.64
 }
