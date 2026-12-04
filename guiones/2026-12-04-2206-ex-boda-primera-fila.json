@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El ex de la novia confirma en la boda… y pide primera fila",
+  "group": "Invitados Boda Sara y Edu",
+  "theme": "cielo",
+  "members": [
+    {"name": "Tía Maruja", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Celia", "color": "#9333ea", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan tres días para la boda. Y alguien lee la lista de invitados."},
+    {"who": "Tía Maruja", "text": "¿Habéis visto quién ha confirmado? JULIO. El exnovio de Sara."},
+    {"who": "Iván", "text": "¿Julio? ¿El que se fue a Australia sin despedirse?", "react": ["Celia"]},
+    {"who": "Celia", "text": "Imposible. Sara lleva cinco años sin hablar con él."},
+    {"who": "Tía Maruja", "text": "Pues ha pedido menú de pescado. Y sitio en primera fila."},
+    {"who": "Iván", "text": "Dicen que viene a decir «yo me opongo» en mitad de la ceremonia."},
+    {"who": "Tía Maruja", "mode": "deleted", "text": "Yo ya he comprado palomitas para la iglesia."},
+    {"who": "Celia", "mode": "shout", "text": "¡¿Y si Edu se entera en el mismísimo altar?!", "react": ["Iván", "Tía Maruja"]},
+    {"who": "Celia", "text": "Vale. Acabo de llamar a Sara. Está llorando… de la risa."},
+    {"who": "Celia", "text": "Julio se hizo cura en Australia. Es el que los casa."},
+    {"who": "Iván", "text": "Normal que pidiera primera fila. Es su sitio de trabajo."}
+  ],
+  "outro": "¿Dejarías que tu ex te casara?"
+}
