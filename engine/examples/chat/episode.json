@@ -1,5 +1,5 @@
 {
- "title": "El portal amanece rosa chicle y nadie sabe quién ha sido",
+ "title": "Mamá cambia el wifi a «Sé lo que hicisteis» y todos confiesan",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,111 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Siete y cuarto de la mañana. El grupo del portal explota.",
+   "text": "Mamá cambió la contraseña del wifi. La familia cayó en cinco minutos.",
    "at": 0.35,
-   "dur": 3.155
+   "dur": 4.001
   },
   {
-   "who": "Inma",
+   "who": "Dani",
    "mode": "normal",
-   "text": "¿Habéis visto el portal? ¡Está ROSA CHICLE!",
-   "at": 4.235,
-   "dur": 2.261
+   "text": "¿Quién ha cambiado el wifi? ¡Estoy en mitad de una partida!",
+   "at": 5.081,
+   "dur": 2.849
   },
   {
-   "who": "Doña Luisa",
+   "who": "Mamá",
    "mode": "normal",
-   "text": "Bajé a por el pan y casi me desmayo en el felpudo.",
-   "at": 7.226,
-   "dur": 2.989
-  },
-  {
-   "who": "Bruno",
-   "mode": "normal",
-   "text": "Anoche a las tres oí una brocha. Ras, ras, ras.",
-   "at": 10.945,
-   "dur": 2.771
-  },
-  {
-   "who": "Inma",
-   "mode": "normal",
-   "text": "En la junta votamos beige. Esto es una venganza.",
-   "at": 14.446,
-   "dur": 2.709,
+   "text": "Yo. La contraseña nueva es: SÉ LO QUE HICISTEIS.",
+   "at": 8.66,
+   "dur": 2.448,
    "react": [
-    "Doña Luisa"
+    "Lucía"
    ]
   },
   {
-   "who": "Doña Luisa",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "El del ático lleva las zapatillas manchadas de rosa. Lo digo y lo sostengo.",
-   "at": 17.886,
-   "dur": 4.596
+   "text": "Mamá... ¿y qué es lo que sabes exactamente?",
+   "at": 11.838,
+   "dur": 2.099
   },
   {
-   "who": "Bruno",
+   "who": "Mamá",
+   "mode": "normal",
+   "text": "Todo. Espero que alguien hable antes de la cena.",
+   "at": 14.667,
+   "dur": 2.581
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Vale, el bollo del coche fui yo. La farola salió de la nada.",
+   "at": 17.978,
+   "dur": 3.116,
+   "react": [
+    "Papá"
+   ]
+  },
+  {
+   "who": "Papá",
+   "mode": "normal",
+   "text": "¡¿Mi coche?! Pues yo me comí tus bombones de Navidad.",
+   "at": 21.825,
+   "dur": 2.865
+  },
+  {
+   "who": "Lucía",
    "mode": "shout",
-   "text": "¡¿Y por qué hay purpurina en el ascensor?!",
-   "at": 23.361,
-   "dur": 1.966,
+   "text": "¡¡El pez Bigotes no es Bigotes, es Bigotes TERCERO!!",
+   "at": 25.57,
+   "dur": 2.654,
    "react": [
-    "Inma"
+    "Mamá",
+    "Dani"
    ]
   },
   {
-   "who": "Inma",
-   "mode": "normal",
-   "text": "Esto es una investigación. Que nadie toque el pomo.",
-   "at": 26.057,
-   "dur": 2.709
-  },
-  {
-   "who": "Fulgencio",
+   "who": "Mamá",
    "mode": "deleted",
-   "text": "Es que en la tienda me dieron el bote equivocado.",
-   "at": 29.496,
-   "dur": 2.774
+   "text": "Lo puse porque salía en una peli. No sabía nada.",
+   "at": 28.954,
+   "dur": 2.795
   },
   {
-   "who": "Doña Luisa",
+   "who": "Mamá",
    "mode": "normal",
-   "text": "Fulgencio... eres el presidente. Y lo hemos leído todos.",
-   "at": 33.0,
-   "dur": 3.337,
-   "react": [
-    "Bruno"
-   ]
-  },
-  {
-   "who": "Fulgencio",
-   "mode": "normal",
-   "text": "Vale. Pero la purpurina fue idea mía y queda precioso.",
-   "at": 37.067,
-   "dur": 3.196
+   "text": "Bueno. La contraseña nueva es BIGOTESTERCERO. Cena en diez minutos.",
+   "at": 32.478,
+   "dur": 3.819
   }
  ],
  "outro": {
-  "text": "¿Tú le dejarías seguir de presidente?",
-  "at": 40.643
+  "text": "¿Tú qué habrías confesado primero?",
+  "at": 36.677
  },
- "duration": 43.85,
- "group": "Comunidad Portal 12 🔑",
- "theme": "noche",
+ "duration": 39.75,
+ "group": "Los de casa 🏠",
+ "theme": "menta",
  "members": [
   {
-   "name": "Inma",
+   "name": "Mamá",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Bruno",
+   "name": "Dani",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Doña Luisa",
-   "color": "#1f8f6a",
-   "voz": "abuela"
+   "name": "Lucía",
+   "color": "#8a4fd6",
+   "voz": "chica"
   },
   {
-   "name": "Fulgencio",
+   "name": "Papá",
    "color": "#c77d14",
-   "voz": "abuelo"
+   "voz": "hombre"
   }
  ]
 }
