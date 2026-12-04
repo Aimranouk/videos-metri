@@ -1,154 +1,139 @@
 {
- "title": "Un chico tira un anillo a la fuente de la rotonda… y se mete a por él",
+ "title": "Un fantasma con sábana pasea cada noche por los tejados del pueblo",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "toni",
-  "pepe"
+  "rosi",
+  "mari",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las siete de la tarde, alguien tiró un anillo a la fuente de la rotonda.",
+   "text": "Tres noches seguidas. Una sábana blanca cruzando los tejados del pueblo.",
    "at": 0.35,
-   "dur": 3.707
+   "dur": 4.096
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola… un chico ha tirado un anillo de diamantes a la fuente.",
-   "at": 4.587,
-   "dur": 3.174,
-   "to": "lola",
+   "text": "Mari, lo he visto. Un fantasma, encima de la panadería.",
+   "at": 4.976,
+   "dur": 2.951,
+   "to": "mari",
    "bubble": {
-    "text": "¡UN ANILLO!",
-    "over": "lola"
+    "text": "¡FANTASMA!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Toni, que la novia le ha dejado y ha tirado el anillo.",
-   "at": 8.291,
-   "dur": 2.592,
-   "to": "toni",
+   "text": "Carmen, dicen que es la tía Petra, que vuelve por la herencia.",
+   "at": 8.457,
+   "dur": 3.004,
+   "to": "carmen",
    "bubble": {
-    "text": "¡PLANTADO!",
-    "over": "toni"
+    "text": "¡LA DIFUNTA!",
+    "over": "carmen"
    },
    "react": [
-    "toni"
+    "carmen"
    ]
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues dicen que ella se ha ido con la guardia de la rotonda.",
-   "at": 11.064,
-   "dur": 3.003,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡CON OTRA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
+   "text": "Yo he seguido las huellas. Lleva zapatillas de cuadros, como de casa.",
+   "at": 11.641,
+   "dur": 3.826
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Con la del silbato? ¡Si lleva diez años parando coches ahí!",
-   "at": 14.247,
-   "dur": 3.326,
-   "to": "toni"
+   "text": "¿Un fantasma en zapatillas? Eso es que es del pueblo.",
+   "at": 15.647,
+   "dur": 2.68,
+   "to": "carmen"
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Por eso hoy pita tanto. Eso es rabia de amor, Pepe.",
-   "at": 17.752,
-   "dur": 2.727
+   "text": "Y huele a puro. A puro del bueno, de los de las bodas.",
+   "at": 18.507,
+   "dur": 2.764
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡El chico se está metiendo en la fuente con traje y todo!!",
-   "at": 20.81,
-   "dur": 2.712,
+   "text": "¡¡Que viene! ¡Está saltando al tejado del ayuntamiento!!",
+   "at": 21.601,
+   "dur": 2.462,
    "bubble": {
-    "text": "¡AL AGUA!",
-    "over": "toni"
+    "text": "¡AHÍ ESTÁ!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "pepe"
+    "rosi",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sacó el anillo, chorreando, y se arrodilló delante de la guardia.",
-   "at": 23.701,
+   "text": "El viento le levantó la sábana. Y debajo… el señor alcalde.",
+   "at": 24.243,
    "dur": 3.371
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola… que no le han dejado. Se lo está pidiendo a ella.",
-   "at": 27.602,
-   "dur": 2.933,
-   "to": "lola",
+   "text": "Mari… el fantasma es el alcalde. Con su banda y todo.",
+   "at": 28.144,
+   "dur": 3.071,
+   "to": "mari",
    "bubble": {
-    "text": "¡A ELLA!",
-    "over": "lola"
+    "text": "¡EL ALCALDE!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "toni"
+    "mari",
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Se le cayó de los nervios. Llevaba una hora dando vueltas a la rotonda.",
-   "at": 30.715,
-   "dur": 3.514
+   "text": "Se lo ha inventado él. Para hacer la ruta del fantasma y atraer turistas.",
+   "at": 31.395,
+   "dur": 4.042
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y ella ha dicho que sí con tres pitidos, parando todo el tráfico.",
-   "at": 34.409,
-   "dur": 3.365,
+   "text": "Pues ya ha vendido cuarenta entradas… todas a los del pueblo de al lado.",
+   "at": 35.618,
+   "dur": 3.34,
    "bubble": {
-    "text": "¡SÍ, QUIERO!",
-    "over": "toni"
+    "text": "¡NEGOCIO!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "pepe"
+    "rosi",
+    "carmen"
    ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Ahora hay atasco hasta el polígono… y todos pitan de felicitación.",
-   "at": 37.954,
-   "dur": 3.638
   }
  ],
  "outro": {
-  "text": "¿Tú pedirías matrimonio en mitad de una rotonda?",
-  "at": 41.973
+  "text": "¿Tú pagarías por ver al fantasma del alcalde?",
+  "at": 39.337
  },
- "duration": 45.8
+ "duration": 43.05
 }
