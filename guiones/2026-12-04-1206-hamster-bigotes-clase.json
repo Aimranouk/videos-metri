@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El hámster de clase vuelve del finde… y ya no es el mismo",
+  "group": "Familias 2ºB 🐹",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Txema", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Feli", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 9:02. El hámster de clase vuelve de pasar el finde en casa de Txema."},
+    {"who": "Nuria", "text": "Una cosa. Bigotes era gris. El que ha traído Txema es naranja."},
+    {"who": "Abuela Feli", "text": "Y el de antes era chiquitín. Este parece un cobaya.", "react": ["Nuria"]},
+    {"who": "Txema", "text": "Es Bigotes. Le ha dado el sol en el balcón."},
+    {"who": "Nuria", "text": "¿El sol? ¿En diciembre? ¿Y le ha crecido la cola también?"},
+    {"who": "Abuela Feli", "text": "Mi nieta dice que no sabe subir a la rueda. Que la mira con miedo."},
+    {"who": "Txema", "mode": "deleted", "text": "Vale, igual lo compré el sábado en la tienda de animales."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¡Txema, que lo hemos leído todos!!", "react": ["Abuela Feli"]},
+    {"who": "narrador", "text": "9:40. La profesora abre el cajón de su mesa para coger una tiza."},
+    {"who": "Abuela Feli", "text": "Que ha aparecido Bigotes. En el cajón. Con siete crías."},
+    {"who": "Nuria", "text": "O sea, Txema se llevó la jaula vacía. Y Bigotes es Bigotas.", "react": ["Txema"]},
+    {"who": "Txema", "text": "Pues este finde me toca llevármelos a todos. Nueve. Mi mujer aún no lo sabe."}
+  ],
+  "outro": "¿Tú habrías confesado o te habrías comprado otro hámster?"
+}
