@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La profe de cerámica entierra a «Ramón» de madrugada en el patio",
+  "group": "Taller Cerámica Barro Fino 🏺",
+  "theme": "menta",
+  "members": [
+    {"name": "Puri", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Lidia", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 10:06. En el grupo de cerámica alguien escribe: «Tengo que contaros algo gordo»."},
+    {"who": "Puri", "text": "Anoche vi a Amparo en el patio del taller. Cavando. Con linterna."},
+    {"who": "Lidia", "text": "¿Amparo cavando? Si no coge una pala ni para las macetas."},
+    {"who": "Puri", "text": "Metió algo grande envuelto en una sábana. Y lloraba, hija."},
+    {"who": "Óscar", "text": "Puri, esto parece la novela de las cuatro de la tarde."},
+    {"who": "Puri", "text": "Luego clavó una cruz de palitos. Con un nombre escrito."},
+    {"who": "Lidia", "text": "¿Qué nombre? Puri, no me dejes así, que no desayuno."},
+    {"who": "Puri", "mode": "shout", "text": "¡¡Aquí yace Ramón!! ¡¡Ponía aquí yace Ramón!!", "react": ["Lidia", "Óscar"]},
+    {"who": "Lidia", "text": "Ramón... Óscar, ¿tu jarrón no se llamaba Ramón?"},
+    {"who": "Óscar", "text": "Sí. Lo dejé secando el martes. Tenía dos asas y media."},
+    {"who": "Óscar", "mode": "deleted", "text": "Amparo dijo que daba miedo mirarlo de frente."},
+    {"who": "Óscar", "text": "Pues el lunes le hago un hermano. Ramón segundo. Más grande."}
+  ],
+  "outro": "¿Tú habrías enterrado a Ramón?"
+}
