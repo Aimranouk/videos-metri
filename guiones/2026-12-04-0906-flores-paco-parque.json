@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Salen flores en el parque que dicen «PACO TE…»",
+  "mood": "manana",
+  "barrio": "el-parque",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana, unas flores del parque han dejado al barrio sin habla."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... junto al banco han salido flores. Y ponen «Paco te».", "bubble": "¡PACO TE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "¿Paco te... quiero? ¡Alguien se le está declarando a Paco con flores!", "bubble": "¡CON FLORES!", "react": ["mari"]},
+    {"who": "paco", "text": "¿A mí? Yo no sé nada. Llevo toda la semana en la farola."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "No disimules, Paco. Es el jardinero. Lleva semanas plantando solo para ti.", "bubble": "¡PARA TI!", "react": ["lola"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que el jardinero está loco por Paco y se casan en primavera!!", "bubble": "¡BODA!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "¡Pero si ese hombre me tira la gorra cada vez que me ve!"},
+    {"who": "narrador", "text": "Dos días después, terminaron de salir las flores. El cartel entero decía..."},
+    {"who": "mari", "to": "paco", "text": "«Paco, te vamos a pillar». Firmado: el jardinero.", "bubble": "¡TE PILLA!", "react": ["lola", "paco"]},
+    {"who": "lola", "to": "paco", "text": "Paco... ¿no te estabas comiendo tú las semillas del césped?"},
+    {"who": "paco", "text": "Alguna cayó. Y que conste: las de tulipán están sosísimas."}
+  ],
+  "outro": "¿Qué cartel de flores le pondrías tú a Paco?"
+}
