@@ -1,5 +1,5 @@
 {
- "title": "Dicen que el del 5º ha subido una vaca en el ascensor",
+ "title": "El Papá Noel hinchable del portal desaparece cada noche",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 6:06. Un mensaje de ocho palabras incendia el grupo de la escalera.",
+   "text": "Hoy, 8:06. En el grupo del edificio alguien pide un detective. Urgente.",
    "at": 0.35,
-   "dur": 4.395
+   "dur": 4.456
   },
   {
-   "who": "Reme",
+   "who": "Charo 4ºB",
    "mode": "normal",
-   "text": "Al del quinto le han subido una baca. La he visto en el ascensor.",
-   "at": 5.475,
-   "dur": 3.504
+   "text": "Atención. El Papá Noel hinchable del portal ha vuelto a desaparecer.",
+   "at": 5.536,
+   "dur": 3.774
   },
   {
-   "who": "Aitor",
+   "who": "Leandro",
    "mode": "normal",
-   "text": "¿¿Una vaca?? ¿En el ascensor? Si cabemos dos y apretados.",
-   "at": 9.708,
-   "dur": 2.907
+   "text": "¿Otra vez? El lunes apareció en la azotea. Saludando.",
+   "at": 10.04,
+   "dur": 2.92
   },
   {
-   "who": "Sole",
+   "who": "Gema",
    "mode": "normal",
-   "text": "Ya decía yo que anoche oí mugir. Pensé que roncaba el del tercero.",
-   "at": 13.345,
-   "dur": 3.627
+   "text": "Y el martes en el ascensor. Casi me da algo a las siete.",
+   "at": 13.69,
+   "dur": 2.95
   },
   {
-   "who": "Aitor",
+   "who": "Charo 4ºB",
    "mode": "normal",
-   "text": "Se lo he dicho a mi madre. Dice que es para tener leche fresca.",
-   "at": 17.701,
-   "dur": 3.472
+   "text": "He echado harina en el portal. Hay huellas. Lo vamos a pillar.",
+   "at": 17.37,
+   "dur": 3.093
   },
   {
-   "who": "Reme",
+   "who": "Leandro",
    "mode": "normal",
-   "text": "En la panadería ya dicen que es un toro. Y que embiste.",
-   "at": 21.904,
-   "dur": 3.183
+   "text": "¿Huellas de qué? ¿De bota? ¿De reno?",
+   "at": 21.193,
+   "dur": 1.704
   },
   {
-   "who": "Sole",
+   "who": "Charo 4ºB",
    "mode": "normal",
-   "text": "Y que lo tiene en la bañera. Por eso huele así el patio.",
-   "at": 25.817,
-   "dur": 2.88,
+   "text": "De zapatilla de estar por casa. Con pompón.",
+   "at": 23.628,
+   "dur": 2.432,
    "react": [
-    "Aitor"
+    "Gema"
    ]
   },
   {
-   "who": "Aitor",
+   "who": "Leandro",
+   "mode": "normal",
+   "text": "A mí no me miréis. Yo voy en chanclas hasta en diciembre.",
+   "at": 26.79,
+   "dur": 3.221
+  },
+  {
+   "who": "Gema",
    "mode": "shout",
-   "text": "¡¡Abajo hay una furgoneta de la protectora con un veterinario!!",
-   "at": 29.576,
-   "dur": 2.954,
+   "text": "¡¡Lo estoy viendo por la ventana del cuarto B, en el sofá y con manta!!",
+   "at": 30.891,
+   "dur": 3.213,
    "react": [
-    "Reme",
-    "Sole"
+    "Leandro"
    ]
   },
   {
-   "who": "Basilio 5º",
-   "mode": "normal",
-   "text": "Buenos días. Leo que tengo un toro en la bañera.",
-   "at": 33.26,
-   "dur": 2.978
-  },
-  {
-   "who": "Basilio 5º",
-   "mode": "normal",
-   "text": "Es una BACA. Con be. La que se pone encima del coche.",
-   "at": 36.968,
-   "dur": 3.118
-  },
-  {
-   "who": "Aitor",
+   "who": "Charo 4ºB",
    "mode": "deleted",
-   "text": "Pues yo ya había vendido entradas a los del sexto.",
-   "at": 40.816,
-   "dur": 2.615
+   "text": "Es que en el portal pasaba mucho frío el pobre.",
+   "at": 34.834,
+   "dur": 2.475
   },
   {
-   "who": "Sole",
+   "who": "Charo 4ºB",
    "mode": "normal",
-   "text": "Pues qué pena. Yo ya le había bajado un cubo y una banqueta.",
-   "at": 44.161,
-   "dur": 3.051
+   "text": "Bueno, sí. Lo subo yo. Pero lo del ascensor fue él solito.",
+   "at": 38.038,
+   "dur": 3.132
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías bajado con el cubo?",
-  "at": 47.591
+  "text": "¿Quién crees que lo metió en el ascensor?",
+  "at": 41.55
  },
- "duration": 50.94,
- "group": "Escalera B 🛗",
- "theme": "noche",
+ "duration": 44.88,
+ "group": "Edificio Olmo 12 🎄",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Reme",
-   "color": "#c2410c",
-   "voz": "abuela"
-  },
-  {
-   "name": "Aitor",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Sole",
-   "color": "#9b3fd1",
+   "name": "Charo 4ºB",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Basilio 5º",
+   "name": "Leandro",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Gema",
    "color": "#1f8f6a",
-   "voz": "abuelo"
+   "voz": "chica"
   }
  ]
 }
