@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El cordero secreto de la abuela Pura",
+  "group": "Primos de Nochebuena 🦃",
+  "theme": "cielo",
+  "members": [
+    {"name": "Inma", "color": "#d1495b", "voz": "chica"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tía Cuca", "color": "#8e44ad", "voz": "mujer"},
+    {"name": "Abuela Pura", "color": "#c0392b", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 16:06. La abuela manda un audio al grupo de la familia. Y arde."},
+    {"who": "Inma", "text": "¿Habéis oído a la abuela? Este año no hay cena de Nochebuena."},
+    {"who": "Dani", "text": "¿Cómo que no? Treinta años haciendo su cordero. ¿Qué le pasa?", "react": ["Inma"]},
+    {"who": "Tía Cuca", "text": "Lleva una semana rara. Se ha teñido de rubio y va al bingo en taxi."},
+    {"who": "Inma", "text": "Y ayer un señor con sombrero le subió una maleta hasta el portal."},
+    {"who": "Dani", "text": "Rubia, en taxi y con maleta. Esto huele a crucero, familia."},
+    {"who": "Tía Cuca", "mode": "shout", "text": "¡¡Que la abuela se fuga con el del sombrero y vende el piso!!", "react": ["Dani", "Inma"]},
+    {"who": "narrador", "text": "Diez minutos después, la abuela Pura entra en el grupo."},
+    {"who": "Abuela Pura", "text": "El del sombrero es Anselmo, el del cuarto. Él me hacía el cordero."},
+    {"who": "Abuela Pura", "text": "Treinta años cocinando él. Yo solo lo sacaba del horno y recogía aplausos."},
+    {"who": "Abuela Pura", "text": "Se jubila y se va con su hija. Así que este año cocina Dani."},
+    {"who": "Dani", "mode": "deleted", "text": "Pues yo me apunto al crucero de la abuela."}
+  ],
+  "outro": "¿Quién cocina de verdad en tu familia por Navidad?"
+}
