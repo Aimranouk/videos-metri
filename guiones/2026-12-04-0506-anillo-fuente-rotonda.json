@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Un chico tira un anillo a la fuente de la rotonda… y se mete a por él",
+  "mood": "atardecer",
+  "barrio": "la-rotonda",
+  "cast": ["lola", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "A las siete de la tarde, alguien tiró un anillo a la fuente de la rotonda."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola… un chico ha tirado un anillo de diamantes a la fuente.", "bubble": "¡UN ANILLO!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni, que la novia le ha dejado y ha tirado el anillo.", "bubble": "¡PLANTADO!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Pues dicen que ella se ha ido con la guardia de la rotonda.", "bubble": "¡CON OTRA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "text": "¿Con la del silbato? ¡Si lleva diez años parando coches ahí!"},
+    {"who": "lola", "text": "Por eso hoy pita tanto. Eso es rabia de amor, Pepe."},
+    {"who": "toni", "mode": "shout", "text": "¡¡El chico se está metiendo en la fuente con traje y todo!!", "bubble": "¡AL AGUA!", "react": ["lola", "pepe"]},
+    {"who": "narrador", "text": "Sacó el anillo, chorreando, y se arrodilló delante de la guardia."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola… que no le han dejado. Se lo está pidiendo a ella.", "bubble": "¡A ELLA!", "react": ["lola", "toni"]},
+    {"who": "lola", "text": "Se le cayó de los nervios. Llevaba una hora dando vueltas a la rotonda."},
+    {"who": "toni", "text": "Y ella ha dicho que sí con tres pitidos, parando todo el tráfico.", "bubble": "¡SÍ, QUIERO!", "react": ["lola", "pepe"]},
+    {"who": "pepe", "text": "Ahora hay atasco hasta el polígono… y todos pitan de felicitación."}
+  ],
+  "outro": "¿Tú pedirías matrimonio en mitad de una rotonda?"
+}
