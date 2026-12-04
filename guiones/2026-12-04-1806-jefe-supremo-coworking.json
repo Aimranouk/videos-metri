@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Llegan paquetes para «El Jefe Supremo» y nadie sabe quién es",
+  "group": "Coworking La Nave 💻",
+  "theme": "menta",
+  "members": [
+    {"name": "Bea", "color": "#e0457a", "voz": "chica"},
+    {"name": "Lucas", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Merche", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 18:06. Llega el cuarto paquete al coworking. Y nadie lo ha pedido."},
+    {"who": "Bea", "text": "¿Otra caja para «El Jefe Supremo»? ¡Si aquí no hay jefe! ¡Somos autónomos!"},
+    {"who": "Lucas", "text": "Cuatro lunes seguidos. Y esta pesa como un piano.", "react": ["Bea"]},
+    {"who": "Merche", "text": "La he pesado en la báscula del baño. Once kilos. Y suena a metal."},
+    {"who": "Bea", "text": "He mirado la cámara. Alguien recoge los paquetes a las tres de la mañana."},
+    {"who": "Lucas", "text": "A las tres aquí solo quedan la impresora y la luz de emergencia."},
+    {"who": "Merche", "mode": "deleted", "text": "Yo creo que Lucas es un espía industrial."},
+    {"who": "Bea", "mode": "shout", "text": "¡¡El Jefe Supremo duerme aquí y nadie lo ha visto nunca!!", "react": ["Lucas", "Merche"]},
+    {"who": "narrador", "text": "Abren la caja. Tóner. Y una nota: «Pedido automático de la impresora Jefe Supremo»."},
+    {"who": "Lucas", "text": "El informático que se fue la bautizó así. Y le dejó la tarjeta de la empresa."},
+    {"who": "Merche", "text": "Pues ojo, que el pedido del lunes que viene es un sofá. Para ella.", "react": ["Bea", "Lucas"]}
+  ],
+  "outro": "¿Tú le dejarías el sofá a la impresora?"
+}
