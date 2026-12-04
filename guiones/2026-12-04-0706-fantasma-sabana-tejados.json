@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un fantasma con sábana pasea cada noche por los tejados del pueblo",
+  "mood": "noche",
+  "barrio": "tejados-pueblo",
+  "cast": ["rosi", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches seguidas. Una sábana blanca cruzando los tejados del pueblo."},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari, lo he visto. Un fantasma, encima de la panadería.", "bubble": "¡FANTASMA!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen, dicen que es la tía Petra, que vuelve por la herencia.", "bubble": "¡LA DIFUNTA!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Yo he seguido las huellas. Lleva zapatillas de cuadros, como de casa."},
+    {"who": "rosi", "to": "carmen", "text": "¿Un fantasma en zapatillas? Eso es que es del pueblo."},
+    {"who": "carmen", "text": "Y huele a puro. A puro del bueno, de los de las bodas."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que viene! ¡Está saltando al tejado del ayuntamiento!!", "bubble": "¡AHÍ ESTÁ!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "El viento le levantó la sábana. Y debajo… el señor alcalde."},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari… el fantasma es el alcalde. Con su banda y todo.", "bubble": "¡EL ALCALDE!", "react": ["mari", "carmen"]},
+    {"who": "carmen", "text": "Se lo ha inventado él. Para hacer la ruta del fantasma y atraer turistas."},
+    {"who": "mari", "text": "Pues ya ha vendido cuarenta entradas… todas a los del pueblo de al lado.", "bubble": "¡NEGOCIO!", "react": ["rosi", "carmen"]}
+  ],
+  "outro": "¿Tú pagarías por ver al fantasma del alcalde?"
+}
