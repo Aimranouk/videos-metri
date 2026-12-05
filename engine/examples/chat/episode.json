@@ -1,5 +1,5 @@
 {
- "title": "La tía Reme, 82 años, pone un anuncio: «Busco compañero de viaje»",
+ "title": "Alguien se come el táper de Mariano… y le pone nota",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 23:58. Un sobrino encuentra algo pegado en la farmacia.",
+   "text": "Lunes, dos y cuarto. En la oficina alguien ha cruzado una línea.",
    "at": 0.35,
-   "dur": 4.523
+   "dur": 3.52
   },
   {
-   "who": "Lorena",
+   "who": "Mariano",
    "mode": "normal",
-   "text": "Primos. La tía Reme ha puesto un anuncio. «Busco compañero de viaje».",
-   "at": 5.603,
-   "dur": 3.605
+   "text": "¿Quién se ha comido mis lentejas? El táper está vacío. Y fregado.",
+   "at": 4.6,
+   "dur": 3.577
   },
   {
-   "who": "Óscar",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "¿La tía Reme? ¿La que no sale ni a por el pan?",
-   "at": 9.938,
-   "dur": 2.313,
+   "text": "¿Fregado? Eso es un profesional, Mariano.",
+   "at": 8.907,
+   "dur": 2.116,
    "react": [
-    "Lorena"
+    "Encarni"
    ]
   },
   {
-   "who": "Lorena",
+   "who": "Mariano",
    "mode": "normal",
-   "text": "Y debajo pone: «Abstenerse sosos y los que roncan».",
-   "at": 12.981,
-   "dur": 2.795
+   "text": "Y dentro hay una nota: «Les falta sal. Un cinco».",
+   "at": 11.752,
+   "dur": 2.667
   },
   {
-   "who": "Óscar",
+   "who": "Encarni",
    "mode": "normal",
-   "text": "Me ha dicho la del quiosco que ya tiene cuarenta y siete respuestas.",
-   "at": 16.506,
-   "dur": 3.466
+   "text": "El viernes también había una. «Albóndigas secas. Un tres».",
+   "at": 15.149,
+   "dur": 3.179
   },
   {
-   "who": "Lorena",
+   "who": "Sonia",
+   "mode": "normal",
+   "text": "He mirado la cámara del pasillo. A las doce pasa una sombra con bata.",
+   "at": 19.057,
+   "dur": 3.74
+  },
+  {
+   "who": "Mariano",
    "mode": "deleted",
-   "text": "Cuarenta y siete más que yo en tres años.",
-   "at": 20.702,
-   "dur": 2.325
+   "text": "Es el becario. Tiene cara de comer tápers ajenos.",
+   "at": 23.528,
+   "dur": 2.828
   },
   {
-   "who": "Óscar",
+   "who": "Encarni",
    "mode": "normal",
-   "text": "Y ha quedado mañana en el bar de la plaza. A las seis.",
-   "at": 23.757,
-   "dur": 2.765
+   "text": "El becario es vegano. Casi se desmaya con las albóndigas.",
+   "at": 27.085,
+   "dur": 3.324
   },
   {
-   "who": "Lorena",
+   "who": "Mariano",
    "mode": "shout",
-   "text": "¡¿Con TRES a la vez y en la misma mesa?!",
-   "at": 27.402,
-   "dur": 2.003,
+   "text": "¡¿Alguien se come MI comida y encima me pone NOTA?!",
+   "at": 31.29,
+   "dur": 2.77,
    "react": [
-    "Óscar"
+    "Sonia",
+    "Encarni"
    ]
   },
   {
-   "who": "Tía Reme",
+   "who": "Encarni",
    "mode": "normal",
-   "text": "Con dos. El tercero es Óscar con un bigote postizo.",
-   "at": 30.135,
-   "dur": 3.117
+   "text": "Soy yo. Me lo pidió tu mujer. Tú solo le dices «está bueno».",
+   "at": 34.79,
+   "dur": 3.243
   },
   {
-   "who": "Tía Reme",
+   "who": "Encarni",
    "mode": "normal",
-   "text": "Te he reconocido por las faltas de ortografía, cariño.",
-   "at": 33.982,
-   "dur": 3.169
-  },
-  {
-   "who": "Tía Reme",
-   "mode": "normal",
-   "text": "Y me quedo contigo. Nos vamos a la playa el viernes. Pagas tú.",
-   "at": 37.881,
-   "dur": 3.682
+   "text": "Hoy le pongo un nueve. Dile que el jueves quiero paella.",
+   "at": 38.762,
+   "dur": 2.731
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías apuntado a espiar a la tía Reme?",
-  "at": 41.943
+  "text": "¿Tú le habrías puesto nota al táper de Mariano?",
+  "at": 41.873
  },
- "duration": 45.62,
- "group": "Sobrinos de la Tía Reme 👵",
- "theme": "noche",
+ "duration": 45.46,
+ "group": "Contabilidad · Planta 2 📊",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lorena",
-   "color": "#e0457a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Óscar",
+   "name": "Mariano",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Tía Reme",
+   "name": "Sonia",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Encarni",
    "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "mujer"
   }
  ]
 }
