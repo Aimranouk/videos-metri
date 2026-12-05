@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  nevera: async () => {
+    const { NeveraScene } = await import('./nevera/main');
+    return canvas => new NeveraScene(canvas);
+  },
   huerto: async () => {
     const { HuertoScene } = await import('./huerto/main');
     return canvas => new HuertoScene(canvas);

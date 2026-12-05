@@ -1,0 +1,27 @@
+{
+  "title": "El huevo que durmió en el cajón del pepino",
+  "slug": "nevera",
+  "voces": {
+    "nati": "chica",
+    "mostaza": "abuela",
+    "bruno": "hombre",
+    "tono": "chico",
+    "duena": "mujer"
+  },
+  "start": 0.15,
+  "cola": 1.6,
+  "lines": [
+    {"who": "nati", "mode": "shout", "text": "¡¡El huevo seis ha dormido en el cajón del pepino!!", "gap": 0.1},
+    {"who": "narrador", "text": "Día veintitrés en La Nevera. Esta noche, nadie ha pegado ojo.", "gap": 0.1},
+    {"who": "mostaza", "text": "Yo lo vi. A las tres, rodando hacia el cajón de las verduras.", "gap": 0.1},
+    {"who": "nati", "mode": "whisper", "text": "Y el pepino está soltero... y muy fresquito.", "gap": 0.1},
+    {"who": "bruno", "text": "Volvió con escarcha en la cáscara. Yo no digo nada.", "gap": 0.1},
+    {"who": "nati", "mode": "shout", "text": "¡¡Se van a fugar juntos al congelador!!", "gap": 0.1},
+    {"who": "tono", "mode": "shout", "text": "¡¿Pero nadie ha leído el pósit de la pared?!", "gap": 0.35},
+    {"who": "duena", "text": "A ver... seis huevos para la tortilla.", "gap": 0.3},
+    {"who": "tono", "mode": "whisper", "text": "No era amor. Era supervivencia.", "gap": 0.2},
+    {"who": "duena", "text": "¿Cinco? Bueno... pues le echo pepino.", "gap": 0.2},
+    {"who": "mostaza", "mode": "shout", "text": "¡¿Tortilla con pepino?! ¡Eso sí que es un escándalo!", "gap": 0.35},
+    {"who": "narrador", "text": "¿Tú te habrías escondido con el pepino?"}
+  ]
+}

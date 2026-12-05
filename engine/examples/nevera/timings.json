@@ -1,0 +1,94 @@
+{
+ "duration": 33.04,
+ "lines": [
+  {
+   "who": "nati",
+   "mode": "shout",
+   "text": "¡¡El huevo seis ha dormido en el cajón del pepino!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 2.346
+  },
+  {
+   "who": "narrador",
+   "text": "Día veintitrés en La Nevera. Esta noche, nadie ha pegado ojo.",
+   "gap": 0.1,
+   "at": 2.596,
+   "dur": 3.475
+  },
+  {
+   "who": "mostaza",
+   "text": "Yo lo vi. A las tres, rodando hacia el cajón de las verduras.",
+   "gap": 0.1,
+   "at": 6.171,
+   "dur": 3.407
+  },
+  {
+   "who": "nati",
+   "mode": "whisper",
+   "text": "Y el pepino está soltero... y muy fresquito.",
+   "gap": 0.1,
+   "at": 9.678,
+   "dur": 2.317
+  },
+  {
+   "who": "bruno",
+   "text": "Volvió con escarcha en la cáscara. Yo no digo nada.",
+   "gap": 0.1,
+   "at": 12.095,
+   "dur": 2.987
+  },
+  {
+   "who": "nati",
+   "mode": "shout",
+   "text": "¡¡Se van a fugar juntos al congelador!!",
+   "gap": 0.1,
+   "at": 15.181,
+   "dur": 2.012
+  },
+  {
+   "who": "tono",
+   "mode": "shout",
+   "text": "¡¿Pero nadie ha leído el pósit de la pared?!",
+   "gap": 0.35,
+   "at": 17.294,
+   "dur": 2.092
+  },
+  {
+   "who": "duena",
+   "text": "A ver... seis huevos para la tortilla.",
+   "gap": 0.3,
+   "at": 19.735,
+   "dur": 1.914
+  },
+  {
+   "who": "tono",
+   "mode": "whisper",
+   "text": "No era amor. Era supervivencia.",
+   "gap": 0.2,
+   "at": 21.95,
+   "dur": 1.714
+  },
+  {
+   "who": "duena",
+   "text": "¿Cinco? Bueno... pues le echo pepino.",
+   "gap": 0.2,
+   "at": 23.864,
+   "dur": 1.893
+  },
+  {
+   "who": "mostaza",
+   "mode": "shout",
+   "text": "¡¿Tortilla con pepino?! ¡Eso sí que es un escándalo!",
+   "gap": 0.35,
+   "at": 25.957,
+   "dur": 2.756
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú te habrías escondido con el pepino?",
+   "at": 29.063,
+   "dur": 2.176
+  }
+ ]
+}
