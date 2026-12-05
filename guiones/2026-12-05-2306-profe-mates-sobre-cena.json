@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El profe de mates vuelve a la cena de exalumnos… con un sobre",
+  "group": "Promoción 2001 🎓",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Javi", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Don Evaristo", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 23:06. Veinticinco años sin hablar... y alguien suelta la bomba."},
+    {"who": "Javi", "text": "Confirmado. Don Evaristo, el de mates, viene a la cena de exalumnos."},
+    {"who": "Nuria", "text": "¿El que nos quitaba los chicles y los pegaba en su libreta?"},
+    {"who": "Javi", "text": "Ese. Y dicen que trae un sobre. Con notas que nunca nos dio."},
+    {"who": "Nuria", "text": "En la frutería cuentan que alguien de la clase suspendió mates."},
+    {"who": "Javi", "text": "Y que no se lo dijeron. Lleva veinticinco años sin el título."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¿Cómo que uno de nosotros no tiene el título?!", "react": ["Javi"]},
+    {"who": "Don Evaristo", "text": "Buenas noches, chavales. Sí, traigo el sobre."},
+    {"who": "Don Evaristo", "text": "Y la suspendida es la que organiza la cena. Nuria, hija."},
+    {"who": "Nuria", "mode": "deleted", "text": "Pues yo esa noche me pongo mala."},
+    {"who": "Javi", "text": "Nuria... ¿tú no eres ahora la directora del instituto?"},
+    {"who": "Don Evaristo", "text": "Lo es. Y el lunes tiene recuperación. En su propio despacho."}
+  ],
+  "outro": "¿Tú irías a esa cena?"
+}
