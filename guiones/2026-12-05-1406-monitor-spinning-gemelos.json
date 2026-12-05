@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El monitor de spinning no suda nunca… y alguien investiga",
+  "group": "Spinning 7:00 💪 Gym Titán",
+  "theme": "cielo",
+  "members": [
+    {"name": "Yoli", "color": "#e8590c", "voz": "chica"},
+    {"name": "Marcos", "color": "#5f3dc4", "voz": "chico"},
+    {"name": "Abuelo Ginés", "color": "#087f5b", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, a las ocho menos ocho. El grupo de spinning abre una investigación."},
+    {"who": "Yoli", "text": "¿Nadie ha notado que Rubén no suda? Ni una gota en dos años."},
+    {"who": "Marcos", "text": "Le toqué la frente en la cuesta final. Seco como un bacalao."},
+    {"who": "Abuelo Ginés", "text": "Y no bebe agua. He visto plantas de plástico con más sed."},
+    {"who": "Yoli", "text": "Hoy le he mirado la bici. NO TIENE CADENA.", "react": ["Marcos"]},
+    {"who": "Marcos", "mode": "deleted", "text": "¿Y si es un robot y lo enchufan por las noches?"},
+    {"who": "Abuelo Ginés", "text": "Lo seguí al vestuario a mitad de clase. Entró uno y salieron dos."},
+    {"who": "Yoli", "mode": "shout", "text": "¡¡¿CÓMO QUE SALIERON DOS RUBENES?!!", "react": ["Marcos"]},
+    {"who": "Abuelo Ginés", "text": "Gemelos. Se cambian cuando apaga las luces en la canción lenta."},
+    {"who": "Marcos", "text": "¡Por eso grita «a oscuras, campeones» cada diez minutos!", "react": ["Yoli"]},
+    {"who": "Abuelo Ginés", "text": "No os enfadéis con ellos. La idea fue mía. Soy su padre."}
+  ],
+  "outro": "¿Tú te habrías dado cuenta del cambiazo?"
+}
