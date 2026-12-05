@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Una voz misteriosa se cuela en el ensayo del coro",
+  "group": "Coro de Villancicos 🎄 Ensayos",
+  "theme": "chicle",
+  "members": [
+    {"name": "Pili", "color": "#d63384", "voz": "mujer"},
+    {"name": "Andrés", "color": "#2f6fd6", "voz": "hombre"},
+    {"name": "Doña Fina", "color": "#c26a12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 22:15. Alguien sube un audio al grupo del coro."},
+    {"who": "Pili", "text": "Escuchad el ensayo. Minuto dos. ¿Quién es ESA voz?"},
+    {"who": "Andrés", "text": "Madre mía. Eso no es nadie de aquí. Canta como un ángel."},
+    {"who": "Doña Fina", "text": "Viene de la tercera fila. Y a mi lado no había nadie."},
+    {"who": "Pili", "text": "He contado cabezas en la foto. Somos once. En el audio, doce."},
+    {"who": "Andrés", "mode": "deleted", "text": "¿Y si es un fantasma de la parroquia?"},
+    {"who": "Doña Fina", "text": "Sale justo de la silla donde dejas tu chaqueta, Andrés."},
+    {"who": "Pili", "mode": "shout", "text": "¡¡Andrés, tu chaqueta canta!!", "react": ["Doña Fina"]},
+    {"who": "Andrés", "text": "Vale… Es mi madre. Por videollamada, desde el pueblo. En el bolsillo."},
+    {"who": "Andrés", "text": "Lleva dos años viniendo así a todos los ensayos. No ha faltado ni uno."},
+    {"who": "Doña Fina", "text": "Pues este año el solo es suyo. Que lo cante desde el bolsillo."},
+    {"who": "Pili", "text": "Vale, pero que pague la cuota. Dos años de bolsillo gratis, ni hablar."}
+  ],
+  "outro": "¿Le darías el solo a la madre de Andrés?"
+}
