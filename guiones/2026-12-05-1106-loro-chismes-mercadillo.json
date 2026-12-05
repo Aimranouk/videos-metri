@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un puesto del mercadillo vende los chismes del barrio a 1 €",
+  "mood": "noche",
+  "barrio": "el-mercadillo",
+  "cast": ["paco", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Anoche apareció un puesto nuevo en el mercadillo. Y vendía algo muy nuestro."},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Toni... ese puesto vende chismes del barrio. A un euro el papelito.", "bubble": "¡A UN EURO!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "¿Chismes? ¡Eso es lo nuestro! Rosi, saca la lupa, que investigamos."},
+    {"who": "rosi", "to": "paco", "text": "Primera pista: este papel cuenta lo del búnker de la urba. Con detalles."},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Eso solo lo sabíamos nosotros tres... y el cable de la luz.", "bubble": "¡HAY UN TOPO!", "react": ["toni", "rosi"]},
+    {"who": "toni", "to": "paco", "text": "Segunda pista: plumas verdes junto a la caja. Aquí nadie las tiene verdes."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Alguien nos espía y se está forrando con nuestros chismes!!", "bubble": "¡NOS ROBAN!", "react": ["paco", "toni"]},
+    {"who": "narrador", "text": "Entonces, detrás del toldo, alguien carraspeó. Con la voz de Paco."},
+    {"who": "paco", "to": "toni", "text": "Toni... es un loro. Lleva un mes repitiendo todo lo que decimos.", "bubble": "¡UN LORO!", "react": ["toni", "rosi"]},
+    {"who": "rosi", "to": "paco", "text": "Y ha sacado trescientos euros. Más que nosotros en toda la vida."},
+    {"who": "paco", "text": "Pues que nos pague derechos de autor. En pipas, y por adelantado."}
+  ],
+  "outro": "¿Qué chisme le comprarías tú al loro?"
+}
