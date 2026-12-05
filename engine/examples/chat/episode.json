@@ -1,5 +1,5 @@
 {
- "title": "El monitor de spinning no suda nunca… y alguien investiga",
+ "title": "«Lucas vuelve a las 3 oliendo a colonia de otra»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, a las ocho menos ocho. El grupo de spinning abre una investigación.",
+   "text": "Medianoche. Un mensaje en el grupo del parque lo cambia todo.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 3.2
   },
   {
-   "who": "Yoli",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "¿Nadie ha notado que Rubén no suda? Ni una gota en dos años.",
-   "at": 5.133,
-   "dur": 3.007
+   "text": "Lucas ha vuelto a las tres. Oliendo a colonia de otra.",
+   "at": 4.28,
+   "dur": 2.752
   },
   {
-   "who": "Marcos",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Le toqué la frente en la cuesta final. Seco como un bacalao.",
-   "at": 8.87,
-   "dur": 3.193
-  },
-  {
-   "who": "Abuelo Ginés",
-   "mode": "normal",
-   "text": "Y no bebe agua. He visto plantas de plástico con más sed.",
-   "at": 12.793,
-   "dur": 3.506
-  },
-  {
-   "who": "Yoli",
-   "mode": "normal",
-   "text": "Hoy le he mirado la bici. NO TIENE CADENA.",
-   "at": 17.029,
-   "dur": 2.092,
+   "text": "¿Tu Lucas? ¿El que te trae churros los domingos?",
+   "at": 7.762,
+   "dur": 2.386,
    "react": [
-    "Marcos"
+    "Doña Charo"
    ]
   },
   {
-   "who": "Marcos",
+   "who": "Marisa",
+   "mode": "normal",
+   "text": "Ese. Y tres noches seguidas. Hoy duerme en el sofá.",
+   "at": 10.878,
+   "dur": 2.773
+  },
+  {
+   "who": "Doña Charo",
    "mode": "deleted",
-   "text": "¿Y si es un robot y lo enchufan por las noches?",
-   "at": 19.851,
-   "dur": 2.358
+   "text": "Yo a ese hombre lo veo muy suelto por el barrio.",
+   "at": 14.382,
+   "dur": 2.823
   },
   {
-   "who": "Abuelo Ginés",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Lo seguí al vestuario a mitad de clase. Entró uno y salieron dos.",
-   "at": 22.939,
-   "dur": 3.996
+   "text": "Marisa, yo le vi ayer en el portal del cinco. Muy contento con una rubia.",
+   "at": 17.935,
+   "dur": 4.017
   },
   {
-   "who": "Yoli",
+   "who": "Marisa",
+   "mode": "normal",
+   "text": "Mañana le dejo sus cosas en la puerta. El cojín, la manta y el hueso.",
+   "at": 22.682,
+   "dur": 3.883
+  },
+  {
+   "who": "Quique",
    "mode": "shout",
-   "text": "¡¡¿CÓMO QUE SALIERON DOS RUBENES?!!",
-   "at": 27.815,
-   "dur": 1.504,
+   "text": "¡¿CÓMO QUE EL HUESO?!",
+   "at": 27.445,
+   "dur": 0.97,
    "react": [
-    "Marcos"
+    "Doña Charo"
    ]
   },
   {
-   "who": "Abuelo Ginés",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "Gemelos. Se cambian cuando apaga las luces en la canción lenta.",
-   "at": 30.049,
-   "dur": 3.599
+   "text": "Lucas es mi perro, Quique. ¿Quién te creías que era?",
+   "at": 29.145,
+   "dur": 2.645
   },
   {
-   "who": "Marcos",
+   "who": "Quique",
    "mode": "normal",
-   "text": "¡Por eso grita «a oscuras, campeones» cada diez minutos!",
-   "at": 34.379,
-   "dur": 2.988,
+   "text": "Hombre, como dijiste lo de los churros...",
+   "at": 32.52,
+   "dur": 1.891
+  },
+  {
+   "who": "Doña Charo",
+   "mode": "normal",
+   "text": "Perdona, Marisa. Lucas viene a mi casa por las salchichas.",
+   "at": 35.141,
+   "dur": 3.654
+  },
+  {
+   "who": "Doña Charo",
+   "mode": "normal",
+   "text": "Y tu marido también viene. Pero ese por las croquetas.",
+   "at": 39.525,
+   "dur": 3.158,
    "react": [
-    "Yoli"
+    "Marisa",
+    "Quique"
    ]
-  },
-  {
-   "who": "Abuelo Ginés",
-   "mode": "normal",
-   "text": "No os enfadéis con ellos. La idea fue mía. Soy su padre.",
-   "at": 38.097,
-   "dur": 3.622
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías dado cuenta del cambiazo?",
-  "at": 42.099
+  "text": "¿Quién crees que olía a colonia de verdad?",
+  "at": 43.063
  },
- "duration": 45.5,
- "group": "Spinning 7:00 💪 Gym Titán",
- "theme": "cielo",
+ "duration": 46.54,
+ "group": "Paseos Parque Norte 🐾",
+ "theme": "noche",
  "members": [
   {
-   "name": "Yoli",
-   "color": "#e8590c",
-   "voz": "chica"
+   "name": "Marisa",
+   "color": "#c2255c",
+   "voz": "mujer"
   },
   {
-   "name": "Marcos",
-   "color": "#5f3dc4",
+   "name": "Quique",
+   "color": "#1971c2",
    "voz": "chico"
   },
   {
-   "name": "Abuelo Ginés",
-   "color": "#087f5b",
-   "voz": "abuelo"
+   "name": "Doña Charo",
+   "color": "#2b8a3e",
+   "voz": "abuela"
   }
  ]
 }
