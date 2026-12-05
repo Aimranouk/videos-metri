@@ -1,134 +1,135 @@
 {
- "title": "Aparece un cartel de «SE VENDE» en la torre del reloj",
+ "title": "Un puesto del mercadillo vende los chismes del barrio a 1 €",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "pepe"
+  "paco",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta tarde apareció un cartel en la torre del reloj. Y el barrio entró en pánico.",
+   "text": "Anoche apareció un puesto nuevo en el mercadillo. Y vendía algo muy nuestro.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 4.157
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari... han colgado «SE VENDE» en nuestra torre.",
-   "at": 4.955,
-   "dur": 2.244,
-   "to": "mari",
+   "text": "Toni... ese puesto vende chismes del barrio. A un euro el papelito.",
+   "at": 5.037,
+   "dur": 3.258,
+   "to": "toni",
    "bubble": {
-    "text": "¡SE VENDE!",
-    "over": "mari"
+    "text": "¡A UN EURO!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues está clarísimo: la compra un millonario para hacerse un ático.",
-   "at": 7.379,
-   "dur": 3.411,
-   "to": "pepe"
+   "text": "¿Chismes? ¡Eso es lo nuestro! Rosi, saca la lupa, que investigamos.",
+   "at": 8.475,
+   "dur": 3.364,
+   "to": "rosi"
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Qué va. La tiran y hacen un parking. Lo sé de buena tinta.",
-   "at": 10.97,
-   "dur": 3.061,
-   "to": "mari"
+   "text": "Primera pista: este papel cuenta lo del búnker de la urba. Con detalles.",
+   "at": 12.019,
+   "dur": 3.737,
+   "to": "paco"
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Un parking? ¿Y nosotras dónde dormimos? ¿En la barrera?",
-   "at": 14.211,
-   "dur": 2.623,
-   "to": "pepe"
-  },
-  {
-   "who": "mari",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Dicen que nos dan una semana para sacar el nido.",
-   "at": 17.363,
-   "dur": 2.464,
-   "to": "lola",
+   "text": "Eso solo lo sabíamos nosotros tres... y el cable de la luz.",
+   "at": 16.286,
+   "dur": 3.05,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UNA SEMANA!",
-    "over": "lola"
+    "text": "¡HAY UN TOPO!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "pepe"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Segunda pista: plumas verdes junto a la caja. Aquí nadie las tiene verdes.",
+   "at": 19.516,
+   "dur": 4.025,
+   "to": "paco"
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Nos echan del tejado más bonito del casco antiguo!!",
-   "at": 20.157,
-   "dur": 2.974,
+   "text": "¡¡Alguien nos espía y se está forrando con nuestros chismes!!",
+   "at": 23.871,
+   "dur": 2.943,
    "bubble": {
-    "text": "¡DESAHUCIO!",
-    "over": "pepe"
+    "text": "¡NOS ROBAN!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "mari"
+    "paco",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces sopló el viento. Y el cartel se desdobló entero.",
-   "at": 23.311,
-   "dur": 3.093
+   "text": "Entonces, detrás del toldo, alguien carraspeó. Con la voz de Paco.",
+   "at": 26.994,
+   "dur": 3.706
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pepe... pone «Se vende reloj de cuco. Preguntar abajo.»",
-   "at": 26.585,
-   "dur": 2.693,
-   "to": "pepe",
+   "text": "Toni... es un loro. Lleva un mes repitiendo todo lo que decimos.",
+   "at": 30.88,
+   "dur": 3.163,
+   "to": "toni",
    "bubble": {
-    "text": "¡DE CUCO!",
-    "over": "pepe"
+    "text": "¡UN LORO!",
+    "over": "toni"
    },
    "react": [
-    "pepe",
-    "mari"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Un cuco? ¿Otro pájaro en el barrio? ¡Eso es peor que el parking!",
-   "at": 29.458,
-   "dur": 3.02
+   "text": "Y ha sacado trescientos euros. Más que nosotros en toda la vida.",
+   "at": 34.224,
+   "dur": 3.518,
+   "to": "paco"
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Tranquilas. Lo compro yo y le quito las pilas.",
-   "at": 32.658,
-   "dur": 2.461
+   "text": "Pues que nos pague derechos de autor. En pipas, y por adelantado.",
+   "at": 37.921,
+   "dur": 3.362
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías pensado al ver el cartel?",
-  "at": 35.499
+  "text": "¿Qué chisme le comprarías tú al loro?",
+  "at": 41.663
  },
- "duration": 38.87
+ "duration": 44.89
 }
