@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Aparece un cartel de «SE VENDE» en la torre del reloj",
+  "mood": "atardecer",
+  "barrio": "las-torres",
+  "cast": ["lola", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Esta tarde apareció un cartel en la torre del reloj. Y el barrio entró en pánico."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... han colgado «SE VENDE» en nuestra torre.", "bubble": "¡SE VENDE!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "text": "Pues está clarísimo: la compra un millonario para hacerse un ático."},
+    {"who": "pepe", "to": "mari", "text": "Qué va. La tiran y hacen un parking. Lo sé de buena tinta."},
+    {"who": "lola", "to": "pepe", "text": "¿Un parking? ¿Y nosotras dónde dormimos? ¿En la barrera?"},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Dicen que nos dan una semana para sacar el nido.", "bubble": "¡UNA SEMANA!", "react": ["lola", "pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Nos echan del tejado más bonito del casco antiguo!!", "bubble": "¡DESAHUCIO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces sopló el viento. Y el cartel se desdobló entero."},
+    {"who": "lola", "to": "pepe", "text": "Pepe... pone «Se vende reloj de cuco. Preguntar abajo.»", "bubble": "¡DE CUCO!", "react": ["pepe", "mari"]},
+    {"who": "mari", "text": "¿Un cuco? ¿Otro pájaro en el barrio? ¡Eso es peor que el parking!"},
+    {"who": "pepe", "text": "Tranquilas. Lo compro yo y le quito las pilas."}
+  ],
+  "outro": "¿Tú qué habrías pensado al ver el cartel?"
+}
