@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Don Eusebio entierra algo en la arena cada atardecer",
+  "mood": "atardecer",
+  "barrio": "paseo-maritimo",
+  "cast": ["paco", "mari", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En el paseo marítimo todos lo vieron. Pero nadie sabía qué escondía."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... Don Eusebio entierra cosas en la playa cada atardecer.", "bubble": "¡ENTIERRA!", "react": ["mari"]},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Toni, que Eusebio esconde dinero negro debajo de la arena.", "bubble": "¡DINERO NEGRO!", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "text": "Dicen que es el botín de un atraco. Treinta años escondiéndolo.", "bubble": "¡UN BOTÍN!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Y ahora viene una señora con un detector de metales. ¡Lo va a pillar!"},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Calla, que pita... está cavando justo donde él enterró.", "bubble": "¡PITA!"},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que ha sacado un ANILLO y se ha echado a llorar!!", "bubble": "¡UN ANILLO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Era Amparo, su mujer. Eusebio le entierra monedas cada tarde para que encuentre tesoros."},
+    {"who": "mari", "to": "toni", "text": "Cincuenta años casados... y hoy le ha pedido matrimonio otra vez.", "bubble": "¡OTRA VEZ!", "react": ["toni"]},
+    {"who": "paco", "text": "Pues esta noche desentierro yo las monedas que quedan. Para pipas. Eso también es amor."}
+  ],
+  "outro": "¿Tú enterrarías tesoros para tu pareja?"
+}
