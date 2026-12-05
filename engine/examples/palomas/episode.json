@@ -1,142 +1,134 @@
 {
- "title": "Un contenedor de 2 toneladas llega al puerto «para el barrio»",
+ "title": "Aparece un cartel de «SE VENDE» en la torre del reloj",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
-  "toni",
-  "paco"
+  "lola",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un contenedor gigante apareció en el muelle. Y nadie sabía de quién era.",
+   "text": "Esta tarde apareció un cartel en la torre del reloj. Y el barrio entró en pánico.",
    "at": 0.35,
-   "dur": 3.904
+   "dur": 4.075
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni, lo he investigado. La etiqueta pone: «Para el barrio. Urgente.»",
-   "at": 4.784,
-   "dur": 3.831,
-   "to": "toni",
+   "text": "Mari... han colgado «SE VENDE» en nuestra torre.",
+   "at": 4.955,
+   "dur": 2.244,
+   "to": "mari",
    "bubble": {
-    "text": "¡URGENTE!",
-    "over": "toni"
+    "text": "¡SE VENDE!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues está clarísimo: la compra un millonario para hacerse un ático.",
+   "at": 7.379,
+   "dur": 3.411,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Qué va. La tiran y hacen un parking. Lo sé de buena tinta.",
+   "at": 10.97,
+   "dur": 3.061,
+   "to": "mari"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Un parking? ¿Y nosotras dónde dormimos? ¿En la barrera?",
+   "at": 14.211,
+   "dur": 2.623,
+   "to": "pepe"
+  },
+  {
+   "who": "mari",
    "mode": "whisper",
-   "text": "Paco, dice Carmen que en el muelle hay un tesoro para el barrio.",
-   "at": 9.145,
-   "dur": 3.174,
-   "to": "paco",
+   "text": "Dicen que nos dan una semana para sacar el nido.",
+   "at": 17.363,
+   "dur": 2.464,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN TESORO!",
-    "over": "paco"
+    "text": "¡UNA SEMANA!",
+    "over": "lola"
    },
    "react": [
-    "paco"
+    "lola",
+    "pepe"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Tesoro? Qué va, será chatarra. Yo no me acercaría.",
-   "at": 12.499,
-   "dur": 2.702,
-   "to": "toni"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pista dos: Paco ha dicho «chatarra» sin mirarlo. Muy sospechoso.",
-   "at": 15.381,
-   "dur": 3.619,
-   "to": "toni"
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¡Y la gaviota del muelle dice que pesa dos toneladas!",
-   "at": 19.18,
-   "dur": 2.743,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Alguien de este barrio ha pedido algo de dos toneladas!!",
-   "at": 22.253,
-   "dur": 3.017,
+   "text": "¡¡Nos echan del tejado más bonito del casco antiguo!!",
+   "at": 20.157,
+   "dur": 2.974,
    "bubble": {
-    "text": "¡DOS TONELADAS!",
-    "over": "carmen"
+    "text": "¡DESAHUCIO!",
+    "over": "pepe"
    },
    "react": [
-    "toni",
-    "paco"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces el gruista abrió la puerta. Y salió una nube blanca.",
-   "at": 25.451,
-   "dur": 3.541
+   "text": "Entonces sopló el viento. Y el cartel se desdobló entero.",
+   "at": 23.311,
+   "dur": 3.093
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "¡Es pan rallado! ¡Dos mil kilos de pan rallado!",
-   "at": 29.172,
-   "dur": 2.436,
-   "to": "carmen",
+   "text": "Pepe... pone «Se vende reloj de cuco. Preguntar abajo.»",
+   "at": 26.585,
+   "dur": 2.693,
+   "to": "pepe",
    "bubble": {
-    "text": "¡PAN RALLADO!",
-    "over": "carmen"
+    "text": "¡DE CUCO!",
+    "over": "pepe"
    },
    "react": [
-    "carmen",
-    "paco"
+    "pepe",
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Paco… el pedido está a tu nombre. Querías dos kilos, ¿verdad?",
-   "at": 31.788,
-   "dur": 3.419,
-   "to": "paco"
+   "text": "¿Un cuco? ¿Otro pájaro en el barrio? ¡Eso es peor que el parking!",
+   "at": 29.458,
+   "dur": 3.02
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Le di a un cero de más. Bueno… a tres.",
-   "at": 35.737,
-   "dur": 2.044,
-   "to": "carmen"
-  },
-  {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Feliz Navidad, vecinas: tenemos migas hasta el año dos mil noventa.",
-   "at": 37.96,
-   "dur": 3.806
+   "text": "Tranquilas. Lo compro yo y le quito las pilas.",
+   "at": 32.658,
+   "dur": 2.461
   }
  ],
  "outro": {
-  "text": "¿Tú habrías sospechado de Paco desde el principio?",
-  "at": 42.146
+  "text": "¿Tú qué habrías pensado al ver el cartel?",
+  "at": 35.499
  },
- "duration": 46.05
+ "duration": 38.87
 }
