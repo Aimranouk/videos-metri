@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "El subastador de la lonja le susurra «te quiero» a una caja",
+  "mood": "manana",
+  "barrio": "la-lonja",
+  "cast": ["carmen", "lola", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "En la lonja nadie se lo creía. Hasta que lo vimos con nuestros ojos."},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Lola... el subastador le dice «te quiero» a una caja cada mañana.", "bubble": "¡TE QUIERO!", "react": ["lola"]},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "Pepe, que Benito tiene un amor secreto escondido en hielo.", "bubble": "¿EN HIELO?", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "text": "Dicen que es una sirena. Que la pescó en agosto y la tiene ahí.", "bubble": "¡UNA SIRENA!", "react": ["carmen", "lola"]},
+    {"who": "carmen", "text": "Y su mujer viene mañana a la subasta. Esto acaba en drama."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Calla, calla... que está abriendo la caja.", "bubble": "¡LA ABRE!"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que tiene OCHO BRAZOS y le está saludando!!", "bubble": "¡OCHO BRAZOS!", "react": ["carmen", "lola"]},
+    {"who": "narrador", "text": "Era un pulpo. Benito lo salvó de la subasta y no se atreve a soltarlo."},
+    {"who": "carmen", "to": "lola", "text": "Pues ese pulpo me ha birlado tres sardinas esta semana.", "bubble": "¡LADRÓN!", "react": ["lola"]},
+    {"who": "pepe", "text": "Ocho brazos, un novio que le dice te quiero... y yo con dos alas, soltero."}
+  ],
+  "outro": "¿Tú soltarías al pulpo o te lo quedarías?"
+}
