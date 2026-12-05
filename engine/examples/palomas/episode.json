@@ -1,136 +1,143 @@
 {
- "title": "La del 6ºC tiende un traje de torero cada tarde",
+ "title": "El niño del parque: «Mi papá abre casas que no son suyas»",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "rosi"
+  "mari",
+  "lola",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el balcón del sexto C cuelga algo que ha revolucionado la calle.",
+   "text": "En el parque infantil, un niño de cinco años soltó la bomba.",
    "at": 0.35,
-   "dur": 3.669
+   "dur": 3.221
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Pepe... la del sexto C tiende un traje de torero cada tarde.",
-   "at": 4.549,
-   "dur": 3.237,
-   "to": "pepe",
+   "text": "Lola… el niño de la Vane dice que su padre es ladrón.",
+   "at": 4.101,
+   "dur": 2.528,
+   "to": "lola",
    "bubble": {
-    "text": "¿TORERO?",
-    "over": "pepe"
+    "text": "¡LADRÓN!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y que abre casas que no son suyas. Todas las noches.",
+   "at": 6.809,
+   "dur": 2.719,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi, que la del sexto tiene un novio torero.",
-   "at": 8.316,
-   "dur": 2.505,
-   "to": "rosi",
+   "text": "Paco, el padre del niño de la Vane roba casas de noche.",
+   "at": 10.059,
+   "dur": 2.968,
+   "to": "paco",
    "bubble": {
-    "text": "¡NOVIO!",
-    "over": "rosi"
+    "text": "¡DE NOCHE!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues yo he oído que se casan en la plaza de toros.",
-   "at": 11.001,
-   "dur": 2.609,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡BODA!",
-    "over": "carmen"
-   }
+   "text": "¡Si ayer le vi con una mochila de herramientas! ¡Y con guantes!",
+   "at": 13.207,
+   "dur": 3.087,
+   "to": "lola"
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y que el traje lo lava ella porque él no sabe ni poner una lavadora.",
-   "at": 13.79,
-   "dur": 3.719
+   "text": "Paco, que estamos en diciembre. Guantes lleva medio barrio.",
+   "at": 16.474,
+   "dur": 2.858,
+   "to": "paco"
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que se fuga con el torero esta misma noche!!",
-   "at": 17.839,
-   "dur": 2.511,
+   "text": "¡¡Que hay un ladrón en el parque infantil!!",
+   "at": 19.662,
+   "dur": 1.966,
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "pepe"
+    "text": "¡ALARMA!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, la del sexto sale al balcón y descuelga el traje.",
-   "at": 20.53,
-   "dur": 3.281
+   "text": "Entonces el niño se acercó al banco y lo aclaró todo.",
+   "at": 21.807,
+   "dur": 3.093
   },
   {
-   "who": "rosi",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Dice que su padre es cerrajero. Le llaman de noche, de urgencia.",
+   "at": 25.081,
+   "dur": 3.17,
+   "to": "paco",
+   "bubble": {
+    "text": "¡CERRAJERO!",
+    "over": "paco"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe... el traje es diminuto. Le cabe en la mano.",
-   "at": 24.341,
-   "dur": 2.444,
-   "to": "pepe",
-   "bubble": {
-    "text": "¿¿QUÉ??",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe",
-    "carmen"
-   ]
+   "text": "Ay, Mari… pídele el número, por lo que más quieras.",
+   "at": 28.78,
+   "dur": 2.477,
+   "to": "mari"
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "¡Es para su perro salchicha! Concurso de disfraces del barrio.",
-   "at": 26.965,
-   "dur": 3.508
+   "text": "¿Y tú para qué quieres un cerrajero, Lola?",
+   "at": 31.438,
+   "dur": 2.187,
+   "to": "lola"
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y ha ganado. Ahora se cree torero y embiste al cartero cada mañana.",
-   "at": 30.653,
-   "dur": 3.811,
-   "bubble": {
-    "text": "¡OLÉ!",
-    "over": "pepe"
-   },
-   "react": [
-    "carmen",
-    "rosi"
-   ]
+   "text": "Llevo tres noches durmiendo en este banco. Me dejé las llaves en el nido.",
+   "at": 33.805,
+   "dur": 3.792,
+   "to": "paco"
   }
  ],
  "outro": {
-  "text": "¿Tú de qué disfrazarías a tu perro?",
-  "at": 34.844
+  "text": "¿Tú también habrías pensado lo peor?",
+  "at": 37.977
  },
- "duration": 38.07
+ "duration": 41.16
 }
