@@ -1,5 +1,5 @@
 {
- "title": "«Lucas vuelve a las 3 oliendo a colonia de otra»",
+ "title": "El burro del belén viviente desaparece… y hay huellas",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,105 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. Un mensaje en el grupo del parque lo cambia todo.",
+   "text": "Hoy, 19:12. A dos semanas del belén viviente, salta la alarma.",
    "at": 0.35,
+   "dur": 4.031
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "Emergencia. Lucero, el burro del belén, no está en el establo.",
+   "at": 5.111,
+   "dur": 3.281
+  },
+  {
+   "who": "Toño",
+   "mode": "normal",
+   "text": "Acabo de pasar por la plaza. Hay huellas de pezuña hasta la iglesia.",
+   "at": 9.122,
+   "dur": 3.819
+  },
+  {
+   "who": "Abuela Nati",
+   "mode": "deleted",
+   "text": "Ha sido el cura. Lo sé de buena tinta.",
+   "at": 13.67,
+   "dur": 2.228
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "En la panadería dicen que lo han visto en el bar, pidiendo un mosto.",
+   "at": 16.629,
    "dur": 3.2
   },
   {
-   "who": "Marisa",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Lucas ha vuelto a las tres. Oliendo a colonia de otra.",
-   "at": 4.28,
-   "dur": 2.752
+   "text": "Y la del estanco jura que iba con la mula de los Gutiérrez. De la mano.",
+   "at": 20.559,
+   "dur": 3.727
   },
   {
-   "who": "Quique",
-   "mode": "normal",
-   "text": "¿Tu Lucas? ¿El que te trae churros los domingos?",
-   "at": 7.762,
-   "dur": 2.386,
-   "react": [
-    "Doña Charo"
-   ]
-  },
-  {
-   "who": "Marisa",
-   "mode": "normal",
-   "text": "Ese. Y tres noches seguidas. Hoy duerme en el sofá.",
-   "at": 10.878,
-   "dur": 2.773
-  },
-  {
-   "who": "Doña Charo",
-   "mode": "deleted",
-   "text": "Yo a ese hombre lo veo muy suelto por el barrio.",
-   "at": 14.382,
-   "dur": 2.823
-  },
-  {
-   "who": "Quique",
-   "mode": "normal",
-   "text": "Marisa, yo le vi ayer en el portal del cinco. Muy contento con una rubia.",
-   "at": 17.935,
-   "dur": 4.017
-  },
-  {
-   "who": "Marisa",
-   "mode": "normal",
-   "text": "Mañana le dejo sus cosas en la puerta. El cojín, la manta y el hueso.",
-   "at": 22.682,
-   "dur": 3.883
-  },
-  {
-   "who": "Quique",
+   "who": "Pili",
    "mode": "shout",
-   "text": "¡¿CÓMO QUE EL HUESO?!",
-   "at": 27.445,
-   "dur": 0.97,
+   "text": "¡¡¿CÓMO QUE SE HA FUGADO CON LA MULA?!!",
+   "at": 25.166,
+   "dur": 1.707,
    "react": [
-    "Doña Charo"
+    "Abuela Nati"
    ]
   },
   {
-   "who": "Marisa",
+   "who": "Abuela Nati",
    "mode": "normal",
-   "text": "Lucas es mi perro, Quique. ¿Quién te creías que era?",
-   "at": 29.145,
-   "dur": 2.645
+   "text": "Tranquilos, hijos. Lucero está en mi salón, viendo la novela.",
+   "at": 27.602,
+   "dur": 3.394
   },
   {
-   "who": "Quique",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Hombre, como dijiste lo de los churros...",
-   "at": 32.52,
-   "dur": 1.891
+   "text": "Nati… ¿y qué hace un burro en tu salón?",
+   "at": 31.726,
+   "dur": 2.091
   },
   {
-   "who": "Doña Charo",
+   "who": "Abuela Nati",
    "mode": "normal",
-   "text": "Perdona, Marisa. Lucas viene a mi casa por las salchichas.",
-   "at": 35.141,
-   "dur": 3.654
+   "text": "Ensayar. Este año la Virgen la hago yo y practico ir a lomos.",
+   "at": 34.547,
+   "dur": 3.632
   },
   {
-   "who": "Doña Charo",
+   "who": "Abuela Nati",
    "mode": "normal",
-   "text": "Y tu marido también viene. Pero ese por las croquetas.",
-   "at": 39.525,
-   "dur": 3.158,
-   "react": [
-    "Marisa",
-    "Quique"
-   ]
+   "text": "Por cierto, Pili, el San José eres tú. Ya te he cosido la barba.",
+   "at": 38.909,
+   "dur": 3.925
   }
  ],
  "outro": {
-  "text": "¿Quién crees que olía a colonia de verdad?",
-  "at": 43.063
+  "text": "¿Quién crees que debería hacer de Virgen?",
+  "at": 43.215
  },
  "duration": 46.54,
- "group": "Paseos Parque Norte 🐾",
- "theme": "noche",
+ "group": "Belén Viviente Villarejo ⭐",
+ "theme": "menta",
  "members": [
   {
-   "name": "Marisa",
-   "color": "#c2255c",
+   "name": "Pili",
+   "color": "#d64b8a",
    "voz": "mujer"
   },
   {
-   "name": "Quique",
-   "color": "#1971c2",
-   "voz": "chico"
+   "name": "Toño",
+   "color": "#2b6fd6",
+   "voz": "hombre"
   },
   {
-   "name": "Doña Charo",
-   "color": "#2b8a3e",
+   "name": "Abuela Nati",
+   "color": "#c27a12",
    "voz": "abuela"
   }
  ]
