@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Alguien se come el táper de Mariano… y le pone nota",
+  "group": "Contabilidad · Planta 2 📊",
+  "theme": "menta",
+  "members": [
+    {"name": "Mariano", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Sonia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Encarni", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, dos y cuarto. En la oficina alguien ha cruzado una línea."},
+    {"who": "Mariano", "text": "¿Quién se ha comido mis lentejas? El táper está vacío. Y fregado."},
+    {"who": "Sonia", "text": "¿Fregado? Eso es un profesional, Mariano.", "react": ["Encarni"]},
+    {"who": "Mariano", "text": "Y dentro hay una nota: «Les falta sal. Un cinco»."},
+    {"who": "Encarni", "text": "El viernes también había una. «Albóndigas secas. Un tres»."},
+    {"who": "Sonia", "text": "He mirado la cámara del pasillo. A las doce pasa una sombra con bata."},
+    {"who": "Mariano", "mode": "deleted", "text": "Es el becario. Tiene cara de comer tápers ajenos."},
+    {"who": "Encarni", "text": "El becario es vegano. Casi se desmaya con las albóndigas."},
+    {"who": "Mariano", "mode": "shout", "text": "¡¿Alguien se come MI comida y encima me pone NOTA?!", "react": ["Sonia", "Encarni"]},
+    {"who": "Encarni", "text": "Soy yo. Me lo pidió tu mujer. Tú solo le dices «está bueno»."},
+    {"who": "Encarni", "text": "Hoy le pongo un nueve. Dile que el jueves quiero paella."}
+  ],
+  "outro": "¿Tú le habrías puesto nota al táper de Mariano?"
+}
