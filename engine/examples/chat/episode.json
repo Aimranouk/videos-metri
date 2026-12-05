@@ -1,5 +1,5 @@
 {
- "title": "El pez del piso cumple 9 años… y alguien hace cuentas",
+ "title": "El monitor de spinning no suda nunca… y alguien investiga",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 13:40. El pez del piso cumple nueve años. Y alguien hace cuentas.",
+   "text": "Hoy, a las ocho menos ocho. El grupo de spinning abre una investigación.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 4.053
   },
   {
-   "who": "Sandra",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "¿Nadie ve raro que Lentejas lleve nueve años vivo? Los peces duran dos.",
-   "at": 5.347,
-   "dur": 3.716
+   "text": "¿Nadie ha notado que Rubén no suda? Ni una gota en dos años.",
+   "at": 5.133,
+   "dur": 3.007
   },
   {
-   "who": "Óscar",
+   "who": "Marcos",
    "mode": "normal",
-   "text": "Vale, confieso. En agosto flotaba. Compré otro igualito y no dije nada.",
-   "at": 9.792,
-   "dur": 4.018
+   "text": "Le toqué la frente en la cuesta final. Seco como un bacalao.",
+   "at": 8.87,
+   "dur": 3.193
   },
   {
-   "who": "Sandra",
+   "who": "Abuelo Ginés",
    "mode": "normal",
-   "text": "Óscar… yo también lo cambié. En marzo. Me olvidé de echarle comida.",
-   "at": 14.54,
-   "dur": 3.383,
+   "text": "Y no bebe agua. He visto plantas de plástico con más sed.",
+   "at": 12.793,
+   "dur": 3.506
+  },
+  {
+   "who": "Yoli",
+   "mode": "normal",
+   "text": "Hoy le he mirado la bici. NO TIENE CADENA.",
+   "at": 17.029,
+   "dur": 2.092,
    "react": [
-    "Óscar"
+    "Marcos"
    ]
   },
   {
-   "who": "Óscar",
-   "mode": "normal",
-   "text": "O sea, que el Lentejas de ahora es el tercero.",
-   "at": 18.653,
-   "dur": 2.357
+   "who": "Marcos",
+   "mode": "deleted",
+   "text": "¿Y si es un robot y lo enchufan por las noches?",
+   "at": 19.851,
+   "dur": 2.358
   },
   {
-   "who": "Doña Fini",
+   "who": "Abuelo Ginés",
    "mode": "normal",
-   "text": "El cuarto, hijos. Yo lo cambié cuando os fuisteis de puente.",
-   "at": 21.74,
-   "dur": 3.309
+   "text": "Lo seguí al vestuario a mitad de clase. Entró uno y salieron dos.",
+   "at": 22.939,
+   "dur": 3.996
   },
   {
-   "who": "Sandra",
+   "who": "Yoli",
    "mode": "shout",
-   "text": "¡¡¿Cuántos Lentejas han pasado por esta casa?!!",
-   "at": 25.929,
-   "dur": 2.391,
+   "text": "¡¡¿CÓMO QUE SALIERON DOS RUBENES?!!",
+   "at": 27.815,
+   "dur": 1.504,
    "react": [
-    "Óscar"
+    "Marcos"
    ]
   },
   {
-   "who": "Doña Fini",
+   "who": "Abuelo Ginés",
    "mode": "normal",
-   "text": "Contando los de mis inquilinos de antes… once.",
-   "at": 29.05,
-   "dur": 2.652
+   "text": "Gemelos. Se cambian cuando apaga las luces en la canción lenta.",
+   "at": 30.049,
+   "dur": 3.599
   },
   {
-   "who": "Óscar",
+   "who": "Marcos",
    "mode": "normal",
-   "text": "Espera. ¿Y el Lentejas original, el primero de todos?",
-   "at": 32.432,
-   "dur": 2.764
+   "text": "¡Por eso grita «a oscuras, campeones» cada diez minutos!",
+   "at": 34.379,
+   "dur": 2.988,
+   "react": [
+    "Yoli"
+   ]
   },
   {
-   "who": "Doña Fini",
+   "who": "Abuelo Ginés",
    "mode": "normal",
-   "text": "Nunca hubo original. Lo gané en la feria y duró una tarde.",
-   "at": 35.926,
-   "dur": 3.509
-  },
-  {
-   "who": "Doña Fini",
-   "mode": "normal",
-   "text": "Por cierto, el pez nuevo os lo descuento de la fianza.",
-   "at": 40.165,
-   "dur": 3.179
+   "text": "No os enfadéis con ellos. La idea fue mía. Soy su padre.",
+   "at": 38.097,
+   "dur": 3.622
   }
  ],
  "outro": {
-  "text": "¿Tú también has cambiado alguna mascota en secreto?",
-  "at": 43.724
+  "text": "¿Tú te habrías dado cuenta del cambiazo?",
+  "at": 42.099
  },
- "duration": 47.74,
- "group": "Piso Calle Olmo 🐟",
- "theme": "chicle",
+ "duration": 45.5,
+ "group": "Spinning 7:00 💪 Gym Titán",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Sandra",
-   "color": "#d6336c",
+   "name": "Yoli",
+   "color": "#e8590c",
    "voz": "chica"
   },
   {
-   "name": "Óscar",
-   "color": "#1971c2",
+   "name": "Marcos",
+   "color": "#5f3dc4",
    "voz": "chico"
   },
   {
-   "name": "Doña Fini",
-   "color": "#2b8a3e",
-   "voz": "abuela"
+   "name": "Abuelo Ginés",
+   "color": "#087f5b",
+   "voz": "abuelo"
   }
  ]
 }
