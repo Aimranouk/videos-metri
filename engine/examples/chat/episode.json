@@ -1,5 +1,5 @@
 {
- "title": "Alguien se come el táper de Mariano… y le pone nota",
+ "title": "Una voz misteriosa se cuela en el ensayo del coro",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, dos y cuarto. En la oficina alguien ha cruzado una línea.",
+   "text": "Hoy, 22:15. Alguien sube un audio al grupo del coro.",
    "at": 0.35,
-   "dur": 3.52
+   "dur": 3.392
   },
   {
-   "who": "Mariano",
+   "who": "Pili",
    "mode": "normal",
-   "text": "¿Quién se ha comido mis lentejas? El táper está vacío. Y fregado.",
-   "at": 4.6,
-   "dur": 3.577
+   "text": "Escuchad el ensayo. Minuto dos. ¿Quién es ESA voz?",
+   "at": 4.472,
+   "dur": 2.837
   },
   {
-   "who": "Sonia",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "¿Fregado? Eso es un profesional, Mariano.",
-   "at": 8.907,
-   "dur": 2.116,
-   "react": [
-    "Encarni"
-   ]
+   "text": "Madre mía. Eso no es nadie de aquí. Canta como un ángel.",
+   "at": 8.039,
+   "dur": 3.181
   },
   {
-   "who": "Mariano",
+   "who": "Doña Fina",
    "mode": "normal",
-   "text": "Y dentro hay una nota: «Les falta sal. Un cinco».",
-   "at": 11.752,
-   "dur": 2.667
+   "text": "Viene de la tercera fila. Y a mi lado no había nadie.",
+   "at": 11.95,
+   "dur": 3.095
   },
   {
-   "who": "Encarni",
+   "who": "Pili",
    "mode": "normal",
-   "text": "El viernes también había una. «Albóndigas secas. Un tres».",
-   "at": 15.149,
-   "dur": 3.179
+   "text": "He contado cabezas en la foto. Somos once. En el audio, doce.",
+   "at": 15.774,
+   "dur": 3.371
   },
   {
-   "who": "Sonia",
-   "mode": "normal",
-   "text": "He mirado la cámara del pasillo. A las doce pasa una sombra con bata.",
-   "at": 19.057,
-   "dur": 3.74
-  },
-  {
-   "who": "Mariano",
+   "who": "Andrés",
    "mode": "deleted",
-   "text": "Es el becario. Tiene cara de comer tápers ajenos.",
-   "at": 23.528,
-   "dur": 2.828
+   "text": "¿Y si es un fantasma de la parroquia?",
+   "at": 19.875,
+   "dur": 1.963
   },
   {
-   "who": "Encarni",
+   "who": "Doña Fina",
    "mode": "normal",
-   "text": "El becario es vegano. Casi se desmaya con las albóndigas.",
-   "at": 27.085,
-   "dur": 3.324
+   "text": "Sale justo de la silla donde dejas tu chaqueta, Andrés.",
+   "at": 22.568,
+   "dur": 3.308
   },
   {
-   "who": "Mariano",
+   "who": "Pili",
    "mode": "shout",
-   "text": "¡¿Alguien se come MI comida y encima me pone NOTA?!",
-   "at": 31.29,
-   "dur": 2.77,
+   "text": "¡¡Andrés, tu chaqueta canta!!",
+   "at": 26.756,
+   "dur": 1.515,
    "react": [
-    "Sonia",
-    "Encarni"
+    "Doña Fina"
    ]
   },
   {
-   "who": "Encarni",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Soy yo. Me lo pidió tu mujer. Tú solo le dices «está bueno».",
-   "at": 34.79,
-   "dur": 3.243
+   "text": "Vale… Es mi madre. Por videollamada, desde el pueblo. En el bolsillo.",
+   "at": 29.0,
+   "dur": 3.627
   },
   {
-   "who": "Encarni",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Hoy le pongo un nueve. Dile que el jueves quiero paella.",
-   "at": 38.762,
-   "dur": 2.731
+   "text": "Lleva dos años viniendo así a todos los ensayos. No ha faltado ni uno.",
+   "at": 33.357,
+   "dur": 4.22
+  },
+  {
+   "who": "Doña Fina",
+   "mode": "normal",
+   "text": "Pues este año el solo es suyo. Que lo cante desde el bolsillo.",
+   "at": 38.307,
+   "dur": 3.607
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "Vale, pero que pague la cuota. Dos años de bolsillo gratis, ni hablar.",
+   "at": 42.645,
+   "dur": 3.819
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías puesto nota al táper de Mariano?",
-  "at": 41.873
+  "text": "¿Le darías el solo a la madre de Andrés?",
+  "at": 46.843
  },
- "duration": 45.46,
- "group": "Contabilidad · Planta 2 📊",
- "theme": "menta",
+ "duration": 50.24,
+ "group": "Coro de Villancicos 🎄 Ensayos",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Mariano",
-   "color": "#2d7be0",
+   "name": "Pili",
+   "color": "#d63384",
+   "voz": "mujer"
+  },
+  {
+   "name": "Andrés",
+   "color": "#2f6fd6",
    "voz": "hombre"
   },
   {
-   "name": "Sonia",
-   "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Encarni",
-   "color": "#1f8f6a",
-   "voz": "mujer"
+   "name": "Doña Fina",
+   "color": "#c26a12",
+   "voz": "abuela"
   }
  ]
 }
