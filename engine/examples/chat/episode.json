@@ -1,5 +1,5 @@
 {
- "title": "El burro del belén viviente desaparece… y hay huellas",
+ "title": "Alguien entra al gallinero a las 6 con capucha y una bolsa",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,106 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 19:12. A dos semanas del belén viviente, salta la alarma.",
+   "text": "Hoy, seis y dos de la mañana. En el grupo del gallinero, alguien no ha dormido.",
    "at": 0.35,
    "dur": 4.031
   },
   {
-   "who": "Pili",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Emergencia. Lucero, el burro del belén, no está en el establo.",
+   "text": "Acabo de ver a alguien entrar en el gallinero. Con capucha y una bolsa.",
    "at": 5.111,
-   "dur": 3.281
+   "dur": 3.754
   },
   {
-   "who": "Toño",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Acabo de pasar por la plaza. Hay huellas de pezuña hasta la iglesia.",
-   "at": 9.122,
-   "dur": 3.819
+   "text": "Llevamos tres años con doce huevos diarios clavados. Ni uno más, ni uno menos.",
+   "at": 9.595,
+   "dur": 4.311
   },
   {
-   "who": "Abuela Nati",
+   "who": "Merche",
+   "mode": "normal",
+   "text": "En el quiosco dicen que alguien compra huevos cada noche. Siempre una docena.",
+   "at": 14.636,
+   "dur": 4.053
+  },
+  {
+   "who": "Dani",
    "mode": "deleted",
-   "text": "Ha sido el cura. Lo sé de buena tinta.",
-   "at": 13.67,
-   "dur": 2.228
+   "text": "Yo creo que es el cartero. Tiene cara de gallina.",
+   "at": 19.419,
+   "dur": 2.563
   },
   {
-   "who": "Pili",
+   "who": "Dani",
    "mode": "normal",
-   "text": "En la panadería dicen que lo han visto en el bar, pidiendo un mosto.",
-   "at": 16.629,
-   "dur": 3.2
+   "text": "Y mi abuela jura que nuestras gallinas no han puesto un huevo jamás.",
+   "at": 22.713,
+   "dur": 3.416
   },
   {
-   "who": "Toño",
-   "mode": "normal",
-   "text": "Y la del estanco jura que iba con la mula de los Gutiérrez. De la mano.",
-   "at": 20.559,
-   "dur": 3.727
-  },
-  {
-   "who": "Pili",
+   "who": "Merche",
    "mode": "shout",
-   "text": "¡¡¿CÓMO QUE SE HA FUGADO CON LA MULA?!!",
-   "at": 25.166,
-   "dur": 1.707,
+   "text": "¡¡¿TRES AÑOS COMIENDO HUEVOS DE OTRO?!!",
+   "at": 27.009,
+   "dur": 1.92,
    "react": [
-    "Abuela Nati"
+    "Dani"
    ]
   },
   {
-   "who": "Abuela Nati",
+   "who": "Tío Anselmo",
    "mode": "normal",
-   "text": "Tranquilos, hijos. Lucero está en mi salón, viendo la novela.",
-   "at": 27.602,
-   "dur": 3.394
+   "text": "Buenos días. El de la capucha soy yo. Y sí, los compro.",
+   "at": 29.659,
+   "dur": 3.292
   },
   {
-   "who": "Toño",
+   "who": "Tío Anselmo",
    "mode": "normal",
-   "text": "Nati… ¿y qué hace un burro en tu salón?",
-   "at": 31.726,
-   "dur": 2.091
+   "text": "Es que no son gallinas, criaturas. Son gallos. Los doce.",
+   "at": 33.68,
+   "dur": 3.422
   },
   {
-   "who": "Abuela Nati",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Ensayar. Este año la Virgen la hago yo y practico ir a lomos.",
-   "at": 34.547,
-   "dur": 3.632
+   "text": "¿Y por qué no lo dijiste?",
+   "at": 37.832,
+   "dur": 1.383
   },
   {
-   "who": "Abuela Nati",
+   "who": "Tío Anselmo",
    "mode": "normal",
-   "text": "Por cierto, Pili, el San José eres tú. Ya te he cosido la barba.",
-   "at": 38.909,
-   "dur": 3.925
+   "text": "Lo dije el primer día. Pero estabais poniéndoles nombres.",
+   "at": 39.945,
+   "dur": 3.401
+  },
+  {
+   "who": "Tío Anselmo",
+   "mode": "normal",
+   "text": "Por cierto, la cuota del pienso sube. Los huevos están carísimos.",
+   "at": 44.076,
+   "dur": 3.929
   }
  ],
  "outro": {
-  "text": "¿Quién crees que debería hacer de Virgen?",
-  "at": 43.215
+  "text": "¿Tú te habrías dado cuenta de que eran gallos?",
+  "at": 48.385
  },
- "duration": 46.54,
- "group": "Belén Viviente Villarejo ⭐",
- "theme": "menta",
+ "duration": 52.12,
+ "group": "Gallinero Calle Sauce 🐔",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Pili",
-   "color": "#d64b8a",
+   "name": "Merche",
+   "color": "#c2410c",
    "voz": "mujer"
   },
   {
-   "name": "Toño",
-   "color": "#2b6fd6",
-   "voz": "hombre"
+   "name": "Dani",
+   "color": "#0e7490",
+   "voz": "chico"
   },
   {
-   "name": "Abuela Nati",
-   "color": "#c27a12",
-   "voz": "abuela"
+   "name": "Tío Anselmo",
+   "color": "#6d28d9",
+   "voz": "abuelo"
   }
  ]
 }
