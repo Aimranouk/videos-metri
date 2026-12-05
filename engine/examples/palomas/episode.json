@@ -1,55 +1,47 @@
 {
- "title": "El niño del parque: «Mi papá abre casas que no son suyas»",
+ "title": "Un contenedor de 2 toneladas llega al puerto «para el barrio»",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "mari",
-  "lola",
+  "carmen",
+  "toni",
   "paco"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el parque infantil, un niño de cinco años soltó la bomba.",
+   "text": "Un contenedor gigante apareció en el muelle. Y nadie sabía de quién era.",
    "at": 0.35,
-   "dur": 3.221
+   "dur": 3.904
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola… el niño de la Vane dice que su padre es ladrón.",
-   "at": 4.101,
-   "dur": 2.528,
-   "to": "lola",
+   "text": "Toni, lo he investigado. La etiqueta pone: «Para el barrio. Urgente.»",
+   "at": 4.784,
+   "dur": 3.831,
+   "to": "toni",
    "bubble": {
-    "text": "¡LADRÓN!",
-    "over": "lola"
+    "text": "¡URGENTE!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Y que abre casas que no son suyas. Todas las noches.",
-   "at": 6.809,
-   "dur": 2.719,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco, el padre del niño de la Vane roba casas de noche.",
-   "at": 10.059,
-   "dur": 2.968,
+   "text": "Paco, dice Carmen que en el muelle hay un tesoro para el barrio.",
+   "at": 9.145,
+   "dur": 3.174,
    "to": "paco",
    "bubble": {
-    "text": "¡DE NOCHE!",
+    "text": "¡UN TESORO!",
     "over": "paco"
    },
    "react": [
@@ -59,85 +51,92 @@
   {
    "who": "paco",
    "mode": "normal",
-   "text": "¡Si ayer le vi con una mochila de herramientas! ¡Y con guantes!",
-   "at": 13.207,
-   "dur": 3.087,
-   "to": "lola"
+   "text": "¿Tesoro? Qué va, será chatarra. Yo no me acercaría.",
+   "at": 12.499,
+   "dur": 2.702,
+   "to": "toni"
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Paco, que estamos en diciembre. Guantes lleva medio barrio.",
-   "at": 16.474,
-   "dur": 2.858,
-   "to": "paco"
+   "text": "Pista dos: Paco ha dicho «chatarra» sin mirarlo. Muy sospechoso.",
+   "at": 15.381,
+   "dur": 3.619,
+   "to": "toni"
   },
   {
-   "who": "paco",
+   "who": "toni",
+   "mode": "normal",
+   "text": "¡Y la gaviota del muelle dice que pesa dos toneladas!",
+   "at": 19.18,
+   "dur": 2.743,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que hay un ladrón en el parque infantil!!",
-   "at": 19.662,
-   "dur": 1.966,
+   "text": "¡¡Alguien de este barrio ha pedido algo de dos toneladas!!",
+   "at": 22.253,
+   "dur": 3.017,
    "bubble": {
-    "text": "¡ALARMA!",
-    "over": "paco"
+    "text": "¡DOS TONELADAS!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces el niño se acercó al banco y lo aclaró todo.",
-   "at": 21.807,
-   "dur": 3.093
+   "text": "Entonces el gruista abrió la puerta. Y salió una nube blanca.",
+   "at": 25.451,
+   "dur": 3.541
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Dice que su padre es cerrajero. Le llaman de noche, de urgencia.",
-   "at": 25.081,
-   "dur": 3.17,
-   "to": "paco",
+   "text": "¡Es pan rallado! ¡Dos mil kilos de pan rallado!",
+   "at": 29.172,
+   "dur": 2.436,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CERRAJERO!",
-    "over": "paco"
+    "text": "¡PAN RALLADO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "carmen",
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Paco… el pedido está a tu nombre. Querías dos kilos, ¿verdad?",
+   "at": 31.788,
+   "dur": 3.419,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
    "mode": "whisper",
-   "text": "Ay, Mari… pídele el número, por lo que más quieras.",
-   "at": 28.78,
-   "dur": 2.477,
-   "to": "mari"
+   "text": "Le di a un cero de más. Bueno… a tres.",
+   "at": 35.737,
+   "dur": 2.044,
+   "to": "carmen"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "¿Y tú para qué quieres un cerrajero, Lola?",
-   "at": 31.438,
-   "dur": 2.187,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Llevo tres noches durmiendo en este banco. Me dejé las llaves en el nido.",
-   "at": 33.805,
-   "dur": 3.792,
-   "to": "paco"
+   "text": "Feliz Navidad, vecinas: tenemos migas hasta el año dos mil noventa.",
+   "at": 37.96,
+   "dur": 3.806
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado lo peor?",
-  "at": 37.977
+  "text": "¿Tú habrías sospechado de Paco desde el principio?",
+  "at": 42.146
  },
- "duration": 41.16
+ "duration": 46.05
 }
