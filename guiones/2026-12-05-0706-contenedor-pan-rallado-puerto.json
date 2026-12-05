@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Un contenedor de 2 toneladas llega al puerto «para el barrio»",
+  "mood": "manana",
+  "barrio": "el-puerto",
+  "cast": ["carmen", "toni", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Un contenedor gigante apareció en el muelle. Y nadie sabía de quién era."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni, lo he investigado. La etiqueta pone: «Para el barrio. Urgente.»", "bubble": "¡URGENTE!", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "mode": "whisper", "text": "Paco, dice Carmen que en el muelle hay un tesoro para el barrio.", "bubble": "¡UN TESORO!", "react": ["paco"]},
+    {"who": "paco", "to": "toni", "text": "¿Tesoro? Qué va, será chatarra. Yo no me acercaría."},
+    {"who": "carmen", "to": "toni", "text": "Pista dos: Paco ha dicho «chatarra» sin mirarlo. Muy sospechoso."},
+    {"who": "toni", "to": "carmen", "text": "¡Y la gaviota del muelle dice que pesa dos toneladas!"},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Alguien de este barrio ha pedido algo de dos toneladas!!", "bubble": "¡DOS TONELADAS!", "react": ["toni", "paco"]},
+    {"who": "narrador", "text": "Entonces el gruista abrió la puerta. Y salió una nube blanca."},
+    {"who": "toni", "to": "carmen", "text": "¡Es pan rallado! ¡Dos mil kilos de pan rallado!", "bubble": "¡PAN RALLADO!", "react": ["carmen", "paco"]},
+    {"who": "carmen", "to": "paco", "text": "Paco… el pedido está a tu nombre. Querías dos kilos, ¿verdad?"},
+    {"who": "paco", "to": "carmen", "mode": "whisper", "text": "Le di a un cero de más. Bueno… a tres."},
+    {"who": "paco", "text": "Feliz Navidad, vecinas: tenemos migas hasta el año dos mil noventa."}
+  ],
+  "outro": "¿Tú habrías sospechado de Paco desde el principio?"
+}
