@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien pone nota a la ropa de los vecinos en el ascensor",
+  "group": "Edificio Las Acacias 🌳",
+  "theme": "cielo",
+  "members": [
+    {"name": "Rocío", "color": "#d9480f", "voz": "mujer"},
+    {"name": "Nerea", "color": "#7b3fe4", "voz": "chica"},
+    {"name": "Fermín", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, siete y veinte. En el ascensor aparece una nota escrita a mano."},
+    {"who": "Rocío", "text": "Nota en el ascensor: «Tercero C, esa chaqueta, un cuatro.» ¿Perdona?"},
+    {"who": "Nerea", "text": "¡A mí me ha puesto un siete! «Calcetines valientes», dice."},
+    {"who": "Fermín", "text": "A mí un tres. Con mi traje de los domingos."},
+    {"who": "Rocío", "text": "Esto lo resuelvo yo. Letra bonita, tinta azul, siempre antes de las siete."},
+    {"who": "Nerea", "text": "Y la nota huele a colonia de lavanda. Como las abuelas."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¡Hoy me ha puesto un dos por bajar en pijama!!", "react": ["Nerea"]},
+    {"who": "Fermín", "mode": "deleted", "text": "Es que el pijama de ositos con la bata a cuadros..."},
+    {"who": "Nerea", "text": "Fermín, nadie ha dicho nada de ositos. Suelta.", "react": ["Rocío"]},
+    {"who": "Fermín", "text": "Es mi madre. Noventa y un años. Cuarenta de modista. Se aburre."},
+    {"who": "Rocío", "text": "¿Y por qué a ti te pone un tres, si eres su hijo?"},
+    {"who": "Fermín", "text": "Porque mi ropa la elige ella. Se está suspendiendo a sí misma."}
+  ],
+  "outro": "¿Qué nota te pondría a ti la madre de Fermín?"
+}
