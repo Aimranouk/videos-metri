@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "«Lucas vuelve a las 3 oliendo a colonia de otra»",
+  "group": "Paseos Parque Norte 🐾",
+  "theme": "noche",
+  "members": [
+    {"name": "Marisa", "color": "#c2255c", "voz": "mujer"},
+    {"name": "Quique", "color": "#1971c2", "voz": "chico"},
+    {"name": "Doña Charo", "color": "#2b8a3e", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Medianoche. Un mensaje en el grupo del parque lo cambia todo."},
+    {"who": "Marisa", "text": "Lucas ha vuelto a las tres. Oliendo a colonia de otra."},
+    {"who": "Quique", "text": "¿Tu Lucas? ¿El que te trae churros los domingos?", "react": ["Doña Charo"]},
+    {"who": "Marisa", "text": "Ese. Y tres noches seguidas. Hoy duerme en el sofá."},
+    {"who": "Doña Charo", "mode": "deleted", "text": "Yo a ese hombre lo veo muy suelto por el barrio."},
+    {"who": "Quique", "text": "Marisa, yo le vi ayer en el portal del cinco. Muy contento con una rubia."},
+    {"who": "Marisa", "text": "Mañana le dejo sus cosas en la puerta. El cojín, la manta y el hueso."},
+    {"who": "Quique", "mode": "shout", "text": "¡¿CÓMO QUE EL HUESO?!", "react": ["Doña Charo"]},
+    {"who": "Marisa", "text": "Lucas es mi perro, Quique. ¿Quién te creías que era?"},
+    {"who": "Quique", "text": "Hombre, como dijiste lo de los churros..."},
+    {"who": "Doña Charo", "text": "Perdona, Marisa. Lucas viene a mi casa por las salchichas."},
+    {"who": "Doña Charo", "text": "Y tu marido también viene. Pero ese por las croquetas.", "react": ["Marisa", "Quique"]}
+  ],
+  "outro": "¿Quién crees que olía a colonia de verdad?"
+}
