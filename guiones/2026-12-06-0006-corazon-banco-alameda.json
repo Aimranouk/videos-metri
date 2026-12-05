@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Aparece un corazón con «R y E» en el banco de la alameda",
+  "mood": "manana",
+  "barrio": "la-alameda",
+  "cast": ["carmen", "pepe", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana amaneció un corazón pintado en el banco de la alameda. Con dos letras."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... en el banco pone R y E. Dentro de un corazón.", "bubble": "¡R Y E!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "R de Remedios, la del estanco. E de Emilio, el del bar. ¡Y Emilio está casado!", "bubble": "¡CASADO!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "Dicen que se ven aquí a las siete. Todas las mañanas.", "bubble": "¡A LAS SIETE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "Y que el corazón lo pintó él. Con la pintura del ayuntamiento.", "bubble": "¡PINTURA OFICIAL!"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Y la mujer de Emilio se ha sentado encima esta mañana!!", "bubble": "¡PILLADA!", "react": ["carmen", "toni"]},
+    {"who": "narrador", "text": "Entonces llegó Ramiro, el pintor del ayuntamiento. Con su brocha."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Iba a poner RECIÉN PINTADO. Solo le llegó la pintura para la R y la E.", "bubble": "¡RE!", "react": ["carmen", "pepe"]},
+    {"who": "carmen", "to": "toni", "text": "¿Y el corazón, listo?"},
+    {"who": "toni", "text": "La marca que dejó Remedios al sentarse. A las siete. La primera."},
+    {"who": "pepe", "text": "Pues hoy media alameda lleva una R en el pantalón. Emilio incluido."}
+  ],
+  "outro": "¿Tú también te habrías sentado?"
+}
