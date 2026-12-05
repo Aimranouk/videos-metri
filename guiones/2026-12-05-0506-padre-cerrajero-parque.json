@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El niño del parque: «Mi papá abre casas que no son suyas»",
+  "mood": "noche",
+  "barrio": "parque-infantil",
+  "cast": ["mari", "lola", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En el parque infantil, un niño de cinco años soltó la bomba."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola… el niño de la Vane dice que su padre es ladrón.", "bubble": "¡LADRÓN!", "react": ["lola"]},
+    {"who": "mari", "to": "lola", "text": "Y que abre casas que no son suyas. Todas las noches."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco, el padre del niño de la Vane roba casas de noche.", "bubble": "¡DE NOCHE!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "¡Si ayer le vi con una mochila de herramientas! ¡Y con guantes!"},
+    {"who": "mari", "to": "paco", "text": "Paco, que estamos en diciembre. Guantes lleva medio barrio."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que hay un ladrón en el parque infantil!!", "bubble": "¡ALARMA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces el niño se acercó al banco y lo aclaró todo."},
+    {"who": "mari", "to": "paco", "text": "Dice que su padre es cerrajero. Le llaman de noche, de urgencia.", "bubble": "¡CERRAJERO!", "react": ["paco", "lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Ay, Mari… pídele el número, por lo que más quieras."},
+    {"who": "paco", "to": "lola", "text": "¿Y tú para qué quieres un cerrajero, Lola?"},
+    {"who": "lola", "to": "paco", "text": "Llevo tres noches durmiendo en este banco. Me dejé las llaves en el nido."}
+  ],
+  "outro": "¿Tú también habrías pensado lo peor?"
+}
