@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien entra al gallinero a las 6 con capucha y una bolsa",
+  "group": "Gallinero Calle Sauce 🐔",
+  "theme": "chicle",
+  "members": [
+    {"name": "Merche", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Dani", "color": "#0e7490", "voz": "chico"},
+    {"name": "Tío Anselmo", "color": "#6d28d9", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, seis y dos de la mañana. En el grupo del gallinero, alguien no ha dormido."},
+    {"who": "Merche", "text": "Acabo de ver a alguien entrar en el gallinero. Con capucha y una bolsa."},
+    {"who": "Dani", "text": "Llevamos tres años con doce huevos diarios clavados. Ni uno más, ni uno menos."},
+    {"who": "Merche", "text": "En el quiosco dicen que alguien compra huevos cada noche. Siempre una docena."},
+    {"who": "Dani", "mode": "deleted", "text": "Yo creo que es el cartero. Tiene cara de gallina."},
+    {"who": "Dani", "text": "Y mi abuela jura que nuestras gallinas no han puesto un huevo jamás."},
+    {"who": "Merche", "mode": "shout", "text": "¡¡¿TRES AÑOS COMIENDO HUEVOS DE OTRO?!!", "react": ["Dani"]},
+    {"who": "Tío Anselmo", "text": "Buenos días. El de la capucha soy yo. Y sí, los compro."},
+    {"who": "Tío Anselmo", "text": "Es que no son gallinas, criaturas. Son gallos. Los doce."},
+    {"who": "Merche", "text": "¿Y por qué no lo dijiste?"},
+    {"who": "Tío Anselmo", "text": "Lo dije el primer día. Pero estabais poniéndoles nombres."},
+    {"who": "Tío Anselmo", "text": "Por cierto, la cuota del pienso sube. Los huevos están carísimos."}
+  ],
+  "outro": "¿Tú te habrías dado cuenta de que eran gallos?"
+}
