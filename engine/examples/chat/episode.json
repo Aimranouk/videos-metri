@@ -1,5 +1,5 @@
 {
- "title": "El abuelo deja un tesoro enterrado en el huerto… y los nietos cavan",
+ "title": "«Me ha tocado. Me voy mañana»: la del 4ºB huye con maletas",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 08:12. El notario acaba de leer el testamento del abuelo Lucio.",
+   "text": "Hoy, 21:03. En el grupo del décimo compartido, alguien escribe esto.",
    "at": 0.35,
-   "dur": 4.345
+   "dur": 4.523
   },
   {
-   "who": "Tamara",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "¿Lo habéis oído? ¡El tesoro es para quien encuentre la caja del huerto!",
-   "at": 5.425,
-   "dur": 3.447
+   "text": "Me ha tocado. No me lo puedo creer. Me voy mañana mismo.",
+   "at": 5.603,
+   "dur": 3.361
   },
   {
-   "who": "Gonzalo",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Yo ya estoy en el huerto con una pala. Y con linterna.",
-   "at": 9.602,
-   "dur": 3.008,
+   "text": "¿¿Cómo que te ha tocado?? ¡Si el sorteo es el veintidós!",
+   "at": 9.694,
+   "dur": 2.79,
    "react": [
-    "Tamara"
+    "Begoña"
    ]
   },
   {
-   "who": "Tamara",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Pues yo he llamado a un zahorí. Dice que vibra junto al limonero.",
-   "at": 13.34,
-   "dur": 3.448
+   "text": "Acabo de verla bajar con dos maletas y el canario.",
+   "at": 13.213,
+   "dur": 2.688
   },
   {
-   "who": "Gonzalo",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "He alquilado una excavadora. Pequeñita. Bueno… mediana.",
-   "at": 17.518,
-   "dur": 3.093
+   "text": "Y ha pedido un taxi al aeropuerto. Lo he oído por el patio.",
+   "at": 16.631,
+   "dur": 3.164
   },
   {
-   "who": "Tía Puri",
+   "who": "Chelo",
    "mode": "deleted",
-   "text": "Niños, el abuelo me contó lo que hay dentro de la caja.",
-   "at": 21.341,
-   "dur": 3.18
+   "text": "Lo siento, chicos. Con lo mío no os toca ni un euro.",
+   "at": 20.526,
+   "dur": 2.99
   },
   {
-   "who": "Tamara",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Tía… ¿qué acabas de borrar?",
-   "at": 25.251,
-   "dur": 1.311
+   "text": "Chelo… eso que has borrado lo hemos leído TODOS.",
+   "at": 24.246,
+   "dur": 2.598
   },
   {
-   "who": "Gonzalo",
+   "who": "Raúl",
    "mode": "shout",
-   "text": "¡¡La tengo!! ¡Una caja de lata debajo del limonero!",
-   "at": 27.442,
-   "dur": 2.572,
+   "text": "¡¡Chelo, que el décimo lo pagamos entre los TRES!!",
+   "at": 27.724,
+   "dur": 2.237,
    "react": [
-    "Tamara",
-    "Tía Puri"
+    "Begoña",
+    "Chelo"
    ]
   },
   {
-   "who": "Gonzalo",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "Dentro hay una nota: «Gracias por cavar. Ahora plantad patatas.»",
-   "at": 30.744,
-   "dur": 3.499
+   "text": "¿Qué décimo? Me ha tocado ser presidenta de la comunidad.",
+   "at": 30.691,
+   "dur": 3.251
   },
   {
-   "who": "Tía Puri",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "El zahorí es mi vecino. Y el huerto me lo dejó a mí.",
-   "at": 34.973,
-   "dur": 3.094,
+   "text": "Me escapo al pueblo de mi hermana hasta que alguien me sustituya.",
+   "at": 34.672,
+   "dur": 3.652
+  },
+  {
+   "who": "Chelo",
+   "mode": "normal",
+   "text": "Y como presidenta: la derrama del ascensor, a medias entre vosotros.",
+   "at": 39.053,
+   "dur": 4.23,
    "react": [
-    "Gonzalo"
+    "Raúl"
    ]
-  },
-  {
-   "who": "Tía Puri",
-   "mode": "normal",
-   "text": "Por cierto, cariño, la excavadora se paga por horas.",
-   "at": 38.797,
-   "dur": 3.159
   }
  ],
  "outro": {
-  "text": "¿Tú habrías cavado o te habrías olido la trampa?",
-  "at": 42.337
+  "text": "¿Tú también huirías de ser presidente de la comunidad?",
+  "at": 43.663
  },
- "duration": 46.2,
- "group": "Nietos del Abuelo Lucio 🌳",
- "theme": "noche",
+ "duration": 47.73,
+ "group": "Décimo compartido 4º 🍀",
+ "theme": "menta",
  "members": [
   {
-   "name": "Tamara",
+   "name": "Chelo",
    "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Gonzalo",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Tía Puri",
-   "color": "#1f8f6a",
    "voz": "abuela"
+  },
+  {
+   "name": "Raúl",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Begoña",
+   "color": "#1f8f6a",
+   "voz": "mujer"
   }
  ]
 }
