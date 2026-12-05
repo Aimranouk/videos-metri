@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un coche con la L da 30 vueltas cada mañana en el descampado",
+  "mood": "manana",
+  "barrio": "el-descampado",
+  "cast": ["lola", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, a las siete, un coche rojo da vueltas en el descampado."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... el coche rojo otra vez. Treinta vueltas sin parar.", "bubble": "¡30 VUELTAS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe, dicen que es un atracador ensayando la huida.", "bubble": "¡ATRACADOR!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "¿Atracador? A mí me han dicho que prepara carreras ilegales.", "bubble": "¡CARRERAS!", "react": ["lola", "rosi"]},
+    {"who": "lola", "to": "pepe", "text": "Lleva casco, gafas negras... y una L pegada en el cristal.", "bubble": "¿UNA L?"},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "La L es de ladrón. Eso lo sabe todo el mundo.", "bubble": "¡DE LADRÓN!", "react": ["lola"]},
+    {"who": "narrador", "text": "Hasta que el coche frenó en seco justo debajo de la valla."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Es Don Rufino, el profesor de la autoescuela!!", "bubble": "¡EL PROFE!", "react": ["lola", "rosi"]},
+    {"who": "lola", "to": "rosi", "text": "¿El que ha enseñado a conducir a medio barrio?"},
+    {"who": "rosi", "to": "lola", "text": "Ese. Treinta años dando clases... y hoy se examina por fin.", "bubble": "¡SIN CARNET!", "react": ["lola", "pepe"]},
+    {"who": "pepe", "text": "Pues a mí me suspendió tres veces. Por no poner el intermitente al volar."}
+  ],
+  "outro": "¿Te subirías al coche de Don Rufino?"
+}
