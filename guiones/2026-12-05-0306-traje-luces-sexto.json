@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "La del 6ºC tiende un traje de torero cada tarde",
+  "mood": "atardecer",
+  "barrio": "el-cuarto",
+  "cast": ["carmen", "pepe", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En el balcón del sexto C cuelga algo que ha revolucionado la calle."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... la del sexto C tiende un traje de torero cada tarde.", "bubble": "¿TORERO?", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "mode": "whisper", "text": "Rosi, que la del sexto tiene un novio torero.", "bubble": "¡NOVIO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Pues yo he oído que se casan en la plaza de toros.", "bubble": "¡BODA!"},
+    {"who": "carmen", "text": "Y que el traje lo lava ella porque él no sabe ni poner una lavadora."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que se fuga con el torero esta misma noche!!", "bubble": "¡SE FUGA!", "react": ["carmen", "rosi"]},
+    {"who": "narrador", "text": "Esa noche, la del sexto sale al balcón y descuelga el traje."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... el traje es diminuto. Le cabe en la mano.", "bubble": "¿¿QUÉ??", "react": ["pepe", "carmen"]},
+    {"who": "carmen", "text": "¡Es para su perro salchicha! Concurso de disfraces del barrio."},
+    {"who": "pepe", "text": "Y ha ganado. Ahora se cree torero y embiste al cartero cada mañana.", "bubble": "¡OLÉ!", "react": ["carmen", "rosi"]}
+  ],
+  "outro": "¿Tú de qué disfrazarías a tu perro?"
+}
