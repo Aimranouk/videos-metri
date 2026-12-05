@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La estatua de la plaza amanece cada día mirando a otro lado",
+  "mood": "noche",
+  "barrio": "plaza-mayor",
+  "cast": ["paco", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "La estatua de la plaza lleva tres noches girando sola. Y hoy, otra vez."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... el general de bronce ayer miraba al bar. Hoy, a la iglesia.", "bubble": "¡SE HA GIRADO!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "text": "Eso es que está enamorado de la del estanco. La va buscando.", "bubble": "¡ENAMORADO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Qué va. El ayuntamiento lo gira hacia el vecino que más multas debe.", "bubble": "¡MOROSOS!", "react": ["paco", "mari"]},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Pues anoche apuntaba al tercero... y el del tercero ha hecho las maletas.", "bubble": "¡HA HUIDO!", "react": ["mari", "carmen"]},
+    {"who": "mari", "text": "Lo que yo os diga: esa estatua está maldita.", "bubble": "¡MALDITA!"},
+    {"who": "narrador", "text": "A medianoche, alguien salió de detrás de la fuente con una cuerda."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Es Fausto, el barrendero, girando al general él solito!!", "bubble": "¡EL BARRENDERO!", "react": ["paco", "mari"]},
+    {"who": "paco", "to": "carmen", "text": "¿Y por qué lo gira cada noche, hombre?"},
+    {"who": "carmen", "to": "paco", "text": "Para que le manchemos la espalda y la cara salga limpia en las fotos.", "bubble": "¡POR NOSOTRAS!", "react": ["paco", "mari"]},
+    {"who": "mari", "text": "Pues mañana nos ponemos todas delante. A ver quién gana, Fausto."}
+  ],
+  "outro": "¿Tú de qué lado de la estatua te pondrías?"
+}
