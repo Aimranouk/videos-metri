@@ -1,32 +1,47 @@
 {
- "title": "Un puesto del mercadillo vende los chismes del barrio a 1 €",
+ "title": "Don Eusebio entierra algo en la arena cada atardecer",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
   "paco",
-  "toni",
-  "rosi"
+  "mari",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Anoche apareció un puesto nuevo en el mercadillo. Y vendía algo muy nuestro.",
+   "text": "En el paseo marítimo todos lo vieron. Pero nadie sabía qué escondía.",
    "at": 0.35,
-   "dur": 4.157
+   "dur": 3.902
   },
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Toni... ese puesto vende chismes del barrio. A un euro el papelito.",
-   "at": 5.037,
-   "dur": 3.258,
+   "text": "Mari... Don Eusebio entierra cosas en la playa cada atardecer.",
+   "at": 4.782,
+   "dur": 3.309,
+   "to": "mari",
+   "bubble": {
+    "text": "¡ENTIERRA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Toni, que Eusebio esconde dinero negro debajo de la arena.",
+   "at": 8.621,
+   "dur": 2.803,
    "to": "toni",
    "bubble": {
-    "text": "¡A UN EURO!",
+    "text": "¡DINERO NEGRO!",
     "over": "toni"
    },
    "react": [
@@ -36,100 +51,86 @@
   {
    "who": "toni",
    "mode": "normal",
-   "text": "¿Chismes? ¡Eso es lo nuestro! Rosi, saca la lupa, que investigamos.",
-   "at": 8.475,
-   "dur": 3.364,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Primera pista: este papel cuenta lo del búnker de la urba. Con detalles.",
-   "at": 12.019,
-   "dur": 3.737,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Eso solo lo sabíamos nosotros tres... y el cable de la luz.",
-   "at": 16.286,
-   "dur": 3.05,
-   "to": "rosi",
+   "text": "Dicen que es el botín de un atraco. Treinta años escondiéndolo.",
+   "at": 11.604,
+   "dur": 3.341,
+   "to": "paco",
    "bubble": {
-    "text": "¡HAY UN TOPO!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Segunda pista: plumas verdes junto a la caja. Aquí nadie las tiene verdes.",
-   "at": 19.516,
-   "dur": 4.025,
-   "to": "paco"
-  },
-  {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡Alguien nos espía y se está forrando con nuestros chismes!!",
-   "at": 23.871,
-   "dur": 2.943,
-   "bubble": {
-    "text": "¡NOS ROBAN!",
-    "over": "rosi"
+    "text": "¡UN BOTÍN!",
+    "over": "paco"
    },
    "react": [
     "paco",
-    "toni"
+    "mari"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y ahora viene una señora con un detector de metales. ¡Lo va a pillar!",
+   "at": 15.125,
+   "dur": 3.514
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Calla, que pita... está cavando justo donde él enterró.",
+   "at": 19.169,
+   "dur": 2.545,
+   "to": "paco",
+   "bubble": {
+    "text": "¡PITA!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "shout",
+   "text": "¡¡Que ha sacado un ANILLO y se ha echado a llorar!!",
+   "at": 22.044,
+   "dur": 2.249,
+   "bubble": {
+    "text": "¡UN ANILLO!",
+    "over": "toni"
+   },
+   "react": [
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces, detrás del toldo, alguien carraspeó. Con la voz de Paco.",
-   "at": 26.994,
-   "dur": 3.706
+   "text": "Era Amparo, su mujer. Eusebio le entierra monedas cada tarde para que encuentre tesoros.",
+   "at": 24.473,
+   "dur": 4.753
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Toni... es un loro. Lleva un mes repitiendo todo lo que decimos.",
-   "at": 30.88,
-   "dur": 3.163,
+   "text": "Cincuenta años casados... y hoy le ha pedido matrimonio otra vez.",
+   "at": 29.406,
+   "dur": 3.23,
    "to": "toni",
    "bubble": {
-    "text": "¡UN LORO!",
+    "text": "¡OTRA VEZ!",
     "over": "toni"
    },
    "react": [
-    "toni",
-    "rosi"
+    "toni"
    ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y ha sacado trescientos euros. Más que nosotros en toda la vida.",
-   "at": 34.224,
-   "dur": 3.518,
-   "to": "paco"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Pues que nos pague derechos de autor. En pipas, y por adelantado.",
-   "at": 37.921,
-   "dur": 3.362
+   "text": "Pues esta noche desentierro yo las monedas que quedan. Para pipas. Eso también es amor.",
+   "at": 32.816,
+   "dur": 4.607
   }
  ],
  "outro": {
-  "text": "¿Qué chisme le comprarías tú al loro?",
-  "at": 41.663
+  "text": "¿Tú enterrarías tesoros para tu pareja?",
+  "at": 37.804
  },
- "duration": 44.89
+ "duration": 41.2
 }
