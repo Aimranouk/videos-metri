@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La reina de las croquetas del pueblo… no ha frito ni una",
+  "mood": "manana",
+  "barrio": "fuente-pueblo",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En este pueblo hay un secreto que lleva quince años friéndose."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... a la Brígida la han visto comprando croquetas congeladas.", "bubble": "¡CONGELADAS!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "¿La Brígida? ¿La que gana el concurso de las fiestas cada año?"},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Dicen que en su vida ha encendido una sartén.", "bubble": "¡NI UNA!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Y que de madrugada entra un hombre en su cocina por la ventana."},
+    {"who": "mari", "to": "lola", "text": "Con delantal. Y oliendo a bechamel desde la plaza."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Es Anselmo, el marido de la Pilarín, la que siempre queda segunda!!", "bubble": "¡EL ANSELMO!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "text": "¿Cocina para la rival de su mujer? ¡Eso es alta traición!"},
+    {"who": "narrador", "text": "Pero esta mañana, en la fuente, la Pilarín lo ha confesado todo."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Las croquetas de la Pilarín también las hace él. Las de las dos.", "bubble": "¡LAS DOS!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "Quince años quedando primero y segundo a la vez. Ese hombre es un fenómeno."}
+  ],
+  "outro": "¿Tú a quién le darías el premio?"
+}
