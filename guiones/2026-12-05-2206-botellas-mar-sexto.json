@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del 6º tira una botella al mar cada tarde… y hoy le contestan",
+  "mood": "atardecer",
+  "barrio": "apartamentos-playa",
+  "cast": ["lola", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Cada atardecer, el del sexto tira una botella al mar. Y hoy por fin sabemos por qué."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni... Rigoberto, el del sexto, ha tirado otra botella. Ya van veinte.", "bubble": "¡VEINTE!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Eso son cartas de amor. Para una novia al otro lado del mar.", "bubble": "¡NOVIA SECRETA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Qué novia. Tiene otra familia en una isla. Tres hijos y un perro.", "bubble": "¡OTRA FAMILIA!", "react": ["lola", "toni"]},
+    {"who": "lola", "text": "Pues yo he oído que son mensajes en clave. Ese hombre es espía.", "bubble": "¡ESPÍA!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Esta tarde, la marea trajo una botella de vuelta. Con respuesta."},
+    {"who": "toni", "mode": "shout", "text": "¡¡La botella ha vuelto y la letra es de su madre!!", "bubble": "¡SU MADRE!", "react": ["lola", "rosi"]},
+    {"who": "rosi", "to": "toni", "text": "¿Su madre? ¿La que vive en el primero, justo debajo?"},
+    {"who": "toni", "to": "rosi", "text": "Esa. Las pesca cada mañana con la red del nieto.", "bubble": "¡LA PESCA!", "react": ["lola"]},
+    {"who": "toni", "to": "lola", "text": "Y contesta: hijo, baja a verme, que vivo cinco pisos más abajo.", "bubble": "¡QUE BAJE!", "react": ["lola", "rosi"]},
+    {"who": "lola", "text": "Veinte botellas para no bajar cinco pisos. Y luego la vaga soy yo."}
+  ],
+  "outro": "¿Tú qué le contestarías a Rigoberto en la botella?"
+}
