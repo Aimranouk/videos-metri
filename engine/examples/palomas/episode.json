@@ -1,47 +1,62 @@
 {
- "title": "La estatua de la plaza amanece cada día mirando a otro lado",
+ "title": "Aparece un corazón con «R y E» en el banco de la alameda",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "carmen"
+  "carmen",
+  "pepe",
+  "toni"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "La estatua de la plaza lleva tres noches girando sola. Y hoy, otra vez.",
+   "text": "Esta mañana amaneció un corazón pintado en el banco de la alameda. Con dos letras.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 4.288
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari... el general de bronce ayer miraba al bar. Hoy, a la iglesia.",
-   "at": 4.955,
-   "dur": 3.231,
-   "to": "mari",
+   "text": "Pepe... en el banco pone R y E. Dentro de un corazón.",
+   "at": 5.168,
+   "dur": 2.996,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SE HA GIRADO!",
-    "over": "mari"
+    "text": "¡R Y E!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "R de Remedios, la del estanco. E de Emilio, el del bar. ¡Y Emilio está casado!",
+   "at": 8.694,
+   "dur": 4.223,
+   "to": "toni",
+   "bubble": {
+    "text": "¡CASADO!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "toni",
    "mode": "normal",
-   "text": "Eso es que está enamorado de la del estanco. La va buscando.",
-   "at": 8.366,
-   "dur": 2.866,
+   "text": "Dicen que se ven aquí a las siete. Todas las mañanas.",
+   "at": 13.097,
+   "dur": 2.743,
    "to": "carmen",
    "bubble": {
-    "text": "¡ENAMORADO!",
+    "text": "¡A LAS SIETE!",
     "over": "carmen"
    },
    "react": [
@@ -51,103 +66,79 @@
   {
    "who": "carmen",
    "mode": "normal",
-   "text": "Qué va. El ayuntamiento lo gira hacia el vecino que más multas debe.",
-   "at": 11.412,
-   "dur": 3.528,
-   "to": "paco",
+   "text": "Y que el corazón lo pintó él. Con la pintura del ayuntamiento.",
+   "at": 16.02,
+   "dur": 3.296,
+   "to": "pepe",
    "bubble": {
-    "text": "¡MOROSOS!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Pues anoche apuntaba al tercero... y el del tercero ha hecho las maletas.",
-   "at": 15.47,
-   "dur": 3.75,
-   "to": "mari",
-   "bubble": {
-    "text": "¡HA HUIDO!",
-    "over": "mari"
-   },
-   "react": [
-    "mari",
-    "carmen"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Lo que yo os diga: esa estatua está maldita.",
-   "at": 19.4,
-   "dur": 2.321,
-   "bubble": {
-    "text": "¡MALDITA!",
-    "over": "mari"
+    "text": "¡PINTURA OFICIAL!",
+    "over": "pepe"
    }
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Y la mujer de Emilio se ha sentado encima esta mañana!!",
+   "at": 19.645,
+   "dur": 2.896,
+   "bubble": {
+    "text": "¡PILLADA!",
+    "over": "pepe"
+   },
+   "react": [
+    "carmen",
+    "toni"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche, alguien salió de detrás de la fuente con una cuerda.",
-   "at": 21.901,
-   "dur": 3.456
+   "text": "Entonces llegó Ramiro, el pintor del ayuntamiento. Con su brocha.",
+   "at": 22.721,
+   "dur": 3.755
   },
   {
-   "who": "carmen",
-   "mode": "shout",
-   "text": "¡¡Es Fausto, el barrendero, girando al general él solito!!",
-   "at": 25.687,
-   "dur": 3.061,
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Iba a poner RECIÉN PINTADO. Solo le llegó la pintura para la R y la E.",
+   "at": 27.006,
+   "dur": 3.874,
+   "to": "carmen",
    "bubble": {
-    "text": "¡EL BARRENDERO!",
+    "text": "¡RE!",
     "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "carmen",
+    "pepe"
    ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Y por qué lo gira cada noche, hombre?",
-   "at": 28.928,
-   "dur": 1.942,
-   "to": "carmen"
   },
   {
    "who": "carmen",
    "mode": "normal",
-   "text": "Para que le manchemos la espalda y la cara salga limpia en las fotos.",
-   "at": 31.049,
-   "dur": 3.63,
-   "to": "paco",
-   "bubble": {
-    "text": "¡POR NOSOTRAS!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+   "text": "¿Y el corazón, listo?",
+   "at": 31.06,
+   "dur": 1.354,
+   "to": "toni"
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues mañana nos ponemos todas delante. A ver quién gana, Fausto.",
-   "at": 34.859,
-   "dur": 3.288
+   "text": "La marca que dejó Remedios al sentarse. A las siete. La primera.",
+   "at": 32.594,
+   "dur": 3.471
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Pues hoy media alameda lleva una R en el pantalón. Emilio incluido.",
+   "at": 36.245,
+   "dur": 3.816
   }
  ],
  "outro": {
-  "text": "¿Tú de qué lado de la estatua te pondrías?",
-  "at": 38.527
+  "text": "¿Tú también te habrías sentado?",
+  "at": 40.441
  },
- "duration": 42.01
+ "duration": 43.41
 }
