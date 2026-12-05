@@ -1,153 +1,153 @@
 {
- "title": "Un coche con la L da 30 vueltas cada mañana en el descampado",
+ "title": "La estatua de la plaza amanece cada día mirando a otro lado",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "rosi",
-  "pepe"
+  "paco",
+  "mari",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana, a las siete, un coche rojo da vueltas en el descampado.",
+   "text": "La estatua de la plaza lleva tres noches girando sola. Y hoy, otra vez.",
    "at": 0.35,
-   "dur": 3.838
+   "dur": 4.075
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... el coche rojo otra vez. Treinta vueltas sin parar.",
-   "at": 4.718,
-   "dur": 3.011,
-   "to": "rosi",
+   "text": "Mari... el general de bronce ayer miraba al bar. Hoy, a la iglesia.",
+   "at": 4.955,
+   "dur": 3.231,
+   "to": "mari",
    "bubble": {
-    "text": "¡30 VUELTAS!",
-    "over": "rosi"
+    "text": "¡SE HA GIRADO!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Eso es que está enamorado de la del estanco. La va buscando.",
+   "at": 8.366,
+   "dur": 2.866,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡ENAMORADO!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Qué va. El ayuntamiento lo gira hacia el vecino que más multas debe.",
+   "at": 11.412,
+   "dur": 3.528,
+   "to": "paco",
+   "bubble": {
+    "text": "¡MOROSOS!",
+    "over": "paco"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
+  },
+  {
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe, dicen que es un atracador ensayando la huida.",
-   "at": 8.259,
-   "dur": 2.768,
-   "to": "pepe",
+   "text": "Pues anoche apuntaba al tercero... y el del tercero ha hecho las maletas.",
+   "at": 15.47,
+   "dur": 3.75,
+   "to": "mari",
    "bubble": {
-    "text": "¡ATRACADOR!",
-    "over": "pepe"
+    "text": "¡HA HUIDO!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari",
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Atracador? A mí me han dicho que prepara carreras ilegales.",
-   "at": 11.208,
-   "dur": 3.21,
-   "to": "lola",
+   "text": "Lo que yo os diga: esa estatua está maldita.",
+   "at": 19.4,
+   "dur": 2.321,
    "bubble": {
-    "text": "¡CARRERAS!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "rosi"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Lleva casco, gafas negras... y una L pegada en el cristal.",
-   "at": 14.598,
-   "dur": 3.102,
-   "to": "pepe",
-   "bubble": {
-    "text": "¿UNA L?",
-    "over": "pepe"
+    "text": "¡MALDITA!",
+    "over": "mari"
    }
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "La L es de ladrón. Eso lo sabe todo el mundo.",
-   "at": 18.23,
-   "dur": 2.467,
-   "to": "lola",
-   "bubble": {
-    "text": "¡DE LADRÓN!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hasta que el coche frenó en seco justo debajo de la valla.",
-   "at": 20.877,
-   "dur": 3.007
+   "text": "A medianoche, alguien salió de detrás de la fuente con una cuerda.",
+   "at": 21.901,
+   "dur": 3.456
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Es Don Rufino, el profesor de la autoescuela!!",
-   "at": 24.214,
-   "dur": 2.467,
+   "text": "¡¡Es Fausto, el barrendero, girando al general él solito!!",
+   "at": 25.687,
+   "dur": 3.061,
    "bubble": {
-    "text": "¡EL PROFE!",
-    "over": "pepe"
+    "text": "¡EL BARRENDERO!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "rosi"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿El que ha enseñado a conducir a medio barrio?",
-   "at": 26.861,
-   "dur": 2.21,
-   "to": "rosi"
+   "text": "¿Y por qué lo gira cada noche, hombre?",
+   "at": 28.928,
+   "dur": 1.942,
+   "to": "carmen"
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Ese. Treinta años dando clases... y hoy se examina por fin.",
-   "at": 29.251,
-   "dur": 3.361,
-   "to": "lola",
+   "text": "Para que le manchemos la espalda y la cara salga limpia en las fotos.",
+   "at": 31.049,
+   "dur": 3.63,
+   "to": "paco",
    "bubble": {
-    "text": "¡SIN CARNET!",
-    "over": "lola"
+    "text": "¡POR NOSOTRAS!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "pepe"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues a mí me suspendió tres veces. Por no poner el intermitente al volar.",
-   "at": 32.792,
-   "dur": 4.088
+   "text": "Pues mañana nos ponemos todas delante. A ver quién gana, Fausto.",
+   "at": 34.859,
+   "dur": 3.288
   }
  ],
  "outro": {
-  "text": "¿Te subirías al coche de Don Rufino?",
-  "at": 37.26
+  "text": "¿Tú de qué lado de la estatua te pondrías?",
+  "at": 38.527
  },
- "duration": 40.59
+ "duration": 42.01
 }
