@@ -1,136 +1,153 @@
 {
- "title": "Don Eusebio entierra algo en la arena cada atardecer",
+ "title": "Un coche con la L da 30 vueltas cada mañana en el descampado",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "toni"
+  "lola",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el paseo marítimo todos lo vieron. Pero nadie sabía qué escondía.",
+   "text": "Cada mañana, a las siete, un coche rojo da vueltas en el descampado.",
    "at": 0.35,
-   "dur": 3.902
+   "dur": 3.838
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari... Don Eusebio entierra cosas en la playa cada atardecer.",
-   "at": 4.782,
-   "dur": 3.309,
-   "to": "mari",
+   "text": "Rosi... el coche rojo otra vez. Treinta vueltas sin parar.",
+   "at": 4.718,
+   "dur": 3.011,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ENTIERRA!",
-    "over": "mari"
+    "text": "¡30 VUELTAS!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Toni, que Eusebio esconde dinero negro debajo de la arena.",
-   "at": 8.621,
-   "dur": 2.803,
-   "to": "toni",
+   "text": "Pepe, dicen que es un atracador ensayando la huida.",
+   "at": 8.259,
+   "dur": 2.768,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DINERO NEGRO!",
-    "over": "toni"
+    "text": "¡ATRACADOR!",
+    "over": "pepe"
    },
    "react": [
-    "toni"
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Dicen que es el botín de un atraco. Treinta años escondiéndolo.",
-   "at": 11.604,
-   "dur": 3.341,
-   "to": "paco",
+   "text": "¿Atracador? A mí me han dicho que prepara carreras ilegales.",
+   "at": 11.208,
+   "dur": 3.21,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN BOTÍN!",
-    "over": "paco"
+    "text": "¡CARRERAS!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y ahora viene una señora con un detector de metales. ¡Lo va a pillar!",
-   "at": 15.125,
-   "dur": 3.514
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Calla, que pita... está cavando justo donde él enterró.",
-   "at": 19.169,
-   "dur": 2.545,
-   "to": "paco",
+   "text": "Lleva casco, gafas negras... y una L pegada en el cristal.",
+   "at": 14.598,
+   "dur": 3.102,
+   "to": "pepe",
    "bubble": {
-    "text": "¡PITA!",
-    "over": "paco"
+    "text": "¿UNA L?",
+    "over": "pepe"
    }
   },
   {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Que ha sacado un ANILLO y se ha echado a llorar!!",
-   "at": 22.044,
-   "dur": 2.249,
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "La L es de ladrón. Eso lo sabe todo el mundo.",
+   "at": 18.23,
+   "dur": 2.467,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN ANILLO!",
-    "over": "toni"
+    "text": "¡DE LADRÓN!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Era Amparo, su mujer. Eusebio le entierra monedas cada tarde para que encuentre tesoros.",
-   "at": 24.473,
-   "dur": 4.753
+   "text": "Hasta que el coche frenó en seco justo debajo de la valla.",
+   "at": 20.877,
+   "dur": 3.007
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Cincuenta años casados... y hoy le ha pedido matrimonio otra vez.",
-   "at": 29.406,
-   "dur": 3.23,
-   "to": "toni",
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Es Don Rufino, el profesor de la autoescuela!!",
+   "at": 24.214,
+   "dur": 2.467,
    "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "toni"
+    "text": "¡EL PROFE!",
+    "over": "pepe"
    },
    "react": [
-    "toni"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues esta noche desentierro yo las monedas que quedan. Para pipas. Eso también es amor.",
-   "at": 32.816,
-   "dur": 4.607
+   "text": "¿El que ha enseñado a conducir a medio barrio?",
+   "at": 26.861,
+   "dur": 2.21,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Ese. Treinta años dando clases... y hoy se examina por fin.",
+   "at": 29.251,
+   "dur": 3.361,
+   "to": "lola",
+   "bubble": {
+    "text": "¡SIN CARNET!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Pues a mí me suspendió tres veces. Por no poner el intermitente al volar.",
+   "at": 32.792,
+   "dur": 4.088
   }
  ],
  "outro": {
-  "text": "¿Tú enterrarías tesoros para tu pareja?",
-  "at": 37.804
+  "text": "¿Te subirías al coche de Don Rufino?",
+  "at": 37.26
  },
- "duration": 41.2
+ "duration": 40.59
 }
