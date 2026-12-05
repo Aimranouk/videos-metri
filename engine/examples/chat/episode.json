@@ -1,5 +1,5 @@
 {
- "title": "Una voz misteriosa se cuela en el ensayo del coro",
+ "title": "Alguien pone nota a la ropa de los vecinos en el ascensor",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 22:15. Alguien sube un audio al grupo del coro.",
+   "text": "Lunes, siete y veinte. En el ascensor aparece una nota escrita a mano.",
    "at": 0.35,
-   "dur": 3.392
+   "dur": 3.84
   },
   {
-   "who": "Pili",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Escuchad el ensayo. Minuto dos. ¿Quién es ESA voz?",
-   "at": 4.472,
-   "dur": 2.837
+   "text": "Nota en el ascensor: «Tercero C, esa chaqueta, un cuatro.» ¿Perdona?",
+   "at": 4.92,
+   "dur": 3.456
   },
   {
-   "who": "Andrés",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Madre mía. Eso no es nadie de aquí. Canta como un ángel.",
-   "at": 8.039,
-   "dur": 3.181
+   "text": "¡A mí me ha puesto un siete! «Calcetines valientes», dice.",
+   "at": 9.106,
+   "dur": 2.702
   },
   {
-   "who": "Doña Fina",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Viene de la tercera fila. Y a mi lado no había nadie.",
-   "at": 11.95,
-   "dur": 3.095
+   "text": "A mí un tres. Con mi traje de los domingos.",
+   "at": 12.538,
+   "dur": 2.457
   },
   {
-   "who": "Pili",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "He contado cabezas en la foto. Somos once. En el audio, doce.",
-   "at": 15.774,
-   "dur": 3.371
+   "text": "Esto lo resuelvo yo. Letra bonita, tinta azul, siempre antes de las siete.",
+   "at": 15.725,
+   "dur": 4.157
   },
   {
-   "who": "Andrés",
-   "mode": "deleted",
-   "text": "¿Y si es un fantasma de la parroquia?",
-   "at": 19.875,
-   "dur": 1.963
-  },
-  {
-   "who": "Doña Fina",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Sale justo de la silla donde dejas tu chaqueta, Andrés.",
-   "at": 22.568,
-   "dur": 3.308
+   "text": "Y la nota huele a colonia de lavanda. Como las abuelas.",
+   "at": 20.612,
+   "dur": 2.795
   },
   {
-   "who": "Pili",
+   "who": "Rocío",
    "mode": "shout",
-   "text": "¡¡Andrés, tu chaqueta canta!!",
-   "at": 26.756,
-   "dur": 1.515,
+   "text": "¡¡Hoy me ha puesto un dos por bajar en pijama!!",
+   "at": 24.287,
+   "dur": 2.197,
    "react": [
-    "Doña Fina"
+    "Nerea"
    ]
   },
   {
-   "who": "Andrés",
-   "mode": "normal",
-   "text": "Vale… Es mi madre. Por videollamada, desde el pueblo. En el bolsillo.",
-   "at": 29.0,
-   "dur": 3.627
+   "who": "Fermín",
+   "mode": "deleted",
+   "text": "Es que el pijama de ositos con la bata a cuadros...",
+   "at": 27.214,
+   "dur": 2.735
   },
   {
-   "who": "Andrés",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Lleva dos años viniendo así a todos los ensayos. No ha faltado ni uno.",
-   "at": 33.357,
-   "dur": 4.22
+   "text": "Fermín, nadie ha dicho nada de ositos. Suelta.",
+   "at": 30.679,
+   "dur": 2.395,
+   "react": [
+    "Rocío"
+   ]
   },
   {
-   "who": "Doña Fina",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Pues este año el solo es suyo. Que lo cante desde el bolsillo.",
-   "at": 38.307,
-   "dur": 3.607
+   "text": "Es mi madre. Noventa y un años. Cuarenta de modista. Se aburre.",
+   "at": 33.804,
+   "dur": 3.543
   },
   {
-   "who": "Pili",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Vale, pero que pague la cuota. Dos años de bolsillo gratis, ni hablar.",
-   "at": 42.645,
-   "dur": 3.819
+   "text": "¿Y por qué a ti te pone un tres, si eres su hijo?",
+   "at": 38.077,
+   "dur": 2.325
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Porque mi ropa la elige ella. Se está suspendiendo a sí misma.",
+   "at": 41.132,
+   "dur": 3.899
   }
  ],
  "outro": {
-  "text": "¿Le darías el solo a la madre de Andrés?",
-  "at": 46.843
+  "text": "¿Qué nota te pondría a ti la madre de Fermín?",
+  "at": 45.411
  },
- "duration": 50.24,
- "group": "Coro de Villancicos 🎄 Ensayos",
- "theme": "chicle",
+ "duration": 49.16,
+ "group": "Edificio Las Acacias 🌳",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Pili",
-   "color": "#d63384",
+   "name": "Rocío",
+   "color": "#d9480f",
    "voz": "mujer"
   },
   {
-   "name": "Andrés",
-   "color": "#2f6fd6",
-   "voz": "hombre"
+   "name": "Nerea",
+   "color": "#7b3fe4",
+   "voz": "chica"
   },
   {
-   "name": "Doña Fina",
-   "color": "#c26a12",
-   "voz": "abuela"
+   "name": "Fermín",
+   "color": "#1f8f6a",
+   "voz": "abuelo"
   }
  ]
 }
