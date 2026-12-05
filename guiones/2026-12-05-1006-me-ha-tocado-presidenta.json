@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "«Me ha tocado. Me voy mañana»: la del 4ºB huye con maletas",
+  "group": "Décimo compartido 4º 🍀",
+  "theme": "menta",
+  "members": [
+    {"name": "Chelo", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Raúl", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Begoña", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 21:03. En el grupo del décimo compartido, alguien escribe esto."},
+    {"who": "Chelo", "text": "Me ha tocado. No me lo puedo creer. Me voy mañana mismo."},
+    {"who": "Raúl", "text": "¿¿Cómo que te ha tocado?? ¡Si el sorteo es el veintidós!", "react": ["Begoña"]},
+    {"who": "Begoña", "text": "Acabo de verla bajar con dos maletas y el canario."},
+    {"who": "Raúl", "text": "Y ha pedido un taxi al aeropuerto. Lo he oído por el patio."},
+    {"who": "Chelo", "mode": "deleted", "text": "Lo siento, chicos. Con lo mío no os toca ni un euro."},
+    {"who": "Begoña", "text": "Chelo… eso que has borrado lo hemos leído TODOS."},
+    {"who": "Raúl", "mode": "shout", "text": "¡¡Chelo, que el décimo lo pagamos entre los TRES!!", "react": ["Begoña", "Chelo"]},
+    {"who": "Chelo", "text": "¿Qué décimo? Me ha tocado ser presidenta de la comunidad."},
+    {"who": "Chelo", "text": "Me escapo al pueblo de mi hermana hasta que alguien me sustituya."},
+    {"who": "Chelo", "text": "Y como presidenta: la derrama del ascensor, a medias entre vosotros.", "react": ["Raúl"]}
+  ],
+  "outro": "¿Tú también huirías de ser presidente de la comunidad?"
+}
