@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El abuelo deja un tesoro enterrado en el huerto… y los nietos cavan",
+  "group": "Nietos del Abuelo Lucio 🌳",
+  "theme": "noche",
+  "members": [
+    {"name": "Tamara", "color": "#e0457a", "voz": "chica"},
+    {"name": "Gonzalo", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Tía Puri", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 08:12. El notario acaba de leer el testamento del abuelo Lucio."},
+    {"who": "Tamara", "text": "¿Lo habéis oído? ¡El tesoro es para quien encuentre la caja del huerto!"},
+    {"who": "Gonzalo", "text": "Yo ya estoy en el huerto con una pala. Y con linterna.", "react": ["Tamara"]},
+    {"who": "Tamara", "text": "Pues yo he llamado a un zahorí. Dice que vibra junto al limonero."},
+    {"who": "Gonzalo", "text": "He alquilado una excavadora. Pequeñita. Bueno… mediana."},
+    {"who": "Tía Puri", "mode": "deleted", "text": "Niños, el abuelo me contó lo que hay dentro de la caja."},
+    {"who": "Tamara", "text": "Tía… ¿qué acabas de borrar?"},
+    {"who": "Gonzalo", "mode": "shout", "text": "¡¡La tengo!! ¡Una caja de lata debajo del limonero!", "react": ["Tamara", "Tía Puri"]},
+    {"who": "Gonzalo", "text": "Dentro hay una nota: «Gracias por cavar. Ahora plantad patatas.»"},
+    {"who": "Tía Puri", "text": "El zahorí es mi vecino. Y el huerto me lo dejó a mí.", "react": ["Gonzalo"]},
+    {"who": "Tía Puri", "text": "Por cierto, cariño, la excavadora se paga por horas."}
+  ],
+  "outro": "¿Tú habrías cavado o te habrías olido la trampa?"
+}
