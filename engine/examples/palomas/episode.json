@@ -1,147 +1,134 @@
 {
- "title": "Valla de 3 metros en la urba… y detrás, un búnker",
+ "title": "La reina de las croquetas del pueblo… no ha frito ni una",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "carmen",
-  "toni",
-  "rosi"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Una valla de tres metros en la urba. Y detrás, martillazos toda la noche.",
+   "text": "En este pueblo hay un secreto que lleva quince años friéndose.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 3.456
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni... el de la casa catorce ha comprado veinte sacos de cemento.",
-   "at": 4.955,
-   "dur": 3.658,
-   "to": "toni",
+   "text": "Mari... a la Brígida la han visto comprando croquetas congeladas.",
+   "at": 4.336,
+   "dur": 3.141,
+   "to": "mari",
    "bubble": {
-    "text": "¡CEMENTO!",
-    "over": "toni"
+    "text": "¡CONGELADAS!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y ha cavado un agujero enorme en el jardín. Lo he visto desde la farola.",
-   "at": 8.792,
-   "dur": 3.718,
-   "to": "rosi"
+   "text": "¿La Brígida? ¿La que gana el concurso de las fiestas cada año?",
+   "at": 7.657,
+   "dur": 2.963,
+   "to": "paco"
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Dicen que se está haciendo un búnker. Con latas para diez años.",
-   "at": 13.04,
-   "dur": 3.265,
-   "to": "carmen",
+   "text": "Dicen que en su vida ha encendido una sartén.",
+   "at": 11.15,
+   "dur": 2.461,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN BÚNKER!",
-    "over": "carmen"
+    "text": "¡NI UNA!",
+    "over": "lola"
    },
    "react": [
-    "carmen",
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y ha pedido por internet un kit de supervivencia. Para tres.",
-   "at": 16.485,
-   "dur": 3.36
+   "text": "Y que de madrugada entra un hombre en su cocina por la ventana.",
+   "at": 13.791,
+   "dur": 3.088,
+   "to": "paco"
   },
   {
-   "who": "toni",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Con delantal. Y oliendo a bechamel desde la plaza.",
+   "at": 17.059,
+   "dur": 2.465,
+   "to": "lola"
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡El de la catorce sabe que se acaba el mundo y no avisa!!",
-   "at": 20.175,
-   "dur": 2.786,
+   "text": "¡¡Es Anselmo, el marido de la Pilarín, la que siempre queda segunda!!",
+   "at": 19.853,
+   "dur": 3.296,
    "bubble": {
-    "text": "¡EL FIN!",
-    "over": "toni"
+    "text": "¡EL ANSELMO!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "lola",
+    "mari"
    ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Cocina para la rival de su mujer? ¡Eso es alta traición!",
+   "at": 23.33,
+   "dur": 2.975,
+   "to": "mari"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana cae la valla. Y toda la urba se asoma a mirar.",
-   "at": 23.141,
-   "dur": 3.221
+   "text": "Pero esta mañana, en la fuente, la Pilarín lo ha confesado todo.",
+   "at": 26.484,
+   "dur": 3.42
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "No es un búnker. Es un palomar. Con tejadito, comederos y tres camitas.",
-   "at": 26.542,
-   "dur": 3.819
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Tres camitas? Toni... nosotros somos tres.",
-   "at": 30.541,
-   "dur": 2.536,
-   "to": "toni",
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Las croquetas de la Pilarín también las hace él. Las de las dos.",
+   "at": 30.434,
+   "dur": 3.006,
+   "to": "paco",
    "bubble": {
-    "text": "¡TRES!",
-    "over": "toni"
+    "text": "¡LAS DOS!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Vale, lo confieso. Le dejé yo una nota en el buzón pidiéndolo.",
-   "at": 33.257,
-   "dur": 3.487,
-   "bubble": {
-    "text": "¡FUI YO!",
-    "over": "rosi"
-   },
-   "react": [
-    "carmen",
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿Y lo del búnker, Rosi? ¿Y el fin del mundo?",
-   "at": 36.924,
-   "dur": 2.142,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Me lo inventé. Así las de la fuente no se pillan la cama buena.",
-   "at": 39.246,
-   "dur": 3.174
+   "text": "Quince años quedando primero y segundo a la vez. Ese hombre es un fenómeno.",
+   "at": 33.621,
+   "dur": 3.937
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías pedido la cama buena?",
-  "at": 42.8
+  "text": "¿Tú a quién le darías el premio?",
+  "at": 37.938
  },
- "duration": 46.39
+ "duration": 40.87
 }
