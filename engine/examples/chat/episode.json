@@ -1,5 +1,5 @@
 {
- "title": "Alguien pone nota a la ropa de los vecinos en el ascensor",
+ "title": "El abuelo deja un tesoro enterrado en el huerto… y los nietos cavan",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, siete y veinte. En el ascensor aparece una nota escrita a mano.",
+   "text": "Hoy, 08:12. El notario acaba de leer el testamento del abuelo Lucio.",
    "at": 0.35,
-   "dur": 3.84
+   "dur": 4.345
   },
   {
-   "who": "Rocío",
+   "who": "Tamara",
    "mode": "normal",
-   "text": "Nota en el ascensor: «Tercero C, esa chaqueta, un cuatro.» ¿Perdona?",
-   "at": 4.92,
-   "dur": 3.456
+   "text": "¿Lo habéis oído? ¡El tesoro es para quien encuentre la caja del huerto!",
+   "at": 5.425,
+   "dur": 3.447
   },
   {
-   "who": "Nerea",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "¡A mí me ha puesto un siete! «Calcetines valientes», dice.",
-   "at": 9.106,
-   "dur": 2.702
-  },
-  {
-   "who": "Fermín",
-   "mode": "normal",
-   "text": "A mí un tres. Con mi traje de los domingos.",
-   "at": 12.538,
-   "dur": 2.457
-  },
-  {
-   "who": "Rocío",
-   "mode": "normal",
-   "text": "Esto lo resuelvo yo. Letra bonita, tinta azul, siempre antes de las siete.",
-   "at": 15.725,
-   "dur": 4.157
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Y la nota huele a colonia de lavanda. Como las abuelas.",
-   "at": 20.612,
-   "dur": 2.795
-  },
-  {
-   "who": "Rocío",
-   "mode": "shout",
-   "text": "¡¡Hoy me ha puesto un dos por bajar en pijama!!",
-   "at": 24.287,
-   "dur": 2.197,
+   "text": "Yo ya estoy en el huerto con una pala. Y con linterna.",
+   "at": 9.602,
+   "dur": 3.008,
    "react": [
-    "Nerea"
+    "Tamara"
    ]
   },
   {
-   "who": "Fermín",
+   "who": "Tamara",
+   "mode": "normal",
+   "text": "Pues yo he llamado a un zahorí. Dice que vibra junto al limonero.",
+   "at": 13.34,
+   "dur": 3.448
+  },
+  {
+   "who": "Gonzalo",
+   "mode": "normal",
+   "text": "He alquilado una excavadora. Pequeñita. Bueno… mediana.",
+   "at": 17.518,
+   "dur": 3.093
+  },
+  {
+   "who": "Tía Puri",
    "mode": "deleted",
-   "text": "Es que el pijama de ositos con la bata a cuadros...",
-   "at": 27.214,
-   "dur": 2.735
+   "text": "Niños, el abuelo me contó lo que hay dentro de la caja.",
+   "at": 21.341,
+   "dur": 3.18
   },
   {
-   "who": "Nerea",
+   "who": "Tamara",
    "mode": "normal",
-   "text": "Fermín, nadie ha dicho nada de ositos. Suelta.",
-   "at": 30.679,
-   "dur": 2.395,
+   "text": "Tía… ¿qué acabas de borrar?",
+   "at": 25.251,
+   "dur": 1.311
+  },
+  {
+   "who": "Gonzalo",
+   "mode": "shout",
+   "text": "¡¡La tengo!! ¡Una caja de lata debajo del limonero!",
+   "at": 27.442,
+   "dur": 2.572,
    "react": [
-    "Rocío"
+    "Tamara",
+    "Tía Puri"
    ]
   },
   {
-   "who": "Fermín",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Es mi madre. Noventa y un años. Cuarenta de modista. Se aburre.",
-   "at": 33.804,
-   "dur": 3.543
+   "text": "Dentro hay una nota: «Gracias por cavar. Ahora plantad patatas.»",
+   "at": 30.744,
+   "dur": 3.499
   },
   {
-   "who": "Rocío",
+   "who": "Tía Puri",
    "mode": "normal",
-   "text": "¿Y por qué a ti te pone un tres, si eres su hijo?",
-   "at": 38.077,
-   "dur": 2.325
+   "text": "El zahorí es mi vecino. Y el huerto me lo dejó a mí.",
+   "at": 34.973,
+   "dur": 3.094,
+   "react": [
+    "Gonzalo"
+   ]
   },
   {
-   "who": "Fermín",
+   "who": "Tía Puri",
    "mode": "normal",
-   "text": "Porque mi ropa la elige ella. Se está suspendiendo a sí misma.",
-   "at": 41.132,
-   "dur": 3.899
+   "text": "Por cierto, cariño, la excavadora se paga por horas.",
+   "at": 38.797,
+   "dur": 3.159
   }
  ],
  "outro": {
-  "text": "¿Qué nota te pondría a ti la madre de Fermín?",
-  "at": 45.411
+  "text": "¿Tú habrías cavado o te habrías olido la trampa?",
+  "at": 42.337
  },
- "duration": 49.16,
- "group": "Edificio Las Acacias 🌳",
- "theme": "cielo",
+ "duration": 46.2,
+ "group": "Nietos del Abuelo Lucio 🌳",
+ "theme": "noche",
  "members": [
   {
-   "name": "Rocío",
-   "color": "#d9480f",
-   "voz": "mujer"
-  },
-  {
-   "name": "Nerea",
-   "color": "#7b3fe4",
+   "name": "Tamara",
+   "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Fermín",
+   "name": "Gonzalo",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Tía Puri",
    "color": "#1f8f6a",
-   "voz": "abuelo"
+   "voz": "abuela"
   }
  ]
 }
