@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La bici 9 del spinning lleva un mes reservada… y nadie la usa",
+  "group": "Spinning de las 7",
+  "theme": "cielo",
+  "members": [
+    {"name": "Yoli", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Kike", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Paquita", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 6:52. En el grupo del spinning alguien suelta la bomba."},
+    {"who": "Yoli", "text": "La bici nueve lleva un mes reservada. Y nunca viene nadie."},
+    {"who": "Kike", "text": "Pone que la reserva una tal M. Siempre a las cinco de la mañana.", "react": ["Yoli"]},
+    {"who": "Yoli", "text": "¡Y el sillín está caliente cuando llegamos!"},
+    {"who": "Kike", "mode": "deleted", "text": "Yo creo que es un fantasma con mallas."},
+    {"who": "Paquita", "text": "Pues el contador de esa bici marca tres mil kilómetros."},
+    {"who": "Yoli", "mode": "shout", "text": "¡¿Tres mil kilómetros?! ¡Eso es ir a Moscú en bici!", "react": ["Kike"]},
+    {"who": "Kike", "text": "Mañana me escondo detrás de las colchonetas a las cinco."},
+    {"who": "Paquita", "text": "No hace falta, hijo. La M. es de Maruja. Soy yo."},
+    {"who": "Paquita", "text": "Me registré con el nombre de mi gata para que no os riais."},
+    {"who": "Paquita", "text": "Y el viernes os reto a todos. La que pierda paga los churros."}
+  ],
+  "outro": "¿Tú aguantarías el ritmo de Paquita?"
+}
