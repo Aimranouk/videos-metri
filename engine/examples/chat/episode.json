@@ -1,5 +1,5 @@
 {
- "title": "El huésped de la 214 no sale en 3 semanas… y lo apunta todo",
+ "title": "Martín dibuja a «una señora escondida en el trastero»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Dos y trece de la madrugada. La recepcionista escribe al grupo del turno.",
+   "text": "Lunes, 21:14. Alguien sube al grupo de padres el dibujo de un niño.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 4.451
   },
   {
-   "who": "Vero",
+   "who": "Susana",
    "mode": "normal",
-   "text": "El de la doscientos catorce lleva tres semanas sin salir. Ni una vez.",
-   "at": 5.197,
-   "dur": 3.691
-  },
-  {
-   "who": "Adri",
-   "mode": "normal",
-   "text": "Le subo la cena cada noche. Tiene la pared llena de fotos nuestras.",
-   "at": 9.618,
-   "dur": 3.662,
+   "text": "Mirad lo que ha dibujado Martín: «Mi papá esconde a una señora en el trastero».",
+   "at": 5.531,
+   "dur": 4.117,
    "react": [
-    "Vero"
+    "Álex"
    ]
   },
   {
-   "who": "Vero",
+   "who": "Álex",
    "mode": "normal",
-   "text": "Y lo apunta todo en una libreta. Hoy me ha cronometrado.",
-   "at": 14.01,
-   "dur": 2.923
+   "text": "Pues cuadra. Su padre baja al trastero cada noche con un táper.",
+   "at": 10.378,
+   "dur": 3.669
   },
   {
-   "who": "Adri",
+   "who": "Susana",
    "mode": "normal",
-   "text": "Le he oído por teléfono: «Mañana cae el hotel entero».",
-   "at": 17.662,
-   "dur": 2.89
+   "text": "¿Con comida? ¿La tiene ahí viviendo?",
+   "at": 14.778,
+   "dur": 1.92
   },
   {
-   "who": "Vero",
+   "who": "Álex",
    "mode": "deleted",
-   "text": "¿Y si es un ladrón de guante blanco? Yo escondo la caja fuerte.",
-   "at": 21.282,
-   "dur": 3.2
+   "text": "Yo digo que es su ex. La de las uñas largas.",
+   "at": 17.428,
+   "dur": 2.496
   },
   {
-   "who": "Adri",
+   "who": "Susana",
+   "mode": "normal",
+   "text": "Y anoche se oía a una mujer cantando rancheras. A las dos de la mañana.",
+   "at": 20.654,
+   "dur": 4.006
+  },
+  {
+   "who": "Álex",
    "mode": "shout",
-   "text": "¡¡Acaba de pedir al servicio de habitaciones los planos del edificio!!",
-   "at": 25.362,
-   "dur": 3.363,
+   "text": "¡Acabo de ver una peluca rubia en su contenedor!",
+   "at": 25.539,
+   "dur": 2.589,
    "react": [
-    "Vero",
-    "Don Julián"
+    "Susana"
    ]
   },
   {
-   "who": "Don Julián",
+   "who": "Susana",
    "mode": "normal",
-   "text": "Calma. El de la doscientos catorce es inspector. Viene a darnos la cuarta estrella.",
-   "at": 29.455,
-   "dur": 4.879
+   "text": "Llamo a su mujer ahora mismo.",
+   "at": 28.859,
+   "dur": 1.661
   },
   {
-   "who": "Vero",
+   "who": "Seño Inma",
    "mode": "normal",
-   "text": "¿Inspector? ¿Y lo de «mañana cae el hotel entero»?",
-   "at": 35.064,
-   "dur": 2.236
+   "text": "Quietos. La señora del trastero es la Mamá Noel de la función de Navidad.",
+   "at": 31.25,
+   "dur": 3.66,
+   "react": [
+    "Susana",
+    "Álex"
+   ]
   },
   {
-   "who": "Don Julián",
+   "who": "Seño Inma",
    "mode": "normal",
-   "text": "Que mañana cae la estrella, Vero. Si nadie la fastidia. Lo he metido en el grupo.",
-   "at": 38.03,
-   "dur": 4.576
+   "text": "Y es él. Lleva un mes ensayando a escondidas para que Martín no le pille.",
+   "at": 35.64,
+   "dur": 3.576
   },
   {
-   "who": "Lorenzo",
+   "who": "Seño Inma",
    "mode": "normal",
-   "text": "Buenas noches. Recepción, un dos. Cenas, un diez. Chismes, matrícula de honor.",
-   "at": 43.336,
-   "dur": 4.416
+   "text": "Y como sois tan rápidos con los chismes, los dos hacéis de reno. Ensayo el jueves.",
+   "at": 39.946,
+   "dur": 4.338
   }
  ],
  "outro": {
-  "text": "¿Tú le darías la cuarta estrella a este hotel?",
-  "at": 48.132
+  "text": "¿Tú habrías llamado a su mujer?",
+  "at": 44.664
  },
- "duration": 51.83,
- "group": "Turno de Noche · Hotel Brisamar 🛎️",
- "theme": "cielo",
+ "duration": 47.57,
+ "group": "Padres 2ºA Colegio Los Pinos 🎒",
+ "theme": "noche",
  "members": [
   {
-   "name": "Vero",
+   "name": "Susana",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Adri",
+   "name": "Álex",
    "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Don Julián",
-   "color": "#1f8f6a",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Lorenzo",
-   "color": "#b8621b",
    "voz": "hombre"
+  },
+  {
+   "name": "Seño Inma",
+   "color": "#1f8f6a",
+   "voz": "chica"
   }
  ]
 }
