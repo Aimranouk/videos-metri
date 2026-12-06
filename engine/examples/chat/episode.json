@@ -1,5 +1,5 @@
 {
- "title": "Alguien riega el huerto de Benito a las 5… y Benito está en Cádiz",
+ "title": "El abuelo se tatúa «Marisa»… y la abuela se llama Encarna",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cinco de la mañana. Alguien entra en la parcela nueve. Y Benito lleva un mes en Cádiz.",
+   "text": "Domingo en la playa. El abuelo se quita la camiseta. Y en el brazo pone «Marisa».",
    "at": 0.35,
-   "dur": 4.651
+   "dur": 4.157
   },
   {
-   "who": "Noelia",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Chicos, hay una sombra con linterna en la parcela de Benito. Otra vez.",
-   "at": 5.731,
-   "dur": 3.623
+   "text": "¿Habéis visto el brazo del abuelo? Tatuaje nuevo. Con corazón y todo.",
+   "at": 5.237,
+   "dur": 3.491
   },
   {
-   "who": "Iker",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "Y sus calabazas han crecido el doble. Esto no es normal.",
-   "at": 10.084,
-   "dur": 3.116,
+   "text": "¿Marisa? Mamá se llama Encarna. Que alguien me lo explique.",
+   "at": 9.458,
+   "dur": 3.072,
    "react": [
-    "Noelia"
+    "Dani"
    ]
   },
   {
-   "who": "Remedios",
+   "who": "Tía Puri",
    "mode": "normal",
-   "text": "El concurso de hortalizas es el sábado. Alguien le está robando el huerto.",
-   "at": 13.93,
-   "dur": 4.441
+   "text": "Marisa es la de la frutería del pueblo. Lo sabe todo el mundo.",
+   "at": 13.26,
+   "dur": 3.328
   },
   {
-   "who": "Iker",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Hoy la sombra estaba de pie. Quieta. Mirando mi parcela.",
-   "at": 19.101,
-   "dur": 2.891
+   "text": "Y el abuelo lleva un mes yendo al pueblo los martes. Solo.",
+   "at": 17.318,
+   "dur": 2.937
   },
   {
-   "who": "Noelia",
+   "who": "Sonia",
    "mode": "deleted",
-   "text": "Remedios, tu calabaza del año pasado era comprada. Lo sabe todo el huerto.",
-   "at": 22.722,
-   "dur": 4.203
+   "text": "Yo siempre dije que papá era demasiado bueno para ser verdad.",
+   "at": 20.985,
+   "dur": 3.371
   },
   {
-   "who": "Remedios",
+   "who": "Tía Puri",
    "mode": "shout",
-   "text": "¡Que alguien vive escondido en la parcela nueve!",
-   "at": 27.805,
-   "dur": 2.63,
+   "text": "¡Que el abuelo tiene otra familia en el pueblo!",
+   "at": 25.235,
+   "dur": 2.325,
    "react": [
-    "Noelia",
-    "Iker"
+    "Sonia",
+    "Dani"
    ]
   },
   {
-   "who": "Benito",
+   "who": "Abuela Encarna",
    "mode": "normal",
-   "text": "Buenos días. Leo todo desde la playa, eh.",
-   "at": 31.165,
-   "dur": 2.693,
+   "text": "Buenas tardes. Lo leo todo, que tengo gafas nuevas.",
+   "at": 28.291,
+   "dur": 3.159,
    "react": [
-    "Noelia",
-    "Iker",
-    "Remedios"
+    "Sonia",
+    "Dani",
+    "Tía Puri"
    ]
   },
   {
-   "who": "Benito",
+   "who": "Abuela Encarna",
    "mode": "normal",
-   "text": "Puse riego automático. Y al espantapájaros, una lucecita solar.",
-   "at": 34.588,
-   "dur": 4.21
+   "text": "Me llamo Encarnación María Isabel. De novios, él me llamaba Marisa.",
+   "at": 32.18,
+   "dur": 4.016
   },
   {
-   "who": "Benito",
+   "who": "Abuela Encarna",
    "mode": "normal",
-   "text": "Lleváis un mes vigilando a un espantapájaros con linterna.",
-   "at": 39.528,
-   "dur": 3.585
+   "text": "Los martes iba a tatuarse. Es su regalo por nuestros cincuenta años.",
+   "at": 36.926,
+   "dur": 4.148
   },
   {
-   "who": "Iker",
+   "who": "Abuela Encarna",
    "mode": "normal",
-   "text": "Pues el espantapájaros madruga más que yo. Y riega mejor.",
-   "at": 43.844,
-   "dur": 3.077
+   "text": "Y tú, Puri, la frutera se llama Marisol. Ni para chismes vales.",
+   "at": 41.804,
+   "dur": 3.96
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías llamado a la Guardia del huerto?",
-  "at": 47.3
+  "text": "¿Tú también habrías pensado mal del abuelo?",
+  "at": 46.144
  },
- "duration": 51.17,
- "group": "Huerto Urbano Parcelas 1-12 🥕",
- "theme": "noche",
+ "duration": 49.58,
+ "group": "Familia Ortega 🏡",
+ "theme": "menta",
  "members": [
   {
-   "name": "Noelia",
-   "color": "#e0457a",
+   "name": "Sonia",
+   "color": "#d1495b",
    "voz": "mujer"
   },
   {
-   "name": "Iker",
-   "color": "#2d7be0",
+   "name": "Dani",
+   "color": "#3a6fd8",
    "voz": "chico"
   },
   {
-   "name": "Remedios",
-   "color": "#1f8f6a",
-   "voz": "abuela"
+   "name": "Tía Puri",
+   "color": "#8a4fc7",
+   "voz": "mujer"
   },
   {
-   "name": "Benito",
+   "name": "Abuela Encarna",
    "color": "#c77d12",
-   "voz": "abuelo"
+   "voz": "abuela"
   }
  ]
 }
