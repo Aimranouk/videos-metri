@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El tío Raúl viene «acompañado» a Nochebuena… y nadie sabe con quién",
+  "group": "Familia Robles 🎄",
+  "theme": "chicle",
+  "members": [
+    {"name": "Tío Raúl", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Marga", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iván", "color": "#1f8f6a", "voz": "chico"},
+    {"name": "Mamá Fina", "color": "#c77d12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan tres días para Nochebuena. Y el tío Raúl suelta esto en el grupo."},
+    {"who": "Tío Raúl", "text": "Este año llevo yo el cordero. Y voy acompañado.", "react": ["Marga"]},
+    {"who": "Marga", "text": "¿Acompañado? Raúl lleva soltero desde que existe este grupo."},
+    {"who": "Iván", "text": "Ayer le vi en el súper comprando todo de dos en dos."},
+    {"who": "Mamá Fina", "text": "Y me ha pedido una manta vieja. Para que la invitada duerma a gusto."},
+    {"who": "Marga", "mode": "deleted", "text": "Seguro que tiene veinte años y viene a cenar en chándal."},
+    {"who": "Iván", "mode": "shout", "text": "¡Que el tío Raúl trae novia a Nochebuena!", "react": ["Marga", "Mamá Fina"]},
+    {"who": "Tío Raúl", "text": "Perdonad, estaba en la protectora firmando papeles.", "react": ["Marga", "Iván", "Mamá Fina"]},
+    {"who": "Tío Raúl", "text": "Se llama Tomasa. Duerme en manta y se come los calcetines."},
+    {"who": "Tío Raúl", "text": "Y sí, Marga, lo he leído. Es más joven que tú. Pero ladra menos."}
+  ],
+  "outro": "¿A quién llevarías tú a la cena de Nochebuena?"
+}
