@@ -1,154 +1,149 @@
 {
- "title": "El autobús para 5 minutos en mitad de la cuesta… cada tarde",
+ "title": "El farero sube un vestido de novia al faro… cada noche",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
  "cast": [
   "lola",
-  "rosi",
+  "toni",
   "pepe"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, el autobús del pueblo se para en mitad de la cuesta. Cinco minutos exactos.",
+   "text": "Nadie entendía por qué el farero subía un vestido de novia al faro cada noche.",
    "at": 0.35,
-   "dur": 4.901
+   "dur": 4.416
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... Fidel ha vuelto a parar. Justo debajo de nuestro cable.",
-   "at": 5.781,
-   "dur": 2.979,
-   "to": "rosi",
+   "text": "Toni... lo he visto yo. Blanco, con cola y con velo.",
+   "at": 5.296,
+   "dur": 2.467,
+   "to": "toni",
    "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "rosi"
+    "text": "¡DE NOVIA!",
+    "over": "toni"
    },
    "react": [
-    "rosi"
+    "toni"
    ]
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pepe, apunta. Seis y diez. Motor encendido. Puertas cerradas.",
-   "at": 8.941,
-   "dur": 3.302,
+   "text": "Pepe, tú que eres detective. Investiga eso ahora mismo.",
+   "at": 7.943,
+   "dur": 3.024,
    "to": "pepe",
    "bubble": {
-    "text": "APUNTA",
+    "text": "¡A INVESTIGAR!",
     "over": "pepe"
    }
   },
   {
    "who": "pepe",
    "mode": "normal",
-   "text": "Y no mira la carretera. Mira el móvil. Y sonríe.",
-   "at": 12.423,
-   "dur": 2.802,
+   "text": "Pista uno: ayer compró un ramo de flores en el mercadillo.",
+   "at": 11.146,
+   "dur": 3.283,
+   "bubble": {
+    "text": "PISTA UNO",
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Pista dos: anoche cantaba boleros mirando al mar.",
+   "at": 14.96,
+   "dur": 2.937,
    "to": "lola",
    "bubble": {
-    "text": "¡SONRÍE!",
+    "text": "¡BOLEROS!",
     "over": "lola"
    },
    "react": [
-    "lola"
+    "lola",
+    "toni"
    ]
   },
   {
    "who": "lola",
-   "mode": "whisper",
-   "text": "Y mueve los labios. Le está hablando a alguien. Muy bajito.",
-   "at": 15.755,
-   "dur": 2.92,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡BAJITO!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "rosi",
    "mode": "normal",
-   "text": "Tercer día igual. Esto es una cita. O un intercambio. O las dos cosas.",
-   "at": 18.854,
-   "dur": 3.668,
-   "react": [
-    "pepe"
-   ]
+   "text": "Y al faro no sube nadie desde hace un año. Ni una visita.",
+   "at": 18.076,
+   "dur": 3.063
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que Fidel tiene una vida secreta en mitad de la cuesta!!",
-   "at": 22.852,
-   "dur": 2.957,
+   "text": "¡¡Se casa con una sirena!! ¡Está clarísimo!",
+   "at": 21.47,
+   "dur": 2.043,
    "bubble": {
-    "text": "¡VIDA SECRETA!",
-    "over": "pepe"
+    "text": "¡UNA SIRENA!",
+    "over": "toni"
    },
    "react": [
     "lola",
-    "rosi"
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lola baja volando hasta la ventanilla. Y escucha.",
-   "at": 25.99,
-   "dur": 2.752
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Chicas... está mandando audios. Al grupo del pueblo.",
-   "at": 28.922,
-   "dur": 2.658,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡AUDIOS!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi",
-    "pepe"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Claro. Mitad de la cuesta. El único sitio del pueblo con cobertura.",
-   "at": 31.76,
-   "dur": 3.635
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y los audios dicen quién ha subido, quién ha bajado... y con quién.",
-   "at": 35.574,
-   "dur": 3.163,
-   "bubble": {
-    "text": "¡CON QUIÉN!",
-    "over": "lola"
-   }
+   "text": "A la mañana siguiente, el vestido apareció atado a la barandilla del faro.",
+   "at": 23.693,
+   "dur": 3.938
   },
   {
    "who": "pepe",
    "mode": "normal",
-   "text": "O sea, que el más chismoso del pueblo... es el autobús. Competencia desleal.",
-   "at": 38.918,
-   "dur": 4.244
+   "text": "Caso resuelto. Es un espantapájaros, para las gaviotas que le roban el bocata.",
+   "at": 27.811,
+   "dur": 4.511,
+   "bubble": {
+    "text": "¡ESPANTAPÁJAROS!",
+    "over": "pepe"
+   },
+   "react": [
+    "lola",
+    "toni"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Y los boleros, listo?",
+   "at": 32.502,
+   "dur": 1.308,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Ah, no. Los boleros sí eran para la sirena.",
+   "at": 34.34,
+   "dur": 2.253,
+   "to": "lola",
+   "bubble": {
+    "text": "¡OJO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "toni"
+   ]
   }
  ],
  "outro": {
-  "text": "¿En tu pueblo también hay un Fidel?",
-  "at": 43.542
+  "text": "¿Tú también habrías pensado en boda?",
+  "at": 36.973
  },
- "duration": 46.72
+ "duration": 40.15
 }
