@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La nevera con candado del chiringuito se abre… a medianoche",
+  "mood": "noche",
+  "barrio": "el-chiringuito",
+  "cast": ["paco", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "El chiringuito tiene una nevera con candado. Y esta noche alguien la ha visto abrirse."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... Quique la abre a las doce. Solo. Mirando a los lados.", "bubble": "¡A LAS DOCE!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi, que Quique esconde billetes congelados en la nevera.", "bubble": "¡BILLETES!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "text": "¿Billetes? A mí me han dicho que guarda la receta secreta de la sangría.", "bubble": "¡LA RECETA!"},
+    {"who": "paco", "text": "Pues anoche salió de esa nevera... una luz verde.", "bubble": "¡LUZ VERDE!", "react": ["mari", "rosi"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Quique tiene un marciano escondido en la nevera!!", "bubble": "¡UN MARCIANO!", "react": ["paco", "rosi"]},
+    {"who": "narrador", "text": "A medianoche, las tres palomas se colaron en el chiringuito para comprobarlo."},
+    {"who": "paco", "text": "Está abierta... Hay una mantita, un cojín y un platito de migas.", "bubble": "¡MIGAS!"},
+    {"who": "rosi", "mode": "whisper", "to": "mari", "text": "Vale, lo confieso. La luz verde es mi lamparita de leer.", "bubble": "¡CONFIESO!", "react": ["paco", "mari"]},
+    {"who": "rosi", "text": "Quique me alquila la nevera. Pago en patatas fritas que rescato de las mesas.", "bubble": "¡INQUILINA!", "react": ["paco", "mari"]},
+    {"who": "mari", "to": "rosi", "text": "¿Y no nos avisas? ¡Que yo duermo encima de una antena!"}
+  ],
+  "outro": "¿Tú le habrías guardado el secreto a Rosi?"
+}
