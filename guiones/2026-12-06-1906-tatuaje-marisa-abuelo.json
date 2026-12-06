@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El abuelo se tatúa «Marisa»… y la abuela se llama Encarna",
+  "group": "Familia Ortega 🏡",
+  "theme": "menta",
+  "members": [
+    {"name": "Sonia", "color": "#d1495b", "voz": "mujer"},
+    {"name": "Dani", "color": "#3a6fd8", "voz": "chico"},
+    {"name": "Tía Puri", "color": "#8a4fc7", "voz": "mujer"},
+    {"name": "Abuela Encarna", "color": "#c77d12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo en la playa. El abuelo se quita la camiseta. Y en el brazo pone «Marisa»."},
+    {"who": "Dani", "text": "¿Habéis visto el brazo del abuelo? Tatuaje nuevo. Con corazón y todo."},
+    {"who": "Sonia", "text": "¿Marisa? Mamá se llama Encarna. Que alguien me lo explique.", "react": ["Dani"]},
+    {"who": "Tía Puri", "text": "Marisa es la de la frutería del pueblo. Lo sabe todo el mundo."},
+    {"who": "Dani", "text": "Y el abuelo lleva un mes yendo al pueblo los martes. Solo."},
+    {"who": "Sonia", "mode": "deleted", "text": "Yo siempre dije que papá era demasiado bueno para ser verdad."},
+    {"who": "Tía Puri", "mode": "shout", "text": "¡Que el abuelo tiene otra familia en el pueblo!", "react": ["Sonia", "Dani"]},
+    {"who": "Abuela Encarna", "text": "Buenas tardes. Lo leo todo, que tengo gafas nuevas.", "react": ["Sonia", "Dani", "Tía Puri"]},
+    {"who": "Abuela Encarna", "text": "Me llamo Encarnación María Isabel. De novios, él me llamaba Marisa."},
+    {"who": "Abuela Encarna", "text": "Los martes iba a tatuarse. Es su regalo por nuestros cincuenta años."},
+    {"who": "Abuela Encarna", "text": "Y tú, Puri, la frutera se llama Marisol. Ni para chismes vales."}
+  ],
+  "outro": "¿Tú también habrías pensado mal del abuelo?"
+}
