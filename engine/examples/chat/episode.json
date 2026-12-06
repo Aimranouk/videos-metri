@@ -1,5 +1,5 @@
 {
- "title": "El abuelo se tatúa «Marisa»… y la abuela se llama Encarna",
+ "title": "El tío Raúl viene «acompañado» a Nochebuena… y nadie sabe con quién",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,111 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo en la playa. El abuelo se quita la camiseta. Y en el brazo pone «Marisa».",
+   "text": "Faltan tres días para Nochebuena. Y el tío Raúl suelta esto en el grupo.",
    "at": 0.35,
-   "dur": 4.157
+   "dur": 4.096
   },
   {
-   "who": "Dani",
+   "who": "Tío Raúl",
    "mode": "normal",
-   "text": "¿Habéis visto el brazo del abuelo? Tatuaje nuevo. Con corazón y todo.",
-   "at": 5.237,
-   "dur": 3.491
-  },
-  {
-   "who": "Sonia",
-   "mode": "normal",
-   "text": "¿Marisa? Mamá se llama Encarna. Que alguien me lo explique.",
-   "at": 9.458,
-   "dur": 3.072,
+   "text": "Este año llevo yo el cordero. Y voy acompañado.",
+   "at": 5.176,
+   "dur": 2.816,
    "react": [
-    "Dani"
+    "Marga"
    ]
   },
   {
-   "who": "Tía Puri",
+   "who": "Marga",
    "mode": "normal",
-   "text": "Marisa es la de la frutería del pueblo. Lo sabe todo el mundo.",
-   "at": 13.26,
-   "dur": 3.328
+   "text": "¿Acompañado? Raúl lleva soltero desde que existe este grupo.",
+   "at": 8.722,
+   "dur": 3.221
   },
   {
-   "who": "Dani",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Y el abuelo lleva un mes yendo al pueblo los martes. Solo.",
-   "at": 17.318,
-   "dur": 2.937
+   "text": "Ayer le vi en el súper comprando todo de dos en dos.",
+   "at": 12.673,
+   "dur": 2.743
   },
   {
-   "who": "Sonia",
+   "who": "Mamá Fina",
+   "mode": "normal",
+   "text": "Y me ha pedido una manta vieja. Para que la invitada duerma a gusto.",
+   "at": 16.146,
+   "dur": 3.999
+  },
+  {
+   "who": "Marga",
    "mode": "deleted",
-   "text": "Yo siempre dije que papá era demasiado bueno para ser verdad.",
-   "at": 20.985,
+   "text": "Seguro que tiene veinte años y viene a cenar en chándal.",
+   "at": 20.876,
+   "dur": 3.004
+  },
+  {
+   "who": "Iván",
+   "mode": "shout",
+   "text": "¡Que el tío Raúl trae novia a Nochebuena!",
+   "at": 24.759,
+   "dur": 2.115,
+   "react": [
+    "Marga",
+    "Mamá Fina"
+   ]
+  },
+  {
+   "who": "Tío Raúl",
+   "mode": "normal",
+   "text": "Perdonad, estaba en la protectora firmando papeles.",
+   "at": 27.604,
+   "dur": 2.834,
+   "react": [
+    "Marga",
+    "Iván",
+    "Mamá Fina"
+   ]
+  },
+  {
+   "who": "Tío Raúl",
+   "mode": "normal",
+   "text": "Se llama Tomasa. Duerme en manta y se come los calcetines.",
+   "at": 31.168,
    "dur": 3.371
   },
   {
-   "who": "Tía Puri",
-   "mode": "shout",
-   "text": "¡Que el abuelo tiene otra familia en el pueblo!",
-   "at": 25.235,
-   "dur": 2.325,
-   "react": [
-    "Sonia",
-    "Dani"
-   ]
-  },
-  {
-   "who": "Abuela Encarna",
+   "who": "Tío Raúl",
    "mode": "normal",
-   "text": "Buenas tardes. Lo leo todo, que tengo gafas nuevas.",
-   "at": 28.291,
-   "dur": 3.159,
-   "react": [
-    "Sonia",
-    "Dani",
-    "Tía Puri"
-   ]
-  },
-  {
-   "who": "Abuela Encarna",
-   "mode": "normal",
-   "text": "Me llamo Encarnación María Isabel. De novios, él me llamaba Marisa.",
-   "at": 32.18,
-   "dur": 4.016
-  },
-  {
-   "who": "Abuela Encarna",
-   "mode": "normal",
-   "text": "Los martes iba a tatuarse. Es su regalo por nuestros cincuenta años.",
-   "at": 36.926,
-   "dur": 4.148
-  },
-  {
-   "who": "Abuela Encarna",
-   "mode": "normal",
-   "text": "Y tú, Puri, la frutera se llama Marisol. Ni para chismes vales.",
-   "at": 41.804,
-   "dur": 3.96
+   "text": "Y sí, Marga, lo he leído. Es más joven que tú. Pero ladra menos.",
+   "at": 35.268,
+   "dur": 3.578
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado mal del abuelo?",
-  "at": 46.144
+  "text": "¿A quién llevarías tú a la cena de Nochebuena?",
+  "at": 39.226
  },
- "duration": 49.58,
- "group": "Familia Ortega 🏡",
- "theme": "menta",
+ "duration": 42.77,
+ "group": "Familia Robles 🎄",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Sonia",
-   "color": "#d1495b",
+   "name": "Tío Raúl",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Marga",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Dani",
-   "color": "#3a6fd8",
+   "name": "Iván",
+   "color": "#1f8f6a",
    "voz": "chico"
   },
   {
-   "name": "Tía Puri",
-   "color": "#8a4fc7",
-   "voz": "mujer"
-  },
-  {
-   "name": "Abuela Encarna",
+   "name": "Mamá Fina",
    "color": "#c77d12",
    "voz": "abuela"
   }
