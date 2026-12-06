@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El huésped de la 214 no sale en 3 semanas… y lo apunta todo",
+  "group": "Turno de Noche · Hotel Brisamar 🛎️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Vero", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Adri", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Julián", "color": "#1f8f6a", "voz": "abuelo"},
+    {"name": "Lorenzo", "color": "#b8621b", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Dos y trece de la madrugada. La recepcionista escribe al grupo del turno."},
+    {"who": "Vero", "text": "El de la doscientos catorce lleva tres semanas sin salir. Ni una vez."},
+    {"who": "Adri", "text": "Le subo la cena cada noche. Tiene la pared llena de fotos nuestras.", "react": ["Vero"]},
+    {"who": "Vero", "text": "Y lo apunta todo en una libreta. Hoy me ha cronometrado."},
+    {"who": "Adri", "text": "Le he oído por teléfono: «Mañana cae el hotel entero»."},
+    {"who": "Vero", "mode": "deleted", "text": "¿Y si es un ladrón de guante blanco? Yo escondo la caja fuerte."},
+    {"who": "Adri", "mode": "shout", "text": "¡¡Acaba de pedir al servicio de habitaciones los planos del edificio!!", "react": ["Vero", "Don Julián"]},
+    {"who": "Don Julián", "text": "Calma. El de la doscientos catorce es inspector. Viene a darnos la cuarta estrella."},
+    {"who": "Vero", "text": "¿Inspector? ¿Y lo de «mañana cae el hotel entero»?"},
+    {"who": "Don Julián", "text": "Que mañana cae la estrella, Vero. Si nadie la fastidia. Lo he metido en el grupo."},
+    {"who": "Lorenzo", "text": "Buenas noches. Recepción, un dos. Cenas, un diez. Chismes, matrícula de honor."}
+  ],
+  "outro": "¿Tú le darías la cuarta estrella a este hotel?"
+}
