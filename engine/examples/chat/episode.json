@@ -1,5 +1,5 @@
 {
- "title": "A las 4 de la madrugada se llevan la puerta del portal",
+ "title": "El jarrón torcido de Herminia aparece en una galería… a 900 €",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las cuatro y doce de la madrugada. Un camión aparca en el portal sin avisar a nadie.",
+   "text": "Jueves, nueve y tres de la noche. Alguien manda una foto al grupo de cerámica.",
    "at": 0.35,
-   "dur": 4.544
+   "dur": 4.203
   },
   {
-   "who": "Amparo",
+   "who": "Chari",
    "mode": "normal",
-   "text": "Despertad. Hay dos hombres sacando cosas del portal a oscuras.",
-   "at": 5.624,
-   "dur": 3.549
+   "text": "¿Ese es el jarrón torcido de Herminia? Está en una galería del centro.",
+   "at": 5.283,
+   "dur": 3.648
   },
   {
-   "who": "Iker",
+   "who": "Bruno",
    "mode": "normal",
-   "text": "Será el del primero A, que se va sin pagar la derrama.",
-   "at": 9.903,
-   "dur": 2.664
+   "text": "Imposible. Ese jarrón parecía una berenjena con pena.",
+   "at": 9.661,
+   "dur": 2.987
   },
   {
-   "who": "Amparo",
+   "who": "Chari",
    "mode": "normal",
-   "text": "Se han llevado el felpudo. Y el espejo del ascensor.",
-   "at": 13.297,
-   "dur": 3.055,
+   "text": "Pues tiene foco, pedestal y cartelito. Pone «Melancolía número tres».",
+   "at": 13.377,
+   "dur": 3.882,
    "react": [
-    "Iker"
+    "Bruno"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Bruno",
    "mode": "normal",
-   "text": "Y ahora el buzón entero. Con nuestras cartas dentro.",
-   "at": 17.082,
-   "dur": 2.785,
-   "react": [
-    "Amparo"
-   ]
+   "text": "Seguro que la profe lo ha vendido sin decirle nada a nadie.",
+   "at": 17.99,
+   "dur": 3.164
   },
   {
-   "who": "Amparo",
+   "who": "Chari",
+   "mode": "normal",
+   "text": "He entrado a preguntar el precio. Sentaos.",
+   "at": 21.883,
+   "dur": 2.283
+  },
+  {
+   "who": "Chari",
    "mode": "shout",
-   "text": "¡Se están llevando la puerta del portal!",
-   "at": 20.747,
-   "dur": 2.376,
+   "text": "¡Novecientos euros! ¡Y ya tiene el punto rojo de vendido!",
+   "at": 25.046,
+   "dur": 2.833,
    "react": [
-    "Iker"
+    "Bruno"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Bruno",
    "mode": "normal",
-   "text": "Llamo a Ramón, que para algo es el presidente.",
-   "at": 23.854,
-   "dur": 2.317
+   "text": "Hay que avisar a Herminia antes de que se entere por otro lado.",
+   "at": 28.609,
+   "dur": 3.141
   },
   {
-   "who": "Ramón",
+   "who": "Herminia",
    "mode": "normal",
-   "text": "Tranquilos, que no es ningún robo. Es la reforma del portal.",
-   "at": 26.9,
-   "dur": 3.408
-  },
-  {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "¿Qué reforma? Yo no he votado ninguna reforma.",
-   "at": 31.038,
-   "dur": 2.684
-  },
-  {
-   "who": "Ramón",
-   "mode": "normal",
-   "text": "Sí, Amparo. Votaste que sí para que acabara antes la reunión.",
-   "at": 34.453,
-   "dur": 3.486,
+   "text": "Ya me he enterado, cariño. El cartelito lo escribí yo.",
+   "at": 32.48,
+   "dur": 3.234,
    "react": [
-    "Iker"
+    "Chari",
+    "Bruno"
    ]
   },
   {
-   "who": "Ramón",
+   "who": "Herminia",
+   "mode": "deleted",
+   "text": "Lo de «Melancolía» se me ocurrió en el autobús.",
+   "at": 36.444,
+   "dur": 2.636
+  },
+  {
+   "who": "Herminia",
    "mode": "normal",
-   "text": "Viene en el acta de marzo. Página doce. La que no lee nadie.",
-   "at": 38.669,
-   "dur": 3.301
+   "text": "El jueves no vengo. Tengo encargadas dos berenjenas más.",
+   "at": 39.809,
+   "dur": 3.468
   }
  ],
  "outro": {
-  "text": "¿Tú te lees las actas de tu comunidad?",
-  "at": 42.35
+  "text": "¿Tú pagarías novecientos euros por el jarrón de Herminia?",
+  "at": 43.657
  },
- "duration": 45.69,
- "group": "Vecinos Almendro 12 🔑",
- "theme": "menta",
+ "duration": 47.82,
+ "group": "Cerámica los Jueves 🏺",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Amparo",
-   "color": "#d9480f",
-   "voz": "abuela"
+   "name": "Chari",
+   "color": "#c2255c",
+   "voz": "mujer"
   },
   {
-   "name": "Iker",
-   "color": "#1c7ed6",
+   "name": "Bruno",
+   "color": "#0b7285",
    "voz": "chico"
   },
   {
-   "name": "Ramón",
-   "color": "#5f3dc4",
-   "voz": "hombre"
+   "name": "Herminia",
+   "color": "#e67700",
+   "voz": "abuela"
   }
  ]
 }
