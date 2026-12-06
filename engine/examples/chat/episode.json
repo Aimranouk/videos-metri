@@ -1,5 +1,5 @@
 {
- "title": "Una trompeta suena cada noche a las 3… en un piso vacío",
+ "title": "La impresora imprime sola cada mañana: «Sé lo que hicisteis»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, tres y doce de la madrugada. Por cuarta noche, suena una trompeta en el patio.",
+   "text": "Lunes, siete y cuarto. La impresora de la oficina escupe una hoja que nadie ha mandado.",
    "at": 0.35,
-   "dur": 4.693
+   "dur": 4.629
   },
   {
-   "who": "Pili",
+   "who": "Marta",
    "mode": "normal",
-   "text": "¿Otra vez la trompeta? ¿Quién toca una trompeta a las tres de la mañana?",
-   "at": 5.773,
-   "dur": 3.648
+   "text": "¿Quién ha impreso esto? Pone: «SÉ LO QUE HICISTEIS EN LA TERCERA PLANTA».",
+   "at": 5.709,
+   "dur": 3.52
   },
   {
-   "who": "Gonzalo",
+   "who": "Nacho",
    "mode": "normal",
-   "text": "Sale del cuarto. Y siempre la misma canción, la de los toros.",
-   "at": 10.151,
-   "dur": 3.326,
+   "text": "Es la tercera hoja esta semana. Siempre a las siete. Y nadie ha llegado aún.",
+   "at": 9.959,
+   "dur": 3.912,
    "react": [
-    "Pili"
+    "Marta"
    ]
   },
   {
-   "who": "Pili",
+   "who": "Marta",
    "mode": "normal",
-   "text": "El del cuarto se mudó hace un mes. Ese piso está VACÍO.",
-   "at": 14.208,
-   "dur": 3.051
+   "text": "Vale, lo confieso. Las seis grapadoras que faltan están en mi cajón.",
+   "at": 14.601,
+   "dur": 3.881
   },
   {
-   "who": "Gonzalo",
+   "who": "Nacho",
+   "mode": "normal",
+   "text": "Y yo los viernes ficho a las ocho... desde la cama.",
+   "at": 19.212,
+   "dur": 2.645
+  },
+  {
+   "who": "Agustín",
+   "mode": "normal",
+   "text": "Pues yo regaba la planta del jefe con café. Se ha muerto.",
+   "at": 22.587,
+   "dur": 3.281
+  },
+  {
+   "who": "Marta",
    "mode": "deleted",
-   "text": "Yo creo que es el fantasma de un torero.",
-   "at": 17.988,
-   "dur": 2.426
+   "text": "Agustín, esa planta era de plástico.",
+   "at": 26.598,
+   "dur": 2.176
   },
   {
-   "who": "Gonzalo",
-   "mode": "normal",
-   "text": "Pues anoche vi luz en la ventana. Y una sombra con sombrero.",
-   "at": 21.144,
-   "dur": 3.45
-  },
-  {
-   "who": "Pili",
+   "who": "Nacho",
    "mode": "shout",
-   "text": "¡Que alguien vive ahí a escondidas! ¡Llamo a la presidenta ahora mismo!",
-   "at": 25.475,
-   "dur": 3.477,
+   "text": "¡Que alguien nos vigila desde dentro de la impresora!",
+   "at": 29.654,
+   "dur": 2.53,
    "react": [
-    "Gonzalo"
+    "Marta",
+    "Agustín"
    ]
   },
   {
-   "who": "Doña Visi",
+   "who": "Encarna",
    "mode": "normal",
-   "text": "Hija, no llames. La presidenta soy yo. Y la del sombrero, también.",
-   "at": 29.682,
-   "dur": 3.751,
+   "text": "Tranquilos, chiquillos. Las hojas son mías. Imprimo mi novela antes de limpiar.",
+   "at": 32.915,
+   "dur": 4.613,
    "react": [
-    "Pili",
-    "Gonzalo"
+    "Marta",
+    "Nacho",
+    "Agustín"
    ]
   },
   {
-   "who": "Doña Visi",
+   "who": "Encarna",
    "mode": "normal",
-   "text": "Me he comprado el piso del cuarto. Para ensayar sin molestaros.",
-   "at": 34.163,
-   "dur": 3.585
+   "text": "Se titula así: «Sé lo que hicisteis en la tercera planta».",
+   "at": 38.258,
+   "dur": 3.396
   },
   {
-   "who": "Doña Visi",
+   "who": "Encarna",
    "mode": "normal",
-   "text": "Ochenta y cuatro años y primera trompeta en la orquesta del pueblo.",
-   "at": 38.478,
-   "dur": 3.889
-  },
-  {
-   "who": "Gonzalo",
-   "mode": "normal",
-   "text": "Visi, guapa... ¿y por qué a las tres de la mañana?",
-   "at": 43.097,
-   "dur": 2.556
-  },
-  {
-   "who": "Doña Visi",
-   "mode": "normal",
-   "text": "Porque a esa hora dormíais. Y Pili, el sábado tocas el bombo conmigo.",
-   "at": 46.383,
-   "dur": 4.322
+   "text": "Me faltaba el capítulo dos. Gracias por las confesiones, ya lo tengo entero.",
+   "at": 42.385,
+   "dur": 4.596
   }
  ],
  "outro": {
-  "text": "¿Tú te apuntarías a tocar el bombo con Visi?",
-  "at": 51.085
+  "text": "¿Qué confesarías tú si esa hoja saliera en tu oficina?",
+  "at": 47.36
  },
- "duration": 54.86,
- "group": "Comunidad Calle Olmo 8 🎺",
- "theme": "chicle",
+ "duration": 51.46,
+ "group": "Curro 3ª planta 🖨️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Pili",
+   "name": "Marta",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Gonzalo",
+   "name": "Nacho",
    "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Agustín",
+   "color": "#c77d12",
    "voz": "hombre"
   },
   {
-   "name": "Doña Visi",
+   "name": "Encarna",
    "color": "#1f8f6a",
    "voz": "abuela"
   }
