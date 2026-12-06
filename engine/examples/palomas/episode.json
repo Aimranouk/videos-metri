@@ -1,161 +1,142 @@
 {
- "title": "Desaparece una teja de casa de Celedonio… cada noche",
+ "title": "El señor de las migas lleva 3 días sin venir al parque",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "lola",
-  "carmen"
+  "paco",
+  "pepe",
+  "toni"
  ],
  "set": "cable",
- "barrio": "tejados-pueblo",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el pueblo nadie duerme. A Celedonio le roban una teja cada noche.",
+   "text": "Tres días. Tres días sin migas en el parque. Algo pasaba.",
    "at": 0.35,
-   "dur": 3.881
+   "dur": 3.221
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Lola... lleva cuarenta tejas menos. Ya se le ve el colchón desde aquí.",
-   "at": 4.761,
-   "dur": 3.594,
-   "to": "lola",
+   "text": "Pepe... Don Bautista no ha venido. Ni ayer, ni anteayer.",
+   "at": 4.101,
+   "dur": 2.882,
+   "to": "pepe",
    "bubble": {
-    "text": "¡40 TEJAS!",
-    "over": "lola"
+    "text": "¡NI MIGAS!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Toni, dicen que Bautista se ha echado novia. Y ella odia las palomas.",
+   "at": 7.513,
+   "dur": 3.911,
+   "to": "toni",
+   "bubble": {
+    "text": "¿NOVIA?",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "toni",
    "mode": "normal",
-   "text": "Las vende. Está arruinado. Se lo jugó todo al mus.",
-   "at": 8.536,
-   "dur": 2.64,
-   "to": "carmen",
+   "text": "Peor. Le han visto en el parque de arriba. Con una bolsa de pan.",
+   "at": 11.604,
+   "dur": 2.962,
+   "to": "paco",
    "bubble": {
-    "text": "¡ARRUINADO!",
-    "over": "carmen"
-   }
-  },
-  {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Que no. Su mujer las quita para echarlo de casa poco a poco.",
-   "at": 11.706,
-   "dur": 3.222,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡LA MUJER!",
-    "over": "rosi"
+    "text": "¡TRAICIÓN!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco",
+    "pepe"
    ]
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Yo he seguido el rastro. Las tejas acaban en el campanario.",
-   "at": 15.108,
-   "dur": 3.184,
-   "to": "lola",
-   "bubble": {
-    "text": "¡RASTRO!",
-    "over": "lola"
-   }
+   "text": "¿Y a quién se la da? ¿A los patos del estanque?",
+   "at": 14.747,
+   "dur": 2.411
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "El cura se está haciendo un chalé. Con piscina. Fijo.",
-   "at": 18.823,
-   "dur": 2.7,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡UN CHALÉ!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen",
-    "rosi"
-   ]
+   "who": "toni",
+   "mode": "normal",
+   "text": "A las palomas de arriba. Las de cuello brillante. Las pijas.",
+   "at": 17.337,
+   "dur": 3.014
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Hay alguien con casco de obra en lo alto del campanario!!",
-   "at": 21.853,
-   "dur": 2.95,
+   "text": "¡¡Nos ha cambiado por palomas con mechas!!",
+   "at": 20.681,
+   "dur": 2.042,
    "bubble": {
-    "text": "¡CASCO!",
-    "over": "carmen"
+    "text": "¡ESCÁNDALO!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "lola"
+    "pepe",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Era una cigüeña. Con casco. Y un nido de tres plantas hecho con tejas.",
-   "at": 24.983,
-   "dur": 3.903
+   "text": "Entonces, a lo lejos, apareció Don Bautista. Con su bolsa. Como siempre.",
+   "at": 22.904,
+   "dur": 4.075
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Una cigüeña? ¡Si en diciembre están en África!",
-   "at": 29.066,
-   "dur": 2.37,
-   "bubble": {
-    "text": "¡¿CIGÜEÑA?!",
-    "over": "lola"
-   }
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Esta no se va. Dice que con ese ático no se mueve de aquí.",
-   "at": 31.616,
-   "dur": 3.274,
-   "to": "lola",
-   "bubble": {
-    "text": "¡ÁTICO!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "rosi",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Diez años en este tejado y a mí no me dan ni una teja. Esto es especulación.",
-   "at": 35.42,
-   "dur": 4.15,
-   "to": "carmen",
+   "text": "Paco... se ha sentado en el banco nuevo. El que han puesto allí.",
+   "at": 27.508,
+   "dur": 3.004,
+   "to": "paco",
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "O sea, que ha venido todos los días... y lo estábamos esperando en una papelera.",
+   "at": 30.693,
+   "dur": 4.259,
    "bubble": {
-    "text": "¡ESPECULACIÓN!",
-    "over": "carmen"
+    "text": "¡LA PAPELERA!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "carmen"
+    "paco",
+    "toni"
    ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pues yo ya le había escrito una carta de despedida. Con faltas.",
+   "at": 35.131,
+   "dur": 3.237
   }
  ],
  "outro": {
-  "text": "¿Tú a quién habrías echado la culpa de las tejas?",
-  "at": 39.95
+  "text": "¿Quién tenía la culpa: Bautista o el ayuntamiento?",
+  "at": 38.748
  },
- "duration": 43.73
+ "duration": 42.76
 }
