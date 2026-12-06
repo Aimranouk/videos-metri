@@ -1,5 +1,5 @@
 {
- "title": "El portero de 71 años para todos los penaltis… y nadie sabe cómo",
+ "title": "Una trompeta suena cada noche a las 3… en un piso vacío",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, 13:02. Benito, setenta y un años, acaba de parar su penalti número doce.",
+   "text": "Jueves, tres y doce de la madrugada. Por cuarta noche, suena una trompeta en el patio.",
    "at": 0.35,
-   "dur": 5.376
+   "dur": 4.693
   },
   {
-   "who": "Toñi",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Doce de doce. Esto no es normal. Aquí hay algo raro.",
-   "at": 6.456,
-   "dur": 2.707
+   "text": "¿Otra vez la trompeta? ¿Quién toca una trompeta a las tres de la mañana?",
+   "at": 5.773,
+   "dur": 3.648
   },
   {
-   "who": "Rubén",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Desde que lleva esas gafas nuevas no se le escapa ni uno.",
-   "at": 9.893,
-   "dur": 3.116,
+   "text": "Sale del cuarto. Y siempre la misma canción, la de los toros.",
+   "at": 10.151,
+   "dur": 3.326,
    "react": [
-    "Toñi"
+    "Pili"
    ]
   },
   {
-   "who": "Toñi",
+   "who": "Pili",
    "mode": "normal",
-   "text": "¿Y si tienen una cámara? ¿Y si alguien le chiva por dónde van?",
-   "at": 13.739,
-   "dur": 3.264
+   "text": "El del cuarto se mudó hace un mes. Ese piso está VACÍO.",
+   "at": 14.208,
+   "dur": 3.051
   },
   {
-   "who": "Rubén",
+   "who": "Gonzalo",
    "mode": "deleted",
-   "text": "Yo creo que entrena de noche con un dron.",
-   "at": 17.733,
-   "dur": 2.265
+   "text": "Yo creo que es el fantasma de un torero.",
+   "at": 17.988,
+   "dur": 2.426
   },
   {
-   "who": "Rubén",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Y el árbitro le guiña el ojo antes de cada penalti. Lo he visto.",
-   "at": 20.729,
-   "dur": 3.318
+   "text": "Pues anoche vi luz en la ventana. Y una sombra con sombrero.",
+   "at": 21.144,
+   "dur": 3.45
   },
   {
-   "who": "Toñi",
+   "who": "Pili",
    "mode": "shout",
-   "text": "¡Que el árbitro es su cuñado! ¡Tienen una red de apuestas!",
-   "at": 24.926,
-   "dur": 2.706,
+   "text": "¡Que alguien vive ahí a escondidas! ¡Llamo a la presidenta ahora mismo!",
+   "at": 25.475,
+   "dur": 3.477,
    "react": [
-    "Rubén"
+    "Gonzalo"
    ]
   },
   {
-   "who": "Benito",
+   "who": "Doña Visi",
    "mode": "normal",
-   "text": "Os estoy leyendo. Las gafas son de mi nieta. De cerca. No veo nada.",
-   "at": 28.362,
-   "dur": 4.163,
+   "text": "Hija, no llames. La presidenta soy yo. Y la del sombrero, también.",
+   "at": 29.682,
+   "dur": 3.751,
    "react": [
-    "Toñi",
-    "Rubén"
+    "Pili",
+    "Gonzalo"
    ]
   },
   {
-   "who": "Benito",
+   "who": "Doña Visi",
    "mode": "normal",
-   "text": "Como no veo, me quedo quieto en el centro. Y todos me la tiran al centro.",
-   "at": 33.255,
-   "dur": 4.26
+   "text": "Me he comprado el piso del cuarto. Para ensayar sin molestaros.",
+   "at": 34.163,
+   "dur": 3.585
   },
   {
-   "who": "Benito",
+   "who": "Doña Visi",
    "mode": "normal",
-   "text": "Porque les da pena tirársela a un abuelo. Y mi cuñado guiña porque tiene un tic.",
-   "at": 38.245,
-   "dur": 4.719
+   "text": "Ochenta y cuatro años y primera trompeta en la orquesta del pueblo.",
+   "at": 38.478,
+   "dur": 3.889
   },
   {
-   "who": "Rubén",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "O sea, que el secreto es dar pena. El sábado voy en muletas.",
-   "at": 43.694,
-   "dur": 3.169
+   "text": "Visi, guapa... ¿y por qué a las tres de la mañana?",
+   "at": 43.097,
+   "dur": 2.556
+  },
+  {
+   "who": "Doña Visi",
+   "mode": "normal",
+   "text": "Porque a esa hora dormíais. Y Pili, el sábado tocas el bombo conmigo.",
+   "at": 46.383,
+   "dur": 4.322
   }
  ],
  "outro": {
-  "text": "¿Tú le tirarías el penalti al abuelo?",
-  "at": 47.243
+  "text": "¿Tú te apuntarías a tocar el bombo con Visi?",
+  "at": 51.085
  },
- "duration": 50.6,
- "group": "Veteranos F.S. Las Moreras ⚽",
- "theme": "menta",
+ "duration": 54.86,
+ "group": "Comunidad Calle Olmo 8 🎺",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Toñi",
-   "color": "#d9481c",
+   "name": "Pili",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Rubén",
+   "name": "Gonzalo",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Benito",
-   "color": "#7a3fc4",
-   "voz": "abuelo"
+   "name": "Doña Visi",
+   "color": "#1f8f6a",
+   "voz": "abuela"
   }
  ]
 }
