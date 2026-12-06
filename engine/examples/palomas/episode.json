@@ -1,154 +1,155 @@
 {
- "title": "La frutera le mete un tomate de más a Anselmo… cada día",
+ "title": "La casa de Amparo amanece AZUL… en el pueblo blanco",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "rosi"
+  "paco",
+  "toni",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme empezó con un tomate. Y acabó con el mercado cerrado.",
+   "text": "En un pueblo blanco, que una casa amanezca azul es noticia nacional.",
    "at": 0.35,
-   "dur": 3.648
+   "dur": 3.836
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari... la frutera le mete un tomate de más a Anselmo. Cada día.",
-   "at": 4.528,
-   "dur": 3.171,
-   "to": "mari",
+   "text": "Toni... la casa de la Amparo ha amanecido azul. Azul entera.",
+   "at": 4.716,
+   "dur": 2.993,
+   "to": "toni",
    "bubble": {
-    "text": "¡DE MÁS!",
-    "over": "mari"
+    "text": "¡AZUL!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Siete días seguidos. Los he contado yo desde el toldo.",
-   "at": 7.879,
-   "dur": 2.738,
-   "to": "lola",
-   "bubble": {
-    "text": "¡SIETE!",
-    "over": "lola"
-   }
-  },
-  {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Eso es amor, Rosi. Un tomate al día es un te quiero.",
-   "at": 11.147,
-   "dur": 2.616,
-   "to": "rosi",
+   "text": "Carmen, dice Paco que la Amparo ha perdido la cabeza con la brocha.",
+   "at": 8.239,
+   "dur": 3.47,
+   "to": "carmen",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "rosi"
+    "text": "¿LA CABEZA?",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues hoy le ha metido un melón. Eso ya es pedida de mano.",
-   "at": 13.943,
-   "dur": 2.901,
-   "to": "lola",
+   "text": "Pues a mí me han dicho que es una señal. Para un amante.",
+   "at": 11.889,
+   "dur": 3.014,
+   "to": "paco",
    "bubble": {
-    "text": "¡PEDIDA!",
-    "over": "lola"
+    "text": "¡UN AMANTE!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "mari"
+    "paco",
+    "toni"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿La Amparo? ¡Si solo sale para ir al bingo!",
+   "at": 15.083,
+   "dur": 2.123
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Y el del bar compró ayer cinco botes de pintura azul...",
+   "at": 17.736,
+   "dur": 2.853,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡SOSPECHOSO!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Y ha colgado un cartel: cerrado por amor!! ¡Se fugan juntos!",
-   "at": 17.174,
-   "dur": 3.069,
+   "text": "¡¡Que se fugan juntos y van a pintar todo el pueblo de azul!!",
+   "at": 20.919,
+   "dur": 3.249,
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "rosi"
+    "text": "¡ESCÁNDALO!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "mari"
+    "paco",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, Anselmo sube la persiana. Con delantal.",
-   "at": 20.423,
-   "dur": 3.352
+   "text": "Entonces la Amparo sale al balcón, con un papel en la mano.",
+   "at": 24.348,
+   "dur": 3.072
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Era un traspaso. Le ha vendido el puesto entero.",
-   "at": 23.956,
-   "dur": 2.352,
-   "to": "mari",
+   "text": "Dice que la receta de la cal ponía: una pizca de añil.",
+   "at": 27.6,
+   "dur": 2.891
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Y ella qué ha echado?",
+   "at": 30.671,
+   "dur": 1.331,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Un kilo. Ha leído un kilo. Y el bar, igual.",
+   "at": 32.181,
+   "dur": 2.29,
+   "to": "carmen",
    "bubble": {
-    "text": "¡TRASPASO!",
-    "over": "mari"
+    "text": "¡UN KILO!",
+    "over": "carmen"
    },
    "react": [
-    "mari",
-    "rosi"
+    "carmen",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y los tomates eran para que probara el género. Una semana de prueba.",
-   "at": 26.488,
-   "dur": 3.434,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡PRUEBA!",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y lo del cartel es amor a la jubilación. Se va a la playa.",
-   "at": 30.102,
-   "dur": 3.171,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡A LA PLAYA!",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pues qué pena. Yo ya me había comprado pamela para la boda.",
-   "at": 33.452,
-   "dur": 3.006
+   "text": "Pues por fin. Diez años con gafas de sol en este pueblo... y hoy me las quito.",
+   "at": 34.651,
+   "dur": 3.874
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado que era una boda?",
-  "at": 36.838
+  "text": "¿Tú de qué color habrías pintado la casa?",
+  "at": 38.905
  },
- "duration": 40.41
+ "duration": 42.45
 }
