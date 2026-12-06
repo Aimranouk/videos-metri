@@ -1,144 +1,137 @@
 {
- "title": "Aparece un corazón con «R y E» en el banco de la alameda",
+ "title": "El telescopio del 7º apunta a la ventana de enfrente",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana amaneció un corazón pintado en el banco de la alameda. Con dos letras.",
+   "text": "Nadie en el edificio sabía lo del telescopio del séptimo... hasta esta noche.",
    "at": 0.35,
-   "dur": 4.288
+   "dur": 4.096
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe... en el banco pone R y E. Dentro de un corazón.",
-   "at": 5.168,
-   "dur": 2.996,
-   "to": "pepe",
+   "text": "Lola... Anselmo, el del séptimo, lleva un año mirando por un telescopio.",
+   "at": 4.976,
+   "dur": 3.713,
+   "to": "lola",
    "bubble": {
-    "text": "¡R Y E!",
-    "over": "pepe"
+    "text": "¡TELESCOPIO!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y no apunta a las estrellas. Apunta a la ventana de Celia, la de enfrente.",
+   "at": 8.869,
+   "dur": 3.79,
+   "to": "mari",
+   "bubble": {
+    "text": "¡A CELIA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y apunta cosas en una libreta. Todas las noches, a las once en punto.",
+   "at": 12.839,
+   "dur": 3.626,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
    "mode": "whisper",
-   "text": "R de Remedios, la del estanco. E de Emilio, el del bar. ¡Y Emilio está casado!",
-   "at": 8.694,
-   "dur": 4.223,
-   "to": "toni",
+   "text": "Y Celia ha puesto cortinas rojas. Eso es una señal, os lo digo yo.",
+   "at": 16.994,
+   "dur": 3.728,
+   "to": "lola",
    "bubble": {
-    "text": "¡CASADO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Dicen que se ven aquí a las siete. Todas las mañanas.",
-   "at": 13.097,
-   "dur": 2.743,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡A LAS SIETE!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Y que el corazón lo pintó él. Con la pintura del ayuntamiento.",
-   "at": 16.02,
-   "dur": 3.296,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡PINTURA OFICIAL!",
-    "over": "pepe"
+    "text": "¡SEÑAL!",
+    "over": "lola"
    }
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Y la mujer de Emilio se ha sentado encima esta mañana!!",
-   "at": 19.645,
-   "dur": 2.896,
+   "text": "¡¡Y esta noche Celia ha sacado otro telescopio!!",
+   "at": 21.053,
+   "dur": 2.411,
    "bubble": {
-    "text": "¡PILLADA!",
-    "over": "pepe"
+    "text": "¡OTRO!",
+    "over": "lola"
    },
    "react": [
-    "carmen",
-    "toni"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces llegó Ramiro, el pintor del ayuntamiento. Con su brocha.",
-   "at": 22.721,
-   "dur": 3.755
+   "text": "Mari voló hasta la ventana de Celia. Y vio el cartel.",
+   "at": 23.644,
+   "dur": 2.887
   },
   {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Iba a poner RECIÉN PINTADO. Solo le llegó la pintura para la R y la E.",
-   "at": 27.006,
-   "dur": 3.874,
-   "to": "carmen",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pone: caballo a e cinco. Llevan dos años jugando al ajedrez. Por la ventana.",
+   "at": 26.711,
+   "dur": 3.946,
    "bubble": {
-    "text": "¡RE!",
-    "over": "carmen"
+    "text": "¡AJEDREZ!",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Y el corazón, listo?",
-   "at": 31.06,
-   "dur": 1.354,
-   "to": "toni"
+   "text": "¿Y la libreta? ¿Y las cortinas rojas?",
+   "at": 30.836,
+   "dur": 1.935,
+   "to": "mari"
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "La marca que dejó Remedios al sentarse. A las siete. La primera.",
-   "at": 32.594,
-   "dur": 3.471
+   "text": "La libreta, las jugadas. Y las cortinas rojas significan jaque.",
+   "at": 32.951,
+   "dur": 3.345,
+   "to": "paco"
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues hoy media alameda lleva una R en el pantalón. Emilio incluido.",
-   "at": 36.245,
-   "dur": 3.816
+   "text": "Dos años mirándose cada noche... y lo más romántico que se han dicho es jaque.",
+   "at": 36.476,
+   "dur": 3.943
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías sentado?",
-  "at": 40.441
+  "text": "¿Tú habrías apostado por amor o por ajedrez?",
+  "at": 40.799
  },
- "duration": 43.41
+ "duration": 44.6
 }
