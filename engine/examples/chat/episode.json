@@ -1,5 +1,5 @@
 {
- "title": "El jarrón torcido de Herminia aparece en una galería… a 900 €",
+ "title": "El huésped de la 214 no sale en 3 semanas… y lo apunta todo",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, nueve y tres de la noche. Alguien manda una foto al grupo de cerámica.",
+   "text": "Dos y trece de la madrugada. La recepcionista escribe al grupo del turno.",
    "at": 0.35,
-   "dur": 4.203
+   "dur": 4.117
   },
   {
-   "who": "Chari",
+   "who": "Vero",
    "mode": "normal",
-   "text": "¿Ese es el jarrón torcido de Herminia? Está en una galería del centro.",
-   "at": 5.283,
-   "dur": 3.648
+   "text": "El de la doscientos catorce lleva tres semanas sin salir. Ni una vez.",
+   "at": 5.197,
+   "dur": 3.691
   },
   {
-   "who": "Bruno",
+   "who": "Adri",
    "mode": "normal",
-   "text": "Imposible. Ese jarrón parecía una berenjena con pena.",
-   "at": 9.661,
-   "dur": 2.987
-  },
-  {
-   "who": "Chari",
-   "mode": "normal",
-   "text": "Pues tiene foco, pedestal y cartelito. Pone «Melancolía número tres».",
-   "at": 13.377,
-   "dur": 3.882,
+   "text": "Le subo la cena cada noche. Tiene la pared llena de fotos nuestras.",
+   "at": 9.618,
+   "dur": 3.662,
    "react": [
-    "Bruno"
+    "Vero"
    ]
   },
   {
-   "who": "Bruno",
+   "who": "Vero",
    "mode": "normal",
-   "text": "Seguro que la profe lo ha vendido sin decirle nada a nadie.",
-   "at": 17.99,
-   "dur": 3.164
+   "text": "Y lo apunta todo en una libreta. Hoy me ha cronometrado.",
+   "at": 14.01,
+   "dur": 2.923
   },
   {
-   "who": "Chari",
+   "who": "Adri",
    "mode": "normal",
-   "text": "He entrado a preguntar el precio. Sentaos.",
-   "at": 21.883,
-   "dur": 2.283
+   "text": "Le he oído por teléfono: «Mañana cae el hotel entero».",
+   "at": 17.662,
+   "dur": 2.89
   },
   {
-   "who": "Chari",
-   "mode": "shout",
-   "text": "¡Novecientos euros! ¡Y ya tiene el punto rojo de vendido!",
-   "at": 25.046,
-   "dur": 2.833,
-   "react": [
-    "Bruno"
-   ]
-  },
-  {
-   "who": "Bruno",
-   "mode": "normal",
-   "text": "Hay que avisar a Herminia antes de que se entere por otro lado.",
-   "at": 28.609,
-   "dur": 3.141
-  },
-  {
-   "who": "Herminia",
-   "mode": "normal",
-   "text": "Ya me he enterado, cariño. El cartelito lo escribí yo.",
-   "at": 32.48,
-   "dur": 3.234,
-   "react": [
-    "Chari",
-    "Bruno"
-   ]
-  },
-  {
-   "who": "Herminia",
+   "who": "Vero",
    "mode": "deleted",
-   "text": "Lo de «Melancolía» se me ocurrió en el autobús.",
-   "at": 36.444,
-   "dur": 2.636
+   "text": "¿Y si es un ladrón de guante blanco? Yo escondo la caja fuerte.",
+   "at": 21.282,
+   "dur": 3.2
   },
   {
-   "who": "Herminia",
+   "who": "Adri",
+   "mode": "shout",
+   "text": "¡¡Acaba de pedir al servicio de habitaciones los planos del edificio!!",
+   "at": 25.362,
+   "dur": 3.363,
+   "react": [
+    "Vero",
+    "Don Julián"
+   ]
+  },
+  {
+   "who": "Don Julián",
    "mode": "normal",
-   "text": "El jueves no vengo. Tengo encargadas dos berenjenas más.",
-   "at": 39.809,
-   "dur": 3.468
+   "text": "Calma. El de la doscientos catorce es inspector. Viene a darnos la cuarta estrella.",
+   "at": 29.455,
+   "dur": 4.879
+  },
+  {
+   "who": "Vero",
+   "mode": "normal",
+   "text": "¿Inspector? ¿Y lo de «mañana cae el hotel entero»?",
+   "at": 35.064,
+   "dur": 2.236
+  },
+  {
+   "who": "Don Julián",
+   "mode": "normal",
+   "text": "Que mañana cae la estrella, Vero. Si nadie la fastidia. Lo he metido en el grupo.",
+   "at": 38.03,
+   "dur": 4.576
+  },
+  {
+   "who": "Lorenzo",
+   "mode": "normal",
+   "text": "Buenas noches. Recepción, un dos. Cenas, un diez. Chismes, matrícula de honor.",
+   "at": 43.336,
+   "dur": 4.416
   }
  ],
  "outro": {
-  "text": "¿Tú pagarías novecientos euros por el jarrón de Herminia?",
-  "at": 43.657
+  "text": "¿Tú le darías la cuarta estrella a este hotel?",
+  "at": 48.132
  },
- "duration": 47.82,
- "group": "Cerámica los Jueves 🏺",
- "theme": "chicle",
+ "duration": 51.83,
+ "group": "Turno de Noche · Hotel Brisamar 🛎️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Chari",
-   "color": "#c2255c",
+   "name": "Vero",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Bruno",
-   "color": "#0b7285",
+   "name": "Adri",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Herminia",
-   "color": "#e67700",
-   "voz": "abuela"
+   "name": "Don Julián",
+   "color": "#1f8f6a",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Lorenzo",
+   "color": "#b8621b",
+   "voz": "hombre"
   }
  ]
 }
