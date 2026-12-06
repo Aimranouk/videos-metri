@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien riega el huerto de Benito a las 5… y Benito está en Cádiz",
+  "group": "Huerto Urbano Parcelas 1-12 🥕",
+  "theme": "noche",
+  "members": [
+    {"name": "Noelia", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Remedios", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Benito", "color": "#c77d12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cinco de la mañana. Alguien entra en la parcela nueve. Y Benito lleva un mes en Cádiz."},
+    {"who": "Noelia", "text": "Chicos, hay una sombra con linterna en la parcela de Benito. Otra vez."},
+    {"who": "Iker", "text": "Y sus calabazas han crecido el doble. Esto no es normal.", "react": ["Noelia"]},
+    {"who": "Remedios", "text": "El concurso de hortalizas es el sábado. Alguien le está robando el huerto."},
+    {"who": "Iker", "text": "Hoy la sombra estaba de pie. Quieta. Mirando mi parcela."},
+    {"who": "Noelia", "mode": "deleted", "text": "Remedios, tu calabaza del año pasado era comprada. Lo sabe todo el huerto."},
+    {"who": "Remedios", "mode": "shout", "text": "¡Que alguien vive escondido en la parcela nueve!", "react": ["Noelia", "Iker"]},
+    {"who": "Benito", "text": "Buenos días. Leo todo desde la playa, eh.", "react": ["Noelia", "Iker", "Remedios"]},
+    {"who": "Benito", "text": "Puse riego automático. Y al espantapájaros, una lucecita solar."},
+    {"who": "Benito", "text": "Lleváis un mes vigilando a un espantapájaros con linterna."},
+    {"who": "Iker", "text": "Pues el espantapájaros madruga más que yo. Y riega mejor."}
+  ],
+  "outro": "¿Tú también habrías llamado a la Guardia del huerto?"
+}
