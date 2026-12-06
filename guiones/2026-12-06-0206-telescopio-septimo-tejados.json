@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El telescopio del 7º apunta a la ventana de enfrente",
+  "mood": "noche",
+  "barrio": "los-tejados",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el edificio sabía lo del telescopio del séptimo... hasta esta noche."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Anselmo, el del séptimo, lleva un año mirando por un telescopio.", "bubble": "¡TELESCOPIO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Y no apunta a las estrellas. Apunta a la ventana de Celia, la de enfrente.", "bubble": "¡A CELIA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Y apunta cosas en una libreta. Todas las noches, a las once en punto."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Y Celia ha puesto cortinas rojas. Eso es una señal, os lo digo yo.", "bubble": "¡SEÑAL!"},
+    {"who": "lola", "mode": "shout", "text": "¡¡Y esta noche Celia ha sacado otro telescopio!!", "bubble": "¡OTRO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Mari voló hasta la ventana de Celia. Y vio el cartel."},
+    {"who": "mari", "text": "Pone: caballo a e cinco. Llevan dos años jugando al ajedrez. Por la ventana.", "bubble": "¡AJEDREZ!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "¿Y la libreta? ¿Y las cortinas rojas?"},
+    {"who": "mari", "to": "paco", "text": "La libreta, las jugadas. Y las cortinas rojas significan jaque."},
+    {"who": "lola", "text": "Dos años mirándose cada noche... y lo más romántico que se han dicho es jaque."}
+  ],
+  "outro": "¿Tú habrías apostado por amor o por ajedrez?"
+}
