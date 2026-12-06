@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La casa de Amparo amanece AZUL… en el pueblo blanco",
+  "mood": "noche",
+  "barrio": "pueblo-blanco",
+  "cast": ["paco", "toni", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En un pueblo blanco, que una casa amanezca azul es noticia nacional."},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Toni... la casa de la Amparo ha amanecido azul. Azul entera.", "bubble": "¡AZUL!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen, dice Paco que la Amparo ha perdido la cabeza con la brocha.", "bubble": "¿LA CABEZA?", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Pues a mí me han dicho que es una señal. Para un amante.", "bubble": "¡UN AMANTE!", "react": ["paco", "toni"]},
+    {"who": "paco", "text": "¿La Amparo? ¡Si solo sale para ir al bingo!"},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Y el del bar compró ayer cinco botes de pintura azul...", "bubble": "¡SOSPECHOSO!", "react": ["carmen"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que se fugan juntos y van a pintar todo el pueblo de azul!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "toni"]},
+    {"who": "narrador", "text": "Entonces la Amparo sale al balcón, con un papel en la mano."},
+    {"who": "paco", "text": "Dice que la receta de la cal ponía: una pizca de añil."},
+    {"who": "carmen", "to": "paco", "text": "¿Y ella qué ha echado?"},
+    {"who": "paco", "to": "carmen", "text": "Un kilo. Ha leído un kilo. Y el bar, igual.", "bubble": "¡UN KILO!", "react": ["carmen", "toni"]},
+    {"who": "toni", "text": "Pues por fin. Diez años con gafas de sol en este pueblo... y hoy me las quito."}
+  ],
+  "outro": "¿Tú de qué color habrías pintado la casa?"
+}
