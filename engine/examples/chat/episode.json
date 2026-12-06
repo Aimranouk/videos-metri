@@ -1,5 +1,5 @@
 {
- "title": "La impresora imprime sola cada mañana: «Sé lo que hicisteis»",
+ "title": "Alguien riega el huerto de Benito a las 5… y Benito está en Cádiz",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, siete y cuarto. La impresora de la oficina escupe una hoja que nadie ha mandado.",
+   "text": "Cinco de la mañana. Alguien entra en la parcela nueve. Y Benito lleva un mes en Cádiz.",
    "at": 0.35,
-   "dur": 4.629
+   "dur": 4.651
   },
   {
-   "who": "Marta",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "¿Quién ha impreso esto? Pone: «SÉ LO QUE HICISTEIS EN LA TERCERA PLANTA».",
-   "at": 5.709,
-   "dur": 3.52
+   "text": "Chicos, hay una sombra con linterna en la parcela de Benito. Otra vez.",
+   "at": 5.731,
+   "dur": 3.623
   },
   {
-   "who": "Nacho",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Es la tercera hoja esta semana. Siempre a las siete. Y nadie ha llegado aún.",
-   "at": 9.959,
-   "dur": 3.912,
+   "text": "Y sus calabazas han crecido el doble. Esto no es normal.",
+   "at": 10.084,
+   "dur": 3.116,
    "react": [
-    "Marta"
+    "Noelia"
    ]
   },
   {
-   "who": "Marta",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Vale, lo confieso. Las seis grapadoras que faltan están en mi cajón.",
-   "at": 14.601,
-   "dur": 3.881
+   "text": "El concurso de hortalizas es el sábado. Alguien le está robando el huerto.",
+   "at": 13.93,
+   "dur": 4.441
   },
   {
-   "who": "Nacho",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Y yo los viernes ficho a las ocho... desde la cama.",
-   "at": 19.212,
-   "dur": 2.645
+   "text": "Hoy la sombra estaba de pie. Quieta. Mirando mi parcela.",
+   "at": 19.101,
+   "dur": 2.891
   },
   {
-   "who": "Agustín",
-   "mode": "normal",
-   "text": "Pues yo regaba la planta del jefe con café. Se ha muerto.",
-   "at": 22.587,
-   "dur": 3.281
-  },
-  {
-   "who": "Marta",
+   "who": "Noelia",
    "mode": "deleted",
-   "text": "Agustín, esa planta era de plástico.",
-   "at": 26.598,
-   "dur": 2.176
+   "text": "Remedios, tu calabaza del año pasado era comprada. Lo sabe todo el huerto.",
+   "at": 22.722,
+   "dur": 4.203
   },
   {
-   "who": "Nacho",
+   "who": "Remedios",
    "mode": "shout",
-   "text": "¡Que alguien nos vigila desde dentro de la impresora!",
-   "at": 29.654,
-   "dur": 2.53,
+   "text": "¡Que alguien vive escondido en la parcela nueve!",
+   "at": 27.805,
+   "dur": 2.63,
    "react": [
-    "Marta",
-    "Agustín"
+    "Noelia",
+    "Iker"
    ]
   },
   {
-   "who": "Encarna",
+   "who": "Benito",
    "mode": "normal",
-   "text": "Tranquilos, chiquillos. Las hojas son mías. Imprimo mi novela antes de limpiar.",
-   "at": 32.915,
-   "dur": 4.613,
+   "text": "Buenos días. Leo todo desde la playa, eh.",
+   "at": 31.165,
+   "dur": 2.693,
    "react": [
-    "Marta",
-    "Nacho",
-    "Agustín"
+    "Noelia",
+    "Iker",
+    "Remedios"
    ]
   },
   {
-   "who": "Encarna",
+   "who": "Benito",
    "mode": "normal",
-   "text": "Se titula así: «Sé lo que hicisteis en la tercera planta».",
-   "at": 38.258,
-   "dur": 3.396
+   "text": "Puse riego automático. Y al espantapájaros, una lucecita solar.",
+   "at": 34.588,
+   "dur": 4.21
   },
   {
-   "who": "Encarna",
+   "who": "Benito",
    "mode": "normal",
-   "text": "Me faltaba el capítulo dos. Gracias por las confesiones, ya lo tengo entero.",
-   "at": 42.385,
-   "dur": 4.596
+   "text": "Lleváis un mes vigilando a un espantapájaros con linterna.",
+   "at": 39.528,
+   "dur": 3.585
+  },
+  {
+   "who": "Iker",
+   "mode": "normal",
+   "text": "Pues el espantapájaros madruga más que yo. Y riega mejor.",
+   "at": 43.844,
+   "dur": 3.077
   }
  ],
  "outro": {
-  "text": "¿Qué confesarías tú si esa hoja saliera en tu oficina?",
-  "at": 47.36
+  "text": "¿Tú también habrías llamado a la Guardia del huerto?",
+  "at": 47.3
  },
- "duration": 51.46,
- "group": "Curro 3ª planta 🖨️",
- "theme": "cielo",
+ "duration": 51.17,
+ "group": "Huerto Urbano Parcelas 1-12 🥕",
+ "theme": "noche",
  "members": [
   {
-   "name": "Marta",
+   "name": "Noelia",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Nacho",
+   "name": "Iker",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Agustín",
-   "color": "#c77d12",
-   "voz": "hombre"
-  },
-  {
-   "name": "Encarna",
+   "name": "Remedios",
    "color": "#1f8f6a",
    "voz": "abuela"
+  },
+  {
+   "name": "Benito",
+   "color": "#c77d12",
+   "voz": "abuelo"
   }
  ]
 }
