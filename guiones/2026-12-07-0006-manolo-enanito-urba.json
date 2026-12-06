@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Reme, la del 12, se «deshace de Manolo» esta noche",
+  "mood": "manana",
+  "barrio": "la-urba",
+  "cast": ["lola", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "En la urba nadie ha dormido desde que Reme dijo esto por teléfono."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... Reme, la del doce, dice que esta noche se deshace de Manolo.", "bubble": "¡DE MANOLO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe, que Reme echa a Manolo de casa. Esta misma noche.", "bubble": "¡FUERA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "Normal. Lleva una semana cavando en el jardín con gafas de sol.", "react": ["lola"]},
+    {"who": "lola", "text": "¡Y la han visto hablando con el jardinero! Tres veces.", "bubble": "¡JARDINERO!", "react": ["carmen", "pepe"]},
+    {"who": "carmen", "text": "Como se entere Manolo, se lía gorda en la junta de vecinos."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que ya sale!! ¡Reme va con la pala y un saco!", "bubble": "¡LA PALA!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Reme abre el saco... y saca un enanito de jardín horroroso."},
+    {"who": "carmen", "text": "El enanito se llama Manolo. Se lo regaló la suegra."},
+    {"who": "pepe", "text": "Y el marido le sujeta la linterna. Lo odiaban los dos."},
+    {"who": "lola", "text": "Pues que caven rápido, que la suegra viene mañana a comer."}
+  ],
+  "outro": "¿Tú también habrías pensado lo peor?"
+}
