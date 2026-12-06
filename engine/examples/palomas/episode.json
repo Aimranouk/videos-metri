@@ -1,149 +1,156 @@
 {
- "title": "El farero sube un vestido de novia al faro… cada noche",
+ "title": "La nevera con candado del chiringuito se abre… a medianoche",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "toni",
-  "pepe"
+  "paco",
+  "mari",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie entendía por qué el farero subía un vestido de novia al faro cada noche.",
+   "text": "El chiringuito tiene una nevera con candado. Y esta noche alguien la ha visto abrirse.",
    "at": 0.35,
-   "dur": 4.416
+   "dur": 4.523
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni... lo he visto yo. Blanco, con cola y con velo.",
-   "at": 5.296,
-   "dur": 2.467,
-   "to": "toni",
+   "text": "Mari... Quique la abre a las doce. Solo. Mirando a los lados.",
+   "at": 5.403,
+   "dur": 2.811,
+   "to": "mari",
    "bubble": {
-    "text": "¡DE NOVIA!",
-    "over": "toni"
+    "text": "¡A LAS DOCE!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pepe, tú que eres detective. Investiga eso ahora mismo.",
-   "at": 7.943,
-   "dur": 3.024,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡A INVESTIGAR!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Pista uno: ayer compró un ramo de flores en el mercadillo.",
-   "at": 11.146,
-   "dur": 3.283,
-   "bubble": {
-    "text": "PISTA UNO",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Pista dos: anoche cantaba boleros mirando al mar.",
-   "at": 14.96,
-   "dur": 2.937,
-   "to": "lola",
+   "text": "Rosi, que Quique esconde billetes congelados en la nevera.",
+   "at": 8.744,
+   "dur": 2.744,
+   "to": "rosi",
    "bubble": {
-    "text": "¡BOLEROS!",
-    "over": "lola"
+    "text": "¡BILLETES!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "toni"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y al faro no sube nadie desde hace un año. Ni una visita.",
-   "at": 18.076,
-   "dur": 3.063
+   "text": "¿Billetes? A mí me han dicho que guarda la receta secreta de la sangría.",
+   "at": 11.668,
+   "dur": 3.635,
+   "to": "paco",
+   "bubble": {
+    "text": "¡LA RECETA!",
+    "over": "paco"
+   }
   },
   {
-   "who": "toni",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pues anoche salió de esa nevera... una luz verde.",
+   "at": 15.483,
+   "dur": 2.623,
+   "bubble": {
+    "text": "¡LUZ VERDE!",
+    "over": "paco"
+   },
+   "react": [
+    "mari",
+    "rosi"
+   ]
+  },
+  {
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Se casa con una sirena!! ¡Está clarísimo!",
-   "at": 21.47,
-   "dur": 2.043,
+   "text": "¡¡Quique tiene un marciano escondido en la nevera!!",
+   "at": 18.436,
+   "dur": 2.123,
    "bubble": {
-    "text": "¡UNA SIRENA!",
-    "over": "toni"
+    "text": "¡UN MARCIANO!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "pepe"
+    "paco",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, el vestido apareció atado a la barandilla del faro.",
-   "at": 23.693,
-   "dur": 3.938
+   "text": "A medianoche, las tres palomas se colaron en el chiringuito para comprobarlo.",
+   "at": 20.739,
+   "dur": 4.045
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Caso resuelto. Es un espantapájaros, para las gaviotas que le roban el bocata.",
-   "at": 27.811,
-   "dur": 4.511,
+   "text": "Está abierta... Hay una mantita, un cojín y un platito de migas.",
+   "at": 24.964,
+   "dur": 3.157,
    "bubble": {
-    "text": "¡ESPANTAPÁJAROS!",
-    "over": "pepe"
-   },
-   "react": [
-    "lola",
-    "toni"
-   ]
+    "text": "¡MIGAS!",
+    "over": "paco"
+   }
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Y los boleros, listo?",
-   "at": 32.502,
-   "dur": 1.308,
-   "to": "pepe"
-  },
-  {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Ah, no. Los boleros sí eran para la sirena.",
-   "at": 34.34,
-   "dur": 2.253,
-   "to": "lola",
+   "text": "Vale, lo confieso. La luz verde es mi lamparita de leer.",
+   "at": 28.651,
+   "dur": 3.139,
+   "to": "mari",
    "bubble": {
-    "text": "¡OJO!",
-    "over": "lola"
+    "text": "¡CONFIESO!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "toni"
+    "paco",
+    "mari"
    ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Quique me alquila la nevera. Pago en patatas fritas que rescato de las mesas.",
+   "at": 31.97,
+   "dur": 4.013,
+   "bubble": {
+    "text": "¡INQUILINA!",
+    "over": "rosi"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Y no nos avisas? ¡Que yo duermo encima de una antena!",
+   "at": 36.163,
+   "dur": 2.613,
+   "to": "rosi"
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado en boda?",
-  "at": 36.973
+  "text": "¿Tú le habrías guardado el secreto a Rosi?",
+  "at": 39.156
  },
- "duration": 40.15
+ "duration": 42.72
 }
