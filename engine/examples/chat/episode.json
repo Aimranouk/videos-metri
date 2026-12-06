@@ -1,5 +1,5 @@
 {
- "title": "El tío Raúl viene «acompañado» a Nochebuena… y nadie sabe con quién",
+ "title": "La bici 9 del spinning lleva un mes reservada… y nadie la usa",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,108 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan tres días para Nochebuena. Y el tío Raúl suelta esto en el grupo.",
+   "text": "Hoy, 6:52. En el grupo del spinning alguien suelta la bomba.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 3.776
   },
   {
-   "who": "Tío Raúl",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Este año llevo yo el cordero. Y voy acompañado.",
-   "at": 5.176,
-   "dur": 2.816,
-   "react": [
-    "Marga"
-   ]
-  },
-  {
-   "who": "Marga",
-   "mode": "normal",
-   "text": "¿Acompañado? Raúl lleva soltero desde que existe este grupo.",
-   "at": 8.722,
+   "text": "La bici nueve lleva un mes reservada. Y nunca viene nadie.",
+   "at": 4.856,
    "dur": 3.221
   },
   {
-   "who": "Iván",
+   "who": "Kike",
    "mode": "normal",
-   "text": "Ayer le vi en el súper comprando todo de dos en dos.",
-   "at": 12.673,
-   "dur": 2.743
+   "text": "Pone que la reserva una tal M. Siempre a las cinco de la mañana.",
+   "at": 8.807,
+   "dur": 3.377,
+   "react": [
+    "Yoli"
+   ]
   },
   {
-   "who": "Mamá Fina",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Y me ha pedido una manta vieja. Para que la invitada duerma a gusto.",
-   "at": 16.146,
-   "dur": 3.999
+   "text": "¡Y el sillín está caliente cuando llegamos!",
+   "at": 12.914,
+   "dur": 2.325
   },
   {
-   "who": "Marga",
+   "who": "Kike",
    "mode": "deleted",
-   "text": "Seguro que tiene veinte años y viene a cenar en chándal.",
-   "at": 20.876,
-   "dur": 3.004
+   "text": "Yo creo que es un fantasma con mallas.",
+   "at": 15.969,
+   "dur": 2.133
   },
   {
-   "who": "Iván",
+   "who": "Paquita",
+   "mode": "normal",
+   "text": "Pues el contador de esa bici marca tres mil kilómetros.",
+   "at": 18.832,
+   "dur": 3.355
+  },
+  {
+   "who": "Yoli",
    "mode": "shout",
-   "text": "¡Que el tío Raúl trae novia a Nochebuena!",
-   "at": 24.759,
-   "dur": 2.115,
+   "text": "¡¿Tres mil kilómetros?! ¡Eso es ir a Moscú en bici!",
+   "at": 23.067,
+   "dur": 2.453,
    "react": [
-    "Marga",
-    "Mamá Fina"
+    "Kike"
    ]
   },
   {
-   "who": "Tío Raúl",
+   "who": "Kike",
    "mode": "normal",
-   "text": "Perdonad, estaba en la protectora firmando papeles.",
-   "at": 27.604,
-   "dur": 2.834,
-   "react": [
-    "Marga",
-    "Iván",
-    "Mamá Fina"
-   ]
+   "text": "Mañana me escondo detrás de las colchonetas a las cinco.",
+   "at": 26.25,
+   "dur": 3.019
   },
   {
-   "who": "Tío Raúl",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Se llama Tomasa. Duerme en manta y se come los calcetines.",
-   "at": 31.168,
-   "dur": 3.371
+   "text": "No hace falta, hijo. La M. es de Maruja. Soy yo.",
+   "at": 29.999,
+   "dur": 2.958
   },
   {
-   "who": "Tío Raúl",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Y sí, Marga, lo he leído. Es más joven que tú. Pero ladra menos.",
-   "at": 35.268,
-   "dur": 3.578
+   "text": "Me registré con el nombre de mi gata para que no os riais.",
+   "at": 33.687,
+   "dur": 3.2
+  },
+  {
+   "who": "Paquita",
+   "mode": "normal",
+   "text": "Y el viernes os reto a todos. La que pierda paga los churros.",
+   "at": 37.617,
+   "dur": 3.502
   }
  ],
  "outro": {
-  "text": "¿A quién llevarías tú a la cena de Nochebuena?",
-  "at": 39.226
+  "text": "¿Tú aguantarías el ritmo de Paquita?",
+  "at": 41.499
  },
- "duration": 42.77,
- "group": "Familia Robles 🎄",
- "theme": "chicle",
+ "duration": 44.77,
+ "group": "Spinning de las 7",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Tío Raúl",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Marga",
+   "name": "Yoli",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Iván",
-   "color": "#1f8f6a",
+   "name": "Kike",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Mamá Fina",
-   "color": "#c77d12",
+   "name": "Paquita",
+   "color": "#1f8f6a",
    "voz": "abuela"
   }
  ]
