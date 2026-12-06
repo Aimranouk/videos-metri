@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Martín dibuja a «una señora escondida en el trastero»",
+  "group": "Padres 2ºA Colegio Los Pinos 🎒",
+  "theme": "noche",
+  "members": [
+    {"name": "Susana", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Álex", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Seño Inma", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 21:14. Alguien sube al grupo de padres el dibujo de un niño."},
+    {"who": "Susana", "text": "Mirad lo que ha dibujado Martín: «Mi papá esconde a una señora en el trastero».", "react": ["Álex"]},
+    {"who": "Álex", "text": "Pues cuadra. Su padre baja al trastero cada noche con un táper."},
+    {"who": "Susana", "text": "¿Con comida? ¿La tiene ahí viviendo?"},
+    {"who": "Álex", "mode": "deleted", "text": "Yo digo que es su ex. La de las uñas largas."},
+    {"who": "Susana", "text": "Y anoche se oía a una mujer cantando rancheras. A las dos de la mañana."},
+    {"who": "Álex", "mode": "shout", "text": "¡Acabo de ver una peluca rubia en su contenedor!", "react": ["Susana"]},
+    {"who": "Susana", "text": "Llamo a su mujer ahora mismo."},
+    {"who": "Seño Inma", "text": "Quietos. La señora del trastero es la Mamá Noel de la función de Navidad.", "react": ["Susana", "Álex"]},
+    {"who": "Seño Inma", "text": "Y es él. Lleva un mes ensayando a escondidas para que Martín no le pille."},
+    {"who": "Seño Inma", "text": "Y como sois tan rápidos con los chismes, los dos hacéis de reno. Ensayo el jueves."}
+  ],
+  "outro": "¿Tú habrías llamado a su mujer?"
+}
