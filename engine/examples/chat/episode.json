@@ -1,5 +1,5 @@
 {
- "title": "Las cartas anónimas de la abuela",
+ "title": "A las 4 de la madrugada se llevan la puerta del portal",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en la familia sabía quién mandaba las cartas... hasta esta noche.",
+   "text": "Las cuatro y doce de la madrugada. Un camión aparca en el portal sin avisar a nadie.",
    "at": 0.35,
-   "dur": 3.707
+   "dur": 4.544
   },
   {
-   "who": "Abuela Pura",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Tercera carta anónima este mes. Pone: SÉ LO QUE HICISTE EN NOCHEBUENA.",
-   "at": 4.787,
-   "dur": 4.27,
+   "text": "Despertad. Hay dos hombres sacando cosas del portal a oscuras.",
+   "at": 5.624,
+   "dur": 3.549
+  },
+  {
+   "who": "Iker",
+   "mode": "normal",
+   "text": "Será el del primero A, que se va sin pagar la derrama.",
+   "at": 9.903,
+   "dur": 2.664
+  },
+  {
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "Se han llevado el felpudo. Y el espejo del ascensor.",
+   "at": 13.297,
+   "dur": 3.055,
    "react": [
-    "Sergio"
+    "Iker"
    ]
   },
   {
-   "who": "Sergio",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Abuela... ¿y qué hiciste en Nochebuena?",
-   "at": 9.787,
-   "dur": 1.776
-  },
-  {
-   "who": "Abuela Pura",
-   "mode": "normal",
-   "text": "Nada. Cambié el pavo por pollo y nadie se dio cuenta.",
-   "at": 12.292,
-   "dur": 3.105
-  },
-  {
-   "who": "Lorena",
-   "mode": "normal",
-   "text": "Tranquila, que investigo yo. Sobre azul, sello de abeto y letra de zurdo.",
-   "at": 16.127,
-   "dur": 3.856
-  },
-  {
-   "who": "Lorena",
-   "mode": "normal",
-   "text": "Y en esta familia el único zurdo es Sergio.",
-   "at": 20.713,
-   "dur": 2.475,
+   "text": "Y ahora el buzón entero. Con nuestras cartas dentro.",
+   "at": 17.082,
+   "dur": 2.785,
    "react": [
-    "Abuela Pura"
+    "Amparo"
    ]
   },
   {
-   "who": "Sergio",
+   "who": "Amparo",
    "mode": "shout",
-   "text": "¡¿Yo?! ¡Si no sé ni dónde se compran los sellos!",
-   "at": 24.068,
-   "dur": 2.069
-  },
-  {
-   "who": "Lorena",
-   "mode": "normal",
-   "text": "Además, el sobre huele a lavanda. Como el armario de la abuela.",
-   "at": 26.867,
-   "dur": 3.221
-  },
-  {
-   "who": "Abuela Pura",
-   "mode": "deleted",
-   "text": "Bueno, la lavanda la usa medio barrio.",
-   "at": 30.818,
-   "dur": 2.298
-  },
-  {
-   "who": "Sergio",
-   "mode": "normal",
-   "text": "Abuela... ¿acabas de borrar un mensaje?",
-   "at": 33.845,
-   "dur": 1.891,
+   "text": "¡Se están llevando la puerta del portal!",
+   "at": 20.747,
+   "dur": 2.376,
    "react": [
-    "Lorena"
+    "Iker"
    ]
   },
   {
-   "who": "Abuela Pura",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Vale, las mandé yo. Si no, no venís ninguno a cenar.",
-   "at": 36.467,
-   "dur": 2.95
+   "text": "Llamo a Ramón, que para algo es el presidente.",
+   "at": 23.854,
+   "dur": 2.317
   },
   {
-   "who": "Abuela Pura",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Nochebuena en mi casa a las nueve. Y el pavo vuelve a ser pollo.",
-   "at": 40.147,
-   "dur": 3.634
+   "text": "Tranquilos, que no es ningún robo. Es la reforma del portal.",
+   "at": 26.9,
+   "dur": 3.408
+  },
+  {
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "¿Qué reforma? Yo no he votado ninguna reforma.",
+   "at": 31.038,
+   "dur": 2.684
+  },
+  {
+   "who": "Ramón",
+   "mode": "normal",
+   "text": "Sí, Amparo. Votaste que sí para que acabara antes la reunión.",
+   "at": 34.453,
+   "dur": 3.486,
+   "react": [
+    "Iker"
+   ]
+  },
+  {
+   "who": "Ramón",
+   "mode": "normal",
+   "text": "Viene en el acta de marzo. Página doce. La que no lee nadie.",
+   "at": 38.669,
+   "dur": 3.301
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pillado a la abuela?",
-  "at": 44.161
+  "text": "¿Tú te lees las actas de tu comunidad?",
+  "at": 42.35
  },
- "duration": 47.09,
- "group": "Familia Peña 🎄",
- "theme": "noche",
+ "duration": 45.69,
+ "group": "Vecinos Almendro 12 🔑",
+ "theme": "menta",
  "members": [
   {
-   "name": "Abuela Pura",
-   "color": "#c2410c",
+   "name": "Amparo",
+   "color": "#d9480f",
    "voz": "abuela"
   },
   {
-   "name": "Lorena",
-   "color": "#7c3aed",
-   "voz": "mujer"
+   "name": "Iker",
+   "color": "#1c7ed6",
+   "voz": "chico"
   },
   {
-   "name": "Sergio",
-   "color": "#0e9f6e",
-   "voz": "chico"
+   "name": "Ramón",
+   "color": "#5f3dc4",
+   "voz": "hombre"
   }
  ]
 }
