@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Desaparece una teja de casa de Celedonio… cada noche",
+  "mood": "noche",
+  "barrio": "tejados-pueblo",
+  "cast": ["rosi", "lola", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En el pueblo nadie duerme. A Celedonio le roban una teja cada noche."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Lola... lleva cuarenta tejas menos. Ya se le ve el colchón desde aquí.", "bubble": "¡40 TEJAS!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "text": "Las vende. Está arruinado. Se lo jugó todo al mus.", "bubble": "¡ARRUINADO!"},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Que no. Su mujer las quita para echarlo de casa poco a poco.", "bubble": "¡LA MUJER!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "text": "Yo he seguido el rastro. Las tejas acaban en el campanario.", "bubble": "¡RASTRO!"},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "El cura se está haciendo un chalé. Con piscina. Fijo.", "bubble": "¡UN CHALÉ!", "react": ["carmen", "rosi"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Hay alguien con casco de obra en lo alto del campanario!!", "bubble": "¡CASCO!", "react": ["rosi", "lola"]},
+    {"who": "narrador", "text": "Era una cigüeña. Con casco. Y un nido de tres plantas hecho con tejas."},
+    {"who": "lola", "text": "¿Una cigüeña? ¡Si en diciembre están en África!", "bubble": "¡¿CIGÜEÑA?!"},
+    {"who": "carmen", "to": "lola", "text": "Esta no se va. Dice que con ese ático no se mueve de aquí.", "bubble": "¡ÁTICO!", "react": ["lola"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Diez años en este tejado y a mí no me dan ni una teja. Esto es especulación.", "bubble": "¡ESPECULACIÓN!", "react": ["lola", "carmen"]}
+  ],
+  "outro": "¿Tú a quién habrías echado la culpa de las tejas?"
+}
