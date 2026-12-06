@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El autobús para 5 minutos en mitad de la cuesta… cada tarde",
+  "mood": "atardecer",
+  "barrio": "la-cuesta",
+  "cast": ["lola", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, el autobús del pueblo se para en mitad de la cuesta. Cinco minutos exactos."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... Fidel ha vuelto a parar. Justo debajo de nuestro cable.", "bubble": "¡OTRA VEZ!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "text": "Pepe, apunta. Seis y diez. Motor encendido. Puertas cerradas.", "bubble": "APUNTA"},
+    {"who": "pepe", "to": "lola", "text": "Y no mira la carretera. Mira el móvil. Y sonríe.", "bubble": "¡SONRÍE!", "react": ["lola"]},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "Y mueve los labios. Le está hablando a alguien. Muy bajito.", "bubble": "¡BAJITO!"},
+    {"who": "rosi", "text": "Tercer día igual. Esto es una cita. O un intercambio. O las dos cosas.", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que Fidel tiene una vida secreta en mitad de la cuesta!!", "bubble": "¡VIDA SECRETA!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Lola baja volando hasta la ventanilla. Y escucha."},
+    {"who": "lola", "to": "rosi", "text": "Chicas... está mandando audios. Al grupo del pueblo.", "bubble": "¡AUDIOS!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "text": "Claro. Mitad de la cuesta. El único sitio del pueblo con cobertura."},
+    {"who": "lola", "text": "Y los audios dicen quién ha subido, quién ha bajado... y con quién.", "bubble": "¡CON QUIÉN!"},
+    {"who": "pepe", "text": "O sea, que el más chismoso del pueblo... es el autobús. Competencia desleal."}
+  ],
+  "outro": "¿En tu pueblo también hay un Fidel?"
+}

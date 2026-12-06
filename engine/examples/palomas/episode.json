@@ -1,155 +1,154 @@
 {
- "title": "La casa de Amparo amanece AZUL… en el pueblo blanco",
+ "title": "El autobús para 5 minutos en mitad de la cuesta… cada tarde",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "toni",
-  "carmen"
+  "lola",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En un pueblo blanco, que una casa amanezca azul es noticia nacional.",
+   "text": "Cada tarde, el autobús del pueblo se para en mitad de la cuesta. Cinco minutos exactos.",
    "at": 0.35,
-   "dur": 3.836
+   "dur": 4.901
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni... la casa de la Amparo ha amanecido azul. Azul entera.",
-   "at": 4.716,
-   "dur": 2.993,
-   "to": "toni",
+   "text": "Rosi... Fidel ha vuelto a parar. Justo debajo de nuestro cable.",
+   "at": 5.781,
+   "dur": 2.979,
+   "to": "rosi",
    "bubble": {
-    "text": "¡AZUL!",
-    "over": "toni"
+    "text": "¡OTRA VEZ!",
+    "over": "rosi"
    },
    "react": [
-    "toni"
+    "rosi"
    ]
   },
   {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Carmen, dice Paco que la Amparo ha perdido la cabeza con la brocha.",
-   "at": 8.239,
-   "dur": 3.47,
-   "to": "carmen",
-   "bubble": {
-    "text": "¿LA CABEZA?",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues a mí me han dicho que es una señal. Para un amante.",
-   "at": 11.889,
-   "dur": 3.014,
-   "to": "paco",
+   "text": "Pepe, apunta. Seis y diez. Motor encendido. Puertas cerradas.",
+   "at": 8.941,
+   "dur": 3.302,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UN AMANTE!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "toni"
-   ]
+    "text": "APUNTA",
+    "over": "pepe"
+   }
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿La Amparo? ¡Si solo sale para ir al bingo!",
-   "at": 15.083,
-   "dur": 2.123
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Y el del bar compró ayer cinco botes de pintura azul...",
-   "at": 17.736,
-   "dur": 2.853,
-   "to": "carmen",
+   "text": "Y no mira la carretera. Mira el móvil. Y sonríe.",
+   "at": 12.423,
+   "dur": 2.802,
+   "to": "lola",
    "bubble": {
-    "text": "¡SOSPECHOSO!",
-    "over": "carmen"
+    "text": "¡SONRÍE!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Y mueve los labios. Le está hablando a alguien. Muy bajito.",
+   "at": 15.755,
+   "dur": 2.92,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡BAJITO!",
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Tercer día igual. Esto es una cita. O un intercambio. O las dos cosas.",
+   "at": 18.854,
+   "dur": 3.668,
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que se fugan juntos y van a pintar todo el pueblo de azul!!",
-   "at": 20.919,
-   "dur": 3.249,
+   "text": "¡¡Que Fidel tiene una vida secreta en mitad de la cuesta!!",
+   "at": 22.852,
+   "dur": 2.957,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "carmen"
+    "text": "¡VIDA SECRETA!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "toni"
+    "lola",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la Amparo sale al balcón, con un papel en la mano.",
-   "at": 24.348,
-   "dur": 3.072
+   "text": "Lola baja volando hasta la ventanilla. Y escucha.",
+   "at": 25.99,
+   "dur": 2.752
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Dice que la receta de la cal ponía: una pizca de añil.",
-   "at": 27.6,
-   "dur": 2.891
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Y ella qué ha echado?",
-   "at": 30.671,
-   "dur": 1.331,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Un kilo. Ha leído un kilo. Y el bar, igual.",
-   "at": 32.181,
-   "dur": 2.29,
-   "to": "carmen",
+   "text": "Chicas... está mandando audios. Al grupo del pueblo.",
+   "at": 28.922,
+   "dur": 2.658,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UN KILO!",
-    "over": "carmen"
+    "text": "¡AUDIOS!",
+    "over": "rosi"
    },
    "react": [
-    "carmen",
-    "toni"
+    "rosi",
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues por fin. Diez años con gafas de sol en este pueblo... y hoy me las quito.",
-   "at": 34.651,
-   "dur": 3.874
+   "text": "Claro. Mitad de la cuesta. El único sitio del pueblo con cobertura.",
+   "at": 31.76,
+   "dur": 3.635
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y los audios dicen quién ha subido, quién ha bajado... y con quién.",
+   "at": 35.574,
+   "dur": 3.163,
+   "bubble": {
+    "text": "¡CON QUIÉN!",
+    "over": "lola"
+   }
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "O sea, que el más chismoso del pueblo... es el autobús. Competencia desleal.",
+   "at": 38.918,
+   "dur": 4.244
   }
  ],
  "outro": {
-  "text": "¿Tú de qué color habrías pintado la casa?",
-  "at": 38.905
+  "text": "¿En tu pueblo también hay un Fidel?",
+  "at": 43.542
  },
- "duration": 42.45
+ "duration": 46.72
 }
