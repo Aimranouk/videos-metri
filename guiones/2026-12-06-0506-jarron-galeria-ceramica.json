@@ -1,0 +1,21 @@
+{
+  "format": "chat",
+  "title": "El jarrón torcido de Herminia aparece en una galería… a 900 €",
+  "group": "Cerámica los Jueves 🏺",
+  "theme": "chicle",
+  "members": [{"name": "Chari", "color": "#c2255c", "voz": "mujer"}, {"name": "Bruno", "color": "#0b7285", "voz": "chico"}, {"name": "Herminia", "color": "#e67700", "voz": "abuela"}],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, nueve y tres de la noche. Alguien manda una foto al grupo de cerámica."},
+    {"who": "Chari", "text": "¿Ese es el jarrón torcido de Herminia? Está en una galería del centro."},
+    {"who": "Bruno", "text": "Imposible. Ese jarrón parecía una berenjena con pena."},
+    {"who": "Chari", "text": "Pues tiene foco, pedestal y cartelito. Pone «Melancolía número tres».", "react": ["Bruno"]},
+    {"who": "Bruno", "text": "Seguro que la profe lo ha vendido sin decirle nada a nadie."},
+    {"who": "Chari", "text": "He entrado a preguntar el precio. Sentaos."},
+    {"who": "Chari", "mode": "shout", "text": "¡Novecientos euros! ¡Y ya tiene el punto rojo de vendido!", "react": ["Bruno"]},
+    {"who": "Bruno", "text": "Hay que avisar a Herminia antes de que se entere por otro lado."},
+    {"who": "Herminia", "text": "Ya me he enterado, cariño. El cartelito lo escribí yo.", "react": ["Chari", "Bruno"]},
+    {"who": "Herminia", "mode": "deleted", "text": "Lo de «Melancolía» se me ocurrió en el autobús."},
+    {"who": "Herminia", "text": "El jueves no vengo. Tengo encargadas dos berenjenas más."}
+  ],
+  "outro": "¿Tú pagarías novecientos euros por el jarrón de Herminia?"
+}
