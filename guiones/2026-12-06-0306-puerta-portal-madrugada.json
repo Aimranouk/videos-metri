@@ -1,0 +1,21 @@
+{
+  "format": "chat",
+  "title": "A las 4 de la madrugada se llevan la puerta del portal",
+  "group": "Vecinos Almendro 12 🔑",
+  "theme": "menta",
+  "members": [{"name": "Amparo", "color": "#d9480f", "voz": "abuela"}, {"name": "Iker", "color": "#1c7ed6", "voz": "chico"}, {"name": "Ramón", "color": "#5f3dc4", "voz": "hombre"}],
+  "lines": [
+    {"who": "narrador", "text": "Las cuatro y doce de la madrugada. Un camión aparca en el portal sin avisar a nadie."},
+    {"who": "Amparo", "text": "Despertad. Hay dos hombres sacando cosas del portal a oscuras."},
+    {"who": "Iker", "text": "Será el del primero A, que se va sin pagar la derrama."},
+    {"who": "Amparo", "text": "Se han llevado el felpudo. Y el espejo del ascensor.", "react": ["Iker"]},
+    {"who": "Iker", "text": "Y ahora el buzón entero. Con nuestras cartas dentro.", "react": ["Amparo"]},
+    {"who": "Amparo", "mode": "shout", "text": "¡Se están llevando la puerta del portal!", "react": ["Iker"]},
+    {"who": "Iker", "text": "Llamo a Ramón, que para algo es el presidente."},
+    {"who": "Ramón", "text": "Tranquilos, que no es ningún robo. Es la reforma del portal."},
+    {"who": "Amparo", "text": "¿Qué reforma? Yo no he votado ninguna reforma."},
+    {"who": "Ramón", "text": "Sí, Amparo. Votaste que sí para que acabara antes la reunión.", "react": ["Iker"]},
+    {"who": "Ramón", "text": "Viene en el acta de marzo. Página doce. La que no lee nadie."}
+  ],
+  "outro": "¿Tú te lees las actas de tu comunidad?"
+}
