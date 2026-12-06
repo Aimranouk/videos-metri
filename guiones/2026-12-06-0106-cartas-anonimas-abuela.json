@@ -1,0 +1,22 @@
+{
+  "format": "chat",
+  "title": "Las cartas anónimas de la abuela",
+  "group": "Familia Peña 🎄",
+  "theme": "noche",
+  "members": [{"name": "Abuela Pura", "color": "#c2410c", "voz": "abuela"}, {"name": "Lorena", "color": "#7c3aed", "voz": "mujer"}, {"name": "Sergio", "color": "#0e9f6e", "voz": "chico"}],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la familia sabía quién mandaba las cartas... hasta esta noche."},
+    {"who": "Abuela Pura", "text": "Tercera carta anónima este mes. Pone: SÉ LO QUE HICISTE EN NOCHEBUENA.", "react": ["Sergio"]},
+    {"who": "Sergio", "text": "Abuela... ¿y qué hiciste en Nochebuena?"},
+    {"who": "Abuela Pura", "text": "Nada. Cambié el pavo por pollo y nadie se dio cuenta."},
+    {"who": "Lorena", "text": "Tranquila, que investigo yo. Sobre azul, sello de abeto y letra de zurdo."},
+    {"who": "Lorena", "text": "Y en esta familia el único zurdo es Sergio.", "react": ["Abuela Pura"]},
+    {"who": "Sergio", "mode": "shout", "text": "¡¿Yo?! ¡Si no sé ni dónde se compran los sellos!"},
+    {"who": "Lorena", "text": "Además, el sobre huele a lavanda. Como el armario de la abuela."},
+    {"who": "Abuela Pura", "mode": "deleted", "text": "Bueno, la lavanda la usa medio barrio."},
+    {"who": "Sergio", "text": "Abuela... ¿acabas de borrar un mensaje?", "react": ["Lorena"]},
+    {"who": "Abuela Pura", "text": "Vale, las mandé yo. Si no, no venís ninguno a cenar."},
+    {"who": "Abuela Pura", "text": "Nochebuena en mi casa a las nueve. Y el pavo vuelve a ser pollo."}
+  ],
+  "outro": "¿Tú habrías pillado a la abuela?"
+}
