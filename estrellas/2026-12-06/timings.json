@@ -1,0 +1,94 @@
+{
+ "duration": 35.8,
+ "lines": [
+  {
+   "who": "ambar",
+   "mode": "shout",
+   "text": "¡¡El muñequito verde se ha escapado del semáforo!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 2.419
+  },
+  {
+   "who": "narrador",
+   "text": "Tres de la madrugada. Un cruce cualquiera. Aquí nadie pega ojo.",
+   "gap": 0.1,
+   "at": 2.669,
+   "dur": 3.456
+  },
+  {
+   "who": "fermin",
+   "text": "Yo lo vi saltar hace una hora. Corriendo, como siempre... pero hacia fuera.",
+   "gap": 0.1,
+   "at": 6.225,
+   "dur": 4.178
+  },
+  {
+   "who": "cono",
+   "text": "Dicen que se ha ido con la muñequita de falda del cruce de enfrente.",
+   "gap": 0.1,
+   "at": 10.503,
+   "dur": 3.47
+  },
+  {
+   "who": "ambar",
+   "mode": "whisper",
+   "text": "Por eso últimamente cruzaba tan deprisa... y parpadeando.",
+   "gap": 0.1,
+   "at": 14.073,
+   "dur": 3.166
+  },
+  {
+   "who": "roja",
+   "mode": "shout",
+   "text": "¡¡Veinte años en el mismo poste... y se me va con una de falda!!",
+   "gap": 0.1,
+   "at": 17.339,
+   "dur": 3.2
+  },
+  {
+   "who": "ambar",
+   "mode": "shout",
+   "text": "¡¡Que alguien mire el paso de cebra!!",
+   "gap": 0.35,
+   "at": 20.639,
+   "dur": 1.697
+  },
+  {
+   "who": "verdi",
+   "text": "¡Que no me he fugado! Es que Doña Púa cruza muy despacito.",
+   "gap": 0.15,
+   "at": 22.686,
+   "dur": 3.243
+  },
+  {
+   "who": "fermin",
+   "mode": "whisper",
+   "text": "Una hora... para seis rayas.",
+   "gap": 0.2,
+   "at": 26.079,
+   "dur": 1.748
+  },
+  {
+   "who": "pua",
+   "text": "Ay, hijo, gracias. ¡Uy! Que me he dejado el monedero.",
+   "gap": 0.15,
+   "at": 28.026,
+   "dur": 2.773
+  },
+  {
+   "who": "verdi",
+   "mode": "shout",
+   "text": "¡¡Otra vez no!!",
+   "gap": 0.35,
+   "at": 30.949,
+   "dur": 0.95
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú la habrías vuelto a cruzar?",
+   "at": 32.249,
+   "dur": 1.749
+  }
+ ]
+}
