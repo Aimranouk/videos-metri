@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La fuente de la rotonda amanece roja… y Fermín, con pancarta",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["paco", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Ocho de la mañana. La fuente de la rotonda amaneció roja. Roja de verdad."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... la fuente echa vino. Vino tinto del bueno.", "bubble": "¡VINO!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "text": "Dicen que es Fermín, el del bar. Anoche cerró llorando.", "bubble": "¡FERMÍN!"},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Lo ha dejado la Juani. Y ha tirado todo el vino a la fuente.", "bubble": "¡LO HA DEJADO!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "La Juani salió anoche con maleta. Y no ha vuelto.", "bubble": "¡CON MALETA!"},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Se ha ido con el del camión de los refrescos. Fijo.", "bubble": "¡FIJO!", "react": ["pepe", "paco"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Y Fermín está en mitad de la rotonda con una pancarta gigante!!", "bubble": "¡PANCARTA!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Entonces Fermín desplegó la pancarta. Ponía: «¡ES NIÑA!»."},
+    {"who": "mari", "text": "¿Niña? ¿Fermín va a ser padre? ¡Si tiene sesenta años!", "bubble": "¡¿PADRE?!"},
+    {"who": "paco", "to": "mari", "text": "Abuelo, Mari. La Juani se fue al hospital con la hija.", "bubble": "¡ABUELO!", "react": ["mari", "pepe"]},
+    {"who": "paco", "to": "pepe", "text": "Y lo de la fuente es colorante rosa. Se le fue la mano.", "bubble": "¡ROSA!"},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Pues yo me he bebido medio pilón. Y sabe a fresa.", "bubble": "¡A FRESA!", "react": ["paco", "mari"]}
+  ],
+  "outro": "¿Tú también habrías dado por hecho que la Juani se había fugado?"
+}
