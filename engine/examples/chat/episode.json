@@ -1,5 +1,5 @@
 {
- "title": "Martín dibuja a «una señora escondida en el trastero»",
+ "title": "El portero de 71 años para todos los penaltis… y nadie sabe cómo",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 21:14. Alguien sube al grupo de padres el dibujo de un niño.",
+   "text": "Domingo, 13:02. Benito, setenta y un años, acaba de parar su penalti número doce.",
    "at": 0.35,
-   "dur": 4.451
+   "dur": 5.376
   },
   {
-   "who": "Susana",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Mirad lo que ha dibujado Martín: «Mi papá esconde a una señora en el trastero».",
-   "at": 5.531,
-   "dur": 4.117,
+   "text": "Doce de doce. Esto no es normal. Aquí hay algo raro.",
+   "at": 6.456,
+   "dur": 2.707
+  },
+  {
+   "who": "Rubén",
+   "mode": "normal",
+   "text": "Desde que lleva esas gafas nuevas no se le escapa ni uno.",
+   "at": 9.893,
+   "dur": 3.116,
    "react": [
-    "Álex"
+    "Toñi"
    ]
   },
   {
-   "who": "Álex",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Pues cuadra. Su padre baja al trastero cada noche con un táper.",
-   "at": 10.378,
-   "dur": 3.669
+   "text": "¿Y si tienen una cámara? ¿Y si alguien le chiva por dónde van?",
+   "at": 13.739,
+   "dur": 3.264
   },
   {
-   "who": "Susana",
-   "mode": "normal",
-   "text": "¿Con comida? ¿La tiene ahí viviendo?",
-   "at": 14.778,
-   "dur": 1.92
-  },
-  {
-   "who": "Álex",
+   "who": "Rubén",
    "mode": "deleted",
-   "text": "Yo digo que es su ex. La de las uñas largas.",
-   "at": 17.428,
-   "dur": 2.496
+   "text": "Yo creo que entrena de noche con un dron.",
+   "at": 17.733,
+   "dur": 2.265
   },
   {
-   "who": "Susana",
+   "who": "Rubén",
    "mode": "normal",
-   "text": "Y anoche se oía a una mujer cantando rancheras. A las dos de la mañana.",
-   "at": 20.654,
-   "dur": 4.006
+   "text": "Y el árbitro le guiña el ojo antes de cada penalti. Lo he visto.",
+   "at": 20.729,
+   "dur": 3.318
   },
   {
-   "who": "Álex",
+   "who": "Toñi",
    "mode": "shout",
-   "text": "¡Acabo de ver una peluca rubia en su contenedor!",
-   "at": 25.539,
-   "dur": 2.589,
+   "text": "¡Que el árbitro es su cuñado! ¡Tienen una red de apuestas!",
+   "at": 24.926,
+   "dur": 2.706,
    "react": [
-    "Susana"
+    "Rubén"
    ]
   },
   {
-   "who": "Susana",
+   "who": "Benito",
    "mode": "normal",
-   "text": "Llamo a su mujer ahora mismo.",
-   "at": 28.859,
-   "dur": 1.661
-  },
-  {
-   "who": "Seño Inma",
-   "mode": "normal",
-   "text": "Quietos. La señora del trastero es la Mamá Noel de la función de Navidad.",
-   "at": 31.25,
-   "dur": 3.66,
+   "text": "Os estoy leyendo. Las gafas son de mi nieta. De cerca. No veo nada.",
+   "at": 28.362,
+   "dur": 4.163,
    "react": [
-    "Susana",
-    "Álex"
+    "Toñi",
+    "Rubén"
    ]
   },
   {
-   "who": "Seño Inma",
+   "who": "Benito",
    "mode": "normal",
-   "text": "Y es él. Lleva un mes ensayando a escondidas para que Martín no le pille.",
-   "at": 35.64,
-   "dur": 3.576
+   "text": "Como no veo, me quedo quieto en el centro. Y todos me la tiran al centro.",
+   "at": 33.255,
+   "dur": 4.26
   },
   {
-   "who": "Seño Inma",
+   "who": "Benito",
    "mode": "normal",
-   "text": "Y como sois tan rápidos con los chismes, los dos hacéis de reno. Ensayo el jueves.",
-   "at": 39.946,
-   "dur": 4.338
+   "text": "Porque les da pena tirársela a un abuelo. Y mi cuñado guiña porque tiene un tic.",
+   "at": 38.245,
+   "dur": 4.719
+  },
+  {
+   "who": "Rubén",
+   "mode": "normal",
+   "text": "O sea, que el secreto es dar pena. El sábado voy en muletas.",
+   "at": 43.694,
+   "dur": 3.169
   }
  ],
  "outro": {
-  "text": "¿Tú habrías llamado a su mujer?",
-  "at": 44.664
+  "text": "¿Tú le tirarías el penalti al abuelo?",
+  "at": 47.243
  },
- "duration": 47.57,
- "group": "Padres 2ºA Colegio Los Pinos 🎒",
- "theme": "noche",
+ "duration": 50.6,
+ "group": "Veteranos F.S. Las Moreras ⚽",
+ "theme": "menta",
  "members": [
   {
-   "name": "Susana",
-   "color": "#e0457a",
+   "name": "Toñi",
+   "color": "#d9481c",
    "voz": "mujer"
   },
   {
-   "name": "Álex",
+   "name": "Rubén",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "chico"
   },
   {
-   "name": "Seño Inma",
-   "color": "#1f8f6a",
-   "voz": "chica"
+   "name": "Benito",
+   "color": "#7a3fc4",
+   "voz": "abuelo"
   }
  ]
 }
