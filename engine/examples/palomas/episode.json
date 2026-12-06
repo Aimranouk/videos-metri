@@ -1,142 +1,154 @@
 {
- "title": "El señor de las migas lleva 3 días sin venir al parque",
+ "title": "La frutera le mete un tomate de más a Anselmo… cada día",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "pepe",
-  "toni"
+  "lola",
+  "mari",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres días. Tres días sin migas en el parque. Algo pasaba.",
+   "text": "Este chisme empezó con un tomate. Y acabó con el mercado cerrado.",
    "at": 0.35,
-   "dur": 3.221
+   "dur": 3.648
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe... Don Bautista no ha venido. Ni ayer, ni anteayer.",
-   "at": 4.101,
-   "dur": 2.882,
-   "to": "pepe",
+   "text": "Mari... la frutera le mete un tomate de más a Anselmo. Cada día.",
+   "at": 4.528,
+   "dur": 3.171,
+   "to": "mari",
    "bubble": {
-    "text": "¡NI MIGAS!",
-    "over": "pepe"
+    "text": "¡DE MÁS!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Siete días seguidos. Los he contado yo desde el toldo.",
+   "at": 7.879,
+   "dur": 2.738,
+   "to": "lola",
+   "bubble": {
+    "text": "¡SIETE!",
+    "over": "lola"
+   }
+  },
+  {
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni, dicen que Bautista se ha echado novia. Y ella odia las palomas.",
-   "at": 7.513,
-   "dur": 3.911,
-   "to": "toni",
+   "text": "Eso es amor, Rosi. Un tomate al día es un te quiero.",
+   "at": 11.147,
+   "dur": 2.616,
+   "to": "rosi",
    "bubble": {
-    "text": "¿NOVIA?",
-    "over": "toni"
+    "text": "¡AMOR!",
+    "over": "rosi"
    },
    "react": [
-    "toni"
+    "rosi"
    ]
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Peor. Le han visto en el parque de arriba. Con una bolsa de pan.",
-   "at": 11.604,
-   "dur": 2.962,
-   "to": "paco",
+   "text": "Pues hoy le ha metido un melón. Eso ya es pedida de mano.",
+   "at": 13.943,
+   "dur": 2.901,
+   "to": "lola",
    "bubble": {
-    "text": "¡TRAICIÓN!",
-    "over": "paco"
+    "text": "¡PEDIDA!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "pepe"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Y a quién se la da? ¿A los patos del estanque?",
-   "at": 14.747,
-   "dur": 2.411
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "A las palomas de arriba. Las de cuello brillante. Las pijas.",
-   "at": 17.337,
-   "dur": 3.014
-  },
-  {
-   "who": "paco",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Nos ha cambiado por palomas con mechas!!",
-   "at": 20.681,
-   "dur": 2.042,
+   "text": "¡¡Y ha colgado un cartel: cerrado por amor!! ¡Se fugan juntos!",
+   "at": 17.174,
+   "dur": 3.069,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "paco"
+    "text": "¡SE FUGAN!",
+    "over": "rosi"
    },
    "react": [
-    "pepe",
-    "toni"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces, a lo lejos, apareció Don Bautista. Con su bolsa. Como siempre.",
-   "at": 22.904,
-   "dur": 4.075
+   "text": "A la mañana siguiente, Anselmo sube la persiana. Con delantal.",
+   "at": 20.423,
+   "dur": 3.352
   },
   {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Paco... se ha sentado en el banco nuevo. El que han puesto allí.",
-   "at": 27.508,
-   "dur": 3.004,
-   "to": "paco",
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "O sea, que ha venido todos los días... y lo estábamos esperando en una papelera.",
-   "at": 30.693,
-   "dur": 4.259,
+   "text": "Era un traspaso. Le ha vendido el puesto entero.",
+   "at": 23.956,
+   "dur": 2.352,
+   "to": "mari",
    "bubble": {
-    "text": "¡LA PAPELERA!",
-    "over": "pepe"
+    "text": "¡TRASPASO!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "toni"
+    "mari",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues yo ya le había escrito una carta de despedida. Con faltas.",
-   "at": 35.131,
-   "dur": 3.237
+   "text": "Y los tomates eran para que probara el género. Una semana de prueba.",
+   "at": 26.488,
+   "dur": 3.434,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡PRUEBA!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y lo del cartel es amor a la jubilación. Se va a la playa.",
+   "at": 30.102,
+   "dur": 3.171,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡A LA PLAYA!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues qué pena. Yo ya me había comprado pamela para la boda.",
+   "at": 33.452,
+   "dur": 3.006
   }
  ],
  "outro": {
-  "text": "¿Quién tenía la culpa: Bautista o el ayuntamiento?",
-  "at": 38.748
+  "text": "¿Tú también habrías pensado que era una boda?",
+  "at": 36.838
  },
- "duration": 42.76
+ "duration": 40.41
 }
