@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El portero de 71 años para todos los penaltis… y nadie sabe cómo",
+  "group": "Veteranos F.S. Las Moreras ⚽",
+  "theme": "menta",
+  "members": [
+    {"name": "Toñi", "color": "#d9481c", "voz": "mujer"},
+    {"name": "Rubén", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Benito", "color": "#7a3fc4", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 13:02. Benito, setenta y un años, acaba de parar su penalti número doce."},
+    {"who": "Toñi", "text": "Doce de doce. Esto no es normal. Aquí hay algo raro."},
+    {"who": "Rubén", "text": "Desde que lleva esas gafas nuevas no se le escapa ni uno.", "react": ["Toñi"]},
+    {"who": "Toñi", "text": "¿Y si tienen una cámara? ¿Y si alguien le chiva por dónde van?"},
+    {"who": "Rubén", "mode": "deleted", "text": "Yo creo que entrena de noche con un dron."},
+    {"who": "Rubén", "text": "Y el árbitro le guiña el ojo antes de cada penalti. Lo he visto."},
+    {"who": "Toñi", "mode": "shout", "text": "¡Que el árbitro es su cuñado! ¡Tienen una red de apuestas!", "react": ["Rubén"]},
+    {"who": "Benito", "text": "Os estoy leyendo. Las gafas son de mi nieta. De cerca. No veo nada.", "react": ["Toñi", "Rubén"]},
+    {"who": "Benito", "text": "Como no veo, me quedo quieto en el centro. Y todos me la tiran al centro."},
+    {"who": "Benito", "text": "Porque les da pena tirársela a un abuelo. Y mi cuñado guiña porque tiene un tic."},
+    {"who": "Rubén", "text": "O sea, que el secreto es dar pena. El sábado voy en muletas."}
+  ],
+  "outro": "¿Tú le tirarías el penalti al abuelo?"
+}
