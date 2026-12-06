@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La impresora imprime sola cada mañana: «Sé lo que hicisteis»",
+  "group": "Curro 3ª planta 🖨️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Marta", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Nacho", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Agustín", "color": "#c77d12", "voz": "hombre"},
+    {"name": "Encarna", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, siete y cuarto. La impresora de la oficina escupe una hoja que nadie ha mandado."},
+    {"who": "Marta", "text": "¿Quién ha impreso esto? Pone: «SÉ LO QUE HICISTEIS EN LA TERCERA PLANTA»."},
+    {"who": "Nacho", "text": "Es la tercera hoja esta semana. Siempre a las siete. Y nadie ha llegado aún.", "react": ["Marta"]},
+    {"who": "Marta", "text": "Vale, lo confieso. Las seis grapadoras que faltan están en mi cajón."},
+    {"who": "Nacho", "text": "Y yo los viernes ficho a las ocho... desde la cama."},
+    {"who": "Agustín", "text": "Pues yo regaba la planta del jefe con café. Se ha muerto."},
+    {"who": "Marta", "mode": "deleted", "text": "Agustín, esa planta era de plástico."},
+    {"who": "Nacho", "mode": "shout", "text": "¡Que alguien nos vigila desde dentro de la impresora!", "react": ["Marta", "Agustín"]},
+    {"who": "Encarna", "text": "Tranquilos, chiquillos. Las hojas son mías. Imprimo mi novela antes de limpiar.", "react": ["Marta", "Nacho", "Agustín"]},
+    {"who": "Encarna", "text": "Se titula así: «Sé lo que hicisteis en la tercera planta»."},
+    {"who": "Encarna", "text": "Me faltaba el capítulo dos. Gracias por las confesiones, ya lo tengo entero."}
+  ],
+  "outro": "¿Qué confesarías tú si esa hoja saliera en tu oficina?"
+}
