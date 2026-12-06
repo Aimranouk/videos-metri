@@ -1,32 +1,59 @@
 {
- "title": "El telescopio del 7º apunta a la ventana de enfrente",
+ "title": "La del balcón cuelga un número cada tarde… y hoy pone «FIN»",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
   "lola",
-  "mari"
+  "rosi",
+  "toni"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el edificio sabía lo del telescopio del séptimo... hasta esta noche.",
+   "text": "Cuarenta tardes seguidas. Cuarenta números en el mismo balcón. Y hoy, esto.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 3.925
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Lola... Anselmo, el del séptimo, lleva un año mirando por un telescopio.",
-   "at": 4.976,
-   "dur": 3.713,
+   "text": "Rosi... la Remedios del primero cuelga una sábana con un número cada tarde.",
+   "at": 4.805,
+   "dur": 3.773,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡NÚMEROS!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Empezó en el uno. Hoy va por el cuarenta. Eso es una cuenta atrás.",
+   "at": 8.759,
+   "dur": 3.36,
+   "to": "toni",
+   "bubble": {
+    "text": "¡CUARENTA!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Cuarenta días sin hablarse con el marido. Él duerme en el sofá, fijo.",
+   "at": 12.649,
+   "dur": 3.789,
    "to": "lola",
    "bubble": {
-    "text": "¡TELESCOPIO!",
+    "text": "¡EN EL SOFÁ!",
     "over": "lola"
    },
    "react": [
@@ -36,102 +63,103 @@
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Y no apunta a las estrellas. Apunta a la ventana de Celia, la de enfrente.",
-   "at": 8.869,
-   "dur": 3.79,
-   "to": "mari",
+   "text": "Y esta mañana ha subido una caja enorme de la ferretería. Enorme.",
+   "at": 16.618,
+   "dur": 3.617,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Eso es para meter las cosas del marido. Lo manda con su madre.",
+   "at": 20.766,
+   "dur": 3.469,
+   "to": "toni",
    "bubble": {
-    "text": "¡A CELIA!",
-    "over": "mari"
+    "text": "¡CON SU MADRE!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Y apunta cosas en una libreta. Todas las noches, a las once en punto.",
-   "at": 12.839,
-   "dur": 3.626,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Y Celia ha puesto cortinas rojas. Eso es una señal, os lo digo yo.",
-   "at": 16.994,
-   "dur": 3.728,
-   "to": "lola",
-   "bubble": {
-    "text": "¡SEÑAL!",
-    "over": "lola"
-   }
-  },
-  {
-   "who": "lola",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Y esta noche Celia ha sacado otro telescopio!!",
-   "at": 21.053,
-   "dur": 2.411,
+   "text": "¡¡Y la sábana de hoy no tiene número: pone FIN!!",
+   "at": 24.564,
+   "dur": 2.461,
    "bubble": {
-    "text": "¡OTRO!",
-    "over": "lola"
+    "text": "¡FIN!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Mari voló hasta la ventana de Celia. Y vio el cartel.",
-   "at": 23.644,
-   "dur": 2.887
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Pone: caballo a e cinco. Llevan dos años jugando al ajedrez. Por la ventana.",
-   "at": 26.711,
-   "dur": 3.946,
-   "bubble": {
-    "text": "¡AJEDREZ!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Y la libreta? ¿Y las cortinas rojas?",
-   "at": 30.836,
-   "dur": 1.935,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "La libreta, las jugadas. Y las cortinas rojas significan jaque.",
-   "at": 32.951,
-   "dur": 3.345,
-   "to": "paco"
+   "text": "Entonces Remedios salió al balcón, abrió la caja... y puso pinchos antipalomas.",
+   "at": 27.205,
+   "dur": 4.476
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Dos años mirándose cada noche... y lo más romántico que se han dicho es jaque.",
-   "at": 36.476,
-   "dur": 3.943
+   "text": "¿Pinchos? ¿Para nosotras? ¿Y los números qué eran?",
+   "at": 31.861,
+   "dur": 2.444,
+   "bubble": {
+    "text": "¡¿PINCHOS?!",
+    "over": "lola"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Las tardes que alguien le ha manchado la ropa tendida. Cuarenta.",
+   "at": 34.485,
+   "dur": 3.191,
+   "to": "lola",
+   "bubble": {
+    "text": "¡LA ROPA!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "toni"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Cuarenta? Pues yo solo he sido treinta y nueve.",
+   "at": 37.856,
+   "dur": 2.43,
+   "to": "rosi"
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "La cuarenta fui yo, Lola. Y era su sábana buena.",
+   "at": 40.817,
+   "dur": 2.566,
+   "to": "lola",
+   "bubble": {
+    "text": "¡CULPABLE!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "rosi"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías apostado por amor o por ajedrez?",
-  "at": 40.799
+  "text": "¿Quién crees que será la número cuarenta y uno?",
+  "at": 43.762
  },
- "duration": 44.6
+ "duration": 47.55
 }
