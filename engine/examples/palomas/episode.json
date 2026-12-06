@@ -1,165 +1,174 @@
 {
- "title": "La del balcón cuelga un número cada tarde… y hoy pone «FIN»",
+ "title": "La fuente de la rotonda amanece roja… y Fermín, con pancarta",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "rosi",
-  "toni"
+  "paco",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuarenta tardes seguidas. Cuarenta números en el mismo balcón. Y hoy, esto.",
+   "text": "Ocho de la mañana. La fuente de la rotonda amaneció roja. Roja de verdad.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 4.146
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... la Remedios del primero cuelga una sábana con un número cada tarde.",
-   "at": 4.805,
-   "dur": 3.773,
-   "to": "rosi",
+   "text": "Mari... la fuente echa vino. Vino tinto del bueno.",
+   "at": 5.026,
+   "dur": 2.529,
+   "to": "mari",
    "bubble": {
-    "text": "¡NÚMEROS!",
-    "over": "rosi"
+    "text": "¡VINO!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Empezó en el uno. Hoy va por el cuarenta. Eso es una cuenta atrás.",
-   "at": 8.759,
-   "dur": 3.36,
-   "to": "toni",
+   "text": "Dicen que es Fermín, el del bar. Anoche cerró llorando.",
+   "at": 7.735,
+   "dur": 2.752,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CUARENTA!",
-    "over": "toni"
+    "text": "¡FERMÍN!",
+    "over": "pepe"
    }
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Cuarenta días sin hablarse con el marido. Él duerme en el sofá, fijo.",
-   "at": 12.649,
-   "dur": 3.789,
-   "to": "lola",
+   "text": "Lo ha dejado la Juani. Y ha tirado todo el vino a la fuente.",
+   "at": 11.018,
+   "dur": 3.235,
+   "to": "paco",
    "bubble": {
-    "text": "¡EN EL SOFÁ!",
-    "over": "lola"
+    "text": "¡LO HA DEJADO!",
+    "over": "paco"
    },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y esta mañana ha subido una caja enorme de la ferretería. Enorme.",
-   "at": 16.618,
-   "dur": 3.617,
-   "to": "rosi"
+   "text": "La Juani salió anoche con maleta. Y no ha vuelto.",
+   "at": 14.433,
+   "dur": 2.616,
+   "to": "mari",
+   "bubble": {
+    "text": "¡CON MALETA!",
+    "over": "mari"
+   }
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Eso es para meter las cosas del marido. Lo manda con su madre.",
-   "at": 20.766,
-   "dur": 3.469,
-   "to": "toni",
+   "text": "Se ha ido con el del camión de los refrescos. Fijo.",
+   "at": 17.578,
+   "dur": 2.495,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CON SU MADRE!",
-    "over": "toni"
+    "text": "¡FIJO!",
+    "over": "pepe"
    },
    "react": [
-    "toni"
+    "pepe",
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Y la sábana de hoy no tiene número: pone FIN!!",
-   "at": 24.564,
-   "dur": 2.461,
+   "text": "¡¡Y Fermín está en mitad de la rotonda con una pancarta gigante!!",
+   "at": 20.403,
+   "dur": 3.556,
    "bubble": {
-    "text": "¡FIN!",
-    "over": "toni"
+    "text": "¡PANCARTA!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "rosi"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Remedios salió al balcón, abrió la caja... y puso pinchos antipalomas.",
-   "at": 27.205,
-   "dur": 4.476
+   "text": "Entonces Fermín desplegó la pancarta. Ponía: «¡ES NIÑA!».",
+   "at": 24.139,
+   "dur": 3.264
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Pinchos? ¿Para nosotras? ¿Y los números qué eran?",
-   "at": 31.861,
-   "dur": 2.444,
+   "text": "¿Niña? ¿Fermín va a ser padre? ¡Si tiene sesenta años!",
+   "at": 27.583,
+   "dur": 2.635,
    "bubble": {
-    "text": "¡¿PINCHOS?!",
-    "over": "lola"
+    "text": "¡¿PADRE?!",
+    "over": "mari"
    }
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Las tardes que alguien le ha manchado la ropa tendida. Cuarenta.",
-   "at": 34.485,
-   "dur": 3.191,
-   "to": "lola",
+   "text": "Abuelo, Mari. La Juani se fue al hospital con la hija.",
+   "at": 30.397,
+   "dur": 2.836,
+   "to": "mari",
    "bubble": {
-    "text": "¡LA ROPA!",
-    "over": "lola"
+    "text": "¡ABUELO!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "toni"
+    "mari",
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Cuarenta? Pues yo solo he sido treinta y nueve.",
-   "at": 37.856,
-   "dur": 2.43,
-   "to": "rosi"
+   "text": "Y lo de la fuente es colorante rosa. Se le fue la mano.",
+   "at": 33.413,
+   "dur": 2.845,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡ROSA!",
+    "over": "pepe"
+   }
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "La cuarenta fui yo, Lola. Y era su sábana buena.",
-   "at": 40.817,
-   "dur": 2.566,
-   "to": "lola",
+   "text": "Pues yo me he bebido medio pilón. Y sabe a fresa.",
+   "at": 36.789,
+   "dur": 2.847,
+   "to": "paco",
    "bubble": {
-    "text": "¡CULPABLE!",
-    "over": "lola"
+    "text": "¡A FRESA!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "rosi"
+    "paco",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Quién crees que será la número cuarenta y uno?",
-  "at": 43.762
+  "text": "¿Tú también habrías dado por hecho que la Juani se había fugado?",
+  "at": 40.015
  },
- "duration": 47.55
+ "duration": 44.55
 }
