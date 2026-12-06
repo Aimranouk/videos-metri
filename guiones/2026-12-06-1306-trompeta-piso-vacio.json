@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Una trompeta suena cada noche a las 3… en un piso vacío",
+  "group": "Comunidad Calle Olmo 8 🎺",
+  "theme": "chicle",
+  "members": [
+    {"name": "Pili", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Gonzalo", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Doña Visi", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, tres y doce de la madrugada. Por cuarta noche, suena una trompeta en el patio."},
+    {"who": "Pili", "text": "¿Otra vez la trompeta? ¿Quién toca una trompeta a las tres de la mañana?"},
+    {"who": "Gonzalo", "text": "Sale del cuarto. Y siempre la misma canción, la de los toros.", "react": ["Pili"]},
+    {"who": "Pili", "text": "El del cuarto se mudó hace un mes. Ese piso está VACÍO."},
+    {"who": "Gonzalo", "mode": "deleted", "text": "Yo creo que es el fantasma de un torero."},
+    {"who": "Gonzalo", "text": "Pues anoche vi luz en la ventana. Y una sombra con sombrero."},
+    {"who": "Pili", "mode": "shout", "text": "¡Que alguien vive ahí a escondidas! ¡Llamo a la presidenta ahora mismo!", "react": ["Gonzalo"]},
+    {"who": "Doña Visi", "text": "Hija, no llames. La presidenta soy yo. Y la del sombrero, también.", "react": ["Pili", "Gonzalo"]},
+    {"who": "Doña Visi", "text": "Me he comprado el piso del cuarto. Para ensayar sin molestaros."},
+    {"who": "Doña Visi", "text": "Ochenta y cuatro años y primera trompeta en la orquesta del pueblo."},
+    {"who": "Gonzalo", "text": "Visi, guapa... ¿y por qué a las tres de la mañana?"},
+    {"who": "Doña Visi", "text": "Porque a esa hora dormíais. Y Pili, el sábado tocas el bombo conmigo."}
+  ],
+  "outro": "¿Tú te apuntarías a tocar el bombo con Visi?"
+}
