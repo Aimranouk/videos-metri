@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El señor de las migas lleva 3 días sin venir al parque",
+  "mood": "atardecer",
+  "barrio": "el-parque",
+  "cast": ["paco", "pepe", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Tres días. Tres días sin migas en el parque. Algo pasaba."},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Pepe... Don Bautista no ha venido. Ni ayer, ni anteayer.", "bubble": "¡NI MIGAS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Toni, dicen que Bautista se ha echado novia. Y ella odia las palomas.", "bubble": "¿NOVIA?", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "text": "Peor. Le han visto en el parque de arriba. Con una bolsa de pan.", "bubble": "¡TRAICIÓN!", "react": ["paco", "pepe"]},
+    {"who": "pepe", "text": "¿Y a quién se la da? ¿A los patos del estanque?"},
+    {"who": "toni", "text": "A las palomas de arriba. Las de cuello brillante. Las pijas."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Nos ha cambiado por palomas con mechas!!", "bubble": "¡ESCÁNDALO!", "react": ["pepe", "toni"]},
+    {"who": "narrador", "text": "Entonces, a lo lejos, apareció Don Bautista. Con su bolsa. Como siempre."},
+    {"who": "toni", "to": "paco", "mode": "whisper", "text": "Paco... se ha sentado en el banco nuevo. El que han puesto allí.", "react": ["paco"]},
+    {"who": "pepe", "text": "O sea, que ha venido todos los días... y lo estábamos esperando en una papelera.", "bubble": "¡LA PAPELERA!", "react": ["paco", "toni"]},
+    {"who": "paco", "text": "Pues yo ya le había escrito una carta de despedida. Con faltas."}
+  ],
+  "outro": "¿Quién tenía la culpa: Bautista o el ayuntamiento?"
+}
