@@ -1,0 +1,23 @@
+{
+  "format": "palomas",
+  "title": "La pastelera de la calle Mayor cuelga «CERRADO POR AMOR»",
+  "mood": "manana",
+  "barrio": "calle-mayor",
+  "cast": ["paco", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Nueve de la mañana. La pastelería de Puri, cerrada. Por primera vez en treinta años."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... hay un cartel en la puerta. Pone: cerrado por amor.", "bubble": "¡POR AMOR!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen, que Puri se ha enamorado. Y ha cerrado de golpe.", "bubble": "¡ENAMORADA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Del cartero. Seguro. Le guardaba siempre la napolitana más grande.", "bubble": "¡EL CARTERO!"},
+    {"who": "paco", "to": "mari", "text": "Y ayer el cartero no repartió. Yo no digo nada. Pero no repartió.", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Se han fugado. Con el carrito de las cartas y todo.", "bubble": "¡FUGADOS!"},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que Puri se casa con el cartero en una isla y no vuelve!!", "bubble": "¡SE CASA!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "En ese momento, Puri sube la persiana. Con un bol tapado con un trapo."},
+    {"who": "mari", "to": "paco", "text": "Paco... se lo está diciendo a la panadera. Amor es su masa madre.", "bubble": "¡MASA MADRE!", "react": ["paco", "carmen"]},
+    {"who": "paco", "text": "Lleva diez años con ella. Y esta mañana no ha subido. Está de luto."},
+    {"who": "carmen", "text": "Ya... pues yo le he dicho al cartero que la felicite por la boda.", "bubble": "UY"},
+    {"who": "mari", "text": "¿Y qué ha dicho?"},
+    {"who": "carmen", "text": "Que sí quiere.", "bubble": "¡SÍ QUIERE!", "react": ["paco", "mari"]}
+  ],
+  "outro": "¿Le das una oportunidad al cartero?"
+}
