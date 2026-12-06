@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La frutera le mete un tomate de más a Anselmo… cada día",
+  "mood": "manana",
+  "barrio": "el-mercado",
+  "cast": ["lola", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme empezó con un tomate. Y acabó con el mercado cerrado."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... la frutera le mete un tomate de más a Anselmo. Cada día.", "bubble": "¡DE MÁS!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Siete días seguidos. Los he contado yo desde el toldo.", "bubble": "¡SIETE!"},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Eso es amor, Rosi. Un tomate al día es un te quiero.", "bubble": "¡AMOR!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "text": "Pues hoy le ha metido un melón. Eso ya es pedida de mano.", "bubble": "¡PEDIDA!", "react": ["lola", "mari"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Y ha colgado un cartel: cerrado por amor!! ¡Se fugan juntos!", "bubble": "¡SE FUGAN!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "A la mañana siguiente, Anselmo sube la persiana. Con delantal."},
+    {"who": "lola", "to": "mari", "text": "Era un traspaso. Le ha vendido el puesto entero.", "bubble": "¡TRASPASO!", "react": ["mari", "rosi"]},
+    {"who": "mari", "to": "rosi", "text": "Y los tomates eran para que probara el género. Una semana de prueba.", "bubble": "¡PRUEBA!"},
+    {"who": "lola", "to": "rosi", "text": "Y lo del cartel es amor a la jubilación. Se va a la playa.", "bubble": "¡A LA PLAYA!"},
+    {"who": "rosi", "text": "Pues qué pena. Yo ya me había comprado pamela para la boda."}
+  ],
+  "outro": "¿Tú también habrías pensado que era una boda?"
+}
