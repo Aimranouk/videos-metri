@@ -1,5 +1,5 @@
 {
- "title": "Alguien entra al gallinero a las 6 con capucha y una bolsa",
+ "title": "Las cartas anónimas de la abuela",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, seis y dos de la mañana. En el grupo del gallinero, alguien no ha dormido.",
+   "text": "Nadie en la familia sabía quién mandaba las cartas... hasta esta noche.",
    "at": 0.35,
-   "dur": 4.031
+   "dur": 3.707
   },
   {
-   "who": "Merche",
+   "who": "Abuela Pura",
    "mode": "normal",
-   "text": "Acabo de ver a alguien entrar en el gallinero. Con capucha y una bolsa.",
-   "at": 5.111,
-   "dur": 3.754
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Llevamos tres años con doce huevos diarios clavados. Ni uno más, ni uno menos.",
-   "at": 9.595,
-   "dur": 4.311
-  },
-  {
-   "who": "Merche",
-   "mode": "normal",
-   "text": "En el quiosco dicen que alguien compra huevos cada noche. Siempre una docena.",
-   "at": 14.636,
-   "dur": 4.053
-  },
-  {
-   "who": "Dani",
-   "mode": "deleted",
-   "text": "Yo creo que es el cartero. Tiene cara de gallina.",
-   "at": 19.419,
-   "dur": 2.563
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Y mi abuela jura que nuestras gallinas no han puesto un huevo jamás.",
-   "at": 22.713,
-   "dur": 3.416
-  },
-  {
-   "who": "Merche",
-   "mode": "shout",
-   "text": "¡¡¿TRES AÑOS COMIENDO HUEVOS DE OTRO?!!",
-   "at": 27.009,
-   "dur": 1.92,
+   "text": "Tercera carta anónima este mes. Pone: SÉ LO QUE HICISTE EN NOCHEBUENA.",
+   "at": 4.787,
+   "dur": 4.27,
    "react": [
-    "Dani"
+    "Sergio"
    ]
   },
   {
-   "who": "Tío Anselmo",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "Buenos días. El de la capucha soy yo. Y sí, los compro.",
-   "at": 29.659,
-   "dur": 3.292
+   "text": "Abuela... ¿y qué hiciste en Nochebuena?",
+   "at": 9.787,
+   "dur": 1.776
   },
   {
-   "who": "Tío Anselmo",
+   "who": "Abuela Pura",
    "mode": "normal",
-   "text": "Es que no son gallinas, criaturas. Son gallos. Los doce.",
-   "at": 33.68,
-   "dur": 3.422
+   "text": "Nada. Cambié el pavo por pollo y nadie se dio cuenta.",
+   "at": 12.292,
+   "dur": 3.105
   },
   {
-   "who": "Merche",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "¿Y por qué no lo dijiste?",
-   "at": 37.832,
-   "dur": 1.383
+   "text": "Tranquila, que investigo yo. Sobre azul, sello de abeto y letra de zurdo.",
+   "at": 16.127,
+   "dur": 3.856
   },
   {
-   "who": "Tío Anselmo",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "Lo dije el primer día. Pero estabais poniéndoles nombres.",
-   "at": 39.945,
-   "dur": 3.401
+   "text": "Y en esta familia el único zurdo es Sergio.",
+   "at": 20.713,
+   "dur": 2.475,
+   "react": [
+    "Abuela Pura"
+   ]
   },
   {
-   "who": "Tío Anselmo",
+   "who": "Sergio",
+   "mode": "shout",
+   "text": "¡¿Yo?! ¡Si no sé ni dónde se compran los sellos!",
+   "at": 24.068,
+   "dur": 2.069
+  },
+  {
+   "who": "Lorena",
    "mode": "normal",
-   "text": "Por cierto, la cuota del pienso sube. Los huevos están carísimos.",
-   "at": 44.076,
-   "dur": 3.929
+   "text": "Además, el sobre huele a lavanda. Como el armario de la abuela.",
+   "at": 26.867,
+   "dur": 3.221
+  },
+  {
+   "who": "Abuela Pura",
+   "mode": "deleted",
+   "text": "Bueno, la lavanda la usa medio barrio.",
+   "at": 30.818,
+   "dur": 2.298
+  },
+  {
+   "who": "Sergio",
+   "mode": "normal",
+   "text": "Abuela... ¿acabas de borrar un mensaje?",
+   "at": 33.845,
+   "dur": 1.891,
+   "react": [
+    "Lorena"
+   ]
+  },
+  {
+   "who": "Abuela Pura",
+   "mode": "normal",
+   "text": "Vale, las mandé yo. Si no, no venís ninguno a cenar.",
+   "at": 36.467,
+   "dur": 2.95
+  },
+  {
+   "who": "Abuela Pura",
+   "mode": "normal",
+   "text": "Nochebuena en mi casa a las nueve. Y el pavo vuelve a ser pollo.",
+   "at": 40.147,
+   "dur": 3.634
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías dado cuenta de que eran gallos?",
-  "at": 48.385
+  "text": "¿Tú habrías pillado a la abuela?",
+  "at": 44.161
  },
- "duration": 52.12,
- "group": "Gallinero Calle Sauce 🐔",
- "theme": "chicle",
+ "duration": 47.09,
+ "group": "Familia Peña 🎄",
+ "theme": "noche",
  "members": [
   {
-   "name": "Merche",
+   "name": "Abuela Pura",
    "color": "#c2410c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Lorena",
+   "color": "#7c3aed",
    "voz": "mujer"
   },
   {
-   "name": "Dani",
-   "color": "#0e7490",
+   "name": "Sergio",
+   "color": "#0e9f6e",
    "voz": "chico"
-  },
-  {
-   "name": "Tío Anselmo",
-   "color": "#6d28d9",
-   "voz": "abuelo"
   }
  ]
 }
