@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La del balcón cuelga un número cada tarde… y hoy pone «FIN»",
+  "mood": "atardecer",
+  "barrio": "casco-antiguo",
+  "cast": ["lola", "rosi", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Cuarenta tardes seguidas. Cuarenta números en el mismo balcón. Y hoy, esto."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... la Remedios del primero cuelga una sábana con un número cada tarde.", "bubble": "¡NÚMEROS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "Empezó en el uno. Hoy va por el cuarenta. Eso es una cuenta atrás.", "bubble": "¡CUARENTA!"},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Cuarenta días sin hablarse con el marido. Él duerme en el sofá, fijo.", "bubble": "¡EN EL SOFÁ!", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "text": "Y esta mañana ha subido una caja enorme de la ferretería. Enorme."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Eso es para meter las cosas del marido. Lo manda con su madre.", "bubble": "¡CON SU MADRE!", "react": ["toni"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Y la sábana de hoy no tiene número: pone FIN!!", "bubble": "¡FIN!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Entonces Remedios salió al balcón, abrió la caja... y puso pinchos antipalomas."},
+    {"who": "lola", "text": "¿Pinchos? ¿Para nosotras? ¿Y los números qué eran?", "bubble": "¡¿PINCHOS?!"},
+    {"who": "rosi", "to": "lola", "text": "Las tardes que alguien le ha manchado la ropa tendida. Cuarenta.", "bubble": "¡LA ROPA!", "react": ["lola", "toni"]},
+    {"who": "lola", "to": "rosi", "text": "¿Cuarenta? Pues yo solo he sido treinta y nueve."},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "La cuarenta fui yo, Lola. Y era su sábana buena.", "bubble": "¡CULPABLE!", "react": ["lola", "rosi"]}
+  ],
+  "outro": "¿Quién crees que será la número cuarenta y uno?"
+}
