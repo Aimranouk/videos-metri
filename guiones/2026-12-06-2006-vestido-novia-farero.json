@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El farero sube un vestido de novia al faro… cada noche",
+  "mood": "atardecer",
+  "barrio": "el-faro",
+  "cast": ["lola", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie entendía por qué el farero subía un vestido de novia al faro cada noche."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni... lo he visto yo. Blanco, con cola y con velo.", "bubble": "¡DE NOVIA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Pepe, tú que eres detective. Investiga eso ahora mismo.", "bubble": "¡A INVESTIGAR!"},
+    {"who": "pepe", "text": "Pista uno: ayer compró un ramo de flores en el mercadillo.", "bubble": "PISTA UNO"},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Pista dos: anoche cantaba boleros mirando al mar.", "bubble": "¡BOLEROS!", "react": ["lola", "toni"]},
+    {"who": "lola", "text": "Y al faro no sube nadie desde hace un año. Ni una visita."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Se casa con una sirena!! ¡Está clarísimo!", "bubble": "¡UNA SIRENA!", "react": ["lola", "pepe"]},
+    {"who": "narrador", "text": "A la mañana siguiente, el vestido apareció atado a la barandilla del faro."},
+    {"who": "pepe", "text": "Caso resuelto. Es un espantapájaros, para las gaviotas que le roban el bocata.", "bubble": "¡ESPANTAPÁJAROS!", "react": ["lola", "toni"]},
+    {"who": "lola", "to": "pepe", "text": "¿Y los boleros, listo?"},
+    {"who": "pepe", "mode": "whisper", "to": "lola", "text": "Ah, no. Los boleros sí eran para la sirena.", "bubble": "¡OJO!", "react": ["lola", "toni"]}
+  ],
+  "outro": "¿Tú también habrías pensado en boda?"
+}
