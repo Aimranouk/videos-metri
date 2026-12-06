@@ -1,174 +1,161 @@
 {
- "title": "La fuente de la rotonda amanece roja… y Fermín, con pancarta",
+ "title": "Desaparece una teja de casa de Celedonio… cada noche",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "pepe"
+  "rosi",
+  "lola",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ocho de la mañana. La fuente de la rotonda amaneció roja. Roja de verdad.",
+   "text": "En el pueblo nadie duerme. A Celedonio le roban una teja cada noche.",
    "at": 0.35,
-   "dur": 4.146
+   "dur": 3.881
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari... la fuente echa vino. Vino tinto del bueno.",
-   "at": 5.026,
-   "dur": 2.529,
-   "to": "mari",
+   "text": "Lola... lleva cuarenta tejas menos. Ya se le ve el colchón desde aquí.",
+   "at": 4.761,
+   "dur": 3.594,
+   "to": "lola",
    "bubble": {
-    "text": "¡VINO!",
-    "over": "mari"
+    "text": "¡40 TEJAS!",
+    "over": "lola"
    },
    "react": [
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Dicen que es Fermín, el del bar. Anoche cerró llorando.",
-   "at": 7.735,
-   "dur": 2.752,
-   "to": "pepe",
+   "text": "Las vende. Está arruinado. Se lo jugó todo al mus.",
+   "at": 8.536,
+   "dur": 2.64,
+   "to": "carmen",
    "bubble": {
-    "text": "¡FERMÍN!",
-    "over": "pepe"
+    "text": "¡ARRUINADO!",
+    "over": "carmen"
    }
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lo ha dejado la Juani. Y ha tirado todo el vino a la fuente.",
-   "at": 11.018,
-   "dur": 3.235,
-   "to": "paco",
+   "text": "Que no. Su mujer las quita para echarlo de casa poco a poco.",
+   "at": 11.706,
+   "dur": 3.222,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LO HA DEJADO!",
-    "over": "paco"
+    "text": "¡LA MUJER!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "La Juani salió anoche con maleta. Y no ha vuelto.",
-   "at": 14.433,
-   "dur": 2.616,
-   "to": "mari",
+   "text": "Yo he seguido el rastro. Las tejas acaban en el campanario.",
+   "at": 15.108,
+   "dur": 3.184,
+   "to": "lola",
    "bubble": {
-    "text": "¡CON MALETA!",
-    "over": "mari"
+    "text": "¡RASTRO!",
+    "over": "lola"
    }
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Se ha ido con el del camión de los refrescos. Fijo.",
-   "at": 17.578,
-   "dur": 2.495,
-   "to": "pepe",
+   "text": "El cura se está haciendo un chalé. Con piscina. Fijo.",
+   "at": 18.823,
+   "dur": 2.7,
+   "to": "carmen",
    "bubble": {
-    "text": "¡FIJO!",
-    "over": "pepe"
+    "text": "¡UN CHALÉ!",
+    "over": "carmen"
    },
    "react": [
-    "pepe",
-    "paco"
+    "carmen",
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Y Fermín está en mitad de la rotonda con una pancarta gigante!!",
-   "at": 20.403,
-   "dur": 3.556,
+   "text": "¡¡Hay alguien con casco de obra en lo alto del campanario!!",
+   "at": 21.853,
+   "dur": 2.95,
    "bubble": {
-    "text": "¡PANCARTA!",
-    "over": "pepe"
+    "text": "¡CASCO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "rosi",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Fermín desplegó la pancarta. Ponía: «¡ES NIÑA!».",
-   "at": 24.139,
-   "dur": 3.264
+   "text": "Era una cigüeña. Con casco. Y un nido de tres plantas hecho con tejas.",
+   "at": 24.983,
+   "dur": 3.903
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Niña? ¿Fermín va a ser padre? ¡Si tiene sesenta años!",
-   "at": 27.583,
-   "dur": 2.635,
+   "text": "¿Una cigüeña? ¡Si en diciembre están en África!",
+   "at": 29.066,
+   "dur": 2.37,
    "bubble": {
-    "text": "¡¿PADRE?!",
-    "over": "mari"
+    "text": "¡¿CIGÜEÑA?!",
+    "over": "lola"
    }
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Abuelo, Mari. La Juani se fue al hospital con la hija.",
-   "at": 30.397,
-   "dur": 2.836,
-   "to": "mari",
+   "text": "Esta no se va. Dice que con ese ático no se mueve de aquí.",
+   "at": 31.616,
+   "dur": 3.274,
+   "to": "lola",
    "bubble": {
-    "text": "¡ABUELO!",
-    "over": "mari"
+    "text": "¡ÁTICO!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y lo de la fuente es colorante rosa. Se le fue la mano.",
-   "at": 33.413,
-   "dur": 2.845,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡ROSA!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Pues yo me he bebido medio pilón. Y sabe a fresa.",
-   "at": 36.789,
-   "dur": 2.847,
-   "to": "paco",
+   "text": "Diez años en este tejado y a mí no me dan ni una teja. Esto es especulación.",
+   "at": 35.42,
+   "dur": 4.15,
+   "to": "carmen",
    "bubble": {
-    "text": "¡A FRESA!",
-    "over": "paco"
+    "text": "¡ESPECULACIÓN!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías dado por hecho que la Juani se había fugado?",
-  "at": 40.015
+  "text": "¿Tú a quién habrías echado la culpa de las tejas?",
+  "at": 39.95
  },
- "duration": 44.55
+ "duration": 43.73
 }
