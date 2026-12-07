@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien se come los táper del curro… y deja una nota de «gracias»",
+  "group": "Oficina 2ª planta ☕",
+  "theme": "cielo",
+  "members": [
+    {"name": "Rocío", "color": "#e0457a", "voz": "chica"},
+    {"name": "Germán", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Maribel", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Don Anselmo", "color": "#b5651d", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, dos de la tarde. Desaparece otro táper de la nevera de la oficina. Ya van once."},
+    {"who": "Rocío", "text": "¿Quién se ha comido mis macarrones? ¡Tenían mi nombre en la tapa!"},
+    {"who": "Germán", "text": "A mí ayer la tortilla. Y dejaron una nota: «Gracias, campeón».", "react": ["Rocío"]},
+    {"who": "Maribel", "text": "Pues a mí me devolvieron el táper fregado. Y con una flor dentro.", "react": ["Rocío", "Germán"]},
+    {"who": "Rocío", "text": "Esto es alguien de dentro. He puesto una cámara en la nevera."},
+    {"who": "Germán", "mode": "deleted", "text": "Yo apuesto por la de contabilidad, que siempre está a dieta."},
+    {"who": "Maribel", "text": "Germán, que lo hemos leído todos."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¡La cámara lo ha pillado y es Don Anselmo!!", "react": ["Germán", "Maribel"]},
+    {"who": "narrador", "text": "Silencio total en el grupo. Hasta que escribe el jefe."},
+    {"who": "Don Anselmo", "text": "Mi mujer me tiene a acelgas desde septiembre. Y vosotros cocináis de lujo."},
+    {"who": "Don Anselmo", "text": "Por cierto, Germán: la de contabilidad es mi mujer. Ya se lo he enseñado."}
+  ],
+  "outro": "¿Tú denunciarías al jefe o le pedirías que te pague la comida?"
+}
