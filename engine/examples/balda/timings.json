@@ -1,0 +1,100 @@
+{
+ "duration": 40.33,
+ "lines": [
+  {
+   "who": "tilde",
+   "mode": "shout",
+   "text": "¡¡El diccionario lleva tres noches durmiendo en Novela Romántica!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 3.229
+  },
+  {
+   "who": "narrador",
+   "text": "Biblioteca municipal, tres de la madrugada. Aquí no lee nadie... pero se cotillea.",
+   "gap": 0.1,
+   "at": 3.479,
+   "dur": 4.501
+  },
+  {
+   "who": "enciclopedia",
+   "mode": "whisper",
+   "text": "Y anoche le vi abierto... por la A. De amor.",
+   "gap": 0.1,
+   "at": 8.08,
+   "dur": 2.352
+  },
+  {
+   "who": "atlas",
+   "text": "Dicen que se fuga con Rosa Pasión. A la sección de Viajes.",
+   "gap": 0.1,
+   "at": 10.533,
+   "dur": 3.472
+  },
+  {
+   "who": "tilde",
+   "mode": "shout",
+   "text": "¡¿Con Rosa Pasión?! ¡¿La del señor sin camiseta en la portada?!",
+   "gap": 0.1,
+   "at": 14.105,
+   "dur": 2.891
+  },
+  {
+   "who": "rosa",
+   "text": "¡Pero si en tres noches solo me ha dicho palabras sueltas!",
+   "gap": 0.15,
+   "at": 17.096,
+   "dur": 3.072
+  },
+  {
+   "who": "diccionario",
+   "text": "Señoras, que no estoy enamorado. Me han puesto de sujetalibros.",
+   "gap": 0.1,
+   "at": 20.318,
+   "dur": 3.74
+  },
+  {
+   "who": "diccionario",
+   "text": "Cada noche desaparece una novela... y la balda se cae.",
+   "gap": 0.1,
+   "at": 24.157,
+   "dur": 3.205
+  },
+  {
+   "who": "tilde",
+   "mode": "whisper",
+   "text": "¿Y quién se las lleva?",
+   "gap": 0.25,
+   "at": 27.463,
+   "dur": 1.138
+  },
+  {
+   "who": "diccionario",
+   "text": "Ladrona. Dícese de la que esconde doce novelas dentro del tomo P.",
+   "gap": 0.15,
+   "at": 28.851,
+   "dur": 3.831
+  },
+  {
+   "who": "enciclopedia",
+   "mode": "shout",
+   "text": "¡¡Es documentación!!",
+   "gap": 0.3,
+   "at": 32.832,
+   "dur": 1.238
+  },
+  {
+   "who": "enciclopedia",
+   "text": "Por cierto... ¿alguien tiene la cuarta parte?",
+   "gap": 0.35,
+   "at": 34.37,
+   "dur": 2.421
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú la habrías delatado?",
+   "at": 37.141,
+   "dur": 1.387
+  }
+ ]
+}
