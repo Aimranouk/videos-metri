@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La socorrista sube a su silla cada mañana… en pleno diciembre",
+  "mood": "manana",
+  "barrio": "paseo-maritimo",
+  "cast": ["carmen", "paco", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Diciembre. Playa vacía. Y la socorrista, en su silla, a las ocho en punto."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... Noelia no vigila el mar. Vigila a un hombre.", "bubble": "¡A UN HOMBRE!", "react": ["paco"]},
+    {"who": "paco", "to": "carmen", "mode": "whisper", "text": "Carmen, dicen que el hombre es su ex. Y se baña cada mañana.", "bubble": "¡SU EX!", "react": ["carmen"]},
+    {"who": "lola", "to": "carmen", "text": "Y no se baña solo. Se mete al agua con otra.", "bubble": "¡CON OTRA!", "react": ["paco", "carmen"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Y la otra es la madre de Noelia!!", "bubble": "¡SU MADRE!", "react": ["lola", "carmen"]},
+    {"who": "carmen", "to": "lola", "text": "Quietos. Llevo tres días investigando. Tengo libreta y prismáticos.", "bubble": "¡PRUEBAS!", "react": ["paco"]},
+    {"who": "carmen", "to": "paco", "text": "El hombre es Ramiro, su abuelo. Noventa y dos años. Y nada como un delfín."},
+    {"who": "carmen", "to": "lola", "text": "La otra es su novia del centro de día. Ochenta y siete. Igual de delfín."},
+    {"who": "narrador", "text": "Y lo de Noelia en la silla, en diciembre, tiene explicación."},
+    {"who": "carmen", "to": "paco", "text": "No sabe nadar. El socorrista es el abuelo. Ella solo le guarda la toalla.", "bubble": "¡AL REVÉS!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "carmen", "text": "Normal. Yo llevo toda la vida mirando el mar y tampoco sé nadar."}
+  ],
+  "outro": "¿Quién vigila a quién en tu playa?"
+}
