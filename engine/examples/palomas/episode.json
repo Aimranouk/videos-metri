@@ -1,151 +1,143 @@
 {
- "title": "Alguien escribe «LO SÉ TODO» en el arenero del parque",
+ "title": "El pescador dice «esta noche la saco del puerto… y no vuelve»",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "carmen",
-  "toni"
+  "lola",
+  "pepe",
+  "paco"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana, el arenero del parque amanece con un dibujo perfecto. Y nadie sabe quién lo hace.",
+   "text": "Lo que Ginés el pescador dijo por teléfono casi hunde el puerto entero.",
    "at": 0.35,
-   "dur": 5.248
+   "dur": 3.968
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen... ayer era un dragón. Pero hoy hay un mensaje.",
-   "at": 6.128,
-   "dur": 2.563,
-   "to": "carmen",
+   "text": "Pepe... Ginés ha dicho: «Esta noche la saco del puerto y no vuelve».",
+   "at": 4.848,
+   "dur": 3.336,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UN MENSAJE!",
-    "over": "carmen"
+    "text": "¡NO VUELVE!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Toni, en la arena pone: «Lo sé todo». En mayúsculas.",
-   "at": 9.221,
-   "dur": 2.841,
-   "to": "toni",
+   "text": "Paco, que Ginés se lleva a alguien mar adentro esta noche.",
+   "at": 8.714,
+   "dur": 3.046,
+   "to": "paco",
    "bubble": {
-    "text": "¡LO SÉ TODO!",
-    "over": "toni"
+    "text": "¡MAR ADENTRO!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Las madres del parque están histéricas. Vero ya ha llamado al conserje.",
-   "at": 12.242,
-   "dur": 3.837,
-   "to": "rosi",
+   "text": "Y ha dicho «treinta años aguantándola». Treinta. Los que lleva con Amparo.",
+   "at": 11.94,
+   "dur": 3.867,
+   "to": "lola",
    "bubble": {
-    "text": "¡HISTÉRICAS!",
-    "over": "rosi"
+    "text": "¡AMPARO!",
+    "over": "lola"
    }
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y el conserje dice que él solo barre. Que eso lo hacen de noche.",
-   "at": 16.259,
-   "dur": 3.425,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Dicen que es una banda secreta de abuelos. Se reúnen a las tres.",
-   "at": 20.215,
-   "dur": 3.608,
-   "to": "toni",
+   "text": "Y lo vi comprando una maleta enorme en el mercadillo.",
+   "at": 16.336,
+   "dur": 2.723,
+   "to": "pepe",
    "bubble": {
-    "text": "¡ABUELOS!",
-    "over": "toni"
+    "text": "¡MALETA!",
+    "over": "pepe"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Y mañana van a escribir los secretos de todo el parque!!",
-   "at": 24.152,
-   "dur": 2.763,
+   "text": "¡¡Que Ginés se escapa esta noche y deja a Amparo en tierra!!",
+   "at": 19.389,
+   "dur": 3.008,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "toni"
+    "over": "pepe"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, las tres se esconden detrás del tobogán para pillarlos.",
-   "at": 27.095,
-   "dur": 3.648
+   "text": "A medianoche, medio puerto espera escondido detrás de los contenedores.",
+   "at": 22.577,
+   "dur": 3.753
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... hay huellas en la arena. Pequeñitas. De tres dedos.",
-   "at": 31.273,
-   "dur": 3.058,
-   "to": "carmen",
+   "text": "Lola... la que sube a la barca con la maleta es Amparo.",
+   "at": 26.86,
+   "dur": 2.72,
+   "to": "lola",
    "bubble": {
-    "text": "¡PATAS!",
-    "over": "carmen"
+    "text": "¡¿AMPARO?!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Toni... son tus patas. Estás ahí dormido, escribiendo con el pico.",
-   "at": 34.511,
-   "dur": 3.83,
-   "to": "toni",
+   "text": "Ginés lleva treinta años mareándose en el mar. Le regala la barca y se jubila.",
+   "at": 29.76,
+   "dur": 4.291,
+   "to": "pepe",
    "bubble": {
-    "text": "¡¿TONI?!",
-    "over": "toni"
+    "text": "¡SE JUBILA!",
+    "over": "pepe"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Es que soy sonámbulo. Y con vosotras al lado, claro que lo sé todo.",
-   "at": 38.52,
-   "dur": 3.616
+   "text": "Pues yo le he dicho a la lonja que Amparo lo tiró al agua. Mañana me escondo.",
+   "at": 34.231,
+   "dur": 4.026
   }
  ],
  "outro": {
-  "text": "¿Quién es el más chismoso de tu barrio?",
-  "at": 42.516
+  "text": "¿Tú habrías esperado detrás de los contenedores?",
+  "at": 38.637
  },
- "duration": 45.89
+ "duration": 42.59
 }
