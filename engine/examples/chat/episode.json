@@ -1,5 +1,5 @@
 {
- "title": "El jefe avisa: a la cena de Navidad, venid con botas y guantes",
+ "title": "Roban los tomates de concurso del huerto… y nadie puede comérselos",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,111 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Viernes, nueve de la noche. El jefe escribe en el grupo de la cena de Navidad.",
+   "text": "Domingo, siete y dos. Alguien ha vaciado la parcela más famosa del huerto.",
    "at": 0.35,
-   "dur": 3.894
+   "dur": 4.331
   },
   {
-   "who": "Don Aurelio",
+   "who": "Casilda",
    "mode": "normal",
-   "text": "Recordad lo del sábado: ropa vieja, guantes y botas de campo.",
-   "at": 4.974,
-   "dur": 3.949
+   "text": "¡Mis tomates de concurso! Los seis gordos. Esta noche han volado.",
+   "at": 5.411,
+   "dur": 3.788
   },
   {
-   "who": "Pili",
+   "who": "Toño",
    "mode": "normal",
-   "text": "¿Botas? ¿Pero no cenábamos en el restaurante del polígono?",
-   "at": 9.652,
-   "dur": 2.901
-  },
-  {
-   "who": "Kevin",
-   "mode": "normal",
-   "text": "Lo han anulado. Me lo ha dicho el de reparto. No se pagó la reserva.",
-   "at": 13.284,
-   "dur": 3.383
-  },
-  {
-   "who": "Sonia",
-   "mode": "deleted",
-   "text": "Y no hay cesta. Yo creo que nos despide a todos en la cena.",
-   "at": 17.397,
-   "dur": 3.066
-  },
-  {
-   "who": "Kevin",
-   "mode": "normal",
-   "text": "Dicen que el jefe lo ha vendido todo… y se ha comprado un campo.",
-   "at": 21.193,
-   "dur": 3.293
-  },
-  {
-   "who": "Pili",
-   "mode": "shout",
-   "text": "¡¡Nos lleva a trabajar al campo en la cena de Navidad!!",
-   "at": 25.365,
-   "dur": 2.522,
+   "text": "Yo vi una linterna a las tres. Alguien con capucha y una carretilla.",
+   "at": 9.929,
+   "dur": 3.876,
    "react": [
-    "Kevin",
-    "Sonia"
+    "Nerea"
    ]
   },
   {
-   "who": "Don Aurelio",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Os estoy leyendo. Lo del campo es verdad: me he comprado un olivar.",
-   "at": 28.617,
-   "dur": 4.076
+   "text": "Y hay huellas de bota junto a la acequia. De un cuarenta y cinco.",
+   "at": 14.535,
+   "dur": 3.319
   },
   {
-   "who": "Don Aurelio",
-   "mode": "normal",
-   "text": "Es temporada de aceituna. Una hora recogiendo y luego migas para todos.",
-   "at": 33.423,
-   "dur": 4.46
+   "who": "Toño",
+   "mode": "deleted",
+   "text": "Mi suegro calza un cuarenta y cinco. Pero no digáis nada.",
+   "at": 18.584,
+   "dur": 3.413
   },
   {
-   "who": "Don Aurelio",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Y la cesta de Navidad de este año… es lo que recojáis.",
-   "at": 38.613,
-   "dur": 3.082
+   "text": "Demasiado tarde, Toño. Y mi madre acaba de comprar tomates gigantes en el mercadillo.",
+   "at": 22.727,
+   "dur": 4.716
   },
   {
-   "who": "Kevin",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "¿O sea, que si recojo poco, me quedo sin aceite?",
-   "at": 42.426,
-   "dur": 2.509
+   "text": "Dice que no hay cuchillo que los corte. Que rebota.",
+   "at": 28.174,
+   "dur": 2.581,
+   "react": [
+    "Toño"
+   ]
   },
   {
-   "who": "Don Aurelio",
+   "who": "Casilda",
+   "mode": "deleted",
+   "text": "Es que son de plástico.",
+   "at": 31.484,
+   "dur": 1.456
+  },
+  {
+   "who": "Toño",
+   "mode": "shout",
+   "text": "¡¿Cinco años ganando el concurso con tomates de plástico, Casilda?!",
+   "at": 33.82,
+   "dur": 3.797,
+   "react": [
+    "Nerea"
+   ]
+  },
+  {
+   "who": "Casilda",
    "mode": "normal",
-   "text": "Y sin migas, Kevin. Que te conozco del almacén.",
-   "at": 45.665,
-   "dur": 2.922
+   "text": "Pues pregúntale a tu suegro. Es el presidente del jurado.",
+   "at": 38.347,
+   "dur": 3.424
+  },
+  {
+   "who": "Casilda",
+   "mode": "normal",
+   "text": "Cinco años mordiéndolos… y diciendo que están en su punto.",
+   "at": 42.501,
+   "dur": 3.421
   }
  ],
  "outro": {
-  "text": "¿Tú irías a esta cena de empresa con botas?",
-  "at": 48.967
+  "text": "¿Quién es peor: el suegro o Casilda?",
+  "at": 46.303
  },
- "duration": 52.64,
- "group": "Cena de Navidad · Almacén 🎄",
- "theme": "chicle",
+ "duration": 49.44,
+ "group": "Huerto Urbano La Acequia 🍅",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Don Aurelio",
-   "color": "#8a4fd6",
-   "voz": "abuelo"
+   "name": "Casilda",
+   "color": "#d1495b",
+   "voz": "abuela"
   },
   {
-   "name": "Pili",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Toño",
+   "color": "#2e7d32",
+   "voz": "hombre"
   },
   {
-   "name": "Kevin",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Sonia",
-   "color": "#1f8f6a",
+   "name": "Nerea",
+   "color": "#7b4fd6",
    "voz": "chica"
   }
  ]
