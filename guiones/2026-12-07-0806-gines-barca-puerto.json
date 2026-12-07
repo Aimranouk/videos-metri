@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "El pescador dice «esta noche la saco del puerto… y no vuelve»",
+  "mood": "atardecer",
+  "barrio": "el-puerto",
+  "cast": ["lola", "pepe", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Lo que Ginés el pescador dijo por teléfono casi hunde el puerto entero."},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "Pepe... Ginés ha dicho: «Esta noche la saco del puerto y no vuelve».", "bubble": "¡NO VUELVE!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Paco, que Ginés se lleva a alguien mar adentro esta noche.", "bubble": "¡MAR ADENTRO!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Y ha dicho «treinta años aguantándola». Treinta. Los que lleva con Amparo.", "bubble": "¡AMPARO!"},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "Y lo vi comprando una maleta enorme en el mercadillo.", "bubble": "¡MALETA!", "react": ["paco"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que Ginés se escapa esta noche y deja a Amparo en tierra!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "paco"]},
+    {"who": "narrador", "text": "A medianoche, medio puerto espera escondido detrás de los contenedores."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... la que sube a la barca con la maleta es Amparo.", "bubble": "¡¿AMPARO?!", "react": ["pepe"]},
+    {"who": "lola", "to": "pepe", "text": "Ginés lleva treinta años mareándose en el mar. Le regala la barca y se jubila.", "bubble": "¡SE JUBILA!", "react": ["paco"]},
+    {"who": "pepe", "text": "Pues yo le he dicho a la lonja que Amparo lo tiró al agua. Mañana me escondo."}
+  ],
+  "outro": "¿Tú habrías esperado detrás de los contenedores?"
+}
