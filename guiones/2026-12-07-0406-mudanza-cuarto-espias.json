@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Los del 4º se mudan a escondidas… y nadie les ha visto la cara",
+  "mood": "atardecer",
+  "barrio": "el-cuarto",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Los del cuarto llevan dos años en el edificio. Y nadie les ha visto la cara."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... esta tarde han bajado veinte cajas. Sin despedirse de nadie.", "bubble": "¡SE VAN!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Pista número uno: una caja pone «frágil, no abrir nunca».", "bubble": "¡NO ABRIR!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Pista dos: ella dijo por teléfono «aquí no aguanto ni un invierno más».", "bubble": "¡HUYEN!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Pista tres: siempre van de negro. Y su tendedero, siempre vacío.", "bubble": "¡SOSPECHOSO!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "text": "Ropa negra, cajas secretas, mudanza a escondidas... esto lo he visto yo antes.", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Son ESPÍAS y se llevan los secretos de todo el edificio!!", "bubble": "¡ESPÍAS!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "El camión arrancó... cruzó la calle... y aparcó en el portal de enfrente."},
+    {"who": "narrador", "text": "Subieron al cuarto de enfrente. El del sol. Y tendieron ropa de colores por primera vez."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "No eran espías, Paco. Es que en este lado no se seca nada.", "bubble": "¡AL SOL!", "react": ["mari"]},
+    {"who": "paco", "to": "lola", "text": "Pues yo llevo tres años aquí con las plumas húmedas. Me mudo con ellos.", "bubble": "¡ME MUDO!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿Tú también pensaste que eran espías?"
+}
