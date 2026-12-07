@@ -1,0 +1,23 @@
+{
+  "format": "chat",
+  "title": "El asiento vacío de Fermín",
+  "group": "Excursión Hogar del Pensionista 🚌",
+  "theme": "menta",
+  "members": [{"name": "Reme", "color": "#d1478a", "voz": "abuela"}, {"name": "Toñi", "color": "#2f7fd6", "voz": "mujer"}, {"name": "Fermín", "color": "#c46a12", "voz": "abuelo"}],
+  "lines": [
+    {"who": "narrador", "text": "Sábado, once y veinte. El autobús de los jubilados arranca tras el café… con un asiento vacío."},
+    {"who": "Reme", "text": "Chicas, ¿alguien ha visto a Fermín? Su asiento está vacío."},
+    {"who": "Toñi", "text": "Se habrá quedado en la gasolinera con el bocadillo."},
+    {"who": "Reme", "text": "Le he llamado tres veces y no lo coge.", "react": ["Toñi"]},
+    {"who": "Toñi", "text": "Pues su gorra y su abrigo siguen aquí. Esto me huele fatal."},
+    {"who": "Reme", "mode": "deleted", "text": "¿Y si se ha fugado con la de la tómbola?"},
+    {"who": "Toñi", "text": "Voy a avisar al conductor ahora mismo."},
+    {"who": "Toñi", "mode": "shout", "text": "¡¿Cómo que el conductor tampoco está en su asiento?!", "react": ["Reme"]},
+    {"who": "Fermín", "text": "Tranquilas, que estoy aquí. Mirad hacia delante."},
+    {"who": "Fermín", "text": "Al conductor le sentó mal el café. Conduzco yo, que fui camionero cuarenta años."},
+    {"who": "Reme", "text": "¿Y por qué no cogías el teléfono?"},
+    {"who": "Fermín", "text": "Al volante no se toca el móvil. Dicto, y el móvil me lee los mensajes en voz alta."},
+    {"who": "Fermín", "text": "Lo de la tómbola también lo hemos oído todos, Reme. Ella va detrás de ti."}
+  ],
+  "outro": "¿Tú te subirías a ese autobús?"
+}
