@@ -1,5 +1,5 @@
 {
- "title": "Héctor tiene el décimo de la peña… y lleva 3 días desaparecido",
+ "title": "Alguien se come los táper del curro… y deja una nota de «gracias»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan dos semanas para el sorteo. Y el décimo de la peña ha desaparecido.",
+   "text": "Lunes, dos de la tarde. Desaparece otro táper de la nevera de la oficina. Ya van once.",
    "at": 0.35,
-   "dur": 4.156
+   "dur": 4.629
   },
   {
-   "who": "Luci",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Héctor lleva tres días sin contestar. Y tiene NUESTRO décimo.",
-   "at": 5.236,
-   "dur": 3.408
+   "text": "¿Quién se ha comido mis macarrones? ¡Tenían mi nombre en la tapa!",
+   "at": 5.709,
+   "dur": 3.145
   },
   {
-   "who": "Toñi",
+   "who": "Germán",
    "mode": "normal",
-   "text": "Ayer lo vi en un concesionario mirando descapotables.",
-   "at": 9.374,
-   "dur": 2.779,
+   "text": "A mí ayer la tortilla. Y dejaron una nota: «Gracias, campeón».",
+   "at": 9.584,
+   "dur": 3.536,
    "react": [
-    "Luci"
+    "Rocío"
    ]
   },
   {
-   "who": "Luci",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "¿Descapotables? ¡Si todavía no ha tocado nada!",
-   "at": 12.883,
-   "dur": 2.428
+   "text": "Pues a mí me devolvieron el táper fregado. Y con una flor dentro.",
+   "at": 13.851,
+   "dur": 3.557,
+   "react": [
+    "Rocío",
+    "Germán"
+   ]
   },
   {
-   "who": "Ramón",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Mi cuñada dice que ha pedido una semana libre en el curro.",
-   "at": 16.042,
-   "dur": 3.344
+   "text": "Esto es alguien de dentro. He puesto una cámara en la nevera.",
+   "at": 18.137,
+   "dur": 2.898
   },
   {
-   "who": "Ramón",
+   "who": "Germán",
    "mode": "deleted",
-   "text": "Yo creo que se va a Andorra con el décimo.",
-   "at": 20.115,
-   "dur": 2.59
+   "text": "Yo apuesto por la de contabilidad, que siempre está a dieta.",
+   "at": 21.766,
+   "dur": 3.2
   },
   {
-   "who": "Toñi",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "Y ha cambiado la foto de perfil. Con gafas de sol. En diciembre.",
-   "at": 23.436,
-   "dur": 3.294
+   "text": "Germán, que lo hemos leído todos.",
+   "at": 25.696,
+   "dur": 1.767
   },
   {
-   "who": "Luci",
+   "who": "Rocío",
    "mode": "shout",
-   "text": "¡¡Héctor, o apareces o vamos a tu casa los tres!!",
-   "at": 27.609,
-   "dur": 2.624,
+   "text": "¡¡La cámara lo ha pillado y es Don Anselmo!!",
+   "at": 28.343,
+   "dur": 1.99,
    "react": [
-    "Toñi",
-    "Ramón"
+    "Germán",
+    "Maribel"
    ]
   },
   {
-   "who": "Héctor",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Perdón, perdón. Estaba sin móvil, que he empezado curro nuevo.",
-   "at": 30.963,
-   "dur": 3.499
+   "text": "Silencio total en el grupo. Hasta que escribe el jefe.",
+   "at": 30.512,
+   "dur": 2.88
   },
   {
-   "who": "Héctor",
+   "who": "Don Anselmo",
    "mode": "normal",
-   "text": "Ahora vendo coches. Las gafas son por los focos del escaparate.",
-   "at": 35.192,
-   "dur": 3.648
+   "text": "Mi mujer me tiene a acelgas desde septiembre. Y vosotros cocináis de lujo.",
+   "at": 34.122,
+   "dur": 4.664
   },
   {
-   "who": "Héctor",
+   "who": "Don Anselmo",
    "mode": "normal",
-   "text": "Y el décimo está en mi nevera, que ahí no se pierde nada.",
-   "at": 39.57,
-   "dur": 3.051
-  },
-  {
-   "who": "Toñi",
-   "mode": "normal",
-   "text": "Héctor, en tu nevera se perdió un melón entero en agosto.",
-   "at": 43.351,
-   "dur": 2.916
+   "text": "Por cierto, Germán: la de contabilidad es mi mujer. Ya se lo he enseñado.",
+   "at": 39.517,
+   "dur": 4.41
   }
  ],
  "outro": {
-  "text": "¿Tú a quién le dejarías el décimo de la peña?",
-  "at": 46.647
+  "text": "¿Tú denunciarías al jefe o le pedirías que te pague la comida?",
+  "at": 44.307
  },
- "duration": 50.21,
- "group": "Peña Lotería Los de Siempre",
- "theme": "chicle",
+ "duration": 48.88,
+ "group": "Oficina 2ª planta ☕",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Luci",
-   "color": "#d6336c",
-   "voz": "mujer"
-  },
-  {
-   "name": "Toñi",
-   "color": "#7048e8",
+   "name": "Rocío",
+   "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Ramón",
-   "color": "#e8590c",
-   "voz": "abuelo"
+   "name": "Germán",
+   "color": "#2d7be0",
+   "voz": "hombre"
   },
   {
-   "name": "Héctor",
-   "color": "#1c7ed6",
-   "voz": "hombre"
+   "name": "Maribel",
+   "color": "#1f8f6a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Don Anselmo",
+   "color": "#b5651d",
+   "voz": "abuelo"
   }
  ]
 }
