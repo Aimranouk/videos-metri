@@ -1,143 +1,150 @@
 {
- "title": "La pescadera de la lonja lleva 20 años sin oler a pescado",
+ "title": "La socorrista sube a su silla cada mañana… en pleno diciembre",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
-  "pepe",
-  "mari"
+  "carmen",
+  "paco",
+  "lola"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Consuelo vende el mejor pescado de la lonja. Y nadie sabe su secreto.",
+   "text": "Diciembre. Playa vacía. Y la socorrista, en su silla, a las ocho en punto.",
    "at": 0.35,
-   "dur": 3.947
+   "dur": 4.117
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe... Consuelo lleva veinte años aquí y no huele a pescado.",
-   "at": 4.827,
-   "dur": 3.128,
-   "to": "pepe",
+   "text": "Paco... Noelia no vigila el mar. Vigila a un hombre.",
+   "at": 4.997,
+   "dur": 2.528,
+   "to": "paco",
    "bubble": {
-    "text": "¡NI GOTA!",
-    "over": "pepe"
+    "text": "¡A UN HOMBRE!",
+    "over": "paco"
    },
    "react": [
-    "pepe"
+    "paco"
    ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari, dicen que Consuelo no toca el pescado. Lo toca otra.",
-   "at": 8.484,
-   "dur": 3.465,
-   "to": "mari",
+   "text": "Carmen, dicen que el hombre es su ex. Y se baña cada mañana.",
+   "at": 8.055,
+   "dur": 3.192,
+   "to": "carmen",
    "bubble": {
-    "text": "¿OTRA?",
-    "over": "mari"
+    "text": "¡SU EX!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Que tiene una doble que trabaja por ella de madrugada.",
-   "at": 12.13,
-   "dur": 2.705,
-   "to": "rosi",
+   "text": "Y no se baña solo. Se mete al agua con otra.",
+   "at": 11.427,
+   "dur": 2.413,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UNA DOBLE!",
-    "over": "rosi"
+    "text": "¡CON OTRA!",
+    "over": "carmen"
    },
    "react": [
-    "rosi",
-    "pepe"
+    "paco",
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Una hermana gemela. Y en el pueblo nadie sabía que existía.",
-   "at": 15.014,
-   "dur": 3.442,
-   "to": "rosi"
-  },
-  {
-   "who": "mari",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Y la gemela es la que se casó con el marido de Consuelo!!",
-   "at": 18.786,
-   "dur": 2.742,
+   "text": "¡¡Y la otra es la madre de Noelia!!",
+   "at": 14.17,
+   "dur": 1.616,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "mari"
+    "text": "¡SU MADRE!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "pepe"
+    "lola",
+    "carmen"
    ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Quietos. Llevo tres días investigando. Tengo libreta y prismáticos.",
+   "at": 15.966,
+   "dur": 4.06,
+   "to": "lola",
+   "bubble": {
+    "text": "¡PRUEBAS!",
+    "over": "lola"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "El hombre es Ramiro, su abuelo. Noventa y dos años. Y nada como un delfín.",
+   "at": 20.206,
+   "dur": 4.048,
+   "to": "paco"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "La otra es su novia del centro de día. Ochenta y siete. Igual de delfín.",
+   "at": 24.434,
+   "dur": 4.063,
+   "to": "lola"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Rosi carraspea. Y baja la cabeza.",
-   "at": 21.708,
-   "dur": 2.603
+   "text": "Y lo de Noelia en la silla, en diciembre, tiene explicación.",
+   "at": 28.677,
+   "dur": 3.072
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Vale, lo confieso. No huele porque el pescado me lo como yo antes.",
-   "at": 24.491,
-   "dur": 3.516,
-   "to": "mari",
+   "text": "No sabe nadar. El socorrista es el abuelo. Ella solo le guarda la toalla.",
+   "at": 31.929,
+   "dur": 4.109,
+   "to": "paco",
    "bubble": {
-    "text": "¡CONFIESO!",
-    "over": "mari"
+    "text": "¡AL REVÉS!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
-    "mari"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Cada madrugada, veinte años. Consuelo solo vende el hielo.",
-   "at": 28.187,
-   "dur": 3.349,
-   "to": "pepe"
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Y quién compra hielo veinte años seguidos?",
-   "at": 31.716,
-   "dur": 2.387,
-   "to": "rosi"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Yo. Para mi piscina. Ya decía yo que sabía a merluza.",
-   "at": 34.283,
-   "dur": 2.748,
-   "to": "pepe"
+   "text": "Normal. Yo llevo toda la vida mirando el mar y tampoco sé nadar.",
+   "at": 36.218,
+   "dur": 3.318,
+   "to": "carmen"
   }
  ],
  "outro": {
-  "text": "¿Tú habrías notado que solo vendía hielo?",
-  "at": 37.411
+  "text": "¿Quién vigila a quién en tu playa?",
+  "at": 39.916
  },
- "duration": 40.77
+ "duration": 42.97
 }
