@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Un señor ve la tele cada noche… en mitad del descampado",
+  "mood": "noche",
+  "barrio": "el-descampado",
+  "cast": ["toni", "pepe", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Medianoche. Descampado. Un sofá, una lámpara, una tele encendida… y Fulgencio."},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Toni... Fulgencio duerme en el descampado. Su mujer lo ha echado.", "bubble": "¡ECHADO!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe, lo ha echado porque Fulgencio tiene otra.", "bubble": "¡OTRA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "text": "Y la otra le trae caldo en un termo. Cada noche. Yo la he visto.", "bubble": "¡CALDITO!", "react": ["mari", "toni"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Y se queda con él en el sofá hasta las tres!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "Esta noche, por fin, se acercan a mirar a la otra."},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe... la del termo es Felisa. Su mujer.", "bubble": "¡SU MUJER!", "react": ["pepe", "mari"]},
+    {"who": "pepe", "to": "toni", "text": "Compraron un sofá enorme. No cabía por la puerta. Y no lo devuelven.", "bubble": "¡NO CABÍA!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "text": "Así que han enchufado la tele con un alargador de cien metros."},
+    {"who": "toni", "to": "mari", "text": "Pues yo me apunto. Ese sofá tiene mejores vistas que mi cornisa."}
+  ],
+  "outro": "¿Tú habrías devuelto el sofá?"
+}
