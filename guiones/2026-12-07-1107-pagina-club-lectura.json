@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Arrancan el final del libro del club… y aparece en la carnicería",
+  "group": "Club de Lectura Los Jueves 📚",
+  "theme": "menta",
+  "members": [
+    {"name": "Inma", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Fede", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Doña Rosario", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Lucas", "color": "#c47a12", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, 22:15. El libro del club vuelve… con una página arrancada."},
+    {"who": "Inma", "text": "¿Quién tuvo el libro el último? Falta la página doscientos doce."},
+    {"who": "Fede", "text": "¡La doscientos doce es donde se descubre quién es el asesino!", "react": ["Inma"]},
+    {"who": "Lucas", "text": "Yo lo dejé entero en el buzón de Doña Rosario. Lo juro."},
+    {"who": "Doña Rosario", "text": "A mí no me miréis, que yo leo despacito y con lupa."},
+    {"who": "Inma", "text": "Pues tiene una mancha de chocolate. Y Rosario lo pidió DOS veces."},
+    {"who": "Fede", "mode": "shout", "text": "¡¡Alguien ha arrancado el final para que nadie lo adivine!!", "react": ["Lucas"]},
+    {"who": "Lucas", "text": "Chicos… el carnicero me ha envuelto el chorizo en la página doscientos doce.", "react": ["Inma", "Fede"]},
+    {"who": "Doña Rosario", "mode": "deleted", "text": "Es que me faltaba papel para la lista de la compra."},
+    {"who": "Doña Rosario", "text": "Bueno, ya que estáis: el asesino es el carnicero. Qué casualidad, ¿eh?"}
+  ],
+  "outro": "¿Tú habrías leído el final en el papel del chorizo?"
+}
