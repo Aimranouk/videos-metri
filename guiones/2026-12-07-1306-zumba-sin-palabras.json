@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La monitora de zumba promete una noticia que os dejará SIN PALABRAS",
+  "group": "Zumba Centro Cívico 💃",
+  "theme": "chicle",
+  "members": [
+    {"name": "Yoli", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Puri", "color": "#8a4fd6", "voz": "abuela"},
+    {"name": "Vanesa", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Sergio", "color": "#2d7be0", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 21:40. La monitora de zumba manda un mensaje que lo cambia todo."},
+    {"who": "Yoli", "text": "Chicas, mañana os doy una noticia que os va a dejar SIN PALABRAS."},
+    {"who": "Puri", "text": "Ay, madre. Esta se nos va. Lo sabía yo."},
+    {"who": "Vanesa", "text": "Ayer la vi salir del cuarto del conserje… con un ramo de flores.", "react": ["Puri"]},
+    {"who": "Sergio", "text": "¿De Ramón? ¡Si lleva veinte años diciendo que no se casa ni loco!"},
+    {"who": "Puri", "text": "Yo ya les he comprado una cafetera de regalo. Por si acaso."},
+    {"who": "Vanesa", "text": "Y lleva una semana sin ponernos música. Eso es amor o es pena."},
+    {"who": "Sergio", "mode": "shout", "text": "¡¡Se casa con Ramón y nos cierran el zumba!!", "react": ["Puri", "Vanesa"]},
+    {"who": "Yoli", "mode": "deleted", "text": "Ramón es mi hermano. ¿Estáis bien de la cabeza?"},
+    {"who": "Yoli", "text": "La noticia: desde el lunes, la clase es de mimo. Una hora sin hablar.", "react": ["Puri", "Vanesa", "Sergio"]},
+    {"who": "Puri", "text": "Pues la cafetera se la doy a Ramón igual. Que alguien se case ya, hombre."}
+  ],
+  "outro": "¿Tú aguantarías una hora de mimo sin hablar?"
+}
