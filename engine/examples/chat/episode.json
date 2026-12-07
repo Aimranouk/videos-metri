@@ -1,5 +1,5 @@
 {
- "title": "La monitora de zumba promete una noticia que os dejará SIN PALABRAS",
+ "title": "El abuelo vende la casa del pueblo sin avisar… y compra MUCHA colonia",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,127 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, 21:40. La monitora de zumba manda un mensaje que lo cambia todo.",
+   "text": "Lunes, tres de la tarde. En el grupo de la familia aparece un cartel: SE VENDE.",
    "at": 0.35,
-   "dur": 4.888
+   "dur": 4.156
   },
   {
-   "who": "Yoli",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Chicas, mañana os doy una noticia que os va a dejar SIN PALABRAS.",
-   "at": 5.968,
-   "dur": 3.751
+   "text": "¿Alguien sabía que el abuelo ha puesto a la venta la casa del pueblo?",
+   "at": 5.236,
+   "dur": 3.385
   },
   {
-   "who": "Puri",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "Ay, madre. Esta se nos va. Lo sabía yo.",
-   "at": 10.449,
-   "dur": 2.352
-  },
-  {
-   "who": "Vanesa",
-   "mode": "normal",
-   "text": "Ayer la vi salir del cuarto del conserje… con un ramo de flores.",
-   "at": 13.531,
-   "dur": 3.127,
+   "text": "¿Cómo que a la venta? ¡Si ahí pasamos todos los veranos!",
+   "at": 9.351,
+   "dur": 2.689,
    "react": [
-    "Puri"
+    "Nuria"
    ]
   },
   {
-   "who": "Sergio",
+   "who": "Tía Charo",
    "mode": "normal",
-   "text": "¿De Ramón? ¡Si lleva veinte años diciendo que no se casa ni loco!",
-   "at": 17.388,
-   "dur": 3.475
+   "text": "Yo lo sabía. Ha vendido hasta la mesa del comedor. Y en metálico.",
+   "at": 12.77,
+   "dur": 3.349
   },
   {
-   "who": "Puri",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Yo ya les he comprado una cafetera de regalo. Por si acaso.",
-   "at": 21.593,
-   "dur": 3.384
+   "text": "La vecina dice que se ha comprado camisas nuevas. Y colonia. MUCHA colonia.",
+   "at": 16.849,
+   "dur": 4.11
   },
   {
-   "who": "Vanesa",
-   "mode": "normal",
-   "text": "Y lleva una semana sin ponernos música. Eso es amor o es pena.",
-   "at": 25.707,
-   "dur": 3.62
-  },
-  {
-   "who": "Sergio",
-   "mode": "shout",
-   "text": "¡¡Se casa con Ramón y nos cierran el zumba!!",
-   "at": 30.207,
-   "dur": 2.324,
-   "react": [
-    "Puri",
-    "Vanesa"
-   ]
-  },
-  {
-   "who": "Yoli",
+   "who": "Jorge",
    "mode": "deleted",
-   "text": "Ramón es mi hermano. ¿Estáis bien de la cabeza?",
-   "at": 33.261,
-   "dur": 2.453
+   "text": "Este se ha echado novia por internet y nos deja sin veranos.",
+   "at": 21.689,
+   "dur": 3.107
   },
   {
-   "who": "Yoli",
+   "who": "Tía Charo",
    "mode": "normal",
-   "text": "La noticia: desde el lunes, la clase es de mimo. Una hora sin hablar.",
-   "at": 36.444,
-   "dur": 3.648,
+   "text": "Novia no sé. Pero al pueblo le llegan cartas de una tal Felisa cada semana.",
+   "at": 25.526,
+   "dur": 4.031
+  },
+  {
+   "who": "Jorge",
+   "mode": "shout",
+   "text": "¡¡El abuelo vende la casa y se fuga con Felisa!!",
+   "at": 30.437,
+   "dur": 2.563,
    "react": [
-    "Puri",
-    "Vanesa",
-    "Sergio"
+    "Nuria",
+    "Tía Charo"
    ]
   },
   {
-   "who": "Puri",
+   "who": "Abuelo Julián",
    "mode": "normal",
-   "text": "Pues la cafetera se la doy a Ramón igual. Que alguien se case ya, hombre.",
-   "at": 40.822,
-   "dur": 4.23
+   "text": "Os estoy leyendo, que tengo gafas nuevas. Felisa me ha vendido una autocaravana.",
+   "at": 33.73,
+   "dur": 5.047
+  },
+  {
+   "who": "Abuelo Julián",
+   "mode": "normal",
+   "text": "Voy a vivir un mes aparcado en la puerta de cada nieto.",
+   "at": 39.507,
+   "dur": 3.26,
+   "react": [
+    "Nuria",
+    "Jorge",
+    "Tía Charo"
+   ]
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "¿Y la colonia para qué es, abuelo?",
+   "at": 43.497,
+   "dur": 1.731
+  },
+  {
+   "who": "Abuelo Julián",
+   "mode": "normal",
+   "text": "Porque la ducha la tiene Jorge. Baja, que ya estoy en tu portal.",
+   "at": 45.958,
+   "dur": 3.891
   }
  ],
  "outro": {
-  "text": "¿Tú aguantarías una hora de mimo sin hablar?",
-  "at": 45.432
+  "text": "¿Tú dejarías al abuelo aparcar un mes en tu puerta?",
+  "at": 50.229
  },
- "duration": 49.0,
- "group": "Zumba Centro Cívico 💃",
- "theme": "chicle",
+ "duration": 54.29,
+ "group": "Familia Ordóñez 🏡",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Yoli",
+   "name": "Nuria",
    "color": "#e0457a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Puri",
-   "color": "#8a4fd6",
-   "voz": "abuela"
-  },
-  {
-   "name": "Vanesa",
-   "color": "#1f8f6a",
    "voz": "chica"
   },
   {
-   "name": "Sergio",
+   "name": "Jorge",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "chico"
+  },
+  {
+   "name": "Tía Charo",
+   "color": "#c47a12",
+   "voz": "mujer"
+  },
+  {
+   "name": "Abuelo Julián",
+   "color": "#1f8f6a",
+   "voz": "abuelo"
   }
  ]
 }
