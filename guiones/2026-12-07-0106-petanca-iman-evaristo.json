@@ -1,0 +1,74 @@
+{
+  "format": "chat",
+  "title": "Evaristo gana TODAS las partidas de petanca… y sospechan de un imán",
+  "group": "Petanca Los Almendros",
+  "theme": "noche",
+  "members": [
+    {
+      "name": "Fermín",
+      "color": "#d9822b",
+      "voz": "abuelo"
+    },
+    {
+      "name": "Loli",
+      "color": "#8e44ad",
+      "voz": "mujer"
+    },
+    {
+      "name": "Evaristo",
+      "color": "#2d7be0",
+      "voz": "hombre"
+    }
+  ],
+  "lines": [
+    {
+      "who": "narrador",
+      "text": "Hoy, 6:12. En el grupo de petanca alguien pide una investigación."
+    },
+    {
+      "who": "Fermín",
+      "text": "Evaristo lleva catorce partidas seguidas ganando. Catorce."
+    },
+    {
+      "who": "Loli",
+      "text": "Y su bola siempre se queda pegadita al boliche. Siempre.",
+      "react": [
+        "Fermín"
+      ]
+    },
+    {
+      "who": "Fermín",
+      "text": "Le he visto guardar algo brillante en el bolsillo de la chaqueta."
+    },
+    {
+      "who": "Loli",
+      "mode": "deleted",
+      "text": "Eso es un imán. Lo sé yo y lo sabe media España."
+    },
+    {
+      "who": "Fermín",
+      "text": "Voy ahora al parque con una llave. Si se pega a su bola, lo pillamos."
+    },
+    {
+      "who": "Fermín",
+      "mode": "shout",
+      "text": "¡¿Evaristo en la pista a las seis y media?! ¡Y no está solo!",
+      "react": [
+        "Loli"
+      ]
+    },
+    {
+      "who": "Evaristo",
+      "text": "Entrenando, Fermín. Como todos los días. Con Loli."
+    },
+    {
+      "who": "Evaristo",
+      "text": "Y lo brillante del bolsillo es el imán de nevera que me regaló."
+    },
+    {
+      "who": "Evaristo",
+      "text": "Pone: «Te quiero, campeón». Fermín, ya puedes guardar la llave."
+    }
+  ],
+  "outro": "¿Quién se lo veía venir: lo de Loli o lo del imán?"
+}
