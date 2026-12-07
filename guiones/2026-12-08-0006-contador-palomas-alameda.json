@@ -1,0 +1,20 @@
+{
+  "title": "Un señor cuenta las palomas de la alameda… cada mañana",
+  "mood": "manana",
+  "barrio": "la-alameda",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, a las ocho, alguien viene a la alameda... a contarnos."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el señor Teodoro nos cuenta con un aparatito. Clic, clic, clic.", "bubble": "¡NOS CUENTA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Mari, eso es un censo. Nos está fichando a todas.", "bubble": "¡FICHADAS!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Y ayer apuntó: faltan doce. Hay que hacer algo antes del viernes.", "bubble": "¡EL VIERNES!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "Abrimos investigación. Yo le sigo hasta su casa.", "bubble": "¡A POR ÉL!"},
+    {"who": "narrador", "text": "Paco vuela tras él. Vuelve con una foto de su nevera."},
+    {"who": "lola", "mode": "shout", "text": "¡¡El viernes el ayuntamiento nos echa de la alameda!!", "bubble": "¡NOS ECHAN!", "react": ["paco", "mari"]},
+    {"who": "paco", "to": "lola", "text": "No, Lola. En la nevera pone: apuesta con Saturnino.", "bubble": "¿APUESTA?", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "Se juegan una paella a ver a quién siguen más palomas. Y Teodoro va perdiendo.", "bubble": "¡UNA PAELLA!", "react": ["paco"]},
+    {"who": "lola", "text": "Normal. Saturnino da churros y Teodoro, pan de anteayer.", "bubble": "¡CHURROS!"},
+    {"who": "paco", "text": "Pues yo me cambio de banco. ¿Dónde dices que dan churros?"}
+  ],
+  "outro": "¿Tú con quién te irías, con Teodoro o con Saturnino?"
+}
