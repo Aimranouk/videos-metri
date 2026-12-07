@@ -1,5 +1,5 @@
 {
- "title": "El abuelo vende la casa del pueblo sin avisar… y compra MUCHA colonia",
+ "title": "Mi perro vuelve cada mañana con una barra de pan… y no lleva dinero",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,127 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, tres de la tarde. En el grupo de la familia aparece un cartel: SE VENDE.",
+   "text": "Hoy, siete y doce de la mañana. Alguien escribe en el grupo de los perros del parque.",
    "at": 0.35,
-   "dur": 4.156
+   "dur": 4.373
   },
   {
-   "who": "Nuria",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "¿Alguien sabía que el abuelo ha puesto a la venta la casa del pueblo?",
-   "at": 5.236,
-   "dur": 3.385
+   "text": "¿A alguien más su perro le vuelve a casa con una barra de pan?",
+   "at": 5.453,
+   "dur": 3.006
   },
   {
-   "who": "Jorge",
+   "who": "Abel",
    "mode": "normal",
-   "text": "¿Cómo que a la venta? ¡Si ahí pasamos todos los veranos!",
-   "at": 9.351,
-   "dur": 2.689,
+   "text": "¿Entera? ¿Mordida? ¿De qué panadería?",
+   "at": 9.189,
+   "dur": 1.931
+  },
+  {
+   "who": "Lorena",
+   "mode": "normal",
+   "text": "Entera y calentita. Cinco días seguidos.",
+   "at": 11.85,
+   "dur": 2.347,
    "react": [
-    "Nuria"
+    "Abel"
    ]
   },
   {
-   "who": "Tía Charo",
+   "who": "Abel",
    "mode": "normal",
-   "text": "Yo lo sabía. Ha vendido hasta la mesa del comedor. Y en metálico.",
-   "at": 12.77,
-   "dur": 3.349
+   "text": "Hoy lo he seguido. Entra solo en la panadería de la esquina.",
+   "at": 14.926,
+   "dur": 2.843
   },
   {
-   "who": "Nuria",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "La vecina dice que se ha comprado camisas nuevas. Y colonia. MUCHA colonia.",
-   "at": 16.849,
-   "dur": 4.11
+   "text": "¿Y la panadera no lo echa?",
+   "at": 18.499,
+   "dur": 1.515
   },
   {
-   "who": "Jorge",
-   "mode": "deleted",
-   "text": "Este se ha echado novia por internet y nos deja sin veranos.",
-   "at": 21.689,
-   "dur": 3.107
-  },
-  {
-   "who": "Tía Charo",
+   "who": "Abel",
    "mode": "normal",
-   "text": "Novia no sé. Pero al pueblo le llegan cartas de una tal Felisa cada semana.",
-   "at": 25.526,
-   "dur": 4.031
+   "text": "Le da la barra, le rasca la oreja… y lo apunta en una libreta.",
+   "at": 20.744,
+   "dur": 3.173
   },
   {
-   "who": "Jorge",
+   "who": "Lorena",
    "mode": "shout",
-   "text": "¡¡El abuelo vende la casa y se fuga con Felisa!!",
-   "at": 30.437,
-   "dur": 2.563,
+   "text": "¡¿Mi perro tiene CUENTA en la panadería?!",
+   "at": 24.796,
+   "dur": 1.982,
    "react": [
-    "Nuria",
-    "Tía Charo"
+    "Doña Amparo"
    ]
   },
   {
-   "who": "Abuelo Julián",
-   "mode": "normal",
-   "text": "Os estoy leyendo, que tengo gafas nuevas. Felisa me ha vendido una autocaravana.",
-   "at": 33.73,
-   "dur": 5.047
+   "who": "Doña Amparo",
+   "mode": "deleted",
+   "text": "Yo de esa libreta no sé nada.",
+   "at": 27.508,
+   "dur": 2.036
   },
   {
-   "who": "Abuelo Julián",
+   "who": "Abel",
    "mode": "normal",
-   "text": "Voy a vivir un mes aparcado en la puerta de cada nieto.",
-   "at": 39.507,
-   "dur": 3.26,
-   "react": [
-    "Nuria",
-    "Jorge",
-    "Tía Charo"
-   ]
+   "text": "Amparo, que la libreta pone tu nombre.",
+   "at": 30.275,
+   "dur": 1.954
   },
   {
-   "who": "Nuria",
+   "who": "Doña Amparo",
    "mode": "normal",
-   "text": "¿Y la colonia para qué es, abuelo?",
-   "at": 43.497,
-   "dur": 1.731
+   "text": "Me sube el pan porque yo no puedo con la cuesta. Le pago con media barra.",
+   "at": 32.959,
+   "dur": 4.335
   },
   {
-   "who": "Abuelo Julián",
+   "who": "Lorena",
    "mode": "normal",
-   "text": "Porque la ducha la tiene Jorge. Baja, que ya estoy en tu portal.",
-   "at": 45.958,
-   "dur": 3.891
+   "text": "O sea, que mi perro trabaja para ti… y el pienso se lo pago yo.",
+   "at": 38.024,
+   "dur": 3.178
   }
  ],
  "outro": {
-  "text": "¿Tú dejarías al abuelo aparcar un mes en tu puerta?",
-  "at": 50.229
+  "text": "¿Quién sale ganando aquí: el perro o Doña Amparo?",
+  "at": 41.582
  },
- "duration": 54.29,
- "group": "Familia Ordóñez 🏡",
- "theme": "cielo",
+ "duration": 45.38,
+ "group": "Perros del Parque Norte 🐶",
+ "theme": "noche",
  "members": [
   {
-   "name": "Nuria",
-   "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Jorge",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Tía Charo",
-   "color": "#c47a12",
+   "name": "Lorena",
+   "color": "#d9468f",
    "voz": "mujer"
   },
   {
-   "name": "Abuelo Julián",
-   "color": "#1f8f6a",
-   "voz": "abuelo"
+   "name": "Abel",
+   "color": "#2f86d6",
+   "voz": "chico"
+  },
+  {
+   "name": "Doña Amparo",
+   "color": "#b8731a",
+   "voz": "abuela"
   }
  ]
 }
