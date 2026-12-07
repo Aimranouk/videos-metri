@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La pescadera de la lonja lleva 20 años sin oler a pescado",
+  "mood": "atardecer",
+  "barrio": "la-lonja",
+  "cast": ["rosi", "pepe", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Consuelo vende el mejor pescado de la lonja. Y nadie sabe su secreto."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... Consuelo lleva veinte años aquí y no huele a pescado.", "bubble": "¡NI GOTA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Mari, dicen que Consuelo no toca el pescado. Lo toca otra.", "bubble": "¿OTRA?", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "text": "Que tiene una doble que trabaja por ella de madrugada.", "bubble": "¡UNA DOBLE!", "react": ["rosi", "pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Una hermana gemela. Y en el pueblo nadie sabía que existía."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Y la gemela es la que se casó con el marido de Consuelo!!", "bubble": "¡ESCÁNDALO!", "react": ["rosi", "pepe"]},
+    {"who": "narrador", "text": "Entonces Rosi carraspea. Y baja la cabeza."},
+    {"who": "rosi", "to": "mari", "text": "Vale, lo confieso. No huele porque el pescado me lo como yo antes.", "bubble": "¡CONFIESO!", "react": ["pepe", "mari"]},
+    {"who": "rosi", "to": "pepe", "text": "Cada madrugada, veinte años. Consuelo solo vende el hielo."},
+    {"who": "pepe", "to": "rosi", "text": "¿Y quién compra hielo veinte años seguidos?"},
+    {"who": "mari", "to": "pepe", "text": "Yo. Para mi piscina. Ya decía yo que sabía a merluza."}
+  ],
+  "outro": "¿Tú habrías notado que solo vendía hielo?"
+}
