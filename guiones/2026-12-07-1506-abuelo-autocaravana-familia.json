@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El abuelo vende la casa del pueblo sin avisar… y compra MUCHA colonia",
+  "group": "Familia Ordóñez 🏡",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "chica"},
+    {"name": "Jorge", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tía Charo", "color": "#c47a12", "voz": "mujer"},
+    {"name": "Abuelo Julián", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, tres de la tarde. En el grupo de la familia aparece un cartel: SE VENDE."},
+    {"who": "Nuria", "text": "¿Alguien sabía que el abuelo ha puesto a la venta la casa del pueblo?"},
+    {"who": "Jorge", "text": "¿Cómo que a la venta? ¡Si ahí pasamos todos los veranos!", "react": ["Nuria"]},
+    {"who": "Tía Charo", "text": "Yo lo sabía. Ha vendido hasta la mesa del comedor. Y en metálico."},
+    {"who": "Nuria", "text": "La vecina dice que se ha comprado camisas nuevas. Y colonia. MUCHA colonia."},
+    {"who": "Jorge", "mode": "deleted", "text": "Este se ha echado novia por internet y nos deja sin veranos."},
+    {"who": "Tía Charo", "text": "Novia no sé. Pero al pueblo le llegan cartas de una tal Felisa cada semana."},
+    {"who": "Jorge", "mode": "shout", "text": "¡¡El abuelo vende la casa y se fuga con Felisa!!", "react": ["Nuria", "Tía Charo"]},
+    {"who": "Abuelo Julián", "text": "Os estoy leyendo, que tengo gafas nuevas. Felisa me ha vendido una autocaravana."},
+    {"who": "Abuelo Julián", "text": "Voy a vivir un mes aparcado en la puerta de cada nieto.", "react": ["Nuria", "Jorge", "Tía Charo"]},
+    {"who": "Nuria", "text": "¿Y la colonia para qué es, abuelo?"},
+    {"who": "Abuelo Julián", "text": "Porque la ducha la tiene Jorge. Baja, que ya estoy en tu portal."}
+  ],
+  "outro": "¿Tú dejarías al abuelo aparcar un mes en tu puerta?"
+}
