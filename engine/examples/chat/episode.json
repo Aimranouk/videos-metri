@@ -1,5 +1,5 @@
 {
- "title": "El hámster de clase vuelve del finde… de otro color",
+ "title": "Héctor tiene el décimo de la peña… y lleva 3 días desaparecido",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,108 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 8:02. El hámster de clase vuelve del finde. Y algo no cuadra.",
+   "text": "Faltan dos semanas para el sorteo. Y el décimo de la peña ha desaparecido.",
    "at": 0.35,
-   "dur": 4.331
+   "dur": 4.156
   },
   {
-   "who": "Vanesa",
+   "who": "Luci",
    "mode": "normal",
-   "text": "¿Nadie va a decir que Bigotes era marrón y ahora es blanco?",
-   "at": 5.411,
-   "dur": 3.131
+   "text": "Héctor lleva tres días sin contestar. Y tiene NUESTRO décimo.",
+   "at": 5.236,
+   "dur": 3.408
   },
   {
-   "who": "Jorge",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "En mi casa era marrón. Lo juro. Comió zanahoria y todo.",
-   "at": 9.272,
-   "dur": 3.133
+   "text": "Ayer lo vi en un concesionario mirando descapotables.",
+   "at": 9.374,
+   "dur": 2.779,
+   "react": [
+    "Luci"
+   ]
   },
   {
-   "who": "Abuelo Tomás",
+   "who": "Luci",
+   "mode": "normal",
+   "text": "¿Descapotables? ¡Si todavía no ha tocado nada!",
+   "at": 12.883,
+   "dur": 2.428
+  },
+  {
+   "who": "Ramón",
+   "mode": "normal",
+   "text": "Mi cuñada dice que ha pedido una semana libre en el curro.",
+   "at": 16.042,
+   "dur": 3.344
+  },
+  {
+   "who": "Ramón",
    "mode": "deleted",
-   "text": "En la mía se escapó y cogí otro en la tienda. Igualito.",
-   "at": 13.135,
-   "dur": 3.187
+   "text": "Yo creo que se va a Andorra con el décimo.",
+   "at": 20.115,
+   "dur": 2.59
   },
   {
-   "who": "Vanesa",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Tomás, que lo hemos leído TODOS.",
-   "at": 17.052,
-   "dur": 1.728,
-   "react": [
-    "Jorge"
-   ]
+   "text": "Y ha cambiado la foto de perfil. Con gafas de sol. En diciembre.",
+   "at": 23.436,
+   "dur": 3.294
   },
   {
-   "who": "Jorge",
-   "mode": "normal",
-   "text": "Vale... yo también lo cambié. El mío se coló detrás del horno.",
-   "at": 19.51,
-   "dur": 3.32
-  },
-  {
-   "who": "Vanesa",
+   "who": "Luci",
    "mode": "shout",
-   "text": "¡¿Cuántos Bigotes llevamos este trimestre?!",
-   "at": 23.71,
-   "dur": 2.176,
+   "text": "¡¡Héctor, o apareces o vamos a tu casa los tres!!",
+   "at": 27.609,
+   "dur": 2.624,
    "react": [
-    "Abuelo Tomás",
-    "Jorge"
+    "Toñi",
+    "Ramón"
    ]
   },
   {
-   "who": "Seño Bea",
+   "who": "Héctor",
    "mode": "normal",
-   "text": "Tranquilos. Bigotes es de peluche. Era para ver quién lo cuidaba.",
-   "at": 26.616,
-   "dur": 3.361
+   "text": "Perdón, perdón. Estaba sin móvil, que he empezado curro nuevo.",
+   "at": 30.963,
+   "dur": 3.499
   },
   {
-   "who": "Abuelo Tomás",
+   "who": "Héctor",
    "mode": "normal",
-   "text": "Pues el mío se comió media bolsa de pipas.",
-   "at": 30.707,
-   "dur": 2.687
+   "text": "Ahora vendo coches. Las gafas son por los focos del escaparate.",
+   "at": 35.192,
+   "dur": 3.648
   },
   {
-   "who": "Jorge",
+   "who": "Héctor",
    "mode": "normal",
-   "text": "Entonces... ¿qué es lo que tengo yo detrás del horno?",
-   "at": 34.124,
-   "dur": 2.688
+   "text": "Y el décimo está en mi nevera, que ahí no se pierde nada.",
+   "at": 39.57,
+   "dur": 3.051
+  },
+  {
+   "who": "Toñi",
+   "mode": "normal",
+   "text": "Héctor, en tu nevera se perdió un melón entero en agosto.",
+   "at": 43.351,
+   "dur": 2.916
   }
  ],
  "outro": {
-  "text": "¿Tú habrías confesado lo del hámster?",
-  "at": 37.192
+  "text": "¿Tú a quién le dejarías el décimo de la peña?",
+  "at": 46.647
  },
- "duration": 40.44,
- "group": "Padres 2ºB 🐹",
- "theme": "menta",
+ "duration": 50.21,
+ "group": "Peña Lotería Los de Siempre",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Vanesa",
-   "color": "#e0457a",
+   "name": "Luci",
+   "color": "#d6336c",
    "voz": "mujer"
   },
   {
-   "name": "Jorge",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Toñi",
+   "color": "#7048e8",
+   "voz": "chica"
   },
   {
-   "name": "Abuelo Tomás",
-   "color": "#c46a12",
+   "name": "Ramón",
+   "color": "#e8590c",
    "voz": "abuelo"
   },
   {
-   "name": "Seño Bea",
-   "color": "#7a3fd1",
-   "voz": "chica"
+   "name": "Héctor",
+   "color": "#1c7ed6",
+   "voz": "hombre"
   }
  ]
 }
