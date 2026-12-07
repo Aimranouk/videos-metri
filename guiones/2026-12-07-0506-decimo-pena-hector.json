@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Héctor tiene el décimo de la peña… y lleva 3 días desaparecido",
+  "group": "Peña Lotería Los de Siempre",
+  "theme": "chicle",
+  "members": [
+    {"name": "Luci", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Toñi", "color": "#7048e8", "voz": "chica"},
+    {"name": "Ramón", "color": "#e8590c", "voz": "abuelo"},
+    {"name": "Héctor", "color": "#1c7ed6", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan dos semanas para el sorteo. Y el décimo de la peña ha desaparecido."},
+    {"who": "Luci", "text": "Héctor lleva tres días sin contestar. Y tiene NUESTRO décimo."},
+    {"who": "Toñi", "text": "Ayer lo vi en un concesionario mirando descapotables.", "react": ["Luci"]},
+    {"who": "Luci", "text": "¿Descapotables? ¡Si todavía no ha tocado nada!"},
+    {"who": "Ramón", "text": "Mi cuñada dice que ha pedido una semana libre en el curro."},
+    {"who": "Ramón", "mode": "deleted", "text": "Yo creo que se va a Andorra con el décimo."},
+    {"who": "Toñi", "text": "Y ha cambiado la foto de perfil. Con gafas de sol. En diciembre."},
+    {"who": "Luci", "mode": "shout", "text": "¡¡Héctor, o apareces o vamos a tu casa los tres!!", "react": ["Toñi", "Ramón"]},
+    {"who": "Héctor", "text": "Perdón, perdón. Estaba sin móvil, que he empezado curro nuevo."},
+    {"who": "Héctor", "text": "Ahora vendo coches. Las gafas son por los focos del escaparate."},
+    {"who": "Héctor", "text": "Y el décimo está en mi nevera, que ahí no se pierde nada."},
+    {"who": "Toñi", "text": "Héctor, en tu nevera se perdió un melón entero en agosto."}
+  ],
+  "outro": "¿Tú a quién le dejarías el décimo de la peña?"
+}
