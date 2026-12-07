@@ -1,5 +1,5 @@
 {
- "title": "Mi perro vuelve cada mañana con una barra de pan… y no lleva dinero",
+ "title": "El asiento vacío de Fermín",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,123 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, siete y doce de la mañana. Alguien escribe en el grupo de los perros del parque.",
+   "text": "Sábado, once y veinte. El autobús de los jubilados arranca tras el café… con un asiento vacío.",
    "at": 0.35,
-   "dur": 4.373
+   "dur": 5.461
   },
   {
-   "who": "Lorena",
+   "who": "Reme",
    "mode": "normal",
-   "text": "¿A alguien más su perro le vuelve a casa con una barra de pan?",
-   "at": 5.453,
-   "dur": 3.006
+   "text": "Chicas, ¿alguien ha visto a Fermín? Su asiento está vacío.",
+   "at": 6.541,
+   "dur": 3.268
   },
   {
-   "who": "Abel",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "¿Entera? ¿Mordida? ¿De qué panadería?",
-   "at": 9.189,
-   "dur": 1.931
+   "text": "Se habrá quedado en la gasolinera con el bocadillo.",
+   "at": 10.54,
+   "dur": 2.666
   },
   {
-   "who": "Lorena",
+   "who": "Reme",
    "mode": "normal",
-   "text": "Entera y calentita. Cinco días seguidos.",
-   "at": 11.85,
-   "dur": 2.347,
+   "text": "Le he llamado tres veces y no lo coge.",
+   "at": 13.936,
+   "dur": 2.436,
    "react": [
-    "Abel"
+    "Toñi"
    ]
   },
   {
-   "who": "Abel",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Hoy lo he seguido. Entra solo en la panadería de la esquina.",
-   "at": 14.926,
-   "dur": 2.843
+   "text": "Pues su gorra y su abrigo siguen aquí. Esto me huele fatal.",
+   "at": 17.102,
+   "dur": 3.156
   },
   {
-   "who": "Lorena",
-   "mode": "normal",
-   "text": "¿Y la panadera no lo echa?",
-   "at": 18.499,
-   "dur": 1.515
-  },
-  {
-   "who": "Abel",
-   "mode": "normal",
-   "text": "Le da la barra, le rasca la oreja… y lo apunta en una libreta.",
-   "at": 20.744,
-   "dur": 3.173
-  },
-  {
-   "who": "Lorena",
-   "mode": "shout",
-   "text": "¡¿Mi perro tiene CUENTA en la panadería?!",
-   "at": 24.796,
-   "dur": 1.982,
-   "react": [
-    "Doña Amparo"
-   ]
-  },
-  {
-   "who": "Doña Amparo",
+   "who": "Reme",
    "mode": "deleted",
-   "text": "Yo de esa libreta no sé nada.",
-   "at": 27.508,
-   "dur": 2.036
+   "text": "¿Y si se ha fugado con la de la tómbola?",
+   "at": 20.988,
+   "dur": 2.051
   },
   {
-   "who": "Abel",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Amparo, que la libreta pone tu nombre.",
-   "at": 30.275,
-   "dur": 1.954
+   "text": "Voy a avisar al conductor ahora mismo.",
+   "at": 23.769,
+   "dur": 2.089
   },
   {
-   "who": "Doña Amparo",
-   "mode": "normal",
-   "text": "Me sube el pan porque yo no puedo con la cuesta. Le pago con media barra.",
-   "at": 32.959,
-   "dur": 4.335
+   "who": "Toñi",
+   "mode": "shout",
+   "text": "¡¿Cómo que el conductor tampoco está en su asiento?!",
+   "at": 26.738,
+   "dur": 2.475,
+   "react": [
+    "Reme"
+   ]
   },
   {
-   "who": "Lorena",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "O sea, que mi perro trabaja para ti… y el pienso se lo pago yo.",
-   "at": 38.024,
-   "dur": 3.178
+   "text": "Tranquilas, que estoy aquí. Mirad hacia delante.",
+   "at": 29.943,
+   "dur": 2.776
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Al conductor le sentó mal el café. Conduzco yo, que fui camionero cuarenta años.",
+   "at": 33.448,
+   "dur": 5.12
+  },
+  {
+   "who": "Reme",
+   "mode": "normal",
+   "text": "¿Y por qué no cogías el teléfono?",
+   "at": 39.298,
+   "dur": 2.049
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Al volante no se toca el móvil. Dicto, y el móvil me lee los mensajes en voz alta.",
+   "at": 42.078,
+   "dur": 4.914
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Lo de la tómbola también lo hemos oído todos, Reme. Ella va detrás de ti.",
+   "at": 47.722,
+   "dur": 4.104
   }
  ],
  "outro": {
-  "text": "¿Quién sale ganando aquí: el perro o Doña Amparo?",
-  "at": 41.582
+  "text": "¿Tú te subirías a ese autobús?",
+  "at": 52.206
  },
- "duration": 45.38,
- "group": "Perros del Parque Norte 🐶",
- "theme": "noche",
+ "duration": 55.36,
+ "group": "Excursión Hogar del Pensionista 🚌",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lorena",
-   "color": "#d9468f",
+   "name": "Reme",
+   "color": "#d1478a",
+   "voz": "abuela"
+  },
+  {
+   "name": "Toñi",
+   "color": "#2f7fd6",
    "voz": "mujer"
   },
   {
-   "name": "Abel",
-   "color": "#2f86d6",
-   "voz": "chico"
-  },
-  {
-   "name": "Doña Amparo",
-   "color": "#b8731a",
-   "voz": "abuela"
+   "name": "Fermín",
+   "color": "#c46a12",
+   "voz": "abuelo"
   }
  ]
 }
