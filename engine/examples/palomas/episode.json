@@ -1,143 +1,157 @@
 {
- "title": "El pescador dice «esta noche la saco del puerto… y no vuelve»",
+ "title": "Doña Petra pone una antena GIGANTE en el tejado… y habla de noche",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "pepe",
-  "paco"
+  "mari",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lo que Ginés el pescador dijo por teléfono casi hunde el puerto entero.",
+   "text": "Desde que Doña Petra subió esa antena al tejado, en las torres no duerme nadie.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.333
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Pepe... Ginés ha dicho: «Esta noche la saco del puerto y no vuelve».",
-   "at": 4.848,
-   "dur": 3.336,
-   "to": "pepe",
+   "text": "Rosi... anoche Petra habló por la antena: «¿Me recibes, amor mío?»",
+   "at": 5.213,
+   "dur": 3.039,
+   "to": "rosi",
    "bubble": {
-    "text": "¡NO VUELVE!",
-    "over": "pepe"
+    "text": "¡AMOR MÍO!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Paco, que Ginés se lleva a alguien mar adentro esta noche.",
-   "at": 8.714,
-   "dur": 3.046,
-   "to": "paco",
-   "bubble": {
-    "text": "¡MAR ADENTRO!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y ha dicho «treinta años aguantándola». Treinta. Los que lleva con Amparo.",
-   "at": 11.94,
-   "dur": 3.867,
-   "to": "lola",
+   "text": "Pues yo digo que es un novio marinero, en mitad del océano.",
+   "at": 8.432,
+   "dur": 3.117,
+   "to": "carmen",
    "bubble": {
-    "text": "¡AMPARO!",
-    "over": "lola"
+    "text": "¡MARINERO!",
+    "over": "carmen"
    }
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Y lo vi comprando una maleta enorme en el mercadillo.",
-   "at": 16.336,
-   "dur": 2.723,
-   "to": "pepe",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Qué marinero. Es espía. Dice números raros a las tres de la mañana.",
+   "at": 11.729,
+   "dur": 3.955,
+   "to": "mari",
    "bubble": {
-    "text": "¡MALETA!",
-    "over": "pepe"
+    "text": "¡ESPÍA!",
+    "over": "mari"
    },
    "react": [
-    "paco"
+    "mari",
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡Que Ginés se escapa esta noche y deja a Amparo en tierra!!",
-   "at": 19.389,
-   "dur": 3.008,
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Y hoy ha dicho: «Mañana por la noche aterrizas en mi tejado».",
+   "at": 16.214,
+   "dur": 2.897,
+   "to": "carmen",
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "pepe"
+    "text": "¡ATERRIZA!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "paco"
+    "carmen"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "shout",
+   "text": "¡¡Que a Doña Petra se la lleva un platillo volante!!",
+   "at": 19.441,
+   "dur": 2.55,
+   "bubble": {
+    "text": "¡OVNI!",
+    "over": "rosi"
+   },
+   "react": [
+    "mari",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche, medio puerto espera escondido detrás de los contenedores.",
-   "at": 22.577,
-   "dur": 3.753
+   "text": "A la noche siguiente, algo bajó del cielo directo al tejado de Petra.",
+   "at": 22.171,
+   "dur": 3.755
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... la que sube a la barca con la maleta es Amparo.",
-   "at": 26.86,
-   "dur": 2.72,
-   "to": "lola",
+   "text": "Rosi... es un palomo. Con anilla y una mochilita en la espalda.",
+   "at": 26.455,
+   "dur": 3.342,
+   "to": "rosi",
    "bubble": {
-    "text": "¡¿AMPARO?!",
-    "over": "lola"
+    "text": "¡UN PALOMO!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
+    "rosi",
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Ginés lleva treinta años mareándose en el mar. Le regala la barca y se jubila.",
-   "at": 29.76,
-   "dur": 4.291,
-   "to": "pepe",
+   "text": "Es Rufino, su palomo mensajero. Se perdió en un concurso hace dos años.",
+   "at": 29.977,
+   "dur": 3.769,
+   "to": "rosi",
    "bubble": {
-    "text": "¡SE JUBILA!",
-    "over": "pepe"
+    "text": "¡RUFINO!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Los números eran el mapa para guiarle. Y el «amor mío» era él.",
+   "at": 33.926,
+   "dur": 3.24,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡ERA ÉL!",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues yo le he dicho a la lonja que Amparo lo tiró al agua. Mañana me escondo.",
-   "at": 34.231,
-   "dur": 4.026
+   "text": "Pues ya se ha instalado en nuestro tejado. Y me ha pedido salir.",
+   "at": 37.346,
+   "dur": 3.57
   }
  ],
  "outro": {
-  "text": "¿Tú habrías esperado detrás de los contenedores?",
-  "at": 38.637
+  "text": "¿Tú qué pensabas que había detrás de la antena?",
+  "at": 41.296
  },
- "duration": 42.59
+ "duration": 44.84
 }
