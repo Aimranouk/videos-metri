@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Mi perro vuelve cada mañana con una barra de pan… y no lleva dinero",
+  "group": "Perros del Parque Norte 🐶",
+  "theme": "noche",
+  "members": [
+    {"name": "Lorena", "color": "#d9468f", "voz": "mujer"},
+    {"name": "Abel", "color": "#2f86d6", "voz": "chico"},
+    {"name": "Doña Amparo", "color": "#b8731a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, siete y doce de la mañana. Alguien escribe en el grupo de los perros del parque."},
+    {"who": "Lorena", "text": "¿A alguien más su perro le vuelve a casa con una barra de pan?"},
+    {"who": "Abel", "text": "¿Entera? ¿Mordida? ¿De qué panadería?"},
+    {"who": "Lorena", "text": "Entera y calentita. Cinco días seguidos.", "react": ["Abel"]},
+    {"who": "Abel", "text": "Hoy lo he seguido. Entra solo en la panadería de la esquina."},
+    {"who": "Lorena", "text": "¿Y la panadera no lo echa?"},
+    {"who": "Abel", "text": "Le da la barra, le rasca la oreja… y lo apunta en una libreta."},
+    {"who": "Lorena", "mode": "shout", "text": "¡¿Mi perro tiene CUENTA en la panadería?!", "react": ["Doña Amparo"]},
+    {"who": "Doña Amparo", "mode": "deleted", "text": "Yo de esa libreta no sé nada."},
+    {"who": "Abel", "text": "Amparo, que la libreta pone tu nombre."},
+    {"who": "Doña Amparo", "text": "Me sube el pan porque yo no puedo con la cuesta. Le pago con media barra."},
+    {"who": "Lorena", "text": "O sea, que mi perro trabaja para ti… y el pienso se lo pago yo."}
+  ],
+  "outro": "¿Quién sale ganando aquí: el perro o Doña Amparo?"
+}
