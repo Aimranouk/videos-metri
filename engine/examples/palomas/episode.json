@@ -1,47 +1,47 @@
 {
- "title": "La nevera con candado del chiringuito se abre… a medianoche",
+ "title": "El pregonero va a contar un secreto del pueblo en plenas fiestas",
  "subtitle": null,
  "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
   "mari",
+  "toni",
   "rosi"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El chiringuito tiene una nevera con candado. Y esta noche alguien la ha visto abrirse.",
+   "text": "Mañana es el pregón de las fiestas. Y el pregonero tiene un secreto.",
    "at": 0.35,
-   "dur": 4.523
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Mari... Quique la abre a las doce. Solo. Mirando a los lados.",
-   "at": 5.403,
-   "dur": 2.811,
-   "to": "mari",
-   "bubble": {
-    "text": "¡A LAS DOCE!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
+   "dur": 3.669
   },
   {
    "who": "mari",
    "mode": "whisper",
-   "text": "Rosi, que Quique esconde billetes congelados en la nevera.",
-   "at": 8.744,
-   "dur": 2.744,
+   "text": "Toni... Tomás ha dicho que en el pregón va a destapar algo gordo.",
+   "at": 4.549,
+   "dur": 2.79,
+   "to": "toni",
+   "bubble": {
+    "text": "¡ALGO GORDO!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Rosi, que Tomás va a decir quién se come las rosquillas de la panadería.",
+   "at": 7.869,
+   "dur": 3.619,
    "to": "rosi",
    "bubble": {
-    "text": "¡BILLETES!",
+    "text": "¡ROSQUILLAS!",
     "over": "rosi"
    },
    "react": [
@@ -51,106 +51,94 @@
   {
    "who": "rosi",
    "mode": "normal",
-   "text": "¿Billetes? A mí me han dicho que guarda la receta secreta de la sangría.",
+   "text": "Que no, que va a decir que se casa con la del estanco. En la plaza.",
    "at": 11.668,
-   "dur": 3.635,
-   "to": "paco",
+   "dur": 3.388,
+   "to": "mari",
    "bubble": {
-    "text": "¡LA RECETA!",
-    "over": "paco"
-   }
+    "text": "¡BODA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues anoche salió de esa nevera... una luz verde.",
-   "at": 15.483,
-   "dur": 2.623,
+   "text": "Pues yo he oído que va a decir que el pueblo entero se vende.",
+   "at": 15.236,
+   "dur": 2.748,
+   "to": "toni",
    "bubble": {
-    "text": "¡LUZ VERDE!",
-    "over": "paco"
+    "text": "¡SE VENDE!",
+    "over": "toni"
    },
+   "react": [
+    "toni",
+    "rosi"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Le he visto ensayar en la fuente. Miraba hacia aquí. Hacia nosotras.",
+   "at": 18.164,
+   "dur": 3.34,
+   "to": "mari",
    "react": [
     "mari",
     "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Quique tiene un marciano escondido en la nevera!!",
-   "at": 18.436,
-   "dur": 2.123,
+   "text": "¡¡Que el secreto del pregón somos NOSOTRAS!!",
+   "at": 21.834,
+   "dur": 2.185,
    "bubble": {
-    "text": "¡UN MARCIANO!",
-    "over": "mari"
+    "text": "¡NOSOTRAS!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "rosi"
+    "mari",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche, las tres palomas se colaron en el chiringuito para comprobarlo.",
-   "at": 20.739,
-   "dur": 4.045
+   "text": "Y el pregonero, ensayando en la fuente, leyó la última frase.",
+   "at": 24.199,
+   "dur": 3.349
   },
   {
-   "who": "paco",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Está abierta... Hay una mantita, un cojín y un platito de migas.",
-   "at": 24.964,
-   "dur": 3.157,
-   "bubble": {
-    "text": "¡MIGAS!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Vale, lo confieso. La luz verde es mi lamparita de leer.",
-   "at": 28.651,
-   "dur": 3.139,
-   "to": "mari",
-   "bubble": {
-    "text": "¡CONFIESO!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Quique me alquila la nevera. Pago en patatas fritas que rescato de las mesas.",
-   "at": 31.97,
-   "dur": 4.013,
-   "bubble": {
-    "text": "¡INQUILINA!",
-    "over": "rosi"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+   "text": "«Vecinos: en este pueblo los chismes no los cuenta nadie... los cuentan las palomas.»",
+   "at": 27.728,
+   "dur": 4.245
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "¿Y no nos avisas? ¡Que yo duermo encima de una antena!",
-   "at": 36.163,
-   "dur": 2.613,
-   "to": "rosi"
+   "mode": "whisper",
+   "text": "Bueno, pues que hable más alto, que desde aquí no se le oye.",
+   "at": 32.504,
+   "dur": 2.851,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡MÁS ALTO!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías guardado el secreto a Rosi?",
-  "at": 39.156
+  "text": "¿Qué secreto contaría el pregonero de tu pueblo?",
+  "at": 35.735
  },
- "duration": 42.72
+ "duration": 39.62
 }
