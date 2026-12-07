@@ -1,159 +1,151 @@
 {
- "title": "Los del 4º se mudan a escondidas… y nadie les ha visto la cara",
+ "title": "Alguien escribe «LO SÉ TODO» en el arenero del parque",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Los del cuarto llevan dos años en el edificio. Y nadie les ha visto la cara.",
+   "text": "Cada mañana, el arenero del parque amanece con un dibujo perfecto. Y nadie sabe quién lo hace.",
    "at": 0.35,
-   "dur": 4.203
+   "dur": 5.248
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... esta tarde han bajado veinte cajas. Sin despedirse de nadie.",
-   "at": 5.083,
-   "dur": 3.565,
-   "to": "lola",
+   "text": "Carmen... ayer era un dragón. Pero hoy hay un mensaje.",
+   "at": 6.128,
+   "dur": 2.563,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SE VAN!",
-    "over": "lola"
+    "text": "¡UN MENSAJE!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Pista número uno: una caja pone «frágil, no abrir nunca».",
-   "at": 9.177,
-   "dur": 3.089,
-   "to": "mari",
+   "text": "Toni, en la arena pone: «Lo sé todo». En mayúsculas.",
+   "at": 9.221,
+   "dur": 2.841,
+   "to": "toni",
    "bubble": {
-    "text": "¡NO ABRIR!",
-    "over": "mari"
+    "text": "¡LO SÉ TODO!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pista dos: ella dijo por teléfono «aquí no aguanto ni un invierno más».",
-   "at": 12.447,
-   "dur": 3.453,
-   "to": "paco",
+   "text": "Las madres del parque están histéricas. Vero ya ha llamado al conserje.",
+   "at": 12.242,
+   "dur": 3.837,
+   "to": "rosi",
    "bubble": {
-    "text": "¡HUYEN!",
-    "over": "paco"
+    "text": "¡HISTÉRICAS!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Y el conserje dice que él solo barre. Que eso lo hacen de noche.",
+   "at": 16.259,
+   "dur": 3.425,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Dicen que es una banda secreta de abuelos. Se reúnen a las tres.",
+   "at": 20.215,
+   "dur": 3.608,
+   "to": "toni",
+   "bubble": {
+    "text": "¡ABUELOS!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pista tres: siempre van de negro. Y su tendedero, siempre vacío.",
-   "at": 16.08,
-   "dur": 3.533,
-   "to": "lola",
-   "bubble": {
-    "text": "¡SOSPECHOSO!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Ropa negra, cajas secretas, mudanza a escondidas... esto lo he visto yo antes.",
-   "at": 19.793,
-   "dur": 4.108,
-   "to": "mari",
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Son ESPÍAS y se llevan los secretos de todo el edificio!!",
-   "at": 24.23,
-   "dur": 2.596,
+   "text": "¡¡Y mañana van a escribir los secretos de todo el parque!!",
+   "at": 24.152,
+   "dur": 2.763,
    "bubble": {
-    "text": "¡ESPÍAS!",
-    "over": "mari"
+    "text": "¡ESCÁNDALO!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "lola"
+    "rosi",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El camión arrancó... cruzó la calle... y aparcó en el portal de enfrente.",
-   "at": 27.006,
-   "dur": 3.755
+   "text": "Esa noche, las tres se esconden detrás del tobogán para pillarlos.",
+   "at": 27.095,
+   "dur": 3.648
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Subieron al cuarto de enfrente. El del sol. Y tendieron ropa de colores por primera vez.",
-   "at": 30.941,
-   "dur": 4.629
-  },
-  {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "No eran espías, Paco. Es que en este lado no se seca nada.",
-   "at": 36.1,
-   "dur": 3.002,
-   "to": "paco",
+   "text": "Carmen... hay huellas en la arena. Pequeñitas. De tres dedos.",
+   "at": 31.273,
+   "dur": 3.058,
+   "to": "carmen",
    "bubble": {
-    "text": "¡AL SOL!",
-    "over": "paco"
+    "text": "¡PATAS!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues yo llevo tres años aquí con las plumas húmedas. Me mudo con ellos.",
-   "at": 39.282,
-   "dur": 3.774,
-   "to": "lola",
+   "text": "Toni... son tus patas. Estás ahí dormido, escribiendo con el pico.",
+   "at": 34.511,
+   "dur": 3.83,
+   "to": "toni",
    "bubble": {
-    "text": "¡ME MUDO!",
-    "over": "lola"
+    "text": "¡¿TONI?!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi"
    ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Es que soy sonámbulo. Y con vosotras al lado, claro que lo sé todo.",
+   "at": 38.52,
+   "dur": 3.616
   }
  ],
  "outro": {
-  "text": "¿Tú también pensaste que eran espías?",
-  "at": 43.436
+  "text": "¿Quién es el más chismoso de tu barrio?",
+  "at": 42.516
  },
- "duration": 46.72
+ "duration": 45.89
 }
