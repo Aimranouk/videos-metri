@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El hámster de clase vuelve del finde… de otro color",
+  "group": "Padres 2ºB 🐹",
+  "theme": "menta",
+  "members": [
+    {"name": "Vanesa", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Jorge", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuelo Tomás", "color": "#c46a12", "voz": "abuelo"},
+    {"name": "Seño Bea", "color": "#7a3fd1", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 8:02. El hámster de clase vuelve del finde. Y algo no cuadra."},
+    {"who": "Vanesa", "text": "¿Nadie va a decir que Bigotes era marrón y ahora es blanco?"},
+    {"who": "Jorge", "text": "En mi casa era marrón. Lo juro. Comió zanahoria y todo."},
+    {"who": "Abuelo Tomás", "mode": "deleted", "text": "En la mía se escapó y cogí otro en la tienda. Igualito."},
+    {"who": "Vanesa", "text": "Tomás, que lo hemos leído TODOS.", "react": ["Jorge"]},
+    {"who": "Jorge", "text": "Vale... yo también lo cambié. El mío se coló detrás del horno."},
+    {"who": "Vanesa", "mode": "shout", "text": "¡¿Cuántos Bigotes llevamos este trimestre?!", "react": ["Abuelo Tomás", "Jorge"]},
+    {"who": "Seño Bea", "text": "Tranquilos. Bigotes es de peluche. Era para ver quién lo cuidaba."},
+    {"who": "Abuelo Tomás", "text": "Pues el mío se comió media bolsa de pipas."},
+    {"who": "Jorge", "text": "Entonces... ¿qué es lo que tengo yo detrás del horno?"}
+  ],
+  "outro": "¿Tú habrías confesado lo del hámster?"
+}
