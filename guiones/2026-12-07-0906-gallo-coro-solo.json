@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien del coro desafina A PROPÓSITO… justo antes de elegir el solo",
+  "group": "Coro Voces del Barrio 🎶",
+  "theme": "noche",
+  "members": [
+    {"name": "Pilar", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Asun", "color": "#8e44ad", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, once de la noche. En el coro alguien desafina a propósito. Y ya van tres ensayos."},
+    {"who": "Pilar", "text": "¿Lo habéis oído hoy? En el villancico alguien ha soltado un gallo de concurso."},
+    {"who": "Óscar", "text": "Y en el mismo compás que el jueves pasado. Eso no es casualidad.", "react": ["Pilar"]},
+    {"who": "Pilar", "text": "Justo cuando la directora iba a elegir el solo del concierto de Navidad."},
+    {"who": "Óscar", "mode": "deleted", "text": "Yo creo que es Pilar, que quiere el solo y quita a las demás de en medio."},
+    {"who": "Pilar", "text": "Óscar, te hemos leído todos. Y yo canto en la otra punta."},
+    {"who": "Doña Asun", "text": "Chicos… tengo que confesar algo. El gallo es mío.", "react": ["Pilar", "Óscar"]},
+    {"who": "Óscar", "text": "¿Tú? ¡Si eres la que mejor canta del coro!", "react": ["Pilar"]},
+    {"who": "Doña Asun", "text": "Por eso. Si me dan el solo, no puedo irme de crucero el día del concierto."},
+    {"who": "Doña Asun", "text": "Me voy con Eusebio, el del bingo. Diez días. Camarote con vistas."},
+    {"who": "Pilar", "mode": "shout", "text": "¡¡¿EUSEBIO?!! ¡¡ESE ES MI PADRE!!", "react": ["Óscar", "Doña Asun"]},
+    {"who": "Doña Asun", "text": "Pues ve practicando, Pilar. Porque el solo es tuyo… y la boda la cantas tú también."}
+  ],
+  "outro": "¿Tú le darías el solo a Pilar o a Doña Asun?"
+}
