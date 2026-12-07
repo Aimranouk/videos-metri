@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El jefe avisa: a la cena de Navidad, venid con botas y guantes",
+  "group": "Cena de Navidad · Almacén 🎄",
+  "theme": "chicle",
+  "members": [
+    {"name": "Don Aurelio", "color": "#8a4fd6", "voz": "abuelo"},
+    {"name": "Pili", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Kevin", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Sonia", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Viernes, nueve de la noche. El jefe escribe en el grupo de la cena de Navidad."},
+    {"who": "Don Aurelio", "text": "Recordad lo del sábado: ropa vieja, guantes y botas de campo."},
+    {"who": "Pili", "text": "¿Botas? ¿Pero no cenábamos en el restaurante del polígono?"},
+    {"who": "Kevin", "text": "Lo han anulado. Me lo ha dicho el de reparto. No se pagó la reserva."},
+    {"who": "Sonia", "mode": "deleted", "text": "Y no hay cesta. Yo creo que nos despide a todos en la cena."},
+    {"who": "Kevin", "text": "Dicen que el jefe lo ha vendido todo… y se ha comprado un campo."},
+    {"who": "Pili", "mode": "shout", "text": "¡¡Nos lleva a trabajar al campo en la cena de Navidad!!", "react": ["Kevin", "Sonia"]},
+    {"who": "Don Aurelio", "text": "Os estoy leyendo. Lo del campo es verdad: me he comprado un olivar."},
+    {"who": "Don Aurelio", "text": "Es temporada de aceituna. Una hora recogiendo y luego migas para todos."},
+    {"who": "Don Aurelio", "text": "Y la cesta de Navidad de este año… es lo que recojáis."},
+    {"who": "Kevin", "text": "¿O sea, que si recojo poco, me quedo sin aceite?"},
+    {"who": "Don Aurelio", "text": "Y sin migas, Kevin. Que te conozco del almacén."}
+  ],
+  "outro": "¿Tú irías a esta cena de empresa con botas?"
+}
