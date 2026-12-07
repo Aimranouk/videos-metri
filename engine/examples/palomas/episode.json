@@ -1,150 +1,142 @@
 {
- "title": "La socorrista sube a su silla cada mañana… en pleno diciembre",
+ "title": "Un señor ve la tele cada noche… en mitad del descampado",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "paco",
-  "lola"
+  "toni",
+  "pepe",
+  "mari"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Diciembre. Playa vacía. Y la socorrista, en su silla, a las ocho en punto.",
+   "text": "Medianoche. Descampado. Un sofá, una lámpara, una tele encendida… y Fulgencio.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 4.456
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Paco... Noelia no vigila el mar. Vigila a un hombre.",
-   "at": 4.997,
-   "dur": 2.528,
-   "to": "paco",
+   "text": "Toni... Fulgencio duerme en el descampado. Su mujer lo ha echado.",
+   "at": 5.336,
+   "dur": 3.063,
+   "to": "toni",
    "bubble": {
-    "text": "¡A UN HOMBRE!",
-    "over": "paco"
+    "text": "¡ECHADO!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Carmen, dicen que el hombre es su ex. Y se baña cada mañana.",
-   "at": 8.055,
-   "dur": 3.192,
-   "to": "carmen",
+   "text": "Pepe, lo ha echado porque Fulgencio tiene otra.",
+   "at": 8.929,
+   "dur": 2.545,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SU EX!",
-    "over": "carmen"
+    "text": "¡OTRA!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y no se baña solo. Se mete al agua con otra.",
-   "at": 11.427,
-   "dur": 2.413,
-   "to": "carmen",
+   "text": "Y la otra le trae caldo en un termo. Cada noche. Yo la he visto.",
+   "at": 11.654,
+   "dur": 3.373,
+   "to": "mari",
    "bubble": {
-    "text": "¡CON OTRA!",
-    "over": "carmen"
+    "text": "¡CALDITO!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "carmen"
+    "mari",
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Y la otra es la madre de Noelia!!",
-   "at": 14.17,
-   "dur": 1.616,
+   "text": "¡¡Y se queda con él en el sofá hasta las tres!!",
+   "at": 15.357,
+   "dur": 2.185,
    "bubble": {
-    "text": "¡SU MADRE!",
-    "over": "paco"
+    "text": "¡ESCÁNDALO!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "carmen"
+    "toni",
+    "pepe"
    ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Quietos. Llevo tres días investigando. Tengo libreta y prismáticos.",
-   "at": 15.966,
-   "dur": 4.06,
-   "to": "lola",
-   "bubble": {
-    "text": "¡PRUEBAS!",
-    "over": "lola"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "El hombre es Ramiro, su abuelo. Noventa y dos años. Y nada como un delfín.",
-   "at": 20.206,
-   "dur": 4.048,
-   "to": "paco"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "La otra es su novia del centro de día. Ochenta y siete. Igual de delfín.",
-   "at": 24.434,
-   "dur": 4.063,
-   "to": "lola"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y lo de Noelia en la silla, en diciembre, tiene explicación.",
-   "at": 28.677,
-   "dur": 3.072
+   "text": "Esta noche, por fin, se acercan a mirar a la otra.",
+   "at": 17.722,
+   "dur": 2.729
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "No sabe nadar. El socorrista es el abuelo. Ella solo le guarda la toalla.",
-   "at": 31.929,
-   "dur": 4.109,
-   "to": "paco",
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Pepe... la del termo es Felisa. Su mujer.",
+   "at": 20.981,
+   "dur": 2.115,
+   "to": "pepe",
    "bubble": {
-    "text": "¡AL REVÉS!",
-    "over": "paco"
+    "text": "¡SU MUJER!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "pepe",
+    "mari"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Normal. Yo llevo toda la vida mirando el mar y tampoco sé nadar.",
-   "at": 36.218,
-   "dur": 3.318,
-   "to": "carmen"
+   "text": "Compraron un sofá enorme. No cabía por la puerta. Y no lo devuelven.",
+   "at": 23.276,
+   "dur": 3.776,
+   "to": "toni",
+   "bubble": {
+    "text": "¡NO CABÍA!",
+    "over": "toni"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Así que han enchufado la tele con un alargador de cien metros.",
+   "at": 27.233,
+   "dur": 2.894,
+   "to": "pepe"
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Pues yo me apunto. Ese sofá tiene mejores vistas que mi cornisa.",
+   "at": 30.306,
+   "dur": 3.543,
+   "to": "mari"
   }
  ],
  "outro": {
-  "text": "¿Quién vigila a quién en tu playa?",
-  "at": 39.916
+  "text": "¿Tú habrías devuelto el sofá?",
+  "at": 34.229
  },
- "duration": 42.97
+ "duration": 37.22
 }
