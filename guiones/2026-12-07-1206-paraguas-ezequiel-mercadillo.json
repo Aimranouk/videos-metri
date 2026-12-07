@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Un señor compra TODOS los paraguas del mercadillo… y no llueve",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["paco", "lola", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Ezequiel lleva tres martes comprando todos los paraguas del mercadillo. Y no llueve."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... ha cargado cuarenta paraguas en un carrito. Sin una nube.", "bubble": "¡CUARENTA!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni, dicen que Ezequiel sabe algo que nosotros no sabemos.", "bubble": "¿QUÉ SABE?", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "text": "Mi primo el de la gasolinera dice que viene un diluvio de un mes.", "bubble": "¡DILUVIO!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "¿Un mes? ¡Pero si yo no sé nadar! Soy paloma de secano.", "bubble": "¡SOCORRO!", "react": ["lola"]},
+    {"who": "lola", "text": "Y la de los calcetines ya vende botas de agua al doble."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que se acaba el mundo y Ezequiel se ha quedado con todos los paraguas!!", "bubble": "¡FIN DEL MUNDO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Al martes siguiente cayó la tormenta del siglo. Y Ezequiel montó puesto."},
+    {"who": "paco", "to": "lola", "text": "Los vende a quince euros. Dice que la lluvia se la avisa la rodilla.", "bubble": "¡LA RODILLA!", "react": ["lola", "toni"]},
+    {"who": "toni", "text": "Pues yo mañana vendo gafas de sol. A mí el sol me lo avisa el pico."}
+  ],
+  "outro": "¿Tú le comprarías un paraguas a Ezequiel?"
+}
