@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Doña Petra pone una antena GIGANTE en el tejado… y habla de noche",
+  "mood": "noche",
+  "barrio": "las-torres",
+  "cast": ["mari", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Desde que Doña Petra subió esa antena al tejado, en las torres no duerme nadie."},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi... anoche Petra habló por la antena: «¿Me recibes, amor mío?»", "bubble": "¡AMOR MÍO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Pues yo digo que es un novio marinero, en mitad del océano.", "bubble": "¡MARINERO!"},
+    {"who": "carmen", "to": "mari", "text": "Qué marinero. Es espía. Dice números raros a las tres de la mañana.", "bubble": "¡ESPÍA!", "react": ["mari", "rosi"]},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Y hoy ha dicho: «Mañana por la noche aterrizas en mi tejado».", "bubble": "¡ATERRIZA!", "react": ["carmen"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que a Doña Petra se la lleva un platillo volante!!", "bubble": "¡OVNI!", "react": ["mari", "carmen"]},
+    {"who": "narrador", "text": "A la noche siguiente, algo bajó del cielo directo al tejado de Petra."},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Rosi... es un palomo. Con anilla y una mochilita en la espalda.", "bubble": "¡UN PALOMO!", "react": ["rosi", "mari"]},
+    {"who": "mari", "to": "rosi", "text": "Es Rufino, su palomo mensajero. Se perdió en un concurso hace dos años.", "bubble": "¡RUFINO!"},
+    {"who": "rosi", "to": "carmen", "text": "Los números eran el mapa para guiarle. Y el «amor mío» era él.", "bubble": "¡ERA ÉL!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Pues ya se ha instalado en nuestro tejado. Y me ha pedido salir."}
+  ],
+  "outro": "¿Tú qué pensabas que había detrás de la antena?"
+}
