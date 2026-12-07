@@ -1,157 +1,139 @@
 {
- "title": "Doña Petra pone una antena GIGANTE en el tejado… y habla de noche",
+ "title": "Un señor compra TODOS los paraguas del mercadillo… y no llueve",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "mari",
-  "rosi",
-  "carmen"
+  "paco",
+  "lola",
+  "toni"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Desde que Doña Petra subió esa antena al tejado, en las torres no duerme nadie.",
+   "text": "Ezequiel lleva tres martes comprando todos los paraguas del mercadillo. Y no llueve.",
    "at": 0.35,
-   "dur": 4.333
+   "dur": 4.651
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... anoche Petra habló por la antena: «¿Me recibes, amor mío?»",
-   "at": 5.213,
-   "dur": 3.039,
-   "to": "rosi",
+   "text": "Lola... ha cargado cuarenta paraguas en un carrito. Sin una nube.",
+   "at": 5.531,
+   "dur": 3.141,
+   "to": "lola",
    "bubble": {
-    "text": "¡AMOR MÍO!",
-    "over": "rosi"
+    "text": "¡CUARENTA!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pues yo digo que es un novio marinero, en mitad del océano.",
-   "at": 8.432,
-   "dur": 3.117,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡MARINERO!",
-    "over": "carmen"
-   }
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Qué marinero. Es espía. Dice números raros a las tres de la mañana.",
-   "at": 11.729,
-   "dur": 3.955,
-   "to": "mari",
-   "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari",
-    "rosi"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Y hoy ha dicho: «Mañana por la noche aterrizas en mi tejado».",
-   "at": 16.214,
-   "dur": 2.897,
-   "to": "carmen",
+   "text": "Toni, dicen que Ezequiel sabe algo que nosotros no sabemos.",
+   "at": 9.202,
+   "dur": 3.156,
+   "to": "toni",
    "bubble": {
-    "text": "¡ATERRIZA!",
-    "over": "carmen"
+    "text": "¿QUÉ SABE?",
+    "over": "toni"
    },
    "react": [
-    "carmen"
+    "toni"
    ]
   },
   {
-   "who": "rosi",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Mi primo el de la gasolinera dice que viene un diluvio de un mes.",
+   "at": 12.538,
+   "dur": 3.086,
+   "to": "paco",
+   "bubble": {
+    "text": "¡DILUVIO!",
+    "over": "paco"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Un mes? ¡Pero si yo no sé nadar! Soy paloma de secano.",
+   "at": 15.804,
+   "dur": 2.618,
+   "bubble": {
+    "text": "¡SOCORRO!",
+    "over": "paco"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y la de los calcetines ya vende botas de agua al doble.",
+   "at": 18.602,
+   "dur": 2.821
+  },
+  {
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que a Doña Petra se la lleva un platillo volante!!",
-   "at": 19.441,
-   "dur": 2.55,
+   "text": "¡¡Que se acaba el mundo y Ezequiel se ha quedado con todos los paraguas!!",
+   "at": 21.753,
+   "dur": 3.434,
    "bubble": {
-    "text": "¡OVNI!",
-    "over": "rosi"
+    "text": "¡FIN DEL MUNDO!",
+    "over": "toni"
    },
    "react": [
-    "mari",
-    "carmen"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la noche siguiente, algo bajó del cielo directo al tejado de Petra.",
-   "at": 22.171,
-   "dur": 3.755
+   "text": "Al martes siguiente cayó la tormenta del siglo. Y Ezequiel montó puesto.",
+   "at": 25.367,
+   "dur": 4.075
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Rosi... es un palomo. Con anilla y una mochilita en la espalda.",
-   "at": 26.455,
-   "dur": 3.342,
-   "to": "rosi",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Los vende a quince euros. Dice que la lluvia se la avisa la rodilla.",
+   "at": 29.622,
+   "dur": 3.647,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN PALOMO!",
-    "over": "rosi"
+    "text": "¡LA RODILLA!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "mari"
+    "lola",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es Rufino, su palomo mensajero. Se perdió en un concurso hace dos años.",
-   "at": 29.977,
-   "dur": 3.769,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡RUFINO!",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Los números eran el mapa para guiarle. Y el «amor mío» era él.",
-   "at": 33.926,
-   "dur": 3.24,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡ERA ÉL!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pues ya se ha instalado en nuestro tejado. Y me ha pedido salir.",
-   "at": 37.346,
-   "dur": 3.57
+   "text": "Pues yo mañana vendo gafas de sol. A mí el sol me lo avisa el pico.",
+   "at": 33.448,
+   "dur": 3.66
   }
  ],
  "outro": {
-  "text": "¿Tú qué pensabas que había detrás de la antena?",
-  "at": 41.296
+  "text": "¿Tú le comprarías un paraguas a Ezequiel?",
+  "at": 37.488
  },
- "duration": 44.84
+ "duration": 41.0
 }
