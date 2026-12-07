@@ -1,0 +1,19 @@
+{
+  "title": "El del ático compra la piscina… y la llena esta noche",
+  "mood": "noche",
+  "barrio": "apartamentos-playa",
+  "cast": ["rosi", "pepe", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En los apartamentos de la playa, en invierno, solo quedan tres vecinos. Y un chisme."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... el del ático ha comprado la piscina del edificio.", "bubble": "¡LA PISCINA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "text": "Toni, que el del ático se ha quedado la piscina para él solo.", "bubble": "¡PARA ÉL SOLO!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Y esta noche la llena... y no es con agua.", "bubble": "¿CON QUÉ?", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "text": "Ha llegado un camión enorme. Pone: animales vivos.", "bubble": "¡ANIMALES!", "react": ["toni"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Va a meter un tiburón en la piscina del edificio!!", "bubble": "¡TIBURÓN!", "react": ["rosi", "toni"]},
+    {"who": "narrador", "text": "A medianoche, se abren las puertas del camión."},
+    {"who": "toni", "text": "Son... patos. Cuarenta patos. Con maleta.", "bubble": "¡PATOS!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "text": "Les ha alquilado la piscina todo el invierno. Vienen del norte, por el frío.", "bubble": "¡ALQUILADA!", "react": ["pepe"]},
+    {"who": "pepe", "text": "Patos con apartamento en la playa... y yo diez años durmiendo en una barandilla."}
+  ],
+  "outro": "¿Tú compartirías piscina con cuarenta patos?"
+}
