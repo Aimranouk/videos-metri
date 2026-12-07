@@ -1,62 +1,47 @@
 {
- "title": "El pregonero va a contar un secreto del pueblo en plenas fiestas",
+ "title": "Los del 4º se mudan a escondidas… y nadie les ha visto la cara",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "mari",
-  "toni",
-  "rosi"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Mañana es el pregón de las fiestas. Y el pregonero tiene un secreto.",
+   "text": "Los del cuarto llevan dos años en el edificio. Y nadie les ha visto la cara.",
    "at": 0.35,
-   "dur": 3.669
+   "dur": 4.203
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni... Tomás ha dicho que en el pregón va a destapar algo gordo.",
-   "at": 4.549,
-   "dur": 2.79,
-   "to": "toni",
+   "text": "Lola... esta tarde han bajado veinte cajas. Sin despedirse de nadie.",
+   "at": 5.083,
+   "dur": 3.565,
+   "to": "lola",
    "bubble": {
-    "text": "¡ALGO GORDO!",
-    "over": "toni"
+    "text": "¡SE VAN!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi, que Tomás va a decir quién se come las rosquillas de la panadería.",
-   "at": 7.869,
-   "dur": 3.619,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡ROSQUILLAS!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Que no, que va a decir que se casa con la del estanco. En la plaza.",
-   "at": 11.668,
-   "dur": 3.388,
+   "text": "Pista número uno: una caja pone «frágil, no abrir nunca».",
+   "at": 9.177,
+   "dur": 3.089,
    "to": "mari",
    "bubble": {
-    "text": "¡BODA!",
+    "text": "¡NO ABRIR!",
     "over": "mari"
    },
    "react": [
@@ -66,79 +51,109 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Pues yo he oído que va a decir que el pueblo entero se vende.",
-   "at": 15.236,
-   "dur": 2.748,
-   "to": "toni",
+   "text": "Pista dos: ella dijo por teléfono «aquí no aguanto ni un invierno más».",
+   "at": 12.447,
+   "dur": 3.453,
+   "to": "paco",
    "bubble": {
-    "text": "¡SE VENDE!",
-    "over": "toni"
+    "text": "¡HUYEN!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Le he visto ensayar en la fuente. Miraba hacia aquí. Hacia nosotras.",
-   "at": 18.164,
-   "dur": 3.34,
+   "text": "Pista tres: siempre van de negro. Y su tendedero, siempre vacío.",
+   "at": 16.08,
+   "dur": 3.533,
+   "to": "lola",
+   "bubble": {
+    "text": "¡SOSPECHOSO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Ropa negra, cajas secretas, mudanza a escondidas... esto lo he visto yo antes.",
+   "at": 19.793,
+   "dur": 4.108,
    "to": "mari",
    "react": [
-    "mari",
-    "rosi"
+    "mari"
    ]
-  },
-  {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡Que el secreto del pregón somos NOSOTRAS!!",
-   "at": 21.834,
-   "dur": 2.185,
-   "bubble": {
-    "text": "¡NOSOTRAS!",
-    "over": "rosi"
-   },
-   "react": [
-    "mari",
-    "toni"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Y el pregonero, ensayando en la fuente, leyó la última frase.",
-   "at": 24.199,
-   "dur": 3.349
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "«Vecinos: en este pueblo los chismes no los cuenta nadie... los cuentan las palomas.»",
-   "at": 27.728,
-   "dur": 4.245
   },
   {
    "who": "mari",
-   "mode": "whisper",
-   "text": "Bueno, pues que hable más alto, que desde aquí no se le oye.",
-   "at": 32.504,
-   "dur": 2.851,
-   "to": "rosi",
+   "mode": "shout",
+   "text": "¡¡Son ESPÍAS y se llevan los secretos de todo el edificio!!",
+   "at": 24.23,
+   "dur": 2.596,
    "bubble": {
-    "text": "¡MÁS ALTO!",
-    "over": "rosi"
+    "text": "¡ESPÍAS!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "El camión arrancó... cruzó la calle... y aparcó en el portal de enfrente.",
+   "at": 27.006,
+   "dur": 3.755
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Subieron al cuarto de enfrente. El del sol. Y tendieron ropa de colores por primera vez.",
+   "at": 30.941,
+   "dur": 4.629
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "No eran espías, Paco. Es que en este lado no se seca nada.",
+   "at": 36.1,
+   "dur": 3.002,
+   "to": "paco",
+   "bubble": {
+    "text": "¡AL SOL!",
+    "over": "paco"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pues yo llevo tres años aquí con las plumas húmedas. Me mudo con ellos.",
+   "at": 39.282,
+   "dur": 3.774,
+   "to": "lola",
+   "bubble": {
+    "text": "¡ME MUDO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Qué secreto contaría el pregonero de tu pueblo?",
-  "at": 35.735
+  "text": "¿Tú también pensaste que eran espías?",
+  "at": 43.436
  },
- "duration": 39.62
+ "duration": 46.72
 }
