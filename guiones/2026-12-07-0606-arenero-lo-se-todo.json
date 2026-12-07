@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Alguien escribe «LO SÉ TODO» en el arenero del parque",
+  "mood": "manana",
+  "barrio": "parque-infantil",
+  "cast": ["rosi", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, el arenero del parque amanece con un dibujo perfecto. Y nadie sabe quién lo hace."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen... ayer era un dragón. Pero hoy hay un mensaje.", "bubble": "¡UN MENSAJE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni, en la arena pone: «Lo sé todo». En mayúsculas.", "bubble": "¡LO SÉ TODO!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Las madres del parque están histéricas. Vero ya ha llamado al conserje.", "bubble": "¡HISTÉRICAS!"},
+    {"who": "rosi", "to": "carmen", "text": "Y el conserje dice que él solo barre. Que eso lo hacen de noche."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Dicen que es una banda secreta de abuelos. Se reúnen a las tres.", "bubble": "¡ABUELOS!", "react": ["rosi"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Y mañana van a escribir los secretos de todo el parque!!", "bubble": "¡ESCÁNDALO!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "Esa noche, las tres se esconden detrás del tobogán para pillarlos."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen... hay huellas en la arena. Pequeñitas. De tres dedos.", "bubble": "¡PATAS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "Toni... son tus patas. Estás ahí dormido, escribiendo con el pico.", "bubble": "¡¿TONI?!", "react": ["rosi"]},
+    {"who": "toni", "text": "Es que soy sonámbulo. Y con vosotras al lado, claro que lo sé todo."}
+  ],
+  "outro": "¿Quién es el más chismoso de tu barrio?"
+}
