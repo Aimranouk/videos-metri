@@ -1,5 +1,5 @@
 {
- "title": "Alguien se come los táper del curro… y deja una nota de «gracias»",
+ "title": "La monitora de zumba promete una noticia que os dejará SIN PALABRAS",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, dos de la tarde. Desaparece otro táper de la nevera de la oficina. Ya van once.",
+   "text": "Domingo, 21:40. La monitora de zumba manda un mensaje que lo cambia todo.",
    "at": 0.35,
-   "dur": 4.629
+   "dur": 4.888
   },
   {
-   "who": "Rocío",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "¿Quién se ha comido mis macarrones? ¡Tenían mi nombre en la tapa!",
-   "at": 5.709,
-   "dur": 3.145
+   "text": "Chicas, mañana os doy una noticia que os va a dejar SIN PALABRAS.",
+   "at": 5.968,
+   "dur": 3.751
   },
   {
-   "who": "Germán",
+   "who": "Puri",
    "mode": "normal",
-   "text": "A mí ayer la tortilla. Y dejaron una nota: «Gracias, campeón».",
-   "at": 9.584,
-   "dur": 3.536,
+   "text": "Ay, madre. Esta se nos va. Lo sabía yo.",
+   "at": 10.449,
+   "dur": 2.352
+  },
+  {
+   "who": "Vanesa",
+   "mode": "normal",
+   "text": "Ayer la vi salir del cuarto del conserje… con un ramo de flores.",
+   "at": 13.531,
+   "dur": 3.127,
    "react": [
-    "Rocío"
+    "Puri"
    ]
   },
   {
-   "who": "Maribel",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "Pues a mí me devolvieron el táper fregado. Y con una flor dentro.",
-   "at": 13.851,
-   "dur": 3.557,
-   "react": [
-    "Rocío",
-    "Germán"
-   ]
+   "text": "¿De Ramón? ¡Si lleva veinte años diciendo que no se casa ni loco!",
+   "at": 17.388,
+   "dur": 3.475
   },
   {
-   "who": "Rocío",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Esto es alguien de dentro. He puesto una cámara en la nevera.",
-   "at": 18.137,
-   "dur": 2.898
+   "text": "Yo ya les he comprado una cafetera de regalo. Por si acaso.",
+   "at": 21.593,
+   "dur": 3.384
   },
   {
-   "who": "Germán",
-   "mode": "deleted",
-   "text": "Yo apuesto por la de contabilidad, que siempre está a dieta.",
-   "at": 21.766,
-   "dur": 3.2
-  },
-  {
-   "who": "Maribel",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Germán, que lo hemos leído todos.",
-   "at": 25.696,
-   "dur": 1.767
+   "text": "Y lleva una semana sin ponernos música. Eso es amor o es pena.",
+   "at": 25.707,
+   "dur": 3.62
   },
   {
-   "who": "Rocío",
+   "who": "Sergio",
    "mode": "shout",
-   "text": "¡¡La cámara lo ha pillado y es Don Anselmo!!",
-   "at": 28.343,
-   "dur": 1.99,
+   "text": "¡¡Se casa con Ramón y nos cierran el zumba!!",
+   "at": 30.207,
+   "dur": 2.324,
    "react": [
-    "Germán",
-    "Maribel"
+    "Puri",
+    "Vanesa"
    ]
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Silencio total en el grupo. Hasta que escribe el jefe.",
-   "at": 30.512,
-   "dur": 2.88
+   "who": "Yoli",
+   "mode": "deleted",
+   "text": "Ramón es mi hermano. ¿Estáis bien de la cabeza?",
+   "at": 33.261,
+   "dur": 2.453
   },
   {
-   "who": "Don Anselmo",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Mi mujer me tiene a acelgas desde septiembre. Y vosotros cocináis de lujo.",
-   "at": 34.122,
-   "dur": 4.664
+   "text": "La noticia: desde el lunes, la clase es de mimo. Una hora sin hablar.",
+   "at": 36.444,
+   "dur": 3.648,
+   "react": [
+    "Puri",
+    "Vanesa",
+    "Sergio"
+   ]
   },
   {
-   "who": "Don Anselmo",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Por cierto, Germán: la de contabilidad es mi mujer. Ya se lo he enseñado.",
-   "at": 39.517,
-   "dur": 4.41
+   "text": "Pues la cafetera se la doy a Ramón igual. Que alguien se case ya, hombre.",
+   "at": 40.822,
+   "dur": 4.23
   }
  ],
  "outro": {
-  "text": "¿Tú denunciarías al jefe o le pedirías que te pague la comida?",
-  "at": 44.307
+  "text": "¿Tú aguantarías una hora de mimo sin hablar?",
+  "at": 45.432
  },
- "duration": 48.88,
- "group": "Oficina 2ª planta ☕",
- "theme": "cielo",
+ "duration": 49.0,
+ "group": "Zumba Centro Cívico 💃",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Rocío",
+   "name": "Yoli",
    "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Germán",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Maribel",
-   "color": "#1f8f6a",
    "voz": "mujer"
   },
   {
-   "name": "Don Anselmo",
-   "color": "#b5651d",
-   "voz": "abuelo"
+   "name": "Puri",
+   "color": "#8a4fd6",
+   "voz": "abuela"
+  },
+  {
+   "name": "Vanesa",
+   "color": "#1f8f6a",
+   "voz": "chica"
+  },
+  {
+   "name": "Sergio",
+   "color": "#2d7be0",
+   "voz": "hombre"
   }
  ]
 }
