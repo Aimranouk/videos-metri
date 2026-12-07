@@ -1,139 +1,143 @@
 {
- "title": "Un señor compra TODOS los paraguas del mercadillo… y no llueve",
+ "title": "La pescadera de la lonja lleva 20 años sin oler a pescado",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "toni"
+  "rosi",
+  "pepe",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ezequiel lleva tres martes comprando todos los paraguas del mercadillo. Y no llueve.",
+   "text": "Consuelo vende el mejor pescado de la lonja. Y nadie sabe su secreto.",
    "at": 0.35,
-   "dur": 4.651
+   "dur": 3.947
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... ha cargado cuarenta paraguas en un carrito. Sin una nube.",
-   "at": 5.531,
-   "dur": 3.141,
-   "to": "lola",
+   "text": "Pepe... Consuelo lleva veinte años aquí y no huele a pescado.",
+   "at": 4.827,
+   "dur": 3.128,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CUARENTA!",
-    "over": "lola"
+    "text": "¡NI GOTA!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Toni, dicen que Ezequiel sabe algo que nosotros no sabemos.",
-   "at": 9.202,
-   "dur": 3.156,
-   "to": "toni",
+   "text": "Mari, dicen que Consuelo no toca el pescado. Lo toca otra.",
+   "at": 8.484,
+   "dur": 3.465,
+   "to": "mari",
    "bubble": {
-    "text": "¿QUÉ SABE?",
-    "over": "toni"
+    "text": "¿OTRA?",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Mi primo el de la gasolinera dice que viene un diluvio de un mes.",
-   "at": 12.538,
-   "dur": 3.086,
-   "to": "paco",
+   "text": "Que tiene una doble que trabaja por ella de madrugada.",
+   "at": 12.13,
+   "dur": 2.705,
+   "to": "rosi",
    "bubble": {
-    "text": "¡DILUVIO!",
-    "over": "paco"
+    "text": "¡UNA DOBLE!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "rosi",
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Un mes? ¡Pero si yo no sé nadar! Soy paloma de secano.",
-   "at": 15.804,
-   "dur": 2.618,
-   "bubble": {
-    "text": "¡SOCORRO!",
-    "over": "paco"
-   },
-   "react": [
-    "lola"
-   ]
+   "text": "Una hermana gemela. Y en el pueblo nadie sabía que existía.",
+   "at": 15.014,
+   "dur": 3.442,
+   "to": "rosi"
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y la de los calcetines ya vende botas de agua al doble.",
-   "at": 18.602,
-   "dur": 2.821
-  },
-  {
-   "who": "toni",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que se acaba el mundo y Ezequiel se ha quedado con todos los paraguas!!",
-   "at": 21.753,
-   "dur": 3.434,
+   "text": "¡¡Y la gemela es la que se casó con el marido de Consuelo!!",
+   "at": 18.786,
+   "dur": 2.742,
    "bubble": {
-    "text": "¡FIN DEL MUNDO!",
-    "over": "toni"
+    "text": "¡ESCÁNDALO!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "lola"
+    "rosi",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al martes siguiente cayó la tormenta del siglo. Y Ezequiel montó puesto.",
-   "at": 25.367,
-   "dur": 4.075
+   "text": "Entonces Rosi carraspea. Y baja la cabeza.",
+   "at": 21.708,
+   "dur": 2.603
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Los vende a quince euros. Dice que la lluvia se la avisa la rodilla.",
-   "at": 29.622,
-   "dur": 3.647,
-   "to": "lola",
+   "text": "Vale, lo confieso. No huele porque el pescado me lo como yo antes.",
+   "at": 24.491,
+   "dur": 3.516,
+   "to": "mari",
    "bubble": {
-    "text": "¡LA RODILLA!",
-    "over": "lola"
+    "text": "¡CONFIESO!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "toni"
+    "pepe",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues yo mañana vendo gafas de sol. A mí el sol me lo avisa el pico.",
-   "at": 33.448,
-   "dur": 3.66
+   "text": "Cada madrugada, veinte años. Consuelo solo vende el hielo.",
+   "at": 28.187,
+   "dur": 3.349,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Y quién compra hielo veinte años seguidos?",
+   "at": 31.716,
+   "dur": 2.387,
+   "to": "rosi"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Yo. Para mi piscina. Ya decía yo que sabía a merluza.",
+   "at": 34.283,
+   "dur": 2.748,
+   "to": "pepe"
   }
  ],
  "outro": {
-  "text": "¿Tú le comprarías un paraguas a Ezequiel?",
-  "at": 37.488
+  "text": "¿Tú habrías notado que solo vendía hielo?",
+  "at": 37.411
  },
- "duration": 41.0
+ "duration": 40.77
 }
