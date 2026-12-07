@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El reloj de la plaza marca SIEMPRE las 7:15… y nadie sabe por qué",
+  "mood": "atardecer",
+  "barrio": "plaza-mayor",
+  "cast": ["paco", "lola", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "El reloj de la plaza marca siempre las siete y cuarto. Y el pueblo está dividido."},
+    {"who": "paco", "to": "lola", "text": "Lola, está clarísimo. Lo para el alcalde para no llegar tarde.", "bubble": "¡EL ALCALDE!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Qué va, Paco. Lo para el relojero. Está loco por la florista."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Ella cierra a las siete y media. Así nunca le llega la hora de irse.", "bubble": "¡AMOR!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Pues yo he oído que dentro de la torre hay algo escondido."},
+    {"who": "paco", "to": "carmen", "text": "¿Algo como qué, Carmen?"},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Un tesoro. Por eso el alcalde y el relojero suben juntos de noche.", "bubble": "¡TESORO!", "react": ["paco"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡El alcalde y el relojero se están llevando el tesoro del pueblo!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "carmen"]},
+    {"who": "narrador", "text": "Esta tarde, por fin, Carmen vuela hasta la esfera del reloj."},
+    {"who": "carmen", "to": "paco", "text": "Chicos... no está parado. Está pintado. El de verdad lo vendieron hace diez años."},
+    {"who": "paco", "to": "lola", "text": "Diez años... Con razón llego siempre tarde a los churros."}
+  ],
+  "outro": "¿Cuánto tardarías tú en darte cuenta?"
+}
