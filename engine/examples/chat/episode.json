@@ -1,5 +1,5 @@
 {
- "title": "La bici 9 del spinning lleva un mes reservada… y nadie la usa",
+ "title": "Evaristo gana TODAS las partidas de petanca… y sospechan de un imán",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,102 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 6:52. En el grupo del spinning alguien suelta la bomba.",
+   "text": "Hoy, 6:12. En el grupo de petanca alguien pide una investigación.",
    "at": 0.35,
-   "dur": 3.776
+   "dur": 3.731
   },
   {
-   "who": "Yoli",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "La bici nueve lleva un mes reservada. Y nunca viene nadie.",
-   "at": 4.856,
-   "dur": 3.221
+   "text": "Evaristo lleva catorce partidas seguidas ganando. Catorce.",
+   "at": 4.811,
+   "dur": 3.65
   },
   {
-   "who": "Kike",
+   "who": "Loli",
    "mode": "normal",
-   "text": "Pone que la reserva una tal M. Siempre a las cinco de la mañana.",
-   "at": 8.807,
-   "dur": 3.377,
+   "text": "Y su bola siempre se queda pegadita al boliche. Siempre.",
+   "at": 9.19,
+   "dur": 3.051,
    "react": [
-    "Yoli"
+    "Fermín"
    ]
   },
   {
-   "who": "Yoli",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "¡Y el sillín está caliente cuando llegamos!",
-   "at": 12.914,
-   "dur": 2.325
+   "text": "Le he visto guardar algo brillante en el bolsillo de la chaqueta.",
+   "at": 12.971,
+   "dur": 3.545
   },
   {
-   "who": "Kike",
+   "who": "Loli",
    "mode": "deleted",
-   "text": "Yo creo que es un fantasma con mallas.",
-   "at": 15.969,
-   "dur": 2.133
+   "text": "Eso es un imán. Lo sé yo y lo sabe media España.",
+   "at": 17.246,
+   "dur": 2.832
   },
   {
-   "who": "Paquita",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Pues el contador de esa bici marca tres mil kilómetros.",
-   "at": 18.832,
-   "dur": 3.355
+   "text": "Voy ahora al parque con una llave. Si se pega a su bola, lo pillamos.",
+   "at": 20.808,
+   "dur": 4.185
   },
   {
-   "who": "Yoli",
+   "who": "Fermín",
    "mode": "shout",
-   "text": "¡¿Tres mil kilómetros?! ¡Eso es ir a Moscú en bici!",
-   "at": 23.067,
-   "dur": 2.453,
+   "text": "¡¿Evaristo en la pista a las seis y media?! ¡Y no está solo!",
+   "at": 25.873,
+   "dur": 3.204,
    "react": [
-    "Kike"
+    "Loli"
    ]
   },
   {
-   "who": "Kike",
+   "who": "Evaristo",
    "mode": "normal",
-   "text": "Mañana me escondo detrás de las colchonetas a las cinco.",
-   "at": 26.25,
-   "dur": 3.019
+   "text": "Entrenando, Fermín. Como todos los días. Con Loli.",
+   "at": 29.806,
+   "dur": 2.871
   },
   {
-   "who": "Paquita",
+   "who": "Evaristo",
    "mode": "normal",
-   "text": "No hace falta, hijo. La M. es de Maruja. Soy yo.",
-   "at": 29.999,
-   "dur": 2.958
+   "text": "Y lo brillante del bolsillo es el imán de nevera que me regaló.",
+   "at": 33.407,
+   "dur": 3.504
   },
   {
-   "who": "Paquita",
+   "who": "Evaristo",
    "mode": "normal",
-   "text": "Me registré con el nombre de mi gata para que no os riais.",
-   "at": 33.687,
-   "dur": 3.2
-  },
-  {
-   "who": "Paquita",
-   "mode": "normal",
-   "text": "Y el viernes os reto a todos. La que pierda paga los churros.",
-   "at": 37.617,
-   "dur": 3.502
+   "text": "Pone: «Te quiero, campeón». Fermín, ya puedes guardar la llave.",
+   "at": 37.641,
+   "dur": 3.221
   }
  ],
  "outro": {
-  "text": "¿Tú aguantarías el ritmo de Paquita?",
-  "at": 41.499
+  "text": "¿Quién se lo veía venir: lo de Loli o lo del imán?",
+  "at": 41.242
  },
- "duration": 44.77,
- "group": "Spinning de las 7",
- "theme": "cielo",
+ "duration": 45.12,
+ "group": "Petanca Los Almendros",
+ "theme": "noche",
  "members": [
   {
-   "name": "Yoli",
-   "color": "#e0457a",
+   "name": "Fermín",
+   "color": "#d9822b",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Loli",
+   "color": "#8e44ad",
    "voz": "mujer"
   },
   {
-   "name": "Kike",
+   "name": "Evaristo",
    "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Paquita",
-   "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "hombre"
   }
  ]
 }
