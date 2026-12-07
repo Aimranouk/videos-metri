@@ -1,142 +1,134 @@
 {
- "title": "Un señor ve la tele cada noche… en mitad del descampado",
+ "title": "El reloj de la plaza marca SIEMPRE las 7:15… y nadie sabe por qué",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "pepe",
-  "mari"
+  "paco",
+  "lola",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. Descampado. Un sofá, una lámpara, una tele encendida… y Fulgencio.",
+   "text": "El reloj de la plaza marca siempre las siete y cuarto. Y el pueblo está dividido.",
    "at": 0.35,
-   "dur": 4.456
+   "dur": 4.307
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Toni... Fulgencio duerme en el descampado. Su mujer lo ha echado.",
-   "at": 5.336,
-   "dur": 3.063,
-   "to": "toni",
-   "bubble": {
-    "text": "¡ECHADO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Pepe, lo ha echado porque Fulgencio tiene otra.",
-   "at": 8.929,
-   "dur": 2.545,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡OTRA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y la otra le trae caldo en un termo. Cada noche. Yo la he visto.",
-   "at": 11.654,
-   "dur": 3.373,
-   "to": "mari",
+   "text": "Lola, está clarísimo. Lo para el alcalde para no llegar tarde.",
+   "at": 4.837,
+   "dur": 3.466,
+   "to": "lola",
    "bubble": {
-    "text": "¡CALDITO!",
-    "over": "mari"
+    "text": "¡EL ALCALDE!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Qué va, Paco. Lo para el relojero. Está loco por la florista.",
+   "at": 8.483,
+   "dur": 3.12,
+   "to": "paco"
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Ella cierra a las siete y media. Así nunca le llega la hora de irse.",
+   "at": 12.133,
+   "dur": 3.444,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡AMOR!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pues yo he oído que dentro de la torre hay algo escondido.",
+   "at": 15.756,
+   "dur": 3.018,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Algo como qué, Carmen?",
+   "at": 18.954,
+   "dur": 1.303,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Un tesoro. Por eso el alcalde y el relojero suben juntos de noche.",
+   "at": 20.788,
+   "dur": 3.767,
+   "to": "lola",
+   "bubble": {
+    "text": "¡TESORO!",
+    "over": "lola"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Y se queda con él en el sofá hasta las tres!!",
-   "at": 15.357,
-   "dur": 2.185,
+   "text": "¡¡El alcalde y el relojero se están llevando el tesoro del pueblo!!",
+   "at": 24.884,
+   "dur": 3.189,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "mari"
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "pepe"
+    "paco",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche, por fin, se acercan a mirar a la otra.",
-   "at": 17.722,
-   "dur": 2.729
+   "text": "Esta tarde, por fin, Carmen vuela hasta la esfera del reloj.",
+   "at": 28.253,
+   "dur": 3.155
   },
   {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Pepe... la del termo es Felisa. Su mujer.",
-   "at": 20.981,
-   "dur": 2.115,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡SU MUJER!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe",
-    "mari"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Compraron un sofá enorme. No cabía por la puerta. Y no lo devuelven.",
-   "at": 23.276,
-   "dur": 3.776,
-   "to": "toni",
-   "bubble": {
-    "text": "¡NO CABÍA!",
-    "over": "toni"
-   },
-   "react": [
-    "mari"
-   ]
+   "text": "Chicos... no está parado. Está pintado. El de verdad lo vendieron hace diez años.",
+   "at": 31.589,
+   "dur": 4.608,
+   "to": "paco"
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "Así que han enchufado la tele con un alargador de cien metros.",
-   "at": 27.233,
-   "dur": 2.894,
-   "to": "pepe"
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues yo me apunto. Ese sofá tiene mejores vistas que mi cornisa.",
-   "at": 30.306,
-   "dur": 3.543,
-   "to": "mari"
+   "text": "Diez años... Con razón llego siempre tarde a los churros.",
+   "at": 36.377,
+   "dur": 2.866,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú habrías devuelto el sofá?",
-  "at": 34.229
+  "text": "¿Cuánto tardarías tú en darte cuenta?",
+  "at": 39.623
  },
- "duration": 37.22
+ "duration": 43.08
 }
