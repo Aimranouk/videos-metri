@@ -1,134 +1,145 @@
 {
- "title": "El reloj de la plaza marca SIEMPRE las 7:15… y nadie sabe por qué",
+ "title": "El del ático compra la piscina… y la llena esta noche",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "carmen"
+  "rosi",
+  "pepe",
+  "toni"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El reloj de la plaza marca siempre las siete y cuarto. Y el pueblo está dividido.",
+   "text": "En los apartamentos de la playa, en invierno, solo quedan tres vecinos. Y un chisme.",
    "at": 0.35,
-   "dur": 4.307
+   "dur": 4.501
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Lola, está clarísimo. Lo para el alcalde para no llegar tarde.",
-   "at": 4.837,
-   "dur": 3.466,
-   "to": "lola",
-   "bubble": {
-    "text": "¡EL ALCALDE!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Qué va, Paco. Lo para el relojero. Está loco por la florista.",
-   "at": 8.483,
-   "dur": 3.12,
-   "to": "paco"
-  },
-  {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Ella cierra a las siete y media. Así nunca le llega la hora de irse.",
-   "at": 12.133,
-   "dur": 3.444,
-   "to": "carmen",
+   "text": "Pepe... el del ático ha comprado la piscina del edificio.",
+   "at": 5.381,
+   "dur": 2.921,
+   "to": "pepe",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "carmen"
+    "text": "¡LA PISCINA!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues yo he oído que dentro de la torre hay algo escondido.",
-   "at": 15.756,
-   "dur": 3.018,
-   "to": "paco"
+   "text": "Toni, que el del ático se ha quedado la piscina para él solo.",
+   "at": 8.482,
+   "dur": 3.212,
+   "to": "toni",
+   "bubble": {
+    "text": "¡PARA ÉL SOLO!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Algo como qué, Carmen?",
-   "at": 18.954,
-   "dur": 1.303,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Un tesoro. Por eso el alcalde y el relojero suben juntos de noche.",
-   "at": 20.788,
-   "dur": 3.767,
-   "to": "lola",
+   "text": "Y esta noche la llena... y no es con agua.",
+   "at": 12.224,
+   "dur": 2.119,
+   "to": "rosi",
    "bubble": {
-    "text": "¡TESORO!",
-    "over": "lola"
+    "text": "¿CON QUÉ?",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi",
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Ha llegado un camión enorme. Pone: animales vivos.",
+   "at": 14.523,
+   "dur": 2.642,
+   "bubble": {
+    "text": "¡ANIMALES!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡El alcalde y el relojero se están llevando el tesoro del pueblo!!",
-   "at": 24.884,
-   "dur": 3.189,
+   "text": "¡¡Va a meter un tiburón en la piscina del edificio!!",
+   "at": 17.495,
+   "dur": 2.637,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "lola"
+    "text": "¡TIBURÓN!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "carmen"
+    "rosi",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta tarde, por fin, Carmen vuela hasta la esfera del reloj.",
-   "at": 28.253,
-   "dur": 3.155
+   "text": "A medianoche, se abren las puertas del camión.",
+   "at": 20.312,
+   "dur": 2.453
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "Chicos... no está parado. Está pintado. El de verdad lo vendieron hace diez años.",
-   "at": 31.589,
-   "dur": 4.608,
-   "to": "paco"
+   "text": "Son... patos. Cuarenta patos. Con maleta.",
+   "at": 22.945,
+   "dur": 2.199,
+   "bubble": {
+    "text": "¡PATOS!",
+    "over": "toni"
+   },
+   "react": [
+    "rosi",
+    "pepe"
+   ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Diez años... Con razón llego siempre tarde a los churros.",
-   "at": 36.377,
-   "dur": 2.866,
-   "to": "lola"
+   "text": "Les ha alquilado la piscina todo el invierno. Vienen del norte, por el frío.",
+   "at": 25.324,
+   "dur": 3.867,
+   "bubble": {
+    "text": "¡ALQUILADA!",
+    "over": "rosi"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Patos con apartamento en la playa... y yo diez años durmiendo en una barandilla.",
+   "at": 29.371,
+   "dur": 4.459
   }
  ],
  "outro": {
-  "text": "¿Cuánto tardarías tú en darte cuenta?",
-  "at": 39.623
+  "text": "¿Tú compartirías piscina con cuarenta patos?",
+  "at": 34.21
  },
- "duration": 43.08
+ "duration": 37.91
 }
