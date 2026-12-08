@@ -1,172 +1,139 @@
 {
- "title": "La vecina de la cuesta grita cada noche: «¡Marido, vuelve!»",
+ "title": "El portero estrena corbata… y mira al 2º cada mañana",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "pepe"
+  "lola",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres noches seguidas. A la misma hora. El mismo grito en la cuesta.",
+   "text": "En la calle Mayor hay debate. Y las palomas no se ponen de acuerdo.",
    "at": 0.35,
-   "dur": 3.581
+   "dur": 3.731
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari, la Eulalia sale al balcón y grita: ¡Marido, vuelve!",
-   "at": 4.461,
-   "dur": 2.921,
-   "to": "mari",
+   "text": "Rosi... el portero Nicasio lleva corbata. Nicasio. Corbata. Desde el lunes.",
+   "at": 4.611,
+   "dur": 3.885,
+   "to": "rosi",
    "bubble": {
-    "text": "¡VUELVE!",
-    "over": "mari"
+    "text": "¡CORBATA!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Pepe, el marido de la Eulalia se ha escapado. Tres días ya.",
-   "at": 7.912,
-   "dur": 2.85,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡ESCAPADO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Dicen que se fue de madrugada, sin zapatos y cantando.",
-   "at": 10.942,
-   "dur": 3.036,
-   "to": "paco",
+   "text": "Y huele a colonia desde aquí arriba. Que estamos en un cable, Carmen.",
+   "at": 8.677,
+   "dur": 3.617,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CANTANDO!",
-    "over": "paco"
+    "text": "¡COLONIA!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y ella le ha dejado la puerta abierta y maíz en la ventana.",
-   "at": 14.158,
-   "dur": 3.089,
-   "bubble": {
-    "text": "¡MAÍZ!",
-    "over": "paco"
-   },
-   "react": [
-    "mari"
-   ]
+   "text": "Yo digo que le ha tocado la lotería y se despide el viernes.",
+   "at": 12.474,
+   "dur": 3.233,
+   "to": "lola"
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Eso es brujería. Lo quiere atraer con conjuros de pueblo.",
-   "at": 17.777,
-   "dur": 3.036,
-   "to": "paco",
+   "text": "Qué va. Barre tres horas el mismo escalón. Mirando al segundo.",
+   "at": 16.237,
+   "dur": 3.151,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CONJUROS!",
-    "over": "paco"
+    "text": "¡EL SEGUNDO!",
+    "over": "carmen"
    },
    "react": [
-    "pepe",
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Está enamorado de doña Pilar, la del segundo. Debate cerrado.",
+   "at": 19.569,
+   "dur": 3.22
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que ofrece recompensa: una docena de huevos al que lo encuentre!!",
-   "at": 21.143,
-   "dur": 3.573,
+   "text": "¡¡Le acaba de dejar una rosa roja en el felpudo!!",
+   "at": 23.119,
+   "dur": 2.547,
    "bubble": {
-    "text": "¡RECOMPENSA!",
-    "over": "pepe"
+    "text": "¡UNA ROSA!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces, a su lado en el cable, alguien carraspeó. Y cantó.",
-   "at": 24.897,
-   "dur": 3.221
+   "text": "Doña Pilar abre la puerta, coge la rosa... y sonríe. Como quien gana.",
+   "at": 25.846,
+   "dur": 3.882
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Paco... el que lleva tres noches durmiendo aquí con nosotros... es un gallo.",
-   "at": 28.298,
-   "dur": 3.434,
-   "to": "paco",
+   "text": "Carmen... la corbata y la colonia se las mandó ella. Sin firmar.",
+   "at": 29.908,
+   "dur": 3.177,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN GALLO!",
-    "over": "paco"
+    "text": "¡FUE ELLA!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "pepe"
+    "carmen",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Se llama Marido. Le puso el nombre porque madruga y no friega.",
-   "at": 31.912,
-   "dur": 3.46,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡MARIDO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe",
-    "mari"
-   ]
+   "text": "Y él barría para averiguar quién era. Era justo al revés.",
+   "at": 33.265,
+   "dur": 3.05
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues la docena de huevos me la quedo yo. Que la invito a tortilla.",
-   "at": 35.552,
-   "dur": 3.487,
-   "bubble": {
-    "text": "¡TORTILLA!",
-    "over": "pepe"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+   "text": "Pues yo llevo diez años en este cable y nadie me manda ni una miga.",
+   "at": 36.495,
+   "dur": 3.76
   }
  ],
  "outro": {
-  "text": "¿Tú también pensabas que era su marido de verdad?",
-  "at": 39.42
+  "text": "¿Quién crees que tenía que dar el primer paso?",
+  "at": 40.635
  },
- "duration": 43.19
+ "duration": 44.42
 }
