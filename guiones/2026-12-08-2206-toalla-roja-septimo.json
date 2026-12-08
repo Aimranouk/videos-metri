@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El del 7º cuelga una toalla roja cada tarde… en diciembre",
+  "mood": "atardecer",
+  "barrio": "apartamentos-playa",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en los apartamentos sabía lo del séptimo... hasta esta tarde."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el del séptimo cuelga una toalla roja cada tarde. En diciembre.", "bubble": "¡TOALLA ROJA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Eso es una señal. Para alguien de enfrente, fijo.", "bubble": "¡UNA SEÑAL!"},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Y dicen que la del quinto le contesta con una sábana.", "bubble": "¡SÁBANA!", "react": ["paco"]},
+    {"who": "paco", "text": "¿Sábana? Eso ya es una fuga. En barco, como en las pelis.", "bubble": "¡SE FUGAN!"},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que se fugan esta noche y le dejan el apartamento al gato!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Y entonces, el del séptimo salió al balcón."},
+    {"who": "paco", "mode": "whisper", "text": "Mirad... cuelga la toalla... y deja un plato de croquetas.", "bubble": "¡CROQUETAS!"},
+    {"who": "mari", "text": "Ay. Es que la toalla roja significa que ya ha frito.", "react": ["lola", "paco"]},
+    {"who": "lola", "to": "mari", "text": "Mari... ¿tú llevas un mes cenando croquetas a escondidas?", "bubble": "¡TRAIDORA!"},
+    {"who": "mari", "text": "Y la sábana del quinto es tortilla. Os lo iba a contar, de verdad."},
+    {"who": "paco", "text": "Pues para la fuga en barco, yo me pido la tortilla."}
+  ],
+  "outro": "¿Tú habrías compartido las croquetas con el barrio?"
+}
