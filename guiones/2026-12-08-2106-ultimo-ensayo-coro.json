@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La directora del coro escribe: «El martes, último ensayo»",
+  "group": "Coro Voces del Barrio 🎶",
+  "theme": "chicle",
+  "members": [
+    {"name": "Paqui", "color": "#c2417b", "voz": "abuela"},
+    {"name": "Iñaki", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Reme", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Consuelo", "color": "#8a4fd1", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 21:12. Grupo del coro. Alguien sube una foto de la pizarra."},
+    {"who": "Paqui", "text": "¿Habéis visto lo que ha escrito Consuelo? «El martes, último ensayo.»"},
+    {"who": "Iñaki", "text": "¿Último? ¡Si yo acabo de llegar al do agudo!", "react": ["Paqui"]},
+    {"who": "Reme", "text": "Yo la vi ayer en la agencia de viajes. Con dos maletas enormes."},
+    {"who": "Paqui", "mode": "deleted", "text": "Esa se fuga con el del bar, que le pone el café gratis."},
+    {"who": "Iñaki", "text": "Dicen que se va a cantar a la tele. Y nos deja tirados."},
+    {"who": "Reme", "mode": "shout", "text": "¡¡NOS CAMBIA POR LA FAMA, CON LO QUE LE HEMOS AGUANTADO!!", "react": ["Paqui", "Iñaki"]},
+    {"who": "Consuelo", "text": "Os estoy leyendo. Desde el primer mensaje."},
+    {"who": "Consuelo", "text": "Último ensayo... antes del concierto. Cantáis en las fiestas.", "react": ["Reme"]},
+    {"who": "Consuelo", "text": "Y en las maletas van vuestras togas nuevas. Ochenta euros cada una."},
+    {"who": "Iñaki", "text": "Consuelo, yo creo que he perdido el do agudo."}
+  ],
+  "outro": "¿Tú habrías pagado la toga o te borrabas del coro?"
+}
