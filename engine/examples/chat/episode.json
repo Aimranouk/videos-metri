@@ -1,5 +1,5 @@
 {
- "title": "Alguien toca el piano a las 3 de la mañana… y en el edificio no hay piano",
+ "title": "El socio de 84 años deja su herencia… al que le gane un pulso",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres y cuarto de la madrugada. Alguien escribe en el grupo de la comunidad.",
+   "text": "Seis y media de la mañana. En el grupo del gimnasio estalla la bomba.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 3.712
   },
   {
-   "who": "Chelo",
+   "who": "Vero",
    "mode": "normal",
-   "text": "¿Nadie más oye un piano? Lleva una semana sonando a las tres.",
-   "at": 5.005,
-   "dur": 3.589
+   "text": "Me lo ha dicho Don Clemente en la sauna: va a hacer testamento.",
+   "at": 4.792,
+   "dur": 3.273
   },
   {
-   "who": "Yaiza",
+   "who": "Toñín",
    "mode": "normal",
-   "text": "¡Yo también! Pero en este edificio no hay ningún piano.",
-   "at": 9.325,
-   "dur": 2.563
+   "text": "¿El de ochenta y cuatro años que levanta más que yo?",
+   "at": 8.795,
+   "dur": 2.618
   },
   {
-   "who": "Andrés",
+   "who": "Vero",
    "mode": "normal",
-   "text": "He preguntado al portero. Ningún piano ha entrado por la puerta. Jamás.",
-   "at": 12.617,
-   "dur": 3.986,
+   "text": "Ese. Y se lo deja TODO al socio que le gane un pulso.",
+   "at": 12.143,
+   "dur": 2.715,
    "react": [
-    "Chelo"
+    "Doña Felisa"
    ]
   },
   {
-   "who": "Chelo",
+   "who": "Doña Felisa",
    "mode": "normal",
-   "text": "Pues suena justo debajo de mi cama. Yo vivo en el cuarto.",
-   "at": 17.334,
-   "dur": 3.332
+   "text": "¿Todo? Ese hombre tiene tres pisos en la playa. Lo sé yo.",
+   "at": 15.589,
+   "dur": 3.371
   },
   {
-   "who": "Yaiza",
+   "who": "Toñín",
    "mode": "normal",
-   "text": "El piso de abajo lleva vacío desde que se fue el señor del sombrero.",
-   "at": 21.396,
-   "dur": 3.459
+   "text": "Pues me apunto. Desde hoy, doble de bíceps.",
+   "at": 19.689,
+   "dur": 2.171
   },
   {
-   "who": "Andrés",
-   "mode": "deleted",
-   "text": "El señor del sombrero era pianista. Lo digo y lo borro.",
-   "at": 25.584,
-   "dur": 3.218
-  },
-  {
-   "who": "Yaiza",
+   "who": "Doña Felisa",
    "mode": "normal",
-   "text": "Andrés, que lo hemos leído TODOS.",
-   "at": 29.533,
-   "dur": 1.718,
-   "react": [
-    "Chelo"
-   ]
+   "text": "Y yo. Llevo cuarenta años abriendo botes de pepinillos.",
+   "at": 22.59,
+   "dur": 3.466
   },
   {
-   "who": "Chelo",
+   "who": "Don Clemente",
    "mode": "shout",
-   "text": "¡¡Está sonando AHORA MISMO y se está moviendo por mi pasillo!!",
-   "at": 32.13,
-   "dur": 3.503,
+   "text": "¡¿Qué testamento?! ¡Solo dije que me apuntaba al campeonato de pulsos!",
+   "at": 26.936,
+   "dur": 3.784,
    "react": [
-    "Andrés",
-    "Yaiza"
+    "Vero",
+    "Toñín"
    ]
   },
   {
-   "who": "Chelo",
-   "mode": "normal",
-   "text": "Ay, perdonad. Es el robot aspirador que me regaló mi nieto.",
-   "at": 36.363,
-   "dur": 3.526
+   "who": "Vero",
+   "mode": "deleted",
+   "text": "Vale, me lo inventé. Nadie quería entrenar conmigo para la revancha.",
+   "at": 31.45,
+   "dur": 3.644
   },
   {
-   "who": "Chelo",
+   "who": "Don Clemente",
    "mode": "normal",
-   "text": "Toca una cancioncita cuando arranca. Y lo programé a las tres sin querer.",
-   "at": 40.619,
-   "dur": 4.338
+   "text": "Ahora tengo cuarenta rivales. Os espero a las siete. Uno a uno.",
+   "at": 35.823,
+   "dur": 3.702
   },
   {
-   "who": "Andrés",
+   "who": "Doña Felisa",
    "mode": "normal",
-   "text": "Pues que siga, Chelo. Tienes el pasillo más limpio del portal.",
-   "at": 45.686,
-   "dur": 3.418
+   "text": "Clemente, si te gano... ¿lo de los pisos de la playa sigue en pie?",
+   "at": 40.255,
+   "dur": 3.585
   }
  ],
  "outro": {
-  "text": "¿Tú qué pensabas que era el piano?",
-  "at": 49.484
+  "text": "¿Tú te apuntarías al pulso por la herencia?",
+  "at": 44.22
  },
- "duration": 52.41,
- "group": "Comunidad Portal 3 🏢",
- "theme": "menta",
+ "duration": 47.85,
+ "group": "Gimnasio Titán · Madrugadores 💪",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Chelo",
+   "name": "Vero",
    "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Toñín",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Doña Felisa",
+   "color": "#1f8f6a",
    "voz": "abuela"
   },
   {
-   "name": "Andrés",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Yaiza",
-   "color": "#1f8f6a",
-   "voz": "chica"
+   "name": "Don Clemente",
+   "color": "#c7741a",
+   "voz": "abuelo"
   }
  ]
 }
