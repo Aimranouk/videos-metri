@@ -1,5 +1,5 @@
 {
- "title": "La directora del coro escribe: «El martes, último ensayo»",
+ "title": "La peluquera abre a escondidas los jueves… para un hombre con gorro",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,111 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 21:12. Grupo del coro. Alguien sube una foto de la pizarra.",
+   "text": "Hoy, 08:03. Persiana a medio bajar. Alguien vigila la peluquería.",
    "at": 0.35,
-   "dur": 3.947
+   "dur": 4.416
   },
   {
-   "who": "Paqui",
+   "who": "Lidia",
    "mode": "normal",
-   "text": "¿Habéis visto lo que ha escrito Consuelo? «El martes, último ensayo.»",
-   "at": 5.027,
-   "dur": 3.994
+   "text": "Chicas, Charo ha abierto a escondidas. Y ha entrado un hombre con gorro.",
+   "at": 5.496,
+   "dur": 3.648
   },
   {
-   "who": "Iñaki",
+   "who": "Vane",
    "mode": "normal",
-   "text": "¿Último? ¡Si yo acabo de llegar al do agudo!",
-   "at": 9.75,
-   "dur": 2.237,
+   "text": "¿Otra vez? El jueves pasado igual. Mismo gorro, misma hora.",
+   "at": 9.874,
+   "dur": 3.086,
    "react": [
-    "Paqui"
+    "Maruja"
    ]
   },
   {
-   "who": "Reme",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Yo la vi ayer en la agencia de viajes. Con dos maletas enormes.",
-   "at": 12.717,
-   "dur": 3.435
+   "text": "Lidia, pégate al cristal. Quiero detalles, que esto es una investigación.",
+   "at": 13.69,
+   "dur": 4.213
   },
   {
-   "who": "Paqui",
+   "who": "Lidia",
+   "mode": "normal",
+   "text": "Le está poniendo papel de plata en la cabeza. Mucho papel.",
+   "at": 18.633,
+   "dur": 3.221
+  },
+  {
+   "who": "Vane",
    "mode": "deleted",
-   "text": "Esa se fuga con el del bar, que le pone el café gratis.",
-   "at": 16.882,
-   "dur": 3.034
+   "text": "Eso es que lo está escondiendo de la mujer, fijo.",
+   "at": 22.584,
+   "dur": 2.225
   },
   {
-   "who": "Iñaki",
-   "mode": "normal",
-   "text": "Dicen que se va a cantar a la tele. Y nos deja tirados.",
-   "at": 20.646,
-   "dur": 2.82
-  },
-  {
-   "who": "Reme",
+   "who": "Lidia",
    "mode": "shout",
-   "text": "¡¡NOS CAMBIA POR LA FAMA, CON LO QUE LE HEMOS AGUANTADO!!",
-   "at": 24.346,
-   "dur": 2.773,
+   "text": "¡¡LE ESTÁ DEJANDO RUBIO PLATINO Y CHARO SE RÍE!!",
+   "at": 25.69,
+   "dur": 2.557,
    "react": [
-    "Paqui",
-    "Iñaki"
+    "Maruja",
+    "Vane"
    ]
   },
   {
-   "who": "Consuelo",
+   "who": "Emilio",
    "mode": "normal",
-   "text": "Os estoy leyendo. Desde el primer mensaje.",
-   "at": 27.849,
-   "dur": 2.407
+   "text": "Maruja, soy yo. El del gorro. Me habéis pillado.",
+   "at": 28.977,
+   "dur": 2.699
   },
   {
-   "who": "Consuelo",
+   "who": "Emilio",
    "mode": "normal",
-   "text": "Último ensayo... antes del concierto. Cantáis en las fiestas.",
-   "at": 30.986,
-   "dur": 3.371,
+   "text": "Era para Nochevieja. Quería sorprenderte de rubio.",
+   "at": 32.405,
+   "dur": 3.119,
    "react": [
-    "Reme"
+    "Lidia"
    ]
   },
   {
-   "who": "Consuelo",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Y en las maletas van vuestras togas nuevas. Ochenta euros cada una.",
-   "at": 35.087,
-   "dur": 3.669
-  },
-  {
-   "who": "Iñaki",
-   "mode": "normal",
-   "text": "Consuelo, yo creo que he perdido el do agudo.",
-   "at": 39.486,
-   "dur": 2.414
+   "text": "Emilio... y yo me teñí de morena el martes. Para ti.",
+   "at": 36.254,
+   "dur": 2.857
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pagado la toga o te borrabas del coro?",
-  "at": 42.281
+  "text": "¿Quién crees que quedó mejor en Nochevieja?",
+  "at": 39.491
  },
- "duration": 46.18,
- "group": "Coro Voces del Barrio 🎶",
- "theme": "chicle",
+ "duration": 43.06,
+ "group": "Clientas Peluquería Charo 💇",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Paqui",
+   "name": "Maruja",
    "color": "#c2417b",
    "voz": "abuela"
   },
   {
-   "name": "Iñaki",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Reme",
+   "name": "Lidia",
    "color": "#1f8f6a",
    "voz": "mujer"
   },
   {
-   "name": "Consuelo",
-   "color": "#8a4fd1",
-   "voz": "mujer"
+   "name": "Vane",
+   "color": "#e07b2d",
+   "voz": "chica"
+  },
+  {
+   "name": "Emilio",
+   "color": "#2d7be0",
+   "voz": "abuelo"
   }
  ]
 }
