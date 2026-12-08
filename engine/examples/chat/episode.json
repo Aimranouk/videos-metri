@@ -1,5 +1,5 @@
 {
- "title": "Una caja con lazo en la mesa del jefe: «Ya sé lo tuyo»",
+ "title": "El más rápido de la peña confiesa: «Llevo dos años mintiendo»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, ocho y dos. En la oficina no hay nadie. Solo una caja.",
+   "text": "Domingo, siete de la mañana. La peña ciclista sale en una hora.",
    "at": 0.35,
-   "dur": 3.392
+   "dur": 3.499
   },
   {
-   "who": "Pili",
+   "who": "Basilio",
    "mode": "normal",
-   "text": "Chicos. Hay una caja con lazo rojo en la mesa del jefe.",
-   "at": 4.472,
-   "dur": 2.982
-  },
-  {
-   "who": "Jonás",
-   "mode": "normal",
-   "text": "¿Lleva nota? Léela. Despacito.",
-   "at": 8.184,
-   "dur": 1.664
-  },
-  {
-   "who": "Pili",
-   "mode": "normal",
-   "text": "«Ramiro, ya sé lo tuyo. Esta noche, a las diez.»",
-   "at": 10.578,
-   "dur": 2.475,
+   "text": "Antes de la ruta tengo que confesaros algo. Llevo dos años mintiendo.",
+   "at": 4.579,
+   "dur": 4.377,
    "react": [
-    "Jonás"
+    "Toñi"
    ]
   },
   {
-   "who": "Jonás",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Lo sabía. Por eso se va cada día a las siete en punto.",
-   "at": 13.783,
-   "dur": 2.815
+   "text": "¿Mintiendo tú? Si siempre eres el primero en llegar arriba.",
+   "at": 9.685,
+   "dur": 3.179
   },
   {
-   "who": "Pili",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Y vuelve con el pelo mojado y oliendo a colonia.",
-   "at": 17.328,
-   "dur": 2.603
+   "text": "Siempre. Y sin sudar una gota. Yo ya me lo olía.",
+   "at": 13.594,
+   "dur": 2.539
   },
   {
-   "who": "Jonás",
+   "who": "Quique",
    "mode": "deleted",
-   "text": "Yo creo que tiene otra familia en otra ciudad.",
-   "at": 20.66,
-   "dur": 2.626
+   "text": "Yo creo que su bici lleva un motor escondido.",
+   "at": 16.863,
+   "dur": 2.633
   },
   {
-   "who": "Pili",
+   "who": "Basilio",
+   "mode": "normal",
+   "text": "No es la bici. Es peor. Mucho peor.",
+   "at": 20.225,
+   "dur": 2.309
+  },
+  {
+   "who": "Quique",
    "mode": "shout",
-   "text": "¡¡La caja pone: tacones de charol, talla cuarenta y cuatro!!",
-   "at": 24.166,
-   "dur": 2.901,
+   "text": "¡¡BASILIO, NO NOS DIGAS QUE TE HAS DOPADO!!",
+   "at": 23.414,
+   "dur": 2.197,
    "react": [
-    "Jonás"
+    "Toñi"
+   ]
+  },
+  {
+   "who": "Basilio",
+   "mode": "normal",
+   "text": "Subo en el autobús de las ocho. Con la bici en el maletero.",
+   "at": 26.342,
+   "dur": 3.346,
+   "react": [
+    "Toñi",
+    "Quique"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces, alguien que nadie esperaba empieza a escribir.",
-   "at": 27.248,
-   "dur": 3.006
+   "text": "Silencio total en el grupo. Hasta que Toñi escribe.",
+   "at": 29.867,
+   "dur": 2.795
   },
   {
-   "who": "Don Ramiro",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Son mis zapatos de salsa. Esta noche es la final regional.",
-   "at": 30.984,
-   "dur": 3.778,
-   "react": [
-    "Pili",
-    "Jonás"
-   ]
+   "text": "Basilio… ¿el que va dormido en el asiento del fondo eras tú?",
+   "at": 33.392,
+   "dur": 2.901
   },
   {
-   "who": "Don Ramiro",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Y sí, sigo en este grupo. Desde hace cinco años.",
-   "at": 35.492,
-   "dur": 3.036
-  },
-  {
-   "who": "Don Ramiro",
-   "mode": "normal",
-   "text": "Jonás, mi otra familia es la academia. Y venís los dos a animar.",
-   "at": 39.259,
-   "dur": 3.781
+   "text": "Pues yo voy delante, con gafas de sol. ¿Hoy cogemos el mismo?",
+   "at": 37.023,
+   "dur": 3.507
   }
  ],
  "outro": {
-  "text": "¿Tú irías a animar al jefe a la final de salsa?",
-  "at": 43.419
+  "text": "¿Y tú, subirías el puerto en bici o en autobús?",
+  "at": 40.911
  },
- "duration": 47.29,
- "group": "Contabilidad 3ª planta 📊",
- "theme": "chicle",
+ "duration": 44.78,
+ "group": "Peña Ciclista El Pedal 🚴",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Pili",
-   "color": "#e0457a",
+   "name": "Basilio",
+   "color": "#d9822b",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Toñi",
+   "color": "#8e44ad",
    "voz": "mujer"
   },
   {
-   "name": "Jonás",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Don Ramiro",
-   "color": "#1f8f6a",
-   "voz": "abuelo"
+   "name": "Quique",
+   "color": "#16a085",
+   "voz": "hombre"
   }
  ]
 }
