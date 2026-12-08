@@ -1,5 +1,5 @@
 {
- "title": "La profe de inglés escribe «Me voy con Sebastián»… y lo borra",
+ "title": "Alguien toca el piano a las 3 de la mañana… y en el edificio no hay piano",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 22:14. La profe de inglés escribe en el grupo... y lo borra.",
+   "text": "Tres y cuarto de la madrugada. Alguien escribe en el grupo de la comunidad.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 3.925
   },
   {
-   "who": "Maribel",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "¿Lo habéis leído? Ponía: «Lo dejo todo. El jueves me voy con Sebastián».",
-   "at": 5.155,
-   "dur": 3.755,
+   "text": "¿Nadie más oye un piano? Lleva una semana sonando a las tres.",
+   "at": 5.005,
+   "dur": 3.589
+  },
+  {
+   "who": "Yaiza",
+   "mode": "normal",
+   "text": "¡Yo también! Pero en este edificio no hay ningún piano.",
+   "at": 9.325,
+   "dur": 2.563
+  },
+  {
+   "who": "Andrés",
+   "mode": "normal",
+   "text": "He preguntado al portero. Ningún piano ha entrado por la puerta. Jamás.",
+   "at": 12.617,
+   "dur": 3.986,
    "react": [
-    "Iker"
+    "Chelo"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "¿Sebastián? ¿Nuestro Sebastián? ¿El de la última fila?",
-   "at": 9.639,
-   "dur": 2.659
+   "text": "Pues suena justo debajo de mi cama. Yo vivo en el cuarto.",
+   "at": 17.334,
+   "dur": 3.332
   },
   {
-   "who": "Maribel",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "El mismo. El que le trae magdalenas todos los lunes.",
-   "at": 13.029,
-   "dur": 2.706
+   "text": "El piso de abajo lleva vacío desde que se fue el señor del sombrero.",
+   "at": 21.396,
+   "dur": 3.459
   },
   {
-   "who": "Maribel",
+   "who": "Andrés",
    "mode": "deleted",
-   "text": "Yo creo que se escriben en inglés para que no nos enteremos.",
-   "at": 16.465,
-   "dur": 3.051
+   "text": "El señor del sombrero era pianista. Lo digo y lo borro.",
+   "at": 25.584,
+   "dur": 3.218
   },
   {
-   "who": "Iker",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "Ya decía yo que el «I love you» le salía con mucho acento.",
-   "at": 20.246,
-   "dur": 2.957
+   "text": "Andrés, que lo hemos leído TODOS.",
+   "at": 29.533,
+   "dur": 1.718,
+   "react": [
+    "Chelo"
+   ]
   },
   {
-   "who": "Maribel",
-   "mode": "normal",
-   "text": "Y el jueves no hay clase. ¡Lo tenían todo planeado!",
-   "at": 23.932,
-   "dur": 2.857
-  },
-  {
-   "who": "Iker",
+   "who": "Chelo",
    "mode": "shout",
-   "text": "¡¡Se fugan juntos y nos dejan sin examen!!",
-   "at": 27.669,
-   "dur": 2.145,
+   "text": "¡¡Está sonando AHORA MISMO y se está moviendo por mi pasillo!!",
+   "at": 32.13,
+   "dur": 3.503,
    "react": [
-    "Maribel"
+    "Andrés",
+    "Yaiza"
    ]
   },
   {
-   "who": "Don Sebastián",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "Buenas noches. Era el ejercicio de traducción para mañana. Tema doce.",
-   "at": 30.544,
-   "dur": 4.206,
-   "react": [
-    "Maribel",
-    "Iker"
-   ]
+   "text": "Ay, perdonad. Es el robot aspirador que me regaló mi nieto.",
+   "at": 36.363,
+   "dur": 3.526
   },
   {
-   "who": "Maribel",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "Ay, Sebastián, qué susto. ¿Y tú ya lo has traducido?",
-   "at": 35.48,
-   "dur": 2.624
+   "text": "Toca una cancioncita cuando arranca. Y lo programé a las tres sin querer.",
+   "at": 40.619,
+   "dur": 4.338
   },
   {
-   "who": "Don Sebastián",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Mejor. Le he contestado que sí. Tengo la maleta hecha.",
-   "at": 38.834,
-   "dur": 3.234
+   "text": "Pues que siga, Chelo. Tienes el pasillo más limpio del portal.",
+   "at": 45.686,
+   "dur": 3.418
   }
  ],
  "outro": {
-  "text": "¿Tú qué le contestarías a la profe?",
-  "at": 42.448
+  "text": "¿Tú qué pensabas que era el piano?",
+  "at": 49.484
  },
- "duration": 45.59,
- "group": "Inglés B1 · Centro Cívico 📘",
- "theme": "noche",
+ "duration": 52.41,
+ "group": "Comunidad Portal 3 🏢",
+ "theme": "menta",
  "members": [
   {
-   "name": "Maribel",
+   "name": "Chelo",
    "color": "#e0457a",
-   "voz": "mujer"
+   "voz": "abuela"
   },
   {
-   "name": "Iker",
+   "name": "Andrés",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Don Sebastián",
+   "name": "Yaiza",
    "color": "#1f8f6a",
-   "voz": "abuelo"
+   "voz": "chica"
   }
  ]
 }
