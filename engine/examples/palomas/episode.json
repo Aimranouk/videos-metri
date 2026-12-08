@@ -1,135 +1,128 @@
 {
- "title": "Lola se hace el nido con cartas de amor… que no eran suyas",
+ "title": "Un coche rojo lleva TODA la mañana dando vueltas a la rotonda",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "paco",
-  "mari"
+  "toni",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lola lleva un mes escondiendo un secreto en su nido. Y hoy lo confiesa.",
+   "text": "Desde las ocho, un coche rojo no ha salido de la rotonda. Ni una vez.",
    "at": 0.35,
-   "dur": 3.708
+   "dur": 3.776
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco... me he hecho el nido con papeles del balcón de doña Remedios.",
-   "at": 4.588,
-   "dur": 3.194,
-   "to": "paco",
+   "text": "Rosi... llevo contadas ciento doce vueltas. El conductor no parpadea.",
+   "at": 4.656,
+   "dur": 3.762,
+   "to": "rosi",
    "bubble": {
-    "text": "¿PAPELES?",
-    "over": "paco"
+    "text": "¡112 VUELTAS!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Pepe, ese hombre se ha escapado de casa y no sabe volver.",
+   "at": 8.948,
+   "dur": 3.308,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡FUGADO!",
+    "over": "pepe"
    }
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Eso no es nada, Lola. Yo tengo el mío de servilletas.",
-   "at": 7.962,
-   "dur": 2.891,
-   "to": "lola"
+   "text": "Qué va. Eso es que lo persigue alguien. Mira cómo mira el retrovisor.",
+   "at": 12.436,
+   "dur": 3.616
   },
   {
-   "who": "lola",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¿Y el señor de al lado? Lleva una hora sin moverse.",
+   "at": 16.233,
+   "dur": 2.643,
+   "to": "toni"
+  },
+  {
+   "who": "toni",
    "mode": "whisper",
-   "text": "Es que eran cartas de amor, Paco. Una cada día.",
-   "at": 11.384,
-   "dur": 2.416,
-   "to": "paco",
+   "text": "Es su jefe. Lo tiene secuestrado dando vueltas hasta que firme algo.",
+   "at": 19.406,
+   "dur": 3.621,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DE AMOR!",
-    "over": "paco"
+    "text": "¡SECUESTRO!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Mari... doña Remedios tiene un amante secreto. Le escribe a diario.",
-   "at": 14.33,
-   "dur": 3.476,
-   "to": "mari",
-   "bubble": {
-    "text": "¡AMANTE!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Remedios? ¡Si tiene ochenta años y va a misa de ocho!",
-   "at": 17.985,
-   "dur": 2.536
+   "text": "Pues yo he visto una L enorme pegada en el cristal de atrás.",
+   "at": 23.207,
+   "dur": 3.318
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿Y quién se las manda? Eso es lo que importa.",
-   "at": 20.701,
-   "dur": 2.193,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Firma el del balcón de enfrente. Te espero el domingo para bailar.",
-   "at": 23.074,
-   "dur": 3.296
-  },
-  {
-   "who": "paco",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Don Julián!! ¡¡Lleva un mes esperándola en el balcón con traje!!",
-   "at": 26.7,
-   "dur": 3.012,
+   "text": "¡¡Es de autoescuela!! ¡¡Y el profesor está DORMIDO!!",
+   "at": 26.855,
+   "dur": 2.315,
    "bubble": {
-    "text": "¡PLANTADO!",
-    "over": "paco"
+    "text": "¡DORMIDO!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa tarde, Lola devuelve la última carta al balcón de Remedios.",
-   "at": 29.893,
-   "dur": 3.408
+   "text": "El profesor le dijo: no salgas de la rotonda hasta que yo te diga. Y se durmió.",
+   "at": 29.35,
+   "dur": 4.224
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Remedios la lee... y sale al balcón con su mejor vestido.",
-   "at": 33.481,
-   "dur": 2.835
+   "text": "Pobre chaval. Ciento doce vueltas sin atreverse a despertarlo.",
+   "at": 33.754,
+   "dur": 3.429
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Ahora tengo el nido vacío. ¿Alguien sabe quién le escribe al tercero?",
-   "at": 36.496,
-   "dur": 3.51
+   "text": "Pues que le den el carnet ya. En rotondas no ha fallado ni una.",
+   "at": 37.363,
+   "dur": 3.463
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías devuelto las cartas?",
-  "at": 40.386
+  "text": "¿Tú habrías despertado al profesor o seguirías dando vueltas?",
+  "at": 41.206
  },
- "duration": 43.57
+ "duration": 45.9
 }
