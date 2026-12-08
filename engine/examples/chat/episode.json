@@ -1,5 +1,5 @@
 {
- "title": "El más rápido de la peña confiesa: «Llevo dos años mintiendo»",
+ "title": "Las bolas del campeón de petanca pesan como un yunque…",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, siete de la mañana. La peña ciclista sale en una hora.",
+   "text": "Hoy, 10:05. Club de petanca. Alguien hace la pregunta más peligrosa del año.",
    "at": 0.35,
-   "dur": 3.499
+   "dur": 4.672
   },
   {
-   "who": "Basilio",
+   "who": "Doña Pura",
    "mode": "normal",
-   "text": "Antes de la ruta tengo que confesaros algo. Llevo dos años mintiendo.",
-   "at": 4.579,
-   "dur": 4.377,
+   "text": "¿Por qué las bolas de Anselmo pesan como un yunque? Las he cogido yo.",
+   "at": 5.752,
+   "dur": 3.748
+  },
+  {
+   "who": "Sergio",
+   "mode": "normal",
+   "text": "Lleva once partidas seguidas sin perder. Once.",
+   "at": 10.23,
+   "dur": 2.795,
    "react": [
-    "Toñi"
+    "Doña Pura"
    ]
   },
   {
-   "who": "Quique",
+   "who": "Doña Pura",
    "mode": "normal",
-   "text": "¿Mintiendo tú? Si siempre eres el primero en llegar arriba.",
-   "at": 9.685,
-   "dur": 3.179
+   "text": "Yo digo que llevan plomo dentro. Votad.",
+   "at": 13.755,
+   "dur": 2.353
   },
   {
-   "who": "Toñi",
-   "mode": "normal",
-   "text": "Siempre. Y sin sudar una gota. Yo ya me lo olía.",
-   "at": 13.594,
-   "dur": 2.539
-  },
-  {
-   "who": "Quique",
+   "who": "Sergio",
    "mode": "deleted",
-   "text": "Yo creo que su bici lleva un motor escondido.",
-   "at": 16.863,
-   "dur": 2.633
+   "text": "Yo voto imán. Se pegan al boliche, lo he visto con mis ojos.",
+   "at": 16.838,
+   "dur": 3.392
   },
   {
-   "who": "Basilio",
+   "who": "Anselmo",
    "mode": "normal",
-   "text": "No es la bici. Es peor. Mucho peor.",
-   "at": 20.225,
-   "dur": 2.309
+   "text": "Que estoy leyendo todo, eh.",
+   "at": 20.96,
+   "dur": 1.82
   },
   {
-   "who": "Quique",
+   "who": "Doña Pura",
+   "mode": "normal",
+   "text": "Pues explica por qué las guardas en una bolsa con candado.",
+   "at": 23.51,
+   "dur": 3.306
+  },
+  {
+   "who": "Sergio",
    "mode": "shout",
-   "text": "¡¡BASILIO, NO NOS DIGAS QUE TE HAS DOPADO!!",
-   "at": 23.414,
-   "dur": 2.197,
+   "text": "¡¡HAY QUE ABRIR LAS BOLAS DE ANSELMO!!",
+   "at": 27.696,
+   "dur": 1.877,
    "react": [
-    "Toñi"
+    "Doña Pura",
+    "Anselmo"
    ]
   },
   {
-   "who": "Basilio",
+   "who": "Anselmo",
    "mode": "normal",
-   "text": "Subo en el autobús de las ocho. Con la bici en el maletero.",
-   "at": 26.342,
-   "dur": 3.346,
-   "react": [
-    "Toñi",
-    "Quique"
-   ]
+   "text": "Abridlas. Llevan arena. Me las cambió mi mujer hace un año.",
+   "at": 30.303,
+   "dur": 3.476
   },
   {
-   "who": "narrador",
+   "who": "Anselmo",
    "mode": "normal",
-   "text": "Silencio total en el grupo. Hasta que Toñi escribe.",
-   "at": 29.867,
-   "dur": 2.795
+   "text": "Para que perdiera y volviera antes a casa.",
+   "at": 34.509,
+   "dur": 2.636
   },
   {
-   "who": "Toñi",
+   "who": "Doña Pura",
    "mode": "normal",
-   "text": "Basilio… ¿el que va dormido en el asiento del fondo eras tú?",
-   "at": 33.392,
-   "dur": 2.901
+   "text": "¿Y ganas once seguidas con bolas de arena?",
+   "at": 37.875,
+   "dur": 2.548
   },
   {
-   "who": "Quique",
+   "who": "Anselmo",
    "mode": "normal",
-   "text": "Pues yo voy delante, con gafas de sol. ¿Hoy cogemos el mismo?",
-   "at": 37.023,
-   "dur": 3.507
+   "text": "Mañana traigo las buenas. Id avisando en vuestras casas.",
+   "at": 41.153,
+   "dur": 3.355
   }
  ],
  "outro": {
-  "text": "¿Y tú, subirías el puerto en bici o en autobús?",
-  "at": 40.911
+  "text": "¿Le dejarías jugar con las bolas buenas?",
+  "at": 44.888
  },
- "duration": 44.78,
- "group": "Peña Ciclista El Pedal 🚴",
- "theme": "cielo",
+ "duration": 48.32,
+ "group": "Club Petanca Los Almendros 🎯",
+ "theme": "noche",
  "members": [
   {
-   "name": "Basilio",
-   "color": "#d9822b",
-   "voz": "abuelo"
+   "name": "Doña Pura",
+   "color": "#d9534f",
+   "voz": "abuela"
   },
   {
-   "name": "Toñi",
-   "color": "#8e44ad",
-   "voz": "mujer"
-  },
-  {
-   "name": "Quique",
-   "color": "#16a085",
+   "name": "Sergio",
+   "color": "#3b7dd8",
    "voz": "hombre"
+  },
+  {
+   "name": "Anselmo",
+   "color": "#2e9b5f",
+   "voz": "abuelo"
   }
  ]
 }
