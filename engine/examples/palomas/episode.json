@@ -1,150 +1,143 @@
 {
- "title": "El del 7º cuelga una toalla roja cada tarde… en diciembre",
+ "title": "El chiringuito cuelga un cartel: «SE TRASPASA por 1 euro»",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "pepe",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en los apartamentos sabía lo del séptimo... hasta esta tarde.",
+   "text": "Esta mañana apareció un cartel en el chiringuito. Y la playa entera se volvió loca.",
    "at": 0.35,
-   "dur": 3.605
+   "dur": 4.501
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... el del séptimo cuelga una toalla roja cada tarde. En diciembre.",
-   "at": 4.485,
-   "dur": 3.728,
-   "to": "lola",
+   "text": "Pepe... el chiringuito se traspasa. Por un euro.",
+   "at": 5.381,
+   "dur": 2.403,
+   "to": "pepe",
    "bubble": {
-    "text": "¡TOALLA ROJA!",
-    "over": "lola"
+    "text": "¡UN EURO!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Eso es una señal. Para alguien de enfrente, fijo.",
-   "at": 8.393,
-   "dur": 2.573,
-   "to": "mari",
+   "text": "Eso es que Ginés está arruinado. Ni para hielo le llega.",
+   "at": 7.964,
+   "dur": 3.105,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UNA SEÑAL!",
-    "over": "mari"
+    "text": "¡ARRUINADO!",
+    "over": "carmen"
    }
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Y dicen que la del quinto le contesta con una sábana.",
-   "at": 11.496,
-   "dur": 2.633,
-   "to": "paco",
+   "text": "Arruinado no. Le ha tocado algo gordo y se larga.",
+   "at": 11.599,
+   "dur": 2.769,
+   "to": "rosi",
    "bubble": {
-    "text": "¡SÁBANA!",
-    "over": "paco"
+    "text": "¡SE LARGA!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Sábana? Eso ya es una fuga. En barco, como en las pelis.",
-   "at": 14.308,
-   "dur": 2.9,
+   "text": "Y no se va solo. Se va con la de los helados.",
+   "at": 14.549,
+   "dur": 2.365,
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "paco"
+    "text": "¡CON LA HELADERA!",
+    "over": "rosi"
    }
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que se fugan esta noche y le dejan el apartamento al gato!!",
-   "at": 17.539,
-   "dur": 2.988,
+   "text": "¡¡Que se fugan a una isla y dejan la paella en el fuego!!",
+   "at": 17.243,
+   "dur": 2.975,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "lola"
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, el del séptimo salió al balcón.",
-   "at": 20.707,
-   "dur": 2.427
+   "text": "Entonces Ginés salió, leyó el cartel... y se echó a reír.",
+   "at": 20.399,
+   "dur": 3.221
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mirad... cuelga la toalla... y deja un plato de croquetas.",
-   "at": 23.663,
-   "dur": 2.851,
+   "text": "Mirad la letra... con faltas y en rotulador verde.",
+   "at": 24.15,
+   "dur": 2.743,
    "bubble": {
-    "text": "¡CROQUETAS!",
-    "over": "paco"
+    "text": "¡ROTULADOR!",
+    "over": "carmen"
    }
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Ay. Es que la toalla roja significa que ya ha frito.",
-   "at": 26.694,
-   "dur": 2.593,
+   "text": "Lo ha escrito su nieto. Quiere el euro para una bici.",
+   "at": 27.073,
+   "dur": 2.59,
    "react": [
-    "lola",
-    "paco"
+    "pepe",
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Mari... ¿tú llevas un mes cenando croquetas a escondidas?",
-   "at": 29.468,
-   "dur": 2.664,
-   "to": "mari",
+   "text": "Pues menos mal que nadie se lo ha tomado en serio, ¿eh, Pepe?",
+   "at": 29.842,
+   "dur": 3.255,
+   "to": "pepe",
    "bubble": {
-    "text": "¡TRAIDORA!",
-    "over": "mari"
+    "text": "¿PEPE?",
+    "over": "pepe"
    }
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y la sábana del quinto es tortilla. Os lo iba a contar, de verdad.",
-   "at": 32.312,
-   "dur": 3.382
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pues para la fuga en barco, yo me pido la tortilla.",
-   "at": 35.874,
-   "dur": 2.572
+   "text": "Yo ya le he dado el euro. Desde hoy, la paella la sirvo yo.",
+   "at": 33.278,
+   "dur": 3.264
   }
  ],
  "outro": {
-  "text": "¿Tú habrías compartido las croquetas con el barrio?",
-  "at": 38.826
+  "text": "¿Tú habrías pagado el euro?",
+  "at": 36.921
  },
- "duration": 42.73
+ "duration": 39.72
 }
