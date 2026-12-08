@@ -1,171 +1,172 @@
 {
- "title": "Un helicóptero aterriza en el pueblo… y se lleva a la abuela Justa",
+ "title": "La vecina de la cuesta grita cada noche: «¡Marido, vuelve!»",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "carmen",
-  "lola"
+  "paco",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el pueblo sabía lo de la abuela Justa. Hasta esta tarde.",
+   "text": "Tres noches seguidas. A la misma hora. El mismo grito en la cuesta.",
    "at": 0.35,
-   "dur": 3.371
+   "dur": 3.581
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen, ha aterrizado un helicóptero en la era. Al lado de las gallinas.",
-   "at": 4.251,
-   "dur": 3.545,
-   "to": "carmen",
+   "text": "Mari, la Eulalia sale al balcón y grita: ¡Marido, vuelve!",
+   "at": 4.461,
+   "dur": 2.921,
+   "to": "mari",
    "bubble": {
-    "text": "¡HELICÓPTERO!",
-    "over": "carmen"
+    "text": "¡VUELVE!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Y se ha bajado un señor con traje preguntando por la abuela Justa.",
-   "at": 8.326,
-   "dur": 3.682,
-   "to": "lola",
+   "text": "Pepe, el marido de la Eulalia se ha escapado. Tres días ya.",
+   "at": 7.912,
+   "dur": 2.85,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CON TRAJE!",
-    "over": "lola"
+    "text": "¡ESCAPADO!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "La Justa, la de las migas. La que no sale ni a misa.",
-   "at": 12.188,
-   "dur": 2.7,
-   "to": "toni",
+   "text": "Dicen que se fue de madrugada, sin zapatos y cantando.",
+   "at": 10.942,
+   "dur": 3.036,
+   "to": "paco",
    "bubble": {
-    "text": "¿LA JUSTA?",
-    "over": "toni"
+    "text": "¡CANTANDO!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Ese es un millonario. Viene a pedirle matrimonio. Seguro.",
-   "at": 15.068,
-   "dur": 3.012,
+   "text": "Y ella le ha dejado la puerta abierta y maíz en la ventana.",
+   "at": 14.158,
+   "dur": 3.089,
    "bubble": {
-    "text": "¡BODA!",
-    "over": "toni"
+    "text": "¡MAÍZ!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Pues ella ha salido con maleta, gafas oscuras y sin despedirse.",
-   "at": 18.609,
-   "dur": 3.683,
-   "to": "toni",
+   "text": "Eso es brujería. Lo quiere atraer con conjuros de pueblo.",
+   "at": 17.777,
+   "dur": 3.036,
+   "to": "paco",
    "bubble": {
-    "text": "¡CON MALETA!",
-    "over": "toni"
+    "text": "¡CONJUROS!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "lola"
+    "pepe",
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que se la llevan, que se llevan a la abuela Justa!!",
-   "at": 22.622,
-   "dur": 2.36,
+   "text": "¡¡Que ofrece recompensa: una docena de huevos al que lo encuentre!!",
+   "at": 21.143,
+   "dur": 3.573,
    "bubble": {
-    "text": "¡SE LA LLEVAN!",
-    "over": "lola"
+    "text": "¡RECOMPENSA!",
+    "over": "pepe"
    },
    "react": [
-    "toni",
-    "carmen"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El helicóptero despegó. Y quien llevaba los mandos… era la abuela.",
-   "at": 25.162,
-   "dur": 3.583
+   "text": "Entonces, a su lado en el cable, alguien carraspeó. Y cantó.",
+   "at": 24.897,
+   "dur": 3.221
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Fue piloto cuarenta años. El del traje era su alumno, que no aprobaba.",
-   "at": 28.925,
-   "dur": 3.794,
-   "to": "carmen",
+   "text": "Paco... el que lleva tres noches durmiendo aquí con nosotros... es un gallo.",
+   "at": 28.298,
+   "dur": 3.434,
+   "to": "paco",
    "bubble": {
-    "text": "¡PILOTO!",
-    "over": "carmen"
+    "text": "¡UN GALLO!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "lola"
+    "paco",
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y las gafas eran de sol. Que aquí arriba deslumbra mucho.",
-   "at": 32.898,
-   "dur": 3.289,
-   "to": "lola",
+   "text": "Se llama Marido. Le puso el nombre porque madruga y no friega.",
+   "at": 31.912,
+   "dur": 3.46,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DESLUMBRA!",
-    "over": "lola"
+    "text": "¡MARIDO!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe",
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues que a la vuelta pase por la panadería. Que ya está ahí arriba.",
-   "at": 36.368,
-   "dur": 3.344,
+   "text": "Pues la docena de huevos me la quedo yo. Que la invito a tortilla.",
+   "at": 35.552,
+   "dur": 3.487,
    "bubble": {
-    "text": "¡Y EL PAN!",
-    "over": "lola"
+    "text": "¡TORTILLA!",
+    "over": "pepe"
    },
    "react": [
-    "toni",
-    "carmen"
+    "paco",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también pensabas que la secuestraban?",
-  "at": 40.092
+  "text": "¿Tú también pensabas que era su marido de verdad?",
+  "at": 39.42
  },
- "duration": 43.55
+ "duration": 43.19
 }
