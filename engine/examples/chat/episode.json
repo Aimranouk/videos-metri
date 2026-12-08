@@ -1,5 +1,5 @@
 {
- "title": "El socio de 84 años deja su herencia… al que le gane un pulso",
+ "title": "La abuela esconde el décimo de la familia… dentro de un turrón",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,123 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Seis y media de la mañana. En el grupo del gimnasio estalla la bomba.",
+   "text": "Hoy, 22:14. La abuela escribe en el grupo de la familia. Nadie vuelve a dormir.",
    "at": 0.35,
-   "dur": 3.712
+   "dur": 4.751
   },
   {
-   "who": "Vero",
+   "who": "Abuela Tere",
    "mode": "normal",
-   "text": "Me lo ha dicho Don Clemente en la sauna: va a hacer testamento.",
-   "at": 4.792,
-   "dur": 3.273
+   "text": "Niños, tengo que confesaros una cosa del décimo de Navidad.",
+   "at": 5.831,
+   "dur": 3.501
   },
   {
-   "who": "Toñín",
+   "who": "Marisol",
    "mode": "normal",
-   "text": "¿El de ochenta y cuatro años que levanta más que yo?",
-   "at": 8.795,
-   "dur": 2.618
+   "text": "¿El que pagamos a medias los doce primos? ¿Qué le pasa?",
+   "at": 10.062,
+   "dur": 2.857
   },
   {
-   "who": "Vero",
-   "mode": "normal",
-   "text": "Ese. Y se lo deja TODO al socio que le gane un pulso.",
-   "at": 12.143,
-   "dur": 2.715,
-   "react": [
-    "Doña Felisa"
-   ]
-  },
-  {
-   "who": "Doña Felisa",
-   "mode": "normal",
-   "text": "¿Todo? Ese hombre tiene tres pisos en la playa. Lo sé yo.",
-   "at": 15.589,
-   "dur": 3.371
-  },
-  {
-   "who": "Toñín",
-   "mode": "normal",
-   "text": "Pues me apunto. Desde hoy, doble de bíceps.",
-   "at": 19.689,
-   "dur": 2.171
-  },
-  {
-   "who": "Doña Felisa",
-   "mode": "normal",
-   "text": "Y yo. Llevo cuarenta años abriendo botes de pepinillos.",
-   "at": 22.59,
-   "dur": 3.466
-  },
-  {
-   "who": "Don Clemente",
-   "mode": "shout",
-   "text": "¡¿Qué testamento?! ¡Solo dije que me apuntaba al campeonato de pulsos!",
-   "at": 26.936,
-   "dur": 3.784,
-   "react": [
-    "Vero",
-    "Toñín"
-   ]
-  },
-  {
-   "who": "Vero",
+   "who": "Abuela Tere",
    "mode": "deleted",
-   "text": "Vale, me lo inventé. Nadie quería entrenar conmigo para la revancha.",
-   "at": 31.45,
-   "dur": 3.644
+   "text": "Que se me ha ido a la lavadora con el delantal.",
+   "at": 13.649,
+   "dur": 2.667
   },
   {
-   "who": "Don Clemente",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Ahora tengo cuarenta rivales. Os espero a las siete. Uno a uno.",
-   "at": 35.823,
-   "dur": 3.702
+   "text": "Abuela, que lo hemos leído antes de que lo borraras.",
+   "at": 17.047,
+   "dur": 2.409,
+   "react": [
+    "Marisol"
+   ]
   },
   {
-   "who": "Doña Felisa",
+   "who": "Abuela Tere",
    "mode": "normal",
-   "text": "Clemente, si te gano... ¿lo de los pisos de la playa sigue en pie?",
-   "at": 40.255,
-   "dur": 3.585
+   "text": "Tranquilos, no está lavado. Lo escondí en un sitio muy seguro.",
+   "at": 20.186,
+   "dur": 3.546
+  },
+  {
+   "who": "Marisol",
+   "mode": "normal",
+   "text": "¿Dónde, abuela? Dilo despacito.",
+   "at": 24.462,
+   "dur": 1.856
+  },
+  {
+   "who": "Abuela Tere",
+   "mode": "normal",
+   "text": "Dentro de un turrón. Y los turrones se los he regalado a las vecinas.",
+   "at": 27.048,
+   "dur": 3.828
+  },
+  {
+   "who": "Dani",
+   "mode": "shout",
+   "text": "¡¿Has regalado el décimo de TODA la familia?!",
+   "at": 31.756,
+   "dur": 2.186,
+   "react": [
+    "Marisol"
+   ]
+  },
+  {
+   "who": "Abuela Tere",
+   "mode": "normal",
+   "text": "A catorce vecinas. Solo uno lleva sorpresa, como el roscón.",
+   "at": 34.672,
+   "dur": 3.74
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "A medianoche, catorce vecinas llaman a la puerta de la abuela. Con turrones.",
+   "at": 38.592,
+   "dur": 3.947
+  },
+  {
+   "who": "Abuela Tere",
+   "mode": "normal",
+   "text": "El décimo estaba en mi monedero. Pero llevaba un año sin visitas, hijos.",
+   "at": 43.268,
+   "dur": 4.254
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Abuela, eres un genio del mal. Y me guardas uno de almendra.",
+   "at": 48.253,
+   "dur": 3.128
   }
  ],
  "outro": {
-  "text": "¿Tú te apuntarías al pulso por la herencia?",
-  "at": 44.22
+  "text": "¿Tú le perdonarías la jugada a la abuela?",
+  "at": 51.76
  },
- "duration": 47.85,
- "group": "Gimnasio Titán · Madrugadores 💪",
- "theme": "cielo",
+ "duration": 55.3,
+ "group": "Familia Escribano · Primos 🎅",
+ "theme": "menta",
  "members": [
   {
-   "name": "Vero",
-   "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Toñín",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Doña Felisa",
-   "color": "#1f8f6a",
+   "name": "Abuela Tere",
+   "color": "#c7741a",
    "voz": "abuela"
   },
   {
-   "name": "Don Clemente",
-   "color": "#c7741a",
-   "voz": "abuelo"
+   "name": "Marisol",
+   "color": "#e0457a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Dani",
+   "color": "#2d7be0",
+   "voz": "chico"
   }
  ]
 }
