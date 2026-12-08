@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Lola se hace el nido con cartas de amor… que no eran suyas",
+  "mood": "atardecer",
+  "barrio": "casco-antiguo",
+  "cast": ["lola", "paco", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Lola lleva un mes escondiendo un secreto en su nido. Y hoy lo confiesa."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... me he hecho el nido con papeles del balcón de doña Remedios.", "bubble": "¿PAPELES?"},
+    {"who": "paco", "to": "lola", "text": "Eso no es nada, Lola. Yo tengo el mío de servilletas."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Es que eran cartas de amor, Paco. Una cada día.", "bubble": "¡DE AMOR!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... doña Remedios tiene un amante secreto. Le escribe a diario.", "bubble": "¡AMANTE!", "react": ["mari"]},
+    {"who": "mari", "text": "¿Remedios? ¡Si tiene ochenta años y va a misa de ocho!"},
+    {"who": "mari", "to": "lola", "text": "¿Y quién se las manda? Eso es lo que importa."},
+    {"who": "lola", "text": "Firma el del balcón de enfrente. Te espero el domingo para bailar."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Don Julián!! ¡¡Lleva un mes esperándola en el balcón con traje!!", "bubble": "¡PLANTADO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Esa tarde, Lola devuelve la última carta al balcón de Remedios."},
+    {"who": "mari", "text": "Remedios la lee... y sale al balcón con su mejor vestido."},
+    {"who": "lola", "text": "Ahora tengo el nido vacío. ¿Alguien sabe quién le escribe al tercero?"}
+  ],
+  "outro": "¿Tú le habrías devuelto las cartas?"
+}
