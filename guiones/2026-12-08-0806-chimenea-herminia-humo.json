@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La chimenea de la panadera lleva 3 días sin echar humo",
+  "mood": "atardecer",
+  "barrio": "tejados-pueblo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Tres días sin humo en la chimenea de la panadera. En diciembre. Algo pasa."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Herminia no enciende el horno desde el martes.", "bubble": "¡SIN HUMO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, dice Paco que Herminia se ha ido del pueblo.", "bubble": "¡SE HA IDO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "¿Ido? El lunes la vi con el del butano. Muy sonriente.", "bubble": "¡EL BUTANERO!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "A ver. Bombona nueva, horno apagado... Esto huele a fuga.", "bubble": "¡FUGA!", "react": ["mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Se ha fugado con el butanero y se ha llevado la masa madre!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Y entonces, en la casa de enfrente, la de Anselmo el viudo... sale humo."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... Anselmo no enciende esa chimenea desde hace quince años.", "bubble": "¡HUMO!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Y huele a magdalenas. Herminia está horneando ahí. Para dos.", "bubble": "¡PARA DOS!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "Tres días inventándonos un butanero... y era el viudo de enfrente."},
+    {"who": "mari", "text": "Pues yo me mudo a ese tejado. Calentito y con migas."}
+  ],
+  "outro": "¿Tú también habrías sospechado del butanero?"
+}
