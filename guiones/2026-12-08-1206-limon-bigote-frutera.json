@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La frutera le regala naranjas al del bigote… cada día",
+  "mood": "manana",
+  "barrio": "el-mercado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En el mercado nadie sospechaba nada. Pero las palomas llevaban una semana investigando."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, el señor del bigote compra un limón al día. Uno solo.", "bubble": "¡UN LIMÓN!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Y la frutera le mete una naranja de regalo. Todos los días.", "bubble": "¡DE REGALO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Hoy se han pasado diez minutos cuchicheando detrás de las sandías.", "bubble": "¡DIEZ MINUTOS!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "Esto es amor. Lo he visto en mil telenovelas.", "bubble": "¡AMOR!", "react": ["mari"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Y ella está vaciando el puesto. Ha regalado hasta las cajas.", "bubble": "¡LO VACÍA!", "react": ["mari", "paco"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Se fugan juntos en la furgoneta de los melones!!", "bubble": "¡SE FUGAN!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "A la mañana siguiente, el del bigote estaba detrás del mostrador. Con delantal."},
+    {"who": "paco", "to": "lola", "text": "La frutera se jubila. Le estaba enseñando el oficio a escondidas.", "bubble": "¡SE JUBILA!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "text": "Y el limón era para la garganta. Pregona como una puerta sin aceite.", "bubble": "¡QUÉ VOZ!", "react": ["mari"]},
+    {"who": "mari", "text": "Pues yo exijo mi naranja de regalo. Por las molestias.", "bubble": "¡MI NARANJA!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú también habrías pensado que se fugaban?"
+}
