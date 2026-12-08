@@ -1,0 +1,27 @@
+{
+  "title": "¡Yo me opongo! La piedra de la boda pingüina",
+  "slug": "iceberg",
+  "voces": {
+    "chari": "chica",
+    "nieves": "mujer",
+    "fede": "chico",
+    "pura": "abuela",
+    "ernesto": "abuelo"
+  },
+  "start": 0.15,
+  "cola": 1.6,
+  "lines": [
+    {"who": "chari", "mode": "shout", "text": "¡¡Yo me opongo!! ¡¡Esa piedra es mía!!", "gap": 0.1},
+    {"who": "narrador", "text": "Antártida, la boda del año. Aquí uno se declara regalando una piedra... y esta tiene historia.", "gap": 0.1},
+    {"who": "pura", "mode": "whisper", "text": "Ay, ay... que el novio se la regaló a la Chari el año pasado.", "gap": 0.1},
+    {"who": "chari", "text": "¡En el iceberg, al atardecer! ¡Y me juró que era única!", "gap": 0.1},
+    {"who": "nieves", "mode": "shout", "text": "¡¿Fede?! ¡¿Me has regalado una piedra usada?!", "gap": 0.1},
+    {"who": "fede", "text": "¡Es que en toda la Antártida no hay otra bonita, cari!", "gap": 0.15},
+    {"who": "nieves", "text": "Bueno... yo tampoco soy quién. Esa piedra se la regalé yo a Fede. Hace dos inviernos.", "gap": 0.1},
+    {"who": "chari", "mode": "shout", "text": "¡¿Entonces ha dado la vuelta a toda la colonia?!", "gap": 0.2},
+    {"who": "ernesto", "text": "A ver, a ver... trae aquí.", "gap": 0.25},
+    {"who": "ernesto", "text": "Anda... si es la que le regalé yo a la Pura en el ochenta y siete.", "gap": 0.15},
+    {"who": "pura", "mode": "whisper", "text": "Ay, Ernesto... calla, que te oye mi marido.", "gap": 0.35},
+    {"who": "narrador", "text": "¿Tú regalarías una piedra usada?"}
+  ]
+}
