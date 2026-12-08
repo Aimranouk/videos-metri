@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La peluquera abre a escondidas los jueves… para un hombre con gorro",
+  "group": "Clientas Peluquería Charo 💇",
+  "theme": "cielo",
+  "members": [
+    {"name": "Maruja", "color": "#c2417b", "voz": "abuela"},
+    {"name": "Lidia", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Vane", "color": "#e07b2d", "voz": "chica"},
+    {"name": "Emilio", "color": "#2d7be0", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 08:03. Persiana a medio bajar. Alguien vigila la peluquería."},
+    {"who": "Lidia", "text": "Chicas, Charo ha abierto a escondidas. Y ha entrado un hombre con gorro."},
+    {"who": "Vane", "text": "¿Otra vez? El jueves pasado igual. Mismo gorro, misma hora.", "react": ["Maruja"]},
+    {"who": "Maruja", "text": "Lidia, pégate al cristal. Quiero detalles, que esto es una investigación."},
+    {"who": "Lidia", "text": "Le está poniendo papel de plata en la cabeza. Mucho papel."},
+    {"who": "Vane", "mode": "deleted", "text": "Eso es que lo está escondiendo de la mujer, fijo."},
+    {"who": "Lidia", "mode": "shout", "text": "¡¡LE ESTÁ DEJANDO RUBIO PLATINO Y CHARO SE RÍE!!", "react": ["Maruja", "Vane"]},
+    {"who": "Emilio", "text": "Maruja, soy yo. El del gorro. Me habéis pillado."},
+    {"who": "Emilio", "text": "Era para Nochevieja. Quería sorprenderte de rubio.", "react": ["Lidia"]},
+    {"who": "Maruja", "text": "Emilio... y yo me teñí de morena el martes. Para ti."}
+  ],
+  "outro": "¿Quién crees que quedó mejor en Nochevieja?"
+}
