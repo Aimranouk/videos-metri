@@ -1,47 +1,32 @@
 {
- "title": "El del ático compra la piscina… y la llena esta noche",
+ "title": "Nota en el tejado: «Te espero a medianoche. Trae lo nuestro»",
  "subtitle": null,
  "mood": "noche",
  "handle": null,
  "cast": [
   "rosi",
-  "pepe",
-  "toni"
+  "toni",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En los apartamentos de la playa, en invierno, solo quedan tres vecinos. Y un chisme.",
+   "text": "Medianoche en los tejados. Y una nota escondida debajo de una teja.",
    "at": 0.35,
-   "dur": 4.501
+   "dur": 3.605
   },
   {
    "who": "rosi",
    "mode": "whisper",
-   "text": "Pepe... el del ático ha comprado la piscina del edificio.",
-   "at": 5.381,
-   "dur": 2.921,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡LA PISCINA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Toni, que el del ático se ha quedado la piscina para él solo.",
-   "at": 8.482,
-   "dur": 3.212,
+   "text": "Toni... la nota dice: te espero a medianoche. Trae lo nuestro.",
+   "at": 4.485,
+   "dur": 3.146,
    "to": "toni",
    "bubble": {
-    "text": "¡PARA ÉL SOLO!",
+    "text": "¡UNA NOTA!",
     "over": "toni"
    },
    "react": [
@@ -50,96 +35,113 @@
   },
   {
    "who": "toni",
-   "mode": "whisper",
-   "text": "Y esta noche la llena... y no es con agua.",
-   "at": 12.224,
-   "dur": 2.119,
+   "mode": "normal",
+   "text": "¿Lo nuestro? Eso es un amor secreto, Rosi. Clarísimo.",
+   "at": 7.811,
+   "dur": 2.794,
    "to": "rosi",
    "bubble": {
-    "text": "¿CON QUÉ?",
+    "text": "¡AMOR SECRETO!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Carmen, el del séptimo tiene un amor secreto en el tejado.",
+   "at": 11.135,
+   "dur": 3.022,
+   "to": "carmen",
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Rosi, me dicen que el del séptimo se fuga esta noche.",
+   "at": 14.688,
+   "dur": 3.017,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡SE FUGA!",
     "over": "rosi"
    },
    "react": [
-    "rosi",
-    "pepe"
+    "rosi"
    ]
   },
   {
    "who": "rosi",
    "mode": "normal",
-   "text": "Ha llegado un camión enorme. Pone: animales vivos.",
-   "at": 14.523,
-   "dur": 2.642,
-   "bubble": {
-    "text": "¡ANIMALES!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni"
-   ]
+   "text": "¿Fugarse? ¡Si yo solo he encontrado una nota!",
+   "at": 17.885,
+   "dur": 2.346,
+   "to": "carmen"
   },
   {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡Va a meter un tiburón en la piscina del edificio!!",
-   "at": 17.495,
-   "dur": 2.637,
-   "bubble": {
-    "text": "¡TIBURÓN!",
-    "over": "pepe"
-   },
-   "react": [
-    "rosi",
-    "toni"
-   ]
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Y con maleta, Rosi. Por los tejados. Como en las películas.",
+   "at": 20.411,
+   "dur": 3.335,
+   "to": "rosi"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche, se abren las puertas del camión.",
-   "at": 20.312,
-   "dur": 2.453
+   "text": "Las doce en punto. Se abre la trampilla del tejado.",
+   "at": 23.926,
+   "dur": 2.856
   },
   {
    "who": "toni",
-   "mode": "normal",
-   "text": "Son... patos. Cuarenta patos. Con maleta.",
-   "at": 22.945,
-   "dur": 2.199,
+   "mode": "shout",
+   "text": "¡¡Ahí está!! ¡¡Y trae una bolsa enorme!!",
+   "at": 27.112,
+   "dur": 1.768,
    "bubble": {
-    "text": "¡PATOS!",
+    "text": "¡LA MALETA!",
     "over": "toni"
    },
    "react": [
     "rosi",
-    "pepe"
+    "carmen"
    ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Un momento... eso no es una maleta. Es un saco de pipas.",
+   "at": 29.06,
+   "dur": 3.081
   },
   {
    "who": "rosi",
    "mode": "normal",
-   "text": "Les ha alquilado la piscina todo el invierno. Vienen del norte, por el frío.",
-   "at": 25.324,
-   "dur": 3.867,
+   "text": "Y nos está mirando a nosotras. Lo nuestro... éramos nosotras.",
+   "at": 32.321,
+   "dur": 3.354,
    "bubble": {
-    "text": "¡ALQUILADA!",
+    "text": "¡ÉRAMOS NOSOTRAS!",
     "over": "rosi"
    },
    "react": [
-    "pepe"
+    "toni",
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "normal",
-   "text": "Patos con apartamento en la playa... y yo diez años durmiendo en una barandilla.",
-   "at": 29.371,
-   "dur": 4.459
+   "text": "Pues que conste: por un saco así, yo me fugo con él.",
+   "at": 35.855,
+   "dur": 2.622
   }
  ],
  "outro": {
-  "text": "¿Tú compartirías piscina con cuarenta patos?",
-  "at": 34.21
+  "text": "¿Tú qué pensabas que era «lo nuestro»?",
+  "at": 38.857
  },
- "duration": 37.91
+ "duration": 41.97
 }
