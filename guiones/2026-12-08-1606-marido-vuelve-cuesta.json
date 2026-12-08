@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La vecina de la cuesta grita cada noche: «¡Marido, vuelve!»",
+  "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["paco", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches seguidas. A la misma hora. El mismo grito en la cuesta."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari, la Eulalia sale al balcón y grita: ¡Marido, vuelve!", "bubble": "¡VUELVE!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pepe, el marido de la Eulalia se ha escapado. Tres días ya.", "bubble": "¡ESCAPADO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "text": "Dicen que se fue de madrugada, sin zapatos y cantando.", "bubble": "¡CANTANDO!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Y ella le ha dejado la puerta abierta y maíz en la ventana.", "bubble": "¡MAÍZ!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Eso es brujería. Lo quiere atraer con conjuros de pueblo.", "bubble": "¡CONJUROS!", "react": ["pepe", "paco"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que ofrece recompensa: una docena de huevos al que lo encuentre!!", "bubble": "¡RECOMPENSA!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Entonces, a su lado en el cable, alguien carraspeó. Y cantó."},
+    {"who": "mari", "to": "paco", "text": "Paco... el que lleva tres noches durmiendo aquí con nosotros... es un gallo.", "bubble": "¡UN GALLO!", "react": ["paco", "pepe"]},
+    {"who": "paco", "to": "pepe", "text": "Se llama Marido. Le puso el nombre porque madruga y no friega.", "bubble": "¡MARIDO!", "react": ["pepe", "mari"]},
+    {"who": "pepe", "text": "Pues la docena de huevos me la quedo yo. Que la invito a tortilla.", "bubble": "¡TORTILLA!", "react": ["paco", "mari"]}
+  ],
+  "outro": "¿Tú también pensabas que era su marido de verdad?"
+}
