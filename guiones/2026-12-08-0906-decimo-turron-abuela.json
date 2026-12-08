@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La abuela esconde el décimo de la familia… dentro de un turrón",
+  "group": "Familia Escribano · Primos 🎅",
+  "theme": "menta",
+  "members": [
+    {"name": "Abuela Tere", "color": "#c7741a", "voz": "abuela"},
+    {"name": "Marisol", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 22:14. La abuela escribe en el grupo de la familia. Nadie vuelve a dormir."},
+    {"who": "Abuela Tere", "text": "Niños, tengo que confesaros una cosa del décimo de Navidad."},
+    {"who": "Marisol", "text": "¿El que pagamos a medias los doce primos? ¿Qué le pasa?"},
+    {"who": "Abuela Tere", "mode": "deleted", "text": "Que se me ha ido a la lavadora con el delantal."},
+    {"who": "Dani", "text": "Abuela, que lo hemos leído antes de que lo borraras.", "react": ["Marisol"]},
+    {"who": "Abuela Tere", "text": "Tranquilos, no está lavado. Lo escondí en un sitio muy seguro."},
+    {"who": "Marisol", "text": "¿Dónde, abuela? Dilo despacito."},
+    {"who": "Abuela Tere", "text": "Dentro de un turrón. Y los turrones se los he regalado a las vecinas."},
+    {"who": "Dani", "mode": "shout", "text": "¡¿Has regalado el décimo de TODA la familia?!", "react": ["Marisol"]},
+    {"who": "Abuela Tere", "text": "A catorce vecinas. Solo uno lleva sorpresa, como el roscón."},
+    {"who": "narrador", "text": "A medianoche, catorce vecinas llaman a la puerta de la abuela. Con turrones."},
+    {"who": "Abuela Tere", "text": "El décimo estaba en mi monedero. Pero llevaba un año sin visitas, hijos."},
+    {"who": "Dani", "text": "Abuela, eres un genio del mal. Y me guardas uno de almendra."}
+  ],
+  "outro": "¿Tú le perdonarías la jugada a la abuela?"
+}
