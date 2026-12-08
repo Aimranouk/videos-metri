@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Banco nuevo en el parque: «Para Lucía, que nunca vino»",
+  "mood": "noche",
+  "barrio": "el-parque",
+  "cast": ["carmen", "pepe", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Banco nuevo en el parque. Y una placa que nadie se atreve a leer en voz alta."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... pone «Para Lucía, que nunca vino». Esto es un caso.", "bubble": "¡UN CASO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Toni, que a un señor lo dejaron plantado aquí mismo.", "bubble": "¡PLANTADO!", "react": ["toni"]},
+    {"who": "toni", "text": "¿Plantado? Si viene todas las noches con una lechuga. Y se sienta a esperar.", "bubble": "¡LECHUGA!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Pista uno: lechuga. Pista dos: treinta años esperando. Pista tres: no trae flores.", "bubble": "¡PISTAS!", "react": ["pepe", "toni"]},
+    {"who": "pepe", "text": "Pues está claro. Lucía era vegetariana y él la espantó con un bocadillo.", "bubble": "¡ESPANTADA!"},
+    {"who": "toni", "mode": "shout", "text": "¡¡Treinta años esperando a una mujer con una lechuga en la mano!!", "bubble": "¡ESCÁNDALO!", "react": ["carmen", "pepe"]},
+    {"who": "narrador", "text": "Y entonces, la piedra redonda que hay debajo del banco... se mueve."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... esa piedra tiene patas. Y se está comiendo la lechuga.", "bubble": "¡TIENE PATAS!", "react": ["pepe", "toni"]},
+    {"who": "pepe", "text": "Lucía es una tortuga. Se le escapó hace treinta años. Y por fin ha vuelto.", "bubble": "¡TORTUGA!", "react": ["toni"]},
+    {"who": "toni", "text": "Treinta años para cruzar el parque... y yo quejándome de lo que tarda el autobús."}
+  ],
+  "outro": "¿Tú cuánto habrías esperado a Lucía?"
+}
