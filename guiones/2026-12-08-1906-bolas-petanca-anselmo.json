@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Las bolas del campeón de petanca pesan como un yunque…",
+  "group": "Club Petanca Los Almendros 🎯",
+  "theme": "noche",
+  "members": [
+    {"name": "Doña Pura", "color": "#d9534f", "voz": "abuela"},
+    {"name": "Sergio", "color": "#3b7dd8", "voz": "hombre"},
+    {"name": "Anselmo", "color": "#2e9b5f", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 10:05. Club de petanca. Alguien hace la pregunta más peligrosa del año."},
+    {"who": "Doña Pura", "text": "¿Por qué las bolas de Anselmo pesan como un yunque? Las he cogido yo."},
+    {"who": "Sergio", "text": "Lleva once partidas seguidas sin perder. Once.", "react": ["Doña Pura"]},
+    {"who": "Doña Pura", "text": "Yo digo que llevan plomo dentro. Votad."},
+    {"who": "Sergio", "mode": "deleted", "text": "Yo voto imán. Se pegan al boliche, lo he visto con mis ojos."},
+    {"who": "Anselmo", "text": "Que estoy leyendo todo, eh."},
+    {"who": "Doña Pura", "text": "Pues explica por qué las guardas en una bolsa con candado."},
+    {"who": "Sergio", "mode": "shout", "text": "¡¡HAY QUE ABRIR LAS BOLAS DE ANSELMO!!", "react": ["Doña Pura", "Anselmo"]},
+    {"who": "Anselmo", "text": "Abridlas. Llevan arena. Me las cambió mi mujer hace un año."},
+    {"who": "Anselmo", "text": "Para que perdiera y volviera antes a casa."},
+    {"who": "Doña Pura", "text": "¿Y ganas once seguidas con bolas de arena?"},
+    {"who": "Anselmo", "text": "Mañana traigo las buenas. Id avisando en vuestras casas."}
+  ],
+  "outro": "¿Le dejarías jugar con las bolas buenas?"
+}
