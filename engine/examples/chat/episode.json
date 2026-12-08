@@ -1,5 +1,5 @@
 {
- "title": "La abuela esconde el décimo de la familia… dentro de un turrón",
+ "title": "«Mañana el novio no aparece»… escriben en el grupo de la boda",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,123 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 22:14. La abuela escribe en el grupo de la familia. Nadie vuelve a dormir.",
+   "text": "Viernes, once y doce de la noche. Faltan catorce horas para la boda.",
    "at": 0.35,
-   "dur": 4.751
+   "dur": 3.968
   },
   {
-   "who": "Abuela Tere",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Niños, tengo que confesaros una cosa del décimo de Navidad.",
-   "at": 5.831,
-   "dur": 3.501
+   "text": "No digáis nada... pero mañana el novio no aparece por la iglesia.",
+   "at": 5.048,
+   "dur": 3.417
   },
   {
-   "who": "Marisol",
+   "who": "Tía Amparo",
    "mode": "normal",
-   "text": "¿El que pagamos a medias los doce primos? ¿Qué le pasa?",
-   "at": 10.062,
-   "dur": 2.857
-  },
-  {
-   "who": "Abuela Tere",
-   "mode": "deleted",
-   "text": "Que se me ha ido a la lavadora con el delantal.",
-   "at": 13.649,
-   "dur": 2.667
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Abuela, que lo hemos leído antes de que lo borraras.",
-   "at": 17.047,
-   "dur": 2.409,
+   "text": "¿Cómo que no aparece? ¡Si me he comprado pamela nueva!",
+   "at": 9.195,
+   "dur": 2.972,
    "react": [
-    "Marisol"
+    "Noelia"
    ]
   },
   {
-   "who": "Abuela Tere",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Tranquilos, no está lavado. Lo escondí en un sitio muy seguro.",
-   "at": 20.186,
-   "dur": 3.546
+   "text": "Yo le he visto esta tarde cargando el coche. Con maletas.",
+   "at": 12.897,
+   "dur": 2.879
   },
   {
-   "who": "Marisol",
+   "who": "Quique",
    "mode": "normal",
-   "text": "¿Dónde, abuela? Dilo despacito.",
-   "at": 24.462,
-   "dur": 1.856
+   "text": "Y le ha dicho al cura que empiece sin él.",
+   "at": 16.506,
+   "dur": 2.164
   },
   {
-   "who": "Abuela Tere",
-   "mode": "normal",
-   "text": "Dentro de un turrón. Y los turrones se los he regalado a las vecinas.",
-   "at": 27.048,
-   "dur": 3.828
-  },
-  {
-   "who": "Dani",
+   "who": "Tía Amparo",
    "mode": "shout",
-   "text": "¡¿Has regalado el décimo de TODA la familia?!",
-   "at": 31.756,
-   "dur": 2.186,
+   "text": "¡¿Que empiece sin él?! ¡¿Y con quién se casa mi sobrina?!",
+   "at": 19.55,
+   "dur": 2.933,
    "react": [
-    "Marisol"
+    "Quique",
+    "Noelia"
    ]
   },
   {
-   "who": "Abuela Tere",
-   "mode": "normal",
-   "text": "A catorce vecinas. Solo uno lleva sorpresa, como el roscón.",
-   "at": 34.672,
-   "dur": 3.74
+   "who": "Noelia",
+   "mode": "deleted",
+   "text": "Yo sé con quién se escapa... pero no puedo decirlo.",
+   "at": 23.213,
+   "dur": 2.465
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche, catorce vecinas llaman a la puerta de la abuela. Con turrones.",
-   "at": 38.592,
-   "dur": 3.947
+   "text": "Tres minutos después, escribe alguien que no debía leer el grupo. El novio.",
+   "at": 25.857,
+   "dur": 4.117
   },
   {
-   "who": "Abuela Tere",
+   "who": "Álex",
    "mode": "normal",
-   "text": "El décimo estaba en mi monedero. Pero llevaba un año sin visitas, hijos.",
-   "at": 43.268,
-   "dur": 4.254
+   "text": "Las maletas son del viaje de novios. Y al cura le dije que empiece sin mí...",
+   "at": 30.705,
+   "dur": 4.21
   },
   {
-   "who": "Dani",
+   "who": "Álex",
    "mode": "normal",
-   "text": "Abuela, eres un genio del mal. Y me guardas uno de almendra.",
-   "at": 48.253,
-   "dur": 3.128
+   "text": "...porque yo entro a caballo por la plaza. Era sorpresa, Quique. ERA.",
+   "at": 35.644,
+   "dur": 3.776
+  },
+  {
+   "who": "Tía Amparo",
+   "mode": "normal",
+   "text": "A caballo... Pues cambio la pamela por un casco, por si acaso.",
+   "at": 40.15,
+   "dur": 3.404
   }
  ],
  "outro": {
-  "text": "¿Tú le perdonarías la jugada a la abuela?",
-  "at": 51.76
+  "text": "¿Tú habrías chivado la sorpresa del novio?",
+  "at": 43.935
  },
- "duration": 55.3,
- "group": "Familia Escribano · Primos 🎅",
- "theme": "menta",
+ "duration": 47.48,
+ "group": "Boda Rocío y Álex · Invitados 💍",
+ "theme": "noche",
  "members": [
   {
-   "name": "Abuela Tere",
-   "color": "#c7741a",
+   "name": "Quique",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Tía Amparo",
+   "color": "#e0457a",
    "voz": "abuela"
   },
   {
-   "name": "Marisol",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Noelia",
+   "color": "#1f8f6a",
+   "voz": "chica"
   },
   {
-   "name": "Dani",
-   "color": "#2d7be0",
-   "voz": "chico"
+   "name": "Álex",
+   "color": "#d98a1c",
+   "voz": "hombre"
   }
  ]
 }
