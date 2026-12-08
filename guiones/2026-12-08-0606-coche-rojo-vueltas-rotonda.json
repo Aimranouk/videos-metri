@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un coche rojo lleva TODA la mañana dando vueltas a la rotonda",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["toni", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Desde las ocho, un coche rojo no ha salido de la rotonda. Ni una vez."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... llevo contadas ciento doce vueltas. El conductor no parpadea.", "bubble": "¡112 VUELTAS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe, ese hombre se ha escapado de casa y no sabe volver.", "bubble": "¡FUGADO!"},
+    {"who": "pepe", "text": "Qué va. Eso es que lo persigue alguien. Mira cómo mira el retrovisor."},
+    {"who": "rosi", "to": "toni", "text": "¿Y el señor de al lado? Lleva una hora sin moverse."},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Es su jefe. Lo tiene secuestrado dando vueltas hasta que firme algo.", "bubble": "¡SECUESTRO!", "react": ["pepe", "rosi"]},
+    {"who": "pepe", "text": "Pues yo he visto una L enorme pegada en el cristal de atrás."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Es de autoescuela!! ¡¡Y el profesor está DORMIDO!!", "bubble": "¡DORMIDO!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "El profesor le dijo: no salgas de la rotonda hasta que yo te diga. Y se durmió."},
+    {"who": "toni", "text": "Pobre chaval. Ciento doce vueltas sin atreverse a despertarlo."},
+    {"who": "pepe", "text": "Pues que le den el carnet ya. En rotondas no ha fallado ni una."}
+  ],
+  "outro": "¿Tú habrías despertado al profesor o seguirías dando vueltas?"
+}
