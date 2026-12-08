@@ -1,0 +1,21 @@
+{
+  "title": "Nota en el tejado: «Te espero a medianoche. Trae lo nuestro»",
+  "mood": "noche",
+  "barrio": "los-tejados",
+  "cast": ["rosi", "toni", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Medianoche en los tejados. Y una nota escondida debajo de una teja."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni... la nota dice: te espero a medianoche. Trae lo nuestro.", "bubble": "¡UNA NOTA!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "¿Lo nuestro? Eso es un amor secreto, Rosi. Clarísimo.", "bubble": "¡AMOR SECRETO!"},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen, el del séptimo tiene un amor secreto en el tejado.", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Rosi, me dicen que el del séptimo se fuga esta noche.", "bubble": "¡SE FUGA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "¿Fugarse? ¡Si yo solo he encontrado una nota!"},
+    {"who": "carmen", "to": "rosi", "text": "Y con maleta, Rosi. Por los tejados. Como en las películas."},
+    {"who": "narrador", "text": "Las doce en punto. Se abre la trampilla del tejado."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Ahí está!! ¡¡Y trae una bolsa enorme!!", "bubble": "¡LA MALETA!", "react": ["rosi", "carmen"]},
+    {"who": "carmen", "text": "Un momento... eso no es una maleta. Es un saco de pipas."},
+    {"who": "rosi", "text": "Y nos está mirando a nosotras. Lo nuestro... éramos nosotras.", "bubble": "¡ÉRAMOS NOSOTRAS!", "react": ["toni", "carmen"]},
+    {"who": "toni", "text": "Pues que conste: por un saco así, yo me fugo con él."}
+  ],
+  "outro": "¿Tú qué pensabas que era «lo nuestro»?"
+}
