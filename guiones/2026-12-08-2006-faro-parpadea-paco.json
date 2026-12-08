@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El faro parpadea como loco cada noche… y nadie sabe por qué",
+  "mood": "noche",
+  "barrio": "el-faro",
+  "cast": ["toni", "pepe", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches seguidas, el faro parpadea como loco. Y nadie sabe por qué."},
+    {"who": "toni", "to": "pepe", "text": "Pepe, luz, nada, luz, nada... Eso es un mensaje en clave.", "bubble": "¡EN CLAVE!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Paco... dice Toni que el farero manda mensajes secretos al mar.", "bubble": "¡SECRETOS!", "react": ["paco"]},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Pues yo he oído que espera un barco a medianoche. Sin luces.", "bubble": "¡SIN LUCES!", "react": ["toni", "pepe"]},
+    {"who": "toni", "text": "Un barco sin luces, un farero que no duerme... Esto es contrabando.", "bubble": "¡CONTRABANDO!", "react": ["paco"]},
+    {"who": "pepe", "to": "toni", "text": "Lo he cronometrado. Se apaga cada vez que sopla el viento del norte."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Y arriba, en la lámpara, hay una sombra con plumas!!", "bubble": "¡PLUMAS!", "react": ["toni", "paco"]},
+    {"who": "toni", "to": "paco", "text": "Paco... ¿tú dónde duermes desde que hace frío?"},
+    {"who": "paco", "to": "toni", "text": "En la bombilla gorda. Está calentita... y cuando me giro, la tapo.", "bubble": "¡ERA ÉL!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "Y el barco sin luces... era el del farero, buscando el puerto a ciegas."},
+    {"who": "pepe", "to": "paco", "text": "Paco, bájate. Que el pobre farero lleva tres noches durmiendo en la barca."}
+  ],
+  "outro": "¿Tú también te habrías puesto encima de la bombilla?"
+}
