@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "«Mañana el novio no aparece»… escriben en el grupo de la boda",
+  "group": "Boda Rocío y Álex · Invitados 💍",
+  "theme": "noche",
+  "members": [
+    {"name": "Quique", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tía Amparo", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Noelia", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Álex", "color": "#d98a1c", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Viernes, once y doce de la noche. Faltan catorce horas para la boda."},
+    {"who": "Quique", "text": "No digáis nada... pero mañana el novio no aparece por la iglesia."},
+    {"who": "Tía Amparo", "text": "¿Cómo que no aparece? ¡Si me he comprado pamela nueva!", "react": ["Noelia"]},
+    {"who": "Noelia", "text": "Yo le he visto esta tarde cargando el coche. Con maletas."},
+    {"who": "Quique", "text": "Y le ha dicho al cura que empiece sin él."},
+    {"who": "Tía Amparo", "mode": "shout", "text": "¡¿Que empiece sin él?! ¡¿Y con quién se casa mi sobrina?!", "react": ["Quique", "Noelia"]},
+    {"who": "Noelia", "mode": "deleted", "text": "Yo sé con quién se escapa... pero no puedo decirlo."},
+    {"who": "narrador", "text": "Tres minutos después, escribe alguien que no debía leer el grupo. El novio."},
+    {"who": "Álex", "text": "Las maletas son del viaje de novios. Y al cura le dije que empiece sin mí..."},
+    {"who": "Álex", "text": "...porque yo entro a caballo por la plaza. Era sorpresa, Quique. ERA."},
+    {"who": "Tía Amparo", "text": "A caballo... Pues cambio la pamela por un casco, por si acaso."}
+  ],
+  "outro": "¿Tú habrías chivado la sorpresa del novio?"
+}
