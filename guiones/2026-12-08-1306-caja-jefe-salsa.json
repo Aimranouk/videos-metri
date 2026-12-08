@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Una caja con lazo en la mesa del jefe: «Ya sé lo tuyo»",
+  "group": "Contabilidad 3ª planta 📊",
+  "theme": "chicle",
+  "members": [
+    {"name": "Pili", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Jonás", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Ramiro", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, ocho y dos. En la oficina no hay nadie. Solo una caja."},
+    {"who": "Pili", "text": "Chicos. Hay una caja con lazo rojo en la mesa del jefe."},
+    {"who": "Jonás", "text": "¿Lleva nota? Léela. Despacito."},
+    {"who": "Pili", "text": "«Ramiro, ya sé lo tuyo. Esta noche, a las diez.»", "react": ["Jonás"]},
+    {"who": "Jonás", "text": "Lo sabía. Por eso se va cada día a las siete en punto."},
+    {"who": "Pili", "text": "Y vuelve con el pelo mojado y oliendo a colonia."},
+    {"who": "Jonás", "mode": "deleted", "text": "Yo creo que tiene otra familia en otra ciudad."},
+    {"who": "Pili", "mode": "shout", "text": "¡¡La caja pone: tacones de charol, talla cuarenta y cuatro!!", "react": ["Jonás"]},
+    {"who": "narrador", "text": "Entonces, alguien que nadie esperaba empieza a escribir."},
+    {"who": "Don Ramiro", "text": "Son mis zapatos de salsa. Esta noche es la final regional.", "react": ["Pili", "Jonás"]},
+    {"who": "Don Ramiro", "text": "Y sí, sigo en este grupo. Desde hace cinco años."},
+    {"who": "Don Ramiro", "text": "Jonás, mi otra familia es la academia. Y venís los dos a animar."}
+  ],
+  "outro": "¿Tú irías a animar al jefe a la final de salsa?"
+}
