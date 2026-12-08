@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un helicóptero aterriza en el pueblo… y se lleva a la abuela Justa",
+  "mood": "atardecer",
+  "barrio": "pueblo-blanco",
+  "cast": ["toni", "carmen", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el pueblo sabía lo de la abuela Justa. Hasta esta tarde."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen, ha aterrizado un helicóptero en la era. Al lado de las gallinas.", "bubble": "¡HELICÓPTERO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Y se ha bajado un señor con traje preguntando por la abuela Justa.", "bubble": "¡CON TRAJE!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "text": "La Justa, la de las migas. La que no sale ni a misa.", "bubble": "¿LA JUSTA?", "react": ["toni"]},
+    {"who": "toni", "text": "Ese es un millonario. Viene a pedirle matrimonio. Seguro.", "bubble": "¡BODA!", "react": ["carmen", "lola"]},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Pues ella ha salido con maleta, gafas oscuras y sin despedirse.", "bubble": "¡CON MALETA!", "react": ["toni", "lola"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que se la llevan, que se llevan a la abuela Justa!!", "bubble": "¡SE LA LLEVAN!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "El helicóptero despegó. Y quien llevaba los mandos… era la abuela."},
+    {"who": "toni", "to": "carmen", "text": "Fue piloto cuarenta años. El del traje era su alumno, que no aprobaba.", "bubble": "¡PILOTO!", "react": ["carmen", "lola"]},
+    {"who": "carmen", "to": "lola", "text": "Y las gafas eran de sol. Que aquí arriba deslumbra mucho.", "bubble": "¡DESLUMBRA!", "react": ["lola"]},
+    {"who": "lola", "text": "Pues que a la vuelta pase por la panadería. Que ya está ahí arriba.", "bubble": "¡Y EL PAN!", "react": ["toni", "carmen"]}
+  ],
+  "outro": "¿Tú también pensabas que la secuestraban?"
+}
