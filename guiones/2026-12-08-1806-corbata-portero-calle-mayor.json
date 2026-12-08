@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El portero estrena corbata… y mira al 2º cada mañana",
+  "mood": "manana",
+  "barrio": "calle-mayor",
+  "cast": ["lola", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En la calle Mayor hay debate. Y las palomas no se ponen de acuerdo."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... el portero Nicasio lleva corbata. Nicasio. Corbata. Desde el lunes.", "bubble": "¡CORBATA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Y huele a colonia desde aquí arriba. Que estamos en un cable, Carmen.", "bubble": "¡COLONIA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "Yo digo que le ha tocado la lotería y se despide el viernes."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Qué va. Barre tres horas el mismo escalón. Mirando al segundo.", "bubble": "¡EL SEGUNDO!", "react": ["carmen"]},
+    {"who": "rosi", "text": "Está enamorado de doña Pilar, la del segundo. Debate cerrado."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Le acaba de dejar una rosa roja en el felpudo!!", "bubble": "¡UNA ROSA!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Doña Pilar abre la puerta, coge la rosa... y sonríe. Como quien gana."},
+    {"who": "lola", "to": "carmen", "text": "Carmen... la corbata y la colonia se las mandó ella. Sin firmar.", "bubble": "¡FUE ELLA!", "react": ["carmen", "rosi"]},
+    {"who": "rosi", "text": "Y él barría para averiguar quién era. Era justo al revés."},
+    {"who": "carmen", "text": "Pues yo llevo diez años en este cable y nadie me manda ni una miga."}
+  ],
+  "outro": "¿Quién crees que tenía que dar el primer paso?"
+}
