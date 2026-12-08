@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien toca el piano a las 3 de la mañana… y en el edificio no hay piano",
+  "group": "Comunidad Portal 3 🏢",
+  "theme": "menta",
+  "members": [
+    {"name": "Chelo", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Andrés", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Yaiza", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres y cuarto de la madrugada. Alguien escribe en el grupo de la comunidad."},
+    {"who": "Chelo", "text": "¿Nadie más oye un piano? Lleva una semana sonando a las tres."},
+    {"who": "Yaiza", "text": "¡Yo también! Pero en este edificio no hay ningún piano."},
+    {"who": "Andrés", "text": "He preguntado al portero. Ningún piano ha entrado por la puerta. Jamás.", "react": ["Chelo"]},
+    {"who": "Chelo", "text": "Pues suena justo debajo de mi cama. Yo vivo en el cuarto."},
+    {"who": "Yaiza", "text": "El piso de abajo lleva vacío desde que se fue el señor del sombrero."},
+    {"who": "Andrés", "mode": "deleted", "text": "El señor del sombrero era pianista. Lo digo y lo borro."},
+    {"who": "Yaiza", "text": "Andrés, que lo hemos leído TODOS.", "react": ["Chelo"]},
+    {"who": "Chelo", "mode": "shout", "text": "¡¡Está sonando AHORA MISMO y se está moviendo por mi pasillo!!", "react": ["Andrés", "Yaiza"]},
+    {"who": "Chelo", "text": "Ay, perdonad. Es el robot aspirador que me regaló mi nieto."},
+    {"who": "Chelo", "text": "Toca una cancioncita cuando arranca. Y lo programé a las tres sin querer."},
+    {"who": "Andrés", "text": "Pues que siga, Chelo. Tienes el pasillo más limpio del portal."}
+  ],
+  "outro": "¿Tú qué pensabas que era el piano?"
+}
