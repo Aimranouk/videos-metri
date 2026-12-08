@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El chiringuito cuelga un cartel: «SE TRASPASA por 1 euro»",
+  "mood": "manana",
+  "barrio": "el-chiringuito",
+  "cast": ["rosi", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana apareció un cartel en el chiringuito. Y la playa entera se volvió loca."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... el chiringuito se traspasa. Por un euro.", "bubble": "¡UN EURO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "text": "Eso es que Ginés está arruinado. Ni para hielo le llega.", "bubble": "¡ARRUINADO!"},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Arruinado no. Le ha tocado algo gordo y se larga.", "bubble": "¡SE LARGA!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Y no se va solo. Se va con la de los helados.", "bubble": "¡CON LA HELADERA!"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que se fugan a una isla y dejan la paella en el fuego!!", "bubble": "¡ESCÁNDALO!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "Entonces Ginés salió, leyó el cartel... y se echó a reír."},
+    {"who": "carmen", "mode": "whisper", "text": "Mirad la letra... con faltas y en rotulador verde.", "bubble": "¡ROTULADOR!"},
+    {"who": "rosi", "text": "Lo ha escrito su nieto. Quiere el euro para una bici.", "react": ["pepe", "carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "Pues menos mal que nadie se lo ha tomado en serio, ¿eh, Pepe?", "bubble": "¿PEPE?"},
+    {"who": "pepe", "text": "Yo ya le he dado el euro. Desde hoy, la paella la sirvo yo."}
+  ],
+  "outro": "¿Tú habrías pagado el euro?"
+}
