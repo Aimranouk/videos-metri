@@ -1,5 +1,5 @@
 {
- "title": "Roban los tomates de concurso del huerto… y nadie puede comérselos",
+ "title": "La profe de inglés escribe «Me voy con Sebastián»… y lo borra",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, siete y dos. Alguien ha vaciado la parcela más famosa del huerto.",
+   "text": "Lunes, 22:14. La profe de inglés escribe en el grupo... y lo borra.",
    "at": 0.35,
-   "dur": 4.331
+   "dur": 4.075
   },
   {
-   "who": "Casilda",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "¡Mis tomates de concurso! Los seis gordos. Esta noche han volado.",
-   "at": 5.411,
-   "dur": 3.788
-  },
-  {
-   "who": "Toño",
-   "mode": "normal",
-   "text": "Yo vi una linterna a las tres. Alguien con capucha y una carretilla.",
-   "at": 9.929,
-   "dur": 3.876,
+   "text": "¿Lo habéis leído? Ponía: «Lo dejo todo. El jueves me voy con Sebastián».",
+   "at": 5.155,
+   "dur": 3.755,
    "react": [
-    "Nerea"
+    "Iker"
    ]
   },
   {
-   "who": "Nerea",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Y hay huellas de bota junto a la acequia. De un cuarenta y cinco.",
-   "at": 14.535,
-   "dur": 3.319
+   "text": "¿Sebastián? ¿Nuestro Sebastián? ¿El de la última fila?",
+   "at": 9.639,
+   "dur": 2.659
   },
   {
-   "who": "Toño",
+   "who": "Maribel",
+   "mode": "normal",
+   "text": "El mismo. El que le trae magdalenas todos los lunes.",
+   "at": 13.029,
+   "dur": 2.706
+  },
+  {
+   "who": "Maribel",
    "mode": "deleted",
-   "text": "Mi suegro calza un cuarenta y cinco. Pero no digáis nada.",
-   "at": 18.584,
-   "dur": 3.413
+   "text": "Yo creo que se escriben en inglés para que no nos enteremos.",
+   "at": 16.465,
+   "dur": 3.051
   },
   {
-   "who": "Nerea",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Demasiado tarde, Toño. Y mi madre acaba de comprar tomates gigantes en el mercadillo.",
-   "at": 22.727,
-   "dur": 4.716
+   "text": "Ya decía yo que el «I love you» le salía con mucho acento.",
+   "at": 20.246,
+   "dur": 2.957
   },
   {
-   "who": "Nerea",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "Dice que no hay cuchillo que los corte. Que rebota.",
-   "at": 28.174,
-   "dur": 2.581,
-   "react": [
-    "Toño"
-   ]
+   "text": "Y el jueves no hay clase. ¡Lo tenían todo planeado!",
+   "at": 23.932,
+   "dur": 2.857
   },
   {
-   "who": "Casilda",
-   "mode": "deleted",
-   "text": "Es que son de plástico.",
-   "at": 31.484,
-   "dur": 1.456
-  },
-  {
-   "who": "Toño",
+   "who": "Iker",
    "mode": "shout",
-   "text": "¡¿Cinco años ganando el concurso con tomates de plástico, Casilda?!",
-   "at": 33.82,
-   "dur": 3.797,
+   "text": "¡¡Se fugan juntos y nos dejan sin examen!!",
+   "at": 27.669,
+   "dur": 2.145,
    "react": [
-    "Nerea"
+    "Maribel"
    ]
   },
   {
-   "who": "Casilda",
+   "who": "Don Sebastián",
    "mode": "normal",
-   "text": "Pues pregúntale a tu suegro. Es el presidente del jurado.",
-   "at": 38.347,
-   "dur": 3.424
+   "text": "Buenas noches. Era el ejercicio de traducción para mañana. Tema doce.",
+   "at": 30.544,
+   "dur": 4.206,
+   "react": [
+    "Maribel",
+    "Iker"
+   ]
   },
   {
-   "who": "Casilda",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "Cinco años mordiéndolos… y diciendo que están en su punto.",
-   "at": 42.501,
-   "dur": 3.421
+   "text": "Ay, Sebastián, qué susto. ¿Y tú ya lo has traducido?",
+   "at": 35.48,
+   "dur": 2.624
+  },
+  {
+   "who": "Don Sebastián",
+   "mode": "normal",
+   "text": "Mejor. Le he contestado que sí. Tengo la maleta hecha.",
+   "at": 38.834,
+   "dur": 3.234
   }
  ],
  "outro": {
-  "text": "¿Quién es peor: el suegro o Casilda?",
-  "at": 46.303
+  "text": "¿Tú qué le contestarías a la profe?",
+  "at": 42.448
  },
- "duration": 49.44,
- "group": "Huerto Urbano La Acequia 🍅",
- "theme": "cielo",
+ "duration": 45.59,
+ "group": "Inglés B1 · Centro Cívico 📘",
+ "theme": "noche",
  "members": [
   {
-   "name": "Casilda",
-   "color": "#d1495b",
-   "voz": "abuela"
+   "name": "Maribel",
+   "color": "#e0457a",
+   "voz": "mujer"
   },
   {
-   "name": "Toño",
-   "color": "#2e7d32",
-   "voz": "hombre"
+   "name": "Iker",
+   "color": "#2d7be0",
+   "voz": "chico"
   },
   {
-   "name": "Nerea",
-   "color": "#7b4fd6",
-   "voz": "chica"
+   "name": "Don Sebastián",
+   "color": "#1f8f6a",
+   "voz": "abuelo"
   }
  ]
 }
