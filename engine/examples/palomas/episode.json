@@ -1,139 +1,149 @@
 {
- "title": "El portero estrena corbata… y mira al 2º cada mañana",
+ "title": "El faro parpadea como loco cada noche… y nadie sabe por qué",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "rosi",
-  "carmen"
+  "toni",
+  "pepe",
+  "paco"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la calle Mayor hay debate. Y las palomas no se ponen de acuerdo.",
+   "text": "Tres noches seguidas, el faro parpadea como loco. Y nadie sabe por qué.",
    "at": 0.35,
-   "dur": 3.731
+   "dur": 4.096
   },
   {
-   "who": "lola",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Pepe, luz, nada, luz, nada... Eso es un mensaje en clave.",
+   "at": 4.626,
+   "dur": 3.024,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡EN CLAVE!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Rosi... el portero Nicasio lleva corbata. Nicasio. Corbata. Desde el lunes.",
-   "at": 4.611,
-   "dur": 3.885,
-   "to": "rosi",
+   "text": "Paco... dice Toni que el farero manda mensajes secretos al mar.",
+   "at": 8.18,
+   "dur": 3.51,
+   "to": "paco",
    "bubble": {
-    "text": "¡CORBATA!",
-    "over": "rosi"
+    "text": "¡SECRETOS!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y huele a colonia desde aquí arriba. Que estamos en un cable, Carmen.",
-   "at": 8.677,
-   "dur": 3.617,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡COLONIA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Yo digo que le ha tocado la lotería y se despide el viernes.",
-   "at": 12.474,
-   "dur": 3.233,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Qué va. Barre tres horas el mismo escalón. Mirando al segundo.",
-   "at": 16.237,
-   "dur": 3.151,
-   "to": "carmen",
+   "text": "Pues yo he oído que espera un barco a medianoche. Sin luces.",
+   "at": 12.22,
+   "dur": 3.025,
+   "to": "toni",
    "bubble": {
-    "text": "¡EL SEGUNDO!",
-    "over": "carmen"
+    "text": "¡SIN LUCES!",
+    "over": "toni"
    },
    "react": [
-    "carmen"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "normal",
-   "text": "Está enamorado de doña Pilar, la del segundo. Debate cerrado.",
-   "at": 19.569,
-   "dur": 3.22
+   "text": "Un barco sin luces, un farero que no duerme... Esto es contrabando.",
+   "at": 15.425,
+   "dur": 3.444,
+   "bubble": {
+    "text": "¡CONTRABANDO!",
+    "over": "toni"
+   },
+   "react": [
+    "paco"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Lo he cronometrado. Se apaga cada vez que sopla el viento del norte.",
+   "at": 19.049,
+   "dur": 3.872,
+   "to": "toni"
+  },
+  {
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Le acaba de dejar una rosa roja en el felpudo!!",
-   "at": 23.119,
-   "dur": 2.547,
+   "text": "¡¡Y arriba, en la lámpara, hay una sombra con plumas!!",
+   "at": 23.25,
+   "dur": 2.642,
    "bubble": {
-    "text": "¡UNA ROSA!",
-    "over": "carmen"
+    "text": "¡PLUMAS!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "rosi"
+    "toni",
+    "paco"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Paco... ¿tú dónde duermes desde que hace frío?",
+   "at": 26.072,
+   "dur": 2.266,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "En la bombilla gorda. Está calentita... y cuando me giro, la tapo.",
+   "at": 28.519,
+   "dur": 3.42,
+   "to": "toni",
+   "bubble": {
+    "text": "¡ERA ÉL!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Doña Pilar abre la puerta, coge la rosa... y sonríe. Como quien gana.",
-   "at": 25.846,
-   "dur": 3.882
+   "text": "Y el barco sin luces... era el del farero, buscando el puerto a ciegas.",
+   "at": 32.119,
+   "dur": 3.602
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Carmen... la corbata y la colonia se las mandó ella. Sin firmar.",
-   "at": 29.908,
-   "dur": 3.177,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡FUE ELLA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen",
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y él barría para averiguar quién era. Era justo al revés.",
-   "at": 33.265,
-   "dur": 3.05
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pues yo llevo diez años en este cable y nadie me manda ni una miga.",
-   "at": 36.495,
-   "dur": 3.76
+   "text": "Paco, bájate. Que el pobre farero lleva tres noches durmiendo en la barca.",
+   "at": 35.901,
+   "dur": 4.107,
+   "to": "paco"
   }
  ],
  "outro": {
-  "text": "¿Quién crees que tenía que dar el primer paso?",
-  "at": 40.635
+  "text": "¿Tú también te habrías puesto encima de la bombilla?",
+  "at": 40.388
  },
- "duration": 44.42
+ "duration": 44.25
 }
