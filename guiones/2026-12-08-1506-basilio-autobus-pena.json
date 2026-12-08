@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El más rápido de la peña confiesa: «Llevo dos años mintiendo»",
+  "group": "Peña Ciclista El Pedal 🚴",
+  "theme": "cielo",
+  "members": [
+    {"name": "Basilio", "color": "#d9822b", "voz": "abuelo"},
+    {"name": "Toñi", "color": "#8e44ad", "voz": "mujer"},
+    {"name": "Quique", "color": "#16a085", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, siete de la mañana. La peña ciclista sale en una hora."},
+    {"who": "Basilio", "text": "Antes de la ruta tengo que confesaros algo. Llevo dos años mintiendo.", "react": ["Toñi"]},
+    {"who": "Quique", "text": "¿Mintiendo tú? Si siempre eres el primero en llegar arriba."},
+    {"who": "Toñi", "text": "Siempre. Y sin sudar una gota. Yo ya me lo olía."},
+    {"who": "Quique", "mode": "deleted", "text": "Yo creo que su bici lleva un motor escondido."},
+    {"who": "Basilio", "text": "No es la bici. Es peor. Mucho peor."},
+    {"who": "Quique", "mode": "shout", "text": "¡¡BASILIO, NO NOS DIGAS QUE TE HAS DOPADO!!", "react": ["Toñi"]},
+    {"who": "Basilio", "text": "Subo en el autobús de las ocho. Con la bici en el maletero.", "react": ["Toñi", "Quique"]},
+    {"who": "narrador", "text": "Silencio total en el grupo. Hasta que Toñi escribe."},
+    {"who": "Toñi", "text": "Basilio… ¿el que va dormido en el asiento del fondo eras tú?"},
+    {"who": "Quique", "text": "Pues yo voy delante, con gafas de sol. ¿Hoy cogemos el mismo?"}
+  ],
+  "outro": "¿Y tú, subirías el puerto en bici o en autobús?"
+}
