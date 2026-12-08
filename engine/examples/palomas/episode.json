@@ -1,128 +1,154 @@
 {
- "title": "Un coche rojo lleva TODA la mañana dando vueltas a la rotonda",
+ "title": "La chimenea de la panadera lleva 3 días sin echar humo",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Desde las ocho, un coche rojo no ha salido de la rotonda. Ni una vez.",
+   "text": "Tres días sin humo en la chimenea de la panadera. En diciembre. Algo pasa.",
    "at": 0.35,
-   "dur": 3.776
+   "dur": 3.797
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... llevo contadas ciento doce vueltas. El conductor no parpadea.",
-   "at": 4.656,
-   "dur": 3.762,
-   "to": "rosi",
+   "text": "Lola... Herminia no enciende el horno desde el martes.",
+   "at": 4.677,
+   "dur": 2.531,
+   "to": "lola",
    "bubble": {
-    "text": "¡112 VUELTAS!",
-    "over": "rosi"
+    "text": "¡SIN HUMO!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe, ese hombre se ha escapado de casa y no sabe volver.",
-   "at": 8.948,
-   "dur": 3.308,
-   "to": "pepe",
+   "text": "Mari, dice Paco que Herminia se ha ido del pueblo.",
+   "at": 7.738,
+   "dur": 2.469,
+   "to": "mari",
    "bubble": {
-    "text": "¡FUGADO!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Qué va. Eso es que lo persigue alguien. Mira cómo mira el retrovisor.",
-   "at": 12.436,
-   "dur": 3.616
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Y el señor de al lado? Lleva una hora sin moverse.",
-   "at": 16.233,
-   "dur": 2.643,
-   "to": "toni"
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Es su jefe. Lo tiene secuestrado dando vueltas hasta que firme algo.",
-   "at": 19.406,
-   "dur": 3.621,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡SECUESTRO!",
-    "over": "pepe"
+    "text": "¡SE HA IDO!",
+    "over": "mari"
    },
    "react": [
-    "pepe",
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues yo he visto una L enorme pegada en el cristal de atrás.",
-   "at": 23.207,
-   "dur": 3.318
+   "text": "¿Ido? El lunes la vi con el del butano. Muy sonriente.",
+   "at": 10.387,
+   "dur": 2.595,
+   "to": "paco",
+   "bubble": {
+    "text": "¡EL BUTANERO!",
+    "over": "paco"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
+   "mode": "normal",
+   "text": "A ver. Bombona nueva, horno apagado... Esto huele a fuga.",
+   "at": 13.162,
+   "dur": 2.916,
+   "bubble": {
+    "text": "¡FUGA!",
+    "over": "paco"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Es de autoescuela!! ¡¡Y el profesor está DORMIDO!!",
-   "at": 26.855,
-   "dur": 2.315,
+   "text": "¡¡Se ha fugado con el butanero y se ha llevado la masa madre!!",
+   "at": 16.408,
+   "dur": 2.957,
    "bubble": {
-    "text": "¡DORMIDO!",
-    "over": "rosi"
+    "text": "¡ESCÁNDALO!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "pepe"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El profesor le dijo: no salgas de la rotonda hasta que yo te diga. Y se durmió.",
-   "at": 29.35,
-   "dur": 4.224
+   "text": "Y entonces, en la casa de enfrente, la de Anselmo el viudo... sale humo.",
+   "at": 19.545,
+   "dur": 3.691
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pobre chaval. Ciento doce vueltas sin atreverse a despertarlo.",
-   "at": 33.754,
-   "dur": 3.429
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Paco... Anselmo no enciende esa chimenea desde hace quince años.",
+   "at": 23.766,
+   "dur": 2.998,
+   "to": "paco",
+   "bubble": {
+    "text": "¡HUMO!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues que le den el carnet ya. En rotondas no ha fallado ni una.",
-   "at": 37.363,
-   "dur": 3.463
+   "text": "Y huele a magdalenas. Herminia está horneando ahí. Para dos.",
+   "at": 26.944,
+   "dur": 3.132,
+   "to": "lola",
+   "bubble": {
+    "text": "¡PARA DOS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Tres días inventándonos un butanero... y era el viudo de enfrente.",
+   "at": 30.256,
+   "dur": 3.41
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues yo me mudo a ese tejado. Calentito y con migas.",
+   "at": 33.846,
+   "dur": 2.682
   }
  ],
  "outro": {
-  "text": "¿Tú habrías despertado al profesor o seguirías dando vueltas?",
-  "at": 41.206
+  "text": "¿Tú también habrías sospechado del butanero?",
+  "at": 36.908
  },
- "duration": 45.9
+ "duration": 40.5
 }
