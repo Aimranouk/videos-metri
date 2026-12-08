@@ -1,5 +1,5 @@
 {
- "title": "Las bolas del campeón de petanca pesan como un yunque…",
+ "title": "La directora del coro escribe: «El martes, último ensayo»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 10:05. Club de petanca. Alguien hace la pregunta más peligrosa del año.",
+   "text": "Hoy, 21:12. Grupo del coro. Alguien sube una foto de la pizarra.",
    "at": 0.35,
-   "dur": 4.672
+   "dur": 3.947
   },
   {
-   "who": "Doña Pura",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "¿Por qué las bolas de Anselmo pesan como un yunque? Las he cogido yo.",
-   "at": 5.752,
-   "dur": 3.748
+   "text": "¿Habéis visto lo que ha escrito Consuelo? «El martes, último ensayo.»",
+   "at": 5.027,
+   "dur": 3.994
   },
   {
-   "who": "Sergio",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Lleva once partidas seguidas sin perder. Once.",
-   "at": 10.23,
-   "dur": 2.795,
+   "text": "¿Último? ¡Si yo acabo de llegar al do agudo!",
+   "at": 9.75,
+   "dur": 2.237,
    "react": [
-    "Doña Pura"
+    "Paqui"
    ]
   },
   {
-   "who": "Doña Pura",
+   "who": "Reme",
    "mode": "normal",
-   "text": "Yo digo que llevan plomo dentro. Votad.",
-   "at": 13.755,
-   "dur": 2.353
+   "text": "Yo la vi ayer en la agencia de viajes. Con dos maletas enormes.",
+   "at": 12.717,
+   "dur": 3.435
   },
   {
-   "who": "Sergio",
+   "who": "Paqui",
    "mode": "deleted",
-   "text": "Yo voto imán. Se pegan al boliche, lo he visto con mis ojos.",
-   "at": 16.838,
-   "dur": 3.392
+   "text": "Esa se fuga con el del bar, que le pone el café gratis.",
+   "at": 16.882,
+   "dur": 3.034
   },
   {
-   "who": "Anselmo",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Que estoy leyendo todo, eh.",
-   "at": 20.96,
-   "dur": 1.82
+   "text": "Dicen que se va a cantar a la tele. Y nos deja tirados.",
+   "at": 20.646,
+   "dur": 2.82
   },
   {
-   "who": "Doña Pura",
-   "mode": "normal",
-   "text": "Pues explica por qué las guardas en una bolsa con candado.",
-   "at": 23.51,
-   "dur": 3.306
-  },
-  {
-   "who": "Sergio",
+   "who": "Reme",
    "mode": "shout",
-   "text": "¡¡HAY QUE ABRIR LAS BOLAS DE ANSELMO!!",
-   "at": 27.696,
-   "dur": 1.877,
+   "text": "¡¡NOS CAMBIA POR LA FAMA, CON LO QUE LE HEMOS AGUANTADO!!",
+   "at": 24.346,
+   "dur": 2.773,
    "react": [
-    "Doña Pura",
-    "Anselmo"
+    "Paqui",
+    "Iñaki"
    ]
   },
   {
-   "who": "Anselmo",
+   "who": "Consuelo",
    "mode": "normal",
-   "text": "Abridlas. Llevan arena. Me las cambió mi mujer hace un año.",
-   "at": 30.303,
-   "dur": 3.476
+   "text": "Os estoy leyendo. Desde el primer mensaje.",
+   "at": 27.849,
+   "dur": 2.407
   },
   {
-   "who": "Anselmo",
+   "who": "Consuelo",
    "mode": "normal",
-   "text": "Para que perdiera y volviera antes a casa.",
-   "at": 34.509,
-   "dur": 2.636
+   "text": "Último ensayo... antes del concierto. Cantáis en las fiestas.",
+   "at": 30.986,
+   "dur": 3.371,
+   "react": [
+    "Reme"
+   ]
   },
   {
-   "who": "Doña Pura",
+   "who": "Consuelo",
    "mode": "normal",
-   "text": "¿Y ganas once seguidas con bolas de arena?",
-   "at": 37.875,
-   "dur": 2.548
+   "text": "Y en las maletas van vuestras togas nuevas. Ochenta euros cada una.",
+   "at": 35.087,
+   "dur": 3.669
   },
   {
-   "who": "Anselmo",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Mañana traigo las buenas. Id avisando en vuestras casas.",
-   "at": 41.153,
-   "dur": 3.355
+   "text": "Consuelo, yo creo que he perdido el do agudo.",
+   "at": 39.486,
+   "dur": 2.414
   }
  ],
  "outro": {
-  "text": "¿Le dejarías jugar con las bolas buenas?",
-  "at": 44.888
+  "text": "¿Tú habrías pagado la toga o te borrabas del coro?",
+  "at": 42.281
  },
- "duration": 48.32,
- "group": "Club Petanca Los Almendros 🎯",
- "theme": "noche",
+ "duration": 46.18,
+ "group": "Coro Voces del Barrio 🎶",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Doña Pura",
-   "color": "#d9534f",
+   "name": "Paqui",
+   "color": "#c2417b",
    "voz": "abuela"
   },
   {
-   "name": "Sergio",
-   "color": "#3b7dd8",
-   "voz": "hombre"
+   "name": "Iñaki",
+   "color": "#2d7be0",
+   "voz": "chico"
   },
   {
-   "name": "Anselmo",
-   "color": "#2e9b5f",
-   "voz": "abuelo"
+   "name": "Reme",
+   "color": "#1f8f6a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Consuelo",
+   "color": "#8a4fd1",
+   "voz": "mujer"
   }
  ]
 }
