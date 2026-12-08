@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La profe de inglés escribe «Me voy con Sebastián»… y lo borra",
+  "group": "Inglés B1 · Centro Cívico 📘",
+  "theme": "noche",
+  "members": [
+    {"name": "Maribel", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Sebastián", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 22:14. La profe de inglés escribe en el grupo... y lo borra."},
+    {"who": "Maribel", "text": "¿Lo habéis leído? Ponía: «Lo dejo todo. El jueves me voy con Sebastián».", "react": ["Iker"]},
+    {"who": "Iker", "text": "¿Sebastián? ¿Nuestro Sebastián? ¿El de la última fila?"},
+    {"who": "Maribel", "text": "El mismo. El que le trae magdalenas todos los lunes."},
+    {"who": "Maribel", "mode": "deleted", "text": "Yo creo que se escriben en inglés para que no nos enteremos."},
+    {"who": "Iker", "text": "Ya decía yo que el «I love you» le salía con mucho acento."},
+    {"who": "Maribel", "text": "Y el jueves no hay clase. ¡Lo tenían todo planeado!"},
+    {"who": "Iker", "mode": "shout", "text": "¡¡Se fugan juntos y nos dejan sin examen!!", "react": ["Maribel"]},
+    {"who": "Don Sebastián", "text": "Buenas noches. Era el ejercicio de traducción para mañana. Tema doce.", "react": ["Maribel", "Iker"]},
+    {"who": "Maribel", "text": "Ay, Sebastián, qué susto. ¿Y tú ya lo has traducido?"},
+    {"who": "Don Sebastián", "text": "Mejor. Le he contestado que sí. Tengo la maleta hecha."}
+  ],
+  "outro": "¿Tú qué le contestarías a la profe?"
+}
