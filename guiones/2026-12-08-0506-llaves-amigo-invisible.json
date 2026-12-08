@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien mete las llaves de un COCHE en el amigo invisible de pilates",
+  "group": "Pilates Martes y Jueves 🧘",
+  "theme": "chicle",
+  "members": [
+    {"name": "Gema", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Lucía", "color": "#2d7be0", "voz": "chica"},
+    {"name": "Don Eusebio", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nueve de la noche. En la caja del amigo invisible había algo que no era un papelito."},
+    {"who": "Lucía", "text": "Chicas, al sacar mi nombre me ha salido una llave de coche. Con mando."},
+    {"who": "Gema", "text": "¿De coche? Pero si el límite eran quince euros.", "react": ["Don Eusebio"]},
+    {"who": "Don Eusebio", "text": "Investiguemos. ¿Quién llegó tarde el jueves con prisas? Yo lo vi todo."},
+    {"who": "Lucía", "text": "La monitora. Y anda muy contenta últimamente. Muy, muy contenta."},
+    {"who": "Don Eusebio", "mode": "deleted", "text": "La monitora le regala un coche a alguien del grupo. Yo no digo nada."},
+    {"who": "Gema", "text": "Eusebio, que te hemos leído. Y yo no tengo coche nuevo, ¿eh?"},
+    {"who": "Lucía", "text": "He bajado a la calle y he pulsado el mando. A ver qué se enciende."},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡Ha pitado el coche rojo de la esquina y lleva una MULTA!!", "react": ["Gema", "Don Eusebio"]},
+    {"who": "Gema", "text": "Ay. Ese es el mío. Llevo dos días volviendo andando a casa."},
+    {"who": "Gema", "text": "Metí las llaves en la caja con mi papelito. Y mi regalo era... un llavero."},
+    {"who": "Don Eusebio", "text": "Tranquila, Gema. Llavero ya tienes. Ahora solo te falta pagar la multa."}
+  ],
+  "outro": "¿Tú cuánto tardarías en echar de menos las llaves?"
+}
