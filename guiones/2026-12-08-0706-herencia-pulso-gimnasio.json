@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El socio de 84 años deja su herencia… al que le gane un pulso",
+  "group": "Gimnasio Titán · Madrugadores 💪",
+  "theme": "cielo",
+  "members": [
+    {"name": "Vero", "color": "#e0457a", "voz": "chica"},
+    {"name": "Toñín", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Felisa", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Don Clemente", "color": "#c7741a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Seis y media de la mañana. En el grupo del gimnasio estalla la bomba."},
+    {"who": "Vero", "text": "Me lo ha dicho Don Clemente en la sauna: va a hacer testamento."},
+    {"who": "Toñín", "text": "¿El de ochenta y cuatro años que levanta más que yo?"},
+    {"who": "Vero", "text": "Ese. Y se lo deja TODO al socio que le gane un pulso.", "react": ["Doña Felisa"]},
+    {"who": "Doña Felisa", "text": "¿Todo? Ese hombre tiene tres pisos en la playa. Lo sé yo."},
+    {"who": "Toñín", "text": "Pues me apunto. Desde hoy, doble de bíceps."},
+    {"who": "Doña Felisa", "text": "Y yo. Llevo cuarenta años abriendo botes de pepinillos."},
+    {"who": "Don Clemente", "mode": "shout", "text": "¡¿Qué testamento?! ¡Solo dije que me apuntaba al campeonato de pulsos!", "react": ["Vero", "Toñín"]},
+    {"who": "Vero", "mode": "deleted", "text": "Vale, me lo inventé. Nadie quería entrenar conmigo para la revancha."},
+    {"who": "Don Clemente", "text": "Ahora tengo cuarenta rivales. Os espero a las siete. Uno a uno."},
+    {"who": "Doña Felisa", "text": "Clemente, si te gano... ¿lo de los pisos de la playa sigue en pie?"}
+  ],
+  "outro": "¿Tú te apuntarías al pulso por la herencia?"
+}
