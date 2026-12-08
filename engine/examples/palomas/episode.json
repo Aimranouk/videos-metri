@@ -1,156 +1,171 @@
 {
- "title": "Banco nuevo en el parque: «Para Lucía, que nunca vino»",
+ "title": "La frutera le regala naranjas al del bigote… cada día",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Banco nuevo en el parque. Y una placa que nadie se atreve a leer en voz alta.",
+   "text": "En el mercado nadie sospechaba nada. Pero las palomas llevaban una semana investigando.",
    "at": 0.35,
-   "dur": 4.007
+   "dur": 4.864
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe... pone «Para Lucía, que nunca vino». Esto es un caso.",
-   "at": 4.887,
-   "dur": 3.126,
-   "to": "pepe",
+   "text": "Lola, el señor del bigote compra un limón al día. Uno solo.",
+   "at": 5.744,
+   "dur": 3.319,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN CASO!",
-    "over": "pepe"
+    "text": "¡UN LIMÓN!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni, que a un señor lo dejaron plantado aquí mismo.",
-   "at": 8.543,
-   "dur": 2.915,
-   "to": "toni",
+   "text": "Y la frutera le mete una naranja de regalo. Todos los días.",
+   "at": 9.593,
+   "dur": 3.074,
+   "to": "mari",
    "bubble": {
-    "text": "¡PLANTADO!",
-    "over": "toni"
+    "text": "¡DE REGALO!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Plantado? Si viene todas las noches con una lechuga. Y se sienta a esperar.",
-   "at": 11.638,
-   "dur": 3.942,
+   "text": "Hoy se han pasado diez minutos cuchicheando detrás de las sandías.",
+   "at": 12.847,
+   "dur": 3.361,
+   "to": "paco",
    "bubble": {
-    "text": "¡LECHUGA!",
-    "over": "toni"
+    "text": "¡DIEZ MINUTOS!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pista uno: lechuga. Pista dos: treinta años esperando. Pista tres: no trae flores.",
-   "at": 15.76,
-   "dur": 5.026,
+   "text": "Esto es amor. Lo he visto en mil telenovelas.",
+   "at": 16.388,
+   "dur": 2.287,
    "bubble": {
-    "text": "¡PISTAS!",
-    "over": "carmen"
+    "text": "¡AMOR!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Pues está claro. Lucía era vegetariana y él la espantó con un bocadillo.",
-   "at": 20.966,
-   "dur": 4.11,
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Y ella está vaciando el puesto. Ha regalado hasta las cajas.",
+   "at": 19.205,
+   "dur": 3.163,
+   "to": "mari",
    "bubble": {
-    "text": "¡ESPANTADA!",
-    "over": "pepe"
-   }
+    "text": "¡LO VACÍA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari",
+    "paco"
+   ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Treinta años esperando a una mujer con una lechuga en la mano!!",
-   "at": 25.406,
-   "dur": 3.063,
+   "text": "¡¡Se fugan juntos en la furgoneta de los melones!!",
+   "at": 22.698,
+   "dur": 2.354,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "toni"
+    "text": "¡SE FUGAN!",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, la piedra redonda que hay debajo del banco... se mueve.",
-   "at": 28.648,
-   "dur": 3.477
+   "text": "A la mañana siguiente, el del bigote estaba detrás del mostrador. Con delantal.",
+   "at": 25.232,
+   "dur": 4.157
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Pepe... esa piedra tiene patas. Y se está comiendo la lechuga.",
-   "at": 32.656,
-   "dur": 3.439,
-   "to": "pepe",
+   "who": "paco",
+   "mode": "normal",
+   "text": "La frutera se jubila. Le estaba enseñando el oficio a escondidas.",
+   "at": 29.57,
+   "dur": 3.645,
+   "to": "lola",
    "bubble": {
-    "text": "¡TIENE PATAS!",
-    "over": "pepe"
+    "text": "¡SE JUBILA!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "toni"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Lucía es una tortuga. Se le escapó hace treinta años. Y por fin ha vuelto.",
-   "at": 36.275,
-   "dur": 4.488,
+   "text": "Y el limón era para la garganta. Pregona como una puerta sin aceite.",
+   "at": 33.394,
+   "dur": 3.722,
+   "to": "mari",
    "bubble": {
-    "text": "¡TORTUGA!",
-    "over": "pepe"
+    "text": "¡QUÉ VOZ!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Treinta años para cruzar el parque... y yo quejándome de lo que tarda el autobús.",
-   "at": 40.943,
-   "dur": 3.987
+   "text": "Pues yo exijo mi naranja de regalo. Por las molestias.",
+   "at": 37.297,
+   "dur": 2.578,
+   "bubble": {
+    "text": "¡MI NARANJA!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú cuánto habrías esperado a Lucía?",
-  "at": 45.31
+  "text": "¿Tú también habrías pensado que se fugaban?",
+  "at": 40.255
  },
- "duration": 48.6
+ "duration": 43.85
 }
