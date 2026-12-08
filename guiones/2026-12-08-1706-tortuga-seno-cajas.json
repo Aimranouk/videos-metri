@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La seño mete cajas en el coche… y desaparece la tortuga de clase",
+  "group": "Familias 2ºB · Cole 🐢",
+  "theme": "menta",
+  "members": [
+    {"name": "Yolanda", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Rafa", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Begoña", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 8:12. Grupo de padres de segundo B. Alguien tiene una pista."},
+    {"who": "Yolanda", "text": "La seño Inés está metiendo cajas en el coche. MUCHAS cajas."},
+    {"who": "Rafa", "text": "¿A mitad de curso? Eso es que la han pillado en algo.", "react": ["Begoña"]},
+    {"who": "Begoña", "text": "Y la tortuga de clase no está en su pecera. Lo he visto yo."},
+    {"who": "Yolanda", "text": "Cajas, prisas y sin tortuga. Esto está más claro que el agua."},
+    {"who": "Rafa", "mode": "deleted", "text": "Igual la vende. Las tortugas viejas valen una pasta."},
+    {"who": "Begoña", "text": "Tiene de fondo de pantalla a Manolita. Con un corazón."},
+    {"who": "Yolanda", "mode": "shout", "text": "¡¡SE HA FUGADO CON MANOLITA!!", "react": ["Rafa", "Begoña"]},
+    {"who": "Rafa", "text": "Las cajas son carteles de «Se busca tortuga». Lleva dos semanas buscándola."},
+    {"who": "Yolanda", "text": "Ay. Mi Hugo trajo a casa «una piedra con patas» hace dos semanas…"},
+    {"who": "Yolanda", "text": "Me escribe ahora: «Mamá, Manolita no quiere macarrones»."}
+  ],
+  "outro": "¿Devolverías la tortuga… o te cambiarías de cole?"
+}
