@@ -1,147 +1,135 @@
 {
- "title": "Nota en el tejado: «Te espero a medianoche. Trae lo nuestro»",
+ "title": "Lola se hace el nido con cartas de amor… que no eran suyas",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "toni",
-  "carmen"
+  "lola",
+  "paco",
+  "mari"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche en los tejados. Y una nota escondida debajo de una teja.",
+   "text": "Lola lleva un mes escondiendo un secreto en su nido. Y hoy lo confiesa.",
    "at": 0.35,
-   "dur": 3.605
+   "dur": 3.708
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni... la nota dice: te espero a medianoche. Trae lo nuestro.",
-   "at": 4.485,
-   "dur": 3.146,
-   "to": "toni",
+   "text": "Paco... me he hecho el nido con papeles del balcón de doña Remedios.",
+   "at": 4.588,
+   "dur": 3.194,
+   "to": "paco",
    "bubble": {
-    "text": "¡UNA NOTA!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿Lo nuestro? Eso es un amor secreto, Rosi. Clarísimo.",
-   "at": 7.811,
-   "dur": 2.794,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡AMOR SECRETO!",
-    "over": "rosi"
+    "text": "¿PAPELES?",
+    "over": "paco"
    }
   },
   {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Carmen, el del séptimo tiene un amor secreto en el tejado.",
-   "at": 11.135,
-   "dur": 3.022,
-   "to": "carmen",
-   "react": [
-    "carmen"
-   ]
+   "who": "paco",
+   "mode": "normal",
+   "text": "Eso no es nada, Lola. Yo tengo el mío de servilletas.",
+   "at": 7.962,
+   "dur": 2.891,
+   "to": "lola"
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi, me dicen que el del séptimo se fuga esta noche.",
-   "at": 14.688,
-   "dur": 3.017,
-   "to": "rosi",
+   "text": "Es que eran cartas de amor, Paco. Una cada día.",
+   "at": 11.384,
+   "dur": 2.416,
+   "to": "paco",
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "rosi"
+    "text": "¡DE AMOR!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Fugarse? ¡Si yo solo he encontrado una nota!",
-   "at": 17.885,
-   "dur": 2.346,
-   "to": "carmen"
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Mari... doña Remedios tiene un amante secreto. Le escribe a diario.",
+   "at": 14.33,
+   "dur": 3.476,
+   "to": "mari",
+   "bubble": {
+    "text": "¡AMANTE!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y con maleta, Rosi. Por los tejados. Como en las películas.",
-   "at": 20.411,
-   "dur": 3.335,
-   "to": "rosi"
+   "text": "¿Remedios? ¡Si tiene ochenta años y va a misa de ocho!",
+   "at": 17.985,
+   "dur": 2.536
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Y quién se las manda? Eso es lo que importa.",
+   "at": 20.701,
+   "dur": 2.193,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Firma el del balcón de enfrente. Te espero el domingo para bailar.",
+   "at": 23.074,
+   "dur": 3.296
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡Don Julián!! ¡¡Lleva un mes esperándola en el balcón con traje!!",
+   "at": 26.7,
+   "dur": 3.012,
+   "bubble": {
+    "text": "¡PLANTADO!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las doce en punto. Se abre la trampilla del tejado.",
-   "at": 23.926,
-   "dur": 2.856
+   "text": "Esa tarde, Lola devuelve la última carta al balcón de Remedios.",
+   "at": 29.893,
+   "dur": 3.408
   },
   {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Ahí está!! ¡¡Y trae una bolsa enorme!!",
-   "at": 27.112,
-   "dur": 1.768,
-   "bubble": {
-    "text": "¡LA MALETA!",
-    "over": "toni"
-   },
-   "react": [
-    "rosi",
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Un momento... eso no es una maleta. Es un saco de pipas.",
-   "at": 29.06,
-   "dur": 3.081
+   "text": "Remedios la lee... y sale al balcón con su mejor vestido.",
+   "at": 33.481,
+   "dur": 2.835
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y nos está mirando a nosotras. Lo nuestro... éramos nosotras.",
-   "at": 32.321,
-   "dur": 3.354,
-   "bubble": {
-    "text": "¡ÉRAMOS NOSOTRAS!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni",
-    "carmen"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues que conste: por un saco así, yo me fugo con él.",
-   "at": 35.855,
-   "dur": 2.622
+   "text": "Ahora tengo el nido vacío. ¿Alguien sabe quién le escribe al tercero?",
+   "at": 36.496,
+   "dur": 3.51
   }
  ],
  "outro": {
-  "text": "¿Tú qué pensabas que era «lo nuestro»?",
-  "at": 38.857
+  "text": "¿Tú le habrías devuelto las cartas?",
+  "at": 40.386
  },
- "duration": 41.97
+ "duration": 43.57
 }
