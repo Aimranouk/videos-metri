@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El estibador llora cada noche junto al contenedor 47",
+  "mood": "noche",
+  "barrio": "el-puerto",
+  "cast": ["paco", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las doce, el estibador Ramiro llora abrazado al contenedor cuarenta y siete."},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe… anoche le oí hablarle al contenedor. Le decía: «te echo de menos».", "bubble": "¡LE HABLA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "text": "¿A una caja de hierro? Eso no es pena. Ahí dentro hay alguien."},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Paco… Ramiro tiene a alguien escondido en el contenedor cuarenta y siete.", "bubble": "¡ESCONDIDO!", "react": ["paco"]},
+    {"who": "paco", "to": "toni", "text": "Y yo le oí decir: «mañana te vas lejos, y yo aquí sin ti»."},
+    {"who": "toni", "text": "El contenedor sale mañana para Noruega. Lo pone en el papel de la puerta."},
+    {"who": "pepe", "text": "De noche, llorando, rumbo a Noruega… eso es un amor prohibido."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que Ramiro manda a su novia secreta a Noruega en un contenedor!!", "bubble": "¡A NORUEGA!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "Esta mañana, las tres palomas se cuelan por la rendija del contenedor."},
+    {"who": "toni", "text": "Cebollas. Veinte toneladas. Ramiro es el cocinero de la cantina del puerto."},
+    {"who": "pepe", "text": "Llora por pelarlas. Y lo de «te echo de menos»… dice que las de Noruega no pican igual."},
+    {"who": "paco", "text": "Pues ahora el que llora soy yo. Me he quedado dentro… y zarpa en cinco minutos."}
+  ],
+  "outro": "¿Tú también habrías pensado lo peor de Ramiro?"
+}
