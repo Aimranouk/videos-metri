@@ -1,55 +1,32 @@
 {
- "title": "El del 9 apaga sus luces de Navidad y cuelga: «Este año, venganza»",
+ "title": "Doña Amparo, 74 años, tiende ropita de bebé cada mañana…",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
+  "paco",
   "lola",
-  "mari",
-  "paco"
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la urba nadie sabía lo del número nueve… hasta esta noche.",
+   "text": "Doña Amparo vive sola. Setenta y cuatro años. Y tiende ropita de bebé cada mañana.",
    "at": 0.35,
-   "dur": 3.221
+   "dur": 4.672
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari… el del nueve ha apagado todas sus luces de Navidad.",
-   "at": 4.101,
-   "dur": 2.893,
-   "to": "mari",
-   "bubble": {
-    "text": "¡APAGADAS!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿El del nueve? ¡Si cada año le gana al del once!",
-   "at": 7.175,
-   "dur": 2.148,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Y ha colgado un cartel en la valla: «Este año, venganza».",
-   "at": 9.852,
-   "dur": 2.957,
+   "text": "Paco, pista uno: un pelele azul. Pista dos: unos patucos diminutos.",
+   "at": 5.552,
+   "dur": 3.642,
    "to": "paco",
    "bubble": {
-    "text": "¡VENGANZA!",
+    "text": "¡PATUCOS!",
     "over": "paco"
    },
    "react": [
@@ -59,84 +36,88 @@
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Veinte años de guerra de luces con el del once. Esto acaba fatal.",
-   "at": 12.989,
-   "dur": 3.354,
+   "text": "Eso es que la nieta le ha dejado un bebé. Caso cerrado.",
+   "at": 9.374,
+   "dur": 2.594,
    "to": "lola"
   },
   {
-   "who": "mari",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Si la nieta vive en Noruega. Pista tres: un baberito con lentejuelas.",
+   "at": 12.147,
+   "dur": 3.588
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Dicen que ha comprado un cable gordo como una manguera.",
-   "at": 16.873,
-   "dur": 2.73,
+   "text": "Y ayer la oí hablar sola. Con voz de niño. Y luego se reía.",
+   "at": 16.266,
+   "dur": 3.437,
    "to": "paco",
    "bubble": {
-    "text": "¡UN CABLE!",
+    "text": "¡VOZ DE NIÑO!",
     "over": "paco"
    },
    "react": [
-    "lola",
-    "paco"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "paco",
+   "mode": "normal",
+   "text": "Pues que ha adoptado. En secreto. Por eso no sale de casa.",
+   "at": 19.883,
+   "dur": 3.044
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pista cuatro: un esmoquin. Talla bebé. Con pajarita roja.",
+   "at": 23.107,
+   "dur": 3.007
+  },
+  {
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que se ha ido la luz en toda la urba!!",
-   "at": 19.933,
-   "dur": 1.916,
+   "text": "¡¡Doña Amparo ha tenido un bebé y lo lleva de boda!!",
+   "at": 26.444,
+   "dur": 2.567,
    "bubble": {
-    "text": "¡APAGÓN!",
-    "over": "paco"
+    "text": "¡UN BEBÉ!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y de repente, las dos casas se encienden a la vez. Con un solo cable.",
-   "at": 22.03,
-   "dur": 3.648
+   "text": "Entonces se abre el balcón. Y sale doña Amparo. Con un muñeco de madera en el brazo.",
+   "at": 29.191,
+   "dur": 4.489
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Pone «Feliz Navidad» de una casa a la otra… ¿Se han hecho amigos?",
-   "at": 25.858,
-   "dur": 3.019,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Qué va. El nueve y el once son del mismo señor. Compite contra sí mismo.",
-   "at": 29.407,
-   "dur": 3.744,
-   "to": "lola",
-   "bubble": {
-    "text": "¡ÉL SOLO!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "paco"
-   ]
+   "text": "Es ventrílocua. Actúa el sábado en el centro de mayores. Y el muñeco se llama Paquito.",
+   "at": 33.86,
+   "dur": 4.626
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Pues este año voto al nueve. Que el reno del once está cojo.",
-   "at": 33.331,
-   "dur": 3.199
+   "text": "Pues el tal Paquito viste mejor que yo. Y no tiene ni plumas.",
+   "at": 38.666,
+   "dur": 3.193
   }
  ],
  "outro": {
-  "text": "¿Tú a qué casa le darías el premio?",
-  "at": 36.91
+  "text": "¿Tú qué habrías pensado al ver ese tendedero?",
+  "at": 42.24
  },
- "duration": 40.12
+ "duration": 45.84
 }
