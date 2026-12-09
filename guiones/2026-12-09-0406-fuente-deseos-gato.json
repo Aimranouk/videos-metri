@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La fuente del pueblo concede deseos… y ya hay cola para tirar monedas",
+  "mood": "atardecer",
+  "barrio": "fuente-pueblo",
+  "cast": ["toni", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "La fuente de este pueblo ha cumplido un deseo. Y ya nadie duerme."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi… la señora Patro tiró un euro y pidió que volviera su gato.", "bubble": "¡UN DESEO!", "react": ["rosi"]},
+    {"who": "toni", "to": "rosi", "text": "Y a la hora, el gato maullando en su puerta."},
+    {"who": "rosi", "to": "toni", "text": "¿El gato de verano? ¡Si ya le había hecho hasta funeral!"},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen, la fuente concede deseos. Hay cola desde la panadería.", "bubble": "¡HAY COLA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "El del bar ha tirado un billete de cincuenta. Para adelgazar."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que la fuente tiene más dinero que el banco del pueblo!!", "bubble": "¡FORRADA!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Al anochecer, alguien saca las monedas con una red. Es el concejal de fiestas."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "El gato lo tenía él en casa desde verano. Para hacer caja.", "bubble": "¡FUE ÉL!", "react": ["toni", "carmen"]},
+    {"who": "toni", "to": "carmen", "text": "Y con lo recaudado, este año hay orquesta en las fiestas."},
+    {"who": "carmen", "text": "Pues yo eché una pipa pidiendo novio… y me ha salido el gato."}
+  ],
+  "outro": "¿Tú habrías tirado una moneda a la fuente?"
+}
