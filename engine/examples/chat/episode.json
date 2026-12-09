@@ -1,5 +1,5 @@
 {
- "title": "Roban la calabaza gigante del huerto… y Charo borra mensajes 🎃",
+ "title": "El hámster de clase vuelve del finde… y es OTRO 🐹",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, ocho y doce. Mensaje urgente en el grupo del huerto.",
+   "text": "Lunes, siete y cuarto. El grupo de clase echa humo.",
    "at": 0.35,
-   "dur": 3.52
+   "dur": 2.901
   },
   {
-   "who": "Fernando",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Han robado mi calabaza gigante. Cuarenta kilos. La del concurso.",
-   "at": 4.6,
-   "dur": 3.931
+   "text": "Begoña, el hámster que ha vuelto de tu casa es otro. Lo dice mi nieta.",
+   "at": 3.981,
+   "dur": 4.056
   },
   {
-   "who": "Lucía",
+   "who": "Txema",
    "mode": "normal",
-   "text": "Yo anoche vi a Charo con una carretilla. A las dos de la mañana.",
-   "at": 9.261,
+   "text": "¿Cómo que otro? Si todos los hámsteres son iguales.",
+   "at": 8.768,
+   "dur": 2.701
+  },
+  {
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "Bolita era marrón. Este es blanco. Y gordo. Y mira raro.",
+   "at": 12.199,
    "dur": 3.207,
    "react": [
-    "Fernando"
+    "Txema"
    ]
   },
   {
-   "who": "Charo",
+   "who": "Begoña",
    "mode": "deleted",
-   "text": "No es lo que parece, de verdad.",
-   "at": 13.198,
-   "dur": 1.672
+   "text": "Os juro que lo he cuidado como a un hijo.",
+   "at": 16.136,
+   "dur": 2.005
   },
   {
-   "who": "Lucía",
+   "who": "Txema",
    "mode": "normal",
-   "text": "Charo... ¿por qué borras mensajes? 👀",
-   "at": 15.599,
-   "dur": 1.981
+   "text": "Begoña, el sábado te vi en la tienda de animales. Con gafas de sol.",
+   "at": 18.871,
+   "dur": 3.737
   },
   {
-   "who": "Fernando",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "El concurso es el sábado. Y Charo quedó segunda el año pasado.",
-   "at": 18.311,
-   "dur": 3.984
+   "text": "Se le murió y lo ha cambiado. Como en las películas.",
+   "at": 23.337,
+   "dur": 2.736
   },
   {
-   "who": "Fernando",
+   "who": "Txema",
    "mode": "shout",
-   "text": "¡¡Charo, devuelve mi calabaza o te echo del huerto!!",
-   "at": 23.174,
-   "dur": 2.963,
+   "text": "¡¡Begoña, confiesa ya, que los niños hacen preguntas!!",
+   "at": 26.953,
+   "dur": 2.923,
    "react": [
-    "Lucía"
+    "Amparo"
    ]
   },
   {
-   "who": "Charo",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Fernando, la carretilla la empujaba yo. Pero dentro ibas tú.",
-   "at": 26.868,
-   "dur": 3.281
-  },
-  {
-   "who": "Charo",
-   "mode": "normal",
-   "text": "Abrazado a la calabaza. En pijama. Dormido. Llamándola «mi reina».",
-   "at": 30.879,
-   "dur": 3.477,
+   "text": "Vale. Bolita no ha muerto. Bolita ha tenido nueve crías en mi salón.",
+   "at": 30.606,
+   "dur": 3.627,
    "react": [
-    "Lucía",
-    "Fernando"
+    "Amparo",
+    "Txema"
    ]
   },
   {
-   "who": "Charo",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Te dejé en tu portal con ella. Borré porque me daba vergüenza ajena.",
-   "at": 35.086,
-   "dur": 3.707
+   "text": "Y el blanco es el padre. Es el hámster de tercero A.",
+   "at": 34.962,
+   "dur": 2.873
   },
   {
-   "who": "Fernando",
-   "mode": "deleted",
-   "text": "Encontrada. En mi bañera. Con el gorro de dormir puesto.",
-   "at": 39.523,
-   "dur": 3.275
-  },
-  {
-   "who": "Lucía",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Fernando, que ya lo hemos leído. Manda foto de tu reina.",
-   "at": 43.528,
-   "dur": 2.922
+   "text": "Ahora entiendo por qué la profe de tercero A ya no me saluda.",
+   "at": 38.565,
+   "dur": 3.392
   }
  ],
  "outro": {
-  "text": "¿Tú habrías empujado la carretilla de Fernando?",
-  "at": 46.83
+  "text": "¿Tú te quedarías una cría de Bolita?",
+  "at": 42.337
  },
- "duration": 50.68,
- "group": "Huerto Urbano Las Moreras 🥕",
- "theme": "cielo",
+ "duration": 45.61,
+ "group": "Familias 3ºB 🏫",
+ "theme": "noche",
  "members": [
   {
-   "name": "Fernando",
-   "color": "#c0571f",
-   "voz": "abuelo"
+   "name": "Amparo",
+   "color": "#e0457a",
+   "voz": "abuela"
   },
   {
-   "name": "Lucía",
-   "color": "#2d7be0",
-   "voz": "chica"
+   "name": "Txema",
+   "color": "#1f8f6a",
+   "voz": "hombre"
   },
   {
-   "name": "Charo",
-   "color": "#8e44ad",
+   "name": "Begoña",
+   "color": "#d98a1c",
    "voz": "mujer"
   }
  ]
