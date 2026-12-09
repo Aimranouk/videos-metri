@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Roban la calabaza gigante del huerto… y Charo borra mensajes 🎃",
+  "group": "Huerto Urbano Las Moreras 🥕",
+  "theme": "cielo",
+  "members": [
+    {"name": "Fernando", "color": "#c0571f", "voz": "abuelo"},
+    {"name": "Lucía", "color": "#2d7be0", "voz": "chica"},
+    {"name": "Charo", "color": "#8e44ad", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, ocho y doce. Mensaje urgente en el grupo del huerto."},
+    {"who": "Fernando", "text": "Han robado mi calabaza gigante. Cuarenta kilos. La del concurso."},
+    {"who": "Lucía", "text": "Yo anoche vi a Charo con una carretilla. A las dos de la mañana.", "react": ["Fernando"]},
+    {"who": "Charo", "mode": "deleted", "text": "No es lo que parece, de verdad."},
+    {"who": "Lucía", "text": "Charo... ¿por qué borras mensajes? 👀"},
+    {"who": "Fernando", "text": "El concurso es el sábado. Y Charo quedó segunda el año pasado."},
+    {"who": "Fernando", "mode": "shout", "text": "¡¡Charo, devuelve mi calabaza o te echo del huerto!!", "react": ["Lucía"]},
+    {"who": "Charo", "text": "Fernando, la carretilla la empujaba yo. Pero dentro ibas tú."},
+    {"who": "Charo", "text": "Abrazado a la calabaza. En pijama. Dormido. Llamándola «mi reina».", "react": ["Lucía", "Fernando"]},
+    {"who": "Charo", "text": "Te dejé en tu portal con ella. Borré porque me daba vergüenza ajena."},
+    {"who": "Fernando", "mode": "deleted", "text": "Encontrada. En mi bañera. Con el gorro de dormir puesto."},
+    {"who": "Lucía", "text": "Fernando, que ya lo hemos leído. Manda foto de tu reina."}
+  ],
+  "outro": "¿Tú habrías empujado la carretilla de Fernando?"
+}
