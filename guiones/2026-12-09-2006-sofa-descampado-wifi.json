@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Aparece un sofá en el descampado… y cada noche se sienta alguien 🛋️",
+  "mood": "noche",
+  "barrio": "el-descampado",
+  "cast": ["lola", "mari", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Este sofá lleva tres noches en el descampado. Y nadie sabe de quién es."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, anoche se sentó el del quinto. Solo. Sonriendo a oscuras.", "bubble": "¡SONRIENDO!", "react": ["mari"]},
+    {"who": "mari", "to": "toni", "text": "Pues yo digo que es una cita secreta. El sofá es la señal.", "bubble": "¡CITA!", "react": ["toni"]},
+    {"who": "toni", "to": "lola", "text": "¿Cita? Anteanoche vino la del kiosco... con dos copas y una vela.", "bubble": "¡DOS COPAS!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "¡Y hoy ha llegado el portero con manta, termo y pantuflas!", "bubble": "¡PANTUFLAS!", "react": ["toni"]},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Tres vecinos, un sofá... Esto es un triángulo amoroso. O peor.", "bubble": "¡TRIÁNGULO!", "react": ["toni"]},
+    {"who": "toni", "text": "¡Mirad! Están llegando los tres a la vez...", "bubble": "¡LOS TRES!", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que los tres juran que el sofá es SUYO!!", "bubble": "¡ES MÍO!", "react": ["mari", "toni"]},
+    {"who": "narrador", "text": "No era amor. Era el único rincón del barrio con el wifi gratis del gimnasio nuevo."},
+    {"who": "mari", "to": "lola", "text": "La del kiosco veía su serie. El portero, el fútbol. Y el del quinto, gatitos.", "bubble": "¡GATITOS!"},
+    {"who": "toni", "text": "Lo peor es la contraseña del wifi: fuera palomas, todo junto.", "bubble": "¡QUÉ FALTA!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿Tú te sentarías en el sofá del descampado?"
+}
