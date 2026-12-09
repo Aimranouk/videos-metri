@@ -1,0 +1,100 @@
+{
+ "duration": 33.79,
+ "lines": [
+  {
+   "who": "kefi",
+   "mode": "shout",
+   "text": "¡¡El faraón tenía otra!! ¡¡Lo pone en la pared!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 2.148
+  },
+  {
+   "who": "narrador",
+   "text": "Egipto. Una tumba cerrada hace tres mil años... y esta noche alguien ha leído los jeroglíficos.",
+   "gap": 0.1,
+   "at": 2.398,
+   "dur": 5.076
+  },
+  {
+   "who": "kefi",
+   "text": "Mirad: pluma, ojo, corazón... Amo a mi Nefi más que al sol.",
+   "gap": 0.1,
+   "at": 7.575,
+   "dur": 3.04
+  },
+  {
+   "who": "jarra",
+   "mode": "whisper",
+   "text": "¿Nefi? Si la reina se llama Tiyu... Y yo guardo sus pulmones, lo sé todo.",
+   "gap": 0.1,
+   "at": 10.714,
+   "dur": 4.121
+  },
+  {
+   "who": "tiyu",
+   "mode": "shout",
+   "text": "¡¡Totó!! ¡¿Quién es Nefi?!",
+   "gap": 0.1,
+   "at": 14.936,
+   "dur": 1.209
+  },
+  {
+   "who": "toto",
+   "text": "Tiyu, mujer... que llevo tres mil años muerto.",
+   "gap": 0.1,
+   "at": 16.245,
+   "dur": 2.729
+  },
+  {
+   "who": "kefi",
+   "text": "¡Y aquí pone que se la lleva en su barca! ¡Para toda la eternidad!",
+   "gap": 0.1,
+   "at": 19.074,
+   "dur": 3.134
+  },
+  {
+   "who": "tiyu",
+   "mode": "shout",
+   "text": "¡¿Y yo qué?! ¡¿Voy andando?!",
+   "gap": 0.25,
+   "at": 22.308,
+   "dur": 1.342
+  },
+  {
+   "who": "nefi",
+   "text": "Miaaau... ¿Alguien me llamaba?",
+   "gap": 0.2,
+   "at": 23.9,
+   "dur": 1.453
+  },
+  {
+   "who": "kefi",
+   "text": "Ay... Nefi es la gata.",
+   "gap": 0.15,
+   "at": 25.553,
+   "dur": 1.239
+  },
+  {
+   "who": "toto",
+   "text": "Por lo menos ella no ronca.",
+   "gap": 0.1,
+   "at": 26.942,
+   "dur": 1.933
+  },
+  {
+   "who": "tiyu",
+   "mode": "shout",
+   "text": "¡¡TOTÓ!!",
+   "gap": 0.35,
+   "at": 28.975,
+   "dur": 0.597
+  },
+  {
+   "who": "narrador",
+   "text": "¿A quién te llevarías tú a la eternidad?",
+   "at": 29.922,
+   "dur": 2.073
+  }
+ ]
+}

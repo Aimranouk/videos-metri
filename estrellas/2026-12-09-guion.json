@@ -1,0 +1,28 @@
+{
+  "title": "El faraón tenía otra… y lo pone en la pared",
+  "slug": "tumba",
+  "voces": {
+    "kefi": "chico",
+    "jarra": "abuela",
+    "tiyu": "mujer",
+    "toto": "abuelo",
+    "nefi": "chica"
+  },
+  "start": 0.15,
+  "cola": 1.6,
+  "lines": [
+    {"who": "kefi", "mode": "shout", "text": "¡¡El faraón tenía otra!! ¡¡Lo pone en la pared!!", "gap": 0.1},
+    {"who": "narrador", "text": "Egipto. Una tumba cerrada hace tres mil años... y esta noche alguien ha leído los jeroglíficos.", "gap": 0.1},
+    {"who": "kefi", "text": "Mirad: pluma, ojo, corazón... Amo a mi Nefi más que al sol.", "gap": 0.1},
+    {"who": "jarra", "mode": "whisper", "text": "¿Nefi? Si la reina se llama Tiyu... Y yo guardo sus pulmones, lo sé todo.", "gap": 0.1},
+    {"who": "tiyu", "mode": "shout", "text": "¡¡Totó!! ¡¿Quién es Nefi?!", "gap": 0.1},
+    {"who": "toto", "text": "Tiyu, mujer... que llevo tres mil años muerto.", "gap": 0.1},
+    {"who": "kefi", "text": "¡Y aquí pone que se la lleva en su barca! ¡Para toda la eternidad!", "gap": 0.1},
+    {"who": "tiyu", "mode": "shout", "text": "¡¿Y yo qué?! ¡¿Voy andando?!", "gap": 0.25},
+    {"who": "nefi", "text": "Miaaau... ¿Alguien me llamaba?", "gap": 0.2},
+    {"who": "kefi", "text": "Ay... Nefi es la gata.", "gap": 0.15},
+    {"who": "toto", "text": "Por lo menos ella no ronca.", "gap": 0.1},
+    {"who": "tiyu", "mode": "shout", "text": "¡¡TOTÓ!!", "gap": 0.35},
+    {"who": "narrador", "text": "¿A quién te llevarías tú a la eternidad?"}
+  ]
+}
