@@ -1,5 +1,5 @@
 {
- "title": "Maruja canta bingo seis viernes seguidos… y Conchi investiga 🎱",
+ "title": "El monitor del gym escribe: «Lo de Encarni ya no tiene arreglo» 💪",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,123 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 22:15. En el grupo del bingo empieza una investigación en toda regla.",
+   "text": "Hoy, 6:02 de la mañana. El monitor del gimnasio manda un mensaje que lo cambia todo.",
    "at": 0.35,
-   "dur": 4.8
+   "dur": 5.138
   },
   {
-   "who": "Conchi",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "Señoras, Maruja ha cantado bingo seis viernes seguidos. Seis. Esto no es suerte.",
-   "at": 5.88,
-   "dur": 4.373
+   "text": "Chicos, mañana no vengáis a la sala. Lo de Encarni ya no tiene arreglo.",
+   "at": 6.218,
+   "dur": 4.238
   },
   {
-   "who": "Conchi",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Prueba uno: marca el número antes de que Rafa lo cante.",
-   "at": 10.983,
-   "dur": 2.901
+   "text": "¿Cómo que no tiene arreglo? ¿Qué le ha pasado a Encarni?",
+   "at": 11.186,
+   "dur": 2.728
   },
   {
-   "who": "Rafa",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Conchi, que yo solo saco las bolas. A mí no me metáis en líos.",
-   "at": 14.615,
-   "dur": 3.283
+   "text": "Yo la vi ayer salir llorando del vestuario. Con una bolsa enorme.",
+   "at": 14.644,
+   "dur": 3.49
   },
   {
-   "who": "Conchi",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Prueba dos: Rafa es su sobrino. Prueba tres: lleva algo en la oreja.",
-   "at": 18.628,
-   "dur": 3.648
+   "text": "Ay, Dios. Que se ha lesionado y no vuelve a entrenar en la vida.",
+   "at": 18.864,
+   "dur": 3.093
   },
   {
-   "who": "Conchi",
+   "who": "Dani",
+   "mode": "normal",
+   "text": "O peor: que se ha fugado con el de spinning. Él tampoco ha venido.",
+   "at": 22.687,
+   "dur": 3.21
+  },
+  {
+   "who": "Puri",
    "mode": "shout",
-   "text": "¡¡LLEVA UN PINGANILLO Y SU SOBRINO LE DICTA LAS BOLAS!!",
-   "at": 23.156,
-   "dur": 2.688,
+   "text": "¡¡A ENCARNI LA HAN ECHADO DEL GIMNASIO!!",
+   "at": 26.777,
+   "dur": 2.027,
    "react": [
-    "Rafa"
+    "Dani",
+    "Sergio"
    ]
   },
   {
-   "who": "Rafa",
+   "who": "Encarni",
    "mode": "normal",
-   "text": "¡Que es el audífono, Conchi! Y yo no veo las bolas hasta que salen.",
-   "at": 26.574,
-   "dur": 3.434
+   "text": "Buenos días a todos. Estoy aquí. Viva. Y nadie me ha echado.",
+   "at": 29.534,
+   "dur": 2.999
   },
   {
-   "who": "Maruja",
+   "who": "Encarni",
    "mode": "normal",
-   "text": "Conchi, hija. El audífono lo apago los viernes. Para no oírte.",
-   "at": 30.738,
-   "dur": 3.508
-  },
-  {
-   "who": "Maruja",
-   "mode": "normal",
-   "text": "Gano porque juego doce cartones a la vez. Vosotras, dos y hablando.",
-   "at": 34.976,
-   "dur": 4.251,
+   "text": "Lo que no tiene arreglo es la máquina de remo. La partí en dos. Del tirón.",
+   "at": 33.263,
+   "dur": 3.741,
    "react": [
-    "Conchi",
-    "Rafa"
+    "Puri",
+    "Dani"
    ]
   },
   {
-   "who": "Conchi",
+   "who": "Sergio",
+   "mode": "normal",
+   "text": "Y el de spinning no viene porque está de baja. Le cayó encima el asiento.",
+   "at": 37.735,
+   "dur": 4.051
+  },
+  {
+   "who": "Dani",
    "mode": "deleted",
-   "text": "Pues que le hagan un control antidopaje.",
-   "at": 39.957,
-   "dur": 2.239
+   "text": "Pues yo ya le había dicho a su madre lo de la fuga.",
+   "at": 42.516,
+   "dur": 2.595
   },
   {
-   "who": "Maruja",
+   "who": "Encarni",
    "mode": "normal",
-   "text": "Y tú, Conchi, si investigaras menos, igual cantabas línea algún viernes.",
-   "at": 42.926,
-   "dur": 4.383
+   "text": "Tranquilos, hoy me apunto a zumba. Ahí solo puedo romper el espejo.",
+   "at": 45.841,
+   "dur": 3.443
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías sospechado de Maruja?",
-  "at": 47.689
+  "text": "¿Tú también habrías pensado lo peor de Encarni?",
+  "at": 49.664
  },
- "duration": 51.06,
- "group": "Bingo de los Viernes · Hogar del Jubilado 🎱",
- "theme": "cielo",
+ "duration": 53.33,
+ "group": "Madrugadores · Gym La Nave 💪",
+ "theme": "menta",
  "members": [
   {
-   "name": "Conchi",
-   "color": "#d9480f",
+   "name": "Sergio",
+   "color": "#1971c2",
+   "voz": "hombre"
+  },
+  {
+   "name": "Puri",
+   "color": "#c2255c",
    "voz": "mujer"
   },
   {
-   "name": "Rafa",
-   "color": "#5f3dc4",
+   "name": "Dani",
+   "color": "#2b8a3e",
    "voz": "chico"
   },
   {
-   "name": "Maruja",
-   "color": "#0b7285",
-   "voz": "abuela"
+   "name": "Encarni",
+   "color": "#e8590c",
+   "voz": "chica"
   }
  ]
 }
