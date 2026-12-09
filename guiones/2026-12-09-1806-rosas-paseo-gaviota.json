@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del traje espera con rosas en el paseo… cada mañana 🌹",
+  "mood": "manana",
+  "barrio": "paseo-maritimo",
+  "cast": ["paco", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el paseo sabía lo del señor del ramo... hasta hoy."},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Rosi, el del traje lleva tres semanas aquí. Cada mañana, con rosas.", "bubble": "¡ROSAS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "text": "Lo he investigado. Una novia lo dejó plantado en ese banco hace treinta años.", "bubble": "¡PLANTADO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Y dicen que ella prometió volver... en barco.", "bubble": "¡EN BARCO!", "react": ["paco"]},
+    {"who": "paco", "to": "rosi", "text": "Pues hoy se ha echado colonia. Media botella. Huele desde el puerto.", "bubble": "¡COLONIA!"},
+    {"who": "rosi", "text": "¡Mirad! Se levanta, se arrodilla... y saca una cajita.", "bubble": "¡UNA CAJITA!", "react": ["paco", "pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que se está declarando... a una GAVIOTA!!", "bubble": "¡¿GAVIOTA?!", "react": ["paco", "rosi"]},
+    {"who": "narrador", "text": "No había novia. La gaviota le robaba el desayuno cada mañana."},
+    {"who": "paco", "to": "rosi", "text": "En la cajita había un bocadillo de calamares. Una ofrenda de paz.", "bubble": "¡PAZ!"},
+    {"who": "rosi", "text": "Y la gaviota se ha llevado el bocadillo, las rosas y la cajita.", "bubble": "¡TODO!", "react": ["pepe"]},
+    {"who": "pepe", "text": "Yo le robo las migas a ese hombre a diario... y a mí ni una flor.", "bubble": "¡NI UNA!", "react": ["paco", "rosi"]}
+  ],
+  "outro": "¿Tú le llevarías flores a la gaviota?"
+}
