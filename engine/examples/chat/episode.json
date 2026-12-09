@@ -1,5 +1,5 @@
 {
- "title": "Quique vuelve tras 20 años… y dicen que ha comprado el instituto",
+ "title": "Alguien se come los tápers de la oficina… y hay vídeo 🍱",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Veinte años sin escribir nadie. Y esta noche el grupo de la promoción explota.",
+   "text": "Lunes, 8:03. Alguien escribe en el grupo de la oficina: «Tengo que confesar algo».",
    "at": 0.35,
-   "dur": 4.203
+   "dur": 5.052
   },
   {
-   "who": "Vanesa",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "¿Os acordáis de Quique? El que se fue en segundo sin despedirse.",
-   "at": 5.283,
-   "dur": 3.254
+   "text": "Chicos, tengo que confesar algo. Es sobre los tápers que desaparecen del frigo.",
+   "at": 6.132,
+   "dur": 4.151
   },
   {
-   "who": "Óscar",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Ha vuelto al pueblo. Coche negro, traje y gafas de sol.",
-   "at": 9.266,
-   "dur": 3.065
+   "text": "¿Mis lentejas? ¿Las que me hace mi madre los domingos?",
+   "at": 11.013,
+   "dur": 2.852
   },
   {
-   "who": "Puri",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Mi cuñada dice que ha comprado el instituto. Entero.",
-   "at": 13.061,
-   "dur": 2.752,
-   "react": [
-    "Vanesa"
-   ]
+   "text": "Y mi tortilla de patata. Tres semanas seguidas, Noelia.",
+   "at": 14.595,
+   "dur": 3.029
   },
   {
-   "who": "Vanesa",
-   "mode": "normal",
-   "text": "¿Y para qué quiere nadie un instituto viejo?",
-   "at": 16.543,
-   "dur": 2.201
-  },
-  {
-   "who": "Óscar",
+   "who": "Iñaki",
    "mode": "deleted",
-   "text": "Para vengarse. Le escondimos la mochila un curso entero.",
-   "at": 19.475,
-   "dur": 2.936
+   "text": "Yo siempre he dicho que es la de recursos humanos.",
+   "at": 18.354,
+   "dur": 2.837
   },
   {
-   "who": "Puri",
+   "who": "Noelia",
+   "mode": "normal",
+   "text": "No he sido yo. Pero puse una cámara en la cocina.",
+   "at": 21.922,
+   "dur": 2.468
+  },
+  {
+   "who": "Noelia",
+   "mode": "normal",
+   "text": "Llega a las siete de la mañana. En pijama. Y se lo come de pie.",
+   "at": 25.12,
+   "dur": 3.064
+  },
+  {
+   "who": "Remedios",
    "mode": "shout",
-   "text": "¡¡Y viene el sábado a la cena de antiguos alumnos!!",
-   "at": 23.291,
-   "dur": 2.598,
+   "text": "¡¡Que hay alguien durmiendo escondido en la oficina!!",
+   "at": 29.064,
+   "dur": 2.475,
    "react": [
-    "Óscar",
-    "Vanesa"
+    "Iñaki"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Entonces alguien escribe. Nadie sabía que Quique seguía en el grupo.",
-   "at": 26.069,
-   "dur": 3.856
+   "text": "Peor. Va con los ojos cerrados. Iñaki, ¿tu pijama es de dinosaurios?",
+   "at": 32.268,
+   "dur": 3.663
   },
   {
-   "who": "Quique",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Hola. No he comprado nada. Soy el nuevo director.",
-   "at": 30.656,
-   "dur": 2.603
+   "text": "Vivo en el portal de al lado. Y soy sonámbulo desde pequeño.",
+   "at": 36.661,
+   "dur": 3.338
   },
   {
-   "who": "Quique",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Óscar, he encontrado tu examen de mates de dos mil seis. Recuperación el lunes.",
-   "at": 33.988,
-   "dur": 4.473
+   "text": "O sea, que te has robado tus propias lentejas.",
+   "at": 40.729,
+   "dur": 2.475
   },
   {
-   "who": "Óscar",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Vale. ¿Alguien sabe cómo se sale de un grupo?",
-   "at": 39.191,
-   "dur": 2.297
+   "text": "Y tu tortilla. Por eso llego siempre el primero… y sin hambre.",
+   "at": 43.933,
+   "dur": 3.392
   }
  ],
  "outro": {
-  "text": "¿Tú te presentarías a la recuperación?",
-  "at": 41.868
+  "text": "¿Qué le harías pagar a Iñaki?",
+  "at": 47.705
  },
- "duration": 45.32,
- "group": "Promo 2006 · IES Los Pinos 🎓",
- "theme": "chicle",
+ "duration": 50.61,
+ "group": "Contabilidad · 2ª planta 📊",
+ "theme": "menta",
  "members": [
   {
-   "name": "Vanesa",
-   "color": "#d6336c",
+   "name": "Noelia",
+   "color": "#d9480f",
    "voz": "chica"
   },
   {
-   "name": "Óscar",
+   "name": "Iñaki",
    "color": "#1c7ed6",
-   "voz": "chico"
-  },
-  {
-   "name": "Puri",
-   "color": "#e8590c",
-   "voz": "mujer"
-  },
-  {
-   "name": "Quique",
-   "color": "#2b8a3e",
    "voz": "hombre"
+  },
+  {
+   "name": "Remedios",
+   "color": "#9c36b5",
+   "voz": "mujer"
   }
  ]
 }
