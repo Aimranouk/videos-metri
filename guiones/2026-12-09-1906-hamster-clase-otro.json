@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El hámster de clase vuelve del finde… y es OTRO 🐹",
+  "group": "Familias 3ºB 🏫",
+  "theme": "noche",
+  "members": [
+    {"name": "Amparo", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Txema", "color": "#1f8f6a", "voz": "hombre"},
+    {"name": "Begoña", "color": "#d98a1c", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, siete y cuarto. El grupo de clase echa humo."},
+    {"who": "Amparo", "text": "Begoña, el hámster que ha vuelto de tu casa es otro. Lo dice mi nieta."},
+    {"who": "Txema", "text": "¿Cómo que otro? Si todos los hámsteres son iguales."},
+    {"who": "Amparo", "text": "Bolita era marrón. Este es blanco. Y gordo. Y mira raro.", "react": ["Txema"]},
+    {"who": "Begoña", "mode": "deleted", "text": "Os juro que lo he cuidado como a un hijo."},
+    {"who": "Txema", "text": "Begoña, el sábado te vi en la tienda de animales. Con gafas de sol."},
+    {"who": "Amparo", "text": "Se le murió y lo ha cambiado. Como en las películas."},
+    {"who": "Txema", "mode": "shout", "text": "¡¡Begoña, confiesa ya, que los niños hacen preguntas!!", "react": ["Amparo"]},
+    {"who": "Begoña", "text": "Vale. Bolita no ha muerto. Bolita ha tenido nueve crías en mi salón.", "react": ["Amparo", "Txema"]},
+    {"who": "Begoña", "text": "Y el blanco es el padre. Es el hámster de tercero A."},
+    {"who": "Amparo", "text": "Ahora entiendo por qué la profe de tercero A ya no me saluda."}
+  ],
+  "outro": "¿Tú te quedarías una cría de Bolita?"
+}
