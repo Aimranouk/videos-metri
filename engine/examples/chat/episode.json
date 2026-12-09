@@ -1,5 +1,5 @@
 {
- "title": "Las camisetas del equipo dicen «PILI, VUELVE»… ¿quién las pagó?",
+ "title": "Maruja canta bingo seis viernes seguidos… y Conchi investiga 🎱",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 21:40. El grupo de padres del alevín explota. Por unas camisetas.",
+   "text": "Hoy, 22:15. En el grupo del bingo empieza una investigación en toda regla.",
    "at": 0.35,
-   "dur": 4.565
+   "dur": 4.8
   },
   {
-   "who": "Yoli",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "¿Habéis visto las camisetas nuevas? En el pecho pone: «PILI, VUELVE».",
-   "at": 5.645,
-   "dur": 3.627
+   "text": "Señoras, Maruja ha cantado bingo seis viernes seguidos. Seis. Esto no es suerte.",
+   "at": 5.88,
+   "dur": 4.373
   },
   {
-   "who": "Germán",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Alguien las ha pagado. Doscientos euros. Y nadie dice quién.",
-   "at": 10.002,
-   "dur": 3.311
+   "text": "Prueba uno: marca el número antes de que Rafa lo cante.",
+   "at": 10.983,
+   "dur": 2.901
   },
   {
-   "who": "Yoli",
+   "who": "Rafa",
    "mode": "normal",
-   "text": "Pili es la del bar, que se fue en verano. Blanco y en botella.",
-   "at": 14.043,
-   "dur": 3.243
+   "text": "Conchi, que yo solo saco las bolas. A mí no me metáis en líos.",
+   "at": 14.615,
+   "dur": 3.283
   },
   {
-   "who": "Germán",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Pues ha sido el míster. Lleva semanas tomando cañas allí solo.",
-   "at": 18.016,
-   "dur": 3.712
+   "text": "Prueba dos: Rafa es su sobrino. Prueba tres: lleva algo en la oreja.",
+   "at": 18.628,
+   "dur": 3.648
   },
   {
-   "who": "Yoli",
-   "mode": "normal",
-   "text": "O tu cuñado, Germán. Que ahora va con colonia a los partidos.",
-   "at": 22.458,
-   "dur": 3.306
-  },
-  {
-   "who": "Germán",
+   "who": "Conchi",
    "mode": "shout",
-   "text": "¡¡MI CUÑADO NO TIENE NI PARA ESPINILLERAS!!",
-   "at": 26.644,
-   "dur": 2.233,
+   "text": "¡¡LLEVA UN PINGANILLO Y SU SOBRINO LE DICTA LAS BOLAS!!",
+   "at": 23.156,
+   "dur": 2.688,
    "react": [
-    "Yoli"
+    "Rafa"
    ]
   },
   {
-   "who": "Pili",
+   "who": "Rafa",
    "mode": "normal",
-   "text": "Hola. Soy Pili. Me ha añadido al grupo el hijo de Yoli.",
-   "at": 29.607,
-   "dur": 2.637
+   "text": "¡Que es el audífono, Conchi! Y yo no veo las bolas hasta que salen.",
+   "at": 26.574,
+   "dur": 3.434
   },
   {
-   "who": "Pili",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "No soy la del bar. Soy la entrenadora del año pasado.",
-   "at": 32.974,
-   "dur": 2.782
+   "text": "Conchi, hija. El audífono lo apago los viernes. Para no oírte.",
+   "at": 30.738,
+   "dur": 3.508
   },
   {
-   "who": "Pili",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Las camisetas las han pagado ellos. Con la tómbola. Quieren que vuelva.",
-   "at": 36.485,
-   "dur": 3.615,
+   "text": "Gano porque juego doce cartones a la vez. Vosotras, dos y hablando.",
+   "at": 34.976,
+   "dur": 4.251,
    "react": [
-    "Germán",
-    "Yoli"
+    "Conchi",
+    "Rafa"
    ]
   },
   {
-   "who": "Pili",
+   "who": "Conchi",
+   "mode": "deleted",
+   "text": "Pues que le hagan un control antidopaje.",
+   "at": 39.957,
+   "dur": 2.239
+  },
+  {
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Y vuelvo. Pero Germán, tú a la grada. Gritas más que juega tu hijo.",
-   "at": 40.831,
-   "dur": 3.573
+   "text": "Y tú, Conchi, si investigaras menos, igual cantabas línea algún viernes.",
+   "at": 42.926,
+   "dur": 4.383
   }
  ],
  "outro": {
-  "text": "¿Tú habrías vuelto al equipo?",
-  "at": 44.784
+  "text": "¿Tú también habrías sospechado de Maruja?",
+  "at": 47.689
  },
- "duration": 47.66,
- "group": "Padres Alevín B · CD Rivera ⚽",
- "theme": "chicle",
+ "duration": 51.06,
+ "group": "Bingo de los Viernes · Hogar del Jubilado 🎱",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Yoli",
-   "color": "#e0457a",
+   "name": "Conchi",
+   "color": "#d9480f",
    "voz": "mujer"
   },
   {
-   "name": "Germán",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Rafa",
+   "color": "#5f3dc4",
+   "voz": "chico"
   },
   {
-   "name": "Pili",
-   "color": "#1f8f6a",
-   "voz": "chica"
+   "name": "Maruja",
+   "color": "#0b7285",
+   "voz": "abuela"
   }
  ]
 }
