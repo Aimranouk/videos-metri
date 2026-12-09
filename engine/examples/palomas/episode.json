@@ -1,32 +1,32 @@
 {
- "title": "Aparece un sofá en el descampado… y cada noche se sienta alguien 🛋️",
+ "title": "Don Matías ensaya una declaración de amor en la alameda 💌",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
   "lola",
   "mari",
-  "toni"
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este sofá lleva tres noches en el descampado. Y nadie sabe de quién es.",
+   "text": "Don Matías, setenta y nueve años, viudo. Cada mañana se declara a un banco vacío.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 4.627
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari, anoche se sentó el del quinto. Solo. Sonriendo a oscuras.",
-   "at": 4.955,
-   "dur": 3.326,
+   "text": "Mari... hoy ha dicho: desde que te vi en la verbena, no duermo.",
+   "at": 5.507,
+   "dur": 2.622,
    "to": "mari",
    "bubble": {
-    "text": "¡SONRIENDO!",
+    "text": "¡NO DUERME!",
     "over": "mari"
    },
    "react": [
@@ -36,27 +36,27 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Pues yo digo que es una cita secreta. El sofá es la señal.",
-   "at": 8.46,
-   "dur": 3.082,
-   "to": "toni",
+   "text": "Eso es para la Herminia, la del estanco. Seguro. Bailaron en agosto.",
+   "at": 8.309,
+   "dur": 3.318,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CITA!",
-    "over": "toni"
+    "text": "¡HERMINIA!",
+    "over": "carmen"
    },
    "react": [
-    "toni"
+    "carmen"
    ]
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Cita? Anteanoche vino la del kiosco... con dos copas y una vela.",
-   "at": 11.723,
-   "dur": 3.298,
+   "text": "Pues ayer se compró colonia. Y se peinó con raya. ¡Con raya!",
+   "at": 11.807,
+   "dur": 3.652,
    "to": "lola",
    "bubble": {
-    "text": "¡DOS COPAS!",
+    "text": "¡CON RAYA!",
     "over": "lola"
    },
    "react": [
@@ -67,41 +67,42 @@
   {
    "who": "lola",
    "mode": "normal",
-   "text": "¡Y hoy ha llegado el portero con manta, termo y pantuflas!",
-   "at": 15.201,
-   "dur": 2.799,
+   "text": "Y lleva una cajita en el bolsillo. Pequeña. De terciopelo.",
+   "at": 15.639,
+   "dur": 2.938,
    "bubble": {
-    "text": "¡PANTUFLAS!",
+    "text": "¡UN ANILLO!",
     "over": "lola"
    },
    "react": [
-    "toni"
+    "mari",
+    "carmen"
    ]
   },
   {
    "who": "mari",
    "mode": "whisper",
-   "text": "Tres vecinos, un sofá... Esto es un triángulo amoroso. O peor.",
-   "at": 18.53,
-   "dur": 3.132,
-   "to": "toni",
+   "text": "Me han dicho que el sábado viene todo el pueblo a verlo.",
+   "at": 19.107,
+   "dur": 2.555,
+   "to": "carmen",
    "bubble": {
-    "text": "¡TRIÁNGULO!",
-    "over": "toni"
+    "text": "¡TODO EL PUEBLO!",
+    "over": "carmen"
    },
    "react": [
-    "toni"
+    "carmen"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¡Mirad! Están llegando los tres a la vez...",
-   "at": 21.843,
-   "dur": 2.17,
+   "who": "carmen",
+   "mode": "shout",
+   "text": "¡¡Que se le declara a la Herminia en la alameda delante de todos!!",
+   "at": 21.992,
+   "dur": 3.231,
    "bubble": {
-    "text": "¡LOS TRES!",
-    "over": "toni"
+    "text": "¡BOMBAZO!",
+    "over": "carmen"
    },
    "react": [
     "lola",
@@ -109,48 +110,48 @@
    ]
   },
   {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Que los tres juran que el sofá es SUYO!!",
-   "at": 24.342,
-   "dur": 1.904,
-   "bubble": {
-    "text": "¡ES MÍO!",
-    "over": "lola"
-   },
-   "react": [
-    "mari",
-    "toni"
-   ]
-  },
-  {
    "who": "narrador",
    "mode": "normal",
-   "text": "No era amor. Era el único rincón del barrio con el wifi gratis del gimnasio nuevo.",
-   "at": 26.426,
-   "dur": 4.313
+   "text": "El sábado había sillas, cartel y la banda del pueblo. Era la función de teatro.",
+   "at": 25.404,
+   "dur": 4.306
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Teatro? ¿Y la cajita de terciopelo?",
+   "at": 29.89,
+   "dur": 1.846,
+   "to": "mari",
+   "bubble": {
+    "text": "¿Y LA CAJA?",
+    "over": "mari"
+   }
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "La del kiosco veía su serie. El portero, el fútbol. Y el del quinto, gatitos.",
-   "at": 30.919,
-   "dur": 3.913,
-   "to": "lola",
+   "text": "Caramelos para la garganta. Para no quedarse afónico en el tercer acto.",
+   "at": 31.915,
+   "dur": 3.622,
    "bubble": {
-    "text": "¡GATITOS!",
-    "over": "lola"
-   }
+    "text": "¡CARAMELOS!",
+    "over": "mari"
+   },
+   "react": [
+    "lola",
+    "carmen"
+   ]
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Lo peor es la contraseña del wifi: fuera palomas, todo junto.",
-   "at": 35.012,
-   "dur": 3.344,
+   "text": "Y la amada era la Herminia. Le dijo que no... y eso no venía en el guion.",
+   "at": 35.718,
+   "dur": 3.956,
    "bubble": {
-    "text": "¡QUÉ FALTA!",
-    "over": "toni"
+    "text": "¡CALABAZAS!",
+    "over": "carmen"
    },
    "react": [
     "lola",
@@ -159,8 +160,8 @@
   }
  ],
  "outro": {
-  "text": "¿Tú te sentarías en el sofá del descampado?",
-  "at": 38.735
+  "text": "¿Tú habrías ido a ver la función de Don Matías?",
+  "at": 40.053
  },
- "duration": 42.41
+ "duration": 43.73
 }
