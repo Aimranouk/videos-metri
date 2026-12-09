@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Don Aurelio no ha venido a la plaza",
+  "mood": "atardecer",
+  "barrio": "plaza-mayor",
+  "cast": ["paco", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Don Aurelio lleva treinta años dando de comer a las palomas. Hoy no ha venido."},
+    {"who": "paco", "to": "rosi", "text": "Rosi, esto es un caso. El banco vacío... y un sobre encima.", "bubble": "¡UN CASO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... dicen que Aurelio se ha ido. Sin despedirse.", "bubble": "¡SE HA IDO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "text": "Ayer lo vi comprando una maleta. Morada. Con ruedas."},
+    {"who": "paco", "text": "Maleta morada... y el sobre pone: para mis palomas.", "bubble": "¡PISTA!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Nos ha dejado algo, Paco. Igual nos deja su piso."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que nos deja el banco de la plaza en propiedad!!", "bubble": "¡NUESTRO!", "react": ["paco", "rosi"]},
+    {"who": "paco", "text": "Calma. Lo abro yo. Con el pico, que es mi lupa."},
+    {"who": "narrador", "text": "Dentro había una foto. Aurelio, en otra plaza, rodeado de palomas desconocidas."},
+    {"who": "rosi", "to": "paco", "text": "¿Nos ha cambiado... por palomas de otra plaza?", "bubble": "¡TRAIDOR!", "react": ["pepe"]},
+    {"who": "paco", "text": "Y detrás pone: estas no me roban el bocadillo.", "react": ["rosi"]},
+    {"who": "pepe", "text": "Bueno... el de tortilla de ayer estaba buenísimo."}
+  ],
+  "outro": "¿Tú también te habrías ido a otra plaza?"
+}
