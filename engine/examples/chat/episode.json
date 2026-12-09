@@ -1,5 +1,5 @@
 {
- "title": "La peluquera abre a escondidas los jueves… para un hombre con gorro",
+ "title": "Mamá escribe: «Os presento a Raúl. Desde hoy vive en casa»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,111 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 08:03. Persiana a medio bajar. Alguien vigila la peluquería.",
+   "text": "Hoy, 10:12. Mamá escribe en el grupo de la familia. Y nada vuelve a ser igual.",
    "at": 0.35,
-   "dur": 4.416
+   "dur": 4.262
   },
   {
-   "who": "Lidia",
+   "who": "Mamá",
    "mode": "normal",
-   "text": "Chicas, Charo ha abierto a escondidas. Y ha entrado un hombre con gorro.",
-   "at": 5.496,
-   "dur": 3.648
+   "text": "Hijos, os presento a Raúl. Desde hoy vive en casa con nosotros.",
+   "at": 5.342,
+   "dur": 3.302
   },
   {
-   "who": "Vane",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "¿Otra vez? El jueves pasado igual. Mismo gorro, misma hora.",
-   "at": 9.874,
-   "dur": 3.086,
+   "text": "¿Cómo que Raúl? ¿Qué Raúl? ¿Papá lo sabe?",
+   "at": 9.373,
+   "dur": 1.992,
    "react": [
-    "Maruja"
+    "Dani"
    ]
   },
   {
-   "who": "Maruja",
+   "who": "Mamá",
    "mode": "normal",
-   "text": "Lidia, pégate al cristal. Quiero detalles, que esto es una investigación.",
-   "at": 13.69,
-   "dur": 4.213
+   "text": "Raúl duerme en el salón. Y por las noches se pasea solito.",
+   "at": 12.095,
+   "dur": 3.282
   },
   {
-   "who": "Lidia",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Le está poniendo papel de plata en la cabeza. Mucho papel.",
-   "at": 18.633,
-   "dur": 3.221
+   "text": "Mamá, ¿y cuántos años tiene ese señor?",
+   "at": 16.107,
+   "dur": 2.016
   },
   {
-   "who": "Vane",
+   "who": "Mamá",
+   "mode": "normal",
+   "text": "Es jovencito. Calladito, trabajador, y me deja el suelo que da gusto.",
+   "at": 18.853,
+   "dur": 3.732
+  },
+  {
+   "who": "Nuria",
    "mode": "deleted",
-   "text": "Eso es que lo está escondiendo de la mujer, fijo.",
-   "at": 22.584,
-   "dur": 2.225
+   "text": "Lo sabía. La vecina del cuarto ya me lo dijo.",
+   "at": 23.314,
+   "dur": 2.395
   },
   {
-   "who": "Lidia",
+   "who": "Dani",
    "mode": "shout",
-   "text": "¡¡LE ESTÁ DEJANDO RUBIO PLATINO Y CHARO SE RÍE!!",
-   "at": 25.69,
-   "dur": 2.557,
+   "text": "¡¡PAPÁ, CONTESTA, QUE MAMÁ HA METIDO A UN HOMBRE EN CASA!!",
+   "at": 26.59,
+   "dur": 2.748,
    "react": [
-    "Maruja",
-    "Vane"
+    "Nuria"
    ]
   },
   {
-   "who": "Emilio",
+   "who": "Papá",
    "mode": "normal",
-   "text": "Maruja, soy yo. El del gorro. Me habéis pillado.",
-   "at": 28.977,
-   "dur": 2.699
+   "text": "Tranquilos. Raúl es la aspiradora robot. Se la regaló vuestra tía.",
+   "at": 30.068,
+   "dur": 3.691
   },
   {
-   "who": "Emilio",
+   "who": "Papá",
    "mode": "normal",
-   "text": "Era para Nochevieja. Quería sorprenderte de rubio.",
-   "at": 32.405,
-   "dur": 3.119,
+   "text": "Lleva toda la mañana persiguiéndome por el pasillo.",
+   "at": 34.488,
+   "dur": 2.876,
    "react": [
-    "Lidia"
+    "Nuria"
    ]
   },
   {
-   "who": "Maruja",
+   "who": "Mamá",
    "mode": "normal",
-   "text": "Emilio... y yo me teñí de morena el martes. Para ti.",
-   "at": 36.254,
-   "dur": 2.857
+   "text": "Y por lo menos Raúl viene a verme todos los días. No como otros.",
+   "at": 38.094,
+   "dur": 3.563
   }
  ],
  "outro": {
-  "text": "¿Quién crees que quedó mejor en Nochevieja?",
-  "at": 39.491
+  "text": "¿Tu madre también le pone nombre a los electrodomésticos?",
+  "at": 42.037
  },
- "duration": 43.06,
- "group": "Clientas Peluquería Charo 💇",
- "theme": "cielo",
+ "duration": 46.29,
+ "group": "Familia Ortiz Ruano 🏡",
+ "theme": "menta",
  "members": [
   {
-   "name": "Maruja",
-   "color": "#c2417b",
-   "voz": "abuela"
-  },
-  {
-   "name": "Lidia",
-   "color": "#1f8f6a",
+   "name": "Mamá",
+   "color": "#d1495b",
    "voz": "mujer"
   },
   {
-   "name": "Vane",
-   "color": "#e07b2d",
+   "name": "Nuria",
+   "color": "#7a4fd1",
    "voz": "chica"
   },
   {
-   "name": "Emilio",
+   "name": "Dani",
    "color": "#2d7be0",
-   "voz": "abuelo"
+   "voz": "chico"
+  },
+  {
+   "name": "Papá",
+   "color": "#1f8f6a",
+   "voz": "hombre"
   }
  ]
 }
