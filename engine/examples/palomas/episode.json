@@ -1,137 +1,150 @@
 {
- "title": "La del mercadillo apunta a todo el barrio en una libreta…",
+ "title": "Ramón esconde algo en la lonja… y por las noches ronca 🐟",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "toni",
-  "rosi"
+  "mari",
+  "lola",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el mercadillo hay una libreta. Y medio barrio está dentro.",
+   "text": "A las cinco de la madrugada, la lonja entera hablaba de lo mismo.",
    "at": 0.35,
-   "dur": 3.221
+   "dur": 3.313
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Toni... la Puri del puesto de pijamas apunta nombres en una libreta.",
-   "at": 4.101,
-   "dur": 3.563,
-   "to": "toni",
+   "text": "Lola... Ramón ha metido algo enorme en el cuarto de las redes.",
+   "at": 4.193,
+   "dur": 2.827,
+   "to": "lola",
    "bubble": {
-    "text": "¡NOMBRES!",
-    "over": "toni"
+    "text": "¡ENORME!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi, dicen que es una lista negra. Del barrio entero.",
-   "at": 8.194,
-   "dur": 2.765,
-   "to": "rosi",
+   "text": "Carmen, va envuelto en una lona. Y se mueve.",
+   "at": 7.55,
+   "dur": 2.172,
+   "to": "carmen",
    "bubble": {
-    "text": "¡LISTA NEGRA!",
-    "over": "rosi"
+    "text": "¡SE MUEVE!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "A mí me han dicho que es policía secreta. Por eso vende pijamas.",
-   "at": 11.14,
-   "dur": 3.382,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y que lo apunta todo: quién sale, quién entra, quién no paga.",
-   "at": 14.702,
-   "dur": 3.086,
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Ayer vino un señor con traje y se llevó una página.",
-   "at": 17.967,
-   "dur": 2.841,
+   "text": "Yo lo he oído. Ronca. Es un tiburón vivo, seguro.",
+   "at": 9.902,
+   "dur": 2.867,
+   "to": "mari",
    "bubble": {
-    "text": "¡CON TRAJE!",
-    "over": "toni"
-   }
+    "text": "¡TIBURÓN!",
+    "over": "mari"
+   },
+   "react": [
+    "mari",
+    "lola"
+   ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Dicen que mañana lo subasta. Y que viene un millonario de fuera.",
+   "at": 12.949,
+   "dur": 3.366
+  },
+  {
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que lo va a publicar en las fiestas y salimos todos!!",
-   "at": 21.139,
-   "dur": 2.589,
+   "text": "¡¡Que Ramón subasta un tiburón vivo a las seis en punto!!",
+   "at": 16.645,
+   "dur": 2.579,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "toni"
+    "lola",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Paco se cuela bajo el toldo. Y lee la libreta en voz alta.",
-   "at": 23.908,
-   "dur": 3.2
+   "text": "A las seis, medio puerto esperaba en la lonja.",
+   "at": 19.404,
+   "dur": 2.325
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Es la libreta del fiado. Lo que le debe cada uno.",
-   "at": 27.288,
-   "dur": 2.659
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Rosi: tres pares de calcetines, un pijama de ositos... y catorce euros.",
-   "at": 30.127,
-   "dur": 3.879,
-   "to": "rosi",
+   "text": "Ramón quita la lona... y sale su suegra. En camisón.",
+   "at": 21.909,
+   "dur": 2.936,
    "bubble": {
-    "text": "¡ROSI!",
-    "over": "rosi"
+    "text": "¡LA SUEGRA!",
+    "over": "carmen"
    },
    "react": [
-    "toni"
+    "mari",
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues yo me cambio de mercadillo. Y de barrio. Y de cable.",
-   "at": 34.186,
-   "dur": 2.972
+   "text": "Se quedó dormida en la barca y él no se atrevió a despertarla.",
+   "at": 25.025,
+   "dur": 3.29
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "¿Y lo de la subasta?",
+   "at": 28.845,
+   "dur": 1.058,
+   "to": "carmen",
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Ramón dice que la subastaba igual. Pero nadie ha pujado.",
+   "at": 30.083,
+   "dur": 3.182,
+   "bubble": {
+    "text": "¡CERO EUROS!",
+    "over": "carmen"
+   },
+   "react": [
+    "mari",
+    "lola"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú también le debes algo a la del mercadillo?",
-  "at": 37.538
+  "text": "¿Tú habrías pujado por la suegra de Ramón?",
+  "at": 33.645
  },
- "duration": 41.31
+ "duration": 37.16
 }
