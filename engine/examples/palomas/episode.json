@@ -1,123 +1,130 @@
 {
- "title": "La abuela Fina entierra algo en el arenero… cada tarde",
+ "title": "El estibador llora cada noche junto al contenedor 47",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "mari",
-  "carmen",
-  "rosi"
+  "paco",
+  "toni",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, a las seis, la abuela Fina entierra algo en el arenero. Y hoy la han pillado.",
+   "text": "Cada noche, a las doce, el estibador Ramiro llora abrazado al contenedor cuarenta y siete.",
    "at": 0.35,
-   "dur": 4.645
+   "dur": 4.995
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Carmen… la abuela Fina está cavando otra vez. Con una pala de playa.",
-   "at": 5.525,
-   "dur": 3.363,
-   "to": "carmen",
+   "text": "Pepe… anoche le oí hablarle al contenedor. Le decía: «te echo de menos».",
+   "at": 5.875,
+   "dur": 3.901,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CAVANDO!",
-    "over": "carmen"
+    "text": "¡LE HABLA!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Otra vez? Ayer metió una bolsa en la arena. Y se fue sin ella.",
-   "at": 9.067,
-   "dur": 3.334,
-   "to": "mari"
+   "text": "¿A una caja de hierro? Eso no es pena. Ahí dentro hay alguien.",
+   "at": 9.955,
+   "dur": 3.19,
+   "to": "toni"
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Rosi… dicen que la abuela Fina esconde la pensión en el arenero.",
-   "at": 12.932,
-   "dur": 3.632,
-   "to": "rosi",
+   "text": "Paco… Ramiro tiene a alguien escondido en el contenedor cuarenta y siete.",
+   "at": 13.675,
+   "dur": 4.089,
+   "to": "paco",
    "bubble": {
-    "text": "¡SU PENSIÓN!",
-    "over": "rosi"
+    "text": "¡ESCONDIDO!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Que no se fía del banco. Que hay un tesoro debajo del tobogán.",
-   "at": 16.744,
-   "dur": 3.234,
-   "to": "mari"
+   "text": "Y yo le oí decir: «mañana te vas lejos, y yo aquí sin ti».",
+   "at": 17.944,
+   "dur": 3.174,
+   "to": "toni"
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y las madres del parque llevan una semana cavando con los críos.",
-   "at": 20.158,
-   "dur": 3.252
+   "text": "El contenedor sale mañana para Noruega. Lo pone en el papel de la puerta.",
+   "at": 21.298,
+   "dur": 3.919
   },
   {
-   "who": "rosi",
+   "who": "pepe",
+   "mode": "normal",
+   "text": "De noche, llorando, rumbo a Noruega… eso es un amor prohibido.",
+   "at": 25.397,
+   "dur": 3.292
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que el arenero vale más que el piso de la abuela Fina!!",
-   "at": 23.741,
-   "dur": 2.693,
+   "text": "¡¡Que Ramiro manda a su novia secreta a Noruega en un contenedor!!",
+   "at": 29.019,
+   "dur": 3.22,
    "bubble": {
-    "text": "¡TESORO!",
-    "over": "rosi"
+    "text": "¡A NORUEGA!",
+    "over": "paco"
    },
    "react": [
-    "mari",
-    "carmen"
+    "toni",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta tarde, las madres vacían el arenero entero. Y por fin aparece la bolsa.",
-   "at": 26.613,
-   "dur": 4.328
+   "text": "Esta mañana, las tres palomas se cuelan por la rendija del contenedor.",
+   "at": 32.42,
+   "dur": 3.861
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "Son las tablets de sus cinco nietos. Enterradas. Todas.",
-   "at": 31.122,
-   "dur": 2.933
+   "text": "Cebollas. Veinte toneladas. Ramiro es el cocinero de la cantina del puerto.",
+   "at": 36.461,
+   "dur": 3.993
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Las esconde para que jueguen al aire libre. Y ahí los tienes: una semana cavando, felices.",
-   "at": 34.235,
-   "dur": 4.563
+   "text": "Llora por pelarlas. Y lo de «te echo de menos»… dice que las de Noruega no pican igual.",
+   "at": 40.634,
+   "dur": 4.521
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues mañana entierro el móvil de mi marido. A ver si así baja al parque.",
-   "at": 38.978,
-   "dur": 3.764
+   "text": "Pues ahora el que llora soy yo. Me he quedado dentro… y zarpa en cinco minutos.",
+   "at": 45.335,
+   "dur": 4.067
   }
  ],
  "outro": {
-  "text": "¿Tú enterrarías el móvil de alguien de tu casa?",
-  "at": 43.122
+  "text": "¿Tú también habrías pensado lo peor de Ramiro?",
+  "at": 49.781
  },
- "duration": 46.9
+ "duration": 53.39
 }
