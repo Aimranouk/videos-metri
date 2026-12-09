@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Doña Amparo, 74 años, tiende ropita de bebé cada mañana…",
+  "mood": "manana",
+  "barrio": "el-cuarto",
+  "cast": ["paco", "lola", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Doña Amparo vive sola. Setenta y cuatro años. Y tiende ropita de bebé cada mañana."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco, pista uno: un pelele azul. Pista dos: unos patucos diminutos.", "bubble": "¡PATUCOS!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Eso es que la nieta le ha dejado un bebé. Caso cerrado."},
+    {"who": "lola", "text": "Si la nieta vive en Noruega. Pista tres: un baberito con lentejuelas."},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Y ayer la oí hablar sola. Con voz de niño. Y luego se reía.", "bubble": "¡VOZ DE NIÑO!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "Pues que ha adoptado. En secreto. Por eso no sale de casa."},
+    {"who": "lola", "text": "Pista cuatro: un esmoquin. Talla bebé. Con pajarita roja."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Doña Amparo ha tenido un bebé y lo lleva de boda!!", "bubble": "¡UN BEBÉ!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Entonces se abre el balcón. Y sale doña Amparo. Con un muñeco de madera en el brazo."},
+    {"who": "lola", "text": "Es ventrílocua. Actúa el sábado en el centro de mayores. Y el muñeco se llama Paquito."},
+    {"who": "paco", "text": "Pues el tal Paquito viste mejor que yo. Y no tiene ni plumas."}
+  ],
+  "outro": "¿Tú qué habrías pensado al ver ese tendedero?"
+}
