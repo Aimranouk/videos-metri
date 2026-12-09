@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Paqui ha perdido el décimo de la peña",
+  "group": "Peña del Décimo · Bar La Esquina 🍀",
+  "theme": "menta",
+  "members": [
+    {"name": "Paqui", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Tomás", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Leire", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, once de la noche. Quedan trece días para el sorteo. Paqui escribe en la peña."},
+    {"who": "Paqui", "text": "Chicos, no os asustéis. Pero no encuentro el décimo de la peña."},
+    {"who": "Tomás", "text": "¿Cómo que no lo encuentras? ¡Pusimos veinte euros cada uno!", "react": ["Leire"]},
+    {"who": "Leire", "text": "Tranqui, Paqui. Seguro que está en el bolso."},
+    {"who": "Paqui", "text": "Lo guardé en el abrigo bueno. Y el abrigo... está en la tintorería."},
+    {"who": "Tomás", "mode": "deleted", "text": "Yo siempre dije que la peña no la llevara Paqui."},
+    {"who": "Leire", "mode": "shout", "text": "¡¡La tintorería cierra por vacaciones hasta enero!!", "react": ["Paqui", "Tomás"]},
+    {"who": "Tomás", "text": "Calma todo el mundo. El décimo de la peña lo tengo yo."},
+    {"who": "Leire", "text": "¿Tú? ¿Y entonces qué hay en el abrigo de Paqui?"},
+    {"who": "Tomás", "text": "Mi décimo secreto. El que compré solo para mí.", "react": ["Paqui", "Leire"]},
+    {"who": "Paqui", "text": "Tranquilo, Tomás. Si toca, en enero lo recogemos los tres juntos."}
+  ],
+  "outro": "¿Tú le dejarías el décimo de la peña a Paqui?"
+}
