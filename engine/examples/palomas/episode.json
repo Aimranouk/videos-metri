@@ -1,150 +1,162 @@
 {
- "title": "Ramón esconde algo en la lonja… y por las noches ronca 🐟",
+ "title": "El del traje espera con rosas en el paseo… cada mañana 🌹",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "mari",
-  "lola",
-  "carmen"
+  "paco",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las cinco de la madrugada, la lonja entera hablaba de lo mismo.",
+   "text": "Nadie en el paseo sabía lo del señor del ramo... hasta hoy.",
    "at": 0.35,
-   "dur": 3.313
+   "dur": 3.109
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Lola... Ramón ha metido algo enorme en el cuarto de las redes.",
-   "at": 4.193,
-   "dur": 2.827,
-   "to": "lola",
+   "text": "Rosi, el del traje lleva tres semanas aquí. Cada mañana, con rosas.",
+   "at": 3.989,
+   "dur": 3.75,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ENORME!",
-    "over": "lola"
+    "text": "¡ROSAS!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Lo he investigado. Una novia lo dejó plantado en ese banco hace treinta años.",
+   "at": 7.919,
+   "dur": 4.241,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡PLANTADO!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Carmen, va envuelto en una lona. Y se mueve.",
-   "at": 7.55,
-   "dur": 2.172,
-   "to": "carmen",
+   "text": "Y dicen que ella prometió volver... en barco.",
+   "at": 12.69,
+   "dur": 2.538,
+   "to": "paco",
    "bubble": {
-    "text": "¡SE MUEVE!",
-    "over": "carmen"
+    "text": "¡EN BARCO!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Yo lo he oído. Ronca. Es un tiburón vivo, seguro.",
-   "at": 9.902,
-   "dur": 2.867,
-   "to": "mari",
+   "text": "Pues hoy se ha echado colonia. Media botella. Huele desde el puerto.",
+   "at": 15.408,
+   "dur": 3.541,
+   "to": "rosi",
    "bubble": {
-    "text": "¡TIBURÓN!",
-    "over": "mari"
+    "text": "¡COLONIA!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¡Mirad! Se levanta, se arrodilla... y saca una cajita.",
+   "at": 19.129,
+   "dur": 2.771,
+   "bubble": {
+    "text": "¡UNA CAJITA!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
-    "lola"
+    "paco",
+    "pepe"
    ]
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Dicen que mañana lo subasta. Y que viene un millonario de fuera.",
-   "at": 12.949,
-   "dur": 3.366
-  },
-  {
-   "who": "mari",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que Ramón subasta un tiburón vivo a las seis en punto!!",
-   "at": 16.645,
-   "dur": 2.579,
+   "text": "¡¡Que se está declarando... a una GAVIOTA!!",
+   "at": 22.23,
+   "dur": 2.143,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "mari"
+    "text": "¡¿GAVIOTA?!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "carmen"
+    "paco",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las seis, medio puerto esperaba en la lonja.",
-   "at": 19.404,
-   "dur": 2.325
+   "text": "No había novia. La gaviota le robaba el desayuno cada mañana.",
+   "at": 24.553,
+   "dur": 3.47
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Ramón quita la lona... y sale su suegra. En camisón.",
-   "at": 21.909,
-   "dur": 2.936,
+   "text": "En la cajita había un bocadillo de calamares. Una ofrenda de paz.",
+   "at": 28.203,
+   "dur": 3.429,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LA SUEGRA!",
-    "over": "carmen"
+    "text": "¡PAZ!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Y la gaviota se ha llevado el bocadillo, las rosas y la cajita.",
+   "at": 31.812,
+   "dur": 3.318,
+   "bubble": {
+    "text": "¡TODO!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Se quedó dormida en la barca y él no se atrevió a despertarla.",
-   "at": 25.025,
-   "dur": 3.29
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "¿Y lo de la subasta?",
-   "at": 28.845,
-   "dur": 1.058,
-   "to": "carmen",
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Ramón dice que la subastaba igual. Pero nadie ha pujado.",
-   "at": 30.083,
-   "dur": 3.182,
+   "text": "Yo le robo las migas a ese hombre a diario... y a mí ni una flor.",
+   "at": 35.31,
+   "dur": 3.273,
    "bubble": {
-    "text": "¡CERO EUROS!",
-    "over": "carmen"
+    "text": "¡NI UNA!",
+    "over": "pepe"
    },
    "react": [
-    "mari",
-    "lola"
+    "paco",
+    "rosi"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pujado por la suegra de Ramón?",
-  "at": 33.645
+  "text": "¿Tú le llevarías flores a la gaviota?",
+  "at": 38.963
  },
- "duration": 37.16
+ "duration": 42.17
 }
