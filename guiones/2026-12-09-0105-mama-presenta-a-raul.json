@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Mamá escribe: «Os presento a Raúl. Desde hoy vive en casa»",
+  "group": "Familia Ortiz Ruano 🏡",
+  "theme": "menta",
+  "members": [
+    {"name": "Mamá", "color": "#d1495b", "voz": "mujer"},
+    {"name": "Nuria", "color": "#7a4fd1", "voz": "chica"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Papá", "color": "#1f8f6a", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 10:12. Mamá escribe en el grupo de la familia. Y nada vuelve a ser igual."},
+    {"who": "Mamá", "text": "Hijos, os presento a Raúl. Desde hoy vive en casa con nosotros."},
+    {"who": "Nuria", "text": "¿Cómo que Raúl? ¿Qué Raúl? ¿Papá lo sabe?", "react": ["Dani"]},
+    {"who": "Mamá", "text": "Raúl duerme en el salón. Y por las noches se pasea solito."},
+    {"who": "Dani", "text": "Mamá, ¿y cuántos años tiene ese señor?"},
+    {"who": "Mamá", "text": "Es jovencito. Calladito, trabajador, y me deja el suelo que da gusto."},
+    {"who": "Nuria", "mode": "deleted", "text": "Lo sabía. La vecina del cuarto ya me lo dijo."},
+    {"who": "Dani", "mode": "shout", "text": "¡¡PAPÁ, CONTESTA, QUE MAMÁ HA METIDO A UN HOMBRE EN CASA!!", "react": ["Nuria"]},
+    {"who": "Papá", "text": "Tranquilos. Raúl es la aspiradora robot. Se la regaló vuestra tía."},
+    {"who": "Papá", "text": "Lleva toda la mañana persiguiéndome por el pasillo.", "react": ["Nuria"]},
+    {"who": "Mamá", "text": "Y por lo menos Raúl viene a verme todos los días. No como otros."}
+  ],
+  "outro": "¿Tu madre también le pone nombre a los electrodomésticos?"
+}
