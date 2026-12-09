@@ -1,5 +1,5 @@
 {
- "title": "El hámster de clase vuelve del finde… y es OTRO 🐹",
+ "title": "El abuelo escribe en el grupo: «Este año cuento el secreto» 🎄",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, siete y cuarto. El grupo de clase echa humo.",
+   "text": "Hoy, diez y cuarto de la noche. El abuelo escribe en el grupo. Por primera vez en su vida.",
    "at": 0.35,
-   "dur": 2.901
+   "dur": 4.651
   },
   {
-   "who": "Amparo",
+   "who": "Abuelo Ginés",
    "mode": "normal",
-   "text": "Begoña, el hámster que ha vuelto de tu casa es otro. Lo dice mi nieta.",
-   "at": 3.981,
-   "dur": 4.056
+   "text": "En la cena de Nochebuena voy a contar el secreto de esta familia.",
+   "at": 5.731,
+   "dur": 3.934
   },
   {
-   "who": "Txema",
+   "who": "Javi",
    "mode": "normal",
-   "text": "¿Cómo que otro? Si todos los hámsteres son iguales.",
-   "at": 8.768,
-   "dur": 2.701
-  },
-  {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "Bolita era marrón. Este es blanco. Y gordo. Y mira raro.",
-   "at": 12.199,
-   "dur": 3.207,
+   "text": "Abuelo, ¿quién te ha enseñado a escribir aquí?",
+   "at": 10.395,
+   "dur": 2.263,
    "react": [
-    "Txema"
+    "Nuria"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "Papá, ¿qué secreto? Me estás asustando.",
+   "at": 13.388,
+   "dur": 2.176
+  },
+  {
+   "who": "Tía Reme",
    "mode": "deleted",
-   "text": "Os juro que lo he cuidado como a un hijo.",
-   "at": 16.136,
-   "dur": 2.005
+   "text": "Ginés, juramos no decirlo nunca.",
+   "at": 16.294,
+   "dur": 2.103
   },
   {
-   "who": "Txema",
+   "who": "Javi",
    "mode": "normal",
-   "text": "Begoña, el sábado te vi en la tienda de animales. Con gafas de sol.",
-   "at": 18.871,
-   "dur": 3.737
+   "text": "Lo he leído, tía Reme. ¿Tenemos un primo en Argentina o qué?",
+   "at": 19.127,
+   "dur": 3.085
   },
   {
-   "who": "Amparo",
+   "who": "Abuelo Ginés",
    "mode": "normal",
-   "text": "Se le murió y lo ha cambiado. Como en las películas.",
-   "at": 23.337,
-   "dur": 2.736
+   "text": "Peor. Es sobre el turrón de la abuela.",
+   "at": 22.942,
+   "dur": 2.057
   },
   {
-   "who": "Txema",
+   "who": "Nuria",
    "mode": "shout",
-   "text": "¡¡Begoña, confiesa ya, que los niños hacen preguntas!!",
-   "at": 26.953,
-   "dur": 2.923,
+   "text": "¡¡¿El turrón de mamá no lo hacía mamá?!!",
+   "at": 25.879,
+   "dur": 1.92,
    "react": [
-    "Amparo"
+    "Javi"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Abuelo Ginés",
    "mode": "normal",
-   "text": "Vale. Bolita no ha muerto. Bolita ha tenido nueve crías en mi salón.",
-   "at": 30.606,
-   "dur": 3.627,
+   "text": "Cuarenta Navidades comprándolo en la tienda del pueblo. Y quitándole la etiqueta.",
+   "at": 28.529,
+   "dur": 4.61
+  },
+  {
+   "who": "Tía Reme",
+   "mode": "normal",
+   "text": "Y la tienda del pueblo... era mía. Le hacía precio de hermana.",
+   "at": 33.869,
+   "dur": 3.478,
    "react": [
-    "Amparo",
-    "Txema"
+    "Nuria",
+    "Javi"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Tía Reme",
    "mode": "normal",
-   "text": "Y el blanco es el padre. Es el hámster de tercero A.",
-   "at": 34.962,
-   "dur": 2.873
-  },
-  {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "Ahora entiendo por qué la profe de tercero A ya no me saluda.",
-   "at": 38.565,
-   "dur": 3.392
+   "text": "Este año os lo dejo a doce euros la tableta. Por ser familia.",
+   "at": 38.077,
+   "dur": 3.76
   }
  ],
  "outro": {
-  "text": "¿Tú te quedarías una cría de Bolita?",
-  "at": 42.337
+  "text": "¿Tú le perdonarías el turrón a la abuela?",
+  "at": 42.217
  },
- "duration": 45.61,
- "group": "Familias 3ºB 🏫",
- "theme": "noche",
+ "duration": 45.72,
+ "group": "Familia Navarro 🎄",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Amparo",
+   "name": "Abuelo Ginés",
+   "color": "#2d7be0",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Nuria",
    "color": "#e0457a",
-   "voz": "abuela"
-  },
-  {
-   "name": "Txema",
-   "color": "#1f8f6a",
-   "voz": "hombre"
-  },
-  {
-   "name": "Begoña",
-   "color": "#d98a1c",
    "voz": "mujer"
+  },
+  {
+   "name": "Javi",
+   "color": "#1f8f6a",
+   "voz": "chico"
+  },
+  {
+   "name": "Tía Reme",
+   "color": "#8a4fd0",
+   "voz": "abuela"
   }
  ]
 }
