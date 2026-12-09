@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Las camisetas del equipo dicen «PILI, VUELVE»… ¿quién las pagó?",
+  "group": "Padres Alevín B · CD Rivera ⚽",
+  "theme": "chicle",
+  "members": [
+    {"name": "Yoli", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Germán", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Pili", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 21:40. El grupo de padres del alevín explota. Por unas camisetas."},
+    {"who": "Yoli", "text": "¿Habéis visto las camisetas nuevas? En el pecho pone: «PILI, VUELVE»."},
+    {"who": "Germán", "text": "Alguien las ha pagado. Doscientos euros. Y nadie dice quién."},
+    {"who": "Yoli", "text": "Pili es la del bar, que se fue en verano. Blanco y en botella."},
+    {"who": "Germán", "text": "Pues ha sido el míster. Lleva semanas tomando cañas allí solo."},
+    {"who": "Yoli", "text": "O tu cuñado, Germán. Que ahora va con colonia a los partidos."},
+    {"who": "Germán", "mode": "shout", "text": "¡¡MI CUÑADO NO TIENE NI PARA ESPINILLERAS!!", "react": ["Yoli"]},
+    {"who": "Pili", "text": "Hola. Soy Pili. Me ha añadido al grupo el hijo de Yoli."},
+    {"who": "Pili", "text": "No soy la del bar. Soy la entrenadora del año pasado."},
+    {"who": "Pili", "text": "Las camisetas las han pagado ellos. Con la tómbola. Quieren que vuelva.", "react": ["Germán", "Yoli"]},
+    {"who": "Pili", "text": "Y vuelvo. Pero Germán, tú a la grada. Gritas más que juega tu hijo."}
+  ],
+  "outro": "¿Tú habrías vuelto al equipo?"
+}
