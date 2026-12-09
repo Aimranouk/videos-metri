@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Don Celestino tira aviones de papel desde la torre: «3», «2», «1»…",
+  "mood": "manana",
+  "barrio": "las-torres",
+  "cast": ["lola", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Lleva tres mañanas tirando aviones de papel desde la torre. Y hoy toca el último."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari… cada avión de don Celestino trae un número. Tres, dos, uno…", "bubble": "¡CUENTA ATRÁS!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Eso es una boda. Se declara a la del campanario cuando llegue a cero."},
+    {"who": "carmen", "to": "mari", "text": "¿Boda? Ese hombre se va. Ayer subió una caja de herramientas enorme."},
+    {"who": "lola", "text": "Herramientas, cuenta atrás, de madrugada… eso no es amor. Eso es un plan."},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen… dicen que el del tercero oyó taladrar dentro de la torre.", "bubble": "¡TALADRA!", "react": ["carmen"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que don Celestino va a echar la torre abajo cuando llegue a cero!!", "bubble": "¡LA TORRE!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Esta mañana cae el último avión. Lola lo abre con el pico."},
+    {"who": "lola", "text": "Pone: «Cero. Hoy pongo los pinchos antipalomas. Adiós, cotorras»."},
+    {"who": "mari", "text": "Los aviones eran para nosotras. Y las herramientas… para los pinchos."},
+    {"who": "carmen", "text": "Pues me mudo al tejado de enfrente. ¿Alguien sabe si allí hay chisme?"}
+  ],
+  "outro": "¿Tú también habrías pensado que tiraba la torre?"
+}
