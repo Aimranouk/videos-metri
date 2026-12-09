@@ -1,5 +1,5 @@
 {
- "title": "Alguien se come los tápers de la oficina… y hay vídeo 🍱",
+ "title": "Roban la calabaza gigante del huerto… y Charo borra mensajes 🎃",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 8:03. Alguien escribe en el grupo de la oficina: «Tengo que confesar algo».",
+   "text": "Domingo, ocho y doce. Mensaje urgente en el grupo del huerto.",
    "at": 0.35,
-   "dur": 5.052
+   "dur": 3.52
   },
   {
-   "who": "Noelia",
+   "who": "Fernando",
    "mode": "normal",
-   "text": "Chicos, tengo que confesar algo. Es sobre los tápers que desaparecen del frigo.",
-   "at": 6.132,
-   "dur": 4.151
+   "text": "Han robado mi calabaza gigante. Cuarenta kilos. La del concurso.",
+   "at": 4.6,
+   "dur": 3.931
   },
   {
-   "who": "Iñaki",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "¿Mis lentejas? ¿Las que me hace mi madre los domingos?",
-   "at": 11.013,
-   "dur": 2.852
-  },
-  {
-   "who": "Remedios",
-   "mode": "normal",
-   "text": "Y mi tortilla de patata. Tres semanas seguidas, Noelia.",
-   "at": 14.595,
-   "dur": 3.029
-  },
-  {
-   "who": "Iñaki",
-   "mode": "deleted",
-   "text": "Yo siempre he dicho que es la de recursos humanos.",
-   "at": 18.354,
-   "dur": 2.837
-  },
-  {
-   "who": "Noelia",
-   "mode": "normal",
-   "text": "No he sido yo. Pero puse una cámara en la cocina.",
-   "at": 21.922,
-   "dur": 2.468
-  },
-  {
-   "who": "Noelia",
-   "mode": "normal",
-   "text": "Llega a las siete de la mañana. En pijama. Y se lo come de pie.",
-   "at": 25.12,
-   "dur": 3.064
-  },
-  {
-   "who": "Remedios",
-   "mode": "shout",
-   "text": "¡¡Que hay alguien durmiendo escondido en la oficina!!",
-   "at": 29.064,
-   "dur": 2.475,
+   "text": "Yo anoche vi a Charo con una carretilla. A las dos de la mañana.",
+   "at": 9.261,
+   "dur": 3.207,
    "react": [
-    "Iñaki"
+    "Fernando"
    ]
   },
   {
-   "who": "Noelia",
-   "mode": "normal",
-   "text": "Peor. Va con los ojos cerrados. Iñaki, ¿tu pijama es de dinosaurios?",
-   "at": 32.268,
-   "dur": 3.663
+   "who": "Charo",
+   "mode": "deleted",
+   "text": "No es lo que parece, de verdad.",
+   "at": 13.198,
+   "dur": 1.672
   },
   {
-   "who": "Iñaki",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Vivo en el portal de al lado. Y soy sonámbulo desde pequeño.",
-   "at": 36.661,
-   "dur": 3.338
+   "text": "Charo... ¿por qué borras mensajes? 👀",
+   "at": 15.599,
+   "dur": 1.981
   },
   {
-   "who": "Remedios",
+   "who": "Fernando",
    "mode": "normal",
-   "text": "O sea, que te has robado tus propias lentejas.",
-   "at": 40.729,
-   "dur": 2.475
+   "text": "El concurso es el sábado. Y Charo quedó segunda el año pasado.",
+   "at": 18.311,
+   "dur": 3.984
   },
   {
-   "who": "Iñaki",
+   "who": "Fernando",
+   "mode": "shout",
+   "text": "¡¡Charo, devuelve mi calabaza o te echo del huerto!!",
+   "at": 23.174,
+   "dur": 2.963,
+   "react": [
+    "Lucía"
+   ]
+  },
+  {
+   "who": "Charo",
    "mode": "normal",
-   "text": "Y tu tortilla. Por eso llego siempre el primero… y sin hambre.",
-   "at": 43.933,
-   "dur": 3.392
+   "text": "Fernando, la carretilla la empujaba yo. Pero dentro ibas tú.",
+   "at": 26.868,
+   "dur": 3.281
+  },
+  {
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Abrazado a la calabaza. En pijama. Dormido. Llamándola «mi reina».",
+   "at": 30.879,
+   "dur": 3.477,
+   "react": [
+    "Lucía",
+    "Fernando"
+   ]
+  },
+  {
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Te dejé en tu portal con ella. Borré porque me daba vergüenza ajena.",
+   "at": 35.086,
+   "dur": 3.707
+  },
+  {
+   "who": "Fernando",
+   "mode": "deleted",
+   "text": "Encontrada. En mi bañera. Con el gorro de dormir puesto.",
+   "at": 39.523,
+   "dur": 3.275
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "Fernando, que ya lo hemos leído. Manda foto de tu reina.",
+   "at": 43.528,
+   "dur": 2.922
   }
  ],
  "outro": {
-  "text": "¿Qué le harías pagar a Iñaki?",
-  "at": 47.705
+  "text": "¿Tú habrías empujado la carretilla de Fernando?",
+  "at": 46.83
  },
- "duration": 50.61,
- "group": "Contabilidad · 2ª planta 📊",
- "theme": "menta",
+ "duration": 50.68,
+ "group": "Huerto Urbano Las Moreras 🥕",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Noelia",
-   "color": "#d9480f",
+   "name": "Fernando",
+   "color": "#c0571f",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Lucía",
+   "color": "#2d7be0",
    "voz": "chica"
   },
   {
-   "name": "Iñaki",
-   "color": "#1c7ed6",
-   "voz": "hombre"
-  },
-  {
-   "name": "Remedios",
-   "color": "#9c36b5",
+   "name": "Charo",
+   "color": "#8e44ad",
    "voz": "mujer"
   }
  ]
