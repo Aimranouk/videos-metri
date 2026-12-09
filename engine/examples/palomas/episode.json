@@ -1,130 +1,123 @@
 {
- "title": "El estibador llora cada noche junto al contenedor 47",
+ "title": "Don Celestino tira aviones de papel desde la torre: «3», «2», «1»…",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "toni",
-  "pepe"
+  "lola",
+  "mari",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las doce, el estibador Ramiro llora abrazado al contenedor cuarenta y siete.",
+   "text": "Lleva tres mañanas tirando aviones de papel desde la torre. Y hoy toca el último.",
    "at": 0.35,
-   "dur": 4.995
+   "dur": 4.48
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe… anoche le oí hablarle al contenedor. Le decía: «te echo de menos».",
-   "at": 5.875,
-   "dur": 3.901,
-   "to": "pepe",
+   "text": "Mari… cada avión de don Celestino trae un número. Tres, dos, uno…",
+   "at": 5.36,
+   "dur": 3.724,
+   "to": "mari",
    "bubble": {
-    "text": "¡LE HABLA!",
-    "over": "pepe"
+    "text": "¡CUENTA ATRÁS!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿A una caja de hierro? Eso no es pena. Ahí dentro hay alguien.",
-   "at": 9.955,
-   "dur": 3.19,
-   "to": "toni"
+   "text": "Eso es una boda. Se declara a la del campanario cuando llegue a cero.",
+   "at": 9.264,
+   "dur": 3.213,
+   "to": "lola"
   },
   {
-   "who": "pepe",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Boda? Ese hombre se va. Ayer subió una caja de herramientas enorme.",
+   "at": 12.657,
+   "dur": 3.74,
+   "to": "mari"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Herramientas, cuenta atrás, de madrugada… eso no es amor. Eso es un plan.",
+   "at": 16.577,
+   "dur": 3.624
+  },
+  {
+   "who": "mari",
    "mode": "whisper",
-   "text": "Paco… Ramiro tiene a alguien escondido en el contenedor cuarenta y siete.",
-   "at": 13.675,
-   "dur": 4.089,
-   "to": "paco",
+   "text": "Carmen… dicen que el del tercero oyó taladrar dentro de la torre.",
+   "at": 20.731,
+   "dur": 3.217,
+   "to": "carmen",
    "bubble": {
-    "text": "¡ESCONDIDO!",
-    "over": "paco"
+    "text": "¡TALADRA!",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y yo le oí decir: «mañana te vas lejos, y yo aquí sin ti».",
-   "at": 17.944,
-   "dur": 3.174,
-   "to": "toni"
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "El contenedor sale mañana para Noruega. Lo pone en el papel de la puerta.",
-   "at": 21.298,
-   "dur": 3.919
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "De noche, llorando, rumbo a Noruega… eso es un amor prohibido.",
-   "at": 25.397,
-   "dur": 3.292
-  },
-  {
-   "who": "paco",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que Ramiro manda a su novia secreta a Noruega en un contenedor!!",
-   "at": 29.019,
-   "dur": 3.22,
+   "text": "¡¡Que don Celestino va a echar la torre abajo cuando llegue a cero!!",
+   "at": 24.278,
+   "dur": 3.485,
    "bubble": {
-    "text": "¡A NORUEGA!",
-    "over": "paco"
+    "text": "¡LA TORRE!",
+    "over": "carmen"
    },
    "react": [
-    "toni",
-    "pepe"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, las tres palomas se cuelan por la rendija del contenedor.",
-   "at": 32.42,
-   "dur": 3.861
+   "text": "Esta mañana cae el último avión. Lola lo abre con el pico.",
+   "at": 27.943,
+   "dur": 3.243
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Cebollas. Veinte toneladas. Ramiro es el cocinero de la cantina del puerto.",
-   "at": 36.461,
-   "dur": 3.993
+   "text": "Pone: «Cero. Hoy pongo los pinchos antipalomas. Adiós, cotorras».",
+   "at": 31.366,
+   "dur": 3.193
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Llora por pelarlas. Y lo de «te echo de menos»… dice que las de Noruega no pican igual.",
-   "at": 40.634,
-   "dur": 4.521
+   "text": "Los aviones eran para nosotras. Y las herramientas… para los pinchos.",
+   "at": 34.739,
+   "dur": 3.323
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues ahora el que llora soy yo. Me he quedado dentro… y zarpa en cinco minutos.",
-   "at": 45.335,
-   "dur": 4.067
+   "text": "Pues me mudo al tejado de enfrente. ¿Alguien sabe si allí hay chisme?",
+   "at": 38.243,
+   "dur": 3.847
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado lo peor de Ramiro?",
-  "at": 49.781
+  "text": "¿Tú también habrías pensado que tiraba la torre?",
+  "at": 42.47
  },
- "duration": 53.39
+ "duration": 46.23
 }
