@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del 9 apaga sus luces de Navidad y cuelga: «Este año, venganza»",
+  "mood": "noche",
+  "barrio": "la-urba",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En la urba nadie sabía lo del número nueve… hasta esta noche."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari… el del nueve ha apagado todas sus luces de Navidad.", "bubble": "¡APAGADAS!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "¿El del nueve? ¡Si cada año le gana al del once!"},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Y ha colgado un cartel en la valla: «Este año, venganza».", "bubble": "¡VENGANZA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Veinte años de guerra de luces con el del once. Esto acaba fatal."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Dicen que ha comprado un cable gordo como una manguera.", "bubble": "¡UN CABLE!", "react": ["lola", "paco"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que se ha ido la luz en toda la urba!!", "bubble": "¡APAGÓN!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Y de repente, las dos casas se encienden a la vez. Con un solo cable."},
+    {"who": "lola", "to": "mari", "text": "Pone «Feliz Navidad» de una casa a la otra… ¿Se han hecho amigos?"},
+    {"who": "mari", "mode": "whisper", "to": "lola", "text": "Qué va. El nueve y el once son del mismo señor. Compite contra sí mismo.", "bubble": "¡ÉL SOLO!", "react": ["lola", "paco"]},
+    {"who": "paco", "text": "Pues este año voto al nueve. Que el reno del once está cojo."}
+  ],
+  "outro": "¿Tú a qué casa le darías el premio?"
+}
