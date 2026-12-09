@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "¿Quién duerme en la habitación vacía del piso? 🛏️",
+  "group": "Piso Almendro 4ºD 🔑",
+  "theme": "noche",
+  "members": [
+    {"name": "Irene", "color": "#e0457a", "voz": "chica"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Bea", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Papá de Óscar", "color": "#d98a1c", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, dos y catorce de la madrugada. En este piso compartido vive alguien más."},
+    {"who": "Irene", "text": "Chicos. La habitación del fondo lleva vacía desde agosto. ¿Verdad?"},
+    {"who": "Irene", "text": "Pues la cama está deshecha. Y hay una taza de cacao caliente.", "react": ["Bea"]},
+    {"who": "Bea", "text": "Y en la puerta hay unas zapatillas de cuadros. Talla cuarenta y cinco."},
+    {"who": "Óscar", "text": "Qué raro, ¿eh? Yo no he visto nada. Nada de nada."},
+    {"who": "Bea", "text": "En la almohada hay pelos blancos. Y huele a colonia de señor."},
+    {"who": "Irene", "text": "Y ahora mismo se oye roncar al otro lado de la pared."},
+    {"who": "Bea", "mode": "shout", "text": "¡¡HAY UN SEÑOR VIVIENDO EN NUESTRA CASA!!", "react": ["Irene"]},
+    {"who": "Óscar", "mode": "deleted", "text": "Vale. Es mi padre. Vino a pasar un finde en octubre."},
+    {"who": "Papá de Óscar", "text": "Buenas noches, chicas. Mañana hago lentejas para todos.", "react": ["Bea"]},
+    {"who": "Papá de Óscar", "text": "Y por cierto: el que ronca es Óscar. Lo tengo grabado."}
+  ],
+  "outro": "¿Tú te quedarías con el padre de Óscar de compañero de piso?"
+}
