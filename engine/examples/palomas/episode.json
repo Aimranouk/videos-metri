@@ -1,162 +1,166 @@
 {
- "title": "El del traje espera con rosas en el paseo… cada mañana 🌹",
+ "title": "Aparece un sofá en el descampado… y cada noche se sienta alguien 🛋️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "rosi",
-  "pepe"
+  "lola",
+  "mari",
+  "toni"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el paseo sabía lo del señor del ramo... hasta hoy.",
+   "text": "Este sofá lleva tres noches en el descampado. Y nadie sabe de quién es.",
    "at": 0.35,
-   "dur": 3.109
+   "dur": 4.075
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi, el del traje lleva tres semanas aquí. Cada mañana, con rosas.",
-   "at": 3.989,
-   "dur": 3.75,
-   "to": "rosi",
+   "text": "Mari, anoche se sentó el del quinto. Solo. Sonriendo a oscuras.",
+   "at": 4.955,
+   "dur": 3.326,
+   "to": "mari",
    "bubble": {
-    "text": "¡ROSAS!",
-    "over": "rosi"
+    "text": "¡SONRIENDO!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Lo he investigado. Una novia lo dejó plantado en ese banco hace treinta años.",
-   "at": 7.919,
-   "dur": 4.241,
-   "to": "pepe",
+   "text": "Pues yo digo que es una cita secreta. El sofá es la señal.",
+   "at": 8.46,
+   "dur": 3.082,
+   "to": "toni",
    "bubble": {
-    "text": "¡PLANTADO!",
-    "over": "pepe"
+    "text": "¡CITA!",
+    "over": "toni"
    },
    "react": [
-    "pepe"
+    "toni"
    ]
   },
   {
-   "who": "pepe",
+   "who": "toni",
+   "mode": "normal",
+   "text": "¿Cita? Anteanoche vino la del kiosco... con dos copas y una vela.",
+   "at": 11.723,
+   "dur": 3.298,
+   "to": "lola",
+   "bubble": {
+    "text": "¡DOS COPAS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¡Y hoy ha llegado el portero con manta, termo y pantuflas!",
+   "at": 15.201,
+   "dur": 2.799,
+   "bubble": {
+    "text": "¡PANTUFLAS!",
+    "over": "lola"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "mari",
    "mode": "whisper",
-   "text": "Y dicen que ella prometió volver... en barco.",
-   "at": 12.69,
-   "dur": 2.538,
-   "to": "paco",
+   "text": "Tres vecinos, un sofá... Esto es un triángulo amoroso. O peor.",
+   "at": 18.53,
+   "dur": 3.132,
+   "to": "toni",
    "bubble": {
-    "text": "¡EN BARCO!",
-    "over": "paco"
+    "text": "¡TRIÁNGULO!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues hoy se ha echado colonia. Media botella. Huele desde el puerto.",
-   "at": 15.408,
-   "dur": 3.541,
-   "to": "rosi",
+   "text": "¡Mirad! Están llegando los tres a la vez...",
+   "at": 21.843,
+   "dur": 2.17,
    "bubble": {
-    "text": "¡COLONIA!",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¡Mirad! Se levanta, se arrodilla... y saca una cajita.",
-   "at": 19.129,
-   "dur": 2.771,
-   "bubble": {
-    "text": "¡UNA CAJITA!",
-    "over": "rosi"
+    "text": "¡LOS TRES!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "pepe"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que se está declarando... a una GAVIOTA!!",
-   "at": 22.23,
-   "dur": 2.143,
+   "text": "¡¡Que los tres juran que el sofá es SUYO!!",
+   "at": 24.342,
+   "dur": 1.904,
    "bubble": {
-    "text": "¡¿GAVIOTA?!",
-    "over": "pepe"
+    "text": "¡ES MÍO!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "rosi"
+    "mari",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "No había novia. La gaviota le robaba el desayuno cada mañana.",
-   "at": 24.553,
-   "dur": 3.47
+   "text": "No era amor. Era el único rincón del barrio con el wifi gratis del gimnasio nuevo.",
+   "at": 26.426,
+   "dur": 4.313
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "En la cajita había un bocadillo de calamares. Una ofrenda de paz.",
-   "at": 28.203,
-   "dur": 3.429,
-   "to": "rosi",
+   "text": "La del kiosco veía su serie. El portero, el fútbol. Y el del quinto, gatitos.",
+   "at": 30.919,
+   "dur": 3.913,
+   "to": "lola",
    "bubble": {
-    "text": "¡PAZ!",
-    "over": "rosi"
+    "text": "¡GATITOS!",
+    "over": "lola"
    }
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y la gaviota se ha llevado el bocadillo, las rosas y la cajita.",
-   "at": 31.812,
-   "dur": 3.318,
+   "text": "Lo peor es la contraseña del wifi: fuera palomas, todo junto.",
+   "at": 35.012,
+   "dur": 3.344,
    "bubble": {
-    "text": "¡TODO!",
-    "over": "rosi"
+    "text": "¡QUÉ FALTA!",
+    "over": "toni"
    },
    "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Yo le robo las migas a ese hombre a diario... y a mí ni una flor.",
-   "at": 35.31,
-   "dur": 3.273,
-   "bubble": {
-    "text": "¡NI UNA!",
-    "over": "pepe"
-   },
-   "react": [
-    "paco",
-    "rosi"
+    "lola",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú le llevarías flores a la gaviota?",
-  "at": 38.963
+  "text": "¿Tú te sentarías en el sofá del descampado?",
+  "at": 38.735
  },
- "duration": 42.17
+ "duration": 42.41
 }
