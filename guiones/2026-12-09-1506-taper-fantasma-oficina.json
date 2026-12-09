@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien se come los tápers de la oficina… y hay vídeo 🍱",
+  "group": "Contabilidad · 2ª planta 📊",
+  "theme": "menta",
+  "members": [
+    {"name": "Noelia", "color": "#d9480f", "voz": "chica"},
+    {"name": "Iñaki", "color": "#1c7ed6", "voz": "hombre"},
+    {"name": "Remedios", "color": "#9c36b5", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 8:03. Alguien escribe en el grupo de la oficina: «Tengo que confesar algo»."},
+    {"who": "Noelia", "text": "Chicos, tengo que confesar algo. Es sobre los tápers que desaparecen del frigo."},
+    {"who": "Iñaki", "text": "¿Mis lentejas? ¿Las que me hace mi madre los domingos?"},
+    {"who": "Remedios", "text": "Y mi tortilla de patata. Tres semanas seguidas, Noelia."},
+    {"who": "Iñaki", "mode": "deleted", "text": "Yo siempre he dicho que es la de recursos humanos."},
+    {"who": "Noelia", "text": "No he sido yo. Pero puse una cámara en la cocina."},
+    {"who": "Noelia", "text": "Llega a las siete de la mañana. En pijama. Y se lo come de pie."},
+    {"who": "Remedios", "mode": "shout", "text": "¡¡Que hay alguien durmiendo escondido en la oficina!!", "react": ["Iñaki"]},
+    {"who": "Noelia", "text": "Peor. Va con los ojos cerrados. Iñaki, ¿tu pijama es de dinosaurios?"},
+    {"who": "Iñaki", "text": "Vivo en el portal de al lado. Y soy sonámbulo desde pequeño."},
+    {"who": "Remedios", "text": "O sea, que te has robado tus propias lentejas."},
+    {"who": "Iñaki", "text": "Y tu tortilla. Por eso llego siempre el primero… y sin hambre."}
+  ],
+  "outro": "¿Qué le harías pagar a Iñaki?"
+}
