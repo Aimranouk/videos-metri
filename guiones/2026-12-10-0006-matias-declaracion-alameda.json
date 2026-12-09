@@ -1,0 +1,104 @@
+{
+  "format": "palomas",
+  "title": "Don Matías ensaya una declaración de amor en la alameda 💌",
+  "mood": "manana",
+  "barrio": "la-alameda",
+  "cast": [
+    "lola",
+    "mari",
+    "carmen"
+  ],
+  "lines": [
+    {
+      "who": "narrador",
+      "text": "Don Matías, setenta y nueve años, viudo. Cada mañana se declara a un banco vacío."
+    },
+    {
+      "who": "lola",
+      "to": "mari",
+      "mode": "whisper",
+      "text": "Mari... hoy ha dicho: desde que te vi en la verbena, no duermo.",
+      "bubble": "¡NO DUERME!",
+      "react": [
+        "mari"
+      ]
+    },
+    {
+      "who": "mari",
+      "to": "carmen",
+      "text": "Eso es para la Herminia, la del estanco. Seguro. Bailaron en agosto.",
+      "bubble": "¡HERMINIA!",
+      "react": [
+        "carmen"
+      ]
+    },
+    {
+      "who": "carmen",
+      "to": "lola",
+      "text": "Pues ayer se compró colonia. Y se peinó con raya. ¡Con raya!",
+      "bubble": "¡CON RAYA!",
+      "react": [
+        "lola",
+        "mari"
+      ]
+    },
+    {
+      "who": "lola",
+      "text": "Y lleva una cajita en el bolsillo. Pequeña. De terciopelo.",
+      "bubble": "¡UN ANILLO!",
+      "react": [
+        "mari",
+        "carmen"
+      ]
+    },
+    {
+      "who": "mari",
+      "to": "carmen",
+      "mode": "whisper",
+      "text": "Me han dicho que el sábado viene todo el pueblo a verlo.",
+      "bubble": "¡TODO EL PUEBLO!",
+      "react": [
+        "carmen"
+      ]
+    },
+    {
+      "who": "carmen",
+      "mode": "shout",
+      "text": "¡¡Que se le declara a la Herminia en la alameda delante de todos!!",
+      "bubble": "¡BOMBAZO!",
+      "react": [
+        "lola",
+        "mari"
+      ]
+    },
+    {
+      "who": "narrador",
+      "text": "El sábado había sillas, cartel y la banda del pueblo. Era la función de teatro."
+    },
+    {
+      "who": "lola",
+      "to": "mari",
+      "text": "¿Teatro? ¿Y la cajita de terciopelo?",
+      "bubble": "¿Y LA CAJA?"
+    },
+    {
+      "who": "mari",
+      "text": "Caramelos para la garganta. Para no quedarse afónico en el tercer acto.",
+      "bubble": "¡CARAMELOS!",
+      "react": [
+        "lola",
+        "carmen"
+      ]
+    },
+    {
+      "who": "carmen",
+      "text": "Y la amada era la Herminia. Le dijo que no... y eso no venía en el guion.",
+      "bubble": "¡CALABAZAS!",
+      "react": [
+        "lola",
+        "mari"
+      ]
+    }
+  ],
+  "outro": "¿Tú habrías ido a ver la función de Don Matías?"
+}
