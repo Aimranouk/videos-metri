@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Maruja canta bingo seis viernes seguidos… y Conchi investiga 🎱",
+  "group": "Bingo de los Viernes · Hogar del Jubilado 🎱",
+  "theme": "cielo",
+  "members": [
+    {"name": "Conchi", "color": "#d9480f", "voz": "mujer"},
+    {"name": "Rafa", "color": "#5f3dc4", "voz": "chico"},
+    {"name": "Maruja", "color": "#0b7285", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 22:15. En el grupo del bingo empieza una investigación en toda regla."},
+    {"who": "Conchi", "text": "Señoras, Maruja ha cantado bingo seis viernes seguidos. Seis. Esto no es suerte."},
+    {"who": "Conchi", "text": "Prueba uno: marca el número antes de que Rafa lo cante."},
+    {"who": "Rafa", "text": "Conchi, que yo solo saco las bolas. A mí no me metáis en líos."},
+    {"who": "Conchi", "text": "Prueba dos: Rafa es su sobrino. Prueba tres: lleva algo en la oreja."},
+    {"who": "Conchi", "mode": "shout", "text": "¡¡LLEVA UN PINGANILLO Y SU SOBRINO LE DICTA LAS BOLAS!!", "react": ["Rafa"]},
+    {"who": "Rafa", "text": "¡Que es el audífono, Conchi! Y yo no veo las bolas hasta que salen."},
+    {"who": "Maruja", "text": "Conchi, hija. El audífono lo apago los viernes. Para no oírte."},
+    {"who": "Maruja", "text": "Gano porque juego doce cartones a la vez. Vosotras, dos y hablando.", "react": ["Conchi", "Rafa"]},
+    {"who": "Conchi", "mode": "deleted", "text": "Pues que le hagan un control antidopaje."},
+    {"who": "Maruja", "text": "Y tú, Conchi, si investigaras menos, igual cantabas línea algún viernes."}
+  ],
+  "outro": "¿Tú también habrías sospechado de Maruja?"
+}
