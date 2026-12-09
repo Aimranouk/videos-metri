@@ -1,5 +1,5 @@
 {
- "title": "El monitor del gym escribe: «Lo de Encarni ya no tiene arreglo» 💪",
+ "title": "Quique vuelve tras 20 años… y dicen que ha comprado el instituto",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,123 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 6:02 de la mañana. El monitor del gimnasio manda un mensaje que lo cambia todo.",
+   "text": "Veinte años sin escribir nadie. Y esta noche el grupo de la promoción explota.",
    "at": 0.35,
-   "dur": 5.138
+   "dur": 4.203
   },
   {
-   "who": "Sergio",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Chicos, mañana no vengáis a la sala. Lo de Encarni ya no tiene arreglo.",
-   "at": 6.218,
-   "dur": 4.238
+   "text": "¿Os acordáis de Quique? El que se fue en segundo sin despedirse.",
+   "at": 5.283,
+   "dur": 3.254
   },
   {
-   "who": "Puri",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "¿Cómo que no tiene arreglo? ¿Qué le ha pasado a Encarni?",
-   "at": 11.186,
-   "dur": 2.728
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Yo la vi ayer salir llorando del vestuario. Con una bolsa enorme.",
-   "at": 14.644,
-   "dur": 3.49
+   "text": "Ha vuelto al pueblo. Coche negro, traje y gafas de sol.",
+   "at": 9.266,
+   "dur": 3.065
   },
   {
    "who": "Puri",
    "mode": "normal",
-   "text": "Ay, Dios. Que se ha lesionado y no vuelve a entrenar en la vida.",
-   "at": 18.864,
-   "dur": 3.093
+   "text": "Mi cuñada dice que ha comprado el instituto. Entero.",
+   "at": 13.061,
+   "dur": 2.752,
+   "react": [
+    "Vanesa"
+   ]
   },
   {
-   "who": "Dani",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "O peor: que se ha fugado con el de spinning. Él tampoco ha venido.",
-   "at": 22.687,
-   "dur": 3.21
+   "text": "¿Y para qué quiere nadie un instituto viejo?",
+   "at": 16.543,
+   "dur": 2.201
+  },
+  {
+   "who": "Óscar",
+   "mode": "deleted",
+   "text": "Para vengarse. Le escondimos la mochila un curso entero.",
+   "at": 19.475,
+   "dur": 2.936
   },
   {
    "who": "Puri",
    "mode": "shout",
-   "text": "¡¡A ENCARNI LA HAN ECHADO DEL GIMNASIO!!",
-   "at": 26.777,
-   "dur": 2.027,
+   "text": "¡¡Y viene el sábado a la cena de antiguos alumnos!!",
+   "at": 23.291,
+   "dur": 2.598,
    "react": [
-    "Dani",
-    "Sergio"
+    "Óscar",
+    "Vanesa"
    ]
   },
   {
-   "who": "Encarni",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Buenos días a todos. Estoy aquí. Viva. Y nadie me ha echado.",
-   "at": 29.534,
-   "dur": 2.999
+   "text": "Entonces alguien escribe. Nadie sabía que Quique seguía en el grupo.",
+   "at": 26.069,
+   "dur": 3.856
   },
   {
-   "who": "Encarni",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Lo que no tiene arreglo es la máquina de remo. La partí en dos. Del tirón.",
-   "at": 33.263,
-   "dur": 3.741,
-   "react": [
-    "Puri",
-    "Dani"
-   ]
+   "text": "Hola. No he comprado nada. Soy el nuevo director.",
+   "at": 30.656,
+   "dur": 2.603
   },
   {
-   "who": "Sergio",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Y el de spinning no viene porque está de baja. Le cayó encima el asiento.",
-   "at": 37.735,
-   "dur": 4.051
+   "text": "Óscar, he encontrado tu examen de mates de dos mil seis. Recuperación el lunes.",
+   "at": 33.988,
+   "dur": 4.473
   },
   {
-   "who": "Dani",
-   "mode": "deleted",
-   "text": "Pues yo ya le había dicho a su madre lo de la fuga.",
-   "at": 42.516,
-   "dur": 2.595
-  },
-  {
-   "who": "Encarni",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Tranquilos, hoy me apunto a zumba. Ahí solo puedo romper el espejo.",
-   "at": 45.841,
-   "dur": 3.443
+   "text": "Vale. ¿Alguien sabe cómo se sale de un grupo?",
+   "at": 39.191,
+   "dur": 2.297
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado lo peor de Encarni?",
-  "at": 49.664
+  "text": "¿Tú te presentarías a la recuperación?",
+  "at": 41.868
  },
- "duration": 53.33,
- "group": "Madrugadores · Gym La Nave 💪",
- "theme": "menta",
+ "duration": 45.32,
+ "group": "Promo 2006 · IES Los Pinos 🎓",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Sergio",
-   "color": "#1971c2",
-   "voz": "hombre"
+   "name": "Vanesa",
+   "color": "#d6336c",
+   "voz": "chica"
   },
   {
-   "name": "Puri",
-   "color": "#c2255c",
-   "voz": "mujer"
-  },
-  {
-   "name": "Dani",
-   "color": "#2b8a3e",
+   "name": "Óscar",
+   "color": "#1c7ed6",
    "voz": "chico"
   },
   {
-   "name": "Encarni",
+   "name": "Puri",
    "color": "#e8590c",
-   "voz": "chica"
+   "voz": "mujer"
+  },
+  {
+   "name": "Quique",
+   "color": "#2b8a3e",
+   "voz": "hombre"
   }
  ]
 }
