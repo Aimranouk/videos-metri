@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Una grúa sube algo «con forma de persona» al ático 🏗️",
+  "group": "Vecinos Edificio Los Olmos 🏢",
+  "theme": "noche",
+  "members": [
+    {"name": "Fermina", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Julián", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Tere", "color": "#9333ea", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Sábado, 8:12. Una grúa enorme corta la calle del edificio Los Olmos."},
+    {"who": "Julián", "text": "Están subiendo algo al ático del nuevo. Envuelto en mantas. Enorme."},
+    {"who": "Tere", "text": "Lo he visto desde el balcón. Tiene forma de persona. De dos metros.", "react": ["Julián"]},
+    {"who": "Fermina", "text": "Ayer le oí por teléfono: «Mañana por fin la subo. Que no se entere la comunidad»."},
+    {"who": "Julián", "text": "Y lleva tres días sin salir de casa. Solo bajó a por cinta americana."},
+    {"who": "Tere", "mode": "deleted", "text": "Yo creo que es una novia de cera. Lo he visto en un documental."},
+    {"who": "Fermina", "mode": "shout", "text": "¡¡Que el del ático mete a una mujer por la ventana!!", "react": ["Tere", "Julián"]},
+    {"who": "narrador", "text": "Fermina sube al ático en bata. Diez minutos después, escribe."},
+    {"who": "Fermina", "text": "Es una bañera antigua con patas. La rescató del contenedor de la esquina."},
+    {"who": "Julián", "text": "¿Y por qué no quería que se enterase la comunidad?"},
+    {"who": "Fermina", "text": "Porque es MI bañera. La tiré yo en el noventa y ocho. Y ahora la quiero de vuelta."}
+  ],
+  "outro": "¿Fermina tiene derecho a recuperar su bañera?"
+}
