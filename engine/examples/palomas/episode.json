@@ -1,123 +1,137 @@
 {
- "title": "Don Celestino tira aviones de papel desde la torre: «3», «2», «1»…",
+ "title": "La del mercadillo apunta a todo el barrio en una libreta…",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "carmen"
+  "paco",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lleva tres mañanas tirando aviones de papel desde la torre. Y hoy toca el último.",
+   "text": "En el mercadillo hay una libreta. Y medio barrio está dentro.",
    "at": 0.35,
-   "dur": 4.48
+   "dur": 3.221
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari… cada avión de don Celestino trae un número. Tres, dos, uno…",
-   "at": 5.36,
-   "dur": 3.724,
-   "to": "mari",
+   "text": "Toni... la Puri del puesto de pijamas apunta nombres en una libreta.",
+   "at": 4.101,
+   "dur": 3.563,
+   "to": "toni",
    "bubble": {
-    "text": "¡CUENTA ATRÁS!",
-    "over": "mari"
+    "text": "¡NOMBRES!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Eso es una boda. Se declara a la del campanario cuando llegue a cero.",
-   "at": 9.264,
-   "dur": 3.213,
-   "to": "lola"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Boda? Ese hombre se va. Ayer subió una caja de herramientas enorme.",
-   "at": 12.657,
-   "dur": 3.74,
-   "to": "mari"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Herramientas, cuenta atrás, de madrugada… eso no es amor. Eso es un plan.",
-   "at": 16.577,
-   "dur": 3.624
-  },
-  {
-   "who": "mari",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Carmen… dicen que el del tercero oyó taladrar dentro de la torre.",
-   "at": 20.731,
-   "dur": 3.217,
-   "to": "carmen",
+   "text": "Rosi, dicen que es una lista negra. Del barrio entero.",
+   "at": 8.194,
+   "dur": 2.765,
+   "to": "rosi",
    "bubble": {
-    "text": "¡TALADRA!",
-    "over": "carmen"
+    "text": "¡LISTA NEGRA!",
+    "over": "rosi"
    },
    "react": [
-    "carmen"
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "A mí me han dicho que es policía secreta. Por eso vende pijamas.",
+   "at": 11.14,
+   "dur": 3.382,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y que lo apunta todo: quién sale, quién entra, quién no paga.",
+   "at": 14.702,
+   "dur": 3.086,
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Ayer vino un señor con traje y se llevó una página.",
+   "at": 17.967,
+   "dur": 2.841,
+   "bubble": {
+    "text": "¡CON TRAJE!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que don Celestino va a echar la torre abajo cuando llegue a cero!!",
-   "at": 24.278,
-   "dur": 3.485,
+   "text": "¡¡Que lo va a publicar en las fiestas y salimos todos!!",
+   "at": 21.139,
+   "dur": 2.589,
    "bubble": {
-    "text": "¡LA TORRE!",
-    "over": "carmen"
+    "text": "¡ESCÁNDALO!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "mari"
+    "paco",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana cae el último avión. Lola lo abre con el pico.",
-   "at": 27.943,
-   "dur": 3.243
+   "text": "Paco se cuela bajo el toldo. Y lee la libreta en voz alta.",
+   "at": 23.908,
+   "dur": 3.2
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pone: «Cero. Hoy pongo los pinchos antipalomas. Adiós, cotorras».",
-   "at": 31.366,
-   "dur": 3.193
+   "text": "Es la libreta del fiado. Lo que le debe cada uno.",
+   "at": 27.288,
+   "dur": 2.659
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "Los aviones eran para nosotras. Y las herramientas… para los pinchos.",
-   "at": 34.739,
-   "dur": 3.323
+   "text": "Rosi: tres pares de calcetines, un pijama de ositos... y catorce euros.",
+   "at": 30.127,
+   "dur": 3.879,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡ROSI!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues me mudo al tejado de enfrente. ¿Alguien sabe si allí hay chisme?",
-   "at": 38.243,
-   "dur": 3.847
+   "text": "Pues yo me cambio de mercadillo. Y de barrio. Y de cable.",
+   "at": 34.186,
+   "dur": 2.972
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado que tiraba la torre?",
-  "at": 42.47
+  "text": "¿Tú también le debes algo a la del mercadillo?",
+  "at": 37.538
  },
- "duration": 46.23
+ "duration": 41.31
 }
