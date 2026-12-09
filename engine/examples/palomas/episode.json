@@ -1,143 +1,142 @@
 {
- "title": "El chiringuito cuelga un cartel: «SE TRASPASA por 1 euro»",
+ "title": "El del 9 apaga sus luces de Navidad y cuelga: «Este año, venganza»",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "rosi",
-  "pepe",
-  "carmen"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana apareció un cartel en el chiringuito. Y la playa entera se volvió loca.",
+   "text": "En la urba nadie sabía lo del número nueve… hasta esta noche.",
    "at": 0.35,
-   "dur": 4.501
+   "dur": 3.221
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe... el chiringuito se traspasa. Por un euro.",
-   "at": 5.381,
-   "dur": 2.403,
-   "to": "pepe",
+   "text": "Mari… el del nueve ha apagado todas sus luces de Navidad.",
+   "at": 4.101,
+   "dur": 2.893,
+   "to": "mari",
    "bubble": {
-    "text": "¡UN EURO!",
-    "over": "pepe"
+    "text": "¡APAGADAS!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Eso es que Ginés está arruinado. Ni para hielo le llega.",
-   "at": 7.964,
-   "dur": 3.105,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡ARRUINADO!",
-    "over": "carmen"
-   }
+   "text": "¿El del nueve? ¡Si cada año le gana al del once!",
+   "at": 7.175,
+   "dur": 2.148,
+   "to": "lola"
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Arruinado no. Le ha tocado algo gordo y se larga.",
-   "at": 11.599,
-   "dur": 2.769,
-   "to": "rosi",
+   "text": "Y ha colgado un cartel en la valla: «Este año, venganza».",
+   "at": 9.852,
+   "dur": 2.957,
+   "to": "paco",
    "bubble": {
-    "text": "¡SE LARGA!",
-    "over": "rosi"
+    "text": "¡VENGANZA!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y no se va solo. Se va con la de los helados.",
-   "at": 14.549,
-   "dur": 2.365,
-   "bubble": {
-    "text": "¡CON LA HELADERA!",
-    "over": "rosi"
-   }
+   "text": "Veinte años de guerra de luces con el del once. Esto acaba fatal.",
+   "at": 12.989,
+   "dur": 3.354,
+   "to": "lola"
   },
   {
-   "who": "pepe",
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Dicen que ha comprado un cable gordo como una manguera.",
+   "at": 16.873,
+   "dur": 2.73,
+   "to": "paco",
+   "bubble": {
+    "text": "¡UN CABLE!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que se fugan a una isla y dejan la paella en el fuego!!",
-   "at": 17.243,
-   "dur": 2.975,
+   "text": "¡¡Que se ha ido la luz en toda la urba!!",
+   "at": 19.933,
+   "dur": 1.916,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "pepe"
+    "text": "¡APAGÓN!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Ginés salió, leyó el cartel... y se echó a reír.",
-   "at": 20.399,
-   "dur": 3.221
+   "text": "Y de repente, las dos casas se encienden a la vez. Con un solo cable.",
+   "at": 22.03,
+   "dur": 3.648
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Mirad la letra... con faltas y en rotulador verde.",
-   "at": 24.15,
-   "dur": 2.743,
-   "bubble": {
-    "text": "¡ROTULADOR!",
-    "over": "carmen"
-   }
-  },
-  {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Lo ha escrito su nieto. Quiere el euro para una bici.",
-   "at": 27.073,
-   "dur": 2.59,
+   "text": "Pone «Feliz Navidad» de una casa a la otra… ¿Se han hecho amigos?",
+   "at": 25.858,
+   "dur": 3.019,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Qué va. El nueve y el once son del mismo señor. Compite contra sí mismo.",
+   "at": 29.407,
+   "dur": 3.744,
+   "to": "lola",
+   "bubble": {
+    "text": "¡ÉL SOLO!",
+    "over": "lola"
+   },
    "react": [
-    "pepe",
-    "carmen"
+    "lola",
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues menos mal que nadie se lo ha tomado en serio, ¿eh, Pepe?",
-   "at": 29.842,
-   "dur": 3.255,
-   "to": "pepe",
-   "bubble": {
-    "text": "¿PEPE?",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Yo ya le he dado el euro. Desde hoy, la paella la sirvo yo.",
-   "at": 33.278,
-   "dur": 3.264
+   "text": "Pues este año voto al nueve. Que el reno del once está cojo.",
+   "at": 33.331,
+   "dur": 3.199
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pagado el euro?",
-  "at": 36.921
+  "text": "¿Tú a qué casa le darías el premio?",
+  "at": 36.91
  },
- "duration": 39.72
+ "duration": 40.12
 }
