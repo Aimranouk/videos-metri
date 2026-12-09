@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La abuela Fina entierra algo en el arenero… cada tarde",
+  "mood": "atardecer",
+  "barrio": "parque-infantil",
+  "cast": ["mari", "carmen", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, a las seis, la abuela Fina entierra algo en el arenero. Y hoy la han pillado."},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen… la abuela Fina está cavando otra vez. Con una pala de playa.", "bubble": "¡CAVANDO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "mari", "text": "¿Otra vez? Ayer metió una bolsa en la arena. Y se fue sin ella."},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Rosi… dicen que la abuela Fina esconde la pensión en el arenero.", "bubble": "¡SU PENSIÓN!", "react": ["rosi"]},
+    {"who": "rosi", "to": "mari", "text": "Que no se fía del banco. Que hay un tesoro debajo del tobogán."},
+    {"who": "mari", "text": "Y las madres del parque llevan una semana cavando con los críos."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que el arenero vale más que el piso de la abuela Fina!!", "bubble": "¡TESORO!", "react": ["mari", "carmen"]},
+    {"who": "narrador", "text": "Esta tarde, las madres vacían el arenero entero. Y por fin aparece la bolsa."},
+    {"who": "carmen", "text": "Son las tablets de sus cinco nietos. Enterradas. Todas."},
+    {"who": "mari", "text": "Las esconde para que jueguen al aire libre. Y ahí los tienes: una semana cavando, felices."},
+    {"who": "rosi", "text": "Pues mañana entierro el móvil de mi marido. A ver si así baja al parque."}
+  ],
+  "outro": "¿Tú enterrarías el móvil de alguien de tu casa?"
+}
