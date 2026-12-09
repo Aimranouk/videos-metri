@@ -1,0 +1,20 @@
+{
+  "title": "La del mercadillo apunta a todo el barrio en una libreta…",
+  "mood": "atardecer",
+  "barrio": "el-mercadillo",
+  "cast": ["paco", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En el mercadillo hay una libreta. Y medio barrio está dentro."},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Toni... la Puri del puesto de pijamas apunta nombres en una libreta.", "bubble": "¡NOMBRES!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi, dicen que es una lista negra. Del barrio entero.", "bubble": "¡LISTA NEGRA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "text": "A mí me han dicho que es policía secreta. Por eso vende pijamas."},
+    {"who": "paco", "text": "Y que lo apunta todo: quién sale, quién entra, quién no paga.", "react": ["toni"]},
+    {"who": "toni", "text": "Ayer vino un señor con traje y se llevó una página.", "bubble": "¡CON TRAJE!"},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que lo va a publicar en las fiestas y salimos todos!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "toni"]},
+    {"who": "narrador", "text": "Paco se cuela bajo el toldo. Y lee la libreta en voz alta."},
+    {"who": "paco", "text": "Es la libreta del fiado. Lo que le debe cada uno."},
+    {"who": "paco", "to": "rosi", "text": "Rosi: tres pares de calcetines, un pijama de ositos... y catorce euros.", "bubble": "¡ROSI!", "react": ["toni"]},
+    {"who": "rosi", "text": "Pues yo me cambio de mercadillo. Y de barrio. Y de cable."}
+  ],
+  "outro": "¿Tú también le debes algo a la del mercadillo?"
+}
