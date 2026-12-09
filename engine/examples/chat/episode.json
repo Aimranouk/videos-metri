@@ -1,5 +1,5 @@
 {
- "title": "El abuelo escribe en el grupo: «Este año cuento el secreto» 🎄",
+ "title": "Paqui ha perdido el décimo de la peña",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, diez y cuarto de la noche. El abuelo escribe en el grupo. Por primera vez en su vida.",
+   "text": "Hoy, once de la noche. Quedan trece días para el sorteo. Paqui escribe en la peña.",
    "at": 0.35,
-   "dur": 4.651
+   "dur": 4.352
   },
   {
-   "who": "Abuelo Ginés",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "En la cena de Nochebuena voy a contar el secreto de esta familia.",
-   "at": 5.731,
-   "dur": 3.934
+   "text": "Chicos, no os asustéis. Pero no encuentro el décimo de la peña.",
+   "at": 5.432,
+   "dur": 3.349
   },
   {
-   "who": "Javi",
+   "who": "Tomás",
    "mode": "normal",
-   "text": "Abuelo, ¿quién te ha enseñado a escribir aquí?",
-   "at": 10.395,
-   "dur": 2.263,
+   "text": "¿Cómo que no lo encuentras? ¡Pusimos veinte euros cada uno!",
+   "at": 9.511,
+   "dur": 3.401,
    "react": [
-    "Nuria"
+    "Leire"
    ]
   },
   {
-   "who": "Nuria",
+   "who": "Leire",
    "mode": "normal",
-   "text": "Papá, ¿qué secreto? Me estás asustando.",
-   "at": 13.388,
-   "dur": 2.176
+   "text": "Tranqui, Paqui. Seguro que está en el bolso.",
+   "at": 13.643,
+   "dur": 2.225
   },
   {
-   "who": "Tía Reme",
+   "who": "Paqui",
+   "mode": "normal",
+   "text": "Lo guardé en el abrigo bueno. Y el abrigo... está en la tintorería.",
+   "at": 16.597,
+   "dur": 3.392
+  },
+  {
+   "who": "Tomás",
    "mode": "deleted",
-   "text": "Ginés, juramos no decirlo nunca.",
-   "at": 16.294,
-   "dur": 2.103
+   "text": "Yo siempre dije que la peña no la llevara Paqui.",
+   "at": 20.719,
+   "dur": 2.971
   },
   {
-   "who": "Javi",
-   "mode": "normal",
-   "text": "Lo he leído, tía Reme. ¿Tenemos un primo en Argentina o qué?",
-   "at": 19.127,
-   "dur": 3.085
-  },
-  {
-   "who": "Abuelo Ginés",
-   "mode": "normal",
-   "text": "Peor. Es sobre el turrón de la abuela.",
-   "at": 22.942,
-   "dur": 2.057
-  },
-  {
-   "who": "Nuria",
+   "who": "Leire",
    "mode": "shout",
-   "text": "¡¡¿El turrón de mamá no lo hacía mamá?!!",
-   "at": 25.879,
-   "dur": 1.92,
+   "text": "¡¡La tintorería cierra por vacaciones hasta enero!!",
+   "at": 24.57,
+   "dur": 2.422,
    "react": [
-    "Javi"
+    "Paqui",
+    "Tomás"
    ]
   },
   {
-   "who": "Abuelo Ginés",
+   "who": "Tomás",
    "mode": "normal",
-   "text": "Cuarenta Navidades comprándolo en la tienda del pueblo. Y quitándole la etiqueta.",
-   "at": 28.529,
-   "dur": 4.61
+   "text": "Calma todo el mundo. El décimo de la peña lo tengo yo.",
+   "at": 27.722,
+   "dur": 3.373
   },
   {
-   "who": "Tía Reme",
+   "who": "Leire",
    "mode": "normal",
-   "text": "Y la tienda del pueblo... era mía. Le hacía precio de hermana.",
-   "at": 33.869,
-   "dur": 3.478,
+   "text": "¿Tú? ¿Y entonces qué hay en el abrigo de Paqui?",
+   "at": 31.825,
+   "dur": 2.173
+  },
+  {
+   "who": "Tomás",
+   "mode": "normal",
+   "text": "Mi décimo secreto. El que compré solo para mí.",
+   "at": 34.729,
+   "dur": 2.857,
    "react": [
-    "Nuria",
-    "Javi"
+    "Paqui",
+    "Leire"
    ]
   },
   {
-   "who": "Tía Reme",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "Este año os lo dejo a doce euros la tableta. Por ser familia.",
-   "at": 38.077,
-   "dur": 3.76
+   "text": "Tranquilo, Tomás. Si toca, en enero lo recogemos los tres juntos.",
+   "at": 38.316,
+   "dur": 3.602
   }
  ],
  "outro": {
-  "text": "¿Tú le perdonarías el turrón a la abuela?",
-  "at": 42.217
+  "text": "¿Tú le dejarías el décimo de la peña a Paqui?",
+  "at": 42.297
  },
- "duration": 45.72,
- "group": "Familia Navarro 🎄",
- "theme": "chicle",
+ "duration": 46.04,
+ "group": "Peña del Décimo · Bar La Esquina 🍀",
+ "theme": "menta",
  "members": [
   {
-   "name": "Abuelo Ginés",
-   "color": "#2d7be0",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Nuria",
+   "name": "Paqui",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Javi",
-   "color": "#1f8f6a",
-   "voz": "chico"
+   "name": "Tomás",
+   "color": "#2d7be0",
+   "voz": "abuelo"
   },
   {
-   "name": "Tía Reme",
-   "color": "#8a4fd0",
-   "voz": "abuela"
+   "name": "Leire",
+   "color": "#1f8f6a",
+   "voz": "chica"
   }
  ]
 }
