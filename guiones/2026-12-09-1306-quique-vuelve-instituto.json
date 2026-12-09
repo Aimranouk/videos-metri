@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Quique vuelve tras 20 años… y dicen que ha comprado el instituto",
+  "group": "Promo 2006 · IES Los Pinos 🎓",
+  "theme": "chicle",
+  "members": [
+    {"name": "Vanesa", "color": "#d6336c", "voz": "chica"},
+    {"name": "Óscar", "color": "#1c7ed6", "voz": "chico"},
+    {"name": "Puri", "color": "#e8590c", "voz": "mujer"},
+    {"name": "Quique", "color": "#2b8a3e", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Veinte años sin escribir nadie. Y esta noche el grupo de la promoción explota."},
+    {"who": "Vanesa", "text": "¿Os acordáis de Quique? El que se fue en segundo sin despedirse."},
+    {"who": "Óscar", "text": "Ha vuelto al pueblo. Coche negro, traje y gafas de sol."},
+    {"who": "Puri", "text": "Mi cuñada dice que ha comprado el instituto. Entero.", "react": ["Vanesa"]},
+    {"who": "Vanesa", "text": "¿Y para qué quiere nadie un instituto viejo?"},
+    {"who": "Óscar", "mode": "deleted", "text": "Para vengarse. Le escondimos la mochila un curso entero."},
+    {"who": "Puri", "mode": "shout", "text": "¡¡Y viene el sábado a la cena de antiguos alumnos!!", "react": ["Óscar", "Vanesa"]},
+    {"who": "narrador", "text": "Entonces alguien escribe. Nadie sabía que Quique seguía en el grupo."},
+    {"who": "Quique", "text": "Hola. No he comprado nada. Soy el nuevo director."},
+    {"who": "Quique", "text": "Óscar, he encontrado tu examen de mates de dos mil seis. Recuperación el lunes."},
+    {"who": "Óscar", "text": "Vale. ¿Alguien sabe cómo se sale de un grupo?"}
+  ],
+  "outro": "¿Tú te presentarías a la recuperación?"
+}
