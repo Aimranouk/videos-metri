@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Ramón esconde algo en la lonja… y por las noches ronca 🐟",
+  "mood": "noche",
+  "barrio": "la-lonja",
+  "cast": ["mari", "lola", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "A las cinco de la madrugada, la lonja entera hablaba de lo mismo."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... Ramón ha metido algo enorme en el cuarto de las redes.", "bubble": "¡ENORME!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen, va envuelto en una lona. Y se mueve.", "bubble": "¡SE MUEVE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "mari", "text": "Yo lo he oído. Ronca. Es un tiburón vivo, seguro.", "bubble": "¡TIBURÓN!", "react": ["mari", "lola"]},
+    {"who": "lola", "text": "Dicen que mañana lo subasta. Y que viene un millonario de fuera."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que Ramón subasta un tiburón vivo a las seis en punto!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "A las seis, medio puerto esperaba en la lonja."},
+    {"who": "carmen", "text": "Ramón quita la lona... y sale su suegra. En camisón.", "bubble": "¡LA SUEGRA!", "react": ["mari", "lola"]},
+    {"who": "lola", "text": "Se quedó dormida en la barca y él no se atrevió a despertarla."},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "¿Y lo de la subasta?", "react": ["carmen"]},
+    {"who": "carmen", "text": "Ramón dice que la subastaba igual. Pero nadie ha pujado.", "bubble": "¡CERO EUROS!", "react": ["mari", "lola"]}
+  ],
+  "outro": "¿Tú habrías pujado por la suegra de Ramón?"
+}
