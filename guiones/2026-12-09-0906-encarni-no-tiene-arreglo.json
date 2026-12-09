@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El monitor del gym escribe: «Lo de Encarni ya no tiene arreglo» 💪",
+  "group": "Madrugadores · Gym La Nave 💪",
+  "theme": "menta",
+  "members": [
+    {"name": "Sergio", "color": "#1971c2", "voz": "hombre"},
+    {"name": "Puri", "color": "#c2255c", "voz": "mujer"},
+    {"name": "Dani", "color": "#2b8a3e", "voz": "chico"},
+    {"name": "Encarni", "color": "#e8590c", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 6:02 de la mañana. El monitor del gimnasio manda un mensaje que lo cambia todo."},
+    {"who": "Sergio", "text": "Chicos, mañana no vengáis a la sala. Lo de Encarni ya no tiene arreglo."},
+    {"who": "Puri", "text": "¿Cómo que no tiene arreglo? ¿Qué le ha pasado a Encarni?"},
+    {"who": "Dani", "text": "Yo la vi ayer salir llorando del vestuario. Con una bolsa enorme."},
+    {"who": "Puri", "text": "Ay, Dios. Que se ha lesionado y no vuelve a entrenar en la vida."},
+    {"who": "Dani", "text": "O peor: que se ha fugado con el de spinning. Él tampoco ha venido."},
+    {"who": "Puri", "mode": "shout", "text": "¡¡A ENCARNI LA HAN ECHADO DEL GIMNASIO!!", "react": ["Dani", "Sergio"]},
+    {"who": "Encarni", "text": "Buenos días a todos. Estoy aquí. Viva. Y nadie me ha echado."},
+    {"who": "Encarni", "text": "Lo que no tiene arreglo es la máquina de remo. La partí en dos. Del tirón.", "react": ["Puri", "Dani"]},
+    {"who": "Sergio", "text": "Y el de spinning no viene porque está de baja. Le cayó encima el asiento."},
+    {"who": "Dani", "mode": "deleted", "text": "Pues yo ya le había dicho a su madre lo de la fuga."},
+    {"who": "Encarni", "text": "Tranquilos, hoy me apunto a zumba. Ahí solo puedo romper el espejo."}
+  ],
+  "outro": "¿Tú también habrías pensado lo peor de Encarni?"
+}
