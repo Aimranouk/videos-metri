@@ -1,5 +1,5 @@
 {
- "title": "¿Quién duerme en la habitación vacía del piso? 🛏️",
+ "title": "Las camisetas del equipo dicen «PILI, VUELVE»… ¿quién las pagó?",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, dos y catorce de la madrugada. En este piso compartido vive alguien más.",
+   "text": "Hoy, 21:40. El grupo de padres del alevín explota. Por unas camisetas.",
    "at": 0.35,
-   "dur": 4.331
+   "dur": 4.565
   },
   {
-   "who": "Irene",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Chicos. La habitación del fondo lleva vacía desde agosto. ¿Verdad?",
-   "at": 5.411,
-   "dur": 3.196
+   "text": "¿Habéis visto las camisetas nuevas? En el pecho pone: «PILI, VUELVE».",
+   "at": 5.645,
+   "dur": 3.627
   },
   {
-   "who": "Irene",
+   "who": "Germán",
    "mode": "normal",
-   "text": "Pues la cama está deshecha. Y hay una taza de cacao caliente.",
-   "at": 9.336,
-   "dur": 3.143,
-   "react": [
-    "Bea"
-   ]
+   "text": "Alguien las ha pagado. Doscientos euros. Y nadie dice quién.",
+   "at": 10.002,
+   "dur": 3.311
   },
   {
-   "who": "Bea",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Y en la puerta hay unas zapatillas de cuadros. Talla cuarenta y cinco.",
-   "at": 13.209,
-   "dur": 3.797
+   "text": "Pili es la del bar, que se fue en verano. Blanco y en botella.",
+   "at": 14.043,
+   "dur": 3.243
   },
   {
-   "who": "Óscar",
+   "who": "Germán",
    "mode": "normal",
-   "text": "Qué raro, ¿eh? Yo no he visto nada. Nada de nada.",
-   "at": 17.736,
-   "dur": 2.191
+   "text": "Pues ha sido el míster. Lleva semanas tomando cañas allí solo.",
+   "at": 18.016,
+   "dur": 3.712
   },
   {
-   "who": "Bea",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "En la almohada hay pelos blancos. Y huele a colonia de señor.",
-   "at": 20.658,
-   "dur": 3.326
+   "text": "O tu cuñado, Germán. Que ahora va con colonia a los partidos.",
+   "at": 22.458,
+   "dur": 3.306
   },
   {
-   "who": "Irene",
-   "mode": "normal",
-   "text": "Y ahora mismo se oye roncar al otro lado de la pared.",
-   "at": 24.714,
-   "dur": 2.713
-  },
-  {
-   "who": "Bea",
+   "who": "Germán",
    "mode": "shout",
-   "text": "¡¡HAY UN SEÑOR VIVIENDO EN NUESTRA CASA!!",
-   "at": 28.307,
-   "dur": 1.984,
+   "text": "¡¡MI CUÑADO NO TIENE NI PARA ESPINILLERAS!!",
+   "at": 26.644,
+   "dur": 2.233,
    "react": [
-    "Irene"
+    "Yoli"
    ]
   },
   {
-   "who": "Óscar",
-   "mode": "deleted",
-   "text": "Vale. Es mi padre. Vino a pasar un finde en octubre.",
-   "at": 31.021,
-   "dur": 2.665
+   "who": "Pili",
+   "mode": "normal",
+   "text": "Hola. Soy Pili. Me ha añadido al grupo el hijo de Yoli.",
+   "at": 29.607,
+   "dur": 2.637
   },
   {
-   "who": "Papá de Óscar",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Buenas noches, chicas. Mañana hago lentejas para todos.",
-   "at": 34.416,
-   "dur": 3.506,
+   "text": "No soy la del bar. Soy la entrenadora del año pasado.",
+   "at": 32.974,
+   "dur": 2.782
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "Las camisetas las han pagado ellos. Con la tómbola. Quieren que vuelva.",
+   "at": 36.485,
+   "dur": 3.615,
    "react": [
-    "Bea"
+    "Germán",
+    "Yoli"
    ]
   },
   {
-   "who": "Papá de Óscar",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Y por cierto: el que ronca es Óscar. Lo tengo grabado.",
-   "at": 38.652,
-   "dur": 3.331
+   "text": "Y vuelvo. Pero Germán, tú a la grada. Gritas más que juega tu hijo.",
+   "at": 40.831,
+   "dur": 3.573
   }
  ],
  "outro": {
-  "text": "¿Tú te quedarías con el padre de Óscar de compañero de piso?",
-  "at": 42.363
+  "text": "¿Tú habrías vuelto al equipo?",
+  "at": 44.784
  },
- "duration": 46.87,
- "group": "Piso Almendro 4ºD 🔑",
- "theme": "noche",
+ "duration": 47.66,
+ "group": "Padres Alevín B · CD Rivera ⚽",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Irene",
+   "name": "Yoli",
    "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Óscar",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Bea",
-   "color": "#1f8f6a",
    "voz": "mujer"
   },
   {
-   "name": "Papá de Óscar",
-   "color": "#d98a1c",
-   "voz": "abuelo"
+   "name": "Germán",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Pili",
+   "color": "#1f8f6a",
+   "voz": "chica"
   }
  ]
 }
