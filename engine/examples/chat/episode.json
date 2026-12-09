@@ -1,5 +1,5 @@
 {
- "title": "Mamá escribe: «Os presento a Raúl. Desde hoy vive en casa»",
+ "title": "¿Quién duerme en la habitación vacía del piso? 🛏️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 10:12. Mamá escribe en el grupo de la familia. Y nada vuelve a ser igual.",
+   "text": "Hoy, dos y catorce de la madrugada. En este piso compartido vive alguien más.",
    "at": 0.35,
-   "dur": 4.262
+   "dur": 4.331
   },
   {
-   "who": "Mamá",
+   "who": "Irene",
    "mode": "normal",
-   "text": "Hijos, os presento a Raúl. Desde hoy vive en casa con nosotros.",
-   "at": 5.342,
-   "dur": 3.302
+   "text": "Chicos. La habitación del fondo lleva vacía desde agosto. ¿Verdad?",
+   "at": 5.411,
+   "dur": 3.196
   },
   {
-   "who": "Nuria",
+   "who": "Irene",
    "mode": "normal",
-   "text": "¿Cómo que Raúl? ¿Qué Raúl? ¿Papá lo sabe?",
-   "at": 9.373,
-   "dur": 1.992,
+   "text": "Pues la cama está deshecha. Y hay una taza de cacao caliente.",
+   "at": 9.336,
+   "dur": 3.143,
    "react": [
-    "Dani"
+    "Bea"
    ]
   },
   {
-   "who": "Mamá",
+   "who": "Bea",
    "mode": "normal",
-   "text": "Raúl duerme en el salón. Y por las noches se pasea solito.",
-   "at": 12.095,
-   "dur": 3.282
+   "text": "Y en la puerta hay unas zapatillas de cuadros. Talla cuarenta y cinco.",
+   "at": 13.209,
+   "dur": 3.797
   },
   {
-   "who": "Dani",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Mamá, ¿y cuántos años tiene ese señor?",
-   "at": 16.107,
-   "dur": 2.016
+   "text": "Qué raro, ¿eh? Yo no he visto nada. Nada de nada.",
+   "at": 17.736,
+   "dur": 2.191
   },
   {
-   "who": "Mamá",
+   "who": "Bea",
    "mode": "normal",
-   "text": "Es jovencito. Calladito, trabajador, y me deja el suelo que da gusto.",
-   "at": 18.853,
-   "dur": 3.732
+   "text": "En la almohada hay pelos blancos. Y huele a colonia de señor.",
+   "at": 20.658,
+   "dur": 3.326
   },
   {
-   "who": "Nuria",
-   "mode": "deleted",
-   "text": "Lo sabía. La vecina del cuarto ya me lo dijo.",
-   "at": 23.314,
-   "dur": 2.395
+   "who": "Irene",
+   "mode": "normal",
+   "text": "Y ahora mismo se oye roncar al otro lado de la pared.",
+   "at": 24.714,
+   "dur": 2.713
   },
   {
-   "who": "Dani",
+   "who": "Bea",
    "mode": "shout",
-   "text": "¡¡PAPÁ, CONTESTA, QUE MAMÁ HA METIDO A UN HOMBRE EN CASA!!",
-   "at": 26.59,
-   "dur": 2.748,
+   "text": "¡¡HAY UN SEÑOR VIVIENDO EN NUESTRA CASA!!",
+   "at": 28.307,
+   "dur": 1.984,
    "react": [
-    "Nuria"
+    "Irene"
    ]
   },
   {
-   "who": "Papá",
-   "mode": "normal",
-   "text": "Tranquilos. Raúl es la aspiradora robot. Se la regaló vuestra tía.",
-   "at": 30.068,
-   "dur": 3.691
+   "who": "Óscar",
+   "mode": "deleted",
+   "text": "Vale. Es mi padre. Vino a pasar un finde en octubre.",
+   "at": 31.021,
+   "dur": 2.665
   },
   {
-   "who": "Papá",
+   "who": "Papá de Óscar",
    "mode": "normal",
-   "text": "Lleva toda la mañana persiguiéndome por el pasillo.",
-   "at": 34.488,
-   "dur": 2.876,
+   "text": "Buenas noches, chicas. Mañana hago lentejas para todos.",
+   "at": 34.416,
+   "dur": 3.506,
    "react": [
-    "Nuria"
+    "Bea"
    ]
   },
   {
-   "who": "Mamá",
+   "who": "Papá de Óscar",
    "mode": "normal",
-   "text": "Y por lo menos Raúl viene a verme todos los días. No como otros.",
-   "at": 38.094,
-   "dur": 3.563
+   "text": "Y por cierto: el que ronca es Óscar. Lo tengo grabado.",
+   "at": 38.652,
+   "dur": 3.331
   }
  ],
  "outro": {
-  "text": "¿Tu madre también le pone nombre a los electrodomésticos?",
-  "at": 42.037
+  "text": "¿Tú te quedarías con el padre de Óscar de compañero de piso?",
+  "at": 42.363
  },
- "duration": 46.29,
- "group": "Familia Ortiz Ruano 🏡",
- "theme": "menta",
+ "duration": 46.87,
+ "group": "Piso Almendro 4ºD 🔑",
+ "theme": "noche",
  "members": [
   {
-   "name": "Mamá",
-   "color": "#d1495b",
-   "voz": "mujer"
-  },
-  {
-   "name": "Nuria",
-   "color": "#7a4fd1",
+   "name": "Irene",
+   "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Dani",
+   "name": "Óscar",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Papá",
+   "name": "Bea",
    "color": "#1f8f6a",
-   "voz": "hombre"
+   "voz": "mujer"
+  },
+  {
+   "name": "Papá de Óscar",
+   "color": "#d98a1c",
+   "voz": "abuelo"
   }
  ]
 }
