@@ -1,123 +1,123 @@
 {
- "title": "Doña Amparo, 74 años, tiende ropita de bebé cada mañana…",
+ "title": "La abuela Fina entierra algo en el arenero… cada tarde",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "pepe"
+  "mari",
+  "carmen",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Doña Amparo vive sola. Setenta y cuatro años. Y tiende ropita de bebé cada mañana.",
+   "text": "Cada tarde, a las seis, la abuela Fina entierra algo en el arenero. Y hoy la han pillado.",
    "at": 0.35,
-   "dur": 4.672
+   "dur": 4.645
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Paco, pista uno: un pelele azul. Pista dos: unos patucos diminutos.",
-   "at": 5.552,
-   "dur": 3.642,
-   "to": "paco",
+   "text": "Carmen… la abuela Fina está cavando otra vez. Con una pala de playa.",
+   "at": 5.525,
+   "dur": 3.363,
+   "to": "carmen",
    "bubble": {
-    "text": "¡PATUCOS!",
-    "over": "paco"
+    "text": "¡CAVANDO!",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Eso es que la nieta le ha dejado un bebé. Caso cerrado.",
-   "at": 9.374,
-   "dur": 2.594,
-   "to": "lola"
+   "text": "¿Otra vez? Ayer metió una bolsa en la arena. Y se fue sin ella.",
+   "at": 9.067,
+   "dur": 3.334,
+   "to": "mari"
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Si la nieta vive en Noruega. Pista tres: un baberito con lentejuelas.",
-   "at": 12.147,
-   "dur": 3.588
-  },
-  {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Y ayer la oí hablar sola. Con voz de niño. Y luego se reía.",
-   "at": 16.266,
-   "dur": 3.437,
-   "to": "paco",
+   "text": "Rosi… dicen que la abuela Fina esconde la pensión en el arenero.",
+   "at": 12.932,
+   "dur": 3.632,
+   "to": "rosi",
    "bubble": {
-    "text": "¡VOZ DE NIÑO!",
-    "over": "paco"
+    "text": "¡SU PENSIÓN!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues que ha adoptado. En secreto. Por eso no sale de casa.",
-   "at": 19.883,
-   "dur": 3.044
+   "text": "Que no se fía del banco. Que hay un tesoro debajo del tobogán.",
+   "at": 16.744,
+   "dur": 3.234,
+   "to": "mari"
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pista cuatro: un esmoquin. Talla bebé. Con pajarita roja.",
-   "at": 23.107,
-   "dur": 3.007
+   "text": "Y las madres del parque llevan una semana cavando con los críos.",
+   "at": 20.158,
+   "dur": 3.252
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Doña Amparo ha tenido un bebé y lo lleva de boda!!",
-   "at": 26.444,
-   "dur": 2.567,
+   "text": "¡¡Que el arenero vale más que el piso de la abuela Fina!!",
+   "at": 23.741,
+   "dur": 2.693,
    "bubble": {
-    "text": "¡UN BEBÉ!",
-    "over": "pepe"
+    "text": "¡TESORO!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "mari",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces se abre el balcón. Y sale doña Amparo. Con un muñeco de madera en el brazo.",
-   "at": 29.191,
-   "dur": 4.489
+   "text": "Esta tarde, las madres vacían el arenero entero. Y por fin aparece la bolsa.",
+   "at": 26.613,
+   "dur": 4.328
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Es ventrílocua. Actúa el sábado en el centro de mayores. Y el muñeco se llama Paquito.",
-   "at": 33.86,
-   "dur": 4.626
+   "text": "Son las tablets de sus cinco nietos. Enterradas. Todas.",
+   "at": 31.122,
+   "dur": 2.933
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues el tal Paquito viste mejor que yo. Y no tiene ni plumas.",
-   "at": 38.666,
-   "dur": 3.193
+   "text": "Las esconde para que jueguen al aire libre. Y ahí los tienes: una semana cavando, felices.",
+   "at": 34.235,
+   "dur": 4.563
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues mañana entierro el móvil de mi marido. A ver si así baja al parque.",
+   "at": 38.978,
+   "dur": 3.764
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías pensado al ver ese tendedero?",
-  "at": 42.24
+  "text": "¿Tú enterrarías el móvil de alguien de tu casa?",
+  "at": 43.122
  },
- "duration": 45.84
+ "duration": 46.9
 }
