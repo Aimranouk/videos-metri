@@ -1,5 +1,5 @@
 {
- "title": "Sole mete un sobre en el amigo invisible: «Me voy. Sé lo que hicisteis» 🎁",
+ "title": "El abuelo confiesa: «Llevo 30 años engañando a la abuela»",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,106 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Viernes, 9:02. Nadie en contabilidad sabía lo del sobre de Sole… hasta hoy.",
+   "text": "Domingo, diez y cuarto de la noche. El abuelo Fermín escribe en el grupo. Por primera vez.",
    "at": 0.35,
-   "dur": 4.713
+   "dur": 4.906
   },
   {
-   "who": "Rocío",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Chicos, Sole ha dejado un sobre en el saco del amigo invisible.",
-   "at": 5.793,
-   "dur": 3.147
+   "text": "Tengo que confesaros algo. Llevo treinta años engañando a vuestra abuela.",
+   "at": 5.986,
+   "dur": 4.527
   },
   {
-   "who": "Gorka",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "¿Un sobre? Si el límite eran diez euros y un turrón.",
-   "at": 9.67,
-   "dur": 2.877
+   "text": "Abuelo, ¿esto lo has escrito tú o se te ha sentado el gato en el móvil?",
+   "at": 11.242,
+   "dur": 3.502
   },
   {
-   "who": "Rocío",
-   "mode": "normal",
-   "text": "Se transparenta. Pone: «Me voy. Sé lo que hicisteis».",
-   "at": 13.277,
-   "dur": 2.39
-  },
-  {
-   "who": "Gorka",
-   "mode": "normal",
-   "text": "Lleva toda la semana vaciando el cajón. Y sonriendo. Sonriendo, Rocío.",
-   "at": 16.397,
-   "dur": 4.011
-  },
-  {
-   "who": "Rocío",
+   "who": "Fermín",
    "mode": "deleted",
-   "text": "Yo una vez me llevé tres grapadoras a casa.",
-   "at": 21.138,
-   "dur": 2.489
+   "text": "Todos los jueves a las cinco. En el cuarto, con la Chelo.",
+   "at": 15.474,
+   "dur": 3.315
   },
   {
-   "who": "Gorka",
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Lo he leído antes de que lo borrara. Los jueves. Con la Chelo del cuarto.",
+   "at": 19.518,
+   "dur": 3.466
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "Y la abuela lleva treinta años diciendo que los jueves se va al bingo.",
+   "at": 23.714,
+   "dur": 3.369
+  },
+  {
+   "who": "Dani",
    "mode": "shout",
-   "text": "¡¿Sole se va y nos va a delatar a todos?!",
-   "at": 24.507,
-   "dur": 2.219,
+   "text": "¡¿Que el abuelo tiene una vida secreta en el cuarto?!",
+   "at": 27.963,
+   "dur": 2.38,
    "react": [
-    "Rocío"
+    "Nuria"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Sole escribe en el grupo.",
-   "at": 26.905,
-   "dur": 1.94
+   "text": "Entonces la abuela Pilar escribe. Por primera vez también.",
+   "at": 30.523,
+   "dur": 3.243
   },
   {
-   "who": "Sole",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Me voy, sí. Al despacho de arriba. Desde el lunes soy vuestra jefa.",
-   "at": 29.575,
-   "dur": 3.456
+   "text": "Pilar, las croquetas de los domingos no son tuyas. Las hago yo. La Chelo me enseñó.",
+   "at": 34.495,
+   "dur": 4.846
   },
   {
-   "who": "Sole",
+   "who": "Pilar",
    "mode": "normal",
-   "text": "Y sé lo que hicisteis: el café de máquina lo pagaba yo. Dos años.",
-   "at": 33.761,
-   "dur": 3.413
+   "text": "Lo sé desde el noventa y seis. ¿Por qué te crees que me voy los jueves?",
+   "at": 40.072,
+   "dur": 3.741
   },
   {
-   "who": "Sole",
+   "who": "Pilar",
    "mode": "normal",
-   "text": "Rocío, las grapadoras, el lunes en mi mesa. Las tres.",
-   "at": 37.905,
-   "dur": 2.965
+   "text": "Para dejarte la cocina libre. Yo al bingo no he ido en mi vida.",
+   "at": 44.543,
+   "dur": 3.559
+  },
+  {
+   "who": "Pilar",
+   "mode": "normal",
+   "text": "Y el que se lo cuente a los primos, el domingo come lentejas.",
+   "at": 48.832,
+   "dur": 3.263
   }
  ],
  "outro": {
-  "text": "¿Qué le regalas tú a la jefa en el amigo invisible?",
-  "at": 41.25
+  "text": "¿Y tú habrías guardado el secreto de las croquetas?",
+  "at": 52.475
  },
- "duration": 45.12,
- "group": "Contabilidad · Amigo invisible 🎁",
- "theme": "cielo",
+ "duration": 56.4,
+ "group": "Familia Ortuño 🥘",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Rocío",
-   "color": "#db2777",
+   "name": "Fermín",
+   "color": "#b45309",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Nuria",
+   "color": "#7c3aed",
    "voz": "chica"
   },
   {
-   "name": "Gorka",
-   "color": "#0f766e",
-   "voz": "hombre"
+   "name": "Dani",
+   "color": "#0e7490",
+   "voz": "chico"
   },
   {
-   "name": "Sole",
-   "color": "#b45309",
-   "voz": "mujer"
+   "name": "Pilar",
+   "color": "#be123c",
+   "voz": "abuela"
   }
  ]
 }
