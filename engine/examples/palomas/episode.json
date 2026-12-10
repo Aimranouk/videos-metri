@@ -1,55 +1,32 @@
 {
- "title": "Alguien adelanta el reloj del campanario cada noche… ⏰",
+ "title": "El jardinero talla un corazón en el seto… y una «L» 🌳",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
+  "paco",
   "lola",
-  "toni",
-  "rosi"
+  "mari"
  ],
  "set": "cable",
- "barrio": "tejados-pueblo",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el pueblo sabía por qué el reloj iba siempre diez minutos adelantado.",
+   "text": "El jardinero del parque lleva una semana podando un seto… a escondidas.",
    "at": 0.35,
-   "dur": 4.345
+   "dur": 3.797
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni... anoche vi una sombra subir al campanario a las tres.",
-   "at": 5.225,
-   "dur": 3.006,
-   "to": "toni",
-   "bubble": {
-    "text": "¡UNA SOMBRA!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Rosi, alguien adelanta el reloj a escondidas. Diez minutos cada noche.",
-   "at": 8.411,
-   "dur": 3.987,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Eso es para que nadie note que falta algo en el pueblo.",
-   "at": 12.929,
-   "dur": 2.867,
+   "text": "Lola… el seto de la farola tiene forma de corazón. Recién cortado.",
+   "at": 4.677,
+   "dur": 3.424,
    "to": "lola",
    "bubble": {
-    "text": "¿FALTA ALGO?",
+    "text": "¡UN CORAZÓN!",
     "over": "lola"
    },
    "react": [
@@ -58,74 +35,114 @@
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Y la sombra llevaba un saco enorme. Y olía raro.",
-   "at": 15.976,
-   "dur": 2.611
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Saco, de noche, con prisa... Esto es una banda organizada.",
-   "at": 18.767,
-   "dur": 3.145,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡Están robando el pueblo minuto a minuto!!",
-   "at": 22.242,
-   "dur": 2.142,
+   "mode": "whisper",
+   "text": "Mari, el jardinero está enamorado. Y ha tallado una ele enorme.",
+   "at": 8.632,
+   "dur": 3.3,
+   "to": "mari",
    "bubble": {
-    "text": "¡¡ROBO!!",
-    "over": "rosi"
+    "text": "¡UNA ELE!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "narrador",
+   "who": "mari",
    "mode": "normal",
-   "text": "Esa noche, las tres se escondieron detrás de la campana.",
-   "at": 24.564,
-   "dur": 2.944
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Es... la panadera. Con un saco de harina. Y una llave del reloj.",
-   "at": 27.688,
-   "dur": 3.15,
+   "text": "¿Una ele? Lola… ele, como tú.",
+   "at": 12.112,
+   "dur": 1.486,
+   "to": "lola",
    "bubble": {
-    "text": "¡¿LA PANADERA?!",
-    "over": "toni"
+    "text": "¡COMO TÚ!",
+    "over": "lola"
    },
    "react": [
-    "lola",
-    "rosi"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Lo adelanta para que el pueblo madrugue y el pan salga calentito.",
-   "at": 31.018,
-   "dur": 3.292
+   "text": "Ay, calla… ¿Por eso me echa migas de magdalena y no de pan?",
+   "at": 13.778,
+   "dur": 2.989,
+   "bubble": {
+    "text": "¡MAGDALENA!",
+    "over": "lola"
+   }
   },
   {
-   "who": "rosi",
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Hoy ha tallado una o. Y ya va por la tercera letra.",
+   "at": 17.296,
+   "dur": 2.616,
+   "to": "mari",
+   "bubble": {
+    "text": "¡LA O!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Ele, o, ele… el jardinero se le declara a una paloma!!",
+   "at": 20.242,
+   "dur": 2.445,
+   "bubble": {
+    "text": "¡SE DECLARA!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "narrador",
    "mode": "normal",
-   "text": "Pues qué chisme más soso. Mañana lo cuento con robo, que vende más.",
-   "at": 34.49,
-   "dur": 3.645
+   "text": "Al día siguiente, el seto ya tenía todas sus letras.",
+   "at": 22.867,
+   "dur": 2.944
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Lola… pone LOLA, sí. Pero debajo: «Se busca perrita. Recompensa».",
+   "at": 25.991,
+   "dur": 3.291,
+   "to": "lola",
+   "bubble": {
+    "text": "¡SE BUSCA!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues por la recompensa, yo ladro. Guau. ¿Dónde firmo?",
+   "at": 29.462,
+   "dur": 2.747,
+   "bubble": {
+    "text": "¡GUAU!",
+    "over": "lola"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú habrías contado la verdad o la versión del robo?",
-  "at": 38.515
+  "text": "¿Tú también te habrías hecho ilusiones como Lola?",
+  "at": 32.589
  },
- "duration": 42.53
+ "duration": 36.54
 }
