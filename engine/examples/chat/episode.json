@@ -1,5 +1,5 @@
 {
- "title": "La abuela Puri aprueba el carnet a los 81… y huele a croqueta 🚗",
+ "title": "Ramón se encierra en la sauna… con un bolso de flores 💪",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo de la autoescuela. Siete suspensos esta semana… y una sola aprobada.",
+   "text": "Siete y cuarto de la mañana. En el grupo del gimnasio estalla la bomba.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 3.776
   },
   {
-   "who": "Desi",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "¿Habéis visto la lista? La abuela Puri, ochenta y un años. Aprobada a la primera.",
-   "at": 5.325,
-   "dur": 4.197
+   "text": "¿Nadie ha notado que Ramón se encierra en la sauna cada día a las ocho?",
+   "at": 4.856,
+   "dur": 3.648
   },
   {
-   "who": "Agustín",
+   "who": "Kevin",
    "mode": "normal",
-   "text": "Yo voy por el quinto intento. Y ella no sabe ni dar marcha atrás.",
-   "at": 10.252,
-   "dur": 3.73
+   "text": "Y entra con un bolso de flores. Que no es suyo, vamos.",
+   "at": 9.234,
+   "dur": 3.01
   },
   {
-   "who": "Desi",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "Dicen que cada lunes le lleva al profe un táper de croquetas.",
-   "at": 14.712,
-   "dur": 3.165,
-   "react": [
-    "Agustín"
-   ]
+   "text": "Hoy he pegado la oreja. Dentro había una voz de mujer.",
+   "at": 12.974,
+   "dur": 2.856
   },
   {
-   "who": "Agustín",
+   "who": "Kevin",
    "mode": "normal",
-   "text": "Y que el examinador, al bajarse del coche, le dijo «mi reina».",
-   "at": 18.608,
-   "dur": 3.476
+   "text": "Yo también la oí. Decía: «¡Venga, Ramón, una más, que tú puedes!»",
+   "at": 16.56,
+   "dur": 3.413
   },
   {
-   "who": "Desi",
+   "who": "Maribel",
+   "mode": "normal",
+   "text": "Y alguien resoplando. Como una locomotora. Media hora.",
+   "at": 20.703,
+   "dur": 2.965
+  },
+  {
+   "who": "Kevin",
    "mode": "shout",
-   "text": "¡¡Esto es un soborno con bechamel!! ¡Lo denuncio!",
-   "at": 22.964,
-   "dur": 2.335,
+   "text": "¡¿Ramón tiene una novia secreta en la sauna?!",
+   "at": 24.549,
+   "dur": 2.137,
    "react": [
-    "Agustín"
+    "Maribel"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces, la abuela Puri escribe por primera vez en el grupo.",
-   "at": 25.479,
-   "dur": 3.281
+   "text": "A las ocho y diez, Ramón manda una foto al grupo.",
+   "at": 26.866,
+   "dur": 2.624
   },
   {
-   "who": "Abuela Puri",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Hijos, el examinador es mi nieto. Por eso me examinó otro.",
-   "at": 29.49,
-   "dur": 3.571
+   "text": "Es mi madre. Ochenta y cuatro años. Entrena a escondidas para un campeonato de pesas.",
+   "at": 30.22,
+   "dur": 4.798
   },
   {
-   "who": "Abuela Puri",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Las croquetas eran para el profe, que está muy delgado. Y saqué un diez.",
-   "at": 33.79,
-   "dur": 3.951
+   "text": "El que resopla soy yo. Ella levanta sesenta kilos. Yo, la toalla.",
+   "at": 35.748,
+   "dur": 3.819
   },
   {
-   "who": "Agustín",
+   "who": "Maribel",
    "mode": "deleted",
-   "text": "Puri, ¿adopta usted nietos? Pregunto por un amigo.",
-   "at": 38.472,
-   "dur": 3.026
+   "text": "Pues yo ya se lo había contado a tu mujer.",
+   "at": 40.297,
+   "dur": 2.282
   },
   {
-   "who": "Abuela Puri",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Y Desi, hija… ¿tú no estabas ahora en la práctica? Porque te veo escribiendo.",
-   "at": 42.228,
-   "dur": 4.306
+   "text": "Y Kevin, el sábado compite contra ti. Dice que te ha visto levantar.",
+   "at": 43.309,
+   "dur": 3.989
   }
  ],
  "outro": {
-  "text": "¿Quién aprueba antes: Desi o Agustín?",
-  "at": 46.915
+  "text": "¿Quién gana el sábado: Kevin o la madre de Ramón?",
+  "at": 47.678
  },
- "duration": 50.27,
- "group": "Autoescuela La Glorieta · Alumnos 🚗",
- "theme": "chicle",
+ "duration": 51.56,
+ "group": "Gym Hércules · Los de las 7 🏋️",
+ "theme": "menta",
  "members": [
   {
-   "name": "Desi",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Maribel",
+   "color": "#c2410c",
+   "voz": "mujer"
   },
   {
-   "name": "Agustín",
+   "name": "Kevin",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "chico"
   },
   {
-   "name": "Abuela Puri",
-   "color": "#1f8f6a",
-   "voz": "abuela"
+   "name": "Ramón",
+   "color": "#7c3aed",
+   "voz": "hombre"
   }
  ]
 }
