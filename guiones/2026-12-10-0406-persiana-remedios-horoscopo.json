@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Doña Remedios lleva 20 años sin subir la persiana… hasta hoy 🔮",
+  "mood": "atardecer",
+  "barrio": "casco-antiguo",
+  "cast": ["lola", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el casco antiguo sabía qué hay detrás de la persiana de Doña Remedios."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... veinte años sin subirla. Y de noche se oye una voz de hombre.", "bubble": "¡UN HOMBRE!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Carmen, dicen que es su marido. El que se fue a Argentina.", "bubble": "¿ARGENTINA?", "react": ["carmen"]},
+    {"who": "carmen", "text": "Pues yo le he oído decir: «Géminis, hoy cuidado con el dinero».", "bubble": "¡GÉMINIS!"},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Y el del estanco es Géminis. Y esa misma tarde perdió la cartera.", "bubble": "¡LA CARTERA!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "text": "Eso es brujería. Ahí dentro hay alguien que adivina el futuro."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡El marido nunca se fue: lleva veinte años encerrado echando las cartas!!", "bubble": "¡ENCERRADO!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Esta tarde, por fin, la persiana subió. Despacito."},
+    {"who": "lola", "mode": "whisper", "text": "Es ella sola, con un micro. ¡Es Madame Estrella, la del horóscopo de la radio!", "bubble": "¡LA RADIO!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "text": "¿Y la voz de hombre? ¿Y cómo acierta tanto?"},
+    {"who": "carmen", "text": "Pone la voz grave. Y acierta porque se entera de todo... por nosotras.", "bubble": "¡POR NOSOTRAS!", "react": ["lola", "rosi"]},
+    {"who": "lola", "text": "Calla, que está diciendo: «Palomas, hoy cuidado con hablar de más»."}
+  ],
+  "outro": "¿Tú te crees el horóscopo de la radio?"
+}
