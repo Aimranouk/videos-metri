@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El nuevo del 5ºC teclea toda la noche… con nuestros nombres ✍️",
+  "group": "Vecinos Calle Olmo 12 🏠",
+  "theme": "noche",
+  "members": [
+    {"name": "Loli", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Yaiza", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Fermín", "color": "#2d7be0", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres de la madrugada. El vecino nuevo del quinto C sube su mudanza… a oscuras."},
+    {"who": "Loli", "text": "Lleva una semana aquí y nadie le ha visto la cara. Nadie."},
+    {"who": "Yaiza", "text": "Yo le oigo teclear toda la noche. Tac, tac, tac. Sin parar."},
+    {"who": "Fermín", "text": "Y en su buzón pone solo una letra: «X». Como los espías."},
+    {"who": "Loli", "text": "Hoy he mirado su basura. Folios rotos con nuestros nombres.", "react": ["Yaiza"]},
+    {"who": "Yaiza", "text": "¿Nuestros nombres? ¿El mío también?"},
+    {"who": "Fermín", "text": "Uno decía: «La del segundo lo sabe todo. Quitarla en el capítulo tres»."},
+    {"who": "Loli", "mode": "shout", "text": "¡¡El del quinto C está tramando algo contra la comunidad!!", "react": ["Yaiza", "Fermín"]},
+    {"who": "narrador", "text": "A la mañana siguiente, aparece un cartel en el portal."},
+    {"who": "Yaiza", "text": "Pone: «Escritor busca vecinos cotillas para su novela. Ya tengo tres»."},
+    {"who": "Fermín", "mode": "deleted", "text": "Pues yo quiero salir más guapo que el marido de la Loli."},
+    {"who": "Loli", "text": "¿Capítulo tres? Que me quite. Pero que ponga que yo tenía razón."}
+  ],
+  "outro": "¿Tú saldrías en la novela del vecino del quinto C?"
+}
