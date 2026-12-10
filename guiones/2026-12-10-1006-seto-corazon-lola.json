@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "El jardinero talla un corazón en el seto… y una «L» 🌳",
+  "mood": "atardecer",
+  "barrio": "el-parque",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "El jardinero del parque lleva una semana podando un seto… a escondidas."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola… el seto de la farola tiene forma de corazón. Recién cortado.", "bubble": "¡UN CORAZÓN!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, el jardinero está enamorado. Y ha tallado una ele enorme.", "bubble": "¡UNA ELE!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "¿Una ele? Lola… ele, como tú.", "bubble": "¡COMO TÚ!", "react": ["paco", "lola"]},
+    {"who": "lola", "text": "Ay, calla… ¿Por eso me echa migas de magdalena y no de pan?", "bubble": "¡MAGDALENA!"},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Hoy ha tallado una o. Y ya va por la tercera letra.", "bubble": "¡LA O!", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Ele, o, ele… el jardinero se le declara a una paloma!!", "bubble": "¡SE DECLARA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Al día siguiente, el seto ya tenía todas sus letras."},
+    {"who": "paco", "to": "lola", "text": "Lola… pone LOLA, sí. Pero debajo: «Se busca perrita. Recompensa».", "bubble": "¡SE BUSCA!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "Pues por la recompensa, yo ladro. Guau. ¿Dónde firmo?", "bubble": "¡GUAU!"}
+  ],
+  "outro": "¿Tú también te habrías hecho ilusiones como Lola?"
+}
