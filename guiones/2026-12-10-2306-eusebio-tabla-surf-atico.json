@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Don Eusebio, 84 años, baja cada día con una tabla de surf… 🏄",
+  "mood": "atardecer",
+  "barrio": "apartamentos-playa",
+  "cast": ["toni", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "En diciembre, en los apartamentos de la playa no queda nadie. Casi nadie."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... el del ático baja cada mañana con una tabla de surf.", "bubble": "¡SURF!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "¿Don Eusebio? ¡Si tiene ochenta y cuatro años y bastón!", "bubble": "¡CON BASTÓN!"},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Pues hay arena en el ascensor. Y un neopreno tendido en su balcón.", "bubble": "PRUEBAS"},
+    {"who": "toni", "text": "Lo he seguido tres días. Sale a las siete y vuelve empapado.", "bubble": "¡EMPAPADO!", "react": ["carmen", "pepe"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Dicen que entrena a escondidas para un campeonato... en Hawái.", "bubble": "¡HAWÁI!"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Don Eusebio se va a Hawái y no se lo ha dicho a su mujer!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Esa tarde, Toni lo sigue hasta la orilla. Con sus gafas de sol. En silencio."},
+    {"who": "toni", "text": "Chicos... el que surfea no es él. Es Dolores, su mujer.", "bubble": "¡DOLORES!", "react": ["carmen", "pepe"]},
+    {"who": "toni", "text": "Él solo le lleva la tabla, le sujeta la toalla y llora de orgullo."},
+    {"who": "carmen", "to": "toni", "text": "¿Y lo de Hawái, qué?", "bubble": "¿Y HAWÁI?"},
+    {"who": "toni", "text": "Verdad. Va ella. Y a mí me ha apuntado a clases. Empiezo el lunes.", "bubble": "¡EL LUNES!"}
+  ],
+  "outro": "¿Te apuntarías a clases de surf con Dolores?"
+}
