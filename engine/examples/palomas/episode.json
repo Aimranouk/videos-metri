@@ -1,7 +1,7 @@
 {
- "title": "La suegra sube la cuesta con una maleta… y no piensa bajar 🧳",
+ "title": "El faro parpadea cada noche… y un barco le contesta 🔦",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
   "lola",
@@ -9,24 +9,24 @@
   "paco"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme subió la cuesta más rápido que el autobús de las cinco.",
+   "text": "Hace tres noches que el faro no gira. Solo parpadea.",
    "at": 0.35,
-   "dur": 3.477
+   "dur": 3.051
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari... la suegra de la casa verde sube la cuesta con una maleta.",
-   "at": 4.357,
-   "dur": 3.144,
+   "text": "Mari... el farero manda mensajes con la luz. Todas las noches.",
+   "at": 3.931,
+   "dur": 2.983,
    "to": "mari",
    "bubble": {
-    "text": "¡MALETA!",
+    "text": "¡MENSAJES!",
     "over": "mari"
    },
    "react": [
@@ -35,13 +35,13 @@
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "Maleta grande, de las de quedarse. Esa se muda con la nuera.",
-   "at": 7.681,
-   "dur": 3.0,
+   "mode": "whisper",
+   "text": "Paco, que el farero tiene un amor secreto al otro lado del mar.",
+   "at": 7.444,
+   "dur": 2.963,
    "to": "paco",
    "bubble": {
-    "text": "¡SE MUDA!",
+    "text": "¡AMOR SECRETO!",
     "over": "paco"
    },
    "react": [
@@ -50,105 +50,106 @@
   },
   {
    "who": "paco",
-   "mode": "whisper",
-   "text": "Y esta mañana alguien ha cambiado la cerradura de la casa verde.",
-   "at": 11.211,
-   "dur": 3.34,
-   "to": "lola",
-   "bubble": {
-    "text": "¡CERRADURA!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
    "mode": "normal",
-   "text": "El hijo lleva dos noches durmiendo en el coche. Con el perro.",
-   "at": 14.732,
-   "dur": 3.043,
+   "text": "Amor nada. Eso es contrabando. Luz larga, luz corta... clarísimo.",
+   "at": 10.587,
+   "dur": 3.532,
    "to": "mari",
    "bubble": {
-    "text": "¡EN EL COCHE!",
+    "text": "¡CONTRABANDO!",
     "over": "mari"
    },
    "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Que la suegra ha echado a la nuera y ahora manda ella!!",
-   "at": 18.105,
-   "dur": 2.466,
-   "bubble": {
-    "text": "¡GUERRA!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
     "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la suegra llega arriba, toca en el coche y abre la maleta.",
-   "at": 20.75,
-   "dur": 3.691
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Es la ropa del hijo. Planchadita. Se la está devolviendo.",
-   "at": 24.621,
-   "dur": 3.064,
-   "bubble": {
-    "text": "¡AL REVÉS!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
+   "text": "Así que Paco sacó una libreta y se puso a apuntar. Raya, punto, raya.",
+   "at": 14.299,
+   "dur": 3.968
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "La casa es de la suegra. La cerradura la cambió ella.",
-   "at": 27.865,
-   "dur": 2.864,
+   "text": "Y desde un barco le contestan. Le contestan, Paco.",
+   "at": 18.447,
+   "dur": 2.817,
    "to": "paco",
+   "bubble": {
+    "text": "¡LE CONTESTAN!",
+    "over": "paco"
+   },
    "react": [
-    "mari"
+    "mari",
+    "paco"
    ]
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "Ha echado al hijo, que tiene cuarenta y cinco años, y se queda con la nuera.",
-   "at": 30.909,
-   "dur": 3.435
+   "mode": "shout",
+   "text": "¡¡Lo he descifrado: está hablando de NOSOTRAS!!",
+   "at": 21.595,
+   "dur": 2.086,
+   "bubble": {
+    "text": "¡DE NOSOTRAS!",
+    "over": "mari"
+   },
+   "react": [
+    "lola",
+    "paco"
+   ]
   },
   {
    "who": "paco",
-   "mode": "normal",
-   "text": "Ahora juegan al parchís hasta las tantas. Y él, llamando al timbre.",
-   "at": 34.524,
-   "dur": 3.568,
+   "mode": "whisper",
+   "text": "Dice: «Las palomas de la barandilla lo cuentan todo».",
+   "at": 24.211,
+   "dur": 2.575,
+   "to": "lola",
    "bubble": {
-    "text": "¡JA!",
-    "over": "paco"
-   }
+    "text": "¡TODO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Y el barco contestaba: «Pues a ellas no les cuentes nada. Te quiero. Tu mujer».",
+   "at": 26.966,
+   "dur": 4.096
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Bueno... a ver... en eso no le falta razón.",
+   "at": 31.242,
+   "dur": 2.044,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues yo mañana se lo cuento a las gaviotas.",
+   "at": 33.466,
+   "dur": 2.151,
+   "to": "lola",
+   "bubble": {
+    "text": "¡A LAS GAVIOTAS!",
+    "over": "lola"
+   },
+   "react": [
+    "paco"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú a quién habrías echado de casa?",
-  "at": 38.472
+  "text": "¿Qué le habrías contestado tú al farero?",
+  "at": 35.997
  },
- "duration": 41.63
+ "duration": 39.39
 }
