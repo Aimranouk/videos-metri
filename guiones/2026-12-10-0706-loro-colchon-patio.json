@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El loro del 1º grita «¡Está debajo del colchón!» 🦜",
+  "group": "Patio de luces · Bloque 9 🦜",
+  "theme": "menta",
+  "members": [
+    {"name": "Nieves", "color": "#be185d", "voz": "mujer"},
+    {"name": "Iván", "color": "#1d4ed8", "voz": "chico"},
+    {"name": "Felisa", "color": "#15803d", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres días lleva el loro del primero gritando lo mismo al patio."},
+    {"who": "Nieves", "text": "¿Nadie más oye al loro de Felisa? «¡Está debajo del colchón!»"},
+    {"who": "Iván", "text": "Cada mañana. Y luego grita: «¡Que no se entere la del quinto!»"},
+    {"who": "Nieves", "text": "Iván. La del quinto soy yo.", "react": ["Iván"]},
+    {"who": "Iván", "mode": "deleted", "text": "Igual el portero esconde ahí los sobres de la comunidad."},
+    {"who": "Nieves", "text": "Felisa, contesta. ¿Qué hay debajo de tu colchón?"},
+    {"who": "Felisa", "text": "Yo no sé nada. Coco aprende de todo el patio."},
+    {"who": "Felisa", "mode": "shout", "text": "¡¿Y si os digo que ahora grita «Nieves, cincuenta velas»?!", "react": ["Nieves"]},
+    {"who": "Iván", "text": "Vale, ya no tiene sentido. Era tu fiesta sorpresa, Nieves."},
+    {"who": "Felisa", "text": "Los regalos, debajo de mi colchón. Y Coco nos oía planearlo.", "react": ["Nieves"]},
+    {"who": "Felisa", "text": "Sábado a las ocho. Y pon cara de sorpresa, que el loro ya la ensaya."}
+  ],
+  "outro": "¿Tú le perdonarías al loro el chivatazo?"
+}
