@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Alguien adelanta el reloj del campanario cada noche… ⏰",
+  "mood": "noche",
+  "barrio": "tejados-pueblo",
+  "cast": ["lola", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el pueblo sabía por qué el reloj iba siempre diez minutos adelantado."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni... anoche vi una sombra subir al campanario a las tres.", "bubble": "¡UNA SOMBRA!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Rosi, alguien adelanta el reloj a escondidas. Diez minutos cada noche."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Eso es para que nadie note que falta algo en el pueblo.", "bubble": "¿FALTA ALGO?", "react": ["lola"]},
+    {"who": "lola", "text": "Y la sombra llevaba un saco enorme. Y olía raro."},
+    {"who": "toni", "to": "rosi", "text": "Saco, de noche, con prisa... Esto es una banda organizada."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Están robando el pueblo minuto a minuto!!", "bubble": "¡¡ROBO!!", "react": ["lola", "toni"]},
+    {"who": "narrador", "text": "Esa noche, las tres se escondieron detrás de la campana."},
+    {"who": "toni", "text": "Es... la panadera. Con un saco de harina. Y una llave del reloj.", "bubble": "¡¿LA PANADERA?!", "react": ["lola", "rosi"]},
+    {"who": "lola", "text": "Lo adelanta para que el pueblo madrugue y el pan salga calentito."},
+    {"who": "rosi", "text": "Pues qué chisme más soso. Mañana lo cuento con robo, que vende más."}
+  ],
+  "outro": "¿Tú habrías contado la verdad o la versión del robo?"
+}
