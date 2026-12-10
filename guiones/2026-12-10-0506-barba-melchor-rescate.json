@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Roban la barba de Melchor… y el ladrón pide rescate 👑",
+  "group": "Cabalgata de Reyes · Villarejo 👑",
+  "theme": "chicle",
+  "members": [
+    {"name": "Toñi", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Gonzalo", "color": "#7c3aed", "voz": "hombre"},
+    {"name": "Nerea", "color": "#0e7490", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Quedan veintiséis días para Reyes. Y alguien ha robado la barba de Melchor."},
+    {"who": "Toñi", "text": "Repito: la barba de Melchor NO está en el almacén. Que nadie toque nada."},
+    {"who": "Gonzalo", "text": "Llevo quince años de Melchor. Sin barba yo no salgo."},
+    {"who": "Nerea", "text": "He mirado la carroza. Hay pelos blancos por todas partes."},
+    {"who": "Toñi", "text": "Y la caja tiene huellas de chocolate. Pequeñitas.", "react": ["Gonzalo"]},
+    {"who": "Nerea", "mode": "deleted", "text": "Yo sospecho de Gonzalo. Que la quería para Nochevieja."},
+    {"who": "Nerea", "text": "Y en el barro hay pisadas. Talla treinta, como mucho."},
+    {"who": "Toñi", "mode": "shout", "text": "¡¿Un niño sabe que Melchor es Gonzalo?! ¡Se acaba la cabalgata!", "react": ["Nerea"]},
+    {"who": "Gonzalo", "text": "Tranquila, Toñi. Es mi nieto. Me acaba de mandar una foto."},
+    {"who": "Gonzalo", "text": "Sale con la barba puesta. Y pone: «Te la cambio por una bici».", "react": ["Toñi", "Nerea"]},
+    {"who": "Toñi", "text": "Gonzalo, págale. Que el niño negocia mejor que el ayuntamiento."}
+  ],
+  "outro": "¿Tú le comprarías la bici al nieto?"
+}
