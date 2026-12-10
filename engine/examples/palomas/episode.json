@@ -1,47 +1,47 @@
 {
- "title": "El jardinero talla un corazón en el seto… y una «L» 🌳",
+ "title": "La frutera le canta a un tomate… y lo llama Manolo 🍅",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
+  "toni",
+  "pepe",
   "mari"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El jardinero del parque lleva una semana podando un seto… a escondidas.",
+   "text": "Nadie en el mercado sabía por qué la frutera llega a las seis… hasta hoy.",
    "at": 0.35,
-   "dur": 3.797
+   "dur": 3.756
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola… el seto de la farola tiene forma de corazón. Recién cortado.",
-   "at": 4.677,
-   "dur": 3.424,
-   "to": "lola",
+   "text": "Pepe… la frutera Reme habla sola con los tomates. Cada mañana.",
+   "at": 4.636,
+   "dur": 3.36,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UN CORAZÓN!",
-    "over": "lola"
+    "text": "¡HABLA SOLA!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari, el jardinero está enamorado. Y ha tallado una ele enorme.",
-   "at": 8.632,
-   "dur": 3.3,
+   "text": "Mari, al tomate más gordo lo llama Manolo. Y le canta.",
+   "at": 8.525,
+   "dur": 3.135,
    "to": "mari",
    "bubble": {
-    "text": "¡UNA ELE!",
+    "text": "¡MANOLO!",
     "over": "mari"
    },
    "react": [
@@ -51,98 +51,117 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Una ele? Lola… ele, como tú.",
-   "at": 12.112,
-   "dur": 1.486,
-   "to": "lola",
+   "text": "¿Manolo? Manolo es el carnicero de enfrente. Y está casado.",
+   "at": 11.841,
+   "dur": 2.835,
+   "to": "pepe",
    "bubble": {
-    "text": "¡COMO TÚ!",
-    "over": "lola"
+    "text": "¡CASADO!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Ay, calla… ¿Por eso me echa migas de magdalena y no de pan?",
-   "at": 13.778,
-   "dur": 2.989,
-   "bubble": {
-    "text": "¡MAGDALENA!",
-    "over": "lola"
-   }
-  },
-  {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Hoy ha tallado una o. Y ya va por la tercera letra.",
-   "at": 17.296,
-   "dur": 2.616,
+   "text": "Hoy le ha dado un beso al tomate. Lo he visto yo.",
+   "at": 15.206,
+   "dur": 2.375,
    "to": "mari",
    "bubble": {
-    "text": "¡LA O!",
+    "text": "¡UN BESO!",
     "over": "mari"
    },
    "react": [
     "mari"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Y el carnicero ha pasado tres veces a mirarlo. Muy serio.",
+   "at": 17.761,
+   "dur": 3.392,
+   "bubble": {
+    "text": "¡TRES VECES!",
+    "over": "pepe"
+   },
+   "react": [
+    "toni"
    ]
   },
   {
    "who": "mari",
    "mode": "shout",
-   "text": "¡¡Ele, o, ele… el jardinero se le declara a una paloma!!",
-   "at": 20.242,
-   "dur": 2.445,
+   "text": "¡¡La frutera y el carnicero tienen un romance a escondidas!!",
+   "at": 21.482,
+   "dur": 2.729,
    "bubble": {
-    "text": "¡SE DECLARA!",
+    "text": "¡ROMANCE!",
     "over": "mari"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al día siguiente, el seto ya tenía todas sus letras.",
-   "at": 22.867,
-   "dur": 2.944
+   "text": "El sábado, la frutera cuelga un cartel enorme en su puesto.",
+   "at": 24.391,
+   "dur": 3.281
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Lola… pone LOLA, sí. Pero debajo: «Se busca perrita. Recompensa».",
-   "at": 25.991,
-   "dur": 3.291,
-   "to": "lola",
+   "text": "Pone: «Concurso del tomate más gordo. Reme contra Manolo».",
+   "at": 27.852,
+   "dur": 3.117,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SE BUSCA!",
-    "over": "lola"
+    "text": "¡CONCURSO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
+    "pepe",
     "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues por la recompensa, yo ladro. Guau. ¿Dónde firmo?",
-   "at": 29.462,
-   "dur": 2.747,
+   "text": "No era amor. Lo llamaba Manolo para picar al carnicero.",
+   "at": 31.149,
+   "dur": 3.118,
+   "to": "mari",
    "bubble": {
-    "text": "¡GUAU!",
-    "over": "lola"
+    "text": "¡PARA PICARLE!",
+    "over": "mari"
    }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Normal. Anoche pillé al carnicero cantándole boleros a una lechuga.",
+   "at": 34.446,
+   "dur": 3.431,
+   "bubble": {
+    "text": "¡BOLEROS!",
+    "over": "mari"
+   },
+   "react": [
+    "toni",
+    "pepe"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías hecho ilusiones como Lola?",
-  "at": 32.589
+  "text": "¿Tú a quién le darías el premio, a Reme o a Manolo?",
+  "at": 38.257
  },
- "duration": 36.54
+ "duration": 42.06
 }
