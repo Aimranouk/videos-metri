@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La frutera le canta a un tomate… y lo llama Manolo 🍅",
+  "mood": "manana",
+  "barrio": "el-mercado",
+  "cast": ["toni", "pepe", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el mercado sabía por qué la frutera llega a las seis… hasta hoy."},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe… la frutera Reme habla sola con los tomates. Cada mañana.", "bubble": "¡HABLA SOLA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Mari, al tomate más gordo lo llama Manolo. Y le canta.", "bubble": "¡MANOLO!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "text": "¿Manolo? Manolo es el carnicero de enfrente. Y está casado.", "bubble": "¡CASADO!", "react": ["toni", "pepe"]},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Hoy le ha dado un beso al tomate. Lo he visto yo.", "bubble": "¡UN BESO!", "react": ["mari"]},
+    {"who": "pepe", "text": "Y el carnicero ha pasado tres veces a mirarlo. Muy serio.", "bubble": "¡TRES VECES!", "react": ["toni"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡La frutera y el carnicero tienen un romance a escondidas!!", "bubble": "¡ROMANCE!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "El sábado, la frutera cuelga un cartel enorme en su puesto."},
+    {"who": "toni", "to": "pepe", "text": "Pone: «Concurso del tomate más gordo. Reme contra Manolo».", "bubble": "¡CONCURSO!", "react": ["pepe", "mari"]},
+    {"who": "pepe", "to": "mari", "text": "No era amor. Lo llamaba Manolo para picar al carnicero.", "bubble": "¡PARA PICARLE!"},
+    {"who": "mari", "text": "Normal. Anoche pillé al carnicero cantándole boleros a una lechuga.", "bubble": "¡BOLEROS!", "react": ["toni", "pepe"]}
+  ],
+  "outro": "¿Tú a quién le darías el premio, a Reme o a Manolo?"
+}
