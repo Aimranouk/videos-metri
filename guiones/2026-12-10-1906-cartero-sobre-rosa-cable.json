@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El cartero deja un sobre rosa cada día en la tienda cerrada… 💌",
+  "mood": "manana",
+  "barrio": "calle-mayor",
+  "cast": ["carmen", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Tres palomas resolvieron el misterio del cartero. Ojalá no lo hubieran hecho."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni... el cartero deja una carta cada día en la tienda cerrada del catorce.", "bubble": "¡CADA DÍA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Sobre rosa. Y siempre mira a los lados antes de meterlo.", "bubble": "¡SOBRE ROSA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "He mirado por la rendija. Hay montañas de cartas. Todas sin abrir.", "bubble": "¡SIN ABRIR!", "react": ["carmen", "toni"]},
+    {"who": "carmen", "to": "toni", "text": "Es amor. Le escribe a la de la mercería, la que se fue sin despedirse.", "bubble": "¡AMOR!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "Y hoy ha pegado una foto en la puerta. Con un círculo rojo.", "bubble": "¡UNA FOTO!", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que en la foto salimos nosotros tres, aquí en el cable!!", "bubble": "¡NOSOTROS!", "react": ["carmen", "toni"]},
+    {"who": "narrador", "text": "Entonces sopla el viento, se abre un sobre y la carta sube hasta el cable."},
+    {"who": "carmen", "text": "«Palomas del cable: o dejáis de hacerlo encima de mi moto, o traigo un búho.»", "bubble": "¡UN BÚHO!", "react": ["toni", "pepe"]},
+    {"who": "toni", "to": "carmen", "text": "Nos escribía a nosotros. Y como no tenemos buzón, a la tienda de abajo.", "react": ["pepe"]},
+    {"who": "pepe", "text": "Pues yo no sé leer. Así que yo no me he enterado de nada.", "bubble": "¡JA!"}
+  ],
+  "outro": "¿Tú le habrías contestado al cartero?"
+}
