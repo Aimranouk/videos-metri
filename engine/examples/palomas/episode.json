@@ -1,47 +1,32 @@
 {
- "title": "La frutera le canta a un tomate… y lo llama Manolo 🍅",
+ "title": "La suegra sube la cuesta con una maleta… y no piensa bajar 🧳",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "pepe",
-  "mari"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el mercado sabía por qué la frutera llega a las seis… hasta hoy.",
+   "text": "Este chisme subió la cuesta más rápido que el autobús de las cinco.",
    "at": 0.35,
-   "dur": 3.756
+   "dur": 3.477
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe… la frutera Reme habla sola con los tomates. Cada mañana.",
-   "at": 4.636,
-   "dur": 3.36,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡HABLA SOLA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Mari, al tomate más gordo lo llama Manolo. Y le canta.",
-   "at": 8.525,
-   "dur": 3.135,
+   "text": "Mari... la suegra de la casa verde sube la cuesta con una maleta.",
+   "at": 4.357,
+   "dur": 3.144,
    "to": "mari",
    "bubble": {
-    "text": "¡MANOLO!",
+    "text": "¡MALETA!",
     "over": "mari"
    },
    "react": [
@@ -51,117 +36,119 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Manolo? Manolo es el carnicero de enfrente. Y está casado.",
-   "at": 11.841,
-   "dur": 2.835,
-   "to": "pepe",
+   "text": "Maleta grande, de las de quedarse. Esa se muda con la nuera.",
+   "at": 7.681,
+   "dur": 3.0,
+   "to": "paco",
    "bubble": {
-    "text": "¡CASADO!",
-    "over": "pepe"
+    "text": "¡SE MUDA!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "pepe"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Hoy le ha dado un beso al tomate. Lo he visto yo.",
-   "at": 15.206,
-   "dur": 2.375,
-   "to": "mari",
+   "text": "Y esta mañana alguien ha cambiado la cerradura de la casa verde.",
+   "at": 11.211,
+   "dur": 3.34,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN BESO!",
-    "over": "mari"
+    "text": "¡CERRADURA!",
+    "over": "lola"
    },
    "react": [
+    "lola",
     "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y el carnicero ha pasado tres veces a mirarlo. Muy serio.",
-   "at": 17.761,
-   "dur": 3.392,
+   "text": "El hijo lleva dos noches durmiendo en el coche. Con el perro.",
+   "at": 14.732,
+   "dur": 3.043,
+   "to": "mari",
    "bubble": {
-    "text": "¡TRES VECES!",
-    "over": "pepe"
+    "text": "¡EN EL COCHE!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
    "who": "mari",
    "mode": "shout",
-   "text": "¡¡La frutera y el carnicero tienen un romance a escondidas!!",
-   "at": 21.482,
-   "dur": 2.729,
+   "text": "¡¡Que la suegra ha echado a la nuera y ahora manda ella!!",
+   "at": 18.105,
+   "dur": 2.466,
    "bubble": {
-    "text": "¡ROMANCE!",
+    "text": "¡GUERRA!",
     "over": "mari"
    },
    "react": [
-    "toni",
-    "pepe"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El sábado, la frutera cuelga un cartel enorme en su puesto.",
-   "at": 24.391,
-   "dur": 3.281
+   "text": "Entonces la suegra llega arriba, toca en el coche y abre la maleta.",
+   "at": 20.75,
+   "dur": 3.691
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pone: «Concurso del tomate más gordo. Reme contra Manolo».",
-   "at": 27.852,
-   "dur": 3.117,
-   "to": "pepe",
+   "text": "Es la ropa del hijo. Planchadita. Se la está devolviendo.",
+   "at": 24.621,
+   "dur": 3.064,
    "bubble": {
-    "text": "¡CONCURSO!",
-    "over": "pepe"
+    "text": "¡AL REVÉS!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
+    "lola",
     "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "No era amor. Lo llamaba Manolo para picar al carnicero.",
-   "at": 31.149,
-   "dur": 3.118,
-   "to": "mari",
-   "bubble": {
-    "text": "¡PARA PICARLE!",
-    "over": "mari"
-   }
+   "text": "La casa es de la suegra. La cerradura la cambió ella.",
+   "at": 27.865,
+   "dur": 2.864,
+   "to": "paco",
+   "react": [
+    "mari"
+   ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Normal. Anoche pillé al carnicero cantándole boleros a una lechuga.",
-   "at": 34.446,
-   "dur": 3.431,
+   "text": "Ha echado al hijo, que tiene cuarenta y cinco años, y se queda con la nuera.",
+   "at": 30.909,
+   "dur": 3.435
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Ahora juegan al parchís hasta las tantas. Y él, llamando al timbre.",
+   "at": 34.524,
+   "dur": 3.568,
    "bubble": {
-    "text": "¡BOLEROS!",
-    "over": "mari"
-   },
-   "react": [
-    "toni",
-    "pepe"
-   ]
+    "text": "¡JA!",
+    "over": "paco"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú a quién le darías el premio, a Reme o a Manolo?",
-  "at": 38.257
+  "text": "¿Tú a quién habrías echado de casa?",
+  "at": 38.472
  },
- "duration": 42.06
+ "duration": 41.63
 }
