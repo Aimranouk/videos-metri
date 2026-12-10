@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Sole mete un sobre en el amigo invisible: «Me voy. Sé lo que hicisteis» 🎁",
+  "group": "Contabilidad · Amigo invisible 🎁",
+  "theme": "cielo",
+  "members": [
+    {"name": "Rocío", "color": "#db2777", "voz": "chica"},
+    {"name": "Gorka", "color": "#0f766e", "voz": "hombre"},
+    {"name": "Sole", "color": "#b45309", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Viernes, 9:02. Nadie en contabilidad sabía lo del sobre de Sole… hasta hoy."},
+    {"who": "Rocío", "text": "Chicos, Sole ha dejado un sobre en el saco del amigo invisible."},
+    {"who": "Gorka", "text": "¿Un sobre? Si el límite eran diez euros y un turrón."},
+    {"who": "Rocío", "text": "Se transparenta. Pone: «Me voy. Sé lo que hicisteis»."},
+    {"who": "Gorka", "text": "Lleva toda la semana vaciando el cajón. Y sonriendo. Sonriendo, Rocío."},
+    {"who": "Rocío", "mode": "deleted", "text": "Yo una vez me llevé tres grapadoras a casa."},
+    {"who": "Gorka", "mode": "shout", "text": "¡¿Sole se va y nos va a delatar a todos?!", "react": ["Rocío"]},
+    {"who": "narrador", "text": "Entonces Sole escribe en el grupo."},
+    {"who": "Sole", "text": "Me voy, sí. Al despacho de arriba. Desde el lunes soy vuestra jefa."},
+    {"who": "Sole", "text": "Y sé lo que hicisteis: el café de máquina lo pagaba yo. Dos años."},
+    {"who": "Sole", "text": "Rocío, las grapadoras, el lunes en mi mesa. Las tres."}
+  ],
+  "outro": "¿Qué le regalas tú a la jefa en el amigo invisible?"
+}
