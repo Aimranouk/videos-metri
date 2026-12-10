@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El abuelo confiesa: «Llevo 30 años engañando a la abuela»",
+  "group": "Familia Ortuño 🥘",
+  "theme": "chicle",
+  "members": [
+    {"name": "Fermín", "color": "#b45309", "voz": "abuelo"},
+    {"name": "Nuria", "color": "#7c3aed", "voz": "chica"},
+    {"name": "Dani", "color": "#0e7490", "voz": "chico"},
+    {"name": "Pilar", "color": "#be123c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, diez y cuarto de la noche. El abuelo Fermín escribe en el grupo. Por primera vez."},
+    {"who": "Fermín", "text": "Tengo que confesaros algo. Llevo treinta años engañando a vuestra abuela."},
+    {"who": "Nuria", "text": "Abuelo, ¿esto lo has escrito tú o se te ha sentado el gato en el móvil?"},
+    {"who": "Fermín", "mode": "deleted", "text": "Todos los jueves a las cinco. En el cuarto, con la Chelo."},
+    {"who": "Dani", "text": "Lo he leído antes de que lo borrara. Los jueves. Con la Chelo del cuarto."},
+    {"who": "Nuria", "text": "Y la abuela lleva treinta años diciendo que los jueves se va al bingo."},
+    {"who": "Dani", "mode": "shout", "text": "¡¿Que el abuelo tiene una vida secreta en el cuarto?!", "react": ["Nuria"]},
+    {"who": "narrador", "text": "Entonces la abuela Pilar escribe. Por primera vez también."},
+    {"who": "Fermín", "text": "Pilar, las croquetas de los domingos no son tuyas. Las hago yo. La Chelo me enseñó."},
+    {"who": "Pilar", "text": "Lo sé desde el noventa y seis. ¿Por qué te crees que me voy los jueves?"},
+    {"who": "Pilar", "text": "Para dejarte la cocina libre. Yo al bingo no he ido en mi vida."},
+    {"who": "Pilar", "text": "Y el que se lo cuente a los primos, el domingo come lentejas."}
+  ],
+  "outro": "¿Y tú habrías guardado el secreto de las croquetas?"
+}
