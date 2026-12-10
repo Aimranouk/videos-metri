@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La suegra sube la cuesta con una maleta… y no piensa bajar 🧳",
+  "mood": "atardecer",
+  "barrio": "la-cuesta",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme subió la cuesta más rápido que el autobús de las cinco."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... la suegra de la casa verde sube la cuesta con una maleta.", "bubble": "¡MALETA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Maleta grande, de las de quedarse. Esa se muda con la nuera.", "bubble": "¡SE MUDA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Y esta mañana alguien ha cambiado la cerradura de la casa verde.", "bubble": "¡CERRADURA!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "text": "El hijo lleva dos noches durmiendo en el coche. Con el perro.", "bubble": "¡EN EL COCHE!", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que la suegra ha echado a la nuera y ahora manda ella!!", "bubble": "¡GUERRA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Entonces la suegra llega arriba, toca en el coche y abre la maleta."},
+    {"who": "paco", "text": "Es la ropa del hijo. Planchadita. Se la está devolviendo.", "bubble": "¡AL REVÉS!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "paco", "text": "La casa es de la suegra. La cerradura la cambió ella.", "react": ["mari"]},
+    {"who": "mari", "text": "Ha echado al hijo, que tiene cuarenta y cinco años, y se queda con la nuera."},
+    {"who": "paco", "text": "Ahora juegan al parchís hasta las tantas. Y él, llamando al timbre.", "bubble": "¡JA!"}
+  ],
+  "outro": "¿Tú a quién habrías echado de casa?"
+}
