@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Avelino, 40 partidas sin perder",
+  "group": "Peña Dominó · Hogar del Jubilado 🁢",
+  "theme": "noche",
+  "members": [
+    {"name": "Conchi", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Bernardo", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Julia", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Avelino", "color": "#d98a1c", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hogar del jubilado, seis menos veinte. Avelino lleva cuarenta partidas sin perder."},
+    {"who": "Conchi", "text": "Esto no es normal. Cuarenta seguidas. Ni el campeón de la comarca."},
+    {"who": "Bernardo", "text": "Yo lo vigilo. Se rasca la oreja antes de cada ficha."},
+    {"who": "Conchi", "mode": "deleted", "text": "¿Señas? ¿Con la Paquita de la barra? Si se miran mucho..."},
+    {"who": "Bernardo", "text": "No, mirad: se sienta siempre de cara al espejo del bar."},
+    {"who": "Julia", "text": "Desde esa silla se ven nuestras fichas. Todas.", "react": ["Conchi"]},
+    {"who": "Conchi", "mode": "shout", "text": "¡¡Que nos lee las fichas en el espejo!!", "react": ["Bernardo", "Julia"]},
+    {"who": "Julia", "text": "Mañana tapo el espejo con el mantel de Navidad."},
+    {"who": "Avelino", "text": "Conchi, el espejo no. Que no veo de lejos ni con gafas."},
+    {"who": "Bernardo", "text": "¿Avelino? ¿Quién ha metido a Avelino en el grupo?"},
+    {"who": "Avelino", "text": "Conchi, ayer. Perdéis porque jugáis escribiendo esto debajo de la mesa."},
+    {"who": "Avelino", "text": "Por cierto, Bernardo: te quedan dos fichas. Y una es el seis doble."}
+  ],
+  "outro": "¿Trampa o pura suerte? Dímelo en comentarios."
+}
