@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Ernesto llega siempre el primero a la cima… y nadie le ve pedalear 🚴",
+  "group": "Peña ciclista Los Pedales",
+  "theme": "cielo",
+  "members": [
+    {"name": "Montse", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Rafa", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Ernesto", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 7:12. La peña ciclista abre una investigación."},
+    {"who": "Montse", "text": "Ernesto tiene setenta y ocho años y llega el primero al puerto. Siempre."},
+    {"who": "Rafa", "text": "Y sin sudar. Ni una gota. Eso no es normal."},
+    {"who": "Montse", "text": "Hoy le he seguido. En la primera curva ha desaparecido."},
+    {"who": "Rafa", "mode": "deleted", "text": "Yo creo que le sube un primo en furgoneta."},
+    {"who": "Montse", "text": "He mirado las huellas. Las ruedas de su bici están nuevas. Sin estrenar."},
+    {"who": "Rafa", "mode": "shout", "text": "¡¿Tres años en la peña y no ha pedaleado NUNCA?!", "react": ["Montse"]},
+    {"who": "Ernesto", "text": "Buenos días. Os veo desde la ventana subiendo, qué bonito."},
+    {"who": "Ernesto", "text": "Es que el bar de la cima es mío. Vivo encima."},
+    {"who": "Montse", "text": "¿Y la bici?"},
+    {"who": "Ernesto", "text": "Decoración. Por cierto, los cafés de hoy, a cuatro euros."}
+  ],
+  "outro": "¿Le echaríais de la peña o le haríais socio de honor?"
+}
