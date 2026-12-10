@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El faro parpadea cada noche… y un barco le contesta 🔦",
+  "mood": "noche",
+  "barrio": "el-faro",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Hace tres noches que el faro no gira. Solo parpadea."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... el farero manda mensajes con la luz. Todas las noches.", "bubble": "¡MENSAJES!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco, que el farero tiene un amor secreto al otro lado del mar.", "bubble": "¡AMOR SECRETO!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Amor nada. Eso es contrabando. Luz larga, luz corta... clarísimo.", "bubble": "¡CONTRABANDO!", "react": ["lola"]},
+    {"who": "narrador", "text": "Así que Paco sacó una libreta y se puso a apuntar. Raya, punto, raya."},
+    {"who": "lola", "to": "paco", "text": "Y desde un barco le contestan. Le contestan, Paco.", "bubble": "¡LE CONTESTAN!", "react": ["mari", "paco"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Lo he descifrado: está hablando de NOSOTRAS!!", "bubble": "¡DE NOSOTRAS!", "react": ["lola", "paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Dice: «Las palomas de la barandilla lo cuentan todo».", "bubble": "¡TODO!", "react": ["lola"]},
+    {"who": "narrador", "text": "Y el barco contestaba: «Pues a ellas no les cuentes nada. Te quiero. Tu mujer»."},
+    {"who": "lola", "to": "mari", "text": "Bueno... a ver... en eso no le falta razón."},
+    {"who": "mari", "to": "lola", "text": "Pues yo mañana se lo cuento a las gaviotas.", "bubble": "¡A LAS GAVIOTAS!", "react": ["paco"]}
+  ],
+  "outro": "¿Qué le habrías contestado tú al farero?"
+}
