@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El del 4º sube al tejado con prismáticos cada noche 🔭",
+  "mood": "noche",
+  "barrio": "los-tejados",
+  "cast": ["toni", "paco", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las nueve, alguien sube al tejado con unos prismáticos."},
+    {"who": "toni", "to": "paco", "mode": "whisper", "text": "Paco... el del cuarto apunta al sexto A. Todas las noches.", "bubble": "¡ESPÍA!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "text": "Pepe, tú que eres detective. Dicen que vigila a su exmujer.", "bubble": "¿SU EX?", "react": ["pepe"]},
+    {"who": "pepe", "text": "Lo he cronometrado. Hora y media sin parpadear. Eso es de profesional.", "bubble": "¡PROFESIONAL!"},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Y cuando él grita, en el sexto A gritan a la vez.", "bubble": "¡A LA VEZ!", "react": ["paco", "pepe"]},
+    {"who": "paco", "text": "Eso son mensajes en clave. Están compinchados, seguro."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡El sexto A prepara un golpe y el del cuarto es el vigía!!", "bubble": "¡UN GOLPE!", "react": ["toni", "paco"]},
+    {"who": "narrador", "text": "Anoche, Pepe se escondió detrás de la chimenea para pillarle."},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "No vigila a nadie... es que el sexto A tiene una tele enorme.", "bubble": "¡LA TELE!", "react": ["toni"]},
+    {"who": "toni", "text": "¿Y los gritos a la vez?"},
+    {"who": "pepe", "text": "Goles. Lleva tres años viendo el fútbol gratis desde el tejado.", "bubble": "¡GOL!", "react": ["paco"]},
+    {"who": "paco", "text": "Pobre... y anoche le cambiaron de canal justo en el penalti.", "bubble": "¡EL PENALTI!", "react": ["toni", "pepe"]}
+  ],
+  "outro": "¿Tú también subirías al tejado por un partido?"
+}
