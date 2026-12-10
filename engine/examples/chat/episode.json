@@ -1,5 +1,5 @@
 {
- "title": "Roban la barba de Melchor… y el ladrón pide rescate 👑",
+ "title": "El loro del 1º grita «¡Está debajo del colchón!» 🦜",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Quedan veintiséis días para Reyes. Y alguien ha robado la barba de Melchor.",
+   "text": "Tres días lleva el loro del primero gritando lo mismo al patio.",
    "at": 0.35,
-   "dur": 4.149
+   "dur": 3.499
   },
   {
-   "who": "Toñi",
+   "who": "Nieves",
    "mode": "normal",
-   "text": "Repito: la barba de Melchor NO está en el almacén. Que nadie toque nada.",
-   "at": 5.229,
-   "dur": 4.272
+   "text": "¿Nadie más oye al loro de Felisa? «¡Está debajo del colchón!»",
+   "at": 4.579,
+   "dur": 3.306
   },
   {
-   "who": "Gonzalo",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Llevo quince años de Melchor. Sin barba yo no salgo.",
-   "at": 10.232,
-   "dur": 3.115
+   "text": "Cada mañana. Y luego grita: «¡Que no se entere la del quinto!»",
+   "at": 8.615,
+   "dur": 3.114
   },
   {
-   "who": "Nerea",
+   "who": "Nieves",
    "mode": "normal",
-   "text": "He mirado la carroza. Hay pelos blancos por todas partes.",
-   "at": 14.076,
-   "dur": 3.0
-  },
-  {
-   "who": "Toñi",
-   "mode": "normal",
-   "text": "Y la caja tiene huellas de chocolate. Pequeñitas.",
-   "at": 17.806,
-   "dur": 2.862,
+   "text": "Iván. La del quinto soy yo.",
+   "at": 12.459,
+   "dur": 1.643,
    "react": [
-    "Gonzalo"
+    "Iván"
    ]
   },
   {
-   "who": "Nerea",
+   "who": "Iván",
    "mode": "deleted",
-   "text": "Yo sospecho de Gonzalo. Que la quería para Nochevieja.",
-   "at": 21.398,
-   "dur": 2.822
+   "text": "Igual el portero esconde ahí los sobres de la comunidad.",
+   "at": 14.831,
+   "dur": 2.751
   },
   {
-   "who": "Nerea",
+   "who": "Nieves",
    "mode": "normal",
-   "text": "Y en el barro hay pisadas. Talla treinta, como mucho.",
-   "at": 24.95,
-   "dur": 2.747
+   "text": "Felisa, contesta. ¿Qué hay debajo de tu colchón?",
+   "at": 18.313,
+   "dur": 2.496
   },
   {
-   "who": "Toñi",
+   "who": "Felisa",
+   "mode": "normal",
+   "text": "Yo no sé nada. Coco aprende de todo el patio.",
+   "at": 21.539,
+   "dur": 2.76
+  },
+  {
+   "who": "Felisa",
    "mode": "shout",
-   "text": "¡¿Un niño sabe que Melchor es Gonzalo?! ¡Se acaba la cabalgata!",
-   "at": 28.577,
-   "dur": 3.418,
+   "text": "¡¿Y si os digo que ahora grita «Nieves, cincuenta velas»?!",
+   "at": 25.179,
+   "dur": 2.86,
    "react": [
-    "Nerea"
+    "Nieves"
    ]
   },
   {
-   "who": "Gonzalo",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Tranquila, Toñi. Es mi nieto. Me acaba de mandar una foto.",
-   "at": 32.725,
-   "dur": 3.243
+   "text": "Vale, ya no tiene sentido. Era tu fiesta sorpresa, Nieves.",
+   "at": 28.769,
+   "dur": 3.437
   },
   {
-   "who": "Gonzalo",
+   "who": "Felisa",
    "mode": "normal",
-   "text": "Sale con la barba puesta. Y pone: «Te la cambio por una bici».",
-   "at": 36.698,
-   "dur": 3.392,
+   "text": "Los regalos, debajo de mi colchón. Y Coco nos oía planearlo.",
+   "at": 32.935,
+   "dur": 3.671,
    "react": [
-    "Toñi",
-    "Nerea"
+    "Nieves"
    ]
   },
   {
-   "who": "Toñi",
+   "who": "Felisa",
    "mode": "normal",
-   "text": "Gonzalo, págale. Que el niño negocia mejor que el ayuntamiento.",
-   "at": 40.82,
-   "dur": 3.718
+   "text": "Sábado a las ocho. Y pon cara de sorpresa, que el loro ya la ensaya.",
+   "at": 37.336,
+   "dur": 4.034
   }
  ],
  "outro": {
-  "text": "¿Tú le comprarías la bici al nieto?",
-  "at": 44.918
+  "text": "¿Tú le perdonarías al loro el chivatazo?",
+  "at": 41.75
  },
- "duration": 48.14,
- "group": "Cabalgata de Reyes · Villarejo 👑",
- "theme": "chicle",
+ "duration": 45.32,
+ "group": "Patio de luces · Bloque 9 🦜",
+ "theme": "menta",
  "members": [
   {
-   "name": "Toñi",
-   "color": "#c2410c",
+   "name": "Nieves",
+   "color": "#be185d",
+   "voz": "mujer"
+  },
+  {
+   "name": "Iván",
+   "color": "#1d4ed8",
+   "voz": "chico"
+  },
+  {
+   "name": "Felisa",
+   "color": "#15803d",
    "voz": "abuela"
-  },
-  {
-   "name": "Gonzalo",
-   "color": "#7c3aed",
-   "voz": "hombre"
-  },
-  {
-   "name": "Nerea",
-   "color": "#0e7490",
-   "voz": "chica"
   }
  ]
 }
