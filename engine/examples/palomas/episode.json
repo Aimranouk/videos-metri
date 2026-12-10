@@ -1,47 +1,32 @@
 {
- "title": "El del 4º sube al tejado con prismáticos cada noche 🔭",
+ "title": "Aparece una estatua tapada en la rotonda… y Paco no quiere mirar 🗿",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "paco",
-  "pepe"
+  "mari",
+  "pepe",
+  "paco"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las nueve, alguien sube al tejado con unos prismáticos.",
+   "text": "Esta mañana, en mitad de la rotonda, ha aparecido algo tapado con una sábana.",
    "at": 0.35,
-   "dur": 3.878
+   "dur": 4.288
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Paco... el del cuarto apunta al sexto A. Todas las noches.",
-   "at": 4.758,
-   "dur": 2.837,
-   "to": "paco",
-   "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pepe, tú que eres detective. Dicen que vigila a su exmujer.",
-   "at": 7.775,
-   "dur": 3.167,
+   "text": "Pepe... es una estatua. Y dicen que es del alcalde.",
+   "at": 5.168,
+   "dur": 2.399,
    "to": "pepe",
    "bubble": {
-    "text": "¿SU EX?",
+    "text": "¡UNA ESTATUA!",
     "over": "pepe"
    },
    "react": [
@@ -49,116 +34,111 @@
    ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Lo he cronometrado. Hora y media sin parpadear. Eso es de profesional.",
-   "at": 11.122,
-   "dur": 3.873,
+   "text": "Yo de vosotros no miraría. Mejor nos vamos a otra fuente.",
+   "at": 7.747,
+   "dur": 3.215
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Paco lleva una semana posando de perfil en el ayuntamiento.",
+   "at": 11.143,
+   "dur": 2.987,
+   "to": "pepe",
    "bubble": {
-    "text": "¡PROFESIONAL!",
+    "text": "¿POSANDO?",
     "over": "pepe"
    }
   },
   {
-   "who": "toni",
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Y un señor con barba le ha dado migas tres mañanas seguidas.",
+   "at": 14.309,
+   "dur": 3.332
+  },
+  {
+   "who": "mari",
    "mode": "whisper",
-   "text": "Y cuando él grita, en el sexto A gritan a la vez.",
-   "at": 15.524,
-   "dur": 2.466,
+   "text": "Eso es que le pagan. Paco es espía del ayuntamiento.",
+   "at": 18.172,
+   "dur": 2.571,
    "to": "pepe",
    "bubble": {
-    "text": "¡A LA VEZ!",
+    "text": "¡ESPÍA!",
     "over": "pepe"
    },
    "react": [
-    "paco",
     "pepe"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Eso son mensajes en clave. Están compinchados, seguro.",
-   "at": 18.17,
-   "dur": 3.133
-  },
-  {
    "who": "pepe",
    "mode": "shout",
-   "text": "¡¡El sexto A prepara un golpe y el del cuarto es el vigía!!",
-   "at": 21.633,
-   "dur": 2.958,
+   "text": "¡¡Paco vende los chismes del barrio a cambio de pan!!",
+   "at": 21.072,
+   "dur": 2.776,
    "bubble": {
-    "text": "¡UN GOLPE!",
+    "text": "¡TRAIDOR!",
     "over": "pepe"
    },
    "react": [
-    "toni",
+    "mari",
     "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Anoche, Pepe se escondió detrás de la chimenea para pillarle.",
-   "at": 24.771,
-   "dur": 3.221
+   "text": "A mediodía, el alcalde tiró de la sábana.",
+   "at": 24.028,
+   "dur": 2.279
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "No vigila a nadie... es que el sexto A tiene una tele enorme.",
-   "at": 28.523,
-   "dur": 3.13,
-   "to": "toni",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Es... una paloma. Gris. Gorda. Sacando pecho como un tenor.",
+   "at": 26.487,
+   "dur": 2.878,
    "bubble": {
-    "text": "¡LA TELE!",
-    "over": "toni"
+    "text": "¡¿UNA PALOMA?!",
+    "over": "mari"
    },
    "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿Y los gritos a la vez?",
-   "at": 31.832,
-   "dur": 1.298
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Goles. Lleva tres años viendo el fútbol gratis desde el tejado.",
-   "at": 33.311,
-   "dur": 3.464,
-   "bubble": {
-    "text": "¡GOL!",
-    "over": "pepe"
-   },
-   "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Pobre... y anoche le cambiaron de canal justo en el penalti.",
-   "at": 36.955,
-   "dur": 2.798,
+   "text": "Vale, lo confieso. Posé yo. Tres mañanas, con mi perfil bueno.",
+   "at": 29.545,
+   "dur": 3.409,
    "bubble": {
-    "text": "¡EL PENALTI!",
+    "text": "¡ERA YO!",
     "over": "paco"
-   },
-   "react": [
-    "toni",
-    "pepe"
-   ]
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y el cartel pone: «A la paloma más cotilla del barrio».",
+   "at": 33.133,
+   "dur": 2.597
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Paco, el más cotilla? Si el chisme lo he corrido yo. Esto es enchufe.",
+   "at": 35.91,
+   "dur": 3.765
   }
  ],
  "outro": {
-  "text": "¿Tú también subirías al tejado por un partido?",
-  "at": 40.132
+  "text": "¿A quién de tu barrio le harías una estatua?",
+  "at": 40.056
  },
- "duration": 43.96
+ "duration": 43.56
 }
