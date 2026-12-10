@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El hámster de clase vuelve del puente… y NO es Bolita 🐹",
+  "group": "Familias 2ºA · Cole Los Almendros 🐹",
+  "theme": "menta",
+  "members": [
+    {"name": "Yolanda", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Isma", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Tere", "color": "#b5651d", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 8:02. El hámster de clase acaba de volver del puente."},
+    {"who": "Yolanda", "text": "Familias... ese hámster NO es Bolita. Bolita tenía una mancha negra."},
+    {"who": "Abuela Tere", "text": "Pues este es blanco entero. Y el doble de gordo.", "react": ["Yolanda"]},
+    {"who": "Yolanda", "text": "Se lo llevó Isma el puente. Yo no digo nada. Pero ahí lo dejo."},
+    {"who": "Abuela Tere", "mode": "deleted", "text": "Mi nieta dice que Isma tiene un gato nuevo."},
+    {"who": "Isma", "text": "Acabo de leerlo todo. Os lo explico."},
+    {"who": "Yolanda", "mode": "shout", "text": "¡¡Isma ha cambiado a Bolita y pensaba que no nos íbamos a dar cuenta!!", "react": ["Abuela Tere"]},
+    {"who": "Isma", "text": "Sí, se me escapó y compré otro. Pero el que me dieron tampoco tenía mancha."},
+    {"who": "Abuela Tere", "text": "Uy. Porque en octubre se le escapó a Yolanda. Me lo contó en la puerta.", "react": ["Isma"]},
+    {"who": "Yolanda", "mode": "deleted", "text": "Tere, eso era un secreto."},
+    {"who": "Yolanda", "text": "Vale. Llevamos tres Bolitas. Y la profe ha pedido fotos para el anuario."}
+  ],
+  "outro": "¿Tú se lo habrías dicho a la profe?"
+}
