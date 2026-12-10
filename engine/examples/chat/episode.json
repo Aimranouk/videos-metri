@@ -1,5 +1,5 @@
 {
- "title": "Ainhoa devuelve el anillo a dos días de la boda… 💍",
+ "title": "El nuevo del 5ºC teclea toda la noche… con nuestros nombres ✍️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan dos días para la boda. A las dos y catorce, alguien escribe esto.",
+   "text": "Tres de la madrugada. El vecino nuevo del quinto C sube su mudanza… a oscuras.",
    "at": 0.35,
-   "dur": 4.031
+   "dur": 4.224
   },
   {
-   "who": "Vane",
+   "who": "Loli",
    "mode": "normal",
-   "text": "Acabo de ver a Ainhoa en la joyería. Devolviendo el anillo.",
-   "at": 5.111,
-   "dur": 3.01,
+   "text": "Lleva una semana aquí y nadie le ha visto la cara. Nadie.",
+   "at": 5.304,
+   "dur": 3.358
+  },
+  {
+   "who": "Yaiza",
+   "mode": "normal",
+   "text": "Yo le oigo teclear toda la noche. Tac, tac, tac. Sin parar.",
+   "at": 9.392,
+   "dur": 3.422
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Y en su buzón pone solo una letra: «X». Como los espías.",
+   "at": 13.544,
+   "dur": 3.388
+  },
+  {
+   "who": "Loli",
+   "mode": "normal",
+   "text": "Hoy he mirado su basura. Folios rotos con nuestros nombres.",
+   "at": 17.662,
+   "dur": 3.5,
    "react": [
-    "Rubén"
+    "Yaiza"
    ]
   },
   {
-   "who": "Rubén",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "¿El de compromiso? ¿Mi hermana? ¿El de la piedrecita?",
-   "at": 8.851,
-   "dur": 2.667
+   "text": "¿Nuestros nombres? ¿El mío también?",
+   "at": 21.892,
+   "dur": 1.756
   },
   {
-   "who": "Vane",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Y le ha dicho al joyero: «Este ya no me vale. Quiero uno más grande».",
-   "at": 12.248,
-   "dur": 3.2
+   "text": "Uno decía: «La del segundo lo sabe todo. Quitarla en el capítulo tres».",
+   "at": 24.378,
+   "dur": 4.185
   },
   {
-   "who": "Tía Charo",
-   "mode": "normal",
-   "text": "Ya lo decía yo. Ese Sergio la escucha como a la tele: con el volumen quitado.",
-   "at": 16.178,
-   "dur": 4.46
-  },
-  {
-   "who": "Rubén",
-   "mode": "normal",
-   "text": "Más grande... Eso es que hay otro novio. Uno con más presupuesto.",
-   "at": 21.368,
-   "dur": 3.52
-  },
-  {
-   "who": "Tía Charo",
-   "mode": "deleted",
-   "text": "Yo siempre preferí al primo Edu, para qué mentir.",
-   "at": 25.618,
-   "dur": 2.937
-  },
-  {
-   "who": "Vane",
+   "who": "Loli",
    "mode": "shout",
-   "text": "¡¡Ainhoa cambia de novio a dos días de la boda!!",
-   "at": 29.435,
-   "dur": 2.218,
+   "text": "¡¡El del quinto C está tramando algo contra la comunidad!!",
+   "at": 29.444,
+   "dur": 3.333,
    "react": [
-    "Rubén",
-    "Tía Charo"
+    "Yaiza",
+    "Fermín"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces escribe alguien que nadie sabía que estaba en el grupo.",
-   "at": 31.833,
-   "dur": 3.648
+   "text": "A la mañana siguiente, aparece un cartel en el portal.",
+   "at": 32.957,
+   "dur": 2.88
   },
   {
-   "who": "Ainhoa",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "Era para ensanchar el anillo. Llevo tres despedidas a base de croquetas.",
-   "at": 36.211,
-   "dur": 3.857
+   "text": "Pone: «Escritor busca vecinos cotillas para su novela. Ya tengo tres».",
+   "at": 36.567,
+   "dur": 3.686
   },
   {
-   "who": "Ainhoa",
+   "who": "Fermín",
+   "mode": "deleted",
+   "text": "Pues yo quiero salir más guapo que el marido de la Loli.",
+   "at": 40.983,
+   "dur": 3.236
+  },
+  {
+   "who": "Loli",
    "mode": "normal",
-   "text": "Y tranquila, tía Charo. Te siento al lado del primo Edu.",
-   "at": 40.798,
-   "dur": 3.003
+   "text": "¿Capítulo tres? Que me quite. Pero que ponga que yo tenía razón.",
+   "at": 44.949,
+   "dur": 3.673
   }
  ],
  "outro": {
-  "text": "¿Qué habrías escrito tú antes de saber que la novia leía el grupo?",
-  "at": 44.182
+  "text": "¿Tú saldrías en la novela del vecino del quinto C?",
+  "at": 49.002
  },
- "duration": 48.96,
- "group": "Boda Ainhoa y Sergio 💍",
- "theme": "cielo",
+ "duration": 53.04,
+ "group": "Vecinos Calle Olmo 12 🏠",
+ "theme": "noche",
  "members": [
   {
-   "name": "Vane",
+   "name": "Loli",
    "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Tía Charo",
-   "color": "#c77a1a",
    "voz": "abuela"
   },
   {
-   "name": "Rubén",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Yaiza",
+   "color": "#1f8f6a",
+   "voz": "chica"
   },
   {
-   "name": "Ainhoa",
-   "color": "#1f8f6a",
-   "voz": "mujer"
+   "name": "Fermín",
+   "color": "#2d7be0",
+   "voz": "abuelo"
   }
  ]
 }
