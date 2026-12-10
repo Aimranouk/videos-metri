@@ -1,5 +1,5 @@
 {
- "title": "El abuelo confiesa: «Llevo 30 años engañando a la abuela»",
+ "title": "El hámster de clase vuelve del puente… y NO es Bolita 🐹",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,111 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, diez y cuarto de la noche. El abuelo Fermín escribe en el grupo. Por primera vez.",
+   "text": "Lunes, 8:02. El hámster de clase acaba de volver del puente.",
    "at": 0.35,
-   "dur": 4.906
+   "dur": 3.856
   },
   {
-   "who": "Fermín",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "Tengo que confesaros algo. Llevo treinta años engañando a vuestra abuela.",
-   "at": 5.986,
-   "dur": 4.527
+   "text": "Familias... ese hámster NO es Bolita. Bolita tenía una mancha negra.",
+   "at": 4.936,
+   "dur": 3.797
   },
   {
-   "who": "Nuria",
+   "who": "Abuela Tere",
    "mode": "normal",
-   "text": "Abuelo, ¿esto lo has escrito tú o se te ha sentado el gato en el móvil?",
-   "at": 11.242,
-   "dur": 3.502
-  },
-  {
-   "who": "Fermín",
-   "mode": "deleted",
-   "text": "Todos los jueves a las cinco. En el cuarto, con la Chelo.",
-   "at": 15.474,
-   "dur": 3.315
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Lo he leído antes de que lo borrara. Los jueves. Con la Chelo del cuarto.",
-   "at": 19.518,
-   "dur": 3.466
-  },
-  {
-   "who": "Nuria",
-   "mode": "normal",
-   "text": "Y la abuela lleva treinta años diciendo que los jueves se va al bingo.",
-   "at": 23.714,
-   "dur": 3.369
-  },
-  {
-   "who": "Dani",
-   "mode": "shout",
-   "text": "¡¿Que el abuelo tiene una vida secreta en el cuarto?!",
-   "at": 27.963,
-   "dur": 2.38,
+   "text": "Pues este es blanco entero. Y el doble de gordo.",
+   "at": 9.464,
+   "dur": 2.737,
    "react": [
-    "Nuria"
+    "Yolanda"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "Entonces la abuela Pilar escribe. Por primera vez también.",
-   "at": 30.523,
+   "text": "Se lo llevó Isma el puente. Yo no digo nada. Pero ahí lo dejo.",
+   "at": 12.931,
    "dur": 3.243
   },
   {
-   "who": "Fermín",
-   "mode": "normal",
-   "text": "Pilar, las croquetas de los domingos no son tuyas. Las hago yo. La Chelo me enseñó.",
-   "at": 34.495,
-   "dur": 4.846
+   "who": "Abuela Tere",
+   "mode": "deleted",
+   "text": "Mi nieta dice que Isma tiene un gato nuevo.",
+   "at": 16.903,
+   "dur": 2.532
   },
   {
-   "who": "Pilar",
+   "who": "Isma",
    "mode": "normal",
-   "text": "Lo sé desde el noventa y seis. ¿Por qué te crees que me voy los jueves?",
-   "at": 40.072,
-   "dur": 3.741
+   "text": "Acabo de leerlo todo. Os lo explico.",
+   "at": 20.165,
+   "dur": 2.155
   },
   {
-   "who": "Pilar",
-   "mode": "normal",
-   "text": "Para dejarte la cocina libre. Yo al bingo no he ido en mi vida.",
-   "at": 44.543,
-   "dur": 3.559
+   "who": "Yolanda",
+   "mode": "shout",
+   "text": "¡¡Isma ha cambiado a Bolita y pensaba que no nos íbamos a dar cuenta!!",
+   "at": 23.2,
+   "dur": 3.499,
+   "react": [
+    "Abuela Tere"
+   ]
   },
   {
-   "who": "Pilar",
+   "who": "Isma",
    "mode": "normal",
-   "text": "Y el que se lo cuente a los primos, el domingo come lentejas.",
-   "at": 48.832,
-   "dur": 3.263
+   "text": "Sí, se me escapó y compré otro. Pero el que me dieron tampoco tenía mancha.",
+   "at": 27.428,
+   "dur": 4.158
+  },
+  {
+   "who": "Abuela Tere",
+   "mode": "normal",
+   "text": "Uy. Porque en octubre se le escapó a Yolanda. Me lo contó en la puerta.",
+   "at": 32.316,
+   "dur": 3.938,
+   "react": [
+    "Isma"
+   ]
+  },
+  {
+   "who": "Yolanda",
+   "mode": "deleted",
+   "text": "Tere, eso era un secreto.",
+   "at": 36.985,
+   "dur": 1.493
+  },
+  {
+   "who": "Yolanda",
+   "mode": "normal",
+   "text": "Vale. Llevamos tres Bolitas. Y la profe ha pedido fotos para el anuario.",
+   "at": 39.208,
+   "dur": 3.857
   }
  ],
  "outro": {
-  "text": "¿Y tú habrías guardado el secreto de las croquetas?",
-  "at": 52.475
+  "text": "¿Tú se lo habrías dicho a la profe?",
+  "at": 43.445
  },
- "duration": 56.4,
- "group": "Familia Ortuño 🥘",
- "theme": "chicle",
+ "duration": 46.52,
+ "group": "Familias 2ºA · Cole Los Almendros 🐹",
+ "theme": "menta",
  "members": [
   {
-   "name": "Fermín",
-   "color": "#b45309",
-   "voz": "abuelo"
+   "name": "Yolanda",
+   "color": "#e0457a",
+   "voz": "mujer"
   },
   {
-   "name": "Nuria",
-   "color": "#7c3aed",
-   "voz": "chica"
+   "name": "Isma",
+   "color": "#2d7be0",
+   "voz": "hombre"
   },
   {
-   "name": "Dani",
-   "color": "#0e7490",
-   "voz": "chico"
-  },
-  {
-   "name": "Pilar",
-   "color": "#be123c",
+   "name": "Abuela Tere",
+   "color": "#b5651d",
    "voz": "abuela"
   }
  ]
