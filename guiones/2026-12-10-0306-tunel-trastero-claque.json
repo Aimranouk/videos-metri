@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El túnel del trastero 4",
+  "group": "Vecinos Las Acacias 🏢",
+  "theme": "noche",
+  "members": [
+    {"name": "Pilar", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Marcial", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres de la madrugada. Alguien escribe en el grupo de vecinos. En mayúsculas."},
+    {"who": "Pilar", "text": "Otra vez los golpes en el trastero cuatro. Tac, tac, tac. Toda la noche."},
+    {"who": "Iván", "text": "Yo también los oigo. Y cada noche suenan más hondo."},
+    {"who": "Pilar", "text": "Lo tengo clarísimo: alguien está cavando un túnel."},
+    {"who": "Iván", "text": "Ayer vi salir a uno del trastero. Blanco de polvo de arriba abajo.", "react": ["Pilar"]},
+    {"who": "Pilar", "mode": "deleted", "text": "Yo creo que van a por la caja fuerte del banco de enfrente."},
+    {"who": "Iván", "mode": "shout", "text": "¡¿Un túnel hasta el banco?! ¡Llamo al presidente ahora mismo!"},
+    {"who": "Marcial", "text": "Buenas noches. Soy Marcial, el del trastero cuatro."},
+    {"who": "Marcial", "text": "No es un túnel. Es claqué. Me he apuntado para bailar en Nochebuena.", "react": ["Pilar", "Iván"]},
+    {"who": "Marcial", "text": "Y el polvo es talco. Para no resbalarme con setenta y ocho años."},
+    {"who": "Pilar", "text": "Marcial... ¿el viernes cabe una más en el trastero?"}
+  ],
+  "outro": "¿Tú te apuntarías a claqué con Marcial?"
+}
