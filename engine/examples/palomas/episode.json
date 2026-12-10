@@ -1,155 +1,160 @@
 {
- "title": "El faro parpadea cada noche… y un barco le contesta 🔦",
+ "title": "Don Eusebio, 84 años, baja cada día con una tabla de surf… 🏄",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "paco"
+  "toni",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hace tres noches que el faro no gira. Solo parpadea.",
+   "text": "En diciembre, en los apartamentos de la playa no queda nadie. Casi nadie.",
    "at": 0.35,
-   "dur": 3.051
+   "dur": 3.925
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari... el farero manda mensajes con la luz. Todas las noches.",
-   "at": 3.931,
-   "dur": 2.983,
-   "to": "mari",
+   "text": "Carmen... el del ático baja cada mañana con una tabla de surf.",
+   "at": 4.805,
+   "dur": 3.112,
+   "to": "carmen",
    "bubble": {
-    "text": "¡MENSAJES!",
-    "over": "mari"
+    "text": "¡SURF!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Don Eusebio? ¡Si tiene ochenta y cuatro años y bastón!",
+   "at": 8.098,
+   "dur": 2.999,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡CON BASTÓN!",
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Paco, que el farero tiene un amor secreto al otro lado del mar.",
-   "at": 7.444,
-   "dur": 2.963,
-   "to": "paco",
+   "text": "Pues hay arena en el ascensor. Y un neopreno tendido en su balcón.",
+   "at": 11.626,
+   "dur": 3.625,
+   "to": "toni",
    "bubble": {
-    "text": "¡AMOR SECRETO!",
-    "over": "paco"
+    "text": "PRUEBAS",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Lo he seguido tres días. Sale a las siete y vuelve empapado.",
+   "at": 15.431,
+   "dur": 3.263,
+   "bubble": {
+    "text": "¡EMPAPADO!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "carmen",
+    "pepe"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Amor nada. Eso es contrabando. Luz larga, luz corta... clarísimo.",
-   "at": 10.587,
-   "dur": 3.532,
-   "to": "mari",
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Dicen que entrena a escondidas para un campeonato... en Hawái.",
+   "at": 19.225,
+   "dur": 3.227,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CONTRABANDO!",
-    "over": "mari"
-   },
-   "react": [
-    "lola"
-   ]
+    "text": "¡HAWÁI!",
+    "over": "pepe"
+   }
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Así que Paco sacó una libreta y se puso a apuntar. Raya, punto, raya.",
-   "at": 14.299,
-   "dur": 3.968
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y desde un barco le contestan. Le contestan, Paco.",
-   "at": 18.447,
-   "dur": 2.817,
-   "to": "paco",
-   "bubble": {
-    "text": "¡LE CONTESTAN!",
-    "over": "paco"
-   },
-   "react": [
-    "mari",
-    "paco"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Lo he descifrado: está hablando de NOSOTRAS!!",
-   "at": 21.595,
-   "dur": 2.086,
+   "text": "¡¡Don Eusebio se va a Hawái y no se lo ha dicho a su mujer!!",
+   "at": 22.781,
+   "dur": 2.931,
    "bubble": {
-    "text": "¡DE NOSOTRAS!",
-    "over": "mari"
+    "text": "¡ESCÁNDALO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Dice: «Las palomas de la barandilla lo cuentan todo».",
-   "at": 24.211,
-   "dur": 2.575,
-   "to": "lola",
-   "bubble": {
-    "text": "¡TODO!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
+    "toni",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y el barco contestaba: «Pues a ellas no les cuentes nada. Te quiero. Tu mujer».",
-   "at": 26.966,
-   "dur": 4.096
+   "text": "Esa tarde, Toni lo sigue hasta la orilla. Con sus gafas de sol. En silencio.",
+   "at": 25.892,
+   "dur": 4.053
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Bueno... a ver... en eso no le falta razón.",
-   "at": 31.242,
-   "dur": 2.044,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Pues yo mañana se lo cuento a las gaviotas.",
-   "at": 33.466,
-   "dur": 2.151,
-   "to": "lola",
+   "text": "Chicos... el que surfea no es él. Es Dolores, su mujer.",
+   "at": 30.126,
+   "dur": 2.746,
    "bubble": {
-    "text": "¡A LAS GAVIOTAS!",
-    "over": "lola"
+    "text": "¡DOLORES!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "carmen",
+    "pepe"
    ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Él solo le lleva la tabla, le sujeta la toalla y llora de orgullo.",
+   "at": 33.052,
+   "dur": 3.508
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Y lo de Hawái, qué?",
+   "at": 36.74,
+   "dur": 1.137,
+   "to": "toni",
+   "bubble": {
+    "text": "¿Y HAWÁI?",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Verdad. Va ella. Y a mí me ha apuntado a clases. Empiezo el lunes.",
+   "at": 38.058,
+   "dur": 3.234,
+   "bubble": {
+    "text": "¡EL LUNES!",
+    "over": "toni"
+   }
   }
  ],
  "outro": {
-  "text": "¿Qué le habrías contestado tú al farero?",
-  "at": 35.997
+  "text": "¿Te apuntarías a clases de surf con Dolores?",
+  "at": 41.672
  },
- "duration": 39.39
+ "duration": 45.39
 }
