@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Amanece una casa ROSA en el pueblo blanco… 🩷",
+  "mood": "noche",
+  "barrio": "pueblo-blanco",
+  "cast": ["carmen", "rosi", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Amaneció una casa rosa en el pueblo blanco. Y nadie se atrevía a preguntar."},
+    {"who": "carmen", "to": "rosi", "mode": "normal", "text": "Rosi, esto es un caso. La casa de don Celestino, rosa chicle.", "bubble": "¡ROSA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Dicen que la pintó de noche, con linterna y sin hacer ruido.", "bubble": "DE NOCHE", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Y lleva una semana sin salir de casa. Algo esconde.", "bubble": "¡SE ESCONDE!", "react": ["carmen", "rosi"]},
+    {"who": "carmen", "mode": "normal", "text": "Pistas: una brocha en la valla, pintura en la ventana... y una baraja.", "bubble": "¿UNA BARAJA?"},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Y la panadera pasa por delante cada mañana y se ríe.", "bubble": "SE RÍE", "react": ["lola"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que don Celestino y la panadera están liados!!", "bubble": "¡LIADOS!", "react": ["carmen", "rosi"]},
+    {"who": "carmen", "mode": "normal", "text": "Liados no. Caso resuelto: fue una partida de mus.", "bubble": "¡MUS!", "react": ["lola", "rosi"]},
+    {"who": "carmen", "to": "rosi", "mode": "normal", "text": "Se jugó el color de su fachada... y ganó la panadera."},
+    {"who": "rosi", "to": "carmen", "mode": "normal", "text": "¿Y por qué no sale de casa?"},
+    {"who": "carmen", "mode": "normal", "text": "Porque también se jugó el bigote. Y también lo perdió.", "bubble": "¡SIN BIGOTE!", "react": ["lola", "rosi"]},
+    {"who": "lola", "mode": "normal", "text": "Pues un pueblo rosa... por fin me siento en casa."}
+  ],
+  "outro": "¿Tú qué te habrías jugado al mus?"
+}
