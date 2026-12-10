@@ -1,5 +1,5 @@
 {
- "title": "El nuevo del 5ºC teclea toda la noche… con nuestros nombres ✍️",
+ "title": "La abuela Puri aprueba el carnet a los 81… y huele a croqueta 🚗",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres de la madrugada. El vecino nuevo del quinto C sube su mudanza… a oscuras.",
+   "text": "Grupo de la autoescuela. Siete suspensos esta semana… y una sola aprobada.",
    "at": 0.35,
-   "dur": 4.224
+   "dur": 4.245
   },
   {
-   "who": "Loli",
+   "who": "Desi",
    "mode": "normal",
-   "text": "Lleva una semana aquí y nadie le ha visto la cara. Nadie.",
-   "at": 5.304,
-   "dur": 3.358
+   "text": "¿Habéis visto la lista? La abuela Puri, ochenta y un años. Aprobada a la primera.",
+   "at": 5.325,
+   "dur": 4.197
   },
   {
-   "who": "Yaiza",
+   "who": "Agustín",
    "mode": "normal",
-   "text": "Yo le oigo teclear toda la noche. Tac, tac, tac. Sin parar.",
-   "at": 9.392,
-   "dur": 3.422
+   "text": "Yo voy por el quinto intento. Y ella no sabe ni dar marcha atrás.",
+   "at": 10.252,
+   "dur": 3.73
   },
   {
-   "who": "Fermín",
+   "who": "Desi",
    "mode": "normal",
-   "text": "Y en su buzón pone solo una letra: «X». Como los espías.",
-   "at": 13.544,
-   "dur": 3.388
-  },
-  {
-   "who": "Loli",
-   "mode": "normal",
-   "text": "Hoy he mirado su basura. Folios rotos con nuestros nombres.",
-   "at": 17.662,
-   "dur": 3.5,
+   "text": "Dicen que cada lunes le lleva al profe un táper de croquetas.",
+   "at": 14.712,
+   "dur": 3.165,
    "react": [
-    "Yaiza"
+    "Agustín"
    ]
   },
   {
-   "who": "Yaiza",
+   "who": "Agustín",
    "mode": "normal",
-   "text": "¿Nuestros nombres? ¿El mío también?",
-   "at": 21.892,
-   "dur": 1.756
+   "text": "Y que el examinador, al bajarse del coche, le dijo «mi reina».",
+   "at": 18.608,
+   "dur": 3.476
   },
   {
-   "who": "Fermín",
-   "mode": "normal",
-   "text": "Uno decía: «La del segundo lo sabe todo. Quitarla en el capítulo tres».",
-   "at": 24.378,
-   "dur": 4.185
-  },
-  {
-   "who": "Loli",
+   "who": "Desi",
    "mode": "shout",
-   "text": "¡¡El del quinto C está tramando algo contra la comunidad!!",
-   "at": 29.444,
-   "dur": 3.333,
+   "text": "¡¡Esto es un soborno con bechamel!! ¡Lo denuncio!",
+   "at": 22.964,
+   "dur": 2.335,
    "react": [
-    "Yaiza",
-    "Fermín"
+    "Agustín"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, aparece un cartel en el portal.",
-   "at": 32.957,
-   "dur": 2.88
+   "text": "Entonces, la abuela Puri escribe por primera vez en el grupo.",
+   "at": 25.479,
+   "dur": 3.281
   },
   {
-   "who": "Yaiza",
+   "who": "Abuela Puri",
    "mode": "normal",
-   "text": "Pone: «Escritor busca vecinos cotillas para su novela. Ya tengo tres».",
-   "at": 36.567,
-   "dur": 3.686
+   "text": "Hijos, el examinador es mi nieto. Por eso me examinó otro.",
+   "at": 29.49,
+   "dur": 3.571
   },
   {
-   "who": "Fermín",
+   "who": "Abuela Puri",
+   "mode": "normal",
+   "text": "Las croquetas eran para el profe, que está muy delgado. Y saqué un diez.",
+   "at": 33.79,
+   "dur": 3.951
+  },
+  {
+   "who": "Agustín",
    "mode": "deleted",
-   "text": "Pues yo quiero salir más guapo que el marido de la Loli.",
-   "at": 40.983,
-   "dur": 3.236
+   "text": "Puri, ¿adopta usted nietos? Pregunto por un amigo.",
+   "at": 38.472,
+   "dur": 3.026
   },
   {
-   "who": "Loli",
+   "who": "Abuela Puri",
    "mode": "normal",
-   "text": "¿Capítulo tres? Que me quite. Pero que ponga que yo tenía razón.",
-   "at": 44.949,
-   "dur": 3.673
+   "text": "Y Desi, hija… ¿tú no estabas ahora en la práctica? Porque te veo escribiendo.",
+   "at": 42.228,
+   "dur": 4.306
   }
  ],
  "outro": {
-  "text": "¿Tú saldrías en la novela del vecino del quinto C?",
-  "at": 49.002
+  "text": "¿Quién aprueba antes: Desi o Agustín?",
+  "at": 46.915
  },
- "duration": 53.04,
- "group": "Vecinos Calle Olmo 12 🏠",
- "theme": "noche",
+ "duration": 50.27,
+ "group": "Autoescuela La Glorieta · Alumnos 🚗",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Loli",
+   "name": "Desi",
    "color": "#e0457a",
-   "voz": "abuela"
-  },
-  {
-   "name": "Yaiza",
-   "color": "#1f8f6a",
    "voz": "chica"
   },
   {
-   "name": "Fermín",
+   "name": "Agustín",
    "color": "#2d7be0",
-   "voz": "abuelo"
+   "voz": "hombre"
+  },
+  {
+   "name": "Abuela Puri",
+   "color": "#1f8f6a",
+   "voz": "abuela"
   }
  ]
 }
