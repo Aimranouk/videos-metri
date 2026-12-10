@@ -1,144 +1,131 @@
 {
- "title": "Aparece una estatua tapada en la rotonda… y Paco no quiere mirar 🗿",
+ "title": "Alguien adelanta el reloj del campanario cada noche… ⏰",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "mari",
-  "pepe",
-  "paco"
+  "lola",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, en mitad de la rotonda, ha aparecido algo tapado con una sábana.",
+   "text": "Nadie en el pueblo sabía por qué el reloj iba siempre diez minutos adelantado.",
    "at": 0.35,
-   "dur": 4.288
+   "dur": 4.345
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe... es una estatua. Y dicen que es del alcalde.",
-   "at": 5.168,
-   "dur": 2.399,
-   "to": "pepe",
+   "text": "Toni... anoche vi una sombra subir al campanario a las tres.",
+   "at": 5.225,
+   "dur": 3.006,
+   "to": "toni",
    "bubble": {
-    "text": "¡UNA ESTATUA!",
-    "over": "pepe"
+    "text": "¡UNA SOMBRA!",
+    "over": "toni"
    },
    "react": [
-    "pepe"
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Yo de vosotros no miraría. Mejor nos vamos a otra fuente.",
-   "at": 7.747,
-   "dur": 3.215
+   "text": "Rosi, alguien adelanta el reloj a escondidas. Diez minutos cada noche.",
+   "at": 8.411,
+   "dur": 3.987,
+   "to": "rosi"
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Paco lleva una semana posando de perfil en el ayuntamiento.",
-   "at": 11.143,
-   "dur": 2.987,
-   "to": "pepe",
-   "bubble": {
-    "text": "¿POSANDO?",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Y un señor con barba le ha dado migas tres mañanas seguidas.",
-   "at": 14.309,
-   "dur": 3.332
-  },
-  {
-   "who": "mari",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Eso es que le pagan. Paco es espía del ayuntamiento.",
-   "at": 18.172,
-   "dur": 2.571,
-   "to": "pepe",
+   "text": "Eso es para que nadie note que falta algo en el pueblo.",
+   "at": 12.929,
+   "dur": 2.867,
+   "to": "lola",
    "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "pepe"
+    "text": "¿FALTA ALGO?",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y la sombra llevaba un saco enorme. Y olía raro.",
+   "at": 15.976,
+   "dur": 2.611
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Saco, de noche, con prisa... Esto es una banda organizada.",
+   "at": 18.767,
+   "dur": 3.145,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Paco vende los chismes del barrio a cambio de pan!!",
-   "at": 21.072,
-   "dur": 2.776,
+   "text": "¡¡Están robando el pueblo minuto a minuto!!",
+   "at": 22.242,
+   "dur": 2.142,
    "bubble": {
-    "text": "¡TRAIDOR!",
-    "over": "pepe"
+    "text": "¡¡ROBO!!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
-    "paco"
+    "lola",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A mediodía, el alcalde tiró de la sábana.",
-   "at": 24.028,
-   "dur": 2.279
+   "text": "Esa noche, las tres se escondieron detrás de la campana.",
+   "at": 24.564,
+   "dur": 2.944
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es... una paloma. Gris. Gorda. Sacando pecho como un tenor.",
-   "at": 26.487,
-   "dur": 2.878,
+   "text": "Es... la panadera. Con un saco de harina. Y una llave del reloj.",
+   "at": 27.688,
+   "dur": 3.15,
    "bubble": {
-    "text": "¡¿UNA PALOMA?!",
-    "over": "mari"
+    "text": "¡¿LA PANADERA?!",
+    "over": "toni"
    },
    "react": [
-    "pepe"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Vale, lo confieso. Posé yo. Tres mañanas, con mi perfil bueno.",
-   "at": 29.545,
-   "dur": 3.409,
-   "bubble": {
-    "text": "¡ERA YO!",
-    "over": "paco"
-   }
+   "text": "Lo adelanta para que el pueblo madrugue y el pan salga calentito.",
+   "at": 31.018,
+   "dur": 3.292
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y el cartel pone: «A la paloma más cotilla del barrio».",
-   "at": 33.133,
-   "dur": 2.597
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Paco, el más cotilla? Si el chisme lo he corrido yo. Esto es enchufe.",
-   "at": 35.91,
-   "dur": 3.765
+   "text": "Pues qué chisme más soso. Mañana lo cuento con robo, que vende más.",
+   "at": 34.49,
+   "dur": 3.645
   }
  ],
  "outro": {
-  "text": "¿A quién de tu barrio le harías una estatua?",
-  "at": 40.056
+  "text": "¿Tú habrías contado la verdad o la versión del robo?",
+  "at": 38.515
  },
- "duration": 43.56
+ "duration": 42.53
 }
