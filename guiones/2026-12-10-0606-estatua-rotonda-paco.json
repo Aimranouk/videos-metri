@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Aparece una estatua tapada en la rotonda… y Paco no quiere mirar 🗿",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["mari", "pepe", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana, en mitad de la rotonda, ha aparecido algo tapado con una sábana."},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pepe... es una estatua. Y dicen que es del alcalde.", "bubble": "¡UNA ESTATUA!", "react": ["pepe"]},
+    {"who": "paco", "text": "Yo de vosotros no miraría. Mejor nos vamos a otra fuente."},
+    {"who": "mari", "to": "pepe", "text": "Paco lleva una semana posando de perfil en el ayuntamiento.", "bubble": "¿POSANDO?"},
+    {"who": "pepe", "text": "Y un señor con barba le ha dado migas tres mañanas seguidas."},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Eso es que le pagan. Paco es espía del ayuntamiento.", "bubble": "¡ESPÍA!", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Paco vende los chismes del barrio a cambio de pan!!", "bubble": "¡TRAIDOR!", "react": ["mari", "paco"]},
+    {"who": "narrador", "text": "A mediodía, el alcalde tiró de la sábana."},
+    {"who": "mari", "text": "Es... una paloma. Gris. Gorda. Sacando pecho como un tenor.", "bubble": "¡¿UNA PALOMA?!", "react": ["pepe"]},
+    {"who": "paco", "text": "Vale, lo confieso. Posé yo. Tres mañanas, con mi perfil bueno.", "bubble": "¡ERA YO!"},
+    {"who": "mari", "text": "Y el cartel pone: «A la paloma más cotilla del barrio»."},
+    {"who": "pepe", "text": "¿Paco, el más cotilla? Si el chisme lo he corrido yo. Esto es enchufe."}
+  ],
+  "outro": "¿A quién de tu barrio le harías una estatua?"
+}
