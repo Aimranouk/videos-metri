@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La abuela Puri aprueba el carnet a los 81… y huele a croqueta 🚗",
+  "group": "Autoescuela La Glorieta · Alumnos 🚗",
+  "theme": "chicle",
+  "members": [
+    {"name": "Desi", "color": "#e0457a", "voz": "chica"},
+    {"name": "Agustín", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Puri", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo de la autoescuela. Siete suspensos esta semana… y una sola aprobada."},
+    {"who": "Desi", "text": "¿Habéis visto la lista? La abuela Puri, ochenta y un años. Aprobada a la primera."},
+    {"who": "Agustín", "text": "Yo voy por el quinto intento. Y ella no sabe ni dar marcha atrás."},
+    {"who": "Desi", "text": "Dicen que cada lunes le lleva al profe un táper de croquetas.", "react": ["Agustín"]},
+    {"who": "Agustín", "text": "Y que el examinador, al bajarse del coche, le dijo «mi reina»."},
+    {"who": "Desi", "mode": "shout", "text": "¡¡Esto es un soborno con bechamel!! ¡Lo denuncio!", "react": ["Agustín"]},
+    {"who": "narrador", "text": "Entonces, la abuela Puri escribe por primera vez en el grupo."},
+    {"who": "Abuela Puri", "text": "Hijos, el examinador es mi nieto. Por eso me examinó otro."},
+    {"who": "Abuela Puri", "text": "Las croquetas eran para el profe, que está muy delgado. Y saqué un diez."},
+    {"who": "Agustín", "mode": "deleted", "text": "Puri, ¿adopta usted nietos? Pregunto por un amigo."},
+    {"who": "Abuela Puri", "text": "Y Desi, hija… ¿tú no estabas ahora en la práctica? Porque te veo escribiendo."}
+  ],
+  "outro": "¿Quién aprueba antes: Desi o Agustín?"
+}
