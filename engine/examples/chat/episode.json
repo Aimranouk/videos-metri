@@ -1,5 +1,5 @@
 {
- "title": "El loro del 1º grita «¡Está debajo del colchón!» 🦜",
+ "title": "Ainhoa devuelve el anillo a dos días de la boda… 💍",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres días lleva el loro del primero gritando lo mismo al patio.",
+   "text": "Faltan dos días para la boda. A las dos y catorce, alguien escribe esto.",
    "at": 0.35,
-   "dur": 3.499
+   "dur": 4.031
   },
   {
-   "who": "Nieves",
+   "who": "Vane",
    "mode": "normal",
-   "text": "¿Nadie más oye al loro de Felisa? «¡Está debajo del colchón!»",
-   "at": 4.579,
-   "dur": 3.306
-  },
-  {
-   "who": "Iván",
-   "mode": "normal",
-   "text": "Cada mañana. Y luego grita: «¡Que no se entere la del quinto!»",
-   "at": 8.615,
-   "dur": 3.114
-  },
-  {
-   "who": "Nieves",
-   "mode": "normal",
-   "text": "Iván. La del quinto soy yo.",
-   "at": 12.459,
-   "dur": 1.643,
+   "text": "Acabo de ver a Ainhoa en la joyería. Devolviendo el anillo.",
+   "at": 5.111,
+   "dur": 3.01,
    "react": [
-    "Iván"
+    "Rubén"
    ]
   },
   {
-   "who": "Iván",
+   "who": "Rubén",
+   "mode": "normal",
+   "text": "¿El de compromiso? ¿Mi hermana? ¿El de la piedrecita?",
+   "at": 8.851,
+   "dur": 2.667
+  },
+  {
+   "who": "Vane",
+   "mode": "normal",
+   "text": "Y le ha dicho al joyero: «Este ya no me vale. Quiero uno más grande».",
+   "at": 12.248,
+   "dur": 3.2
+  },
+  {
+   "who": "Tía Charo",
+   "mode": "normal",
+   "text": "Ya lo decía yo. Ese Sergio la escucha como a la tele: con el volumen quitado.",
+   "at": 16.178,
+   "dur": 4.46
+  },
+  {
+   "who": "Rubén",
+   "mode": "normal",
+   "text": "Más grande... Eso es que hay otro novio. Uno con más presupuesto.",
+   "at": 21.368,
+   "dur": 3.52
+  },
+  {
+   "who": "Tía Charo",
    "mode": "deleted",
-   "text": "Igual el portero esconde ahí los sobres de la comunidad.",
-   "at": 14.831,
-   "dur": 2.751
+   "text": "Yo siempre preferí al primo Edu, para qué mentir.",
+   "at": 25.618,
+   "dur": 2.937
   },
   {
-   "who": "Nieves",
-   "mode": "normal",
-   "text": "Felisa, contesta. ¿Qué hay debajo de tu colchón?",
-   "at": 18.313,
-   "dur": 2.496
-  },
-  {
-   "who": "Felisa",
-   "mode": "normal",
-   "text": "Yo no sé nada. Coco aprende de todo el patio.",
-   "at": 21.539,
-   "dur": 2.76
-  },
-  {
-   "who": "Felisa",
+   "who": "Vane",
    "mode": "shout",
-   "text": "¡¿Y si os digo que ahora grita «Nieves, cincuenta velas»?!",
-   "at": 25.179,
-   "dur": 2.86,
+   "text": "¡¡Ainhoa cambia de novio a dos días de la boda!!",
+   "at": 29.435,
+   "dur": 2.218,
    "react": [
-    "Nieves"
+    "Rubén",
+    "Tía Charo"
    ]
   },
   {
-   "who": "Iván",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Vale, ya no tiene sentido. Era tu fiesta sorpresa, Nieves.",
-   "at": 28.769,
-   "dur": 3.437
+   "text": "Y entonces escribe alguien que nadie sabía que estaba en el grupo.",
+   "at": 31.833,
+   "dur": 3.648
   },
   {
-   "who": "Felisa",
+   "who": "Ainhoa",
    "mode": "normal",
-   "text": "Los regalos, debajo de mi colchón. Y Coco nos oía planearlo.",
-   "at": 32.935,
-   "dur": 3.671,
-   "react": [
-    "Nieves"
-   ]
+   "text": "Era para ensanchar el anillo. Llevo tres despedidas a base de croquetas.",
+   "at": 36.211,
+   "dur": 3.857
   },
   {
-   "who": "Felisa",
+   "who": "Ainhoa",
    "mode": "normal",
-   "text": "Sábado a las ocho. Y pon cara de sorpresa, que el loro ya la ensaya.",
-   "at": 37.336,
-   "dur": 4.034
+   "text": "Y tranquila, tía Charo. Te siento al lado del primo Edu.",
+   "at": 40.798,
+   "dur": 3.003
   }
  ],
  "outro": {
-  "text": "¿Tú le perdonarías al loro el chivatazo?",
-  "at": 41.75
+  "text": "¿Qué habrías escrito tú antes de saber que la novia leía el grupo?",
+  "at": 44.182
  },
- "duration": 45.32,
- "group": "Patio de luces · Bloque 9 🦜",
- "theme": "menta",
+ "duration": 48.96,
+ "group": "Boda Ainhoa y Sergio 💍",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Nieves",
-   "color": "#be185d",
-   "voz": "mujer"
+   "name": "Vane",
+   "color": "#e0457a",
+   "voz": "chica"
   },
   {
-   "name": "Iván",
-   "color": "#1d4ed8",
-   "voz": "chico"
-  },
-  {
-   "name": "Felisa",
-   "color": "#15803d",
+   "name": "Tía Charo",
+   "color": "#c77a1a",
    "voz": "abuela"
+  },
+  {
+   "name": "Rubén",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Ainhoa",
+   "color": "#1f8f6a",
+   "voz": "mujer"
   }
  ]
 }
