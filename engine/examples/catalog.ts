@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  teclado: async () => {
+    const { TecladoScene } = await import('./teclado/main');
+    return canvas => new TecladoScene(canvas);
+  },
   tumba: async () => {
     const { TumbaScene } = await import('./tumba/main');
     return canvas => new TumbaScene(canvas);

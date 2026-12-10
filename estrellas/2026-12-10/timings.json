@@ -1,0 +1,100 @@
+{
+ "duration": 36.75,
+ "lines": [
+  {
+   "who": "esc",
+   "mode": "shout",
+   "text": "¡¡La eñe se ha escapado del teclado!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 1.824
+  },
+  {
+   "who": "narrador",
+   "text": "Tres de la madrugada. En el teclado de la oficina... hay un hueco vacío.",
+   "gap": 0.1,
+   "at": 2.074,
+   "dur": 3.669
+  },
+  {
+   "who": "supr",
+   "mode": "whisper",
+   "text": "Yo la vi saltar con Alt Ge Erre... el de los símbolos. Arroba, euro... un ligón.",
+   "gap": 0.1,
+   "at": 5.843,
+   "dur": 4.28
+  },
+  {
+   "who": "intro",
+   "text": "Normal. Solo la pulsaban en diciembre, para felicitar el año.",
+   "gap": 0.1,
+   "at": 10.224,
+   "dur": 3.318
+  },
+  {
+   "who": "esc",
+   "mode": "shout",
+   "text": "¡¡Cuidado!! ¡¡Ramón está escribiendo!!",
+   "gap": 0.1,
+   "at": 13.642,
+   "dur": 1.659
+  },
+  {
+   "who": "supr",
+   "text": "Feliz... a... ene... o... nuevo... a toda la empresa.",
+   "gap": 0.1,
+   "at": 15.401,
+   "dur": 2.949
+  },
+  {
+   "who": "esc",
+   "mode": "shout",
+   "text": "¡¡Sin eñe!! ¡¡Ha escrito ano!!",
+   "gap": 0.1,
+   "at": 18.45,
+   "dur": 1.324
+  },
+  {
+   "who": "intro",
+   "mode": "shout",
+   "text": "¡¡No me pulses!! ¡¡No me pulses!!",
+   "gap": 0.35,
+   "at": 19.874,
+   "dur": 1.682
+  },
+  {
+   "who": "ene",
+   "text": "Holaaa... ¿Qué me he perdido? Estaba aquí debajo, entre las migas.",
+   "gap": 0.15,
+   "at": 21.906,
+   "dur": 3.071
+  },
+  {
+   "who": "supr",
+   "text": "Tranquilos, que yo lo borro.",
+   "gap": 0.1,
+   "at": 25.127,
+   "dur": 1.609
+  },
+  {
+   "who": "ctrl",
+   "text": "Suprimir, cariño... ya lo han leído cuarenta y ocho personas.",
+   "gap": 0.15,
+   "at": 26.837,
+   "dur": 3.264
+  },
+  {
+   "who": "ene",
+   "text": "¿Veis? Sin mí, el año no es lo mismo.",
+   "gap": 0.3,
+   "at": 30.251,
+   "dur": 1.82
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú has enviado alguna vez algo sin querer?",
+   "at": 32.371,
+   "dur": 2.576
+  }
+ ]
+}

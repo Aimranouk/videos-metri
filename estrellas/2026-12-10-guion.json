@@ -1,0 +1,28 @@
+{
+  "title": "La Ñ se escapó del teclado… y el jefe felicitó el «ano»",
+  "slug": "teclado",
+  "voces": {
+    "esc": "chico",
+    "supr": "abuela",
+    "intro": "hombre",
+    "ene": "chica",
+    "ctrl": "mujer"
+  },
+  "start": 0.15,
+  "cola": 1.6,
+  "lines": [
+    {"who": "esc", "mode": "shout", "text": "¡¡La eñe se ha escapado del teclado!!", "gap": 0.1},
+    {"who": "narrador", "text": "Tres de la madrugada. En el teclado de la oficina... hay un hueco vacío.", "gap": 0.1},
+    {"who": "supr", "mode": "whisper", "text": "Yo la vi saltar con Alt Ge Erre... el de los símbolos. Arroba, euro... un ligón.", "gap": 0.1},
+    {"who": "intro", "text": "Normal. Solo la pulsaban en diciembre, para felicitar el año.", "gap": 0.1},
+    {"who": "esc", "mode": "shout", "text": "¡¡Cuidado!! ¡¡Ramón está escribiendo!!", "gap": 0.1},
+    {"who": "supr", "text": "Feliz... a... ene... o... nuevo... a toda la empresa.", "gap": 0.1},
+    {"who": "esc", "mode": "shout", "text": "¡¡Sin eñe!! ¡¡Ha escrito ano!!", "gap": 0.1},
+    {"who": "intro", "mode": "shout", "text": "¡¡No me pulses!! ¡¡No me pulses!!", "gap": 0.35},
+    {"who": "ene", "text": "Holaaa... ¿Qué me he perdido? Estaba aquí debajo, entre las migas.", "gap": 0.15},
+    {"who": "supr", "text": "Tranquilos, que yo lo borro.", "gap": 0.1},
+    {"who": "ctrl", "text": "Suprimir, cariño... ya lo han leído cuarenta y ocho personas.", "gap": 0.15},
+    {"who": "ene", "text": "¿Veis? Sin mí, el año no es lo mismo.", "gap": 0.3},
+    {"who": "narrador", "text": "¿Tú has enviado alguna vez algo sin querer?"}
+  ]
+}
