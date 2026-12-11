@@ -1,150 +1,161 @@
 {
- "title": "Once hombres suben a casa de Herminia cada sábado… 🤫",
+ "title": "Un señor de corbata se columpia llorando a medianoche… 🌙",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "lola",
-  "rosi"
+  "toni",
+  "paco",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Herminia es viuda, tiene setenta y nueve años… y cada sábado recibe a once hombres.",
+   "text": "Cada noche, a las doce, alguien se columpia solo en el parque infantil.",
    "at": 0.35,
-   "dur": 4.672
+   "dur": 3.758
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola, los he contado desde el balcón. Once. Uno detrás de otro.",
-   "at": 5.552,
-   "dur": 3.611,
-   "to": "lola",
+   "text": "Paco, es un señor con corbata. Y se columpia llorando.",
+   "at": 4.638,
+   "dur": 3.114,
+   "to": "paco",
    "bubble": {
-    "text": "¡ONCE!",
-    "over": "lola"
+    "text": "¡LLORANDO!",
+    "over": "paco"
    },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi, Herminia tiene once novios. Y los cita a la vez.",
-   "at": 9.693,
-   "dur": 2.835,
-   "to": "rosi",
+   "text": "Pepe, dice Toni que está arruinado. Que ha perdido hasta la casa.",
+   "at": 8.282,
+   "dur": 3.308,
+   "to": "pepe",
    "bubble": {
-    "text": "¡ONCE NOVIOS!",
-    "over": "rosi"
+    "text": "¡ARRUINADO!",
+    "over": "pepe"
    },
    "react": [
-    "rosi"
+    "pepe"
    ]
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y desde dentro se la oye gritar: ¡más fuerte, más rápido!",
-   "at": 12.708,
-   "dur": 3.14,
-   "to": "carmen",
+   "text": "Qué va. Es el dueño de una constructora. Viene a medir el parque.",
+   "at": 11.77,
+   "dur": 3.593,
+   "to": "toni",
    "bubble": {
-    "text": "¡MÁS FUERTE!",
-    "over": "carmen"
+    "text": "¡CONSTRUCTORA!",
+    "over": "toni"
    },
    "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Y salen sudando. Todos. Con la cara roja.",
-   "at": 16.028,
-   "dur": 2.612,
-   "to": "rosi"
-  },
-  {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Herminia tiene a medio barrio loco y nosotras sin enterarnos!!",
-   "at": 18.97,
-   "dur": 2.989,
-   "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "lola"
-   },
-   "react": [
-    "carmen",
-    "rosi"
+    "toni",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Carmen se cuela por la ventana de la cocina a investigar.",
-   "at": 22.14,
-   "dur": 3.176
+   "text": "Paco decide investigar. Tres noches escondido detrás del tobogán.",
+   "at": 15.543,
+   "dur": 3.84
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Hay una pizarra con flechas. Y once pares de botas de fútbol.",
-   "at": 25.846,
-   "dur": 3.5,
-   "to": "lola",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pista uno: trae una libreta. Apunta números y luego se tapa los ojos.",
+   "at": 19.563,
+   "dur": 3.882,
    "bubble": {
-    "text": "¡BOTAS!",
-    "over": "lola"
+    "text": "¡PISTA!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Números... ¡Son los pisos que va a construir aquí!",
+   "at": 23.976,
+   "dur": 2.34,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡PISOS!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "rosi"
+    "pepe"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Herminia es… entrenadora?",
-   "at": 29.526,
-   "dur": 1.447,
-   "to": "carmen"
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Que nos tiran el parque y nos quedamos sin migas!!",
+   "at": 26.645,
+   "dur": 2.484,
+   "bubble": {
+    "text": "¡SIN MIGAS!",
+    "over": "pepe"
+   },
+   "react": [
+    "toni",
+    "paco"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Del equipo de veteranos del barrio. Tácticas en el salón, carreras en la escalera.",
-   "at": 31.154,
-   "dur": 4.58,
-   "to": "rosi"
+   "text": "El sábado por la tarde, el señor aparece con una niña de cinco años.",
+   "at": 29.309,
+   "dur": 3.947
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Y qué tal van?",
-   "at": 35.914,
-   "dur": 0.92,
-   "to": "carmen"
+   "text": "La niña grita: «¡Papá, a ver quién llega más alto!». Y él tiembla.",
+   "at": 33.436,
+   "dur": 3.112,
+   "bubble": {
+    "text": "¡RETO!",
+    "over": "paco"
+   }
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Invictos. El ascensor lleva dos años sin usarse.",
-   "at": 37.014,
-   "dur": 2.937,
-   "to": "lola"
+   "text": "No es constructor. Tiene vértigo. Llevaba un mes entrenando a escondidas.",
+   "at": 36.728,
+   "dur": 3.838,
+   "react": [
+    "toni",
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Ganó la niña, claro. Y él sigue viniendo de noche... ahora con casco.",
+   "at": 40.746,
+   "dur": 3.637,
+   "bubble": {
+    "text": "¡CON CASCO!",
+    "over": "pepe"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado mal de Herminia?",
-  "at": 40.331
+  "text": "¿Tú te habrías columpiado con tu hija o te rajas?",
+  "at": 44.763
  },
- "duration": 43.79
+ "duration": 48.64
 }
