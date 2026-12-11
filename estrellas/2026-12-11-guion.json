@@ -1,0 +1,95 @@
+{
+  "title": "El gancho tiene favorita… y lleva 4 años sin soltarla",
+  "slug": "gancho",
+  "voces": {
+    "pulpi": "chica",
+    "teo": "chico",
+    "margarita": "abuela",
+    "gancho": "hombre"
+  },
+  "start": 0.15,
+  "cola": 1.4,
+  "lines": [
+    {
+      "who": "pulpi",
+      "mode": "shout",
+      "text": "¡¡El gancho tiene una favorita... y todos sabemos quién es!!",
+      "gap": 0.1
+    },
+    {
+      "who": "narrador",
+      "text": "Recreativos cerrados. En la máquina de peluches, nadie duerme.",
+      "gap": 0.1
+    },
+    {
+      "who": "teo",
+      "mode": "whisper",
+      "text": "La jirafa. Cuatro años aquí, y el gancho nunca se la lleva.",
+      "gap": 0.1
+    },
+    {
+      "who": "pulpi",
+      "text": "¡Porque están liados! La coge, la acaricia... y la suelta.",
+      "gap": 0.1
+    },
+    {
+      "who": "teo",
+      "mode": "whisper",
+      "text": "Dicen que de noche baja sin moneda. A verla.",
+      "gap": 0.1
+    },
+    {
+      "who": "pulpi",
+      "mode": "shout",
+      "text": "¡¡Y se van a fugar juntos por el agujero de los premios!!",
+      "gap": 0.15
+    },
+    {
+      "who": "margarita",
+      "text": "¿Liada yo? Ay, niña... si estoy cosida al suelo.",
+      "gap": 0.1
+    },
+    {
+      "who": "margarita",
+      "text": "Soy el cebo. La máquina está trucada.",
+      "gap": 0.1
+    },
+    {
+      "who": "teo",
+      "mode": "shout",
+      "text": "¡¿Trucada?! ¡¿Entonces de aquí no sale nadie?!",
+      "gap": 0.2
+    },
+    {
+      "who": "narrador",
+      "text": "Y entonces... cayó una moneda.",
+      "gap": 0.4
+    },
+    {
+      "who": "pulpi",
+      "mode": "shout",
+      "text": "¡¡Que me lleva!! ¡¡Que me lleva!!",
+      "gap": 0.1
+    },
+    {
+      "who": "margarita",
+      "text": "Tranquila. A los tres segundos, te suelta.",
+      "gap": 0.5
+    },
+    {
+      "who": "gancho",
+      "mode": "whisper",
+      "text": "Buenas noches, Margarita.",
+      "gap": 0.15
+    },
+    {
+      "who": "margarita",
+      "text": "Buenas noches, Gustavo.",
+      "gap": 0.25
+    },
+    {
+      "who": "narrador",
+      "text": "¿Tú has sacado algo alguna vez de estas máquinas?"
+    }
+  ]
+}

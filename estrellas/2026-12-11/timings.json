@@ -1,0 +1,116 @@
+{
+ "duration": 40.19,
+ "lines": [
+  {
+   "who": "pulpi",
+   "mode": "shout",
+   "text": "¡¡El gancho tiene una favorita... y todos sabemos quién es!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 2.862
+  },
+  {
+   "who": "narrador",
+   "text": "Recreativos cerrados. En la máquina de peluches, nadie duerme.",
+   "gap": 0.1,
+   "at": 3.112,
+   "dur": 3.328
+  },
+  {
+   "who": "teo",
+   "mode": "whisper",
+   "text": "La jirafa. Cuatro años aquí, y el gancho nunca se la lleva.",
+   "gap": 0.1,
+   "at": 6.54,
+   "dur": 3.062
+  },
+  {
+   "who": "pulpi",
+   "text": "¡Porque están liados! La coge, la acaricia... y la suelta.",
+   "gap": 0.1,
+   "at": 9.702,
+   "dur": 3.021
+  },
+  {
+   "who": "teo",
+   "mode": "whisper",
+   "text": "Dicen que de noche baja sin moneda. A verla.",
+   "gap": 0.1,
+   "at": 12.822,
+   "dur": 2.316
+  },
+  {
+   "who": "pulpi",
+   "mode": "shout",
+   "text": "¡¡Y se van a fugar juntos por el agujero de los premios!!",
+   "gap": 0.15,
+   "at": 15.238,
+   "dur": 2.711
+  },
+  {
+   "who": "margarita",
+   "text": "¿Liada yo? Ay, niña... si estoy cosida al suelo.",
+   "gap": 0.1,
+   "at": 18.099,
+   "dur": 2.731
+  },
+  {
+   "who": "margarita",
+   "text": "Soy el cebo. La máquina está trucada.",
+   "gap": 0.1,
+   "at": 20.931,
+   "dur": 2.208
+  },
+  {
+   "who": "teo",
+   "mode": "shout",
+   "text": "¡¿Trucada?! ¡¿Entonces de aquí no sale nadie?!",
+   "gap": 0.2,
+   "at": 23.239,
+   "dur": 2.163
+  },
+  {
+   "who": "narrador",
+   "text": "Y entonces... cayó una moneda.",
+   "gap": 0.4,
+   "at": 25.601,
+   "dur": 1.661
+  },
+  {
+   "who": "pulpi",
+   "mode": "shout",
+   "text": "¡¡Que me lleva!! ¡¡Que me lleva!!",
+   "gap": 0.1,
+   "at": 27.663,
+   "dur": 1.231
+  },
+  {
+   "who": "margarita",
+   "text": "Tranquila. A los tres segundos, te suelta.",
+   "gap": 0.5,
+   "at": 28.994,
+   "dur": 2.525
+  },
+  {
+   "who": "gancho",
+   "mode": "whisper",
+   "text": "Buenas noches, Margarita.",
+   "gap": 0.15,
+   "at": 32.019,
+   "dur": 1.704
+  },
+  {
+   "who": "margarita",
+   "text": "Buenas noches, Gustavo.",
+   "gap": 0.25,
+   "at": 33.873,
+   "dur": 1.673
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú has sacado algo alguna vez de estas máquinas?",
+   "at": 35.796,
+   "dur": 2.795
+  }
+ ]
+}
