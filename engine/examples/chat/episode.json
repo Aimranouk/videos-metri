@@ -1,5 +1,5 @@
 {
- "title": "El hámster de clase vuelve del puente… y NO es Bolita 🐹",
+ "title": "Pillan a Merche quemando el libro del club… y se ríe 📚",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 8:02. El hámster de clase acaba de volver del puente.",
+   "text": "Miércoles, once y cuarto de la noche. Nadie sabía lo que Merche hacía con los libros del club.",
    "at": 0.35,
-   "dur": 3.856
+   "dur": 5.331
   },
   {
-   "who": "Yolanda",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Familias... ese hámster NO es Bolita. Bolita tenía una mancha negra.",
-   "at": 4.936,
-   "dur": 3.797
+   "text": "Chicos... acabo de ver a Merche en su balcón QUEMANDO el libro del mes.",
+   "at": 6.411,
+   "dur": 3.255
   },
   {
-   "who": "Abuela Tere",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Pues este es blanco entero. Y el doble de gordo.",
-   "at": 9.464,
-   "dur": 2.737,
+   "text": "¿Cómo que quemando? ¿Nuestro libro? ¿El de la portada azul?",
+   "at": 10.396,
+   "dur": 3.0,
    "react": [
-    "Yolanda"
+    "Begoña"
    ]
   },
   {
-   "who": "Yolanda",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Se lo llevó Isma el puente. Yo no digo nada. Pero ahí lo dejo.",
-   "at": 12.931,
-   "dur": 3.243
+   "text": "Página a página. En la barbacoa. Y se reía sola.",
+   "at": 14.126,
+   "dur": 2.63
   },
   {
-   "who": "Abuela Tere",
+   "who": "Begoña",
    "mode": "deleted",
-   "text": "Mi nieta dice que Isma tiene un gato nuevo.",
-   "at": 16.903,
-   "dur": 2.532
+   "text": "Yo siempre he dicho que Merche no se lee ni la contraportada.",
+   "at": 17.486,
+   "dur": 3.213
   },
   {
-   "who": "Isma",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Acabo de leerlo todo. Os lo explico.",
-   "at": 20.165,
-   "dur": 2.155
+   "text": "Os estoy leyendo. Lo de la contraportada también, Begoña.",
+   "at": 21.429,
+   "dur": 3.2
   },
   {
-   "who": "Yolanda",
+   "who": "Óscar",
    "mode": "shout",
-   "text": "¡¡Isma ha cambiado a Bolita y pensaba que no nos íbamos a dar cuenta!!",
-   "at": 23.2,
-   "dur": 3.499,
+   "text": "¡¡Merche, ese libro lo elegí yo y es una joya!!",
+   "at": 25.509,
+   "dur": 2.539,
    "react": [
-    "Abuela Tere"
+    "Merche"
    ]
   },
   {
-   "who": "Isma",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Sí, se me escapó y compré otro. Pero el que me dieron tampoco tenía mancha.",
-   "at": 27.428,
-   "dur": 4.158
+   "text": "¿Una joya? El asesino es la cafetera. LA CAFETERA, Óscar.",
+   "at": 28.778,
+   "dur": 3.328
   },
   {
-   "who": "Abuela Tere",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Uy. Porque en octubre se le escapó a Yolanda. Me lo contó en la puerta.",
-   "at": 32.316,
-   "dur": 3.938,
+   "text": "Y el autor firma como «O. Ruiz». Tú te apellidas Ruiz.",
+   "at": 32.836,
+   "dur": 2.901,
    "react": [
-    "Isma"
+    "Begoña"
    ]
   },
   {
-   "who": "Yolanda",
+   "who": "Óscar",
    "mode": "deleted",
-   "text": "Tere, eso era un secreto.",
-   "at": 36.985,
-   "dur": 1.493
+   "text": "Es un primo lejano. Muy lejano.",
+   "at": 36.467,
+   "dur": 1.877
   },
   {
-   "who": "Yolanda",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Vale. Llevamos tres Bolitas. Y la profe ha pedido fotos para el anuario.",
-   "at": 39.208,
-   "dur": 3.857
+   "text": "Vale, lo escribí yo. La segunda parte sale en marzo. Ya os he apuntado.",
+   "at": 39.075,
+   "dur": 4.026
   }
  ],
  "outro": {
-  "text": "¿Tú se lo habrías dicho a la profe?",
-  "at": 43.445
+  "text": "¿Tú te leerías la segunda parte?",
+  "at": 43.48
  },
- "duration": 46.52,
- "group": "Familias 2ºA · Cole Los Almendros 🐹",
- "theme": "menta",
+ "duration": 46.56,
+ "group": "Club de Lectura · Biblioteca El Sauce 📚",
+ "theme": "noche",
  "members": [
   {
-   "name": "Yolanda",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Begoña",
+   "color": "#d9532c",
+   "voz": "chica"
   },
   {
-   "name": "Isma",
+   "name": "Óscar",
    "color": "#2d7be0",
    "voz": "hombre"
   },
   {
-   "name": "Abuela Tere",
-   "color": "#b5651d",
-   "voz": "abuela"
+   "name": "Merche",
+   "color": "#8e44ad",
+   "voz": "mujer"
   }
  ]
 }
