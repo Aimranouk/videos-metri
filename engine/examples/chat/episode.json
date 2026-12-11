@@ -1,5 +1,5 @@
 {
- "title": "Mesa 13 de la boda: «Señor X»… y nadie sabe quién es 💍",
+ "title": "El perro de Feli vuelve cada día con 50 euros en la boca 🐕",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,135 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltaban dos días para la boda. Y alguien abrió el plano de mesas.",
+   "text": "Siete y diez de la mañana. Feli manda una foto al grupo de los perros.",
    "at": 0.35,
-   "dur": 3.627
+   "dur": 3.669
   },
   {
-   "who": "Sonia",
+   "who": "Feli",
    "mode": "normal",
-   "text": "¿Habéis visto la mesa trece? Pone «Señor X». Así, tal cual.",
-   "at": 4.707,
-   "dur": 3.243
-  },
-  {
-   "who": "Tía Angustias",
-   "mode": "normal",
-   "text": "Eso es un ex de la novia. Esas cosas se ponen en clave.",
-   "at": 8.679,
-   "dur": 3.249,
+   "text": "¿Por qué mi Canelo vuelve cada día con un billete de cincuenta en la boca?",
+   "at": 4.749,
+   "dur": 4.002,
    "react": [
-    "Sonia"
+    "Gonzalo",
+    "Tamara"
    ]
   },
   {
-   "who": "Fran",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "O un detective. Javi lleva un mes muy raro.",
-   "at": 12.658,
-   "dur": 2.342
+   "text": "¿Cada día? Feli, eso son trescientos cincuenta euros a la semana.",
+   "at": 9.481,
+   "dur": 3.751
   },
   {
-   "who": "Sonia",
+   "who": "Tamara",
    "mode": "normal",
-   "text": "Me lo ha dicho la del catering: el Señor X ha pedido menú especial.",
-   "at": 15.73,
-   "dur": 3.744
+   "text": "Pues mi Pipo vuelve oliendo a colonia de señor mayor.",
+   "at": 13.962,
+   "dur": 2.889
   },
   {
-   "who": "Tía Angustias",
+   "who": "Gonzalo",
+   "mode": "normal",
+   "text": "Y el mío trae migas de churro. De los buenos.",
+   "at": 17.58,
+   "dur": 2.557
+  },
+  {
+   "who": "Feli",
    "mode": "deleted",
-   "text": "Seguro que es el hermano secreto. En todas las familias hay uno.",
-   "at": 20.204,
-   "dur": 3.773
+   "text": "Yo creo que Canelo se ha metido en una banda.",
+   "at": 20.867,
+   "dur": 2.566
   },
   {
-   "who": "Sonia",
+   "who": "Tamara",
+   "mode": "normal",
+   "text": "Hoy los he seguido. Se meten los tres en el portal del quinto.",
+   "at": 24.163,
+   "dur": 3.089
+  },
+  {
+   "who": "Gonzalo",
    "mode": "shout",
-   "text": "¡¡LUCÍA HA DICHO QUE EL SEÑOR X SE SIENTA AL LADO DE FRAN!!",
-   "at": 24.858,
-   "dur": 3.051,
+   "text": "¡¡¿EL DEL QUINTO?!! ¡¡SI ESE SEÑOR NO SALE DE CASA DESDE HACE UN AÑO!!",
+   "at": 28.132,
+   "dur": 3.345,
    "react": [
-    "Tía Angustias",
-    "Fran"
+    "Feli",
+    "Tamara"
    ]
   },
   {
-   "who": "Fran",
+   "who": "narrador",
    "mode": "normal",
-   "text": "¿A mi lado? Pero si yo voy solo a la mesa trece...",
-   "at": 28.638,
-   "dur": 2.429
+   "text": "Diez minutos después, alguien nuevo entra en el grupo.",
+   "at": 31.657,
+   "dur": 2.981
   },
   {
-   "who": "Sonia",
+   "who": "Evaristo",
    "mode": "normal",
-   "text": "Fran. Cariño. El Señor X eres tú. No se acuerdan de tu nombre.",
-   "at": 31.797,
-   "dur": 3.432
+   "text": "Buenas. Soy Evaristo, el del quinto. Sus perros suben a hacerme compañía.",
+   "at": 35.368,
+   "dur": 4.321
   },
   {
-   "who": "Fran",
+   "who": "Evaristo",
    "mode": "normal",
-   "text": "Llevo siete años yendo a sus cumpleaños. Y el menú especial es porque no como gambas.",
-   "at": 35.96,
-   "dur": 4.508
+   "text": "Les doy churros, les cuento mis batallitas y les pago. Que trabajar es trabajar.",
+   "at": 40.419,
+   "dur": 4.714
   },
   {
-   "who": "Tía Angustias",
+   "who": "Feli",
    "mode": "normal",
-   "text": "Pues yo te llamo Paquito desde dos mil quince y nunca me has corregido.",
-   "at": 41.198,
-   "dur": 4.042
+   "text": "¿Les paga? Pues Canelo me trae un billete solo...",
+   "at": 45.863,
+   "dur": 2.674
+  },
+  {
+   "who": "Evaristo",
+   "mode": "normal",
+   "text": "Señora, a Canelo le doy dos. Su perro se queda comisión.",
+   "at": 49.266,
+   "dur": 3.468,
+   "react": [
+    "Feli",
+    "Gonzalo",
+    "Tamara"
+   ]
   }
  ],
  "outro": {
-  "text": "¿A quién de tu familia pondrías como «Señor X»?",
-  "at": 45.619
+  "text": "¿Dónde crees que esconde Canelo el otro billete?",
+  "at": 53.114
  },
- "duration": 49.42,
- "group": "Boda Lucía y Javi · Invitados 💍",
- "theme": "chicle",
+ "duration": 56.81,
+ "group": "Perretes del Parque del Olmo 🐕",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Sonia",
+   "name": "Feli",
    "color": "#e0457a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Tía Angustias",
-   "color": "#c77d12",
    "voz": "abuela"
   },
   {
-   "name": "Fran",
+   "name": "Gonzalo",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
+  },
+  {
+   "name": "Tamara",
+   "color": "#1f8f6a",
+   "voz": "chica"
+  },
+  {
+   "name": "Evaristo",
+   "color": "#c77d12",
+   "voz": "abuelo"
   }
  ]
 }
