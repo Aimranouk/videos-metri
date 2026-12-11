@@ -1,0 +1,21 @@
+{
+  "title": "Once hombres suben a casa de Herminia cada sábado… 🤫",
+  "mood": "atardecer",
+  "barrio": "el-cuarto",
+  "cast": ["carmen", "lola", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Herminia es viuda, tiene setenta y nueve años… y cada sábado recibe a once hombres."},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Lola, los he contado desde el balcón. Once. Uno detrás de otro.", "bubble": "¡ONCE!", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi, Herminia tiene once novios. Y los cita a la vez.", "bubble": "¡ONCE NOVIOS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Y desde dentro se la oye gritar: ¡más fuerte, más rápido!", "bubble": "¡MÁS FUERTE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Y salen sudando. Todos. Con la cara roja."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Herminia tiene a medio barrio loco y nosotras sin enterarnos!!", "bubble": "¡ESCÁNDALO!", "react": ["carmen", "rosi"]},
+    {"who": "narrador", "text": "Carmen se cuela por la ventana de la cocina a investigar."},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Hay una pizarra con flechas. Y once pares de botas de fútbol.", "bubble": "¡BOTAS!", "react": ["lola", "rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "¿Herminia es… entrenadora?"},
+    {"who": "carmen", "to": "rosi", "text": "Del equipo de veteranos del barrio. Tácticas en el salón, carreras en la escalera."},
+    {"who": "lola", "to": "carmen", "text": "¿Y qué tal van?"},
+    {"who": "carmen", "to": "lola", "text": "Invictos. El ascensor lleva dos años sin usarse."}
+  ],
+  "outro": "¿Tú también habrías pensado mal de Herminia?"
+}
