@@ -1,161 +1,141 @@
 {
- "title": "Un señor de corbata se columpia llorando a medianoche… 🌙",
+ "title": "Llega un contenedor a nombre del gruísta… y dentro algo ronca 📦",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "paco",
-  "pepe"
+  "rosi",
+  "mari",
+  "lola"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las doce, alguien se columpia solo en el parque infantil.",
+   "text": "Este contenedor llegó al puerto esta mañana. Y dentro, algo ronca.",
    "at": 0.35,
-   "dur": 3.758
+   "dur": 3.776
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Paco, es un señor con corbata. Y se columpia llorando.",
-   "at": 4.638,
-   "dur": 3.114,
-   "to": "paco",
+   "text": "Mari... el contenedor azul viene a nombre de Fausto, el gruísta.",
+   "at": 4.656,
+   "dur": 3.165,
+   "to": "mari",
    "bubble": {
-    "text": "¡LLORANDO!",
-    "over": "paco"
+    "text": "¡FAUSTO!",
+    "over": "mari"
    },
    "react": [
-    "paco"
+    "mari"
    ]
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Pepe, dice Toni que está arruinado. Que ha perdido hasta la casa.",
-   "at": 8.282,
-   "dur": 3.308,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡ARRUINADO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Qué va. Es el dueño de una constructora. Viene a medir el parque.",
-   "at": 11.77,
-   "dur": 3.593,
-   "to": "toni",
+   "text": "¿Fausto? Si lleva una semana desaparecido. Ni se despidió.",
+   "at": 8.001,
+   "dur": 3.016,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Y de dentro sale un ronquido. Gordo. De bicho grande.",
+   "at": 11.547,
+   "dur": 2.843,
+   "to": "lola",
    "bubble": {
-    "text": "¡CONSTRUCTORA!",
-    "over": "toni"
+    "text": "¡RONCA!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "paco"
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues el guardia dice que huele a chorizo y a crema solar.",
+   "at": 14.57,
+   "dur": 2.899,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Ahí tiene Fausto a una amante escondida. A pan y chorizo.",
+   "at": 18.0,
+   "dur": 2.87,
+   "to": "lola",
+   "bubble": {
+    "text": "¡AMANTE!",
+    "over": "lola"
+   },
+   "react": [
+    "rosi",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Paco decide investigar. Tres noches escondido detrás del tobogán.",
-   "at": 15.543,
-   "dur": 3.84
+   "text": "A las diez, medio puerto rodea el contenedor. Alguien abre la puerta.",
+   "at": 21.05,
+   "dur": 3.925
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pista uno: trae una libreta. Apunta números y luego se tapa los ojos.",
-   "at": 19.563,
-   "dur": 3.882,
-   "bubble": {
-    "text": "¡PISTA!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Números... ¡Son los pisos que va a construir aquí!",
-   "at": 23.976,
-   "dur": 2.34,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡PISOS!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que nos tiran el parque y nos quedamos sin migas!!",
-   "at": 26.645,
-   "dur": 2.484,
+   "text": "¡¡Que sale Fausto!! ¡¡En chanclas y moreno como un tizón!!",
+   "at": 25.306,
+   "dur": 2.771,
    "bubble": {
-    "text": "¡SIN MIGAS!",
-    "over": "pepe"
+    "text": "¡ES ÉL!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "paco"
+    "rosi",
+    "mari"
    ]
   },
   {
-   "who": "narrador",
+   "who": "rosi",
    "mode": "normal",
-   "text": "El sábado por la tarde, el señor aparece con una niña de cinco años.",
-   "at": 29.309,
-   "dur": 3.947
+   "text": "Se echó la siesta dentro hace una semana... y lo cerraron con él.",
+   "at": 28.256,
+   "dur": 3.217,
+   "to": "lola"
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "La niña grita: «¡Papá, a ver quién llega más alto!». Y él tiembla.",
-   "at": 33.436,
-   "dur": 3.112,
+   "text": "Ha ido a Canarias y ha vuelto. Sin pagar billete.",
+   "at": 31.653,
+   "dur": 2.399,
+   "to": "rosi",
    "bubble": {
-    "text": "¡RETO!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "No es constructor. Tiene vértigo. Llevaba un mes entrenando a escondidas.",
-   "at": 36.728,
-   "dur": 3.838,
+    "text": "¡CANARIAS!",
+    "over": "rosi"
+   },
    "react": [
-    "toni",
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Ganó la niña, claro. Y él sigue viniendo de noche... ahora con casco.",
-   "at": 40.746,
-   "dur": 3.637,
-   "bubble": {
-    "text": "¡CON CASCO!",
-    "over": "pepe"
-   }
+   "text": "Y ya ha pedido el mismo contenedor para las vacaciones de agosto.",
+   "at": 34.232,
+   "dur": 3.365
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías columpiado con tu hija o te rajas?",
-  "at": 44.763
+  "text": "¿Te irías de vacaciones en un contenedor?",
+  "at": 37.977
  },
- "duration": 48.64
+ "duration": 41.48
 }
