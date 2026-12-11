@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Llega un contenedor a nombre del gruísta… y dentro algo ronca 📦",
+  "mood": "manana",
+  "barrio": "el-puerto",
+  "cast": ["rosi", "mari", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Este contenedor llegó al puerto esta mañana. Y dentro, algo ronca."},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari... el contenedor azul viene a nombre de Fausto, el gruísta.", "bubble": "¡FAUSTO!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "text": "¿Fausto? Si lleva una semana desaparecido. Ni se despidió."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Y de dentro sale un ronquido. Gordo. De bicho grande.", "bubble": "¡RONCA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Pues el guardia dice que huele a chorizo y a crema solar."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Ahí tiene Fausto a una amante escondida. A pan y chorizo.", "bubble": "¡AMANTE!", "react": ["rosi", "lola"]},
+    {"who": "narrador", "text": "A las diez, medio puerto rodea el contenedor. Alguien abre la puerta."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que sale Fausto!! ¡¡En chanclas y moreno como un tizón!!", "bubble": "¡ES ÉL!", "react": ["rosi", "mari"]},
+    {"who": "rosi", "to": "lola", "text": "Se echó la siesta dentro hace una semana... y lo cerraron con él."},
+    {"who": "mari", "to": "rosi", "text": "Ha ido a Canarias y ha vuelto. Sin pagar billete.", "bubble": "¡CANARIAS!", "react": ["lola"]},
+    {"who": "lola", "text": "Y ya ha pedido el mismo contenedor para las vacaciones de agosto."}
+  ],
+  "outro": "¿Te irías de vacaciones en un contenedor?"
+}
