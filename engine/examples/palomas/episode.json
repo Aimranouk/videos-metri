@@ -1,163 +1,139 @@
 {
- "title": "«El viernes vienen a por las palomas»… dijo la del ático 😱",
+ "title": "El de los calcetines llora en el mercadillo… y sale la verdad 🧦",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "pepe"
+  "mari",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lo que Paco oyó en las torres casi deja el casco antiguo sin palomas.",
+   "text": "Este domingo el de los calcetines del mercadillo ha llorado. Y nadie sabía por qué.",
    "at": 0.35,
-   "dur": 3.84
+   "dur": 4.437
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Lola... la del ático ha dicho por teléfono: el viernes vienen a por las palomas.",
-   "at": 4.72,
-   "dur": 4.068,
-   "to": "lola",
+   "text": "Toni... cada domingo la misma señora le da una bolsa. Y él, un sobre.",
+   "at": 5.317,
+   "dur": 3.362,
+   "to": "toni",
    "bubble": {
-    "text": "¡A POR NOSOTRAS!",
-    "over": "lola"
+    "text": "¡UN SOBRE!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Pepe, la del ático ha contratado a alguien para cazarnos. El viernes.",
-   "at": 9.318,
-   "dur": 3.64,
-   "to": "pepe",
+   "text": "Rosi, que el de los calcetines tiene una novia secreta.",
+   "at": 9.21,
+   "dur": 2.835,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CAZADORES!",
-    "over": "pepe"
+    "text": "¡NOVIA!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Me han dicho que nos vende a un restaurante. Con salsa de setas.",
-   "at": 13.138,
-   "dur": 3.54,
-   "to": "paco",
+   "text": "Dicen que hoy, al coger la bolsa, se ha echado a llorar.",
+   "at": 12.225,
+   "dur": 2.86,
+   "to": "mari",
    "bubble": {
-    "text": "¡CON SALSA!",
-    "over": "paco"
+    "text": "¡LLORA!",
+    "over": "mari"
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¡Le ha dejado! ¡Era la despedida!",
+   "at": 15.265,
+   "dur": 1.585,
+   "bubble": {
+    "text": "¡DEJADO!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "El jueves, un camión descarga en la torre una máquina enorme y cuarenta sacos.",
-   "at": 16.858,
-   "dur": 4.096
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¡Cuarenta sacos! ¡Uno para cada familia del tejado!",
-   "at": 21.134,
-   "dur": 2.636,
-   "to": "pepe",
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Yo he mirado dentro de la bolsa. Calcetines... recién tejidos.",
+   "at": 17.38,
+   "dur": 3.179,
+   "to": "mari",
    "bubble": {
-    "text": "¡40 SACOS!",
-    "over": "pepe"
-   },
-   "react": [
-    "paco"
-   ]
+    "text": "¿TEJIDOS?",
+    "over": "mari"
+   }
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que nadie se acerque a la torre!! ¡¡Evacuación del casco antiguo!!",
-   "at": 24.1,
-   "dur": 3.336,
+   "text": "¡¡Que los calcetines italianos los teje una señora en la calle de atrás!!",
+   "at": 20.888,
+   "dur": 3.667,
    "bubble": {
-    "text": "¡HUID!",
-    "over": "pepe"
+    "text": "¡ESCÁNDALO!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "mari",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El viernes, Paco vuelve a escondidas. En la azotea: vecinos, mantas y una pantalla gigante.",
-   "at": 27.616,
-   "dur": 5.291
+   "text": "La señora es su madre. Y hoy le ha dicho que se jubila.",
+   "at": 24.735,
+   "dur": 2.795
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Es un cine en la azotea. La máquina hace palomitas. Los sacos son maíz.",
-   "at": 33.087,
-   "dur": 4.02,
-   "to": "lola",
+   "text": "Por eso lloraba el pobre. Se le acaba el negocio.",
+   "at": 27.71,
+   "dur": 2.368
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Pues yo llevo diez años presumiendo de que son de Milán.",
+   "at": 30.258,
+   "dur": 2.933,
    "bubble": {
-    "text": "¡CINE!",
-    "over": "lola"
+    "text": "¡DE MILÁN!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "pepe"
+    "rosi"
    ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Dijo: vienen a por las palomitas. Yo oí lo que me dio la gana.",
-   "at": 37.287,
-   "dur": 3.189,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡PALOMITAS!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Y ahora qué hacemos con medio barrio escondido en el pueblo de al lado?",
-   "at": 40.656,
-   "dur": 3.264,
-   "to": "paco"
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Avisarles. Cine gratis cada viernes y palomitas por el suelo. Yo me pido primera fila.",
-   "at": 44.101,
-   "dur": 5.102
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías salido volando?",
-  "at": 49.583
+  "text": "¿Tú te habrías dado cuenta de que no eran italianos?",
+  "at": 33.57
  },
- "duration": 52.83
+ "duration": 37.65
 }
