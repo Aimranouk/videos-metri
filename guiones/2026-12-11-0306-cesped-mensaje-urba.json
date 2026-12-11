@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El del 11 escribe mensajes en el césped… a medianoche 👽",
+  "mood": "noche",
+  "barrio": "la-urba",
+  "cast": ["lola", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Medianoche en la urba. El del once saca el cortacésped... con linterna."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... lleva tres noches así. Y no corta recto: ¡dibuja!", "bubble": "¡DIBUJA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "Ayer vi una A gigante. Hoy una Q. Esto es un mensaje.", "bubble": "¡UN MENSAJE!"},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Mensajes en el césped solo se leen desde arriba... Ovnis.", "bubble": "¡OVNIS!", "react": ["lola"]},
+    {"who": "lola", "text": "Y se ha comprado una antena. ¡Y un casco de papel de plata!", "bubble": "¡UN CASCO!", "react": ["carmen", "toni"]},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Le he oído mirar al cielo y decir: «¿Por qué no venís?»", "bubble": "¡AL CIELO!"},
+    {"who": "toni", "mode": "shout", "text": "¡¡El del once llama a los marcianos para irse con ellos!!", "bubble": "¡ABDUCIDO!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Carmen sube al tejado, se ajusta las gafas y lee el césped entero."},
+    {"who": "carmen", "text": "Pone: «Aquí el once. No el diecisiete.» ¡Es para el dron del reparto!", "bubble": "¡EL DRON!", "react": ["lola", "toni"]},
+    {"who": "lola", "to": "carmen", "text": "¿Y quién vive en el diecisiete?", "bubble": "¿EL 17?"},
+    {"who": "carmen", "to": "toni", "text": "Toni. Que lleva un mes recibiendo sus paquetes... y abriéndolos.", "bubble": "¡TONI!", "react": ["lola"]},
+    {"who": "toni", "text": "Hombre... el turrón estaba buenísimo. Mañana me pido uno de jamón.", "bubble": "¡DE JAMÓN!"}
+  ],
+  "outro": "¿Tú le devolverías los paquetes al del once?"
+}
