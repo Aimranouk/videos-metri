@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "«SÉ LO QUE HICISTE, 4ºB»: aparece escrito en el ascensor 😱",
+  "group": "Vecinos Portal 3 · Calle Almendro 🏢",
+  "theme": "menta",
+  "members": [
+    {"name": "Maribel", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Toño", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Lucía", "color": "#db2777", "voz": "chica"},
+    {"name": "Ginés", "color": "#15803d", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 7:52. Una foto del ascensor revienta el grupo de vecinos."},
+    {"who": "Maribel", "text": "¿Quién ha escrito en el espejo «SÉ LO QUE HICISTE, CUARTO B»?"},
+    {"who": "Toño", "text": "El cuarto B es Ginés. Ginés… ¿qué has hecho?", "react": ["Maribel"]},
+    {"who": "Lucía", "text": "Yo le vi bajar anoche a las tres. Con una pala y una linterna."},
+    {"who": "Maribel", "mode": "deleted", "text": "Yo siempre dije que lo de su jardinera era muy raro."},
+    {"who": "Lucía", "text": "Y en su piso se oyen golpes toda la noche. Pom, pom, pom.", "react": ["Toño"]},
+    {"who": "Ginés", "text": "Yo no he hecho nada. La pala es para la nieve."},
+    {"who": "Toño", "mode": "shout", "text": "¡¿Qué nieve, Ginés?! ¡Si aquí no nieva desde el ochenta y cinco!", "react": ["Maribel", "Lucía"]},
+    {"who": "narrador", "text": "A las nueve, Ginés manda una foto. Silencio en el grupo."},
+    {"who": "Ginés", "text": "Un belén de tres metros. Con río, castillo y doscientas ovejas."},
+    {"who": "Ginés", "text": "Lo del espejo es de mi mujer. Le vacié las macetas para el río."},
+    {"who": "Ginés", "text": "Y quien quiera verlo, dos euros. Que hay que comprar geranios."}
+  ],
+  "outro": "¿Tú habrías pensado mal de Ginés?"
+}
