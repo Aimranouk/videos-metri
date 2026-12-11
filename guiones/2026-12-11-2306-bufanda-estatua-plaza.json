@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Cada noche alguien le pone una bufanda a la estatua… 🧣",
+  "mood": "noche",
+  "barrio": "plaza-mayor",
+  "cast": ["rosi", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches seguidas. Y cada mañana, la estatua de la plaza amanece con bufanda nueva."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... alguien le teje bufandas a la estatua del general.", "bubble": "¡BUFANDAS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "mode": "whisper", "text": "Rosi, que dice Carmen que la estatua tiene novia secreta.", "bubble": "¡NOVIA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Pues a mí me han contado que de noche se baja del caballo.", "bubble": "¡SE BAJA!", "react": ["carmen"]},
+    {"who": "carmen", "text": "¡Y que se va a bailar a la verbena con la bufanda puesta!", "bubble": "¡BAILA!", "react": ["pepe", "rosi"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Yo la he visto guiñarme un ojo esta mañana!!", "bubble": "¡ME GUIÑA!", "react": ["carmen", "rosi"]},
+    {"who": "narrador", "text": "Esa noche se escondieron detrás de la fuente para pillar a la tejedora."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Silencio... ahí sube alguien con un ovillo de lana.", "bubble": "¡ES ELLA!", "react": ["pepe"]},
+    {"who": "narrador", "text": "Era Rosi. Con dos agujas y la cara más pancha del mundo."},
+    {"who": "rosi", "text": "Yo duermo en su cabeza. Si el general se resfría, ¿dónde me pongo yo?", "bubble": "¡FUI YO!", "react": ["carmen", "pepe"]}
+  ],
+  "outro": "¿Tú habrías descubierto a la tejedora?"
+}
