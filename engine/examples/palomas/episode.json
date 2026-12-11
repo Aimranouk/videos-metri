@@ -1,160 +1,167 @@
 {
- "title": "Don Eusebio, 84 años, baja cada día con una tabla de surf… 🏄",
+ "title": "«Cierro. Me he enamorado»: la pizarra del chiringuito 🏖️",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "carmen",
-  "pepe"
+  "rosi",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En diciembre, en los apartamentos de la playa no queda nadie. Casi nadie.",
+   "text": "Amanece en la playa. En la pizarra del chiringuito pone: «Cierro. Me he enamorado.»",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 4.117
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Carmen... el del ático baja cada mañana con una tabla de surf.",
-   "at": 4.805,
-   "dur": 3.112,
-   "to": "carmen",
+   "text": "Mari... Ramiro cierra el chiringuito. ¡Se ha enamorado!",
+   "at": 4.997,
+   "dur": 2.694,
+   "to": "mari",
    "bubble": {
-    "text": "¡SURF!",
-    "over": "carmen"
+    "text": "¡ENAMORADO!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Don Eusebio? ¡Si tiene ochenta y cuatro años y bastón!",
-   "at": 8.098,
-   "dur": 2.999,
-   "to": "pepe",
+   "text": "¿Ramiro, el de las sardinas? ¡Si lleva treinta años con Encarna!",
+   "at": 7.871,
+   "dur": 3.143,
+   "to": "paco",
    "bubble": {
-    "text": "¡CON BASTÓN!",
-    "over": "pepe"
+    "text": "¡TREINTA AÑOS!",
+    "over": "paco"
    }
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pues hay arena en el ascensor. Y un neopreno tendido en su balcón.",
-   "at": 11.626,
-   "dur": 3.625,
-   "to": "toni",
+   "text": "Pues ayer miraba fotos de una rubia en el móvil. Suspirando.",
+   "at": 11.544,
+   "dur": 3.199,
+   "to": "rosi",
    "bubble": {
-    "text": "PRUEBAS",
-    "over": "toni"
-   }
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Lo he seguido tres días. Sale a las siete y vuelve empapado.",
-   "at": 15.431,
-   "dur": 3.263,
-   "bubble": {
-    "text": "¡EMPAPADO!",
-    "over": "toni"
+    "text": "¡UNA RUBIA!",
+    "over": "rosi"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Dicen que entrena a escondidas para un campeonato... en Hawái.",
-   "at": 19.225,
-   "dur": 3.227,
-   "to": "pepe",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Y se ha comprado un sombrero de paja. Él, que solo lleva gorra.",
+   "at": 14.924,
+   "dur": 3.313,
    "bubble": {
-    "text": "¡HAWÁI!",
-    "over": "pepe"
+    "text": "¡SOMBRERO!",
+    "over": "rosi"
+   },
+   "react": [
+    "mari",
+    "paco"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "La gaviota del espigón dice que se fuga a una isla.",
+   "at": 18.767,
+   "dur": 2.473,
+   "to": "paco",
+   "bubble": {
+    "text": "¡A UNA ISLA!",
+    "over": "paco"
    }
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Don Eusebio se va a Hawái y no se lo ha dicho a su mujer!!",
-   "at": 22.781,
-   "dur": 2.931,
+   "text": "¡¡Ramiro deja a Encarna y se fuga con una rubia a una isla!!",
+   "at": 21.571,
+   "dur": 3.066,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "pepe"
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "carmen"
+    "rosi",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa tarde, Toni lo sigue hasta la orilla. Con sus gafas de sol. En silencio.",
-   "at": 25.892,
-   "dur": 4.053
+   "text": "Entonces Paco aparta la sombrilla que tapaba el resto de la pizarra.",
+   "at": 24.816,
+   "dur": 3.797
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Chicos... el que surfea no es él. Es Dolores, su mujer.",
-   "at": 30.126,
-   "dur": 2.746,
+   "text": "Pone: «Me he enamorado otra vez... de mi mujer. Nos vamos de luna de miel.»",
+   "at": 28.794,
+   "dur": 3.413,
    "bubble": {
-    "text": "¡DOLORES!",
-    "over": "toni"
+    "text": "¡DE SU MUJER!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "rosi",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Él solo le lleva la tabla, le sujeta la toalla y llora de orgullo.",
-   "at": 33.052,
-   "dur": 3.508
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Y lo de Hawái, qué?",
-   "at": 36.74,
-   "dur": 1.137,
-   "to": "toni",
+   "text": "¿Y la rubia del móvil?",
+   "at": 32.386,
+   "dur": 1.189,
+   "to": "paco",
    "bubble": {
-    "text": "¿Y HAWÁI?",
-    "over": "toni"
+    "text": "¿Y LA RUBIA?",
+    "over": "paco"
    }
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Verdad. Va ella. Y a mí me ha apuntado a clases. Empiezo el lunes.",
-   "at": 38.058,
-   "dur": 3.234,
+   "text": "Encarna. Se ha teñido para el viaje. Y él la mira y suspira.",
+   "at": 33.756,
+   "dur": 3.018,
    "bubble": {
-    "text": "¡EL LUNES!",
-    "over": "toni"
+    "text": "¡ERA ELLA!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Y el chiringuito? Se lo queda la gaviota. Ya ha subido las sardinas.",
+   "at": 36.954,
+   "dur": 3.337,
+   "bubble": {
+    "text": "¡LA GAVIOTA!",
+    "over": "mari"
    }
   }
  ],
  "outro": {
-  "text": "¿Te apuntarías a clases de surf con Dolores?",
-  "at": 41.672
+  "text": "¿Tú también habrías pensado mal de Ramiro?",
+  "at": 40.671
  },
- "duration": 45.39
+ "duration": 44.09
 }
