@@ -1,5 +1,5 @@
 {
- "title": "El profe de cerámica desaparece… y la de recepción también 🏺",
+ "title": "Alguien desafina en el concierto de Navidad… e Inma investiga 🎶",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, siete menos dos. El grupo de cerámica arde antes de clase.",
+   "text": "Domingo, diez y diez. El coro acaba de cantar en Navidad... y arde el grupo.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 4.075
   },
   {
-   "who": "Charo",
+   "who": "Inma",
    "mode": "normal",
-   "text": "¿Alguien sabe por qué Raúl lleva una semana sin venir?",
-   "at": 4.899,
-   "dur": 2.816
+   "text": "¿Quién ha desafinado en Noche de Paz? Parecía un gato en una lavadora.",
+   "at": 5.155,
+   "dur": 3.582
   },
   {
-   "who": "Ximo",
+   "who": "Rafa",
    "mode": "normal",
-   "text": "Yo le vi el sábado metiendo el torno en una furgoneta. De noche.",
-   "at": 8.445,
-   "dur": 3.581
+   "text": "Yo estaba al lado del cura. Te juro que no era yo.",
+   "at": 9.466,
+   "dur": 2.783
   },
   {
-   "who": "Charo",
+   "who": "Inma",
    "mode": "normal",
-   "text": "¿El torno? ¿De noche? Eso es que se fuga.",
-   "at": 12.756,
-   "dur": 2.133
+   "text": "Lo tengo grabado. Voy a investigar voz por voz.",
+   "at": 12.979,
+   "dur": 2.703
   },
   {
-   "who": "Vane",
-   "mode": "deleted",
-   "text": "Se ha fugado con la de recepción, fijo.",
-   "at": 15.619,
-   "dur": 1.996
-  },
-  {
-   "who": "Ximo",
+   "who": "Loli",
    "mode": "normal",
-   "text": "Pues la de recepción tampoco viene desde el lunes...",
-   "at": 18.345,
-   "dur": 2.852,
+   "text": "Inma, hija, déjalo, que es Navidad.",
+   "at": 16.413,
+   "dur": 2.217
+  },
+  {
+   "who": "Inma",
+   "mode": "normal",
+   "text": "Descartados los tenores. Descartadas las sopranos.",
+   "at": 19.359,
+   "dur": 2.795
+  },
+  {
+   "who": "Rafa",
+   "mode": "normal",
+   "text": "Pues solo quedan las contraltos... y tú, Loli.",
+   "at": 22.884,
+   "dur": 2.556,
    "react": [
-    "Charo"
+    "Loli"
    ]
   },
   {
-   "who": "Charo",
+   "who": "Loli",
+   "mode": "deleted",
+   "text": "Vale, igual subí un poco, que me pisaron el juanete.",
+   "at": 26.17,
+   "dur": 3.107
+  },
+  {
+   "who": "Inma",
    "mode": "shout",
-   "text": "¡¿Y nos deja con la suplente de ochenta años?!",
-   "at": 22.077,
-   "dur": 2.368
+   "text": "¡¡LO HE VISTO, LOLI!! ¡¿Fuiste tú?!",
+   "at": 30.157,
+   "dur": 1.493,
+   "react": [
+    "Rafa"
+   ]
   },
   {
-   "who": "Vane",
+   "who": "Loli",
    "mode": "normal",
-   "text": "Esperad, que me acaba de escribir Raúl.",
-   "at": 25.175,
-   "dur": 2.024
+   "text": "Que no, mujer. Era tu móvil sonando dentro del bolso.",
+   "at": 32.38,
+   "dur": 3.013
   },
   {
-   "who": "Vane",
+   "who": "Inma",
    "mode": "normal",
-   "text": "Dice que la de recepción es su madre.",
-   "at": 27.929,
-   "dur": 1.926
+   "text": "...Mi tono de llamada es Noche de Paz. Lo grabé yo.",
+   "at": 36.123,
+   "dur": 2.517
   },
   {
-   "who": "Vane",
+   "who": "Rafa",
    "mode": "normal",
-   "text": "Y que se fueron juntos a un concurso de jarrones de madres e hijos.",
-   "at": 30.586,
-   "dur": 3.438
-  },
-  {
-   "who": "Ximo",
-   "mode": "normal",
-   "text": "¿Y qué tal les fue?",
-   "at": 34.753,
-   "dur": 1.169
-  },
-  {
-   "who": "Vane",
-   "mode": "normal",
-   "text": "Segundos. Ganó la suplente de ochenta años... con su nieta.",
-   "at": 36.652,
-   "dur": 2.954
+   "text": "Pues el cura dice que lo pongas otra vez en la misa del gallo.",
+   "at": 39.37,
+   "dur": 3.435
   }
  ],
  "outro": {
-  "text": "¿Tú también pensaste mal de Raúl?",
-  "at": 39.986
+  "text": "¿Tú también tienes a alguien así en el coro?",
+  "at": 43.185
  },
- "duration": 43.15,
- "group": "Cerámica martes y jueves",
- "theme": "chicle",
+ "duration": 46.69,
+ "group": "Coro Voces del Pinar 🎶",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Charo",
-   "color": "#e0457a",
+   "name": "Inma",
+   "color": "#d9480f",
    "voz": "mujer"
   },
   {
-   "name": "Ximo",
-   "color": "#2d7be0",
+   "name": "Rafa",
+   "color": "#5f3dc4",
    "voz": "hombre"
   },
   {
-   "name": "Vane",
-   "color": "#1f8f6a",
-   "voz": "chica"
+   "name": "Loli",
+   "color": "#2b8a3e",
+   "voz": "abuela"
   }
  ]
 }
