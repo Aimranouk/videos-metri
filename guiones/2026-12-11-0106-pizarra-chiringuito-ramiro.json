@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "«Cierro. Me he enamorado»: la pizarra del chiringuito 🏖️",
+  "mood": "manana",
+  "barrio": "el-chiringuito",
+  "cast": ["rosi", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Amanece en la playa. En la pizarra del chiringuito pone: «Cierro. Me he enamorado.»"},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari... Ramiro cierra el chiringuito. ¡Se ha enamorado!", "bubble": "¡ENAMORADO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "¿Ramiro, el de las sardinas? ¡Si lleva treinta años con Encarna!", "bubble": "¡TREINTA AÑOS!"},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Pues ayer miraba fotos de una rubia en el móvil. Suspirando.", "bubble": "¡UNA RUBIA!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Y se ha comprado un sombrero de paja. Él, que solo lleva gorra.", "bubble": "¡SOMBRERO!", "react": ["mari", "paco"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "La gaviota del espigón dice que se fuga a una isla.", "bubble": "¡A UNA ISLA!"},
+    {"who": "paco", "mode": "shout", "text": "¡¡Ramiro deja a Encarna y se fuga con una rubia a una isla!!", "bubble": "¡ESCÁNDALO!", "react": ["rosi", "mari"]},
+    {"who": "narrador", "text": "Entonces Paco aparta la sombrilla que tapaba el resto de la pizarra."},
+    {"who": "paco", "text": "Pone: «Me he enamorado otra vez... de mi mujer. Nos vamos de luna de miel.»", "bubble": "¡DE SU MUJER!", "react": ["rosi", "mari"]},
+    {"who": "rosi", "to": "paco", "text": "¿Y la rubia del móvil?", "bubble": "¿Y LA RUBIA?"},
+    {"who": "paco", "text": "Encarna. Se ha teñido para el viaje. Y él la mira y suspira.", "bubble": "¡ERA ELLA!"},
+    {"who": "mari", "text": "¿Y el chiringuito? Se lo queda la gaviota. Ya ha subido las sardinas.", "bubble": "¡LA GAVIOTA!"}
+  ],
+  "outro": "¿Tú también habrías pensado mal de Ramiro?"
+}
