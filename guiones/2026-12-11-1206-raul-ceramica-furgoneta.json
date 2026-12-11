@@ -1,0 +1,22 @@
+{
+  "format": "chat",
+  "title": "El profe de cerámica desaparece… y la de recepción también 🏺",
+  "group": "Cerámica martes y jueves",
+  "theme": "chicle",
+  "members": [{"name": "Charo", "color": "#e0457a", "voz": "mujer"}, {"name": "Ximo", "color": "#2d7be0", "voz": "hombre"}, {"name": "Vane", "color": "#1f8f6a", "voz": "chica"}],
+  "lines": [
+    {"who": "narrador", "text": "Martes, siete menos dos. El grupo de cerámica arde antes de clase."},
+    {"who": "Charo", "text": "¿Alguien sabe por qué Raúl lleva una semana sin venir?"},
+    {"who": "Ximo", "text": "Yo le vi el sábado metiendo el torno en una furgoneta. De noche."},
+    {"who": "Charo", "text": "¿El torno? ¿De noche? Eso es que se fuga."},
+    {"who": "Vane", "mode": "deleted", "text": "Se ha fugado con la de recepción, fijo."},
+    {"who": "Ximo", "text": "Pues la de recepción tampoco viene desde el lunes...", "react": ["Charo"]},
+    {"who": "Charo", "mode": "shout", "text": "¡¿Y nos deja con la suplente de ochenta años?!"},
+    {"who": "Vane", "text": "Esperad, que me acaba de escribir Raúl."},
+    {"who": "Vane", "text": "Dice que la de recepción es su madre."},
+    {"who": "Vane", "text": "Y que se fueron juntos a un concurso de jarrones de madres e hijos."},
+    {"who": "Ximo", "text": "¿Y qué tal les fue?"},
+    {"who": "Vane", "text": "Segundos. Ganó la suplente de ochenta años... con su nieta."}
+  ],
+  "outro": "¿Tú también pensaste mal de Raúl?"
+}
