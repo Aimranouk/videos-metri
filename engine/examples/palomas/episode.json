@@ -1,149 +1,150 @@
 {
- "title": "El alcalde se baña en la fuente del pueblo… y no iba solo 🫧",
+ "title": "Once hombres suben a casa de Herminia cada sábado… 🤫",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "pepe",
-  "mari",
-  "paco"
+  "carmen",
+  "lola",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las ocho, la fuente del pueblo echaba espuma hasta la plaza.",
+   "text": "Herminia es viuda, tiene setenta y nueve años… y cada sábado recibe a once hombres.",
    "at": 0.35,
-   "dur": 3.306
+   "dur": 4.672
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari... anoche el alcalde se bañó en la fuente.",
-   "at": 4.186,
-   "dur": 2.424,
-   "to": "mari",
+   "text": "Lola, los he contado desde el balcón. Once. Uno detrás de otro.",
+   "at": 5.552,
+   "dur": 3.611,
+   "to": "lola",
    "bubble": {
-    "text": "¡EN LA FUENTE!",
-    "over": "mari"
+    "text": "¡ONCE!",
+    "over": "lola"
    },
    "react": [
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Paco, y no iba solo. Iba con la del estanque.",
-   "at": 7.14,
-   "dur": 2.258,
-   "to": "paco",
+   "text": "Rosi, Herminia tiene once novios. Y los cita a la vez.",
+   "at": 9.693,
+   "dur": 2.835,
+   "to": "rosi",
    "bubble": {
-    "text": "¡NO IBA SOLO!",
-    "over": "paco"
+    "text": "¡ONCE NOVIOS!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Con la del estanco? ¿La viuda de los cupones?",
-   "at": 9.577,
-   "dur": 2.24,
-   "to": "pepe",
+   "text": "Y desde dentro se la oye gritar: ¡más fuerte, más rápido!",
+   "at": 12.708,
+   "dur": 3.14,
+   "to": "carmen",
    "bubble": {
-    "text": "¡LA VIUDA!",
-    "over": "pepe"
+    "text": "¡MÁS FUERTE!",
+    "over": "carmen"
    },
    "react": [
-    "pepe"
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Con sales de baño y dos copas, según Mari.",
-   "at": 11.998,
-   "dur": 2.45,
-   "to": "paco"
+   "text": "Y salen sudando. Todos. Con la cara roja.",
+   "at": 16.028,
+   "dur": 2.612,
+   "to": "rosi"
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¡Yo no he dicho copas! He dicho que cantaban.",
-   "at": 14.628,
-   "dur": 2.144,
-   "to": "pepe"
-  },
-  {
-   "who": "paco",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡El alcalde y la viuda, en la fuente, en remojo y cantando!!",
-   "at": 17.103,
-   "dur": 2.77,
+   "text": "¡¡Herminia tiene a medio barrio loco y nosotras sin enterarnos!!",
+   "at": 18.97,
+   "dur": 2.989,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "paco"
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "mari"
+    "carmen",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En eso, el alcalde cruza la plaza. Empapado. Con algo en brazos.",
-   "at": 20.052,
-   "dur": 3.648
+   "text": "Carmen se cuela por la ventana de la cocina a investigar.",
+   "at": 22.14,
+   "dur": 3.176
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Eso es... un pato.",
-   "at": 24.23,
-   "dur": 1.227,
-   "to": "mari",
+   "text": "Hay una pizarra con flechas. Y once pares de botas de fútbol.",
+   "at": 25.846,
+   "dur": 3.5,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN PATO!",
-    "over": "mari"
+    "text": "¡BOTAS!",
+    "over": "lola"
    },
    "react": [
-    "paco"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "La del estanque, Paco. La pata Remigia, que se escapó al chorro.",
-   "at": 25.637,
-   "dur": 3.039,
-   "to": "paco"
+   "text": "¿Herminia es… entrenadora?",
+   "at": 29.526,
+   "dur": 1.447,
+   "to": "carmen"
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y la espuma?",
-   "at": 28.855,
-   "dur": 0.847,
-   "to": "mari"
+   "text": "Del equipo de veteranos del barrio. Tácticas en el salón, carreras en la escalera.",
+   "at": 31.154,
+   "dur": 4.58,
+   "to": "rosi"
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Champú para patos. Y la viuda ya ha pedido turno para mañana.",
-   "at": 29.882,
-   "dur": 3.148,
-   "to": "paco"
+   "text": "¿Y qué tal van?",
+   "at": 35.914,
+   "dur": 0.92,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Invictos. El ascensor lleva dos años sin usarse.",
+   "at": 37.014,
+   "dur": 2.937,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías oído «estanco»?",
-  "at": 33.41
+  "text": "¿Tú también habrías pensado mal de Herminia?",
+  "at": 40.331
  },
- "duration": 36.49
+ "duration": 43.79
 }
