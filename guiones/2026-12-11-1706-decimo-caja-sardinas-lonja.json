@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "El décimo de toda la lonja… escondido en una caja de sardinas 🎟️",
+  "mood": "noche",
+  "barrio": "la-lonja",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Esta noche, en la lonja, ha desaparecido el décimo de Navidad de todos los pescadores."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Basilio, el subastador, lo metió en una caja de sardinas.", "bubble": "¡EN SARDINAS!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que Basilio esconde el décimo para cobrarlo él solito.", "bubble": "¡TRAIDOR!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Pues yo digo que fue sin querer. Basilio no mata ni una mosca.", "bubble": "¿SIN QUERER?"},
+    {"who": "paco", "text": "¿Sin querer? ¡Si la caja salió a subasta a las cuatro!", "bubble": "¡SUBASTADA!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Y la compró alguien que pagó en monedas... y con mucha prisa.", "bubble": "¡MONEDAS!"},
+    {"who": "paco", "mode": "shout", "text": "¡¡Treinta pescadores buscando un décimo entre mil sardinas!!", "bubble": "¡LOCURA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "La caja la compró Mari. Para la cena de su cumpleaños."},
+    {"who": "lola", "to": "mari", "text": "Mari... ¿y el papelito que venía con las sardinas?", "bubble": "¿Y EL PAPEL?", "react": ["paco"]},
+    {"who": "mari", "text": "Lo usé para envolver las raspas. Y las raspas... al contenedor.", "bubble": "¡AL CONTENEDOR!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú te meterías en el contenedor a buscarlo?"
+}
