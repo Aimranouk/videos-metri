@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La peluquería cierra cada jueves… y dentro se oyen gritos 💇‍♀️",
+  "group": "Clientas Peluquería Mari Luz 💇‍♀️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Rosario", "color": "#b5179e", "voz": "abuela"},
+    {"name": "Nerea", "color": "#e07a12", "voz": "chica"},
+    {"name": "Julián", "color": "#1f6fb2", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, cinco de la tarde. Nadie sabía lo de la peluquería… hasta hoy."},
+    {"who": "Rosario", "text": "Mari Luz ha vuelto a bajar la persiana. A las cinco en punto."},
+    {"who": "Nerea", "text": "Y dentro se oyen gritos. Y aplausos. Lo tengo grabado."},
+    {"who": "Julián", "text": "Yo he visto entrar al cura. Con una bolsa llena de pelucas.", "react": ["Rosario"]},
+    {"who": "Rosario", "mode": "deleted", "text": "Eso es una secta, os lo digo yo."},
+    {"who": "Nerea", "text": "Me he subido al contenedor a mirar por la rendija."},
+    {"who": "Nerea", "mode": "shout", "text": "¡¿Que el cura lleva MI PEINADO y está imitando a mi madre?!", "react": ["Rosario", "Julián"]},
+    {"who": "Julián", "text": "Es teatro. Mari Luz escribe una obra con lo que contáis en el secador."},
+    {"who": "Rosario", "text": "¿Con nuestros chismes? ¡Qué vergüenza!"},
+    {"who": "Rosario", "text": "Oye… ¿y yo salgo?"},
+    {"who": "Julián", "text": "Eres la protagonista. Estreno el sábado. Y la Rosario la hago yo.", "react": ["Rosario"]}
+  ],
+  "outro": "¿Irías al estreno sabiendo que sales tú?"
+}
