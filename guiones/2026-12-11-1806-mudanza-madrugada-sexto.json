@@ -1,0 +1,28 @@
+{
+  "format": "chat",
+  "title": "Mudanza a las 3 de la madrugada en el 6ºA… y nadie se despide 🚚",
+  "group": "Vecinos Calle Peral 12 🏠",
+  "theme": "noche",
+  "members": [
+    {"name": "Rocío", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Celia", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Encarna Montoro", "color": "#c77d12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la calle Peral olvidará la noche del camión de mudanzas."},
+    {"who": "Rocío", "text": "Son las tres y hay un camión en el portal. ¡Están vaciando el sexto A!"},
+    {"who": "Iván", "text": "¿Los Montoro? ¡Si llevan cuarenta años en el edificio!", "react": ["Celia"]},
+    {"who": "Celia", "text": "Se van de noche para no pagar la derrama del tejado. Clarísimo."},
+    {"who": "Rocío", "text": "Acaban de bajar un piano. Y una jaula con un canario."},
+    {"who": "Iván", "text": "Me asomo... ¡y la señora Montoro está en el portal en bata!"},
+    {"who": "Celia", "mode": "shout", "text": "¡¡SE ESCAPAN Y NOS DEJAN LA DERRAMA A NOSOTROS!!", "react": ["Rocío", "Iván"]},
+    {"who": "Celia", "mode": "deleted", "text": "Mañana voy al presidente y que les embarguen el canario."},
+    {"who": "narrador", "text": "Entonces escribe alguien que no había dicho nada en dos años."},
+    {"who": "Encarna Montoro", "text": "Que no me voy, hija. Los de la mudanza se han equivocado de piso."},
+    {"who": "Encarna Montoro", "text": "Lo que se están llevando es todo lo del sexto B.", "react": ["Rocío"]},
+    {"who": "Rocío", "text": "Iván... el sexto B es tu casa."},
+    {"who": "Iván", "text": "¿Mi piano? ¡Con razón el canario me sonaba de algo!"}
+  ],
+  "outro": "¿Tú habrías reconocido a tu propio canario?"
+}
