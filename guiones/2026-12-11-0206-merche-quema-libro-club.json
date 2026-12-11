@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Pillan a Merche quemando el libro del club… y se ríe 📚",
+  "group": "Club de Lectura · Biblioteca El Sauce 📚",
+  "theme": "noche",
+  "members": [
+    {"name": "Begoña", "color": "#d9532c", "voz": "chica"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Merche", "color": "#8e44ad", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Miércoles, once y cuarto de la noche. Nadie sabía lo que Merche hacía con los libros del club."},
+    {"who": "Begoña", "text": "Chicos... acabo de ver a Merche en su balcón QUEMANDO el libro del mes."},
+    {"who": "Óscar", "text": "¿Cómo que quemando? ¿Nuestro libro? ¿El de la portada azul?", "react": ["Begoña"]},
+    {"who": "Begoña", "text": "Página a página. En la barbacoa. Y se reía sola."},
+    {"who": "Begoña", "mode": "deleted", "text": "Yo siempre he dicho que Merche no se lee ni la contraportada."},
+    {"who": "Merche", "text": "Os estoy leyendo. Lo de la contraportada también, Begoña."},
+    {"who": "Óscar", "mode": "shout", "text": "¡¡Merche, ese libro lo elegí yo y es una joya!!", "react": ["Merche"]},
+    {"who": "Merche", "text": "¿Una joya? El asesino es la cafetera. LA CAFETERA, Óscar."},
+    {"who": "Merche", "text": "Y el autor firma como «O. Ruiz». Tú te apellidas Ruiz.", "react": ["Begoña"]},
+    {"who": "Óscar", "mode": "deleted", "text": "Es un primo lejano. Muy lejano."},
+    {"who": "Óscar", "text": "Vale, lo escribí yo. La segunda parte sale en marzo. Ya os he apuntado."}
+  ],
+  "outro": "¿Tú te leerías la segunda parte?"
+}
