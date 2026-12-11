@@ -1,0 +1,22 @@
+{
+  "format": "chat",
+  "title": "Alguien desafina en el concierto de Navidad… e Inma investiga 🎶",
+  "group": "Coro Voces del Pinar 🎶",
+  "theme": "cielo",
+  "members": [{"name": "Inma", "color": "#d9480f", "voz": "mujer"}, {"name": "Rafa", "color": "#5f3dc4", "voz": "hombre"}, {"name": "Loli", "color": "#2b8a3e", "voz": "abuela"}],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, diez y diez. El coro acaba de cantar en Navidad... y arde el grupo."},
+    {"who": "Inma", "text": "¿Quién ha desafinado en Noche de Paz? Parecía un gato en una lavadora."},
+    {"who": "Rafa", "text": "Yo estaba al lado del cura. Te juro que no era yo."},
+    {"who": "Inma", "text": "Lo tengo grabado. Voy a investigar voz por voz."},
+    {"who": "Loli", "text": "Inma, hija, déjalo, que es Navidad."},
+    {"who": "Inma", "text": "Descartados los tenores. Descartadas las sopranos."},
+    {"who": "Rafa", "text": "Pues solo quedan las contraltos... y tú, Loli.", "react": ["Loli"]},
+    {"who": "Loli", "mode": "deleted", "text": "Vale, igual subí un poco, que me pisaron el juanete."},
+    {"who": "Inma", "mode": "shout", "text": "¡¡LO HE VISTO, LOLI!! ¡¿Fuiste tú?!", "react": ["Rafa"]},
+    {"who": "Loli", "text": "Que no, mujer. Era tu móvil sonando dentro del bolso."},
+    {"who": "Inma", "text": "...Mi tono de llamada es Noche de Paz. Lo grabé yo."},
+    {"who": "Rafa", "text": "Pues el cura dice que lo pongas otra vez en la misa del gallo."}
+  ],
+  "outro": "¿Tú también tienes a alguien así en el coro?"
+}
