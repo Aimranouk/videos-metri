@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Alguien ha comprado el descampado… y el barrio enloquece 🏗️",
+  "mood": "manana",
+  "barrio": "el-descampado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana apareció un cartel en el descampado: vendido. Y empezó el lío."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... dicen que el del quiosco ha comprado el descampado.", "bubble": "¡VENDIDO!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, el del quiosco va a hacer aquí un centro comercial.", "bubble": "¡TIENDAS!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Pues a mí me han dicho que un parking de seis plantas.", "bubble": "¡SEIS PLANTAS!", "react": ["mari"]},
+    {"who": "mari", "text": "¡Y con helipuerto! Que me lo ha jurado la del tercero.", "bubble": "¡HELIPUERTO!", "react": ["paco", "lola"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Nos van a echar a todas las palomas del barrio!!", "bubble": "¡NOS ECHAN!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces llegó el del quiosco, leyó el cartel... y se partió de risa."},
+    {"who": "paco", "to": "lola", "text": "Lola... si no ha sido él, ¿quién narices lo ha comprado?", "bubble": "¿QUIÉN?", "react": ["mari"]},
+    {"who": "lola", "text": "Yo. Con las monedas de la fuente de la plaza. Veinte años ahorrando.", "bubble": "¡FUI YO!", "react": ["paco", "mari"]},
+    {"who": "lola", "text": "Primera norma de mi descampado: las migas de pan, todas para la dueña."}
+  ],
+  "outro": "¿Qué harías tú con un descampado entero?"
+}
