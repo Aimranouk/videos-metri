@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "«El viernes vienen a por las palomas»… dijo la del ático 😱",
+  "mood": "atardecer",
+  "barrio": "las-torres",
+  "cast": ["paco", "lola", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Lo que Paco oyó en las torres casi deja el casco antiguo sin palomas."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... la del ático ha dicho por teléfono: el viernes vienen a por las palomas.", "bubble": "¡A POR NOSOTRAS!", "react": ["lola"]},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "Pepe, la del ático ha contratado a alguien para cazarnos. El viernes.", "bubble": "¡CAZADORES!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "text": "Me han dicho que nos vende a un restaurante. Con salsa de setas.", "bubble": "¡CON SALSA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "El jueves, un camión descarga en la torre una máquina enorme y cuarenta sacos."},
+    {"who": "lola", "to": "pepe", "text": "¡Cuarenta sacos! ¡Uno para cada familia del tejado!", "bubble": "¡40 SACOS!", "react": ["paco"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que nadie se acerque a la torre!! ¡¡Evacuación del casco antiguo!!", "bubble": "¡HUID!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "El viernes, Paco vuelve a escondidas. En la azotea: vecinos, mantas y una pantalla gigante."},
+    {"who": "paco", "to": "lola", "text": "Es un cine en la azotea. La máquina hace palomitas. Los sacos son maíz.", "bubble": "¡CINE!", "react": ["lola", "pepe"]},
+    {"who": "paco", "to": "pepe", "text": "Dijo: vienen a por las palomitas. Yo oí lo que me dio la gana.", "bubble": "¡PALOMITAS!", "react": ["pepe"]},
+    {"who": "lola", "to": "paco", "text": "¿Y ahora qué hacemos con medio barrio escondido en el pueblo de al lado?"},
+    {"who": "pepe", "text": "Avisarles. Cine gratis cada viernes y palomitas por el suelo. Yo me pido primera fila."}
+  ],
+  "outro": "¿Tú también habrías salido volando?"
+}
