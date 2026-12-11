@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Un señor de corbata se columpia llorando a medianoche… 🌙",
+  "mood": "noche",
+  "barrio": "parque-infantil",
+  "cast": ["toni", "paco", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las doce, alguien se columpia solo en el parque infantil."},
+    {"who": "toni", "to": "paco", "mode": "whisper", "text": "Paco, es un señor con corbata. Y se columpia llorando.", "bubble": "¡LLORANDO!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Pepe, dice Toni que está arruinado. Que ha perdido hasta la casa.", "bubble": "¡ARRUINADO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "text": "Qué va. Es el dueño de una constructora. Viene a medir el parque.", "bubble": "¡CONSTRUCTORA!", "react": ["toni", "paco"]},
+    {"who": "narrador", "text": "Paco decide investigar. Tres noches escondido detrás del tobogán."},
+    {"who": "paco", "text": "Pista uno: trae una libreta. Apunta números y luego se tapa los ojos.", "bubble": "¡PISTA!"},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Números... ¡Son los pisos que va a construir aquí!", "bubble": "¡PISOS!", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que nos tiran el parque y nos quedamos sin migas!!", "bubble": "¡SIN MIGAS!", "react": ["toni", "paco"]},
+    {"who": "narrador", "text": "El sábado por la tarde, el señor aparece con una niña de cinco años."},
+    {"who": "paco", "text": "La niña grita: «¡Papá, a ver quién llega más alto!». Y él tiembla.", "bubble": "¡RETO!"},
+    {"who": "paco", "text": "No es constructor. Tiene vértigo. Llevaba un mes entrenando a escondidas.", "react": ["toni", "pepe"]},
+    {"who": "pepe", "text": "Ganó la niña, claro. Y él sigue viniendo de noche... ahora con casco.", "bubble": "¡CON CASCO!"}
+  ],
+  "outro": "¿Tú te habrías columpiado con tu hija o te rajas?"
+}
