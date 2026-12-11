@@ -1,5 +1,5 @@
 {
- "title": "Pillan a Merche quemando el libro del club… y se ríe 📚",
+ "title": "El bus de las 7 se salta una parada… y nadie sabe por qué 🚌",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Miércoles, once y cuarto de la noche. Nadie sabía lo que Merche hacía con los libros del club.",
+   "text": "Hoy, siete y cuarenta. El grupo del bus echa humo.",
    "at": 0.35,
-   "dur": 5.331
+   "dur": 2.706
   },
   {
-   "who": "Begoña",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Chicos... acabo de ver a Merche en su balcón QUEMANDO el libro del mes.",
-   "at": 6.411,
-   "dur": 3.255
+   "text": "¿Nadie ve que el conductor se SALTA la parada de la iglesia?",
+   "at": 3.786,
+   "dur": 3.029
   },
   {
-   "who": "Óscar",
+   "who": "Iker",
    "mode": "normal",
-   "text": "¿Cómo que quemando? ¿Nuestro libro? ¿El de la portada azul?",
-   "at": 10.396,
-   "dur": 3.0,
+   "text": "Una semana ya. Y luego para en la panadería. Cinco minutos.",
+   "at": 7.546,
+   "dur": 3.07
+  },
+  {
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "Con el motor en marcha y sonriendo como un bobo.",
+   "at": 11.346,
+   "dur": 2.817
+  },
+  {
+   "who": "Lourdes",
+   "mode": "normal",
+   "text": "Hoy ha salido con una cajita. De terciopelo.",
+   "at": 14.893,
+   "dur": 2.411,
    "react": [
-    "Begoña"
+    "Iker"
    ]
   },
   {
-   "who": "Begoña",
-   "mode": "normal",
-   "text": "Página a página. En la barbacoa. Y se reía sola.",
-   "at": 14.126,
-   "dur": 2.63
-  },
-  {
-   "who": "Begoña",
+   "who": "Iker",
    "mode": "deleted",
-   "text": "Yo siempre he dicho que Merche no se lee ni la contraportada.",
-   "at": 17.486,
-   "dur": 3.213
+   "text": "Que se casa con la panadera, fijo.",
+   "at": 18.033,
+   "dur": 1.865
   },
   {
-   "who": "Merche",
-   "mode": "normal",
-   "text": "Os estoy leyendo. Lo de la contraportada también, Begoña.",
-   "at": 21.429,
-   "dur": 3.2
-  },
-  {
-   "who": "Óscar",
+   "who": "Lourdes",
    "mode": "shout",
-   "text": "¡¡Merche, ese libro lo elegí yo y es una joya!!",
-   "at": 25.509,
-   "dur": 2.539,
+   "text": "¡¿Que el bus de las siete es ahora su coche de novios?!",
+   "at": 20.778,
+   "dur": 2.579,
    "react": [
-    "Merche"
+    "Iker",
+    "Amparo"
    ]
   },
   {
-   "who": "Merche",
+   "who": "Iker",
    "mode": "normal",
-   "text": "¿Una joya? El asesino es la cafetera. LA CAFETERA, Óscar.",
-   "at": 28.778,
-   "dur": 3.328
+   "text": "Ojo, que la panadera tiene ochenta años.",
+   "at": 24.087,
+   "dur": 2.146
   },
   {
-   "who": "Merche",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Y el autor firma como «O. Ruiz». Tú te apellidas Ruiz.",
-   "at": 32.836,
-   "dur": 2.901,
+   "text": "Ochenta y dos. Es mi hermana. Y la cajita la pago yo.",
+   "at": 26.963,
+   "dur": 3.211
+  },
+  {
+   "who": "Lourdes",
+   "mode": "normal",
+   "text": "¿¿CÓMO??",
+   "at": 30.904,
+   "dur": 0.572,
    "react": [
-    "Begoña"
+    "Iker"
    ]
   },
   {
-   "who": "Óscar",
-   "mode": "deleted",
-   "text": "Es un primo lejano. Muy lejano.",
-   "at": 36.467,
-   "dur": 1.877
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "En la iglesia se sube mi exmarido. Le pago con rosquillas para que no pare.",
+   "at": 32.206,
+   "dur": 4.398
   },
   {
-   "who": "Óscar",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Vale, lo escribí yo. La segunda parte sale en marzo. Ya os he apuntado.",
-   "at": 39.075,
-   "dur": 4.026
+   "text": "Y el mes que viene, sorpresa: cambiamos la ruta a mi pueblo.",
+   "at": 37.334,
+   "dur": 3.482
   }
  ],
  "outro": {
-  "text": "¿Tú te leerías la segunda parte?",
-  "at": 43.48
+  "text": "¿Tú se lo chivarías al exmarido?",
+  "at": 41.196
  },
- "duration": 46.56,
- "group": "Club de Lectura · Biblioteca El Sauce 📚",
- "theme": "noche",
+ "duration": 44.35,
+ "group": "Línea 14 · Los del bus de las 7 🚌",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#d9532c",
-   "voz": "chica"
-  },
-  {
-   "name": "Óscar",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Merche",
-   "color": "#8e44ad",
+   "name": "Lourdes",
+   "color": "#e0457a",
    "voz": "mujer"
+  },
+  {
+   "name": "Iker",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Amparo",
+   "color": "#c47a12",
+   "voz": "abuela"
   }
  ]
 }
