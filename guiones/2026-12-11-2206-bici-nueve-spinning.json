@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Alguien pedalea de noche en la bici 9 del gimnasio 🚴",
+  "group": "Spinning de las 7:00 🚴‍♀️",
+  "theme": "menta",
+  "members": [
+    {"name": "Yoli", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Agustín", "color": "#c77d12", "voz": "abuelo"},
+    {"name": "Dani", "color": "#7a3fd1", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Seis y cuarto de la mañana. Alguien escribe en el grupo de spinning."},
+    {"who": "Yoli", "text": "La bici nueve marca doscientos kilómetros. Y ayer la dejé a cero."},
+    {"who": "Dani", "text": "Alguien entra de noche. El conserje tiene llave y está muy fino.", "react": ["Yoli"]},
+    {"who": "Yoli", "text": "Y el sillín está sudado. Sudado, Dani. Caliente todavía."},
+    {"who": "Dani", "mode": "deleted", "text": "Es un fantasma que no terminó el reto de enero."},
+    {"who": "Agustín", "text": "Yo no he visto nada. Yo duermo como un tronco."},
+    {"who": "Yoli", "mode": "shout", "text": "¡¡HE MIRADO LA CÁMARA Y LA QUE PEDALEA ES TU MUJER, AGUSTÍN!!", "react": ["Dani", "Agustín"]},
+    {"who": "Agustín", "text": "¿Encarna? ¿A las tres de la mañana? Imposible."},
+    {"who": "Yoli", "text": "Y a las cuatro sale ella... y entra un señor con tu chándal."},
+    {"who": "Agustín", "text": "Vale. Soy yo. Nos hemos apuntado a la carrera del pueblo."},
+    {"who": "Agustín", "text": "Ella entrena a escondidas para ganarme. Y yo para ganarla a ella. Nos cruzamos en la puerta y disimulamos."}
+  ],
+  "outro": "¿Tú entrenarías a escondidas para ganar a tu pareja?"
+}
