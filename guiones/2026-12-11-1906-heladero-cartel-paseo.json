@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El heladero deja un cartel: «Me he ido con ella» 🍦",
+  "mood": "atardecer",
+  "barrio": "paseo-maritimo",
+  "cast": ["toni", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "El heladero del paseo marítimo lleva tres días sin abrir. Y ha dejado un cartel."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni... el cartel dice: me he ido con ella, no me esperéis.", "bubble": "¿CON ELLA?", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Pues está clarísimo. Se ha ido con la del kiosco de las revistas.", "bubble": "¡LA DEL KIOSCO!"},
+    {"who": "pepe", "to": "toni", "text": "Qué va. La del kiosco sigue ahí. Con la de los patines, que siempre le pedía doble.", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Yo le vi el lunes cargando una maleta enorme... y unos guantes de lana.", "bubble": "¡GUANTES!"},
+    {"who": "toni", "text": "Guantes en la playa. Eso es que se fuga lejos. Muy lejos.", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Se ha ido con la mujer del socorrista!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Esta mañana ha llegado una postal. Desde Laponia."},
+    {"who": "carmen", "to": "toni", "text": "Sale él, abrazado a su carrito de helados. Ella es la heladera.", "bubble": "¡EL CARRITO!", "react": ["toni", "pepe"]},
+    {"who": "toni", "to": "carmen", "text": "Dice que aquí en diciembre no vendía ni uno. Que allí no se le derriten.", "react": ["pepe"]},
+    {"who": "pepe", "text": "Lleva tres días allí. Ha vendido uno. A un oso. Y sin pagar."}
+  ],
+  "outro": "¿Con quién creías tú que se había ido?"
+}
