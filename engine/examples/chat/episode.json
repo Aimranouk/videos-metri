@@ -1,5 +1,5 @@
 {
- "title": "«Mañana, Contabilidad desaparece»… escribe el jefe a las 23:30 😰",
+ "title": "Mesa 13 de la boda: «Señor X»… y nadie sabe quién es 💍",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, once y media de la noche. Alguien reenvía un mensaje del jefe.",
+   "text": "Faltaban dos días para la boda. Y alguien abrió el plano de mesas.",
    "at": 0.35,
-   "dur": 3.904
+   "dur": 3.627
   },
   {
-   "who": "Joaquín",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "Copio literal lo de Don Fermín: «Mañana, Contabilidad desaparece».",
-   "at": 4.984,
-   "dur": 3.669
+   "text": "¿Habéis visto la mesa trece? Pone «Señor X». Así, tal cual.",
+   "at": 4.707,
+   "dur": 3.243
   },
   {
-   "who": "Nieves",
+   "who": "Tía Angustias",
    "mode": "normal",
-   "text": "¿Cómo que desaparece? ¿Nos echan a todos?",
-   "at": 9.383,
-   "dur": 2.24,
+   "text": "Eso es un ex de la novia. Esas cosas se ponen en clave.",
+   "at": 8.679,
+   "dur": 3.249,
    "react": [
-    "Yolanda"
+    "Sonia"
    ]
   },
   {
-   "who": "Yolanda",
+   "who": "Fran",
    "mode": "normal",
-   "text": "Lo sabía. Quitar las galletas de la sala era una señal.",
-   "at": 12.353,
-   "dur": 2.87
+   "text": "O un detective. Javi lleva un mes muy raro.",
+   "at": 12.658,
+   "dur": 2.342
   },
   {
-   "who": "Joaquín",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "Y añade: «Traed ropa cómoda. Puede que no salgáis».",
-   "at": 15.953,
-   "dur": 2.984
+   "text": "Me lo ha dicho la del catering: el Señor X ha pedido menú especial.",
+   "at": 15.73,
+   "dur": 3.744
   },
   {
-   "who": "Nieves",
+   "who": "Tía Angustias",
    "mode": "deleted",
-   "text": "Pues yo me llevo la grapadora roja, que la pagué yo.",
-   "at": 19.667,
-   "dur": 2.752
+   "text": "Seguro que es el hermano secreto. En todas las familias hay uno.",
+   "at": 20.204,
+   "dur": 3.773
   },
   {
-   "who": "Yolanda",
-   "mode": "normal",
-   "text": "Yo ya le he mandado mi dimisión. Antes de que me eche él.",
-   "at": 23.149,
-   "dur": 2.992,
+   "who": "Sonia",
+   "mode": "shout",
+   "text": "¡¡LUCÍA HA DICHO QUE EL SEÑOR X SE SIENTA AL LADO DE FRAN!!",
+   "at": 24.858,
+   "dur": 3.051,
    "react": [
-    "Nieves",
-    "Joaquín"
+    "Tía Angustias",
+    "Fran"
    ]
   },
   {
-   "who": "Nieves",
-   "mode": "shout",
-   "text": "¡¡YOLANDA, QUE NO HAS LEÍDO EL SEGUNDO MENSAJE!!",
-   "at": 27.022,
-   "dur": 2.368
+   "who": "Fran",
+   "mode": "normal",
+   "text": "¿A mi lado? Pero si yo voy solo a la mesa trece...",
+   "at": 28.638,
+   "dur": 2.429
   },
   {
-   "who": "Joaquín",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "«Contabilidad desaparece» es el escape room de la cena de empresa.",
-   "at": 30.12,
-   "dur": 3.691
+   "text": "Fran. Cariño. El Señor X eres tú. No se acuerdan de tu nombre.",
+   "at": 31.797,
+   "dur": 3.432
   },
   {
-   "who": "Yolanda",
+   "who": "Fran",
    "mode": "normal",
-   "text": "...Vale. ¿Y qué ha contestado a lo de mi dimisión?",
-   "at": 34.54,
-   "dur": 2.297
+   "text": "Llevo siete años yendo a sus cumpleaños. Y el menú especial es porque no como gambas.",
+   "at": 35.96,
+   "dur": 4.508
   },
   {
-   "who": "Joaquín",
+   "who": "Tía Angustias",
    "mode": "normal",
-   "text": "Que aceptada. Pero que vengas igual, que tu entrada ya está pagada.",
-   "at": 37.568,
-   "dur": 3.645
+   "text": "Pues yo te llamo Paquito desde dos mil quince y nunca me has corregido.",
+   "at": 41.198,
+   "dur": 4.042
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías despedido antes de tiempo?",
-  "at": 41.593
+  "text": "¿A quién de tu familia pondrías como «Señor X»?",
+  "at": 45.619
  },
- "duration": 45.5,
- "group": "Contabilidad · 3ª planta 📊",
- "theme": "menta",
+ "duration": 49.42,
+ "group": "Boda Lucía y Javi · Invitados 💍",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Joaquín",
-   "color": "#1c7ed6",
-   "voz": "hombre"
-  },
-  {
-   "name": "Nieves",
-   "color": "#c2255c",
+   "name": "Sonia",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Yolanda",
-   "color": "#e67700",
-   "voz": "chica"
+   "name": "Tía Angustias",
+   "color": "#c77d12",
+   "voz": "abuela"
+  },
+  {
+   "name": "Fran",
+   "color": "#2d7be0",
+   "voz": "chico"
   }
  ]
 }
