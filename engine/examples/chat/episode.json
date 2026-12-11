@@ -1,5 +1,5 @@
 {
- "title": "El bus de las 7 se salta una parada… y nadie sabe por qué 🚌",
+ "title": "La peluquería cierra cada jueves… y dentro se oyen gritos 💇‍♀️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, siete y cuarenta. El grupo del bus echa humo.",
+   "text": "Jueves, cinco de la tarde. Nadie sabía lo de la peluquería… hasta hoy.",
    "at": 0.35,
-   "dur": 2.706
+   "dur": 3.819
   },
   {
-   "who": "Lourdes",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "¿Nadie ve que el conductor se SALTA la parada de la iglesia?",
-   "at": 3.786,
-   "dur": 3.029
+   "text": "Mari Luz ha vuelto a bajar la persiana. A las cinco en punto.",
+   "at": 4.899,
+   "dur": 3.603
   },
   {
-   "who": "Iker",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Una semana ya. Y luego para en la panadería. Cinco minutos.",
-   "at": 7.546,
-   "dur": 3.07
+   "text": "Y dentro se oyen gritos. Y aplausos. Lo tengo grabado.",
+   "at": 9.232,
+   "dur": 2.867
   },
   {
-   "who": "Amparo",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Con el motor en marcha y sonriendo como un bobo.",
-   "at": 11.346,
-   "dur": 2.817
-  },
-  {
-   "who": "Lourdes",
-   "mode": "normal",
-   "text": "Hoy ha salido con una cajita. De terciopelo.",
-   "at": 14.893,
-   "dur": 2.411,
+   "text": "Yo he visto entrar al cura. Con una bolsa llena de pelucas.",
+   "at": 12.829,
+   "dur": 3.28,
    "react": [
-    "Iker"
+    "Rosario"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Rosario",
    "mode": "deleted",
-   "text": "Que se casa con la panadera, fijo.",
-   "at": 18.033,
-   "dur": 1.865
+   "text": "Eso es una secta, os lo digo yo.",
+   "at": 16.839,
+   "dur": 2.137
   },
   {
-   "who": "Lourdes",
+   "who": "Nerea",
+   "mode": "normal",
+   "text": "Me he subido al contenedor a mirar por la rendija.",
+   "at": 19.706,
+   "dur": 2.604
+  },
+  {
+   "who": "Nerea",
    "mode": "shout",
-   "text": "¡¿Que el bus de las siete es ahora su coche de novios?!",
-   "at": 20.778,
-   "dur": 2.579,
+   "text": "¡¿Que el cura lleva MI PEINADO y está imitando a mi madre?!",
+   "at": 23.19,
+   "dur": 2.785,
    "react": [
-    "Iker",
-    "Amparo"
+    "Rosario",
+    "Julián"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Ojo, que la panadera tiene ochenta años.",
-   "at": 24.087,
-   "dur": 2.146
+   "text": "Es teatro. Mari Luz escribe una obra con lo que contáis en el secador.",
+   "at": 26.705,
+   "dur": 3.969
   },
   {
-   "who": "Amparo",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "Ochenta y dos. Es mi hermana. Y la cajita la pago yo.",
-   "at": 26.963,
-   "dur": 3.211
+   "text": "¿Con nuestros chismes? ¡Qué vergüenza!",
+   "at": 31.404,
+   "dur": 2.137
   },
   {
-   "who": "Lourdes",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "¿¿CÓMO??",
-   "at": 30.904,
-   "dur": 0.572,
+   "text": "Oye… ¿y yo salgo?",
+   "at": 34.272,
+   "dur": 1.346
+  },
+  {
+   "who": "Julián",
+   "mode": "normal",
+   "text": "Eres la protagonista. Estreno el sábado. Y la Rosario la hago yo.",
+   "at": 36.347,
+   "dur": 3.631,
    "react": [
-    "Iker"
+    "Rosario"
    ]
-  },
-  {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "En la iglesia se sube mi exmarido. Le pago con rosquillas para que no pare.",
-   "at": 32.206,
-   "dur": 4.398
-  },
-  {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "Y el mes que viene, sorpresa: cambiamos la ruta a mi pueblo.",
-   "at": 37.334,
-   "dur": 3.482
   }
  ],
  "outro": {
-  "text": "¿Tú se lo chivarías al exmarido?",
-  "at": 41.196
+  "text": "¿Irías al estreno sabiendo que sales tú?",
+  "at": 40.358
  },
- "duration": 44.35,
- "group": "Línea 14 · Los del bus de las 7 🚌",
- "theme": "chicle",
+ "duration": 43.78,
+ "group": "Clientas Peluquería Mari Luz 💇‍♀️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Lourdes",
-   "color": "#e0457a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Iker",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Amparo",
-   "color": "#c47a12",
+   "name": "Rosario",
+   "color": "#b5179e",
    "voz": "abuela"
+  },
+  {
+   "name": "Nerea",
+   "color": "#e07a12",
+   "voz": "chica"
+  },
+  {
+   "name": "Julián",
+   "color": "#1f6fb2",
+   "voz": "hombre"
   }
  ]
 }
