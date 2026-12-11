@@ -1,146 +1,146 @@
 {
- "title": "Alguien ha comprado el descampado… y el barrio enloquece 🏗️",
+ "title": "Cada noche alguien le pone una bufanda a la estatua… 🧣",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana apareció un cartel en el descampado: vendido. Y empezó el lío.",
+   "text": "Tres noches seguidas. Y cada mañana, la estatua de la plaza amanece con bufanda nueva.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.881
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Paco... dicen que el del quiosco ha comprado el descampado.",
-   "at": 4.848,
-   "dur": 2.568,
-   "to": "paco",
+   "text": "Pepe... alguien le teje bufandas a la estatua del general.",
+   "at": 5.761,
+   "dur": 2.947,
+   "to": "pepe",
    "bubble": {
-    "text": "¡VENDIDO!",
-    "over": "paco"
+    "text": "¡BUFANDAS!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Lola, el del quiosco va a hacer aquí un centro comercial.",
-   "at": 7.946,
-   "dur": 2.995,
-   "to": "lola",
+   "text": "Rosi, que dice Carmen que la estatua tiene novia secreta.",
+   "at": 9.238,
+   "dur": 3.247,
+   "to": "rosi",
    "bubble": {
-    "text": "¡TIENDAS!",
-    "over": "lola"
+    "text": "¡NOVIA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues a mí me han dicho que un parking de seis plantas.",
-   "at": 11.121,
-   "dur": 2.578,
-   "to": "mari",
+   "text": "Pues a mí me han contado que de noche se baja del caballo.",
+   "at": 12.665,
+   "dur": 2.896,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SEIS PLANTAS!",
-    "over": "mari"
+    "text": "¡SE BAJA!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¡Y con helipuerto! Que me lo ha jurado la del tercero.",
-   "at": 13.879,
-   "dur": 2.466,
+   "text": "¡Y que se va a bailar a la verbena con la bufanda puesta!",
+   "at": 15.741,
+   "dur": 3.104,
    "bubble": {
-    "text": "¡HELIPUERTO!",
-    "over": "mari"
+    "text": "¡BAILA!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "pepe",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Nos van a echar a todas las palomas del barrio!!",
-   "at": 16.675,
-   "dur": 2.386,
+   "text": "¡¡Yo la he visto guiñarme un ojo esta mañana!!",
+   "at": 19.175,
+   "dur": 2.292,
    "bubble": {
-    "text": "¡NOS ECHAN!",
-    "over": "paco"
+    "text": "¡ME GUIÑA!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "carmen",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces llegó el del quiosco, leyó el cartel... y se partió de risa.",
-   "at": 19.241,
-   "dur": 3.648
+   "text": "Esa noche se escondieron detrás de la fuente para pillar a la tejedora.",
+   "at": 21.647,
+   "dur": 3.755
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Lola... si no ha sido él, ¿quién narices lo ha comprado?",
-   "at": 23.069,
-   "dur": 2.562,
-   "to": "lola",
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Silencio... ahí sube alguien con un ovillo de lana.",
+   "at": 25.932,
+   "dur": 2.638,
+   "to": "pepe",
    "bubble": {
-    "text": "¿QUIÉN?",
-    "over": "lola"
+    "text": "¡ES ELLA!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Yo. Con las monedas de la fuente de la plaza. Veinte años ahorrando.",
-   "at": 25.811,
-   "dur": 3.464,
+   "text": "Era Rosi. Con dos agujas y la cara más pancha del mundo.",
+   "at": 28.75,
+   "dur": 3.179
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Yo duermo en su cabeza. Si el general se resfría, ¿dónde me pongo yo?",
+   "at": 32.109,
+   "dur": 3.895,
    "bubble": {
     "text": "¡FUI YO!",
-    "over": "lola"
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "mari"
+    "carmen",
+    "pepe"
    ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Primera norma de mi descampado: las migas de pan, todas para la dueña.",
-   "at": 29.455,
-   "dur": 3.688
   }
  ],
  "outro": {
-  "text": "¿Qué harías tú con un descampado entero?",
-  "at": 33.523
+  "text": "¿Tú habrías descubierto a la tejedora?",
+  "at": 36.384
  },
- "duration": 36.85
+ "duration": 39.74
 }
