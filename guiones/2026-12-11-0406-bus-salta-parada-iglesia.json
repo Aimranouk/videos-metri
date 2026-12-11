@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El bus de las 7 se salta una parada… y nadie sabe por qué 🚌",
+  "group": "Línea 14 · Los del bus de las 7 🚌",
+  "theme": "chicle",
+  "members": [
+    {"name": "Lourdes", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Amparo", "color": "#c47a12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, siete y cuarenta. El grupo del bus echa humo."},
+    {"who": "Lourdes", "text": "¿Nadie ve que el conductor se SALTA la parada de la iglesia?"},
+    {"who": "Iker", "text": "Una semana ya. Y luego para en la panadería. Cinco minutos."},
+    {"who": "Amparo", "text": "Con el motor en marcha y sonriendo como un bobo."},
+    {"who": "Lourdes", "text": "Hoy ha salido con una cajita. De terciopelo.", "react": ["Iker"]},
+    {"who": "Iker", "mode": "deleted", "text": "Que se casa con la panadera, fijo."},
+    {"who": "Lourdes", "mode": "shout", "text": "¡¿Que el bus de las siete es ahora su coche de novios?!", "react": ["Iker", "Amparo"]},
+    {"who": "Iker", "text": "Ojo, que la panadera tiene ochenta años."},
+    {"who": "Amparo", "text": "Ochenta y dos. Es mi hermana. Y la cajita la pago yo."},
+    {"who": "Lourdes", "text": "¿¿CÓMO??", "react": ["Iker"]},
+    {"who": "Amparo", "text": "En la iglesia se sube mi exmarido. Le pago con rosquillas para que no pare."},
+    {"who": "Amparo", "text": "Y el mes que viene, sorpresa: cambiamos la ruta a mi pueblo."}
+  ],
+  "outro": "¿Tú se lo chivarías al exmarido?"
+}
