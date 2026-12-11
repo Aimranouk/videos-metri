@@ -1,0 +1,21 @@
+{
+  "format": "chat",
+  "title": "«Mañana, Contabilidad desaparece»… escribe el jefe a las 23:30 😰",
+  "group": "Contabilidad · 3ª planta 📊",
+  "theme": "menta",
+  "members": [{"name": "Joaquín", "color": "#1c7ed6", "voz": "hombre"}, {"name": "Nieves", "color": "#c2255c", "voz": "mujer"}, {"name": "Yolanda", "color": "#e67700", "voz": "chica"}],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, once y media de la noche. Alguien reenvía un mensaje del jefe."},
+    {"who": "Joaquín", "text": "Copio literal lo de Don Fermín: «Mañana, Contabilidad desaparece»."},
+    {"who": "Nieves", "text": "¿Cómo que desaparece? ¿Nos echan a todos?", "react": ["Yolanda"]},
+    {"who": "Yolanda", "text": "Lo sabía. Quitar las galletas de la sala era una señal."},
+    {"who": "Joaquín", "text": "Y añade: «Traed ropa cómoda. Puede que no salgáis»."},
+    {"who": "Nieves", "mode": "deleted", "text": "Pues yo me llevo la grapadora roja, que la pagué yo."},
+    {"who": "Yolanda", "text": "Yo ya le he mandado mi dimisión. Antes de que me eche él.", "react": ["Nieves", "Joaquín"]},
+    {"who": "Nieves", "mode": "shout", "text": "¡¡YOLANDA, QUE NO HAS LEÍDO EL SEGUNDO MENSAJE!!"},
+    {"who": "Joaquín", "text": "«Contabilidad desaparece» es el escape room de la cena de empresa."},
+    {"who": "Yolanda", "text": "...Vale. ¿Y qué ha contestado a lo de mi dimisión?"},
+    {"who": "Joaquín", "text": "Que aceptada. Pero que vengas igual, que tu entrada ya está pagada."}
+  ],
+  "outro": "¿Tú también te habrías despedido antes de tiempo?"
+}
