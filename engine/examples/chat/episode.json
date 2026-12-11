@@ -1,5 +1,5 @@
 {
- "title": "La calabaza de Benito crece de noche… y alguien la riega 🎃",
+ "title": "El profe de cerámica desaparece… y la de recepción también 🏺",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 6:40. Alguien sube al grupo del huerto una foto que da miedo.",
+   "text": "Martes, siete menos dos. El grupo de cerámica arde antes de clase.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 3.819
   },
   {
-   "who": "Pura",
+   "who": "Charo",
    "mode": "normal",
-   "text": "¿Habéis visto la calabaza de Benito? Ayer era un balón. Hoy es un sofá.",
-   "at": 5.048,
-   "dur": 3.904
+   "text": "¿Alguien sabe por qué Raúl lleva una semana sin venir?",
+   "at": 4.899,
+   "dur": 2.816
   },
   {
-   "who": "Quique",
+   "who": "Ximo",
    "mode": "normal",
-   "text": "Eso no es natural. Eso lleva algo. Esta noche la vigilo yo.",
-   "at": 9.682,
-   "dur": 3.276,
-   "react": [
-    "Pura"
-   ]
+   "text": "Yo le vi el sábado metiendo el torno en una furgoneta. De noche.",
+   "at": 8.445,
+   "dur": 3.581
   },
   {
-   "who": "narrador",
+   "who": "Charo",
    "mode": "normal",
-   "text": "A las tres de la mañana, Quique escribe desde detrás de las tomateras.",
-   "at": 13.138,
-   "dur": 3.499
+   "text": "¿El torno? ¿De noche? Eso es que se fuga.",
+   "at": 12.756,
+   "dur": 2.133
   },
   {
-   "who": "Quique",
-   "mode": "normal",
-   "text": "Hay una sombra regando la calabaza. Con un cubo. Y va cantando.",
-   "at": 17.366,
-   "dur": 3.37
-  },
-  {
-   "who": "Pura",
+   "who": "Vane",
    "mode": "deleted",
-   "text": "Seguro que es el abono raro que le vende su cuñado.",
-   "at": 21.467,
-   "dur": 3.045
+   "text": "Se ha fugado con la de recepción, fijo.",
+   "at": 15.619,
+   "dur": 1.996
   },
   {
-   "who": "Quique",
+   "who": "Ximo",
    "mode": "normal",
-   "text": "La he seguido. La sombra se mete en la parcela doce.",
-   "at": 25.242,
-   "dur": 2.718,
+   "text": "Pues la de recepción tampoco viene desde el lunes...",
+   "at": 18.345,
+   "dur": 2.852,
    "react": [
-    "Benito"
+    "Charo"
    ]
   },
   {
-   "who": "Benito",
-   "mode": "normal",
-   "text": "La doce… es la de Pura.",
-   "at": 28.69,
-   "dur": 1.516
-  },
-  {
-   "who": "Quique",
+   "who": "Charo",
    "mode": "shout",
-   "text": "¡¿Pura?! ¡¿Tú regando la calabaza de tu enemigo?!",
-   "at": 31.086,
-   "dur": 2.161,
-   "react": [
-    "Benito"
-   ]
+   "text": "¡¿Y nos deja con la suplente de ochenta años?!",
+   "at": 22.077,
+   "dur": 2.368
   },
   {
-   "who": "Pura",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Vale, sí. El domingo es el concurso y Benito nunca gana.",
-   "at": 33.977,
-   "dur": 3.403
+   "text": "Esperad, que me acaba de escribir Raúl.",
+   "at": 25.175,
+   "dur": 2.024
   },
   {
-   "who": "Pura",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Lleva cuarenta años mirando mis calabazas con cara de pena.",
-   "at": 38.111,
-   "dur": 3.646
+   "text": "Dice que la de recepción es su madre.",
+   "at": 27.929,
+   "dur": 1.926
   },
   {
-   "who": "Benito",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Gracias, Pura. Ahora ayudadme, que no sale por la puerta del huerto.",
-   "at": 42.487,
-   "dur": 3.951
+   "text": "Y que se fueron juntos a un concurso de jarrones de madres e hijos.",
+   "at": 30.586,
+   "dur": 3.438
+  },
+  {
+   "who": "Ximo",
+   "mode": "normal",
+   "text": "¿Y qué tal les fue?",
+   "at": 34.753,
+   "dur": 1.169
+  },
+  {
+   "who": "Vane",
+   "mode": "normal",
+   "text": "Segundos. Ganó la suplente de ochenta años... con su nieta.",
+   "at": 36.652,
+   "dur": 2.954
   }
  ],
  "outro": {
-  "text": "¿Pura es una santa o una tramposa?",
-  "at": 46.818
+  "text": "¿Tú también pensaste mal de Raúl?",
+  "at": 39.986
  },
- "duration": 50.02,
- "group": "Huertos Urbanos · Parcelas 1 a 20 🥕",
- "theme": "noche",
+ "duration": 43.15,
+ "group": "Cerámica martes y jueves",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Pura",
-   "color": "#9333ea",
-   "voz": "abuela"
+   "name": "Charo",
+   "color": "#e0457a",
+   "voz": "mujer"
   },
   {
-   "name": "Quique",
-   "color": "#0891b2",
-   "voz": "chico"
+   "name": "Ximo",
+   "color": "#2d7be0",
+   "voz": "hombre"
   },
   {
-   "name": "Benito",
-   "color": "#b45309",
-   "voz": "abuelo"
+   "name": "Vane",
+   "color": "#1f8f6a",
+   "voz": "chica"
   }
  ]
 }
