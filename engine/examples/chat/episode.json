@@ -1,5 +1,5 @@
 {
- "title": "La peluquería cierra cada jueves… y dentro se oyen gritos 💇‍♀️",
+ "title": "«SÉ LO QUE HICISTE, 4ºB»: aparece escrito en el ascensor 😱",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,125 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, cinco de la tarde. Nadie sabía lo de la peluquería… hasta hoy.",
+   "text": "Hoy, 7:52. Una foto del ascensor revienta el grupo de vecinos.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 4.224
   },
   {
-   "who": "Rosario",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "Mari Luz ha vuelto a bajar la persiana. A las cinco en punto.",
-   "at": 4.899,
-   "dur": 3.603
+   "text": "¿Quién ha escrito en el espejo «SÉ LO QUE HICISTE, CUARTO B»?",
+   "at": 5.304,
+   "dur": 2.859
   },
   {
-   "who": "Nerea",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Y dentro se oyen gritos. Y aplausos. Lo tengo grabado.",
-   "at": 9.232,
-   "dur": 2.867
-  },
-  {
-   "who": "Julián",
-   "mode": "normal",
-   "text": "Yo he visto entrar al cura. Con una bolsa llena de pelucas.",
-   "at": 12.829,
-   "dur": 3.28,
+   "text": "El cuarto B es Ginés. Ginés… ¿qué has hecho?",
+   "at": 8.893,
+   "dur": 2.453,
    "react": [
-    "Rosario"
+    "Maribel"
    ]
   },
   {
-   "who": "Rosario",
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "Yo le vi bajar anoche a las tres. Con una pala y una linterna.",
+   "at": 12.075,
+   "dur": 3.321
+  },
+  {
+   "who": "Maribel",
    "mode": "deleted",
-   "text": "Eso es una secta, os lo digo yo.",
-   "at": 16.839,
-   "dur": 2.137
+   "text": "Yo siempre dije que lo de su jardinera era muy raro.",
+   "at": 16.126,
+   "dur": 2.981
   },
   {
-   "who": "Nerea",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Me he subido al contenedor a mirar por la rendija.",
-   "at": 19.706,
-   "dur": 2.604
+   "text": "Y en su piso se oyen golpes toda la noche. Pom, pom, pom.",
+   "at": 19.837,
+   "dur": 3.206,
+   "react": [
+    "Toño"
+   ]
   },
   {
-   "who": "Nerea",
+   "who": "Ginés",
+   "mode": "normal",
+   "text": "Yo no he hecho nada. La pala es para la nieve.",
+   "at": 23.773,
+   "dur": 2.696
+  },
+  {
+   "who": "Toño",
    "mode": "shout",
-   "text": "¡¿Que el cura lleva MI PEINADO y está imitando a mi madre?!",
-   "at": 23.19,
-   "dur": 2.785,
+   "text": "¡¿Qué nieve, Ginés?! ¡Si aquí no nieva desde el ochenta y cinco!",
+   "at": 27.35,
+   "dur": 3.179,
    "react": [
-    "Rosario",
-    "Julián"
+    "Maribel",
+    "Lucía"
    ]
   },
   {
-   "who": "Julián",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Es teatro. Mari Luz escribe una obra con lo que contáis en el secador.",
-   "at": 26.705,
-   "dur": 3.969
+   "text": "A las nueve, Ginés manda una foto. Silencio en el grupo.",
+   "at": 30.708,
+   "dur": 3.093
   },
   {
-   "who": "Rosario",
+   "who": "Ginés",
    "mode": "normal",
-   "text": "¿Con nuestros chismes? ¡Qué vergüenza!",
-   "at": 31.404,
-   "dur": 2.137
+   "text": "Un belén de tres metros. Con río, castillo y doscientas ovejas.",
+   "at": 34.532,
+   "dur": 3.968
   },
   {
-   "who": "Rosario",
+   "who": "Ginés",
    "mode": "normal",
-   "text": "Oye… ¿y yo salgo?",
-   "at": 34.272,
-   "dur": 1.346
+   "text": "Lo del espejo es de mi mujer. Le vacié las macetas para el río.",
+   "at": 39.23,
+   "dur": 3.688
   },
   {
-   "who": "Julián",
+   "who": "Ginés",
    "mode": "normal",
-   "text": "Eres la protagonista. Estreno el sábado. Y la Rosario la hago yo.",
-   "at": 36.347,
-   "dur": 3.631,
-   "react": [
-    "Rosario"
-   ]
+   "text": "Y quien quiera verlo, dos euros. Que hay que comprar geranios.",
+   "at": 43.648,
+   "dur": 3.656
   }
  ],
  "outro": {
-  "text": "¿Irías al estreno sabiendo que sales tú?",
-  "at": 40.358
+  "text": "¿Tú habrías pensado mal de Ginés?",
+  "at": 47.683
  },
- "duration": 43.78,
- "group": "Clientas Peluquería Mari Luz 💇‍♀️",
- "theme": "cielo",
+ "duration": 50.76,
+ "group": "Vecinos Portal 3 · Calle Almendro 🏢",
+ "theme": "menta",
  "members": [
   {
-   "name": "Rosario",
-   "color": "#b5179e",
-   "voz": "abuela"
+   "name": "Maribel",
+   "color": "#c2410c",
+   "voz": "mujer"
   },
   {
-   "name": "Nerea",
-   "color": "#e07a12",
+   "name": "Toño",
+   "color": "#2563eb",
+   "voz": "hombre"
+  },
+  {
+   "name": "Lucía",
+   "color": "#db2777",
    "voz": "chica"
   },
   {
-   "name": "Julián",
-   "color": "#1f6fb2",
-   "voz": "hombre"
+   "name": "Ginés",
+   "color": "#15803d",
+   "voz": "abuelo"
   }
  ]
 }
