@@ -1,148 +1,143 @@
 {
- "title": "El décimo de toda la lonja… escondido en una caja de sardinas 🎟️",
+ "title": "El heladero deja un cartel: «Me he ido con ella» 🍦",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche, en la lonja, ha desaparecido el décimo de Navidad de todos los pescadores.",
+   "text": "El heladero del paseo marítimo lleva tres días sin abrir. Y ha dejado un cartel.",
    "at": 0.35,
-   "dur": 4.544
+   "dur": 4.412
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... Basilio, el subastador, lo metió en una caja de sardinas.",
-   "at": 5.424,
-   "dur": 3.305,
-   "to": "lola",
+   "text": "Toni... el cartel dice: me he ido con ella, no me esperéis.",
+   "at": 5.292,
+   "dur": 3.144,
+   "to": "toni",
    "bubble": {
-    "text": "¡EN SARDINAS!",
-    "over": "lola"
+    "text": "¿CON ELLA?",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, que Basilio esconde el décimo para cobrarlo él solito.",
-   "at": 9.259,
-   "dur": 3.071,
-   "to": "mari",
-   "bubble": {
-    "text": "¡TRAIDOR!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues yo digo que fue sin querer. Basilio no mata ni una mosca.",
-   "at": 12.511,
-   "dur": 3.109,
-   "to": "paco",
+   "text": "Pues está clarísimo. Se ha ido con la del kiosco de las revistas.",
+   "at": 8.616,
+   "dur": 3.381,
+   "to": "pepe",
    "bubble": {
-    "text": "¿SIN QUERER?",
-    "over": "paco"
+    "text": "¡LA DEL KIOSCO!",
+    "over": "pepe"
    }
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Sin querer? ¡Si la caja salió a subasta a las cuatro!",
-   "at": 15.799,
-   "dur": 2.578,
-   "bubble": {
-    "text": "¡SUBASTADA!",
-    "over": "paco"
-   },
+   "text": "Qué va. La del kiosco sigue ahí. Con la de los patines, que siempre le pedía doble.",
+   "at": 12.177,
+   "dur": 4.257,
+   "to": "toni",
    "react": [
-    "lola",
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Y la compró alguien que pagó en monedas... y con mucha prisa.",
-   "at": 18.907,
-   "dur": 2.971,
-   "to": "paco",
+   "text": "Yo le vi el lunes cargando una maleta enorme... y unos guantes de lana.",
+   "at": 16.964,
+   "dur": 3.835,
+   "to": "pepe",
    "bubble": {
-    "text": "¡MONEDAS!",
-    "over": "paco"
+    "text": "¡GUANTES!",
+    "over": "pepe"
    }
   },
   {
-   "who": "paco",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Guantes en la playa. Eso es que se fuga lejos. Muy lejos.",
+   "at": 20.979,
+   "dur": 2.914,
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Treinta pescadores buscando un décimo entre mil sardinas!!",
-   "at": 22.209,
-   "dur": 3.032,
+   "text": "¡¡Se ha ido con la mujer del socorrista!!",
+   "at": 24.224,
+   "dur": 2.063,
    "bubble": {
-    "text": "¡LOCURA!",
-    "over": "paco"
+    "text": "¡ESCÁNDALO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "La caja la compró Mari. Para la cena de su cumpleaños.",
-   "at": 25.421,
-   "dur": 3.051
+   "text": "Esta mañana ha llegado una postal. Desde Laponia.",
+   "at": 26.467,
+   "dur": 2.773
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Mari... ¿y el papelito que venía con las sardinas?",
-   "at": 28.652,
-   "dur": 2.366,
-   "to": "mari",
+   "text": "Sale él, abrazado a su carrito de helados. Ella es la heladera.",
+   "at": 29.42,
+   "dur": 3.318,
+   "to": "toni",
    "bubble": {
-    "text": "¿Y EL PAPEL?",
-    "over": "mari"
+    "text": "¡EL CARRITO!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Lo usé para envolver las raspas. Y las raspas... al contenedor.",
-   "at": 31.198,
-   "dur": 3.216,
-   "bubble": {
-    "text": "¡AL CONTENEDOR!",
-    "over": "mari"
-   },
+   "text": "Dice que aquí en diciembre no vendía ni uno. Que allí no se le derriten.",
+   "at": 32.918,
+   "dur": 3.518,
+   "to": "carmen",
    "react": [
-    "paco",
-    "lola"
+    "pepe"
    ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Lleva tres días allí. Ha vendido uno. A un oso. Y sin pagar.",
+   "at": 36.616,
+   "dur": 3.467
   }
  ],
  "outro": {
-  "text": "¿Tú te meterías en el contenedor a buscarlo?",
-  "at": 34.794
+  "text": "¿Con quién creías tú que se había ido?",
+  "at": 40.463
  },
- "duration": 38.49
+ "duration": 43.79
 }
