@@ -1,55 +1,32 @@
 {
- "title": "Llega un contenedor a nombre del gruísta… y dentro algo ronca 📦",
+ "title": "«El viernes vienen a por las palomas»… dijo la del ático 😱",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "mari",
-  "lola"
+  "paco",
+  "lola",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este contenedor llegó al puerto esta mañana. Y dentro, algo ronca.",
+   "text": "Lo que Paco oyó en las torres casi deja el casco antiguo sin palomas.",
    "at": 0.35,
-   "dur": 3.776
+   "dur": 3.84
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari... el contenedor azul viene a nombre de Fausto, el gruísta.",
-   "at": 4.656,
-   "dur": 3.165,
-   "to": "mari",
-   "bubble": {
-    "text": "¡FAUSTO!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿Fausto? Si lleva una semana desaparecido. Ni se despidió.",
-   "at": 8.001,
-   "dur": 3.016,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Y de dentro sale un ronquido. Gordo. De bicho grande.",
-   "at": 11.547,
-   "dur": 2.843,
+   "text": "Lola... la del ático ha dicho por teléfono: el viernes vienen a por las palomas.",
+   "at": 4.72,
+   "dur": 4.068,
    "to": "lola",
    "bubble": {
-    "text": "¡RONCA!",
+    "text": "¡A POR NOSOTRAS!",
     "over": "lola"
    },
    "react": [
@@ -58,84 +35,129 @@
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Pues el guardia dice que huele a chorizo y a crema solar.",
-   "at": 14.57,
-   "dur": 2.899,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
    "mode": "whisper",
-   "text": "Ahí tiene Fausto a una amante escondida. A pan y chorizo.",
-   "at": 18.0,
-   "dur": 2.87,
-   "to": "lola",
+   "text": "Pepe, la del ático ha contratado a alguien para cazarnos. El viernes.",
+   "at": 9.318,
+   "dur": 3.64,
+   "to": "pepe",
    "bubble": {
-    "text": "¡AMANTE!",
-    "over": "lola"
+    "text": "¡CAZADORES!",
+    "over": "pepe"
    },
    "react": [
-    "rosi",
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Me han dicho que nos vende a un restaurante. Con salsa de setas.",
+   "at": 13.138,
+   "dur": 3.54,
+   "to": "paco",
+   "bubble": {
+    "text": "¡CON SALSA!",
+    "over": "paco"
+   },
+   "react": [
+    "paco",
     "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las diez, medio puerto rodea el contenedor. Alguien abre la puerta.",
-   "at": 21.05,
-   "dur": 3.925
+   "text": "El jueves, un camión descarga en la torre una máquina enorme y cuarenta sacos.",
+   "at": 16.858,
+   "dur": 4.096
   },
   {
    "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Que sale Fausto!! ¡¡En chanclas y moreno como un tizón!!",
-   "at": 25.306,
-   "dur": 2.771,
+   "mode": "normal",
+   "text": "¡Cuarenta sacos! ¡Uno para cada familia del tejado!",
+   "at": 21.134,
+   "dur": 2.636,
+   "to": "pepe",
    "bubble": {
-    "text": "¡ES ÉL!",
-    "over": "lola"
+    "text": "¡40 SACOS!",
+    "over": "pepe"
    },
    "react": [
-    "rosi",
-    "mari"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Se echó la siesta dentro hace una semana... y lo cerraron con él.",
-   "at": 28.256,
-   "dur": 3.217,
-   "to": "lola"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Ha ido a Canarias y ha vuelto. Sin pagar billete.",
-   "at": 31.653,
-   "dur": 2.399,
-   "to": "rosi",
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Que nadie se acerque a la torre!! ¡¡Evacuación del casco antiguo!!",
+   "at": 24.1,
+   "dur": 3.336,
    "bubble": {
-    "text": "¡CANARIAS!",
-    "over": "rosi"
+    "text": "¡HUID!",
+    "over": "pepe"
    },
    "react": [
+    "paco",
     "lola"
    ]
   },
   {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "El viernes, Paco vuelve a escondidas. En la azotea: vecinos, mantas y una pantalla gigante.",
+   "at": 27.616,
+   "dur": 5.291
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Es un cine en la azotea. La máquina hace palomitas. Los sacos son maíz.",
+   "at": 33.087,
+   "dur": 4.02,
+   "to": "lola",
+   "bubble": {
+    "text": "¡CINE!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "pepe"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Dijo: vienen a por las palomitas. Yo oí lo que me dio la gana.",
+   "at": 37.287,
+   "dur": 3.189,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡PALOMITAS!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
    "who": "lola",
    "mode": "normal",
-   "text": "Y ya ha pedido el mismo contenedor para las vacaciones de agosto.",
-   "at": 34.232,
-   "dur": 3.365
+   "text": "¿Y ahora qué hacemos con medio barrio escondido en el pueblo de al lado?",
+   "at": 40.656,
+   "dur": 3.264,
+   "to": "paco"
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Avisarles. Cine gratis cada viernes y palomitas por el suelo. Yo me pido primera fila.",
+   "at": 44.101,
+   "dur": 5.102
   }
  ],
  "outro": {
-  "text": "¿Te irías de vacaciones en un contenedor?",
-  "at": 37.977
+  "text": "¿Tú también habrías salido volando?",
+  "at": 49.583
  },
- "duration": 41.48
+ "duration": 52.83
 }
