@@ -1,143 +1,146 @@
 {
- "title": "El heladero deja un cartel: «Me he ido con ella» 🍦",
+ "title": "Alguien ha comprado el descampado… y el barrio enloquece 🏗️",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "carmen",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El heladero del paseo marítimo lleva tres días sin abrir. Y ha dejado un cartel.",
+   "text": "Esta mañana apareció un cartel en el descampado: vendido. Y empezó el lío.",
    "at": 0.35,
-   "dur": 4.412
+   "dur": 3.968
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Toni... el cartel dice: me he ido con ella, no me esperéis.",
-   "at": 5.292,
-   "dur": 3.144,
-   "to": "toni",
+   "text": "Paco... dicen que el del quiosco ha comprado el descampado.",
+   "at": 4.848,
+   "dur": 2.568,
+   "to": "paco",
    "bubble": {
-    "text": "¿CON ELLA?",
-    "over": "toni"
+    "text": "¡VENDIDO!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues está clarísimo. Se ha ido con la del kiosco de las revistas.",
-   "at": 8.616,
-   "dur": 3.381,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡LA DEL KIOSCO!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Qué va. La del kiosco sigue ahí. Con la de los patines, que siempre le pedía doble.",
-   "at": 12.177,
-   "dur": 4.257,
-   "to": "toni",
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Yo le vi el lunes cargando una maleta enorme... y unos guantes de lana.",
-   "at": 16.964,
-   "dur": 3.835,
-   "to": "pepe",
+   "text": "Lola, el del quiosco va a hacer aquí un centro comercial.",
+   "at": 7.946,
+   "dur": 2.995,
+   "to": "lola",
    "bubble": {
-    "text": "¡GUANTES!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Guantes en la playa. Eso es que se fuga lejos. Muy lejos.",
-   "at": 20.979,
-   "dur": 2.914,
+    "text": "¡TIENDAS!",
+    "over": "lola"
+   },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues a mí me han dicho que un parking de seis plantas.",
+   "at": 11.121,
+   "dur": 2.578,
+   "to": "mari",
+   "bubble": {
+    "text": "¡SEIS PLANTAS!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¡Y con helipuerto! Que me lo ha jurado la del tercero.",
+   "at": 13.879,
+   "dur": 2.466,
+   "bubble": {
+    "text": "¡HELIPUERTO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Se ha ido con la mujer del socorrista!!",
-   "at": 24.224,
-   "dur": 2.063,
+   "text": "¡¡Nos van a echar a todas las palomas del barrio!!",
+   "at": 16.675,
+   "dur": 2.386,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "pepe"
+    "text": "¡NOS ECHAN!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana ha llegado una postal. Desde Laponia.",
-   "at": 26.467,
-   "dur": 2.773
+   "text": "Entonces llegó el del quiosco, leyó el cartel... y se partió de risa.",
+   "at": 19.241,
+   "dur": 3.648
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Sale él, abrazado a su carrito de helados. Ella es la heladera.",
-   "at": 29.42,
-   "dur": 3.318,
-   "to": "toni",
+   "text": "Lola... si no ha sido él, ¿quién narices lo ha comprado?",
+   "at": 23.069,
+   "dur": 2.562,
+   "to": "lola",
    "bubble": {
-    "text": "¡EL CARRITO!",
-    "over": "toni"
+    "text": "¿QUIÉN?",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Dice que aquí en diciembre no vendía ni uno. Que allí no se le derriten.",
-   "at": 32.918,
-   "dur": 3.518,
-   "to": "carmen",
+   "text": "Yo. Con las monedas de la fuente de la plaza. Veinte años ahorrando.",
+   "at": 25.811,
+   "dur": 3.464,
+   "bubble": {
+    "text": "¡FUI YO!",
+    "over": "lola"
+   },
    "react": [
-    "pepe"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Lleva tres días allí. Ha vendido uno. A un oso. Y sin pagar.",
-   "at": 36.616,
-   "dur": 3.467
+   "text": "Primera norma de mi descampado: las migas de pan, todas para la dueña.",
+   "at": 29.455,
+   "dur": 3.688
   }
  ],
  "outro": {
-  "text": "¿Con quién creías tú que se había ido?",
-  "at": 40.463
+  "text": "¿Qué harías tú con un descampado entero?",
+  "at": 33.523
  },
- "duration": 43.79
+ "duration": 36.85
 }
