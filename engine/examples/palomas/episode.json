@@ -1,139 +1,148 @@
 {
- "title": "El de los calcetines llora en el mercadillo… y sale la verdad 🧦",
+ "title": "El décimo de toda la lonja… escondido en una caja de sardinas 🎟️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "mari",
-  "toni",
-  "rosi"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este domingo el de los calcetines del mercadillo ha llorado. Y nadie sabía por qué.",
+   "text": "Esta noche, en la lonja, ha desaparecido el décimo de Navidad de todos los pescadores.",
    "at": 0.35,
-   "dur": 4.437
+   "dur": 4.544
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni... cada domingo la misma señora le da una bolsa. Y él, un sobre.",
-   "at": 5.317,
-   "dur": 3.362,
-   "to": "toni",
+   "text": "Lola... Basilio, el subastador, lo metió en una caja de sardinas.",
+   "at": 5.424,
+   "dur": 3.305,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN SOBRE!",
-    "over": "toni"
+    "text": "¡EN SARDINAS!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi, que el de los calcetines tiene una novia secreta.",
-   "at": 9.21,
-   "dur": 2.835,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡NOVIA!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Dicen que hoy, al coger la bolsa, se ha echado a llorar.",
-   "at": 12.225,
-   "dur": 2.86,
+   "text": "Mari, que Basilio esconde el décimo para cobrarlo él solito.",
+   "at": 9.259,
+   "dur": 3.071,
    "to": "mari",
    "bubble": {
-    "text": "¡LLORA!",
+    "text": "¡TRAIDOR!",
     "over": "mari"
-   }
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¡Le ha dejado! ¡Era la despedida!",
-   "at": 15.265,
-   "dur": 1.585,
+   "text": "Pues yo digo que fue sin querer. Basilio no mata ni una mosca.",
+   "at": 12.511,
+   "dur": 3.109,
+   "to": "paco",
    "bubble": {
-    "text": "¡DEJADO!",
-    "over": "mari"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Yo he mirado dentro de la bolsa. Calcetines... recién tejidos.",
-   "at": 17.38,
-   "dur": 3.179,
-   "to": "mari",
-   "bubble": {
-    "text": "¿TEJIDOS?",
-    "over": "mari"
+    "text": "¿SIN QUERER?",
+    "over": "paco"
    }
   },
   {
-   "who": "rosi",
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Sin querer? ¡Si la caja salió a subasta a las cuatro!",
+   "at": 15.799,
+   "dur": 2.578,
+   "bubble": {
+    "text": "¡SUBASTADA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Y la compró alguien que pagó en monedas... y con mucha prisa.",
+   "at": 18.907,
+   "dur": 2.971,
+   "to": "paco",
+   "bubble": {
+    "text": "¡MONEDAS!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que los calcetines italianos los teje una señora en la calle de atrás!!",
-   "at": 20.888,
-   "dur": 3.667,
+   "text": "¡¡Treinta pescadores buscando un décimo entre mil sardinas!!",
+   "at": 22.209,
+   "dur": 3.032,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "text": "¡LOCURA!",
+    "over": "paco"
    },
    "react": [
-    "mari",
-    "toni"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "La señora es su madre. Y hoy le ha dicho que se jubila.",
-   "at": 24.735,
-   "dur": 2.795
+   "text": "La caja la compró Mari. Para la cena de su cumpleaños.",
+   "at": 25.421,
+   "dur": 3.051
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Mari... ¿y el papelito que venía con las sardinas?",
+   "at": 28.652,
+   "dur": 2.366,
+   "to": "mari",
+   "bubble": {
+    "text": "¿Y EL PAPEL?",
+    "over": "mari"
+   },
+   "react": [
+    "paco"
+   ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Por eso lloraba el pobre. Se le acaba el negocio.",
-   "at": 27.71,
-   "dur": 2.368
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues yo llevo diez años presumiendo de que son de Milán.",
-   "at": 30.258,
-   "dur": 2.933,
+   "text": "Lo usé para envolver las raspas. Y las raspas... al contenedor.",
+   "at": 31.198,
+   "dur": 3.216,
    "bubble": {
-    "text": "¡DE MILÁN!",
-    "over": "toni"
+    "text": "¡AL CONTENEDOR!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "paco",
+    "lola"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías dado cuenta de que no eran italianos?",
-  "at": 33.57
+  "text": "¿Tú te meterías en el contenedor a buscarlo?",
+  "at": 34.794
  },
- "duration": 37.65
+ "duration": 38.49
 }
