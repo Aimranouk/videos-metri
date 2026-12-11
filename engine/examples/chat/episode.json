@@ -1,5 +1,5 @@
 {
- "title": "Alguien desafina en el concierto de Navidad… e Inma investiga 🎶",
+ "title": "«Mañana, Contabilidad desaparece»… escribe el jefe a las 23:30 😰",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, diez y diez. El coro acaba de cantar en Navidad... y arde el grupo.",
+   "text": "Jueves, once y media de la noche. Alguien reenvía un mensaje del jefe.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 3.904
   },
   {
-   "who": "Inma",
+   "who": "Joaquín",
    "mode": "normal",
-   "text": "¿Quién ha desafinado en Noche de Paz? Parecía un gato en una lavadora.",
-   "at": 5.155,
-   "dur": 3.582
+   "text": "Copio literal lo de Don Fermín: «Mañana, Contabilidad desaparece».",
+   "at": 4.984,
+   "dur": 3.669
   },
   {
-   "who": "Rafa",
+   "who": "Nieves",
    "mode": "normal",
-   "text": "Yo estaba al lado del cura. Te juro que no era yo.",
-   "at": 9.466,
-   "dur": 2.783
-  },
-  {
-   "who": "Inma",
-   "mode": "normal",
-   "text": "Lo tengo grabado. Voy a investigar voz por voz.",
-   "at": 12.979,
-   "dur": 2.703
-  },
-  {
-   "who": "Loli",
-   "mode": "normal",
-   "text": "Inma, hija, déjalo, que es Navidad.",
-   "at": 16.413,
-   "dur": 2.217
-  },
-  {
-   "who": "Inma",
-   "mode": "normal",
-   "text": "Descartados los tenores. Descartadas las sopranos.",
-   "at": 19.359,
-   "dur": 2.795
-  },
-  {
-   "who": "Rafa",
-   "mode": "normal",
-   "text": "Pues solo quedan las contraltos... y tú, Loli.",
-   "at": 22.884,
-   "dur": 2.556,
+   "text": "¿Cómo que desaparece? ¿Nos echan a todos?",
+   "at": 9.383,
+   "dur": 2.24,
    "react": [
-    "Loli"
+    "Yolanda"
    ]
   },
   {
-   "who": "Loli",
+   "who": "Yolanda",
+   "mode": "normal",
+   "text": "Lo sabía. Quitar las galletas de la sala era una señal.",
+   "at": 12.353,
+   "dur": 2.87
+  },
+  {
+   "who": "Joaquín",
+   "mode": "normal",
+   "text": "Y añade: «Traed ropa cómoda. Puede que no salgáis».",
+   "at": 15.953,
+   "dur": 2.984
+  },
+  {
+   "who": "Nieves",
    "mode": "deleted",
-   "text": "Vale, igual subí un poco, que me pisaron el juanete.",
-   "at": 26.17,
-   "dur": 3.107
+   "text": "Pues yo me llevo la grapadora roja, que la pagué yo.",
+   "at": 19.667,
+   "dur": 2.752
   },
   {
-   "who": "Inma",
-   "mode": "shout",
-   "text": "¡¡LO HE VISTO, LOLI!! ¡¿Fuiste tú?!",
-   "at": 30.157,
-   "dur": 1.493,
+   "who": "Yolanda",
+   "mode": "normal",
+   "text": "Yo ya le he mandado mi dimisión. Antes de que me eche él.",
+   "at": 23.149,
+   "dur": 2.992,
    "react": [
-    "Rafa"
+    "Nieves",
+    "Joaquín"
    ]
   },
   {
-   "who": "Loli",
-   "mode": "normal",
-   "text": "Que no, mujer. Era tu móvil sonando dentro del bolso.",
-   "at": 32.38,
-   "dur": 3.013
+   "who": "Nieves",
+   "mode": "shout",
+   "text": "¡¡YOLANDA, QUE NO HAS LEÍDO EL SEGUNDO MENSAJE!!",
+   "at": 27.022,
+   "dur": 2.368
   },
   {
-   "who": "Inma",
+   "who": "Joaquín",
    "mode": "normal",
-   "text": "...Mi tono de llamada es Noche de Paz. Lo grabé yo.",
-   "at": 36.123,
-   "dur": 2.517
+   "text": "«Contabilidad desaparece» es el escape room de la cena de empresa.",
+   "at": 30.12,
+   "dur": 3.691
   },
   {
-   "who": "Rafa",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "Pues el cura dice que lo pongas otra vez en la misa del gallo.",
-   "at": 39.37,
-   "dur": 3.435
+   "text": "...Vale. ¿Y qué ha contestado a lo de mi dimisión?",
+   "at": 34.54,
+   "dur": 2.297
+  },
+  {
+   "who": "Joaquín",
+   "mode": "normal",
+   "text": "Que aceptada. Pero que vengas igual, que tu entrada ya está pagada.",
+   "at": 37.568,
+   "dur": 3.645
   }
  ],
  "outro": {
-  "text": "¿Tú también tienes a alguien así en el coro?",
-  "at": 43.185
+  "text": "¿Tú también te habrías despedido antes de tiempo?",
+  "at": 41.593
  },
- "duration": 46.69,
- "group": "Coro Voces del Pinar 🎶",
- "theme": "cielo",
+ "duration": 45.5,
+ "group": "Contabilidad · 3ª planta 📊",
+ "theme": "menta",
  "members": [
   {
-   "name": "Inma",
-   "color": "#d9480f",
-   "voz": "mujer"
-  },
-  {
-   "name": "Rafa",
-   "color": "#5f3dc4",
+   "name": "Joaquín",
+   "color": "#1c7ed6",
    "voz": "hombre"
   },
   {
-   "name": "Loli",
-   "color": "#2b8a3e",
-   "voz": "abuela"
+   "name": "Nieves",
+   "color": "#c2255c",
+   "voz": "mujer"
+  },
+  {
+   "name": "Yolanda",
+   "color": "#e67700",
+   "voz": "chica"
   }
  ]
 }
