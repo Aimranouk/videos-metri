@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La calabaza de Benito crece de noche… y alguien la riega 🎃",
+  "group": "Huertos Urbanos · Parcelas 1 a 20 🥕",
+  "theme": "noche",
+  "members": [
+    {"name": "Pura", "color": "#9333ea", "voz": "abuela"},
+    {"name": "Quique", "color": "#0891b2", "voz": "chico"},
+    {"name": "Benito", "color": "#b45309", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 6:40. Alguien sube al grupo del huerto una foto que da miedo."},
+    {"who": "Pura", "text": "¿Habéis visto la calabaza de Benito? Ayer era un balón. Hoy es un sofá."},
+    {"who": "Quique", "text": "Eso no es natural. Eso lleva algo. Esta noche la vigilo yo.", "react": ["Pura"]},
+    {"who": "narrador", "text": "A las tres de la mañana, Quique escribe desde detrás de las tomateras."},
+    {"who": "Quique", "text": "Hay una sombra regando la calabaza. Con un cubo. Y va cantando."},
+    {"who": "Pura", "mode": "deleted", "text": "Seguro que es el abono raro que le vende su cuñado."},
+    {"who": "Quique", "text": "La he seguido. La sombra se mete en la parcela doce.", "react": ["Benito"]},
+    {"who": "Benito", "text": "La doce… es la de Pura."},
+    {"who": "Quique", "mode": "shout", "text": "¡¿Pura?! ¡¿Tú regando la calabaza de tu enemigo?!", "react": ["Benito"]},
+    {"who": "Pura", "text": "Vale, sí. El domingo es el concurso y Benito nunca gana."},
+    {"who": "Pura", "text": "Lleva cuarenta años mirando mis calabazas con cara de pena."},
+    {"who": "Benito", "text": "Gracias, Pura. Ahora ayudadme, que no sale por la puerta del huerto."}
+  ],
+  "outro": "¿Pura es una santa o una tramposa?"
+}
