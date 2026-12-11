@@ -1,0 +1,21 @@
+{
+  "title": "El alcalde se baña en la fuente del pueblo… y no iba solo 🫧",
+  "mood": "manana",
+  "barrio": "fuente-pueblo",
+  "cast": ["pepe", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "A las ocho, la fuente del pueblo echaba espuma hasta la plaza."},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Mari... anoche el alcalde se bañó en la fuente.", "bubble": "¡EN LA FUENTE!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco, y no iba solo. Iba con la del estanque.", "bubble": "¡NO IBA SOLO!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "text": "¿Con la del estanco? ¿La viuda de los cupones?", "bubble": "¡LA VIUDA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "paco", "text": "Con sales de baño y dos copas, según Mari."},
+    {"who": "mari", "to": "pepe", "text": "¡Yo no he dicho copas! He dicho que cantaban."},
+    {"who": "paco", "mode": "shout", "text": "¡¡El alcalde y la viuda, en la fuente, en remojo y cantando!!", "bubble": "¡ESCÁNDALO!", "react": ["pepe", "mari"]},
+    {"who": "narrador", "text": "En eso, el alcalde cruza la plaza. Empapado. Con algo en brazos."},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Eso es... un pato.", "bubble": "¡UN PATO!", "react": ["paco"]},
+    {"who": "mari", "to": "paco", "text": "La del estanque, Paco. La pata Remigia, que se escapó al chorro."},
+    {"who": "paco", "to": "mari", "text": "¿Y la espuma?"},
+    {"who": "mari", "to": "paco", "text": "Champú para patos. Y la viuda ya ha pedido turno para mañana."}
+  ],
+  "outro": "¿Tú también habrías oído «estanco»?"
+}
