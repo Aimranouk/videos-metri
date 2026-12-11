@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Mesa 13 de la boda: «Señor X»… y nadie sabe quién es 💍",
+  "group": "Boda Lucía y Javi · Invitados 💍",
+  "theme": "chicle",
+  "members": [
+    {"name": "Sonia", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Tía Angustias", "color": "#c77d12", "voz": "abuela"},
+    {"name": "Fran", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltaban dos días para la boda. Y alguien abrió el plano de mesas."},
+    {"who": "Sonia", "text": "¿Habéis visto la mesa trece? Pone «Señor X». Así, tal cual."},
+    {"who": "Tía Angustias", "text": "Eso es un ex de la novia. Esas cosas se ponen en clave.", "react": ["Sonia"]},
+    {"who": "Fran", "text": "O un detective. Javi lleva un mes muy raro."},
+    {"who": "Sonia", "text": "Me lo ha dicho la del catering: el Señor X ha pedido menú especial."},
+    {"who": "Tía Angustias", "mode": "deleted", "text": "Seguro que es el hermano secreto. En todas las familias hay uno."},
+    {"who": "Sonia", "mode": "shout", "text": "¡¡LUCÍA HA DICHO QUE EL SEÑOR X SE SIENTA AL LADO DE FRAN!!", "react": ["Tía Angustias", "Fran"]},
+    {"who": "Fran", "text": "¿A mi lado? Pero si yo voy solo a la mesa trece..."},
+    {"who": "Sonia", "text": "Fran. Cariño. El Señor X eres tú. No se acuerdan de tu nombre."},
+    {"who": "Fran", "text": "Llevo siete años yendo a sus cumpleaños. Y el menú especial es porque no como gambas."},
+    {"who": "Tía Angustias", "text": "Pues yo te llamo Paquito desde dos mil quince y nunca me has corregido."}
+  ],
+  "outro": "¿A quién de tu familia pondrías como «Señor X»?"
+}
