@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "El de los calcetines llora en el mercadillo… y sale la verdad 🧦",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["mari", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Este domingo el de los calcetines del mercadillo ha llorado. Y nadie sabía por qué."},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Toni... cada domingo la misma señora le da una bolsa. Y él, un sobre.", "bubble": "¡UN SOBRE!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi, que el de los calcetines tiene una novia secreta.", "bubble": "¡NOVIA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "mari", "text": "Dicen que hoy, al coger la bolsa, se ha echado a llorar.", "bubble": "¡LLORA!"},
+    {"who": "mari", "text": "¡Le ha dejado! ¡Era la despedida!", "bubble": "¡DEJADO!", "react": ["toni", "rosi"]},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Yo he mirado dentro de la bolsa. Calcetines... recién tejidos.", "bubble": "¿TEJIDOS?"},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que los calcetines italianos los teje una señora en la calle de atrás!!", "bubble": "¡ESCÁNDALO!", "react": ["mari", "toni"]},
+    {"who": "narrador", "text": "La señora es su madre. Y hoy le ha dicho que se jubila."},
+    {"who": "mari", "text": "Por eso lloraba el pobre. Se le acaba el negocio."},
+    {"who": "toni", "text": "Pues yo llevo diez años presumiendo de que son de Milán.", "bubble": "¡DE MILÁN!", "react": ["rosi"]}
+  ],
+  "outro": "¿Tú te habrías dado cuenta de que no eran italianos?"
+}
