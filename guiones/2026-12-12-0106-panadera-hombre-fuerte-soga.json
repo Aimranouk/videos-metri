@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La panadera busca «un hombre fuerte para esta noche» 💪",
+  "mood": "atardecer",
+  "barrio": "la-alameda",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Lo que oyó Mari en la alameda tiene al pueblo entero sin dormir."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... la panadera busca un hombre fuerte para esta noche.", "bubble": "¡ESTA NOCHE!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco, que Asun deja al panadero por uno más fuerte.", "bubble": "¡LO DEJA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "¿Más fuerte que Ramón? Si levanta sacos de harina con una mano."},
+    {"who": "lola", "to": "paco", "text": "Por eso. Dice que Ramón ya no tira como antes.", "bubble": "¡NO TIRA!", "react": ["mari", "paco"]},
+    {"who": "mari", "text": "Y ha colgado un papel en la iglesia. Pruebas a las nueve, en la plaza."},
+    {"who": "paco", "mode": "shout", "text": "¡¡¿Pruebas?!! ¡¡Que se ha apuntado medio pueblo!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "A las nueve, la plaza llena. Y Asun aparece... con una soga."},
+    {"who": "mari", "to": "lola", "text": "Era para tirar de la soga contra el pueblo de al lado. Ramón tiene lumbago."},
+    {"who": "lola", "to": "paco", "text": "¿Y a quién ha elegido al final?"},
+    {"who": "paco", "text": "A don Anselmo, de noventa y dos. Tiró tanto que se trajo al otro pueblo.", "bubble": "¡CAMPEÓN!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿A quién habrías elegido tú para tirar de la soga?"
+}
