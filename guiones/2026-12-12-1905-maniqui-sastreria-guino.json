@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "El maniquí de la sastrería se mueve cada noche… y guiña 👔",
+  "mood": "atardecer",
+  "barrio": "calle-mayor",
+  "cast": ["toni", "lola", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "El maniquí de la sastrería de la calle Mayor no está quieto. Y hay pruebas."},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Lola... cada mañana amanece con otro traje. Y otra postura.", "bubble": "¿OTRA POSTURA?", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco, dicen que ayer saludó a la del estanco. Con la mano.", "bubble": "¡SALUDÓ!", "react": ["paco"]},
+    {"who": "paco", "to": "toni", "text": "Y que por la noche se rasca la nariz. Lo vi yo desde el cable."},
+    {"who": "lola", "text": "Esto hay que investigarlo. Esta noche, guardia en el cable. Los tres."},
+    {"who": "narrador", "text": "Tres de la madrugada. El maniquí abre la boca... y bosteza."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que no es un maniquí!! ¡¡Es don Ramón, el sastre!!", "bubble": "¡DON RAMÓN!", "react": ["lola", "paco"]},
+    {"who": "paco", "to": "lola", "text": "La tienda de enfrente le robó el maniquí. Y no tiene para otro."},
+    {"who": "lola", "text": "Y desde que posa él, vende el doble. La gente compra por pena."},
+    {"who": "toni", "text": "Pues esta mañana le he guiñado un ojo. Y me ha guiñado. Estamos saliendo."}
+  ],
+  "outro": "¿Tú habrías aguantado de pie toda la noche?"
+}
