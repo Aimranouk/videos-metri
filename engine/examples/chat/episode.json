@@ -1,5 +1,5 @@
 {
- "title": "La abuela avisa: «En Nochebuena os presento a alguien» 🎄",
+ "title": "Alguien se come los tápers de la oficina 🥘",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,124 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Once de la noche. La yaya escribe en el grupo de la familia. Y nadie duerme.",
+   "text": "Lunes, nueve y cuarto. Alguien escribe en el grupo de la oficina. Y arde.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 3.925
   },
   {
-   "who": "Yaya Paqui",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Este año en Nochebuena os voy a presentar a alguien muy especial.",
-   "at": 5.133,
-   "dur": 3.741,
+   "text": "¿Quién se ha comido mis lentejas? Ponía NURIA en la tapa. Con rotulador.",
+   "at": 5.005,
+   "dur": 3.731
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Yo no. Pero a mí me faltan dos yogures desde el jueves.",
+   "at": 9.467,
+   "dur": 2.923
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "Y a mí la tortilla de mi madre. Entera. Con cebolla y todo.",
+   "at": 13.119,
+   "dur": 2.973,
    "react": [
-    "Merche",
-    "Jonathan"
+    "Nuria"
    ]
   },
   {
-   "who": "Merche",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "¿Cómo que a alguien? Mamá, que tienes ochenta y un años.",
-   "at": 9.604,
-   "dur": 2.795
+   "text": "Hay un ladrón en la planta cuatro. Y come mejor que nosotros.",
+   "at": 16.822,
+   "dur": 3.179
   },
   {
-   "who": "Jonathan",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Yaya, ¿es el del baile de los jueves? El del bigote.",
-   "at": 13.129,
-   "dur": 2.564
+   "text": "El nuevo de informática sale de la cocina siempre masticando. Siempre.",
+   "at": 20.731,
+   "dur": 3.925
   },
   {
-   "who": "Yaya Paqui",
-   "mode": "normal",
-   "text": "No. Lo conozco de mucho antes. Y duerme en casa desde hace un mes.",
-   "at": 16.423,
-   "dur": 4.039
-  },
-  {
-   "who": "Yaya Paqui",
+   "who": "Fermín",
    "mode": "deleted",
-   "text": "Ronca como un tractor, pero me calienta los pies.",
-   "at": 21.192,
-   "dur": 2.689
+   "text": "Y lleva una cuchara en el bolsillo de la camisa.",
+   "at": 25.386,
+   "dur": 2.601
   },
   {
-   "who": "Merche",
+   "who": "Lucía",
    "mode": "shout",
-   "text": "¡¡¿QUE DUERME EN TU CASA?!! ¡¡VOY AHORA MISMO PARA ALLÁ!!",
-   "at": 24.761,
-   "dur": 2.389,
+   "text": "¡¡LO HE PILLADO!! ¡¡ESTÁ EN LA SALA DE REUNIONES CON MI TORTILLA!!",
+   "at": 28.867,
+   "dur": 2.699,
    "react": [
-    "Jonathan"
+    "Nuria",
+    "Fermín"
    ]
-  },
-  {
-   "who": "Jonathan",
-   "mode": "normal",
-   "text": "Mamá, tranquila. Que la yaya también tiene derecho a ser feliz.",
-   "at": 27.881,
-   "dur": 3.413
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nochebuena. Suena el timbre. Merche abre la puerta... y se queda blanca.",
-   "at": 31.474,
-   "dur": 3.707
+   "text": "Nuria entra en la sala de reuniones dispuesta a todo. Diez minutos después, escribe.",
+   "at": 31.746,
+   "dur": 4.756
   },
   {
-   "who": "Merche",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "¿¡Papá!? ¡Pero si os divorciasteis en mil novecientos ochenta y nueve!",
-   "at": 35.911,
-   "dur": 3.371,
-   "react": [
-    "Jonathan"
-   ]
+   "text": "Chicos... el nuevo no es de informática. Es el inspector de sanidad.",
+   "at": 37.233,
+   "dur": 3.597
   },
   {
-   "who": "Yaya Paqui",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Por eso, hija. Treinta y cinco años de prueba ya son suficientes.",
-   "at": 40.012,
-   "dur": 4.039
+   "text": "Ha probado toda la nevera. Y nos cierra la cocina por guarra.",
+   "at": 41.56,
+   "dur": 3.157
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "¿Y mi tortilla?",
+   "at": 45.447,
+   "dur": 0.903
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "Dice que es lo único que aprueba. Se la lleva como prueba. Y la receta.",
+   "at": 47.08,
+   "dur": 3.882
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías abierto la puerta al abuelo?",
-  "at": 44.431
+  "text": "¿Tú también marcas tu táper con rotulador?",
+  "at": 51.342
  },
- "duration": 47.96,
- "group": "Familia Robles 🎄",
- "theme": "noche",
+ "duration": 54.93,
+ "group": "Oficina Planta 4 ☕",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Yaya Paqui",
-   "color": "#c0392b",
-   "voz": "abuela"
-  },
-  {
-   "name": "Merche",
-   "color": "#8e44ad",
+   "name": "Nuria",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Jonathan",
-   "color": "#16a085",
-   "voz": "chico"
+   "name": "Fermín",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Lucía",
+   "color": "#1f8f6a",
+   "voz": "chica"
   }
  ]
 }
