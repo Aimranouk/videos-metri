@@ -1,5 +1,5 @@
 {
- "title": "Alguien toca todos los timbres a las 4… y abajo no hay nadie 🔔",
+ "title": "La tía Maribel se tatúa «Gonzalo»… y el tío se llama Andrés 💉",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuatro de la mañana. Por tercera noche, suenan todos los timbres del bloque.",
+   "text": "Domingo, comida familiar. La tía Maribel se arremanga para servir. Y se ve algo.",
    "at": 0.35,
-   "dur": 4.007
+   "dur": 4.37
   },
   {
-   "who": "Pura",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "¿Otra vez? ¿Quién es el gracioso que llama a todos los pisos?",
-   "at": 5.087,
-   "dur": 3.263
+   "text": "¿Lo habéis visto? La tía lleva un tatuaje en la muñeca. Pone «Gonzalo».",
+   "at": 5.45,
+   "dur": 3.551
   },
   {
-   "who": "Joel",
+   "who": "Dani",
    "mode": "normal",
-   "text": "A mí me ha pitado tres veces. Y abajo no había nadie.",
-   "at": 9.079,
-   "dur": 2.867
-  },
-  {
-   "who": "Nieves",
-   "mode": "normal",
-   "text": "En la panadería dicen que es el fantasma del antiguo portero.",
-   "at": 12.677,
-   "dur": 3.243,
+   "text": "¿Gonzalo? Pero si el tío se llama Andrés. De toda la vida.",
+   "at": 9.731,
+   "dur": 2.851,
    "react": [
-    "Joel"
+    "Amparo"
    ]
   },
   {
-   "who": "Pura",
-   "mode": "deleted",
-   "text": "Yo he oído pasos en la escalera. Y una risita.",
-   "at": 16.649,
-   "dur": 2.662
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "Y debajo pone mil novecientos ochenta y cinco. Antes de la boda.",
+   "at": 13.311,
+   "dur": 3.557
   },
   {
-   "who": "Joel",
+   "who": "Yoli",
+   "mode": "deleted",
+   "text": "Mi madre dice que Gonzalo era el novio de la mili. Y que ha vuelto.",
+   "at": 17.598,
+   "dur": 3.338
+  },
+  {
+   "who": "Dani",
    "mode": "normal",
-   "text": "Esta noche bajo con el móvil y lo grabo. Se acabó.",
-   "at": 20.042,
-   "dur": 2.565
+   "text": "El tío Andrés lleva toda la comida callado. Mirando la muñeca.",
+   "at": 21.667,
+   "dur": 3.373
+  },
+  {
+   "who": "Amparo",
+   "mode": "shout",
+   "text": "¡¡Que la tía deja al tío por Gonzalo en Nochevieja!!",
+   "at": 25.919,
+   "dur": 2.624,
+   "react": [
+    "Yoli",
+    "Dani"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuatro y cinco. Joel manda un vídeo al grupo.",
-   "at": 22.786,
-   "dur": 2.347
+   "text": "Y entonces escribe alguien que nadie sabía que estaba en el grupo.",
+   "at": 28.723,
+   "dur": 3.648
   },
   {
-   "who": "Joel",
-   "mode": "shout",
-   "text": "¡¡Es una paloma!! ¡¡Picoteando los botones uno a uno!!",
-   "at": 26.013,
-   "dur": 2.493,
-   "react": [
-    "Pura",
-    "Nieves"
-   ]
-  },
-  {
-   "who": "Nieves",
+   "who": "Tía Maribel",
    "mode": "normal",
-   "text": "Y lleva miga de pan en el pico... ¿Quién echa pan a las cuatro?",
-   "at": 29.236,
-   "dur": 3.051
+   "text": "Os leo, sobrinos. Gonzalo es vuestro tío. Andrés es su nombre de la mili.",
+   "at": 33.101,
+   "dur": 4.172
   },
   {
-   "who": "Pura",
+   "who": "Tía Maribel",
    "mode": "normal",
-   "text": "Yo, que no duermo. Le tiro la miga al portal y ella pide más.",
-   "at": 33.017,
-   "dur": 3.682
+   "text": "Había tres Gonzalos en el cuartel. El cabo le llamó Andrés y se le quedó.",
+   "at": 38.003,
+   "dur": 4.421
   },
   {
-   "who": "Pura",
+   "who": "Tía Maribel",
    "mode": "normal",
-   "text": "Se llama Paco. Mañana le pongo un timbre solo para él.",
-   "at": 37.429,
-   "dur": 3.108
+   "text": "Cuarenta años casados y hoy me dice su nombre. Y yo le he dicho mi edad.",
+   "at": 43.154,
+   "dur": 4.411
   }
  ],
  "outro": {
-  "text": "¿Tú le abrirías la puerta a Paco?",
-  "at": 40.917
+  "text": "¿Tú sabes el nombre de verdad de tus tíos?",
+  "at": 47.945
  },
- "duration": 44.07,
- "group": "Bloque Las Acacias 7",
- "theme": "chicle",
+ "duration": 51.49,
+ "group": "Primos Ballesteros 🌶️",
+ "theme": "menta",
  "members": [
   {
-   "name": "Pura",
-   "color": "#e0457a",
-   "voz": "abuela"
+   "name": "Yoli",
+   "color": "#d6336c",
+   "voz": "chica"
   },
   {
-   "name": "Joel",
-   "color": "#2d7be0",
+   "name": "Dani",
+   "color": "#3b5bdb",
    "voz": "chico"
   },
   {
-   "name": "Nieves",
-   "color": "#1f8f6a",
+   "name": "Amparo",
+   "color": "#e67700",
    "voz": "mujer"
+  },
+  {
+   "name": "Tía Maribel",
+   "color": "#7048e8",
+   "voz": "abuela"
   }
  ]
 }
