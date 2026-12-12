@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Alguien toca todos los timbres a las 4… y abajo no hay nadie 🔔",
+  "group": "Bloque Las Acacias 7",
+  "theme": "chicle",
+  "members": [
+    {"name": "Pura", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Joel", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Nieves", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cuatro de la mañana. Por tercera noche, suenan todos los timbres del bloque."},
+    {"who": "Pura", "text": "¿Otra vez? ¿Quién es el gracioso que llama a todos los pisos?"},
+    {"who": "Joel", "text": "A mí me ha pitado tres veces. Y abajo no había nadie."},
+    {"who": "Nieves", "text": "En la panadería dicen que es el fantasma del antiguo portero.", "react": ["Joel"]},
+    {"who": "Pura", "mode": "deleted", "text": "Yo he oído pasos en la escalera. Y una risita."},
+    {"who": "Joel", "text": "Esta noche bajo con el móvil y lo grabo. Se acabó."},
+    {"who": "narrador", "text": "Cuatro y cinco. Joel manda un vídeo al grupo."},
+    {"who": "Joel", "mode": "shout", "text": "¡¡Es una paloma!! ¡¡Picoteando los botones uno a uno!!", "react": ["Pura", "Nieves"]},
+    {"who": "Nieves", "text": "Y lleva miga de pan en el pico... ¿Quién echa pan a las cuatro?"},
+    {"who": "Pura", "text": "Yo, que no duermo. Le tiro la miga al portal y ella pide más."},
+    {"who": "Pura", "text": "Se llama Paco. Mañana le pongo un timbre solo para él."}
+  ],
+  "outro": "¿Tú le abrirías la puerta a Paco?"
+}
