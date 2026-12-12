@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El coche rojo que da 40 vueltas a la rotonda cada noche",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["paco", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las tres, un coche rojo da cuarenta vueltas a esta rotonda."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari, las he contado yo. Cuarenta vueltas. Ni una menos.", "bubble": "¡CUARENTA!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "text": "Eso es un espía. Está vigilando el quinto de la esquina.", "bubble": "¡UN ESPÍA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Y lleva gafas de sol. A las tres de la mañana.", "bubble": "¡GAFAS!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Y en cada vuelta apunta algo en una libreta.", "bubble": "¡LIBRETA!", "react": ["carmen"]},
+    {"who": "mari", "text": "Pues esta noche lo pillamos. Operación Rotonda.", "bubble": "¡OPERACIÓN!"},
+    {"who": "narrador", "text": "Tres de la mañana. Tres palomas en la fuente. Sin pestañear."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que no es un espía, que no encuentra la salida desde marzo!!", "bubble": "¡DESDE MARZO!", "react": ["mari", "carmen"]},
+    {"who": "mari", "to": "paco", "text": "¿Y la libreta? Apunta las salidas. Dice que la tercera no existe.", "bubble": "¡NO EXISTE!"},
+    {"who": "carmen", "to": "mari", "mode": "whisper", "text": "Ay... es que la tercera la tapo yo. Duermo encima del cartel.", "bubble": "¡FUI YO!", "react": ["paco", "mari"]},
+    {"who": "paco", "to": "carmen", "text": "Carmen, bájate del cartel, que ese hombre tiene familia."}
+  ],
+  "outro": "¿Tú también te pierdes en las rotondas?"
+}
