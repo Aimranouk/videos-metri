@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La tía Maribel se tatúa «Gonzalo»… y el tío se llama Andrés 💉",
+  "group": "Primos Ballesteros 🌶️",
+  "theme": "menta",
+  "members": [
+    {"name": "Yoli", "color": "#d6336c", "voz": "chica"},
+    {"name": "Dani", "color": "#3b5bdb", "voz": "chico"},
+    {"name": "Amparo", "color": "#e67700", "voz": "mujer"},
+    {"name": "Tía Maribel", "color": "#7048e8", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, comida familiar. La tía Maribel se arremanga para servir. Y se ve algo."},
+    {"who": "Yoli", "text": "¿Lo habéis visto? La tía lleva un tatuaje en la muñeca. Pone «Gonzalo»."},
+    {"who": "Dani", "text": "¿Gonzalo? Pero si el tío se llama Andrés. De toda la vida.", "react": ["Amparo"]},
+    {"who": "Amparo", "text": "Y debajo pone mil novecientos ochenta y cinco. Antes de la boda."},
+    {"who": "Yoli", "mode": "deleted", "text": "Mi madre dice que Gonzalo era el novio de la mili. Y que ha vuelto."},
+    {"who": "Dani", "text": "El tío Andrés lleva toda la comida callado. Mirando la muñeca."},
+    {"who": "Amparo", "mode": "shout", "text": "¡¡Que la tía deja al tío por Gonzalo en Nochevieja!!", "react": ["Yoli", "Dani"]},
+    {"who": "narrador", "text": "Y entonces escribe alguien que nadie sabía que estaba en el grupo."},
+    {"who": "Tía Maribel", "text": "Os leo, sobrinos. Gonzalo es vuestro tío. Andrés es su nombre de la mili."},
+    {"who": "Tía Maribel", "text": "Había tres Gonzalos en el cuartel. El cabo le llamó Andrés y se le quedó."},
+    {"who": "Tía Maribel", "text": "Cuarenta años casados y hoy me dice su nombre. Y yo le he dicho mi edad."}
+  ],
+  "outro": "¿Tú sabes el nombre de verdad de tus tíos?"
+}
