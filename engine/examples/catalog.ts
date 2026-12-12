@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  cuco: async () => {
+    const { CucoScene } = await import('./cuco/main');
+    return canvas => new CucoScene(canvas);
+  },
   gancho: async () => {
     const { GanchoScene } = await import('./gancho/main');
     return canvas => new GanchoScene(canvas);

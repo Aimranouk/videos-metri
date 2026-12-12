@@ -1,0 +1,30 @@
+{
+  "title": "¡El minutero engaña a la aguja de las horas… con los 12 números!",
+  "slug": "cuco",
+  "voces": {
+    "cuqui": "bicho",
+    "hora": "mujer",
+    "seis": "chica",
+    "doce": "abuelo",
+    "minutero": "hombre"
+  },
+  "start": 0.15,
+  "cola": 1.6,
+  "lines": [
+    {"who": "cuqui", "mode": "shout", "text": "¡¡Última hora!! ¡¡El minutero le pone los cuernos a la aguja de las horas!!", "gap": 0.1},
+    {"who": "narrador", "text": "Reloj de cuco del salón. Las doce menos cinco.", "gap": 0.1},
+    {"who": "hora", "mode": "shout", "text": "¿¡Con quién!? ¡Dímelo, Cuqui!", "gap": 0.1},
+    {"who": "cuqui", "mode": "whisper", "text": "Con los números. Con los doce. Cada hora visita a uno.", "gap": 0.1},
+    {"who": "seis", "text": "A mí me pasa por debajo... y me guiña el ojo.", "gap": 0.1},
+    {"who": "doce", "text": "Y conmigo se queda en punto. Todas las horas.", "gap": 0.1},
+    {"who": "hora", "mode": "shout", "text": "¡¡Yo tardo doce horas en ver a uno, y él se los ve a todos!!", "gap": 0.1},
+    {"who": "minutero", "text": "¡Que es mi trabajo, Hora! ¡Yo doy vueltas!", "gap": 0.15},
+    {"who": "doce", "mode": "whisper", "text": "Hija... da vueltas para alcanzarte. Lleva doscientos años persiguiéndote.", "gap": 0.3},
+    {"who": "narrador", "text": "Y dieron las doce.", "gap": 0.5},
+    {"who": "minutero", "mode": "whisper", "text": "Por fin te pillo, Hora.", "gap": 0.15},
+    {"who": "cuqui", "mode": "shout", "text": "¡¡Cucú!! ¡¡Cucú!!", "gap": 0.1},
+    {"who": "hora", "text": "Cuqui... ¿por qué sales siempre justo cuando nos besamos?", "gap": 0.2},
+    {"who": "cuqui", "mode": "whisper", "text": "Porque el minutero... es mío.", "gap": 0.35},
+    {"who": "narrador", "text": "¿Tú también sospechabas del cuco?"}
+  ]
+}

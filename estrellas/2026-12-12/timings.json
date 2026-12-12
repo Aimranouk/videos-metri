@@ -1,0 +1,117 @@
+{
+ "duration": 38.49,
+ "lines": [
+  {
+   "who": "cuqui",
+   "mode": "shout",
+   "text": "¡¡Última hora!! ¡¡El minutero le pone los cuernos a la aguja de las horas!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 3.165
+  },
+  {
+   "who": "narrador",
+   "text": "Reloj de cuco del salón. Las doce menos cinco.",
+   "gap": 0.1,
+   "at": 3.415,
+   "dur": 2.645
+  },
+  {
+   "who": "hora",
+   "mode": "shout",
+   "text": "¿¡Con quién!? ¡Dímelo, Cuqui!",
+   "gap": 0.1,
+   "at": 6.16,
+   "dur": 1.344
+  },
+  {
+   "who": "cuqui",
+   "mode": "whisper",
+   "text": "Con los números. Con los doce. Cada hora visita a uno.",
+   "gap": 0.1,
+   "at": 7.604,
+   "dur": 2.751
+  },
+  {
+   "who": "seis",
+   "text": "A mí me pasa por debajo... y me guiña el ojo.",
+   "gap": 0.1,
+   "at": 10.455,
+   "dur": 2.23
+  },
+  {
+   "who": "doce",
+   "text": "Y conmigo se queda en punto. Todas las horas.",
+   "gap": 0.1,
+   "at": 12.786,
+   "dur": 2.651
+  },
+  {
+   "who": "hora",
+   "mode": "shout",
+   "text": "¡¡Yo tardo doce horas en ver a uno, y él se los ve a todos!!",
+   "gap": 0.1,
+   "at": 15.537,
+   "dur": 2.944
+  },
+  {
+   "who": "minutero",
+   "text": "¡Que es mi trabajo, Hora! ¡Yo doy vueltas!",
+   "gap": 0.15,
+   "at": 18.581,
+   "dur": 2.283
+  },
+  {
+   "who": "doce",
+   "mode": "whisper",
+   "text": "Hija... da vueltas para alcanzarte. Lleva doscientos años persiguiéndote.",
+   "gap": 0.3,
+   "at": 21.013,
+   "dur": 4.297
+  },
+  {
+   "who": "narrador",
+   "text": "Y dieron las doce.",
+   "gap": 0.5,
+   "at": 25.61,
+   "dur": 1.259
+  },
+  {
+   "who": "minutero",
+   "mode": "whisper",
+   "text": "Por fin te pillo, Hora.",
+   "gap": 0.15,
+   "at": 27.369,
+   "dur": 1.472
+  },
+  {
+   "who": "cuqui",
+   "mode": "shout",
+   "text": "¡¡Cucú!! ¡¡Cucú!!",
+   "gap": 0.1,
+   "at": 28.991,
+   "dur": 0.856
+  },
+  {
+   "who": "hora",
+   "text": "Cuqui... ¿por qué sales siempre justo cuando nos besamos?",
+   "gap": 0.2,
+   "at": 29.947,
+   "dur": 2.773
+  },
+  {
+   "who": "cuqui",
+   "mode": "whisper",
+   "text": "Porque el minutero... es mío.",
+   "gap": 0.35,
+   "at": 32.92,
+   "dur": 1.442
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú también sospechabas del cuco?",
+   "at": 34.712,
+   "dur": 1.98
+  }
+ ]
+}
