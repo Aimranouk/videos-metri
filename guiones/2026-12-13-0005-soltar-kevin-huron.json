@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La pizarra del jefe dice: «Viernes: soltar a Kevin» 📦",
+  "group": "Almacén · Turno de tarde 📦",
+  "theme": "noche",
+  "members": [
+    {"name": "Sonia", "color": "#c2255c", "voz": "mujer"},
+    {"name": "Kevin", "color": "#1c7ed6", "voz": "chico"},
+    {"name": "Matilde", "color": "#2b8a3e", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, siete de la mañana. Alguien ha visto la pizarra del despacho del jefe."},
+    {"who": "Sonia", "text": "Chicos. En la pizarra del jefe pone: «Viernes: soltar a Kevin»."},
+    {"who": "Kevin", "text": "¿Soltarme? ¡Si llevo cuatro años sin faltar ni un día!", "react": ["Matilde"]},
+    {"who": "Matilde", "text": "Y debajo pone «con cuidado, que muerde». Eso va por ti, Kevin."},
+    {"who": "Sonia", "mode": "deleted", "text": "Dicen que te pilló comiéndote las galletas de las muestras."},
+    {"who": "Kevin", "text": "Fueron dos cajas. Y estaban abiertas, que conste."},
+    {"who": "Matilde", "mode": "shout", "text": "¡¡Que el jefe acaba de meter una jaula en el almacén!!", "react": ["Sonia", "Kevin"]},
+    {"who": "narrador", "text": "Viernes. El jefe entra con la jaula. Y la abre delante de todos."},
+    {"who": "Sonia", "text": "Es un hurón. Para los ratones. Y se llama Kevin."},
+    {"who": "Matilde", "text": "Dice que le puso el nombre porque también se come las galletas."},
+    {"who": "Kevin", "text": "Me han ascendido a cuidador de Kevin. Cobro más que él. De momento."}
+  ],
+  "outro": "¿Tú qué pensabas que había en la jaula?"
+}
