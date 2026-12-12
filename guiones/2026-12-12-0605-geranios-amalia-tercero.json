@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Alguien riega los geranios de Amalia cada noche… en un tercero 🌺",
+  "group": "Comunidad Almendro 14",
+  "theme": "menta",
+  "members": [
+    {"name": "Amalia", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Dani", "color": "#2563eb", "voz": "chico"},
+    {"name": "Rocío", "color": "#9333ea", "voz": "mujer"},
+    {"name": "Teodoro", "color": "#15803d", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Ocho de la mañana. Amalia escribe en el grupo del portal. Y nadie desayuna."},
+    {"who": "Amalia", "text": "Alguien me riega los geranios cada noche. Y vivo en un tercero."},
+    {"who": "Dani", "text": "Amalia, eso es imposible. Por fuera no hay escalera ni nada."},
+    {"who": "Rocío", "text": "Pues yo anoche oí ruido en la fachada. Como un goteo. A las tres."},
+    {"who": "Dani", "text": "Eso es un admirador secreto. Uno que escala. Con regadera."},
+    {"who": "Amalia", "text": "A mi edad, un novio escalador. Lo que me faltaba."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¡ESTOY EN LA CALLE!! ¡¡CAE AGUA DEL CUARTO Y HAY ALGUIEN EN EL BALCÓN!!", "react": ["Amalia"]},
+    {"who": "narrador", "text": "Un minuto después, alguien que nunca escribe en el grupo, escribe."},
+    {"who": "Teodoro", "text": "Buenas. Soy Teodoro, el del cuarto. Yo no riego nada."},
+    {"who": "Teodoro", "text": "Es mi lavadora, que pierde agua. Y yo tiendo de madrugada."},
+    {"who": "Amalia", "text": "Pues mis geranios no han estado tan bonitos en la vida."},
+    {"who": "Amalia", "text": "Teodoro, no la arregle. Y el domingo baje a comer, que le debo una."}
+  ],
+  "outro": "¿Tú arreglarías la lavadora?"
+}
