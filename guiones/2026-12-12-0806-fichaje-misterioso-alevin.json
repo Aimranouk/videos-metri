@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El míster ficha a «alguien muy especial» para el alevín ⚽",
+  "group": "Alevín B · Familias ⚽",
+  "theme": "cielo",
+  "members": [
+    {"name": "Míster Toño", "color": "#0f766e", "voz": "hombre"},
+    {"name": "Vanesa", "color": "#db2777", "voz": "mujer"},
+    {"name": "Óscar", "color": "#1d4ed8", "voz": "chico"},
+    {"name": "Pili", "color": "#b45309", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Viernes, diez de la noche. El entrenador escribe en el grupo de padres. Y se lía."},
+    {"who": "Míster Toño", "text": "Familias, mañana juega alguien muy especial. Lo he fichado yo."},
+    {"who": "Vanesa", "text": "¿Un fichaje en alevines? ¿Y a quién sentáis? A mi Izan no, ¿eh?"},
+    {"who": "Óscar", "text": "Me han dicho que viene de fuera. Que es una estrella."},
+    {"who": "Pili", "text": "Pues a mí me han dicho que es el hijo secreto del míster."},
+    {"who": "Vanesa", "text": "¿Hijo secreto? Toño, aclara eso ya, que te veo en línea."},
+    {"who": "Óscar", "mode": "shout", "text": "¡¡LO ESTOY VIENDO CALENTAR EN EL CAMPO Y LLEVA RULOS!!", "react": ["Vanesa", "Pili"]},
+    {"who": "Míster Toño", "mode": "deleted", "text": "Es que es un poquito mayor que los niños."},
+    {"who": "narrador", "text": "Sábado, minuto noventa. Empate a cero. Sale el fichaje."},
+    {"who": "Óscar", "text": "Es su madre. Setenta y ocho años. Y ha metido un gol de chilena."},
+    {"who": "Pili", "text": "Y luego me ha firmado un autógrafo en el bocadillo."},
+    {"who": "Vanesa", "text": "Toño, que se quede. Y que mi Izan le lleve la bolsa."}
+  ],
+  "outro": "¿Tú la ficharías?"
+}
