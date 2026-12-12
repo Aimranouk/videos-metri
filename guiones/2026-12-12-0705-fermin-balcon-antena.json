@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El del segundo ensaya en el balcón: «Llevo años mirándote…» 🌇",
+  "mood": "atardecer",
+  "barrio": "casco-antiguo",
+  "cast": ["toni", "pepe", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Lo que don Fermín ensaya cada tarde en el balcón tiene al casco antiguo en vilo."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola... Fermín sale al balcón y dice: llevo años mirándote.", "bubble": "¡AÑOS!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Y mira fijo al balcón de enfrente. ¡El de doña Reme!", "bubble": "¡DOÑA REME!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Pues Reme ayer se compró pintalabios rojo. Atando cabos."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Dicen que tienen las maletas hechas. Que se fugan el viernes.", "bubble": "¡SE FUGAN!", "react": ["lola", "toni"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que se fuga el del segundo con la de enfrente!!", "bubble": "¡ESCÁNDALO!", "react": ["pepe", "lola"]},
+    {"who": "narrador", "text": "El viernes, medio barrio asomado. Fermín sale. Respira hondo."},
+    {"who": "lola", "text": "¡Calla, Toni, que empieza!"},
+    {"who": "pepe", "text": "Reme... llevo años mirándote... ¡y tu antena me tapa la tele!", "bubble": "¡LA ANTENA!", "react": ["toni", "lola"]},
+    {"who": "toni", "text": "¿La antena? ¿Tanto ensayo para una antena?"},
+    {"who": "lola", "text": "Y Reme le contesta: pues baje a verla a mi casa, que tengo sofá."},
+    {"who": "pepe", "text": "Al final fuga sí hubo. De un balcón a otro. Con mando incluido."}
+  ],
+  "outro": "¿Tú habrías bajado a ver la tele a casa de Reme?"
+}
