@@ -1,151 +1,159 @@
 {
- "title": "La frutera pone las mandarinas a 40 € el kilo 🍊",
+ "title": "La cámara escondida en la valla de la Rufina 📹",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "carmen",
-  "mari"
+  "paco",
+  "lola",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuarenta euros. El kilo. De mandarinas. Y el mercado entero perdió la cabeza.",
+   "text": "Alguien ha escondido una cámara en el pueblo. Y nadie sabe para quién graba.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 3.904
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... ¿has visto el cartel de la frutería de Asun?",
-   "at": 5.147,
-   "dur": 2.526,
-   "to": "carmen",
+   "text": "Lola... hay una cámara escondida en la valla de la Rufina.",
+   "at": 4.784,
+   "dur": 2.69,
+   "to": "lola",
    "bubble": {
-    "text": "¡CUARENTA!",
-    "over": "carmen"
+    "text": "¡UNA CÁMARA!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Cuarenta euros el kilo. Ni que fueran de oro.",
-   "at": 7.852,
-   "dur": 2.751,
+   "text": "Eso es la tele. Vienen a buscarle novio a la Rufina.",
+   "at": 7.654,
+   "dur": 2.713,
+   "to": "rosi",
    "bubble": {
-    "text": "¿DE ORO?",
-    "over": "carmen"
-   }
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Y nadie se las lleva. Las tiene ahí, brillando, como un tesoro.",
-   "at": 10.783,
-   "dur": 3.149,
+    "text": "¡NOVIO!",
+    "over": "rosi"
+   },
    "react": [
-    "toni"
+    "rosi"
    ]
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Eso es que no quiere vender. Está cerrando el puesto.",
-   "at": 14.462,
-   "dur": 2.724,
-   "to": "mari",
+   "text": "Qué novio ni qué novio. Es Hacienda, que vigila al alcalde.",
+   "at": 10.897,
+   "dur": 2.969,
+   "to": "paco",
    "bubble": {
-    "text": "¡CIERRA!",
-    "over": "mari"
+    "text": "¡HACIENDA!",
+    "over": "paco"
    },
    "react": [
-    "mari"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y ayer el pescadero le trajo flores. Y una maleta.",
-   "at": 17.366,
-   "dur": 2.886,
-   "bubble": {
-    "text": "¡MALETA!",
-    "over": "carmen"
-   },
+   "text": "Pues la Rufina se ha peinado tres veces delante de la valla.",
+   "at": 14.046,
+   "dur": 3.172,
    "react": [
-    "toni",
-    "mari"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
+   "mode": "normal",
+   "text": "¡Y el alcalde ha podado el seto para salir más guapo!",
+   "at": 17.399,
+   "dur": 2.771,
+   "bubble": {
+    "text": "¡QUÉ MORRO!",
+    "over": "lola"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Asun traspasa la frutería y se fuga con el pescadero!!",
-   "at": 20.582,
-   "dur": 2.858,
+   "text": "¡¡Están grabando a todo el pueblo y nadie sabe para quién!!",
+   "at": 20.499,
+   "dur": 2.878,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "toni"
+    "over": "rosi"
    },
    "react": [
-    "carmen",
-    "mari"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, Asun abrió el puesto como siempre.",
-   "at": 23.62,
-   "dur": 3.072
+   "text": "Esa tarde, la Rufina colgó un cartel en la valla.",
+   "at": 23.557,
+   "dur": 2.684
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Las mandarinas no se venden. Son de plástico. De adorno.",
-   "at": 26.872,
-   "dur": 3.255,
+   "text": "Dice: cámara para pillar al ladrón de mis higos.",
+   "at": 26.421,
+   "dur": 2.367,
    "bubble": {
-    "text": "¿PLÁSTICO?",
-    "over": "carmen"
+    "text": "¡HIGOS!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y la maleta es del pescadero. Se va de crucero. Con su madre.",
-   "at": 30.307,
-   "dur": 3.505
+   "text": "Lola... ¿tú no desayunas higos todas las mañanas?",
+   "at": 28.968,
+   "dur": 2.56,
+   "to": "lola",
+   "react": [
+    "paco"
+   ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues yo llevo tres días picoteando una. Ya decía yo que estaba dura.",
-   "at": 33.992,
-   "dur": 3.709,
+   "text": "Pues sí. Y ahora salgo en primer plano. Y despeinada.",
+   "at": 31.708,
+   "dur": 2.729,
    "bubble": {
-    "text": "¡DURA!",
-    "over": "mari"
+    "text": "¡PILLADA!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "carmen"
+    "paco",
+    "rosi"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pagado cuarenta euros?",
-  "at": 38.082
+  "text": "¿Quién creías que había puesto la cámara?",
+  "at": 34.818
  },
- "duration": 41.32
+ "duration": 38.15
 }
