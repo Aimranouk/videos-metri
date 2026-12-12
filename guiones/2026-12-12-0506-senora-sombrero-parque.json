@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La señora del sombrero del parque",
+  "mood": "noche",
+  "barrio": "el-parque",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Lo que Paco descubrió en el banco del parque no se lo esperaba nadie."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... don Celestino ya no viene solo al banco.", "bubble": "¡NO VIENE SOLO!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Ayer vino con una señora de sombrero. Y con una libreta."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Y nos señalan. A nosotras. Y apuntan cosas.", "bubble": "¡NOS APUNTAN!", "react": ["paco"]},
+    {"who": "paco", "text": "Esto hay que investigarlo. Yo me escondo detrás de la farola."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Les he oído decir: esta, la gordita, para el domingo.", "bubble": "¡EL DOMINGO!", "react": ["paco", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que nos quieren meter en un arroz!!", "bubble": "¡ARROZ!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Paco siguió a la señora del sombrero. Y encontró un cartel."},
+    {"who": "paco", "to": "lola", "text": "Concurso a la paloma más lustrosa del barrio. Inscrita: Lola.", "bubble": "¡CONCURSO!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "¿Yo? ¿La gordita? ¿Quién ha dicho gordita?"},
+    {"who": "mari", "to": "lola", "text": "Tú misma. Pero el premio es un año de migas gratis."},
+    {"who": "lola", "text": "Pues que me llamen gordita cuando quieran. Yo, al podio."}
+  ],
+  "outro": "¿Tú habrías dejado que Lola concursara?"
+}
