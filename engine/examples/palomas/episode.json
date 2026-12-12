@@ -1,32 +1,32 @@
 {
- "title": "La señora del sombrero del parque",
+ "title": "El del segundo ensaya en el balcón: «Llevo años mirándote…» 🌇",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "pepe",
+  "lola"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lo que Paco descubrió en el banco del parque no se lo esperaba nadie.",
+   "text": "Lo que don Fermín ensaya cada tarde en el balcón tiene al casco antiguo en vilo.",
    "at": 0.35,
-   "dur": 3.627
+   "dur": 4.295
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Lola... don Celestino ya no viene solo al banco.",
-   "at": 4.507,
-   "dur": 2.495,
+   "text": "Lola... Fermín sale al balcón y dice: llevo años mirándote.",
+   "at": 5.175,
+   "dur": 3.334,
    "to": "lola",
    "bubble": {
-    "text": "¡NO VIENE SOLO!",
+    "text": "¡AÑOS!",
     "over": "lola"
    },
    "react": [
@@ -35,114 +35,112 @@
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Ayer vino con una señora de sombrero. Y con una libreta.",
-   "at": 7.182,
-   "dur": 2.874,
-   "to": "paco"
-  },
-  {
-   "who": "mari",
    "mode": "whisper",
-   "text": "Y nos señalan. A nosotras. Y apuntan cosas.",
-   "at": 10.586,
-   "dur": 2.231,
-   "to": "paco",
+   "text": "Y mira fijo al balcón de enfrente. ¡El de doña Reme!",
+   "at": 9.039,
+   "dur": 2.617,
+   "to": "toni",
    "bubble": {
-    "text": "¡NOS APUNTAN!",
-    "over": "paco"
+    "text": "¡DOÑA REME!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Esto hay que investigarlo. Yo me escondo detrás de la farola.",
-   "at": 12.997,
-   "dur": 3.186
+   "text": "Pues Reme ayer se compró pintalabios rojo. Atando cabos.",
+   "at": 11.836,
+   "dur": 3.233,
+   "to": "pepe"
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Les he oído decir: esta, la gordita, para el domingo.",
-   "at": 16.713,
-   "dur": 2.699,
-   "to": "mari",
+   "text": "Dicen que tienen las maletas hechas. Que se fugan el viernes.",
+   "at": 15.599,
+   "dur": 3.432,
+   "to": "lola",
    "bubble": {
-    "text": "¡EL DOMINGO!",
-    "over": "mari"
+    "text": "¡SE FUGAN!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que nos quieren meter en un arroz!!",
-   "at": 19.742,
-   "dur": 1.466,
+   "text": "¡¡Que se fuga el del segundo con la de enfrente!!",
+   "at": 19.36,
+   "dur": 2.164,
    "bubble": {
-    "text": "¡ARROZ!",
-    "over": "mari"
+    "text": "¡ESCÁNDALO!",
+    "over": "toni"
    },
    "react": [
-    "paco",
+    "pepe",
     "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Paco siguió a la señora del sombrero. Y encontró un cartel.",
-   "at": 21.388,
-   "dur": 3.112
+   "text": "El viernes, medio barrio asomado. Fermín sale. Respira hondo.",
+   "at": 21.705,
+   "dur": 3.47
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Concurso a la paloma más lustrosa del barrio. Inscrita: Lola.",
-   "at": 24.68,
-   "dur": 3.406,
-   "to": "lola",
+   "text": "¡Calla, Toni, que empieza!",
+   "at": 25.355,
+   "dur": 1.438
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Reme... llevo años mirándote... ¡y tu antena me tapa la tele!",
+   "at": 26.972,
+   "dur": 3.382,
    "bubble": {
-    "text": "¡CONCURSO!",
-    "over": "lola"
+    "text": "¡LA ANTENA!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "lola"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Yo? ¿La gordita? ¿Quién ha dicho gordita?",
-   "at": 28.266,
-   "dur": 1.962
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Tú misma. Pero el premio es un año de migas gratis.",
-   "at": 30.408,
-   "dur": 2.534,
-   "to": "lola"
+   "text": "¿La antena? ¿Tanto ensayo para una antena?",
+   "at": 30.535,
+   "dur": 2.168
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Pues que me llamen gordita cuando quieran. Yo, al podio.",
-   "at": 33.122,
-   "dur": 2.819
+   "text": "Y Reme le contesta: pues baje a verla a mi casa, que tengo sofá.",
+   "at": 32.882,
+   "dur": 3.443
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Al final fuga sí hubo. De un balcón a otro. Con mando incluido.",
+   "at": 36.506,
+   "dur": 3.485
   }
  ],
  "outro": {
-  "text": "¿Tú habrías dejado que Lola concursara?",
-  "at": 36.321
+  "text": "¿Tú habrías bajado a ver la tele a casa de Reme?",
+  "at": 40.371
  },
- "duration": 39.78
+ "duration": 44.11
 }
