@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La farera alquila el faro «por horas»… y suben parejas 🗼",
+  "mood": "manana",
+  "barrio": "el-faro",
+  "cast": ["mari", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana la farera colgó un cartel. Y el pueblo no ha vuelto a dormir."},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi... pone «Se alquila el faro. Por horas».", "bubble": "¡¿POR HORAS?!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe, por horas solo alquilan las parejitas. El faro es ahora un nidito.", "bubble": "¡UN NIDITO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "text": "Y a las seis ha subido el del ultramarinos. Con una cesta y dos copas."},
+    {"who": "mari", "text": "Y detrás, la de la mercería. Con pintalabios nuevo. ¡Nuevo!"},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que el del ultramarinos y la de la mercería se ven en el faro!!", "bubble": "¡ESCÁNDALO!", "react": ["mari", "pepe"]},
+    {"who": "narrador", "text": "Entonces Pepe se pone colorado. Muy colorado. Hasta la gorra."},
+    {"who": "pepe", "text": "Vale... lo confieso. El cartel lo escribí yo. Con el pico."},
+    {"who": "pepe", "to": "rosi", "text": "Ponía «por horas, para ver el amanecer». Pero me cansé a la mitad."},
+    {"who": "mari", "to": "pepe", "text": "¿Y la pareja de las copas, listo?"},
+    {"who": "pepe", "text": "Casados desde hace cuarenta años. Hoy es su aniversario."},
+    {"who": "rosi", "text": "Pues apúntame a las siete. Desde arriba se ven todos los balcones del pueblo."}
+  ],
+  "outro": "¿Tú para qué alquilarías el faro una hora?"
+}
