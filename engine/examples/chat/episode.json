@@ -1,5 +1,5 @@
 {
- "title": "El taxista Tino lleva cada día a una rubia al aeropuerto… ✈️",
+ "title": "El piso de la playa gasta agua todo noviembre… y no va nadie 🏖️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, seis y diez de la mañana. En el grupo de taxistas cae una bomba.",
+   "text": "Domingo, diez de la noche. Llega la factura del agua del piso de la playa.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 3.947
   },
   {
-   "who": "Charo",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "¿Habéis visto a Tino? Cada mañana recoge a la misma rubia de uniforme.",
-   "at": 4.899,
-   "dur": 3.776
+   "text": "¿Por qué el piso de la playa ha gastado agua todo noviembre?",
+   "at": 5.027,
+   "dur": 3.157
   },
   {
-   "who": "Juanjo",
+   "who": "Iker",
    "mode": "normal",
-   "text": "¿La del moño? La lleva al aeropuerto. Todos los días. Sin taxímetro.",
-   "at": 9.405,
-   "dur": 3.513
+   "text": "Yo no piso por allí desde agosto. Será una fuga.",
+   "at": 8.914,
+   "dur": 2.709
   },
   {
-   "who": "Charo",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Y vuelve solo. Con cara de enamorado y un bocadillo de jamón.",
-   "at": 13.647,
-   "dur": 3.306
+   "text": "Una fuga que tiende toallas. La vecina ve luz cada noche.",
+   "at": 12.353,
+   "dur": 3.307
   },
   {
-   "who": "Juanjo",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Tino, ¿cuarenta años casado con Conchi y ahora esto?",
-   "at": 17.683,
-   "dur": 2.764,
+   "text": "Pues será tu ex, Bego. Que nunca devolvió la llave.",
+   "at": 16.389,
+   "dur": 2.88,
    "react": [
-    "Charo"
+    "Begoña"
    ]
   },
   {
-   "who": "Tino",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Vosotros a lo vuestro, que hay cola en la parada.",
-   "at": 21.177,
-   "dur": 2.708
+   "text": "¿Mi ex? ¡Si tú te llevaste la de repuesto para ir a pescar!",
+   "at": 19.999,
+   "dur": 2.944
   },
   {
-   "who": "Charo",
+   "who": "Iker",
    "mode": "shout",
-   "text": "¡¡Tino tiene una azafata y Conchi no sabe nada!!",
-   "at": 24.765,
-   "dur": 2.517,
+   "text": "¡¡Hay alguien viviendo en el piso de papá y nadie hace nada!!",
+   "at": 23.823,
+   "dur": 2.987,
    "react": [
-    "Juanjo"
+    "Begoña"
    ]
   },
   {
-   "who": "Juanjo",
+   "who": "Mamá Lourdes",
    "mode": "deleted",
-   "text": "Yo le vi darle un sobre. Gordo. Muy gordo.",
-   "at": 28.012,
-   "dur": 2.191
+   "text": "Hijos, os lo iba a contar en Navidad.",
+   "at": 27.54,
+   "dur": 2.07
   },
   {
-   "who": "Charo",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "La he seguido hasta la puerta de embarque. No es azafata.",
-   "at": 30.932,
-   "dur": 3.029
+   "text": "Mamá, que lo hemos leído. ¿Qué nos ibas a contar?",
+   "at": 30.34,
+   "dur": 2.407
   },
   {
-   "who": "Charo",
+   "who": "Mamá Lourdes",
    "mode": "normal",
-   "text": "Es la comandante. Y la comandante... es Conchi. Teñida de rubia.",
-   "at": 34.692,
-   "dur": 3.456,
+   "text": "Que doy cursos de paella a turistas. Doce por tanda. Lleno hasta marzo.",
+   "at": 33.476,
+   "dur": 4.224,
    "react": [
-    "Juanjo"
+    "Iker",
+    "Begoña"
    ]
   },
   {
-   "who": "Tino",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Se sacó el título de piloto a los sesenta. El sobre era el bocadillo.",
-   "at": 38.878,
-   "dur": 4.074
+   "text": "¿Paellas Lourdes? ¡Si le puse una estrella por el arroz pasado!",
+   "at": 38.431,
+   "dur": 3.413
   },
   {
-   "who": "Tino",
+   "who": "Mamá Lourdes",
    "mode": "normal",
-   "text": "Ella vuela, yo conduzco. Y el tinte, como siempre, lo pago yo.",
-   "at": 43.681,
-   "dur": 3.922
+   "text": "Ya lo sé, hijo. Por eso en Nochebuena la paella la haces tú.",
+   "at": 42.574,
+   "dur": 3.376
   }
  ],
  "outro": {
-  "text": "¿Tú habrías seguido a la rubia?",
-  "at": 47.983
+  "text": "¿Quién creías que estaba viviendo en el piso?",
+  "at": 46.33
  },
- "duration": 50.84,
- "group": "Parada Taxis Estación 🚕",
- "theme": "chicle",
+ "duration": 49.92,
+ "group": "Hermanos Lozano + Mamá 🏖️",
+ "theme": "menta",
  "members": [
   {
-   "name": "Charo",
-   "color": "#d6336c",
+   "name": "Begoña",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Juanjo",
+   "name": "Iker",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Tino",
-   "color": "#c77d14",
-   "voz": "abuelo"
+   "name": "Mamá Lourdes",
+   "color": "#1f8f6a",
+   "voz": "abuela"
   }
  ]
 }
