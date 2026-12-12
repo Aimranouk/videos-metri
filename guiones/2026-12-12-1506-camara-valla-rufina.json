@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La cámara escondida en la valla de la Rufina 📹",
+  "mood": "manana",
+  "barrio": "pueblo-blanco",
+  "cast": ["paco", "lola", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Alguien ha escondido una cámara en el pueblo. Y nadie sabe para quién graba."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... hay una cámara escondida en la valla de la Rufina.", "bubble": "¡UNA CÁMARA!", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "text": "Eso es la tele. Vienen a buscarle novio a la Rufina.", "bubble": "¡NOVIO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Qué novio ni qué novio. Es Hacienda, que vigila al alcalde.", "bubble": "¡HACIENDA!", "react": ["paco"]},
+    {"who": "paco", "text": "Pues la Rufina se ha peinado tres veces delante de la valla.", "react": ["lola", "rosi"]},
+    {"who": "lola", "text": "¡Y el alcalde ha podado el seto para salir más guapo!", "bubble": "¡QUÉ MORRO!", "react": ["paco"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Están grabando a todo el pueblo y nadie sabe para quién!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Esa tarde, la Rufina colgó un cartel en la valla."},
+    {"who": "paco", "text": "Dice: cámara para pillar al ladrón de mis higos.", "bubble": "¡HIGOS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "text": "Lola... ¿tú no desayunas higos todas las mañanas?", "react": ["paco"]},
+    {"who": "lola", "text": "Pues sí. Y ahora salgo en primer plano. Y despeinada.", "bubble": "¡PILLADA!", "react": ["paco", "rosi"]}
+  ],
+  "outro": "¿Quién creías que había puesto la cámara?"
+}
