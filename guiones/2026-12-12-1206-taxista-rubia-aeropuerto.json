@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El taxista Tino lleva cada día a una rubia al aeropuerto… ✈️",
+  "group": "Parada Taxis Estación 🚕",
+  "theme": "chicle",
+  "members": [
+    {"name": "Charo", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Juanjo", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tino", "color": "#c77d14", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, seis y diez de la mañana. En el grupo de taxistas cae una bomba."},
+    {"who": "Charo", "text": "¿Habéis visto a Tino? Cada mañana recoge a la misma rubia de uniforme."},
+    {"who": "Juanjo", "text": "¿La del moño? La lleva al aeropuerto. Todos los días. Sin taxímetro."},
+    {"who": "Charo", "text": "Y vuelve solo. Con cara de enamorado y un bocadillo de jamón."},
+    {"who": "Juanjo", "text": "Tino, ¿cuarenta años casado con Conchi y ahora esto?", "react": ["Charo"]},
+    {"who": "Tino", "text": "Vosotros a lo vuestro, que hay cola en la parada."},
+    {"who": "Charo", "mode": "shout", "text": "¡¡Tino tiene una azafata y Conchi no sabe nada!!", "react": ["Juanjo"]},
+    {"who": "Juanjo", "mode": "deleted", "text": "Yo le vi darle un sobre. Gordo. Muy gordo."},
+    {"who": "Charo", "text": "La he seguido hasta la puerta de embarque. No es azafata."},
+    {"who": "Charo", "text": "Es la comandante. Y la comandante... es Conchi. Teñida de rubia.", "react": ["Juanjo"]},
+    {"who": "Tino", "text": "Se sacó el título de piloto a los sesenta. El sobre era el bocadillo."},
+    {"who": "Tino", "text": "Ella vuela, yo conduzco. Y el tinte, como siempre, lo pago yo."}
+  ],
+  "outro": "¿Tú habrías seguido a la rubia?"
+}
