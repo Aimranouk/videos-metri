@@ -1,5 +1,5 @@
 {
- "title": "Alguien se come los tápers de la oficina 🥘",
+ "title": "Alguien riega los geranios de Amalia cada noche… en un tercero 🌺",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,124 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, nueve y cuarto. Alguien escribe en el grupo de la oficina. Y arde.",
+   "text": "Ocho de la mañana. Amalia escribe en el grupo del portal. Y nadie desayuna.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 4.031
   },
   {
-   "who": "Nuria",
+   "who": "Amalia",
    "mode": "normal",
-   "text": "¿Quién se ha comido mis lentejas? Ponía NURIA en la tapa. Con rotulador.",
-   "at": 5.005,
-   "dur": 3.731
+   "text": "Alguien me riega los geranios cada noche. Y vivo en un tercero.",
+   "at": 5.111,
+   "dur": 3.65
   },
   {
-   "who": "Fermín",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Yo no. Pero a mí me faltan dos yogures desde el jueves.",
-   "at": 9.467,
-   "dur": 2.923
+   "text": "Amalia, eso es imposible. Por fuera no hay escalera ni nada.",
+   "at": 9.491,
+   "dur": 3.212
   },
   {
-   "who": "Lucía",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Y a mí la tortilla de mi madre. Entera. Con cebolla y todo.",
-   "at": 13.119,
-   "dur": 2.973,
-   "react": [
-    "Nuria"
-   ]
+   "text": "Pues yo anoche oí ruido en la fachada. Como un goteo. A las tres.",
+   "at": 13.433,
+   "dur": 3.477
   },
   {
-   "who": "Nuria",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Hay un ladrón en la planta cuatro. Y come mejor que nosotros.",
-   "at": 16.822,
-   "dur": 3.179
+   "text": "Eso es un admirador secreto. Uno que escala. Con regadera.",
+   "at": 17.64,
+   "dur": 3.186
   },
   {
-   "who": "Fermín",
+   "who": "Amalia",
    "mode": "normal",
-   "text": "El nuevo de informática sale de la cocina siempre masticando. Siempre.",
-   "at": 20.731,
-   "dur": 3.925
+   "text": "A mi edad, un novio escalador. Lo que me faltaba.",
+   "at": 21.556,
+   "dur": 2.881
   },
   {
-   "who": "Fermín",
-   "mode": "deleted",
-   "text": "Y lleva una cuchara en el bolsillo de la camisa.",
-   "at": 25.386,
-   "dur": 2.601
-  },
-  {
-   "who": "Lucía",
+   "who": "Rocío",
    "mode": "shout",
-   "text": "¡¡LO HE PILLADO!! ¡¡ESTÁ EN LA SALA DE REUNIONES CON MI TORTILLA!!",
-   "at": 28.867,
-   "dur": 2.699,
+   "text": "¡¡ESTOY EN LA CALLE!! ¡¡CAE AGUA DEL CUARTO Y HAY ALGUIEN EN EL BALCÓN!!",
+   "at": 25.317,
+   "dur": 3.243,
    "react": [
-    "Nuria",
-    "Fermín"
+    "Amalia"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nuria entra en la sala de reuniones dispuesta a todo. Diez minutos después, escribe.",
-   "at": 31.746,
-   "dur": 4.756
+   "text": "Un minuto después, alguien que nunca escribe en el grupo, escribe.",
+   "at": 28.74,
+   "dur": 3.371
   },
   {
-   "who": "Nuria",
+   "who": "Teodoro",
    "mode": "normal",
-   "text": "Chicos... el nuevo no es de informática. Es el inspector de sanidad.",
-   "at": 37.233,
-   "dur": 3.597
+   "text": "Buenas. Soy Teodoro, el del cuarto. Yo no riego nada.",
+   "at": 32.841,
+   "dur": 3.103
   },
   {
-   "who": "Nuria",
+   "who": "Teodoro",
    "mode": "normal",
-   "text": "Ha probado toda la nevera. Y nos cierra la cocina por guarra.",
-   "at": 41.56,
-   "dur": 3.157
+   "text": "Es mi lavadora, que pierde agua. Y yo tiendo de madrugada.",
+   "at": 36.674,
+   "dur": 3.444
   },
   {
-   "who": "Lucía",
+   "who": "Amalia",
    "mode": "normal",
-   "text": "¿Y mi tortilla?",
-   "at": 45.447,
-   "dur": 0.903
+   "text": "Pues mis geranios no han estado tan bonitos en la vida.",
+   "at": 40.848,
+   "dur": 3.256
   },
   {
-   "who": "Nuria",
+   "who": "Amalia",
    "mode": "normal",
-   "text": "Dice que es lo único que aprueba. Se la lleva como prueba. Y la receta.",
-   "at": 47.08,
-   "dur": 3.882
+   "text": "Teodoro, no la arregle. Y el domingo baje a comer, que le debo una.",
+   "at": 44.833,
+   "dur": 3.872
   }
  ],
  "outro": {
-  "text": "¿Tú también marcas tu táper con rotulador?",
-  "at": 51.342
+  "text": "¿Tú arreglarías la lavadora?",
+  "at": 49.085
  },
- "duration": 54.93,
- "group": "Oficina Planta 4 ☕",
- "theme": "chicle",
+ "duration": 51.93,
+ "group": "Comunidad Almendro 14",
+ "theme": "menta",
  "members": [
   {
-   "name": "Nuria",
-   "color": "#e0457a",
+   "name": "Amalia",
+   "color": "#c2410c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Dani",
+   "color": "#2563eb",
+   "voz": "chico"
+  },
+  {
+   "name": "Rocío",
+   "color": "#9333ea",
    "voz": "mujer"
   },
   {
-   "name": "Fermín",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Lucía",
-   "color": "#1f8f6a",
-   "voz": "chica"
+   "name": "Teodoro",
+   "color": "#15803d",
+   "voz": "abuelo"
   }
  ]
 }
