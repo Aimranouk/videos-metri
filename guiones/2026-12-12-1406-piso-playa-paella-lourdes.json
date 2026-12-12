@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El piso de la playa gasta agua todo noviembre… y no va nadie 🏖️",
+  "group": "Hermanos Lozano + Mamá 🏖️",
+  "theme": "menta",
+  "members": [
+    {"name": "Begoña", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Mamá Lourdes", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, diez de la noche. Llega la factura del agua del piso de la playa."},
+    {"who": "Begoña", "text": "¿Por qué el piso de la playa ha gastado agua todo noviembre?"},
+    {"who": "Iker", "text": "Yo no piso por allí desde agosto. Será una fuga."},
+    {"who": "Begoña", "text": "Una fuga que tiende toallas. La vecina ve luz cada noche."},
+    {"who": "Iker", "text": "Pues será tu ex, Bego. Que nunca devolvió la llave.", "react": ["Begoña"]},
+    {"who": "Begoña", "text": "¿Mi ex? ¡Si tú te llevaste la de repuesto para ir a pescar!"},
+    {"who": "Iker", "mode": "shout", "text": "¡¡Hay alguien viviendo en el piso de papá y nadie hace nada!!", "react": ["Begoña"]},
+    {"who": "Mamá Lourdes", "mode": "deleted", "text": "Hijos, os lo iba a contar en Navidad."},
+    {"who": "Begoña", "text": "Mamá, que lo hemos leído. ¿Qué nos ibas a contar?"},
+    {"who": "Mamá Lourdes", "text": "Que doy cursos de paella a turistas. Doce por tanda. Lleno hasta marzo.", "react": ["Iker", "Begoña"]},
+    {"who": "Iker", "text": "¿Paellas Lourdes? ¡Si le puse una estrella por el arroz pasado!"},
+    {"who": "Mamá Lourdes", "text": "Ya lo sé, hijo. Por eso en Nochebuena la paella la haces tú."}
+  ],
+  "outro": "¿Quién creías que estaba viviendo en el piso?"
+}
