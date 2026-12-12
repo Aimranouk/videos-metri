@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La abuela avisa: «En Nochebuena os presento a alguien» 🎄",
+  "group": "Familia Robles 🎄",
+  "theme": "noche",
+  "members": [
+    {"name": "Yaya Paqui", "color": "#c0392b", "voz": "abuela"},
+    {"name": "Merche", "color": "#8e44ad", "voz": "mujer"},
+    {"name": "Jonathan", "color": "#16a085", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Once de la noche. La yaya escribe en el grupo de la familia. Y nadie duerme."},
+    {"who": "Yaya Paqui", "text": "Este año en Nochebuena os voy a presentar a alguien muy especial.", "react": ["Merche", "Jonathan"]},
+    {"who": "Merche", "text": "¿Cómo que a alguien? Mamá, que tienes ochenta y un años."},
+    {"who": "Jonathan", "text": "Yaya, ¿es el del baile de los jueves? El del bigote."},
+    {"who": "Yaya Paqui", "text": "No. Lo conozco de mucho antes. Y duerme en casa desde hace un mes."},
+    {"who": "Yaya Paqui", "mode": "deleted", "text": "Ronca como un tractor, pero me calienta los pies."},
+    {"who": "Merche", "mode": "shout", "text": "¡¡¿QUE DUERME EN TU CASA?!! ¡¡VOY AHORA MISMO PARA ALLÁ!!", "react": ["Jonathan"]},
+    {"who": "Jonathan", "text": "Mamá, tranquila. Que la yaya también tiene derecho a ser feliz."},
+    {"who": "narrador", "text": "Nochebuena. Suena el timbre. Merche abre la puerta... y se queda blanca."},
+    {"who": "Merche", "text": "¿¡Papá!? ¡Pero si os divorciasteis en mil novecientos ochenta y nueve!", "react": ["Jonathan"]},
+    {"who": "Yaya Paqui", "text": "Por eso, hija. Treinta y cinco años de prueba ya son suficientes."}
+  ],
+  "outro": "¿Tú le habrías abierto la puerta al abuelo?"
+}
