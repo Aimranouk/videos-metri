@@ -1,5 +1,5 @@
 {
- "title": "Ruth suspende el práctico 6 veces… siempre con el profe guapo 🚗",
+ "title": "Alguien toca todos los timbres a las 4… y abajo no hay nadie 🔔",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, nueve y cuarto de la noche. En el grupo de la autoescuela cae una bomba.",
+   "text": "Cuatro de la mañana. Por tercera noche, suenan todos los timbres del bloque.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.007
   },
   {
-   "who": "Aitana",
+   "who": "Pura",
    "mode": "normal",
-   "text": "¿Sabíais que Ruth ha suspendido el práctico SEIS veces?",
-   "at": 5.048,
-   "dur": 2.718,
+   "text": "¿Otra vez? ¿Quién es el gracioso que llama a todos los pisos?",
+   "at": 5.087,
+   "dur": 3.263
+  },
+  {
+   "who": "Joel",
+   "mode": "normal",
+   "text": "A mí me ha pitado tres veces. Y abajo no había nadie.",
+   "at": 9.079,
+   "dur": 2.867
+  },
+  {
+   "who": "Nieves",
+   "mode": "normal",
+   "text": "En la panadería dicen que es el fantasma del antiguo portero.",
+   "at": 12.677,
+   "dur": 3.243,
    "react": [
-    "Rigo"
+    "Joel"
    ]
   },
   {
-   "who": "Rigo",
-   "mode": "normal",
-   "text": "Seis... Y siempre le toca con Gregorio, el profe guapo.",
-   "at": 8.496,
-   "dur": 2.785
-  },
-  {
-   "who": "Doña Elvira",
-   "mode": "normal",
-   "text": "Yo los vi ayer aparcados en el puerto. Media hora. Sin moverse.",
-   "at": 12.011,
-   "dur": 3.778,
-   "react": [
-    "Aitana"
-   ]
-  },
-  {
-   "who": "Aitana",
-   "mode": "normal",
-   "text": "La suspende a posta para seguir viéndola. Clarísimo.",
-   "at": 16.519,
-   "dur": 2.717
-  },
-  {
-   "who": "Rigo",
+   "who": "Pura",
    "mode": "deleted",
-   "text": "Yo creo que le pide matrimonio en la rotonda.",
-   "at": 19.966,
-   "dur": 2.344
+   "text": "Yo he oído pasos en la escalera. Y una risita.",
+   "at": 16.649,
+   "dur": 2.662
   },
   {
-   "who": "Doña Elvira",
+   "who": "Joel",
+   "mode": "normal",
+   "text": "Esta noche bajo con el móvil y lo grabo. Se acabó.",
+   "at": 20.042,
+   "dur": 2.565
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Cuatro y cinco. Joel manda un vídeo al grupo.",
+   "at": 22.786,
+   "dur": 2.347
+  },
+  {
+   "who": "Joel",
    "mode": "shout",
-   "text": "¡¡Que la suspende seis veces para no perderla!!",
-   "at": 23.19,
-   "dur": 2.451,
+   "text": "¡¡Es una paloma!! ¡¡Picoteando los botones uno a uno!!",
+   "at": 26.013,
+   "dur": 2.493,
    "react": [
-    "Aitana",
-    "Rigo"
+    "Pura",
+    "Nieves"
    ]
   },
   {
-   "who": "Ruth",
+   "who": "Nieves",
    "mode": "normal",
-   "text": "Holaaa. Que Gregorio me lo está leyendo todo en el semáforo.",
-   "at": 26.37,
-   "dur": 2.944
+   "text": "Y lleva miga de pan en el pico... ¿Quién echa pan a las cuatro?",
+   "at": 29.236,
+   "dur": 3.051
   },
   {
-   "who": "Ruth",
+   "who": "Pura",
    "mode": "normal",
-   "text": "Tengo el carnet desde hace tres años. Voy porque sale más barato que un taxi.",
-   "at": 30.044,
-   "dur": 4.416,
-   "react": [
-    "Aitana",
-    "Doña Elvira"
-   ]
+   "text": "Yo, que no duermo. Le tiro la miga al portal y ella pide más.",
+   "at": 33.017,
+   "dur": 3.682
   },
   {
-   "who": "Ruth",
+   "who": "Pura",
    "mode": "normal",
-   "text": "Me deja cada mañana en la puerta del curro. Y lo del puerto era un atasco.",
-   "at": 35.19,
-   "dur": 3.947
-  },
-  {
-   "who": "Doña Elvira",
-   "mode": "normal",
-   "text": "Pues apúntame, hija. Que yo voy al mercado a las diez.",
-   "at": 39.867,
-   "dur": 3.185
+   "text": "Se llama Paco. Mañana le pongo un timbre solo para él.",
+   "at": 37.429,
+   "dur": 3.108
   }
  ],
  "outro": {
-  "text": "¿Tú también usarías la autoescuela de taxi?",
-  "at": 43.432
+  "text": "¿Tú le abrirías la puerta a Paco?",
+  "at": 40.917
  },
- "duration": 47.04,
- "group": "Teórico martes · Autoescuela 🚗",
- "theme": "noche",
+ "duration": 44.07,
+ "group": "Bloque Las Acacias 7",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Aitana",
-   "color": "#c2255c",
-   "voz": "chica"
-  },
-  {
-   "name": "Rigo",
-   "color": "#1971c2",
-   "voz": "chico"
-  },
-  {
-   "name": "Doña Elvira",
-   "color": "#e67700",
+   "name": "Pura",
+   "color": "#e0457a",
    "voz": "abuela"
   },
   {
-   "name": "Ruth",
-   "color": "#2f9e44",
+   "name": "Joel",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Nieves",
+   "color": "#1f8f6a",
    "voz": "mujer"
   }
  ]
