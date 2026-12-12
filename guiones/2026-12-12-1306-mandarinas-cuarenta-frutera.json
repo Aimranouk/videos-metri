@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La frutera pone las mandarinas a 40 € el kilo 🍊",
+  "mood": "atardecer",
+  "barrio": "el-mercado",
+  "cast": ["toni", "carmen", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cuarenta euros. El kilo. De mandarinas. Y el mercado entero perdió la cabeza."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... ¿has visto el cartel de la frutería de Asun?", "bubble": "¡CUARENTA!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Cuarenta euros el kilo. Ni que fueran de oro.", "bubble": "¿DE ORO?"},
+    {"who": "mari", "text": "Y nadie se las lleva. Las tiene ahí, brillando, como un tesoro.", "react": ["toni"]},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Eso es que no quiere vender. Está cerrando el puesto.", "bubble": "¡CIERRA!", "react": ["mari"]},
+    {"who": "carmen", "text": "Y ayer el pescadero le trajo flores. Y una maleta.", "bubble": "¡MALETA!", "react": ["toni", "mari"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Asun traspasa la frutería y se fuga con el pescadero!!", "bubble": "¡ESCÁNDALO!", "react": ["carmen", "mari"]},
+    {"who": "narrador", "text": "A la mañana siguiente, Asun abrió el puesto como siempre."},
+    {"who": "carmen", "text": "Las mandarinas no se venden. Son de plástico. De adorno.", "bubble": "¿PLÁSTICO?", "react": ["toni"]},
+    {"who": "carmen", "text": "Y la maleta es del pescadero. Se va de crucero. Con su madre."},
+    {"who": "mari", "text": "Pues yo llevo tres días picoteando una. Ya decía yo que estaba dura.", "bubble": "¡DURA!", "react": ["toni", "carmen"]}
+  ],
+  "outro": "¿Tú habrías pagado cuarenta euros?"
+}
