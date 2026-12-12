@@ -1,5 +1,5 @@
 {
- "title": "El perro de Feli vuelve cada día con 50 euros en la boca 🐕",
+ "title": "La abuela avisa: «En Nochebuena os presento a alguien» 🎄",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,135 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Siete y diez de la mañana. Feli manda una foto al grupo de los perros.",
+   "text": "Once de la noche. La yaya escribe en el grupo de la familia. Y nadie duerme.",
    "at": 0.35,
-   "dur": 3.669
+   "dur": 4.053
   },
   {
-   "who": "Feli",
+   "who": "Yaya Paqui",
    "mode": "normal",
-   "text": "¿Por qué mi Canelo vuelve cada día con un billete de cincuenta en la boca?",
-   "at": 4.749,
-   "dur": 4.002,
+   "text": "Este año en Nochebuena os voy a presentar a alguien muy especial.",
+   "at": 5.133,
+   "dur": 3.741,
    "react": [
-    "Gonzalo",
-    "Tamara"
+    "Merche",
+    "Jonathan"
    ]
   },
   {
-   "who": "Gonzalo",
+   "who": "Merche",
    "mode": "normal",
-   "text": "¿Cada día? Feli, eso son trescientos cincuenta euros a la semana.",
-   "at": 9.481,
-   "dur": 3.751
+   "text": "¿Cómo que a alguien? Mamá, que tienes ochenta y un años.",
+   "at": 9.604,
+   "dur": 2.795
   },
   {
-   "who": "Tamara",
+   "who": "Jonathan",
    "mode": "normal",
-   "text": "Pues mi Pipo vuelve oliendo a colonia de señor mayor.",
-   "at": 13.962,
-   "dur": 2.889
+   "text": "Yaya, ¿es el del baile de los jueves? El del bigote.",
+   "at": 13.129,
+   "dur": 2.564
   },
   {
-   "who": "Gonzalo",
+   "who": "Yaya Paqui",
    "mode": "normal",
-   "text": "Y el mío trae migas de churro. De los buenos.",
-   "at": 17.58,
-   "dur": 2.557
+   "text": "No. Lo conozco de mucho antes. Y duerme en casa desde hace un mes.",
+   "at": 16.423,
+   "dur": 4.039
   },
   {
-   "who": "Feli",
+   "who": "Yaya Paqui",
    "mode": "deleted",
-   "text": "Yo creo que Canelo se ha metido en una banda.",
-   "at": 20.867,
-   "dur": 2.566
+   "text": "Ronca como un tractor, pero me calienta los pies.",
+   "at": 21.192,
+   "dur": 2.689
   },
   {
-   "who": "Tamara",
-   "mode": "normal",
-   "text": "Hoy los he seguido. Se meten los tres en el portal del quinto.",
-   "at": 24.163,
-   "dur": 3.089
-  },
-  {
-   "who": "Gonzalo",
+   "who": "Merche",
    "mode": "shout",
-   "text": "¡¡¿EL DEL QUINTO?!! ¡¡SI ESE SEÑOR NO SALE DE CASA DESDE HACE UN AÑO!!",
-   "at": 28.132,
-   "dur": 3.345,
+   "text": "¡¡¿QUE DUERME EN TU CASA?!! ¡¡VOY AHORA MISMO PARA ALLÁ!!",
+   "at": 24.761,
+   "dur": 2.389,
    "react": [
-    "Feli",
-    "Tamara"
+    "Jonathan"
    ]
+  },
+  {
+   "who": "Jonathan",
+   "mode": "normal",
+   "text": "Mamá, tranquila. Que la yaya también tiene derecho a ser feliz.",
+   "at": 27.881,
+   "dur": 3.413
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Diez minutos después, alguien nuevo entra en el grupo.",
-   "at": 31.657,
-   "dur": 2.981
+   "text": "Nochebuena. Suena el timbre. Merche abre la puerta... y se queda blanca.",
+   "at": 31.474,
+   "dur": 3.707
   },
   {
-   "who": "Evaristo",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Buenas. Soy Evaristo, el del quinto. Sus perros suben a hacerme compañía.",
-   "at": 35.368,
-   "dur": 4.321
-  },
-  {
-   "who": "Evaristo",
-   "mode": "normal",
-   "text": "Les doy churros, les cuento mis batallitas y les pago. Que trabajar es trabajar.",
-   "at": 40.419,
-   "dur": 4.714
-  },
-  {
-   "who": "Feli",
-   "mode": "normal",
-   "text": "¿Les paga? Pues Canelo me trae un billete solo...",
-   "at": 45.863,
-   "dur": 2.674
-  },
-  {
-   "who": "Evaristo",
-   "mode": "normal",
-   "text": "Señora, a Canelo le doy dos. Su perro se queda comisión.",
-   "at": 49.266,
-   "dur": 3.468,
+   "text": "¿¡Papá!? ¡Pero si os divorciasteis en mil novecientos ochenta y nueve!",
+   "at": 35.911,
+   "dur": 3.371,
    "react": [
-    "Feli",
-    "Gonzalo",
-    "Tamara"
+    "Jonathan"
    ]
+  },
+  {
+   "who": "Yaya Paqui",
+   "mode": "normal",
+   "text": "Por eso, hija. Treinta y cinco años de prueba ya son suficientes.",
+   "at": 40.012,
+   "dur": 4.039
   }
  ],
  "outro": {
-  "text": "¿Dónde crees que esconde Canelo el otro billete?",
-  "at": 53.114
+  "text": "¿Tú le habrías abierto la puerta al abuelo?",
+  "at": 44.431
  },
- "duration": 56.81,
- "group": "Perretes del Parque del Olmo 🐕",
- "theme": "cielo",
+ "duration": 47.96,
+ "group": "Familia Robles 🎄",
+ "theme": "noche",
  "members": [
   {
-   "name": "Feli",
-   "color": "#e0457a",
+   "name": "Yaya Paqui",
+   "color": "#c0392b",
    "voz": "abuela"
   },
   {
-   "name": "Gonzalo",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Merche",
+   "color": "#8e44ad",
+   "voz": "mujer"
   },
   {
-   "name": "Tamara",
-   "color": "#1f8f6a",
-   "voz": "chica"
-  },
-  {
-   "name": "Evaristo",
-   "color": "#c77d12",
-   "voz": "abuelo"
+   "name": "Jonathan",
+   "color": "#16a085",
+   "voz": "chico"
   }
  ]
 }
