@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Aparece «TE QUIERO, ROSARIO» escrito con tejas en el pueblo 🧱",
+  "mood": "noche",
+  "barrio": "tejados-pueblo",
+  "cast": ["lola", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Esto solo se ve desde el cielo. Y las palomas lo vieron primero."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... en el tejado del ayuntamiento pone algo. Con tejas.", "bubble": "¿QUÉ PONE?", "react": ["rosi"]},
+    {"who": "rosi", "text": "Pone «TE QUIERO, ROSARIO». En letras de dos metros.", "bubble": "¡ROSARIO!"},
+    {"who": "pepe", "text": "Rosario es la mujer del alcalde. Y el alcalde tiene vértigo.", "react": ["lola"]},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "Entonces lo ha escrito otro. De noche. Teja a teja.", "bubble": "OTRO", "react": ["rosi"]},
+    {"who": "rosi", "text": "Esta mañana faltaban tejas en la casa del cartero..."},
+    {"who": "lola", "mode": "shout", "text": "¡¡El cartero le escribe cartas de amor a la alcaldesa en el tejado!!", "bubble": "¡ESCÁNDALO!", "react": ["rosi", "pepe"]},
+    {"who": "pepe", "text": "No ha sido el cartero. He sido yo. Pico a pico. Tres noches.", "bubble": "¿TÚ?", "react": ["lola", "rosi"]},
+    {"who": "rosi", "to": "pepe", "text": "¿Y quién es Rosario, Pepe?"},
+    {"who": "pepe", "to": "rosi", "text": "Tú. Rosi es de Rosario. Lo pone en tu anilla."},
+    {"who": "rosi", "text": "Mi anilla pone ROSALÍA. Pero vale. Me caso igual."}
+  ],
+  "outro": "¿Tú qué le habrías escrito en el tejado?"
+}
