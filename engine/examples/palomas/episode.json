@@ -1,156 +1,138 @@
 {
- "title": "El coche rojo que da 40 vueltas a la rotonda cada noche",
+ "title": "Aparece «TE QUIERO, ROSARIO» escrito con tejas en el pueblo 🧱",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "carmen"
+  "lola",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las tres, un coche rojo da cuarenta vueltas a esta rotonda.",
+   "text": "Esto solo se ve desde el cielo. Y las palomas lo vieron primero.",
    "at": 0.35,
-   "dur": 4.181
+   "dur": 3.413
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari, las he contado yo. Cuarenta vueltas. Ni una menos.",
-   "at": 5.061,
-   "dur": 2.943,
-   "to": "mari",
+   "text": "Rosi... en el tejado del ayuntamiento pone algo. Con tejas.",
+   "at": 4.293,
+   "dur": 2.941,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CUARENTA!",
-    "over": "mari"
+    "text": "¿QUÉ PONE?",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Eso es un espía. Está vigilando el quinto de la esquina.",
-   "at": 8.183,
-   "dur": 2.63,
-   "to": "carmen",
+   "text": "Pone «TE QUIERO, ROSARIO». En letras de dos metros.",
+   "at": 7.414,
+   "dur": 2.656,
    "bubble": {
-    "text": "¡UN ESPÍA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Y lleva gafas de sol. A las tres de la mañana.",
-   "at": 11.343,
-   "dur": 2.557,
-   "to": "paco",
-   "bubble": {
-    "text": "¡GAFAS!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y en cada vuelta apunta algo en una libreta.",
-   "at": 14.08,
-   "dur": 2.464,
-   "bubble": {
-    "text": "¡LIBRETA!",
-    "over": "paco"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Pues esta noche lo pillamos. Operación Rotonda.",
-   "at": 16.724,
-   "dur": 2.369,
-   "bubble": {
-    "text": "¡OPERACIÓN!",
-    "over": "mari"
+    "text": "¡ROSARIO!",
+    "over": "rosi"
    }
   },
   {
-   "who": "narrador",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Tres de la mañana. Tres palomas en la fuente. Sin pestañear.",
-   "at": 19.273,
-   "dur": 3.2
+   "text": "Rosario es la mujer del alcalde. Y el alcalde tiene vértigo.",
+   "at": 10.251,
+   "dur": 3.472,
+   "react": [
+    "lola"
+   ]
   },
   {
-   "who": "paco",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Entonces lo ha escrito otro. De noche. Teja a teja.",
+   "at": 14.252,
+   "dur": 2.667,
+   "to": "pepe",
+   "bubble": {
+    "text": "OTRO",
+    "over": "pepe"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Esta mañana faltaban tejas en la casa del cartero...",
+   "at": 17.1,
+   "dur": 2.918
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que no es un espía, que no encuentra la salida desde marzo!!",
-   "at": 22.803,
-   "dur": 2.956,
+   "text": "¡¡El cartero le escribe cartas de amor a la alcaldesa en el tejado!!",
+   "at": 20.348,
+   "dur": 3.175,
    "bubble": {
-    "text": "¡DESDE MARZO!",
-    "over": "paco"
+    "text": "¡ESCÁNDALO!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "carmen"
+    "rosi",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Y la libreta? Apunta las salidas. Dice que la tercera no existe.",
-   "at": 25.939,
-   "dur": 3.295,
-   "to": "paco",
+   "text": "No ha sido el cartero. He sido yo. Pico a pico. Tres noches.",
+   "at": 23.703,
+   "dur": 3.297,
    "bubble": {
-    "text": "¡NO EXISTE!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Ay... es que la tercera la tapo yo. Duermo encima del cartel.",
-   "at": 29.764,
-   "dur": 3.316,
-   "to": "mari",
-   "bubble": {
-    "text": "¡FUI YO!",
-    "over": "mari"
+    "text": "¿TÚ?",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Carmen, bájate del cartel, que ese hombre tiene familia.",
-   "at": 33.26,
-   "dur": 2.99,
-   "to": "carmen"
+   "text": "¿Y quién es Rosario, Pepe?",
+   "at": 27.179,
+   "dur": 1.447,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Tú. Rosi es de Rosario. Lo pone en tu anilla.",
+   "at": 28.807,
+   "dur": 2.483,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Mi anilla pone ROSALÍA. Pero vale. Me caso igual.",
+   "at": 31.47,
+   "dur": 2.693
   }
  ],
  "outro": {
-  "text": "¿Tú también te pierdes en las rotondas?",
-  "at": 36.63
+  "text": "¿Tú qué le habrías escrito en el tejado?",
+  "at": 34.543
  },
- "duration": 40.11
+ "duration": 37.81
 }
