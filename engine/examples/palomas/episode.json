@@ -1,159 +1,136 @@
 {
- "title": "La cámara escondida en la valla de la Rufina 📹",
+ "title": "Se vende la casa de lo alto de la cuesta… «con todo dentro» 🏚️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "rosi"
+  "mari",
+  "pepe",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Alguien ha escondido una cámara en el pueblo. Y nadie sabe para quién graba.",
+   "text": "En lo alto de la cuesta apareció un cartel. Y el pueblo no ha vuelto a dormir.",
    "at": 0.35,
-   "dur": 3.904
+   "dur": 4.053
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Lola... hay una cámara escondida en la valla de la Rufina.",
-   "at": 4.784,
-   "dur": 2.69,
-   "to": "lola",
+   "text": "Pepe... la casa de la Engracia se vende. Con todo dentro.",
+   "at": 4.933,
+   "dur": 2.578,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UNA CÁMARA!",
-    "over": "lola"
+    "text": "¡SE VENDE!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Eso es la tele. Vienen a buscarle novio a la Rufina.",
-   "at": 7.654,
-   "dur": 2.713,
-   "to": "rosi",
+   "text": "¿Con todo? ¿También con Anselmo, el marido?",
+   "at": 7.692,
+   "dur": 2.294,
+   "to": "mari",
    "bubble": {
-    "text": "¡NOVIO!",
-    "over": "rosi"
-   },
+    "text": "¿Y ANSELMO?",
+    "over": "mari"
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pone «con todo dentro». Y Anselmo lleva tres días sin salir.",
+   "at": 10.166,
+   "dur": 3.169,
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Qué novio ni qué novio. Es Hacienda, que vigila al alcalde.",
-   "at": 10.897,
-   "dur": 2.969,
-   "to": "paco",
+   "text": "Me han dicho que ya hay comprador. Uno de la capital.",
+   "at": 13.865,
+   "dur": 2.867,
+   "to": "mari",
    "bubble": {
-    "text": "¡HACIENDA!",
-    "over": "paco"
+    "text": "¡DE FUERA!",
+    "over": "mari"
    },
    "react": [
-    "paco"
+    "mari"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues la Rufina se ha peinado tres veces delante de la valla.",
-   "at": 14.046,
-   "dur": 3.172,
-   "react": [
-    "lola",
-    "rosi"
-   ]
+   "text": "Y que ha pedido que el marido se quede. Para regar los tomates.",
+   "at": 16.911,
+   "dur": 3.264
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¡Y el alcalde ha podado el seto para salir más guapo!",
-   "at": 17.399,
-   "dur": 2.771,
-   "bubble": {
-    "text": "¡QUÉ MORRO!",
-    "over": "lola"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Están grabando a todo el pueblo y nadie sabe para quién!!",
-   "at": 20.499,
-   "dur": 2.878,
+   "text": "¡¡Que la Engracia vende a Anselmo con la casa y la huerta!!",
+   "at": 20.505,
+   "dur": 2.954,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "text": "¡LO VENDE!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "mari",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa tarde, la Rufina colgó un cartel en la valla.",
-   "at": 23.557,
-   "dur": 2.684
+   "text": "Entonces se abrió la ventana. Y salió Anselmo. En pijama.",
+   "at": 23.638,
+   "dur": 3.179
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Dice: cámara para pillar al ladrón de mis higos.",
-   "at": 26.421,
-   "dur": 2.367,
+   "text": "Dice que el cartel lo ha puesto él. Que se van los dos a la playa.",
+   "at": 26.997,
+   "dur": 3.042,
    "bubble": {
-    "text": "¡HIGOS!",
-    "over": "paco"
+    "text": "¡SE FUGAN!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Lola... ¿tú no desayunas higos todas las mañanas?",
-   "at": 28.968,
-   "dur": 2.56,
-   "to": "lola",
-   "react": [
-    "paco"
-   ]
+   "text": "Ah... que el que vende es él. ¿Y entonces qué queda dentro?",
+   "at": 30.219,
+   "dur": 2.691
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues sí. Y ahora salgo en primer plano. Y despeinada.",
-   "at": 31.708,
-   "dur": 2.729,
-   "bubble": {
-    "text": "¡PILLADA!",
-    "over": "lola"
-   },
-   "react": [
-    "paco",
-    "rosi"
-   ]
+   "text": "Pues yo he hecho una oferta por Anselmo. La casa me da igual.",
+   "at": 33.09,
+   "dur": 3.467
   }
  ],
  "outro": {
-  "text": "¿Quién creías que había puesto la cámara?",
-  "at": 34.818
+  "text": "¿Tú comprarías una casa «con todo dentro»?",
+  "at": 36.937
  },
- "duration": 38.15
+ "duration": 40.48
 }
