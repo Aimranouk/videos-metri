@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del ático sube al tejado cada mañana… con una maleta 🧳",
+  "mood": "manana",
+  "barrio": "los-tejados",
+  "cast": ["carmen", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el edificio sabía lo del ático... hasta esta mañana."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni... Leandro, el del ático, sube al tejado cada mañana con una maleta.", "bubble": "¡UNA MALETA!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi, que Leandro se escapa por el tejado. Con todo su dinero.", "bubble": "¡SE ESCAPA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "¡Y su mujer creyéndose que trabaja en una oficina!"},
+    {"who": "carmen", "text": "Y hoy la maleta pesaba tanto que casi se cae del tejado.", "bubble": "¡PESABA!", "react": ["toni", "rosi"]},
+    {"who": "toni", "to": "carmen", "text": "Eso son lingotes, Carmen. O billetes. O las dos cosas."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Pues esa maleta la abro yo ahora mismo!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Rosi abre la maleta... y dentro hay cinco kilos de pan."},
+    {"who": "carmen", "to": "rosi", "text": "¡El pan de cada mañana! ¡Lo sube para nosotras!"},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Vale, lo confieso... me como mi parte. Y la vuestra.", "bubble": "¡CONFIESA!", "react": ["toni", "carmen"]},
+    {"who": "toni", "text": "O sea, que el ladrón no era Leandro... era la que quería abrir la maleta.", "bubble": "¡LADRONA!", "react": ["carmen"]}
+  ],
+  "outro": "¿Tú también te habrías comido el pan de las demás?"
+}
