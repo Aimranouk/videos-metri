@@ -1,148 +1,148 @@
 {
- "title": "El del ático sube al tejado cada mañana… con una maleta 🧳",
+ "title": "La señora del sombrero del parque",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "toni",
-  "rosi"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el edificio sabía lo del ático... hasta esta mañana.",
+   "text": "Lo que Paco descubrió en el banco del parque no se lo esperaba nadie.",
    "at": 0.35,
-   "dur": 3.221
+   "dur": 3.627
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni... Leandro, el del ático, sube al tejado cada mañana con una maleta.",
-   "at": 4.101,
-   "dur": 4.104,
-   "to": "toni",
+   "text": "Lola... don Celestino ya no viene solo al banco.",
+   "at": 4.507,
+   "dur": 2.495,
+   "to": "lola",
    "bubble": {
-    "text": "¡UNA MALETA!",
-    "over": "toni"
+    "text": "¡NO VIENE SOLO!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Ayer vino con una señora de sombrero. Y con una libreta.",
+   "at": 7.182,
+   "dur": 2.874,
+   "to": "paco"
+  },
+  {
+   "who": "mari",
    "mode": "whisper",
-   "text": "Rosi, que Leandro se escapa por el tejado. Con todo su dinero.",
-   "at": 8.735,
-   "dur": 3.268,
-   "to": "rosi",
+   "text": "Y nos señalan. A nosotras. Y apuntan cosas.",
+   "at": 10.586,
+   "dur": 2.231,
+   "to": "paco",
    "bubble": {
-    "text": "¡SE ESCAPA!",
-    "over": "rosi"
+    "text": "¡NOS APUNTAN!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "¡Y su mujer creyéndose que trabaja en una oficina!",
-   "at": 12.183,
-   "dur": 2.764,
-   "to": "toni"
+   "text": "Esto hay que investigarlo. Yo me escondo detrás de la farola.",
+   "at": 12.997,
+   "dur": 3.186
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Y hoy la maleta pesaba tanto que casi se cae del tejado.",
-   "at": 15.128,
-   "dur": 3.192,
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Les he oído decir: esta, la gordita, para el domingo.",
+   "at": 16.713,
+   "dur": 2.699,
+   "to": "mari",
    "bubble": {
-    "text": "¡PESABA!",
-    "over": "carmen"
+    "text": "¡EL DOMINGO!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Eso son lingotes, Carmen. O billetes. O las dos cosas.",
-   "at": 18.5,
-   "dur": 2.925,
-   "to": "carmen"
-  },
-  {
-   "who": "rosi",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Pues esa maleta la abro yo ahora mismo!!",
-   "at": 21.755,
-   "dur": 2.232,
+   "text": "¡¡Que nos quieren meter en un arroz!!",
+   "at": 19.742,
+   "dur": 1.466,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "text": "¡ARROZ!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "carmen"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Rosi abre la maleta... y dentro hay cinco kilos de pan.",
-   "at": 24.167,
-   "dur": 2.981
+   "text": "Paco siguió a la señora del sombrero. Y encontró un cartel.",
+   "at": 21.388,
+   "dur": 3.112
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "¡El pan de cada mañana! ¡Lo sube para nosotras!",
-   "at": 27.328,
-   "dur": 2.637,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Vale, lo confieso... me como mi parte. Y la vuestra.",
-   "at": 30.495,
-   "dur": 2.696,
-   "to": "carmen",
+   "text": "Concurso a la paloma más lustrosa del barrio. Inscrita: Lola.",
+   "at": 24.68,
+   "dur": 3.406,
+   "to": "lola",
    "bubble": {
-    "text": "¡CONFIESA!",
-    "over": "carmen"
+    "text": "¡CONCURSO!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "O sea, que el ladrón no era Leandro... era la que quería abrir la maleta.",
-   "at": 33.371,
-   "dur": 3.508,
-   "bubble": {
-    "text": "¡LADRONA!",
-    "over": "toni"
-   },
-   "react": [
-    "carmen"
-   ]
+   "text": "¿Yo? ¿La gordita? ¿Quién ha dicho gordita?",
+   "at": 28.266,
+   "dur": 1.962
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Tú misma. Pero el premio es un año de migas gratis.",
+   "at": 30.408,
+   "dur": 2.534,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues que me llamen gordita cuando quieran. Yo, al podio.",
+   "at": 33.122,
+   "dur": 2.819
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías comido el pan de las demás?",
-  "at": 37.259
+  "text": "¿Tú habrías dejado que Lola concursara?",
+  "at": 36.321
  },
- "duration": 41.08
+ "duration": 39.78
 }
