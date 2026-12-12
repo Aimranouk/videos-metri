@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El abuelo del 7ºC grita «¡HUNDIDO!» cada noche mirando al mar 🚢",
+  "mood": "noche",
+  "barrio": "apartamentos-playa",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en los apartamentos de la playa sabía lo del séptimo C. Hasta esta noche."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el abuelo del séptimo C grita en el balcón a medianoche.", "bubble": "¡A MEDIANOCHE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, grita «¡tocado!». En pleno diciembre. Y luego se ríe solo.", "bubble": "¡TOCADO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Y anoche gritó «¡hundido!». Mirando al mar, Paco. Mirando al mar."},
+    {"who": "paco", "text": "Ese hombre esconde algo. Un contrabandista jubilado, os lo digo yo."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que el abuelo del séptimo C ha hundido un barco en el puerto!!", "bubble": "¡HUNDIDO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Las tres se asoman. Y ven una tablet. Y a un niño desayunando cereales."},
+    {"who": "mari", "text": "Es su nieto. Vive en Australia. Allí ahora es por la mañana."},
+    {"who": "mari", "to": "lola", "text": "Juegan a hundir la flota. Cada noche. Antes de que el niño vaya al cole."},
+    {"who": "paco", "to": "mari", "text": "¿Y quién va ganando?"},
+    {"who": "lola", "text": "El niño. Normal. Llevo una semana posada en el papel del abuelo... tapándole los barcos."}
+  ],
+  "outro": "¿A qué jugarías tú con tu abuelo por videollamada?"
+}
