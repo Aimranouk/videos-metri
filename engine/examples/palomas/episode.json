@@ -1,141 +1,148 @@
 {
- "title": "La panadera busca «un hombre fuerte para esta noche» 💪",
+ "title": "El del ático sube al tejado cada mañana… con una maleta 🧳",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lo que oyó Mari en la alameda tiene al pueblo entero sin dormir.",
+   "text": "Nadie en el edificio sabía lo del ático... hasta esta mañana.",
    "at": 0.35,
-   "dur": 3.431
+   "dur": 3.221
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... la panadera busca un hombre fuerte para esta noche.",
-   "at": 4.311,
-   "dur": 2.665,
-   "to": "lola",
+   "text": "Toni... Leandro, el del ático, sube al tejado cada mañana con una maleta.",
+   "at": 4.101,
+   "dur": 4.104,
+   "to": "toni",
    "bubble": {
-    "text": "¡ESTA NOCHE!",
-    "over": "lola"
+    "text": "¡UNA MALETA!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco, que Asun deja al panadero por uno más fuerte.",
-   "at": 7.506,
-   "dur": 2.602,
-   "to": "paco",
+   "text": "Rosi, que Leandro se escapa por el tejado. Con todo su dinero.",
+   "at": 8.735,
+   "dur": 3.268,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LO DEJA!",
-    "over": "paco"
+    "text": "¡SE ESCAPA!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Más fuerte que Ramón? Si levanta sacos de harina con una mano.",
-   "at": 10.288,
-   "dur": 3.241,
-   "to": "lola"
+   "text": "¡Y su mujer creyéndose que trabaja en una oficina!",
+   "at": 12.183,
+   "dur": 2.764,
+   "to": "toni"
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Por eso. Dice que Ramón ya no tira como antes.",
-   "at": 13.708,
-   "dur": 2.533,
-   "to": "paco",
+   "text": "Y hoy la maleta pesaba tanto que casi se cae del tejado.",
+   "at": 15.128,
+   "dur": 3.192,
    "bubble": {
-    "text": "¡NO TIRA!",
-    "over": "paco"
+    "text": "¡PESABA!",
+    "over": "carmen"
    },
    "react": [
-    "mari",
-    "paco"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y ha colgado un papel en la iglesia. Pruebas a las nueve, en la plaza.",
-   "at": 16.421,
-   "dur": 3.425
+   "text": "Eso son lingotes, Carmen. O billetes. O las dos cosas.",
+   "at": 18.5,
+   "dur": 2.925,
+   "to": "carmen"
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡¿Pruebas?!! ¡¡Que se ha apuntado medio pueblo!!",
-   "at": 20.175,
-   "dur": 2.02,
+   "text": "¡¡Pues esa maleta la abro yo ahora mismo!!",
+   "at": 21.755,
+   "dur": 2.232,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "paco"
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las nueve, la plaza llena. Y Asun aparece... con una soga.",
-   "at": 22.376,
-   "dur": 3.2
+   "text": "Rosi abre la maleta... y dentro hay cinco kilos de pan.",
+   "at": 24.167,
+   "dur": 2.981
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Era para tirar de la soga contra el pueblo de al lado. Ramón tiene lumbago.",
-   "at": 25.756,
-   "dur": 3.712,
-   "to": "lola"
+   "text": "¡El pan de cada mañana! ¡Lo sube para nosotras!",
+   "at": 27.328,
+   "dur": 2.637,
+   "to": "rosi"
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Y a quién ha elegido al final?",
-   "at": 29.647,
-   "dur": 1.506,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "A don Anselmo, de noventa y dos. Tiró tanto que se trajo al otro pueblo.",
-   "at": 31.333,
-   "dur": 3.795,
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Vale, lo confieso... me como mi parte. Y la vuestra.",
+   "at": 30.495,
+   "dur": 2.696,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CAMPEÓN!",
-    "over": "paco"
+    "text": "¡CONFIESA!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "carmen"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "O sea, que el ladrón no era Leandro... era la que quería abrir la maleta.",
+   "at": 33.371,
+   "dur": 3.508,
+   "bubble": {
+    "text": "¡LADRONA!",
+    "over": "toni"
+   },
+   "react": [
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿A quién habrías elegido tú para tirar de la soga?",
-  "at": 35.507
+  "text": "¿Tú también te habrías comido el pan de las demás?",
+  "at": 37.259
  },
- "duration": 39.31
+ "duration": 41.08
 }
