@@ -1,138 +1,151 @@
 {
- "title": "Aparece «TE QUIERO, ROSARIO» escrito con tejas en el pueblo 🧱",
+ "title": "La frutera pone las mandarinas a 40 € el kilo 🍊",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "rosi",
-  "pepe"
+  "toni",
+  "carmen",
+  "mari"
  ],
  "set": "cable",
- "barrio": "tejados-pueblo",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esto solo se ve desde el cielo. Y las palomas lo vieron primero.",
+   "text": "Cuarenta euros. El kilo. De mandarinas. Y el mercado entero perdió la cabeza.",
    "at": 0.35,
-   "dur": 3.413
+   "dur": 4.267
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Rosi... en el tejado del ayuntamiento pone algo. Con tejas.",
-   "at": 4.293,
-   "dur": 2.941,
-   "to": "rosi",
+   "text": "Carmen... ¿has visto el cartel de la frutería de Asun?",
+   "at": 5.147,
+   "dur": 2.526,
+   "to": "carmen",
    "bubble": {
-    "text": "¿QUÉ PONE?",
-    "over": "rosi"
+    "text": "¡CUARENTA!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pone «TE QUIERO, ROSARIO». En letras de dos metros.",
-   "at": 7.414,
-   "dur": 2.656,
+   "text": "Cuarenta euros el kilo. Ni que fueran de oro.",
+   "at": 7.852,
+   "dur": 2.751,
    "bubble": {
-    "text": "¡ROSARIO!",
-    "over": "rosi"
+    "text": "¿DE ORO?",
+    "over": "carmen"
    }
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Rosario es la mujer del alcalde. Y el alcalde tiene vértigo.",
-   "at": 10.251,
-   "dur": 3.472,
+   "text": "Y nadie se las lleva. Las tiene ahí, brillando, como un tesoro.",
+   "at": 10.783,
+   "dur": 3.149,
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Entonces lo ha escrito otro. De noche. Teja a teja.",
-   "at": 14.252,
-   "dur": 2.667,
-   "to": "pepe",
+   "text": "Eso es que no quiere vender. Está cerrando el puesto.",
+   "at": 14.462,
+   "dur": 2.724,
+   "to": "mari",
    "bubble": {
-    "text": "OTRO",
-    "over": "pepe"
+    "text": "¡CIERRA!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Esta mañana faltaban tejas en la casa del cartero...",
-   "at": 17.1,
-   "dur": 2.918
+   "text": "Y ayer el pescadero le trajo flores. Y una maleta.",
+   "at": 17.366,
+   "dur": 2.886,
+   "bubble": {
+    "text": "¡MALETA!",
+    "over": "carmen"
+   },
+   "react": [
+    "toni",
+    "mari"
+   ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡El cartero le escribe cartas de amor a la alcaldesa en el tejado!!",
-   "at": 20.348,
-   "dur": 3.175,
+   "text": "¡¡Asun traspasa la frutería y se fuga con el pescadero!!",
+   "at": 20.582,
+   "dur": 2.858,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "lola"
+    "over": "toni"
    },
    "react": [
-    "rosi",
-    "pepe"
+    "carmen",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "narrador",
    "mode": "normal",
-   "text": "No ha sido el cartero. He sido yo. Pico a pico. Tres noches.",
-   "at": 23.703,
-   "dur": 3.297,
+   "text": "A la mañana siguiente, Asun abrió el puesto como siempre.",
+   "at": 23.62,
+   "dur": 3.072
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Las mandarinas no se venden. Son de plástico. De adorno.",
+   "at": 26.872,
+   "dur": 3.255,
    "bubble": {
-    "text": "¿TÚ?",
-    "over": "pepe"
+    "text": "¿PLÁSTICO?",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "rosi"
+    "toni"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y quién es Rosario, Pepe?",
-   "at": 27.179,
-   "dur": 1.447,
-   "to": "pepe"
+   "text": "Y la maleta es del pescadero. Se va de crucero. Con su madre.",
+   "at": 30.307,
+   "dur": 3.505
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Tú. Rosi es de Rosario. Lo pone en tu anilla.",
-   "at": 28.807,
-   "dur": 2.483,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Mi anilla pone ROSALÍA. Pero vale. Me caso igual.",
-   "at": 31.47,
-   "dur": 2.693
+   "text": "Pues yo llevo tres días picoteando una. Ya decía yo que estaba dura.",
+   "at": 33.992,
+   "dur": 3.709,
+   "bubble": {
+    "text": "¡DURA!",
+    "over": "mari"
+   },
+   "react": [
+    "toni",
+    "carmen"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú qué le habrías escrito en el tejado?",
-  "at": 34.543
+  "text": "¿Tú habrías pagado cuarenta euros?",
+  "at": 38.082
  },
- "duration": 37.81
+ "duration": 41.32
 }
