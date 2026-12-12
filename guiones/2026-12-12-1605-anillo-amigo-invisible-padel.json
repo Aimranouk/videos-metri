@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Un anillo en el amigo invisible del pádel… y nadie confiesa 🎾",
+  "group": "Pádel de los jueves 🎾",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nati", "color": "#d9480f", "voz": "chica"},
+    {"name": "Marcos", "color": "#5f3dc4", "voz": "chico"},
+    {"name": "Puri", "color": "#2b8a3e", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, diez y cuarto de la noche. Cena del amigo invisible del pádel."},
+    {"who": "Nati", "text": "Chicas... y Marcos. En mi amigo invisible había un ANILLO."},
+    {"who": "Puri", "text": "¿Un anillo de verdad? ¿Con piedrecita y todo?", "react": ["Marcos"]},
+    {"who": "Nati", "text": "Con piedrecita y una nota: «¿Quieres pasar todos los jueves conmigo?»"},
+    {"who": "Marcos", "text": "Yo no he sido, que conste. Yo regalé unos calcetines."},
+    {"who": "Puri", "text": "Pues Marcos lleva toda la cena rojo como un tomate. Yo lo digo."},
+    {"who": "Nati", "mode": "deleted", "text": "Marcos, si eres tú, dímelo por privado."},
+    {"who": "Marcos", "mode": "shout", "text": "¡¡Que no he sido yo, Nati, que lo he leído!!", "react": ["Nati"]},
+    {"who": "Puri", "text": "Vale, confieso. Me equivoqué de bolsa. El anillo era para Anselmo, el monitor.", "react": ["Nati", "Marcos"]},
+    {"who": "Nati", "text": "¡¿Puri?! ¿Y entonces qué le ha tocado a Anselmo?"},
+    {"who": "Marcos", "text": "Mis calcetines. Y una nota de Puri."},
+    {"who": "Puri", "text": "Y ha dicho que sí. Nos casamos en el club en primavera."}
+  ],
+  "outro": "¿Quién creías que había regalado el anillo?"
+}
