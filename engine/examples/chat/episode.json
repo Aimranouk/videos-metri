@@ -1,5 +1,5 @@
 {
- "title": "El piso de la playa gasta agua todo noviembre… y no va nadie 🏖️",
+ "title": "Un anillo en el amigo invisible del pádel… y nadie confiesa 🎾",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, diez de la noche. Llega la factura del agua del piso de la playa.",
+   "text": "Jueves, diez y cuarto de la noche. Cena del amigo invisible del pádel.",
    "at": 0.35,
-   "dur": 3.947
+   "dur": 3.912
   },
   {
-   "who": "Begoña",
+   "who": "Nati",
    "mode": "normal",
-   "text": "¿Por qué el piso de la playa ha gastado agua todo noviembre?",
-   "at": 5.027,
-   "dur": 3.157
+   "text": "Chicas... y Marcos. En mi amigo invisible había un ANILLO.",
+   "at": 4.992,
+   "dur": 2.979
   },
   {
-   "who": "Iker",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Yo no piso por allí desde agosto. Será una fuga.",
-   "at": 8.914,
-   "dur": 2.709
-  },
-  {
-   "who": "Begoña",
-   "mode": "normal",
-   "text": "Una fuga que tiende toallas. La vecina ve luz cada noche.",
-   "at": 12.353,
-   "dur": 3.307
-  },
-  {
-   "who": "Iker",
-   "mode": "normal",
-   "text": "Pues será tu ex, Bego. Que nunca devolvió la llave.",
-   "at": 16.389,
-   "dur": 2.88,
+   "text": "¿Un anillo de verdad? ¿Con piedrecita y todo?",
+   "at": 8.701,
+   "dur": 2.488,
    "react": [
-    "Begoña"
+    "Marcos"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Nati",
    "mode": "normal",
-   "text": "¿Mi ex? ¡Si tú te llevaste la de repuesto para ir a pescar!",
-   "at": 19.999,
-   "dur": 2.944
+   "text": "Con piedrecita y una nota: «¿Quieres pasar todos los jueves conmigo?»",
+   "at": 11.918,
+   "dur": 3.544
   },
   {
-   "who": "Iker",
-   "mode": "shout",
-   "text": "¡¡Hay alguien viviendo en el piso de papá y nadie hace nada!!",
-   "at": 23.823,
-   "dur": 2.987,
-   "react": [
-    "Begoña"
-   ]
+   "who": "Marcos",
+   "mode": "normal",
+   "text": "Yo no he sido, que conste. Yo regalé unos calcetines.",
+   "at": 16.192,
+   "dur": 2.889
   },
   {
-   "who": "Mamá Lourdes",
+   "who": "Puri",
+   "mode": "normal",
+   "text": "Pues Marcos lleva toda la cena rojo como un tomate. Yo lo digo.",
+   "at": 19.811,
+   "dur": 3.959
+  },
+  {
+   "who": "Nati",
    "mode": "deleted",
-   "text": "Hijos, os lo iba a contar en Navidad.",
-   "at": 27.54,
-   "dur": 2.07
+   "text": "Marcos, si eres tú, dímelo por privado.",
+   "at": 24.5,
+   "dur": 2.093
   },
   {
-   "who": "Begoña",
-   "mode": "normal",
-   "text": "Mamá, que lo hemos leído. ¿Qué nos ibas a contar?",
-   "at": 30.34,
-   "dur": 2.407
-  },
-  {
-   "who": "Mamá Lourdes",
-   "mode": "normal",
-   "text": "Que doy cursos de paella a turistas. Doce por tanda. Lleno hasta marzo.",
-   "at": 33.476,
-   "dur": 4.224,
+   "who": "Marcos",
+   "mode": "shout",
+   "text": "¡¡Que no he sido yo, Nati, que lo he leído!!",
+   "at": 27.473,
+   "dur": 1.864,
    "react": [
-    "Iker",
-    "Begoña"
+    "Nati"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Puri",
    "mode": "normal",
-   "text": "¿Paellas Lourdes? ¡Si le puse una estrella por el arroz pasado!",
-   "at": 38.431,
-   "dur": 3.413
+   "text": "Vale, confieso. Me equivoqué de bolsa. El anillo era para Anselmo, el monitor.",
+   "at": 30.067,
+   "dur": 4.611,
+   "react": [
+    "Nati",
+    "Marcos"
+   ]
   },
   {
-   "who": "Mamá Lourdes",
+   "who": "Nati",
    "mode": "normal",
-   "text": "Ya lo sé, hijo. Por eso en Nochebuena la paella la haces tú.",
-   "at": 42.574,
-   "dur": 3.376
+   "text": "¡¿Puri?! ¿Y entonces qué le ha tocado a Anselmo?",
+   "at": 35.408,
+   "dur": 2.147
+  },
+  {
+   "who": "Marcos",
+   "mode": "normal",
+   "text": "Mis calcetines. Y una nota de Puri.",
+   "at": 38.285,
+   "dur": 1.923
+  },
+  {
+   "who": "Puri",
+   "mode": "normal",
+   "text": "Y ha dicho que sí. Nos casamos en el club en primavera.",
+   "at": 40.938,
+   "dur": 3.331
   }
  ],
  "outro": {
-  "text": "¿Quién creías que estaba viviendo en el piso?",
-  "at": 46.33
+  "text": "¿Quién creías que había regalado el anillo?",
+  "at": 44.649
  },
- "duration": 49.92,
- "group": "Hermanos Lozano + Mamá 🏖️",
- "theme": "menta",
+ "duration": 48.15,
+ "group": "Pádel de los jueves 🎾",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Nati",
+   "color": "#d9480f",
+   "voz": "chica"
   },
   {
-   "name": "Iker",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Marcos",
+   "color": "#5f3dc4",
+   "voz": "chico"
   },
   {
-   "name": "Mamá Lourdes",
-   "color": "#1f8f6a",
+   "name": "Puri",
+   "color": "#2b8a3e",
    "voz": "abuela"
   }
  ]
