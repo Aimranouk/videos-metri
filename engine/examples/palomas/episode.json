@@ -1,116 +1,131 @@
 {
- "title": "El maniquí de la sastrería se mueve cada noche… y guiña 👔",
+ "title": "La farera alquila el faro «por horas»… y suben parejas 🗼",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "lola",
-  "paco"
+  "mari",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El maniquí de la sastrería de la calle Mayor no está quieto. Y hay pruebas.",
+   "text": "Esta mañana la farera colgó un cartel. Y el pueblo no ha vuelto a dormir.",
    "at": 0.35,
-   "dur": 3.831
+   "dur": 3.925
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Lola... cada mañana amanece con otro traje. Y otra postura.",
-   "at": 4.711,
-   "dur": 3.122,
-   "to": "lola",
+   "text": "Rosi... pone «Se alquila el faro. Por horas».",
+   "at": 4.805,
+   "dur": 1.91,
+   "to": "rosi",
    "bubble": {
-    "text": "¿OTRA POSTURA?",
-    "over": "lola"
+    "text": "¡¿POR HORAS?!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Paco, dicen que ayer saludó a la del estanco. Con la mano.",
-   "at": 8.363,
-   "dur": 2.825,
-   "to": "paco",
+   "text": "Pepe, por horas solo alquilan las parejitas. El faro es ahora un nidito.",
+   "at": 7.245,
+   "dur": 3.88,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SALUDÓ!",
-    "over": "paco"
+    "text": "¡UN NIDITO!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y que por la noche se rasca la nariz. Lo vi yo desde el cable.",
-   "at": 11.368,
-   "dur": 3.256,
-   "to": "toni"
+   "text": "Y a las seis ha subido el del ultramarinos. Con una cesta y dos copas.",
+   "at": 11.305,
+   "dur": 3.912,
+   "to": "mari"
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Esto hay que investigarlo. Esta noche, guardia en el cable. Los tres.",
-   "at": 14.804,
-   "dur": 3.517
+   "text": "Y detrás, la de la mercería. Con pintalabios nuevo. ¡Nuevo!",
+   "at": 15.397,
+   "dur": 2.986
+  },
+  {
+   "who": "rosi",
+   "mode": "shout",
+   "text": "¡¡Que el del ultramarinos y la de la mercería se ven en el faro!!",
+   "at": 18.712,
+   "dur": 2.957,
+   "bubble": {
+    "text": "¡ESCÁNDALO!",
+    "over": "rosi"
+   },
+   "react": [
+    "mari",
+    "pepe"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres de la madrugada. El maniquí abre la boca... y bosteza.",
-   "at": 18.5,
-   "dur": 3.029
+   "text": "Entonces Pepe se pone colorado. Muy colorado. Hasta la gorra.",
+   "at": 21.849,
+   "dur": 3.477
   },
   {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Que no es un maniquí!! ¡¡Es don Ramón, el sastre!!",
-   "at": 21.86,
-   "dur": 2.251,
-   "bubble": {
-    "text": "¡DON RAMÓN!",
-    "over": "toni"
-   },
-   "react": [
-    "lola",
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "La tienda de enfrente le robó el maniquí. Y no tiene para otro.",
-   "at": 24.291,
-   "dur": 3.248,
-   "to": "lola"
+   "text": "Vale... lo confieso. El cartel lo escribí yo. Con el pico.",
+   "at": 25.506,
+   "dur": 3.19
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y desde que posa él, vende el doble. La gente compra por pena.",
-   "at": 27.719,
-   "dur": 3.295
+   "text": "Ponía «por horas, para ver el amanecer». Pero me cansé a la mitad.",
+   "at": 28.876,
+   "dur": 3.486,
+   "to": "rosi"
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues esta mañana le he guiñado un ojo. Y me ha guiñado. Estamos saliendo.",
-   "at": 31.194,
-   "dur": 3.569
+   "text": "¿Y la pareja de las copas, listo?",
+   "at": 32.542,
+   "dur": 1.704,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Casados desde hace cuarenta años. Hoy es su aniversario.",
+   "at": 34.427,
+   "dur": 3.255
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues apúntame a las siete. Desde arriba se ven todos los balcones del pueblo.",
+   "at": 37.862,
+   "dur": 4.145
   }
  ],
  "outro": {
-  "text": "¿Tú habrías aguantado de pie toda la noche?",
-  "at": 35.143
+  "text": "¿Tú para qué alquilarías el faro una hora?",
+  "at": 42.387
  },
- "duration": 38.69
+ "duration": 45.76
 }
