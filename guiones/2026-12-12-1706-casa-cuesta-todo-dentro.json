@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Se vende la casa de lo alto de la cuesta… «con todo dentro» 🏚️",
+  "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["mari", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En lo alto de la cuesta apareció un cartel. Y el pueblo no ha vuelto a dormir."},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pepe... la casa de la Engracia se vende. Con todo dentro.", "bubble": "¡SE VENDE!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "text": "¿Con todo? ¿También con Anselmo, el marido?", "bubble": "¿Y ANSELMO?"},
+    {"who": "mari", "text": "Pone «con todo dentro». Y Anselmo lleva tres días sin salir.", "react": ["carmen"]},
+    {"who": "carmen", "to": "mari", "mode": "whisper", "text": "Me han dicho que ya hay comprador. Uno de la capital.", "bubble": "¡DE FUERA!", "react": ["mari"]},
+    {"who": "pepe", "text": "Y que ha pedido que el marido se quede. Para regar los tomates."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que la Engracia vende a Anselmo con la casa y la huerta!!", "bubble": "¡LO VENDE!", "react": ["mari", "pepe"]},
+    {"who": "narrador", "text": "Entonces se abrió la ventana. Y salió Anselmo. En pijama."},
+    {"who": "mari", "text": "Dice que el cartel lo ha puesto él. Que se van los dos a la playa.", "bubble": "¡SE FUGAN!", "react": ["carmen"]},
+    {"who": "pepe", "text": "Ah... que el que vende es él. ¿Y entonces qué queda dentro?"},
+    {"who": "carmen", "text": "Pues yo he hecho una oferta por Anselmo. La casa me da igual."}
+  ],
+  "outro": "¿Tú comprarías una casa «con todo dentro»?"
+}
