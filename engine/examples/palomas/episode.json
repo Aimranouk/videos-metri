@@ -1,131 +1,124 @@
 {
- "title": "La farera alquila el faro «por horas»… y suben parejas 🗼",
+ "title": "El abuelo del 7ºC grita «¡HUNDIDO!» cada noche mirando al mar 🚢",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "mari",
-  "rosi",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana la farera colgó un cartel. Y el pueblo no ha vuelto a dormir.",
+   "text": "Nadie en los apartamentos de la playa sabía lo del séptimo C. Hasta esta noche.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 4.432
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... pone «Se alquila el faro. Por horas».",
-   "at": 4.805,
-   "dur": 1.91,
-   "to": "rosi",
+   "text": "Lola... el abuelo del séptimo C grita en el balcón a medianoche.",
+   "at": 5.312,
+   "dur": 3.196,
+   "to": "lola",
    "bubble": {
-    "text": "¡¿POR HORAS?!",
-    "over": "rosi"
+    "text": "¡A MEDIANOCHE!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe, por horas solo alquilan las parejitas. El faro es ahora un nidito.",
-   "at": 7.245,
-   "dur": 3.88,
-   "to": "pepe",
+   "text": "Mari, grita «¡tocado!». En pleno diciembre. Y luego se ríe solo.",
+   "at": 9.038,
+   "dur": 3.267,
+   "to": "mari",
    "bubble": {
-    "text": "¡UN NIDITO!",
-    "over": "pepe"
+    "text": "¡TOCADO!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Y a las seis ha subido el del ultramarinos. Con una cesta y dos copas.",
-   "at": 11.305,
-   "dur": 3.912,
-   "to": "mari"
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Y detrás, la de la mercería. Con pintalabios nuevo. ¡Nuevo!",
-   "at": 15.397,
-   "dur": 2.986
+   "text": "Y anoche gritó «¡hundido!». Mirando al mar, Paco. Mirando al mar.",
+   "at": 12.485,
+   "dur": 3.039,
+   "to": "paco"
   },
   {
-   "who": "rosi",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Ese hombre esconde algo. Un contrabandista jubilado, os lo digo yo.",
+   "at": 15.704,
+   "dur": 3.694
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que el del ultramarinos y la de la mercería se ven en el faro!!",
-   "at": 18.712,
-   "dur": 2.957,
+   "text": "¡¡Que el abuelo del séptimo C ha hundido un barco en el puerto!!",
+   "at": 19.728,
+   "dur": 2.811,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "text": "¡HUNDIDO!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "pepe"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Pepe se pone colorado. Muy colorado. Hasta la gorra.",
-   "at": 21.849,
-   "dur": 3.477
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Vale... lo confieso. El cartel lo escribí yo. Con el pico.",
-   "at": 25.506,
-   "dur": 3.19
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Ponía «por horas, para ver el amanecer». Pero me cansé a la mitad.",
-   "at": 28.876,
-   "dur": 3.486,
-   "to": "rosi"
+   "text": "Las tres se asoman. Y ven una tablet. Y a un niño desayunando cereales.",
+   "at": 22.718,
+   "dur": 3.968
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Y la pareja de las copas, listo?",
-   "at": 32.542,
-   "dur": 1.704,
-   "to": "pepe"
+   "text": "Es su nieto. Vive en Australia. Allí ahora es por la mañana.",
+   "at": 26.866,
+   "dur": 2.787
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Casados desde hace cuarenta años. Hoy es su aniversario.",
-   "at": 34.427,
-   "dur": 3.255
+   "text": "Juegan a hundir la flota. Cada noche. Antes de que el niño vaya al cole.",
+   "at": 29.834,
+   "dur": 3.513,
+   "to": "lola"
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues apúntame a las siete. Desde arriba se ven todos los balcones del pueblo.",
-   "at": 37.862,
-   "dur": 4.145
+   "text": "¿Y quién va ganando?",
+   "at": 33.527,
+   "dur": 1.184,
+   "to": "mari"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "El niño. Normal. Llevo una semana posada en el papel del abuelo... tapándole los barcos.",
+   "at": 34.891,
+   "dur": 4.641
   }
  ],
  "outro": {
-  "text": "¿Tú para qué alquilarías el faro una hora?",
-  "at": 42.387
+  "text": "¿A qué jugarías tú con tu abuelo por videollamada?",
+  "at": 39.913
  },
- "duration": 45.76
+ "duration": 43.78
 }
