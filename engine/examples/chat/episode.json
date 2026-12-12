@@ -1,5 +1,5 @@
 {
- "title": "Alguien riega los geranios de Amalia cada noche… en un tercero 🌺",
+ "title": "El míster ficha a «alguien muy especial» para el alevín ⚽",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ocho de la mañana. Amalia escribe en el grupo del portal. Y nadie desayuna.",
+   "text": "Viernes, diez de la noche. El entrenador escribe en el grupo de padres. Y se lía.",
    "at": 0.35,
-   "dur": 4.031
+   "dur": 4.181
   },
   {
-   "who": "Amalia",
+   "who": "Míster Toño",
    "mode": "normal",
-   "text": "Alguien me riega los geranios cada noche. Y vivo en un tercero.",
-   "at": 5.111,
-   "dur": 3.65
+   "text": "Familias, mañana juega alguien muy especial. Lo he fichado yo.",
+   "at": 5.261,
+   "dur": 3.533
   },
   {
-   "who": "Dani",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Amalia, eso es imposible. Por fuera no hay escalera ni nada.",
-   "at": 9.491,
-   "dur": 3.212
+   "text": "¿Un fichaje en alevines? ¿Y a quién sentáis? A mi Izan no, ¿eh?",
+   "at": 9.524,
+   "dur": 3.007
   },
   {
-   "who": "Rocío",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Pues yo anoche oí ruido en la fachada. Como un goteo. A las tres.",
-   "at": 13.433,
-   "dur": 3.477
+   "text": "Me han dicho que viene de fuera. Que es una estrella.",
+   "at": 13.26,
+   "dur": 2.699
   },
   {
-   "who": "Dani",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Eso es un admirador secreto. Uno que escala. Con regadera.",
-   "at": 17.64,
-   "dur": 3.186
+   "text": "Pues a mí me han dicho que es el hijo secreto del míster.",
+   "at": 16.69,
+   "dur": 2.852
   },
   {
-   "who": "Amalia",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "A mi edad, un novio escalador. Lo que me faltaba.",
-   "at": 21.556,
-   "dur": 2.881
+   "text": "¿Hijo secreto? Toño, aclara eso ya, que te veo en línea.",
+   "at": 20.271,
+   "dur": 2.923
   },
   {
-   "who": "Rocío",
+   "who": "Óscar",
    "mode": "shout",
-   "text": "¡¡ESTOY EN LA CALLE!! ¡¡CAE AGUA DEL CUARTO Y HAY ALGUIEN EN EL BALCÓN!!",
-   "at": 25.317,
-   "dur": 3.243,
+   "text": "¡¡LO ESTOY VIENDO CALENTAR EN EL CAMPO Y LLEVA RULOS!!",
+   "at": 24.074,
+   "dur": 2.687,
    "react": [
-    "Amalia"
+    "Vanesa",
+    "Pili"
    ]
+  },
+  {
+   "who": "Míster Toño",
+   "mode": "deleted",
+   "text": "Es que es un poquito mayor que los niños.",
+   "at": 27.491,
+   "dur": 2.283
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un minuto después, alguien que nunca escribe en el grupo, escribe.",
-   "at": 28.74,
-   "dur": 3.371
+   "text": "Sábado, minuto noventa. Empate a cero. Sale el fichaje.",
+   "at": 29.954,
+   "dur": 3.131
   },
   {
-   "who": "Teodoro",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Buenas. Soy Teodoro, el del cuarto. Yo no riego nada.",
-   "at": 32.841,
-   "dur": 3.103
+   "text": "Es su madre. Setenta y ocho años. Y ha metido un gol de chilena.",
+   "at": 33.815,
+   "dur": 3.299
   },
   {
-   "who": "Teodoro",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Es mi lavadora, que pierde agua. Y yo tiendo de madrugada.",
-   "at": 36.674,
-   "dur": 3.444
+   "text": "Y luego me ha firmado un autógrafo en el bocadillo.",
+   "at": 37.844,
+   "dur": 2.667
   },
   {
-   "who": "Amalia",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Pues mis geranios no han estado tan bonitos en la vida.",
-   "at": 40.848,
-   "dur": 3.256
-  },
-  {
-   "who": "Amalia",
-   "mode": "normal",
-   "text": "Teodoro, no la arregle. Y el domingo baje a comer, que le debo una.",
-   "at": 44.833,
-   "dur": 3.872
+   "text": "Toño, que se quede. Y que mi Izan le lleve la bolsa.",
+   "at": 41.24,
+   "dur": 2.645
   }
  ],
  "outro": {
-  "text": "¿Tú arreglarías la lavadora?",
-  "at": 49.085
+  "text": "¿Tú la ficharías?",
+  "at": 44.265
  },
- "duration": 51.93,
- "group": "Comunidad Almendro 14",
- "theme": "menta",
+ "duration": 47.07,
+ "group": "Alevín B · Familias ⚽",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Amalia",
-   "color": "#c2410c",
-   "voz": "abuela"
+   "name": "Míster Toño",
+   "color": "#0f766e",
+   "voz": "hombre"
   },
   {
-   "name": "Dani",
-   "color": "#2563eb",
-   "voz": "chico"
-  },
-  {
-   "name": "Rocío",
-   "color": "#9333ea",
+   "name": "Vanesa",
+   "color": "#db2777",
    "voz": "mujer"
   },
   {
-   "name": "Teodoro",
-   "color": "#15803d",
-   "voz": "abuelo"
+   "name": "Óscar",
+   "color": "#1d4ed8",
+   "voz": "chico"
+  },
+  {
+   "name": "Pili",
+   "color": "#b45309",
+   "voz": "chica"
   }
  ]
 }
