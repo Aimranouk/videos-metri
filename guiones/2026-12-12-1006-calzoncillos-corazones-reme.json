@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Aparecen calzoncillos de corazones en el tendedero de Reme ❤️",
+  "group": "Patio de luces · Bloque 5 👕",
+  "theme": "noche",
+  "members": [
+    {"name": "Leire", "color": "#e0457a", "voz": "chica"},
+    {"name": "Ángel", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Reme", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, siete y doce de la mañana. Algo raro cuelga en el patio de luces."},
+    {"who": "Leire", "text": "¿De quién son los calzoncillos de corazones del tendedero del segundo?"},
+    {"who": "Ángel", "text": "¿Del segundo? Ahí vive Reme. Sola. Desde hace veinte años."},
+    {"who": "Leire", "text": "Pues aparecen cada martes. Recién lavados. Y con suavizante."},
+    {"who": "Ángel", "text": "Reme... ¿usted tiene visitas los lunes por la noche?", "react": ["Leire"]},
+    {"who": "Reme", "text": "Los lunes veo la novela. Lo que pase después es cosa mía."},
+    {"who": "Leire", "mode": "shout", "text": "¡¡Reme tiene novio y nadie del bloque lo sabía!!", "react": ["Ángel"]},
+    {"who": "Ángel", "mode": "deleted", "text": "Igual es el del butano, que siempre sube silbando."},
+    {"who": "Leire", "text": "He dejado el móvil grabando el patio toda la noche."},
+    {"who": "Leire", "text": "A las tres sale una mano. La de Reme. Y los tiende. Sola.", "react": ["Ángel"]},
+    {"who": "Reme", "text": "Hija, sin novio inventado nadie me invitaba a la cena del bloque."},
+    {"who": "Reme", "text": "Y ya que lo sabéis... ¿alguien me presta unos de cuadros? El martes cambio de novio."}
+  ],
+  "outro": "¿Tú también te inventarías un novio?"
+}
