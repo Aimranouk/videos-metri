@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Alguien se come los tápers de la oficina 🥘",
+  "group": "Oficina Planta 4 ☕",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Fermín", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Lucía", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, nueve y cuarto. Alguien escribe en el grupo de la oficina. Y arde."},
+    {"who": "Nuria", "text": "¿Quién se ha comido mis lentejas? Ponía NURIA en la tapa. Con rotulador."},
+    {"who": "Fermín", "text": "Yo no. Pero a mí me faltan dos yogures desde el jueves."},
+    {"who": "Lucía", "text": "Y a mí la tortilla de mi madre. Entera. Con cebolla y todo.", "react": ["Nuria"]},
+    {"who": "Nuria", "text": "Hay un ladrón en la planta cuatro. Y come mejor que nosotros."},
+    {"who": "Fermín", "text": "El nuevo de informática sale de la cocina siempre masticando. Siempre."},
+    {"who": "Fermín", "mode": "deleted", "text": "Y lleva una cuchara en el bolsillo de la camisa."},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡LO HE PILLADO!! ¡¡ESTÁ EN LA SALA DE REUNIONES CON MI TORTILLA!!", "react": ["Nuria", "Fermín"]},
+    {"who": "narrador", "text": "Nuria entra en la sala de reuniones dispuesta a todo. Diez minutos después, escribe."},
+    {"who": "Nuria", "text": "Chicos... el nuevo no es de informática. Es el inspector de sanidad."},
+    {"who": "Nuria", "text": "Ha probado toda la nevera. Y nos cierra la cocina por guarra."},
+    {"who": "Lucía", "text": "¿Y mi tortilla?"},
+    {"who": "Nuria", "text": "Dice que es lo único que aprueba. Se la lleva como prueba. Y la receta."}
+  ],
+  "outro": "¿Tú también marcas tu táper con rotulador?"
+}
