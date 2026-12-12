@@ -1,136 +1,116 @@
 {
- "title": "Se vende la casa de lo alto de la cuesta… «con todo dentro» 🏚️",
+ "title": "El maniquí de la sastrería se mueve cada noche… y guiña 👔",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "mari",
-  "pepe",
-  "carmen"
+  "toni",
+  "lola",
+  "paco"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En lo alto de la cuesta apareció un cartel. Y el pueblo no ha vuelto a dormir.",
+   "text": "El maniquí de la sastrería de la calle Mayor no está quieto. Y hay pruebas.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 3.831
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Pepe... la casa de la Engracia se vende. Con todo dentro.",
-   "at": 4.933,
-   "dur": 2.578,
-   "to": "pepe",
+   "text": "Lola... cada mañana amanece con otro traje. Y otra postura.",
+   "at": 4.711,
+   "dur": 3.122,
+   "to": "lola",
    "bubble": {
-    "text": "¡SE VENDE!",
-    "over": "pepe"
+    "text": "¿OTRA POSTURA?",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Con todo? ¿También con Anselmo, el marido?",
-   "at": 7.692,
-   "dur": 2.294,
-   "to": "mari",
-   "bubble": {
-    "text": "¿Y ANSELMO?",
-    "over": "mari"
-   }
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Pone «con todo dentro». Y Anselmo lleva tres días sin salir.",
-   "at": 10.166,
-   "dur": 3.169,
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Me han dicho que ya hay comprador. Uno de la capital.",
-   "at": 13.865,
-   "dur": 2.867,
-   "to": "mari",
+   "text": "Paco, dicen que ayer saludó a la del estanco. Con la mano.",
+   "at": 8.363,
+   "dur": 2.825,
+   "to": "paco",
    "bubble": {
-    "text": "¡DE FUERA!",
-    "over": "mari"
+    "text": "¡SALUDÓ!",
+    "over": "paco"
    },
    "react": [
-    "mari"
+    "paco"
    ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y que ha pedido que el marido se quede. Para regar los tomates.",
-   "at": 16.911,
-   "dur": 3.264
+   "text": "Y que por la noche se rasca la nariz. Lo vi yo desde el cable.",
+   "at": 11.368,
+   "dur": 3.256,
+   "to": "toni"
   },
   {
-   "who": "carmen",
-   "mode": "shout",
-   "text": "¡¡Que la Engracia vende a Anselmo con la casa y la huerta!!",
-   "at": 20.505,
-   "dur": 2.954,
-   "bubble": {
-    "text": "¡LO VENDE!",
-    "over": "carmen"
-   },
-   "react": [
-    "mari",
-    "pepe"
-   ]
+   "who": "lola",
+   "mode": "normal",
+   "text": "Esto hay que investigarlo. Esta noche, guardia en el cable. Los tres.",
+   "at": 14.804,
+   "dur": 3.517
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces se abrió la ventana. Y salió Anselmo. En pijama.",
-   "at": 23.638,
-   "dur": 3.179
+   "text": "Tres de la madrugada. El maniquí abre la boca... y bosteza.",
+   "at": 18.5,
+   "dur": 3.029
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Dice que el cartel lo ha puesto él. Que se van los dos a la playa.",
-   "at": 26.997,
-   "dur": 3.042,
+   "who": "toni",
+   "mode": "shout",
+   "text": "¡¡Que no es un maniquí!! ¡¡Es don Ramón, el sastre!!",
+   "at": 21.86,
+   "dur": 2.251,
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "mari"
+    "text": "¡DON RAMÓN!",
+    "over": "toni"
    },
    "react": [
-    "carmen"
+    "lola",
+    "paco"
    ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Ah... que el que vende es él. ¿Y entonces qué queda dentro?",
-   "at": 30.219,
-   "dur": 2.691
+   "text": "La tienda de enfrente le robó el maniquí. Y no tiene para otro.",
+   "at": 24.291,
+   "dur": 3.248,
+   "to": "lola"
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues yo he hecho una oferta por Anselmo. La casa me da igual.",
-   "at": 33.09,
-   "dur": 3.467
+   "text": "Y desde que posa él, vende el doble. La gente compra por pena.",
+   "at": 27.719,
+   "dur": 3.295
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Pues esta mañana le he guiñado un ojo. Y me ha guiñado. Estamos saliendo.",
+   "at": 31.194,
+   "dur": 3.569
   }
  ],
  "outro": {
-  "text": "¿Tú comprarías una casa «con todo dentro»?",
-  "at": 36.937
+  "text": "¿Tú habrías aguantado de pie toda la noche?",
+  "at": 35.143
  },
- "duration": 40.48
+ "duration": 38.69
 }
