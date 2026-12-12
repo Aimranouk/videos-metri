@@ -1,146 +1,156 @@
 {
- "title": "El del segundo ensaya en el balcón: «Llevo años mirándote…» 🌇",
+ "title": "El coche rojo que da 40 vueltas a la rotonda cada noche",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "pepe",
-  "lola"
+  "paco",
+  "mari",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lo que don Fermín ensaya cada tarde en el balcón tiene al casco antiguo en vilo.",
+   "text": "Cada noche, a las tres, un coche rojo da cuarenta vueltas a esta rotonda.",
    "at": 0.35,
-   "dur": 4.295
+   "dur": 4.181
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Lola... Fermín sale al balcón y dice: llevo años mirándote.",
-   "at": 5.175,
-   "dur": 3.334,
-   "to": "lola",
+   "text": "Mari, las he contado yo. Cuarenta vueltas. Ni una menos.",
+   "at": 5.061,
+   "dur": 2.943,
+   "to": "mari",
    "bubble": {
-    "text": "¡AÑOS!",
-    "over": "lola"
+    "text": "¡CUARENTA!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Y mira fijo al balcón de enfrente. ¡El de doña Reme!",
-   "at": 9.039,
-   "dur": 2.617,
-   "to": "toni",
-   "bubble": {
-    "text": "¡DOÑA REME!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues Reme ayer se compró pintalabios rojo. Atando cabos.",
-   "at": 11.836,
-   "dur": 3.233,
-   "to": "pepe"
+   "text": "Eso es un espía. Está vigilando el quinto de la esquina.",
+   "at": 8.183,
+   "dur": 2.63,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡UN ESPÍA!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Dicen que tienen las maletas hechas. Que se fugan el viernes.",
-   "at": 15.599,
-   "dur": 3.432,
-   "to": "lola",
+   "text": "Y lleva gafas de sol. A las tres de la mañana.",
+   "at": 11.343,
+   "dur": 2.557,
+   "to": "paco",
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "lola"
+    "text": "¡GAFAS!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "toni"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Que se fuga el del segundo con la de enfrente!!",
-   "at": 19.36,
-   "dur": 2.164,
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y en cada vuelta apunta algo en una libreta.",
+   "at": 14.08,
+   "dur": 2.464,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "toni"
+    "text": "¡LIBRETA!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
-    "lola"
+    "carmen"
    ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues esta noche lo pillamos. Operación Rotonda.",
+   "at": 16.724,
+   "dur": 2.369,
+   "bubble": {
+    "text": "¡OPERACIÓN!",
+    "over": "mari"
+   }
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El viernes, medio barrio asomado. Fermín sale. Respira hondo.",
-   "at": 21.705,
-   "dur": 3.47
+   "text": "Tres de la mañana. Tres palomas en la fuente. Sin pestañear.",
+   "at": 19.273,
+   "dur": 3.2
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¡Calla, Toni, que empieza!",
-   "at": 25.355,
-   "dur": 1.438
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Reme... llevo años mirándote... ¡y tu antena me tapa la tele!",
-   "at": 26.972,
-   "dur": 3.382,
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡Que no es un espía, que no encuentra la salida desde marzo!!",
+   "at": 22.803,
+   "dur": 2.956,
    "bubble": {
-    "text": "¡LA ANTENA!",
-    "over": "pepe"
+    "text": "¡DESDE MARZO!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "lola"
+    "mari",
+    "carmen"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿La antena? ¿Tanto ensayo para una antena?",
-   "at": 30.535,
-   "dur": 2.168
+   "text": "¿Y la libreta? Apunta las salidas. Dice que la tercera no existe.",
+   "at": 25.939,
+   "dur": 3.295,
+   "to": "paco",
+   "bubble": {
+    "text": "¡NO EXISTE!",
+    "over": "paco"
+   }
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y Reme le contesta: pues baje a verla a mi casa, que tengo sofá.",
-   "at": 32.882,
-   "dur": 3.443
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Ay... es que la tercera la tapo yo. Duermo encima del cartel.",
+   "at": 29.764,
+   "dur": 3.316,
+   "to": "mari",
+   "bubble": {
+    "text": "¡FUI YO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Al final fuga sí hubo. De un balcón a otro. Con mando incluido.",
-   "at": 36.506,
-   "dur": 3.485
+   "text": "Carmen, bájate del cartel, que ese hombre tiene familia.",
+   "at": 33.26,
+   "dur": 2.99,
+   "to": "carmen"
   }
  ],
  "outro": {
-  "text": "¿Tú habrías bajado a ver la tele a casa de Reme?",
-  "at": 40.371
+  "text": "¿Tú también te pierdes en las rotondas?",
+  "at": 36.63
  },
- "duration": 44.11
+ "duration": 40.11
 }
