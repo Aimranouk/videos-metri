@@ -1,146 +1,141 @@
 {
- "title": "Cada noche alguien le pone una bufanda a la estatua… 🧣",
+ "title": "La panadera busca «un hombre fuerte para esta noche» 💪",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "carmen",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres noches seguidas. Y cada mañana, la estatua de la plaza amanece con bufanda nueva.",
+   "text": "Lo que oyó Mari en la alameda tiene al pueblo entero sin dormir.",
    "at": 0.35,
-   "dur": 4.881
+   "dur": 3.431
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Pepe... alguien le teje bufandas a la estatua del general.",
-   "at": 5.761,
-   "dur": 2.947,
-   "to": "pepe",
+   "text": "Lola... la panadera busca un hombre fuerte para esta noche.",
+   "at": 4.311,
+   "dur": 2.665,
+   "to": "lola",
    "bubble": {
-    "text": "¡BUFANDAS!",
-    "over": "pepe"
+    "text": "¡ESTA NOCHE!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi, que dice Carmen que la estatua tiene novia secreta.",
-   "at": 9.238,
-   "dur": 3.247,
-   "to": "rosi",
+   "text": "Paco, que Asun deja al panadero por uno más fuerte.",
+   "at": 7.506,
+   "dur": 2.602,
+   "to": "paco",
    "bubble": {
-    "text": "¡NOVIA!",
-    "over": "rosi"
+    "text": "¡LO DEJA!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues a mí me han contado que de noche se baja del caballo.",
-   "at": 12.665,
-   "dur": 2.896,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡SE BAJA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
+   "text": "¿Más fuerte que Ramón? Si levanta sacos de harina con una mano.",
+   "at": 10.288,
+   "dur": 3.241,
+   "to": "lola"
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "¡Y que se va a bailar a la verbena con la bufanda puesta!",
-   "at": 15.741,
-   "dur": 3.104,
+   "text": "Por eso. Dice que Ramón ya no tira como antes.",
+   "at": 13.708,
+   "dur": 2.533,
+   "to": "paco",
    "bubble": {
-    "text": "¡BAILA!",
-    "over": "carmen"
+    "text": "¡NO TIRA!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
-    "rosi"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y ha colgado un papel en la iglesia. Pruebas a las nueve, en la plaza.",
+   "at": 16.421,
+   "dur": 3.425
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Yo la he visto guiñarme un ojo esta mañana!!",
-   "at": 19.175,
-   "dur": 2.292,
+   "text": "¡¡¿Pruebas?!! ¡¡Que se ha apuntado medio pueblo!!",
+   "at": 20.175,
+   "dur": 2.02,
    "bubble": {
-    "text": "¡ME GUIÑA!",
-    "over": "pepe"
+    "text": "¡ESCÁNDALO!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche se escondieron detrás de la fuente para pillar a la tejedora.",
-   "at": 21.647,
-   "dur": 3.755
+   "text": "A las nueve, la plaza llena. Y Asun aparece... con una soga.",
+   "at": 22.376,
+   "dur": 3.2
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Silencio... ahí sube alguien con un ovillo de lana.",
-   "at": 25.932,
-   "dur": 2.638,
-   "to": "pepe",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Era para tirar de la soga contra el pueblo de al lado. Ramón tiene lumbago.",
+   "at": 25.756,
+   "dur": 3.712,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Y a quién ha elegido al final?",
+   "at": 29.647,
+   "dur": 1.506,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "A don Anselmo, de noventa y dos. Tiró tanto que se trajo al otro pueblo.",
+   "at": 31.333,
+   "dur": 3.795,
    "bubble": {
-    "text": "¡ES ELLA!",
-    "over": "pepe"
+    "text": "¡CAMPEÓN!",
+    "over": "paco"
    },
    "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Era Rosi. Con dos agujas y la cara más pancha del mundo.",
-   "at": 28.75,
-   "dur": 3.179
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Yo duermo en su cabeza. Si el general se resfría, ¿dónde me pongo yo?",
-   "at": 32.109,
-   "dur": 3.895,
-   "bubble": {
-    "text": "¡FUI YO!",
-    "over": "rosi"
-   },
-   "react": [
-    "carmen",
-    "pepe"
+    "lola",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías descubierto a la tejedora?",
-  "at": 36.384
+  "text": "¿A quién habrías elegido tú para tirar de la soga?",
+  "at": 35.507
  },
- "duration": 39.74
+ "duration": 39.31
 }
