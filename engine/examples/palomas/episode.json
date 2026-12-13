@@ -1,32 +1,47 @@
 {
- "title": "Alguien adelanta el reloj de la torre una hora cada noche… ⏰",
+ "title": "La de las cremas del mercadillo aparece con 20 años menos… 🧴",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "pepe",
+  "lola"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En las torres, alguien le está robando una hora al barrio. Cada noche.",
+   "text": "Doña Pura vende cremas en el mercadillo desde hace cuarenta años. Hoy ha llegado... con veinte menos.",
    "at": 0.35,
-   "dur": 3.52
+   "dur": 5.397
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... el reloj de la torre va otra vez una hora adelantado.",
-   "at": 4.4,
-   "dur": 2.996,
+   "text": "Pepe... la de las cremas. Ni una arruga. Ni media.",
+   "at": 6.277,
+   "dur": 2.407,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡NI UNA!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Eso es la crema nueva. La que vende a tres euros el bote.",
+   "at": 8.865,
+   "dur": 3.351,
    "to": "lola",
    "bubble": {
-    "text": "¡OTRA VEZ!",
+    "text": "¡TRES EUROS!",
     "over": "lola"
    },
    "react": [
@@ -36,120 +51,122 @@
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Eso es el campanero. Toca antes y se larga al bar.",
-   "at": 7.576,
-   "dur": 2.809,
-   "to": "mari",
+   "text": "Qué crema ni qué crema. Se ha ido a operar a escondidas.",
+   "at": 12.395,
+   "dur": 2.715,
+   "to": "toni",
    "bubble": {
-    "text": "¡EL CAMPANERO!",
-    "over": "mari"
+    "text": "¡OPERADA!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Qué va. Es el del bar. Abre una hora antes y hace caja doble.",
-   "at": 10.565,
-   "dur": 2.921,
-   "to": "paco",
-   "bubble": {
-    "text": "¡CAJA DOBLE!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Y el panadero lleva tres días horneando a las cuatro de la mañana.",
-   "at": 14.016,
-   "dur": 3.491,
-   "to": "lola",
+   "text": "Y dice el de los calcetines que ya no reconoce ni a su marido.",
+   "at": 15.64,
+   "dur": 3.168,
+   "to": "pepe",
    "bubble": {
-    "text": "¡A LAS CUATRO!",
-    "over": "lola"
+    "text": "¡NI AL MARIDO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "pepe",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, Paco y Lola montan guardia en la torre. Mari dice que le duele el ala.",
-   "at": 17.687,
-   "dur": 4.373
+   "text": "En diez minutos, la cola para comprar crema daba la vuelta al mercadillo.",
+   "at": 18.988,
+   "dur": 3.925
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Mira. Una sombra se posa en la aguja grande... y la aguja avanza.",
-   "at": 22.59,
-   "dur": 3.111,
-   "to": "paco",
-   "bubble": {
-    "text": "¡LA SOMBRA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Te pillé, ladrona de horas!! ¡¡Da la cara!!",
-   "at": 26.032,
-   "dur": 1.989,
+   "text": "¡¡Que se han agotado los botes y se están pegando por el último!!",
+   "at": 23.243,
+   "dur": 3.313,
    "bubble": {
-    "text": "¡LADRONA!",
-    "over": "paco"
+    "text": "¡AGOTADO!",
+    "over": "pepe"
    },
    "react": [
+    "toni",
     "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "La sombra se gira. Es Mari. Con su almohadita de plumas.",
-   "at": 28.201,
-   "dur": 3.151
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Es que ahí arriba se duerme calentito... y la aguja cede.",
-   "at": 31.532,
-   "dur": 2.843,
-   "to": "paco",
-   "bubble": {
-    "text": "¡ERA YO!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
+   "text": "Entonces, por detrás del puesto, aparece Doña Pura. Con todas sus arrugas.",
+   "at": 26.736,
+   "dur": 4.175
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Pues a dieta, que por tu culpa el barrio duerme una hora menos.",
-   "at": 34.555,
-   "dur": 3.095,
-   "to": "mari"
+   "text": "Ay, madre. Hay dos Puras. Una vieja y una nueva.",
+   "at": 31.091,
+   "dur": 2.466,
+   "to": "toni",
+   "bubble": {
+    "text": "¡DOS PURAS!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "pepe"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Es su gemela. Nadie sabía que existía. Vive en Canarias.",
+   "at": 33.738,
+   "dur": 3.106,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡GEMELA!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe",
+    "lola"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Y lleva treinta años poniéndose la crema que le manda Pura.",
+   "at": 37.374,
+   "dur": 3.091,
+   "to": "lola",
+   "bubble": {
+    "text": "¡TREINTA AÑOS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "O sea, que la crema funciona... y Pura no se la ha puesto en su vida.",
+   "at": 40.645,
+   "dur": 3.511,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú también pondrías a Mari a dieta?",
-  "at": 38.03
+  "text": "¿Tú habrías hecho cola por la crema?",
+  "at": 44.536
  },
- "duration": 41.41
+ "duration": 47.78
 }
