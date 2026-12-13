@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La de la 214 sale cada noche del hotel… y vuelve a las 4 🧳",
+  "group": "Viaje Jubilados Peñas Altas 🚌",
+  "theme": "noche",
+  "members": [
+    {"name": "Remedios", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Fermín", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Nati", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, ocho y cuarto. El grupo del viaje de jubilados no ha pegado ojo."},
+    {"who": "Remedios", "text": "Alguien de la doscientos catorce sale cada noche a las doce. Y vuelve a las cuatro."},
+    {"who": "Fermín", "text": "Yo estoy en la de al lado. Oigo unos tacones que no paran."},
+    {"who": "Remedios", "text": "Anoche puse un pelo en su puerta, como en las películas de espías."},
+    {"who": "Remedios", "text": "Esta mañana, el pelo no estaba. Y el pasillo olía a colonia de hombre.", "react": ["Fermín"]},
+    {"who": "Nati", "text": "Buenos días, grupo. A las nueve sale el autobús. Puntuales, por favor."},
+    {"who": "Fermín", "text": "Nati... la doscientos catorce es la tuya."},
+    {"who": "Remedios", "mode": "shout", "text": "¡¿Te estás viendo con alguien en el viaje?!", "react": ["Fermín"]},
+    {"who": "Nati", "mode": "deleted", "text": "Con Ramón. El conductor del autobús. Desde hace tres viajes."},
+    {"who": "Fermín", "text": "Lo hemos leído, Nati. Ahora entiendo por qué el viaje nos ha salido a mitad de precio."},
+    {"who": "Nati", "text": "Pues el año que viene, crucero. Su hermano es capitán."}
+  ],
+  "outro": "¿Tú te habrías apuntado al crucero?"
+}
