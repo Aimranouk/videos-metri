@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El club de lectura destapa lo de Ernesto y la viuda del 5º… 📖",
+  "group": "Club de lectura Los Martes 📖",
+  "theme": "menta",
+  "members": [
+    {"name": "Rosario", "color": "#b8478a", "voz": "abuela"},
+    {"name": "Nuria", "color": "#1f7fbf", "voz": "mujer"},
+    {"name": "Dani", "color": "#2f9a4e", "voz": "chico"},
+    {"name": "Ernesto", "color": "#c46a1c", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, 22:14. En el club de lectura nadie ha leído el libro. Pero esto sí."},
+    {"who": "Rosario", "text": "Mañana os llevo lo de Ernesto y la viuda del quinto. Lo tengo todo escrito."},
+    {"who": "Nuria", "text": "¿Cómo que Ernesto y la viuda? ¿Nuestro Ernesto?", "react": ["Dani"]},
+    {"who": "Dani", "text": "Ya decía yo que los martes venía oliendo a colonia."},
+    {"who": "Nuria", "text": "Y ahora subraya los libros en rosa. Eso es amor, chicos."},
+    {"who": "Rosario", "text": "Capítulo tres: se fugan a la costa con el dinero de la parroquia.", "react": ["Nuria", "Dani"]},
+    {"who": "Dani", "mode": "shout", "text": "¡¡Ernesto se fuga con la viuda y la hucha del cura!!", "react": ["Nuria"]},
+    {"who": "narrador", "text": "Entonces Ernesto, que lleva tres años sin escribir en el grupo, escribe."},
+    {"who": "Ernesto", "text": "Rosario, te pedí que el malo de tu novela no se llamara como yo."},
+    {"who": "Rosario", "text": "Es mi primera novela, hijos. Mañana la presento. Ya traéis la reseña hecha."},
+    {"who": "Nuria", "text": "Pues será el primer libro que este club se lee entero."},
+    {"who": "Ernesto", "mode": "deleted", "text": "Lo de la colonia sí es verdad, eh."}
+  ],
+  "outro": "¿Te leerías la novela de Rosario?"
+}
