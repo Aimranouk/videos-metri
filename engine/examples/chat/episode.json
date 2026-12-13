@@ -1,5 +1,5 @@
 {
- "title": "La redacción de Marcos: «Mi papá tiene otra casa secreta» 📝",
+ "title": "Cena de empresa: somos 30… y hay 31 reservas 🎄",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,123 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo de padres de tercero A. Domingo, diez de la noche. Alguien sube una foto.",
+   "text": "Cena de Navidad de la oficina. Somos treinta. El restaurante tiene treinta y una reservas.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.992
   },
   {
-   "who": "Begoña",
+   "who": "Celia",
    "mode": "normal",
-   "text": "Mirad la redacción de Marcos. La han colgado en el pasillo del cole.",
-   "at": 5.325,
-   "dur": 3.477
+   "text": "Chicos, he visto la lista del restaurante. Hay un nombre que no conozco.",
+   "at": 6.072,
+   "dur": 3.657
   },
   {
-   "who": "Begoña",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "«Mi papá tiene otra casa secreta. Va los domingos y no me deja ir».",
-   "at": 9.533,
-   "dur": 3.904,
+   "text": "Será el nuevo de contabilidad. O la ex del jefe, que vuelve.",
+   "at": 10.459,
+   "dur": 3.264,
    "react": [
-    "Susana",
-    "Pili"
+    "Celia"
    ]
   },
   {
-   "who": "Susana",
+   "who": "Celia",
    "mode": "normal",
-   "text": "¿Otra casa? ¿El padre de Marcos? ¡Si parece un santo!",
-   "at": 14.167,
-   "dur": 2.747
+   "text": "Pone «Rufino». Mesa principal. Al lado del jefe.",
+   "at": 14.453,
+   "dur": 2.587
   },
   {
-   "who": "Pili",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "Yo lo veo salir cada domingo con bolsas de la ferretería. Muchas bolsas.",
-   "at": 17.644,
-   "dur": 4.53
+   "text": "Al lado del jefe... Ese es de Hacienda. Viene a auditarnos con el cordero.",
+   "at": 17.769,
+   "dur": 4.027
   },
   {
-   "who": "Susana",
+   "who": "Paqui",
    "mode": "deleted",
-   "text": "Tanta ferretería... ese se está montando otra vida, os lo digo yo.",
-   "at": 22.904,
-   "dur": 3.466
+   "text": "Ay, que eso lo apunté yo.",
+   "at": 22.526,
+   "dur": 1.515
   },
   {
-   "who": "Begoña",
-   "mode": "normal",
-   "text": "Y sigue: «Por teléfono le dice a una señora: llévate los bocadillos».",
-   "at": 27.1,
-   "dur": 3.627
-  },
-  {
-   "who": "Pili",
+   "who": "Celia",
    "mode": "shout",
-   "text": "¡¡Que tiene otra familia en el pueblo!! ¡Lo sabe ya todo el patio!",
-   "at": 31.607,
-   "dur": 3.507,
+   "text": "¡¿Paqui has borrado un mensaje?! ¡¿Quién es Rufino?!",
+   "at": 24.921,
+   "dur": 2.163,
    "react": [
-    "Begoña",
-    "Susana"
+    "Jorge"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "Entonces Raúl, el padre de Marcos, escribe por primera vez en el grupo.",
-   "at": 35.294,
-   "dur": 3.947
+   "text": "Rufino es el robot aspirador. Lleva once años limpiando la planta.",
+   "at": 27.814,
+   "dur": 3.882
   },
   {
-   "who": "Raúl",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "La otra casa es una casita en el árbol. Para el cumple de Marcos.",
-   "at": 39.97,
-   "dur": 3.602
+   "text": "Le he pedido menú infantil y un gorrito de Papá Noel.",
+   "at": 32.425,
+   "dur": 2.706
   },
   {
-   "who": "Raúl",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "La señora es mi madre. Sujeta la escalera y trae los bocadillos.",
-   "at": 44.303,
-   "dur": 3.773
+   "text": "¿Y por qué va al lado del jefe?",
+   "at": 35.861,
+   "dur": 1.813
   },
   {
-   "who": "Raúl",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "Era sorpresa. Era. Gracias, grupo de padres de tercero A.",
-   "at": 48.805,
-   "dur": 3.344
+   "text": "Porque tiene más antigüedad que tú, Jorge. Y trabaja más.",
+   "at": 38.404,
+   "dur": 3.11
   }
  ],
  "outro": {
-  "text": "¿Qué habrías pensado tú al leer esa redacción?",
-  "at": 52.529
+  "text": "¿Quién sería el Rufino de tu oficina?",
+  "at": 41.894
  },
- "duration": 56.31,
- "group": "Padres 3ºA · Cole 📚",
- "theme": "chicle",
+ "duration": 45.25,
+ "group": "Cena Navidad · 2ª planta 🎄",
+ "theme": "menta",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#c2255c",
-   "voz": "mujer"
-  },
-  {
-   "name": "Susana",
-   "color": "#7048e8",
+   "name": "Celia",
+   "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Pili",
-   "color": "#2b8a3e",
-   "voz": "abuela"
+   "name": "Jorge",
+   "color": "#2d7be0",
+   "voz": "hombre"
   },
   {
-   "name": "Raúl",
-   "color": "#1864ab",
-   "voz": "hombre"
+   "name": "Paqui",
+   "color": "#c77d14",
+   "voz": "mujer"
   }
  ]
 }
