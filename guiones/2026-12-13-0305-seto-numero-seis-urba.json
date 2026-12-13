@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del 6 corta el seto de madrugada… y deja mensajes 🌳",
+  "mood": "manana",
+  "barrio": "la-urba",
+  "cast": ["pepe", "paco", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En la urba nadie duerme desde que el del seis corta el seto a las cuatro."},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Paco... el seto del seis amaneció hoy con forma de corazón.", "bubble": "¡CORAZÓN!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Y apunta derechito a la casa del siete. La de la viuda Encarni.", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pues Encarni ha recortado su seto esta noche. Con forma de cruz.", "bubble": "¡UNA CRUZ!"},
+    {"who": "pepe", "text": "¿Una cruz? Eso es que le ha dicho que no. Qué crueldad."},
+    {"who": "paco", "text": "O que es un mapa del tesoro. Yo lo he visto en una película."},
+    {"who": "narrador", "text": "Las tres se posan en la farola a vigilar. Cuatro en punto. Se oyen tijeras."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que el del seis acaba de hacer otro círculo!! ¡¡Y ella otra cruz!!", "bubble": "¡OTRA!", "react": ["pepe", "paco"]},
+    {"who": "pepe", "text": "Esperad... círculo, cruz, círculo... ¡Si están jugando al tres en raya!"},
+    {"who": "paco", "text": "Llevan tres semanas. Van empatados. Y el jardinero cobra de los dos."},
+    {"who": "mari", "text": "Yo ya he votado. Me he posado en la casilla del medio. Y no pienso moverme."}
+  ],
+  "outro": "¿Tú a quién le darías la casilla del medio?"
+}
