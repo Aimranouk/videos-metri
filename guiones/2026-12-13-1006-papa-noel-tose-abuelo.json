@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El Papá Noel del centro comercial tose igual que el abuelo 🎅",
+  "group": "Familia Ordóñez 🎄",
+  "theme": "noche",
+  "members": [
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Susana", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Abuela Pili", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Abuelo Ramiro", "color": "#d98a1f", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 20:41. Alguien sube una foto borrosa al grupo de la familia."},
+    {"who": "Iker", "text": "¿Este Papá Noel del centro comercial no es el abuelo Ramiro? 🎅"},
+    {"who": "Susana", "text": "Imposible. El abuelo está en el hogar jugando al dominó.", "react": ["Iker"]},
+    {"who": "Iker", "text": "Lleva su reloj. Tose igual. Y lleva sus zapatillas de cuadros."},
+    {"who": "Abuela Pili", "text": "Habrá muchos abuelos con zapatillas de cuadros. Muchísimos."},
+    {"who": "Susana", "mode": "deleted", "text": "¿Y si tiene otra familia en la sección de juguetes?"},
+    {"who": "Iker", "text": "Un niño dice que ese Papá Noel le ha pedido turrón a él."},
+    {"who": "Susana", "mode": "shout", "text": "¡¡¿CÓMO QUE LE PIDE TURRÓN A LOS NIÑOS?!!", "react": ["Iker", "Abuela Pili"]},
+    {"who": "Abuelo Ramiro", "text": "A ver, familia. Yo no soy Papá Noel. Yo voy detrás, de reno."},
+    {"who": "Abuelo Ramiro", "text": "La de la barba es vuestra abuela. El reloj se lo presté yo."},
+    {"who": "Abuela Pili", "text": "Cuarenta años casados y por fin llevo yo las riendas."}
+  ],
+  "outro": "¿Quién de tu familia haría de reno?"
+}
