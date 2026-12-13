@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del chiringuito entierra algo en la arena cada tarde… 🏖️",
+  "mood": "atardecer",
+  "barrio": "el-chiringuito",
+  "cast": ["toni", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme recorrió la playa más rápido que un cangrejo con prisa."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... Julián, el del chiringuito, entierra algo en la arena cada tarde.", "bubble": "¡ENTIERRA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen, una caja larga. Envuelta en una toalla. Y mirando a todos lados.", "bubble": "¡UNA CAJA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "¿En diciembre? ¿Con el chiringuito cerrado? Eso es dinero escondido, fijo."},
+    {"who": "rosi", "text": "Pues se investiga. Con estas gafas veo huellas, chanclas... lo veo todo."},
+    {"who": "toni", "to": "carmen", "text": "Y cada mañana vuelve, lo desentierra y se va silbando. Feliz."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que Julián tiene enterrado en la arena el tesoro de todo el paseo!!", "bubble": "¡UN TESORO!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Las tres escarban con las patas. Y sale... un micrófono de karaoke."},
+    {"who": "rosi", "text": "Lo entierra su mujer, Encarni. Cada tarde. Para que él no cante."},
+    {"who": "toni", "to": "rosi", "text": "Y él lo desentierra cada mañana. Llevan así desde agosto."},
+    {"who": "carmen", "text": "Pues hoy lo hemos desenterrado nosotras. Escuchad... ya está afinando."}
+  ],
+  "outro": "¿A quién le esconderías tú el micrófono?"
+}
