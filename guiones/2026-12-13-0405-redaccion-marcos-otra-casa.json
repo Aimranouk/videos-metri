@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La redacción de Marcos: «Mi papá tiene otra casa secreta» 📝",
+  "group": "Padres 3ºA · Cole 📚",
+  "theme": "chicle",
+  "members": [
+    {"name": "Begoña", "color": "#c2255c", "voz": "mujer"},
+    {"name": "Susana", "color": "#7048e8", "voz": "chica"},
+    {"name": "Pili", "color": "#2b8a3e", "voz": "abuela"},
+    {"name": "Raúl", "color": "#1864ab", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo de padres de tercero A. Domingo, diez de la noche. Alguien sube una foto."},
+    {"who": "Begoña", "text": "Mirad la redacción de Marcos. La han colgado en el pasillo del cole."},
+    {"who": "Begoña", "text": "«Mi papá tiene otra casa secreta. Va los domingos y no me deja ir».", "react": ["Susana", "Pili"]},
+    {"who": "Susana", "text": "¿Otra casa? ¿El padre de Marcos? ¡Si parece un santo!"},
+    {"who": "Pili", "text": "Yo lo veo salir cada domingo con bolsas de la ferretería. Muchas bolsas."},
+    {"who": "Susana", "mode": "deleted", "text": "Tanta ferretería... ese se está montando otra vida, os lo digo yo."},
+    {"who": "Begoña", "text": "Y sigue: «Por teléfono le dice a una señora: llévate los bocadillos»."},
+    {"who": "Pili", "mode": "shout", "text": "¡¡Que tiene otra familia en el pueblo!! ¡Lo sabe ya todo el patio!", "react": ["Begoña", "Susana"]},
+    {"who": "narrador", "text": "Entonces Raúl, el padre de Marcos, escribe por primera vez en el grupo."},
+    {"who": "Raúl", "text": "La otra casa es una casita en el árbol. Para el cumple de Marcos."},
+    {"who": "Raúl", "text": "La señora es mi madre. Sujeta la escalera y trae los bocadillos."},
+    {"who": "Raúl", "text": "Era sorpresa. Era. Gracias, grupo de padres de tercero A."}
+  ],
+  "outro": "¿Qué habrías pensado tú al leer esa redacción?"
+}
