@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El monitor de spinning se fuga «con la de la bici 12» 🚴",
+  "group": "Spinning 7:00 ☀️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Vanesa", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Iker", "color": "#1971c2", "voz": "chico"},
+    {"name": "Amparo", "color": "#e8590c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Miércoles, siete menos dos. La clase de spinning está llena. Y el monitor no aparece."},
+    {"who": "Vanesa", "text": "Chicos. En recepción hay una nota de Álex: «Me voy con la de la bici doce»."},
+    {"who": "Iker", "text": "¿La bici doce? ¡Si es la que viene siempre con mallas doradas!", "react": ["Vanesa"]},
+    {"who": "Amparo", "text": "Dice la de recepción que llevaban semanas sudando juntos. Muy juntos."},
+    {"who": "Vanesa", "mode": "deleted", "text": "Yo los vi compartiendo botella de agua. Eso ya es amor."},
+    {"who": "Iker", "text": "Y se ha llevado el altavoz. Que el altavoz es del gimnasio, eh."},
+    {"who": "Vanesa", "mode": "shout", "text": "¡¡Que la bici doce también ha desaparecido!! ¡La bici entera!", "react": ["Iker", "Amparo"]},
+    {"who": "narrador", "text": "Entonces Amparo, la de las mallas doradas, manda una foto al grupo."},
+    {"who": "Amparo", "text": "Estamos en el paseo. Le he puesto ruedas a la bici doce. Álex empuja."},
+    {"who": "Iker", "text": "Amparo... ¿te has fugado en una bici estática?"},
+    {"who": "Amparo", "text": "Me la he comprado. Clase privada, a mi ritmo. Y a las nueve, churros para los dos."}
+  ],
+  "outro": "¿Tú te fugarías con tu monitor de spinning?"
+}
