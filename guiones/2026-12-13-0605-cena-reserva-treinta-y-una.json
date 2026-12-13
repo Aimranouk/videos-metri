@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Cena de empresa: somos 30… y hay 31 reservas 🎄",
+  "group": "Cena Navidad · 2ª planta 🎄",
+  "theme": "menta",
+  "members": [
+    {"name": "Celia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Jorge", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Paqui", "color": "#c77d14", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cena de Navidad de la oficina. Somos treinta. El restaurante tiene treinta y una reservas."},
+    {"who": "Celia", "text": "Chicos, he visto la lista del restaurante. Hay un nombre que no conozco."},
+    {"who": "Jorge", "text": "Será el nuevo de contabilidad. O la ex del jefe, que vuelve.", "react": ["Celia"]},
+    {"who": "Celia", "text": "Pone «Rufino». Mesa principal. Al lado del jefe."},
+    {"who": "Jorge", "text": "Al lado del jefe... Ese es de Hacienda. Viene a auditarnos con el cordero."},
+    {"who": "Paqui", "mode": "deleted", "text": "Ay, que eso lo apunté yo."},
+    {"who": "Celia", "mode": "shout", "text": "¡¿Paqui has borrado un mensaje?! ¡¿Quién es Rufino?!", "react": ["Jorge"]},
+    {"who": "Paqui", "text": "Rufino es el robot aspirador. Lleva once años limpiando la planta."},
+    {"who": "Paqui", "text": "Le he pedido menú infantil y un gorrito de Papá Noel."},
+    {"who": "Jorge", "text": "¿Y por qué va al lado del jefe?"},
+    {"who": "Paqui", "text": "Porque tiene más antigüedad que tú, Jorge. Y trabaja más."}
+  ],
+  "outro": "¿Quién sería el Rufino de tu oficina?"
+}
