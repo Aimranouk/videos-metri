@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Alguien escribe PERDÓNAME, CONCHI en la arena del paseo… 🏖️",
+  "mood": "noche",
+  "barrio": "paseo-maritimo",
+  "cast": ["rosi", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Esta noche, bajo las farolas del paseo, apareció un mensaje gigante en la arena."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen... pone PERDÓNAME, CONCHI. Con letras de tres metros.", "bubble": "¡PERDÓNAME!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Eso es Eusebio, el marido. Algo gordo ha hecho, que nunca pide perdón."},
+    {"who": "toni", "to": "carmen", "text": "Dicen en el quiosco que Eusebio se ha jugado el piso al mus."},
+    {"who": "rosi", "to": "toni", "text": "Qué va. Que se ha escapado con la monitora de aquagym.", "bubble": "¡FUGADO!", "react": ["carmen"]},
+    {"who": "narrador", "text": "A medianoche, medio barrio estaba asomado a la barandilla del paseo."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que Conchi ha bajado a la playa con la zapatilla en la mano!!", "bubble": "¡ZAPATILLA!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "Entonces baja la marea. Y aparece el final del mensaje."},
+    {"who": "rosi", "to": "carmen", "text": "Pone: por ganarte el concurso de croquetas. Firmado: tu madre.", "bubble": "¡SU MADRE!", "react": ["carmen", "toni"]},
+    {"who": "carmen", "to": "rosi", "text": "¿Su madre? ¿La que juró que ese año no se presentaba?"},
+    {"who": "toni", "text": "Y Conchi ya le ha contestado en la arena: REVANCHA EN NOCHEBUENA."}
+  ],
+  "outro": "¿Quién crees que hace mejores croquetas, Conchi o su madre?"
+}
