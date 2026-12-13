@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "En el plano de la boda pone «Mesa 4: La Otra» 💒",
+  "group": "Boda Vero y Alberto 💒",
+  "theme": "cielo",
+  "members": [
+    {"name": "Noelia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Toño", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Concha", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Vero", "color": "#b45ad6", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan tres días para la boda. Alguien sube el plano de mesas al grupo."},
+    {"who": "Noelia", "text": "¿Quién ha puesto en la mesa cuatro a «La Otra»? 😳"},
+    {"who": "Toño", "text": "Eso lo ha escrito Alberto. Con su letra. Lo juro.", "react": ["Noelia"]},
+    {"who": "Abuela Concha", "text": "Yo ya sabía que ese chico tenía cara de dos bodas."},
+    {"who": "Noelia", "text": "Y le ha pedido menú especial. ¡Con langosta!"},
+    {"who": "Toño", "mode": "deleted", "text": "Igual es la ex de Murcia, la del karaoke..."},
+    {"who": "Abuela Concha", "text": "Me siento a su lado y le tiro el consomé encima."},
+    {"who": "Noelia", "mode": "shout", "text": "¡¡Vero dice que La Otra viene en avión y trae al niño!!", "react": ["Toño", "Abuela Concha"]},
+    {"who": "Toño", "text": "¿¿Un niño?? Que alguien avise al cura, por favor."},
+    {"who": "Vero", "text": "La Otra es mi tía abuela de Argentina. Hay dos Otilias: la Otilia y La Otra."},
+    {"who": "Vero", "text": "Y «el niño» es su novio. Tiene ochenta y nueve años."},
+    {"who": "Abuela Concha", "text": "Pues el consomé se lo tiro igual. Me quitó un novio en el cincuenta y ocho."}
+  ],
+  "outro": "¿Tú a quién sentarías en la mesa de La Otra?"
+}
