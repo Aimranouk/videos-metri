@@ -1,32 +1,62 @@
 {
- "title": "La barca de Anselmo sale cada madrugada con alguien escondido 🚤",
+ "title": "Alguien adelanta el reloj de la torre una hora cada noche… ⏰",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
   "paco",
-  "carmen"
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme salió del muelle a las seis. A las siete lo sabía todo el puerto.",
+   "text": "En las torres, alguien le está robando una hora al barrio. Cada noche.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 3.52
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Paco... la barca de Anselmo sale cada madrugada con alguien tapado.",
-   "at": 4.955,
-   "dur": 3.489,
+   "text": "Lola... el reloj de la torre va otra vez una hora adelantado.",
+   "at": 4.4,
+   "dur": 2.996,
+   "to": "lola",
+   "bubble": {
+    "text": "¡OTRA VEZ!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Eso es el campanero. Toca antes y se larga al bar.",
+   "at": 7.576,
+   "dur": 2.809,
+   "to": "mari",
+   "bubble": {
+    "text": "¡EL CAMPANERO!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Qué va. Es el del bar. Abre una hora antes y hace caja doble.",
+   "at": 10.565,
+   "dur": 2.921,
    "to": "paco",
    "bubble": {
-    "text": "¡TAPADO!",
+    "text": "¡CAJA DOBLE!",
     "over": "paco"
    },
    "react": [
@@ -36,107 +66,90 @@
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Carmen, Anselmo saca a alguien escondido. Y vuelve sin un pescado.",
-   "at": 8.974,
-   "dur": 3.698,
-   "to": "carmen",
+   "text": "Y el panadero lleva tres días horneando a las cuatro de la mañana.",
+   "at": 14.016,
+   "dur": 3.491,
+   "to": "lola",
    "bubble": {
-    "text": "¡ESCONDIDO!",
-    "over": "carmen"
+    "text": "¡A LAS CUATRO!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Eso es una novia al otro lado de la bahía. Clarísimo.",
-   "at": 12.851,
-   "dur": 2.865,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Dicen que se fuga con ella el día de Reyes. Con barca y todo.",
-   "at": 16.247,
-   "dur": 3.141,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen",
-    "paco"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta madrugada, Carmen se posa en el mástil y mira bajo el chubasquero.",
-   "at": 19.568,
-   "dur": 3.791
+   "text": "Esa noche, Paco y Lola montan guardia en la torre. Mari dice que le duele el ala.",
+   "at": 17.687,
+   "dur": 4.373
   },
   {
-   "who": "carmen",
-   "mode": "shout",
-   "text": "¡¡Que no lleva a nadie escondido!! ¡¡El escondido es ÉL!!",
-   "at": 23.689,
-   "dur": 3.512,
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mira. Una sombra se posa en la aguja grande... y la aguja avanza.",
+   "at": 22.59,
+   "dur": 3.111,
+   "to": "paco",
    "bubble": {
-    "text": "¡ES ÉL!",
-    "over": "carmen"
+    "text": "¡LA SOMBRA!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
     "paco"
    ]
   },
   {
    "who": "paco",
-   "mode": "normal",
-   "text": "¿Cómo que es él? ¿Y quién lleva el timón?",
-   "at": 27.382,
-   "dur": 2.163,
-   "to": "carmen"
+   "mode": "shout",
+   "text": "¡¡Te pillé, ladrona de horas!! ¡¡Da la cara!!",
+   "at": 26.032,
+   "dur": 1.989,
+   "bubble": {
+    "text": "¡LADRONA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Dolores, su mujer. Ella pesca, ella vende. Y él va tapado porque se marea.",
-   "at": 29.725,
-   "dur": 4.038,
-   "to": "paco"
+   "text": "La sombra se gira. Es Mari. Con su almohadita de plumas.",
+   "at": 28.201,
+   "dur": 3.151
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Anselmo? ¿El que cuenta en el bar que aguantó tres temporales solo?",
-   "at": 33.943,
-   "dur": 3.303,
-   "to": "carmen"
+   "text": "Es que ahí arriba se duerme calentito... y la aguja cede.",
+   "at": 31.532,
+   "dur": 2.843,
+   "to": "paco",
+   "bubble": {
+    "text": "¡ERA YO!",
+    "over": "paco"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Ese. Se marea hasta en la bañera.",
-   "at": 37.426,
-   "dur": 2.002,
-   "to": "rosi"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pues yo me apunto de grumete. A mí lo único que me marea es no comer sardinas.",
-   "at": 39.608,
-   "dur": 4.238
+   "text": "Pues a dieta, que por tu culpa el barrio duerme una hora menos.",
+   "at": 34.555,
+   "dur": 3.095,
+   "to": "mari"
   }
  ],
  "outro": {
-  "text": "¿Conoces a algún «lobo de mar» que se marea?",
-  "at": 44.227
+  "text": "¿Tú también pondrías a Mari a dieta?",
+  "at": 38.03
  },
- "duration": 47.79
+ "duration": 41.41
 }
