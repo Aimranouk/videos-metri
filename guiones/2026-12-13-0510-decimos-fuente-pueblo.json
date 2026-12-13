@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Alguien tira décimos a la fuente del pueblo cada noche… 🎟️",
+  "mood": "noche",
+  "barrio": "fuente-pueblo",
+  "cast": ["toni", "rosi", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Faltan nueve días para la lotería. Y en la fuente del pueblo flotan décimos."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... anoche alguien tiró un décimo entero a la fuente.", "bubble": "¡UN DÉCIMO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Lola, que el de la tienda tira los décimos que no vende. Para no pagar.", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "text": "¿Tirar? Eso es que sabe cuál va a tocar. Y tira los malos."},
+    {"who": "toni", "text": "Entonces el bueno se lo ha guardado. Ese se compra un yate."},
+    {"who": "narrador", "text": "Las tres se posan en el caño a vigilar. Medianoche. Pasos en la plaza."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que no es uno!! ¡¡Que hay cuarenta décimos en el fondo!!", "bubble": "¡CUARENTA!", "react": ["toni", "lola"]},
+    {"who": "lola", "text": "Es el abuelo Celes. Besa cada décimo y lo moja tres veces."},
+    {"who": "toni", "text": "Dice que el agua de la fuente bendice los números. Luego los saca a secar."},
+    {"who": "rosi", "text": "Lleva cuarenta años haciéndolo. Y no le ha tocado ni la pedrea."},
+    {"who": "lola", "text": "Yo me he quedado uno para el nido. Si toca, la fuente me la compro yo."}
+  ],
+  "outro": "¿Tú qué manía tienes con la lotería?"
+}
