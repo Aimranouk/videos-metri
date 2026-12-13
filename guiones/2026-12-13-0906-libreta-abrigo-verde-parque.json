@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La madre del abrigo verde lo apunta TODO en una libreta 📓",
+  "mood": "manana",
+  "barrio": "parque-infantil",
+  "cast": ["lola", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el parque sabía qué apuntaba la madre del abrigo verde… hasta hoy."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni... la del abrigo verde lleva tres semanas apuntando en una libreta.", "bubble": "¡LIBRETA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe, está puntuando a las madres. A la del carrito doble, un cuatro.", "bubble": "¡UN CUATRO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "¿Un cuatro? Esa es inspectora. De Hacienda o de columpios, pero inspectora."},
+    {"who": "lola", "to": "pepe", "text": "Yo la he visto mirar el tobogán con lupa. Con lupa, Pepe."},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Dicen que cierra el parque. Y que ya sabe a quién culpar.", "bubble": "¡LO CIERRA!", "react": ["lola"]},
+    {"who": "narrador", "text": "Pepe vuela hasta el banco y lee la libreta por encima del hombro."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que no puntúa a las madres!! ¡¡Nos puntúa a NOSOTROS!!", "bubble": "¡A NOSOTROS!", "react": ["lola", "toni"]},
+    {"who": "lola", "to": "pepe", "text": "¿A nosotros? ¿Y qué pone de mí?"},
+    {"who": "pepe", "to": "lola", "text": "Lola, un nueve: elegante, buen lazo. Toni, un ocho. Y yo... un dos."},
+    {"who": "toni", "to": "pepe", "text": "Es ilustradora, hombre. Está dibujando un cuento de palomas para su niño."},
+    {"who": "pepe", "text": "¿Un dos por moverme? Desde hoy no parpadeo hasta el capítulo tres."}
+  ],
+  "outro": "¿Qué nota le pondrías tú a Pepe?"
+}
