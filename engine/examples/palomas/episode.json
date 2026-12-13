@@ -1,134 +1,141 @@
 {
- "title": "La del cuarto saca dos sillas cada tarde… y vive sola 🍰",
+ "title": "La madre del abrigo verde lo apunta TODO en una libreta 📓",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "mari",
-  "carmen",
-  "paco"
+  "lola",
+  "toni",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, a las siete, la del cuarto saca dos sillas al balcón. Y una tarta.",
+   "text": "Nadie en el parque sabía qué apuntaba la madre del abrigo verde… hasta hoy.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 3.963
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen... pone dos tazas. Y vive sola desde hace años.",
-   "at": 5.147,
-   "dur": 2.714,
-   "to": "carmen",
+   "text": "Toni... la del abrigo verde lleva tres semanas apuntando en una libreta.",
+   "at": 4.843,
+   "dur": 3.618,
+   "to": "toni",
    "bubble": {
-    "text": "¡DOS TAZAS!",
-    "over": "carmen"
+    "text": "¡LIBRETA!",
+    "over": "toni"
    },
    "react": [
-    "carmen"
+    "toni"
    ]
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco, tiene un novio secreto. Baja del quinto por la ropa tendida.",
-   "at": 8.391,
-   "dur": 3.894,
-   "to": "paco",
+   "text": "Pepe, está puntuando a las madres. A la del carrito doble, un cuatro.",
+   "at": 8.991,
+   "dur": 3.644,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UN NOVIO!",
-    "over": "paco"
+    "text": "¡UN CUATRO!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Un novio? Yo no he visto a nadie. Pero a nadie, ¿eh?",
-   "at": 12.465,
-   "dur": 2.317,
-   "to": "mari"
+   "text": "¿Un cuatro? Esa es inspectora. De Hacienda o de columpios, pero inspectora.",
+   "at": 12.815,
+   "dur": 4.039,
+   "to": "lola"
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues la tarta desaparece entera. Eso no se lo come una señora sola.",
-   "at": 14.962,
-   "dur": 3.605,
-   "to": "carmen"
+   "text": "Yo la he visto mirar el tobogán con lupa. Con lupa, Pepe.",
+   "at": 17.034,
+   "dur": 3.077,
+   "to": "pepe"
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Es un fantasma. El de su marido, que era muy goloso.",
-   "at": 18.747,
-   "dur": 2.841
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Dicen que cierra el parque. Y que ya sabe a quién culpar.",
+   "at": 20.641,
+   "dur": 2.895,
+   "to": "lola",
+   "bubble": {
+    "text": "¡LO CIERRA!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Mari y Carmen se esconden entre las sábanas tendidas. Siete en punto.",
-   "at": 21.768,
-   "dur": 3.881
+   "text": "Pepe vuela hasta el banco y lee la libreta por encima del hombro.",
+   "at": 23.716,
+   "dur": 3.462
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que se ha sentado alguien en la silla!! ¡¡Y lleva servilleta!!",
-   "at": 25.979,
-   "dur": 3.139,
+   "text": "¡¡Que no puntúa a las madres!! ¡¡Nos puntúa a NOSOTROS!!",
+   "at": 27.509,
+   "dur": 2.786,
    "bubble": {
-    "text": "¡LA SILLA!",
-    "over": "carmen"
+    "text": "¡A NOSOTROS!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "lola",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Paco... ¿qué haces tú en la silla con una servilleta al cuello?",
-   "at": 29.298,
-   "dur": 2.832,
-   "to": "paco",
-   "react": [
-    "carmen"
-   ]
+   "text": "¿A nosotros? ¿Y qué pone de mí?",
+   "at": 30.474,
+   "dur": 1.457,
+   "to": "pepe"
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Merendar. Doña Herminia me pone tarta de manzana desde marzo.",
-   "at": 32.31,
-   "dur": 3.148
+   "text": "Lola, un nueve: elegante, buen lazo. Toni, un ocho. Y yo... un dos.",
+   "at": 32.112,
+   "dur": 3.604,
+   "to": "lola"
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Y por qué decías que no habías visto a nadie?",
-   "at": 35.637,
-   "dur": 2.486,
-   "to": "paco"
+   "text": "Es ilustradora, hombre. Está dibujando un cuento de palomas para su niño.",
+   "at": 35.896,
+   "dur": 3.791,
+   "to": "pepe"
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Porque si os lo cuento, mañana somos cuarenta palomas. Y la tarta es pequeña.",
-   "at": 38.303,
-   "dur": 4.096
+   "text": "¿Un dos por moverme? Desde hoy no parpadeo hasta el capítulo tres.",
+   "at": 39.868,
+   "dur": 3.562
   }
  ],
  "outro": {
-  "text": "¿Tú también esconderías un chollo así?",
-  "at": 42.779
+  "text": "¿Qué nota le pondrías tú a Pepe?",
+  "at": 43.809
  },
- "duration": 46.11
+ "duration": 46.78
 }
