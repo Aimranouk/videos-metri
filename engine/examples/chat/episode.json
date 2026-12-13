@@ -1,5 +1,5 @@
 {
- "title": "Cena de empresa: somos 30… y hay 31 reservas 🎄",
+ "title": "En el plano de la boda pone «Mesa 4: La Otra» 💒",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,108 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cena de Navidad de la oficina. Somos treinta. El restaurante tiene treinta y una reservas.",
+   "text": "Faltan tres días para la boda. Alguien sube el plano de mesas al grupo.",
    "at": 0.35,
-   "dur": 4.992
+   "dur": 4.006
   },
   {
-   "who": "Celia",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Chicos, he visto la lista del restaurante. Hay un nombre que no conozco.",
-   "at": 6.072,
-   "dur": 3.657
+   "text": "¿Quién ha puesto en la mesa cuatro a «La Otra»? 😳",
+   "at": 5.086,
+   "dur": 2.879
   },
   {
-   "who": "Jorge",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Será el nuevo de contabilidad. O la ex del jefe, que vuelve.",
-   "at": 10.459,
-   "dur": 3.264,
+   "text": "Eso lo ha escrito Alberto. Con su letra. Lo juro.",
+   "at": 8.695,
+   "dur": 2.624,
    "react": [
-    "Celia"
+    "Noelia"
    ]
   },
   {
-   "who": "Celia",
+   "who": "Abuela Concha",
    "mode": "normal",
-   "text": "Pone «Rufino». Mesa principal. Al lado del jefe.",
-   "at": 14.453,
-   "dur": 2.587
+   "text": "Yo ya sabía que ese chico tenía cara de dos bodas.",
+   "at": 12.049,
+   "dur": 3.099
   },
   {
-   "who": "Jorge",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Al lado del jefe... Ese es de Hacienda. Viene a auditarnos con el cordero.",
-   "at": 17.769,
-   "dur": 4.027
+   "text": "Y le ha pedido menú especial. ¡Con langosta!",
+   "at": 15.878,
+   "dur": 2.273
   },
   {
-   "who": "Paqui",
+   "who": "Toño",
    "mode": "deleted",
-   "text": "Ay, que eso lo apunté yo.",
-   "at": 22.526,
-   "dur": 1.515
+   "text": "Igual es la ex de Murcia, la del karaoke...",
+   "at": 18.881,
+   "dur": 2.468
   },
   {
-   "who": "Celia",
+   "who": "Abuela Concha",
+   "mode": "normal",
+   "text": "Me siento a su lado y le tiro el consomé encima.",
+   "at": 22.079,
+   "dur": 2.89
+  },
+  {
+   "who": "Noelia",
    "mode": "shout",
-   "text": "¡¿Paqui has borrado un mensaje?! ¡¿Quién es Rufino?!",
-   "at": 24.921,
-   "dur": 2.163,
+   "text": "¡¡Vero dice que La Otra viene en avión y trae al niño!!",
+   "at": 25.849,
+   "dur": 2.529,
    "react": [
-    "Jorge"
+    "Toño",
+    "Abuela Concha"
    ]
   },
   {
-   "who": "Paqui",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Rufino es el robot aspirador. Lleva once años limpiando la planta.",
-   "at": 27.814,
-   "dur": 3.882
+   "text": "¿¿Un niño?? Que alguien avise al cura, por favor.",
+   "at": 29.108,
+   "dur": 2.557
   },
   {
-   "who": "Paqui",
+   "who": "Vero",
    "mode": "normal",
-   "text": "Le he pedido menú infantil y un gorrito de Papá Noel.",
-   "at": 32.425,
-   "dur": 2.706
+   "text": "La Otra es mi tía abuela de Argentina. Hay dos Otilias: la Otilia y La Otra.",
+   "at": 32.396,
+   "dur": 4.032
   },
   {
-   "who": "Jorge",
+   "who": "Vero",
    "mode": "normal",
-   "text": "¿Y por qué va al lado del jefe?",
-   "at": 35.861,
-   "dur": 1.813
+   "text": "Y «el niño» es su novio. Tiene ochenta y nueve años.",
+   "at": 37.158,
+   "dur": 2.752
   },
   {
-   "who": "Paqui",
+   "who": "Abuela Concha",
    "mode": "normal",
-   "text": "Porque tiene más antigüedad que tú, Jorge. Y trabaja más.",
-   "at": 38.404,
-   "dur": 3.11
+   "text": "Pues el consomé se lo tiro igual. Me quitó un novio en el cincuenta y ocho.",
+   "at": 40.64,
+   "dur": 4.335
   }
  ],
  "outro": {
-  "text": "¿Quién sería el Rufino de tu oficina?",
-  "at": 41.894
+  "text": "¿Tú a quién sentarías en la mesa de La Otra?",
+  "at": 45.355
  },
- "duration": 45.25,
- "group": "Cena Navidad · 2ª planta 🎄",
- "theme": "menta",
+ "duration": 48.88,
+ "group": "Boda Vero y Alberto 💒",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Celia",
+   "name": "Noelia",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Jorge",
+   "name": "Toño",
    "color": "#2d7be0",
    "voz": "hombre"
   },
   {
-   "name": "Paqui",
-   "color": "#c77d14",
+   "name": "Abuela Concha",
+   "color": "#1f8f6a",
+   "voz": "abuela"
+  },
+  {
+   "name": "Vero",
+   "color": "#b45ad6",
    "voz": "mujer"
   }
  ]
