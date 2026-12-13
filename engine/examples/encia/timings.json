@@ -1,0 +1,107 @@
+{
+ "duration": 39.4,
+ "lines": [
+  {
+   "who": "colmillo",
+   "mode": "shout",
+   "text": "¡¡La paleta me engaña!! ¡¡Tiene a otro escondido debajo de la encía!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 3.499
+  },
+  {
+   "who": "narrador",
+   "text": "Boca de Lucas, seis años. Hoy: polígrafo.",
+   "gap": 0.1,
+   "at": 3.749,
+   "dur": 2.368
+  },
+  {
+   "who": "lengua",
+   "text": "Paleta, mírame. ¿Te estás viendo con otro?",
+   "gap": 0.1,
+   "at": 6.217,
+   "dur": 2.304
+  },
+  {
+   "who": "paleta",
+   "text": "¡No! ¡Yo solo vivo para esta boca!",
+   "gap": 0.6,
+   "at": 8.621,
+   "dur": 1.725
+  },
+  {
+   "who": "muela",
+   "mode": "whisper",
+   "text": "Mentira. Tiembla cada vez que el niño muerde una manzana.",
+   "gap": 0.1,
+   "at": 10.945,
+   "dur": 3.181
+  },
+  {
+   "who": "colmillo",
+   "mode": "shout",
+   "text": "¡¡Y ya ni me roza!! ¡¡Se está separando de mí!!",
+   "gap": 0.1,
+   "at": 14.226,
+   "dur": 2.49
+  },
+  {
+   "who": "lengua",
+   "mode": "whisper",
+   "text": "Última pregunta. ¿Hay otro... ahí abajo?",
+   "gap": 0.2,
+   "at": 16.816,
+   "dur": 2.219
+  },
+  {
+   "who": "paleta",
+   "text": "Sí. Es más joven, más grande... y viene a quitarme el sitio.",
+   "gap": 0.35,
+   "at": 19.235,
+   "dur": 3.107
+  },
+  {
+   "who": "definitivo",
+   "text": "Hola. Soy el diente definitivo. Me quedo para siempre.",
+   "gap": 0.1,
+   "at": 22.692,
+   "dur": 2.846
+  },
+  {
+   "who": "colmillo",
+   "text": "¿Que no es tu amante... que es tu sustituto?",
+   "gap": 0.1,
+   "at": 25.638,
+   "dur": 2.324
+  },
+  {
+   "who": "paleta",
+   "mode": "shout",
+   "text": "¡¡Adiós, Colmillo!! ¡¡Me caigo!!",
+   "gap": 0.45,
+   "at": 28.062,
+   "dur": 1.449
+  },
+  {
+   "who": "narrador",
+   "text": "Esa noche, debajo de la almohada...",
+   "gap": 0.1,
+   "at": 29.961,
+   "dur": 1.922
+  },
+  {
+   "who": "paleta",
+   "text": "¿Dos euros? ¿Seis años mordiendo bocadillos... por dos euros?",
+   "gap": 0.3,
+   "at": 31.983,
+   "dur": 3.141
+  },
+  {
+   "who": "narrador",
+   "text": "¿Cuánto te dieron a ti por tu primer diente?",
+   "at": 35.424,
+   "dur": 2.475
+  }
+ ]
+}

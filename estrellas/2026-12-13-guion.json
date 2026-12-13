@@ -1,0 +1,89 @@
+{
+  "title": "¡Polígrafo en la boca: la paleta tiene a otro debajo!",
+  "slug": "encia",
+  "voces": {
+    "lengua": "mujer",
+    "paleta": "chica",
+    "colmillo": "hombre",
+    "muela": "abuela",
+    "definitivo": "chico"
+  },
+  "start": 0.15,
+  "cola": 1.3,
+  "lines": [
+    {
+      "who": "colmillo",
+      "mode": "shout",
+      "text": "¡¡La paleta me engaña!! ¡¡Tiene a otro escondido debajo de la encía!!",
+      "gap": 0.1
+    },
+    {
+      "who": "narrador",
+      "text": "Boca de Lucas, seis años. Hoy: polígrafo.",
+      "gap": 0.1
+    },
+    {
+      "who": "lengua",
+      "text": "Paleta, mírame. ¿Te estás viendo con otro?",
+      "gap": 0.1
+    },
+    {
+      "who": "paleta",
+      "text": "¡No! ¡Yo solo vivo para esta boca!",
+      "gap": 0.6
+    },
+    {
+      "who": "muela",
+      "mode": "whisper",
+      "text": "Mentira. Tiembla cada vez que el niño muerde una manzana.",
+      "gap": 0.1
+    },
+    {
+      "who": "colmillo",
+      "mode": "shout",
+      "text": "¡¡Y ya ni me roza!! ¡¡Se está separando de mí!!",
+      "gap": 0.1
+    },
+    {
+      "who": "lengua",
+      "mode": "whisper",
+      "text": "Última pregunta. ¿Hay otro... ahí abajo?",
+      "gap": 0.2
+    },
+    {
+      "who": "paleta",
+      "text": "Sí. Es más joven, más grande... y viene a quitarme el sitio.",
+      "gap": 0.35
+    },
+    {
+      "who": "definitivo",
+      "text": "Hola. Soy el diente definitivo. Me quedo para siempre.",
+      "gap": 0.1
+    },
+    {
+      "who": "colmillo",
+      "text": "¿Que no es tu amante... que es tu sustituto?",
+      "gap": 0.1
+    },
+    {
+      "who": "paleta",
+      "mode": "shout",
+      "text": "¡¡Adiós, Colmillo!! ¡¡Me caigo!!",
+      "gap": 0.45
+    },
+    {
+      "who": "narrador",
+      "text": "Esa noche, debajo de la almohada...",
+      "gap": 0.1
+    },
+    {
+      "who": "paleta",
+      "text": "¿Dos euros? ¿Seis años mordiendo bocadillos... por dos euros?",
+      "gap": 0.3
+    },
+    {
+      "who": "narrador",
+      "text": "¿Cuánto te dieron a ti por tu primer diente?"
+    }
+  ]
+}
