@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La fuente de la plaza cumple TODOS los deseos… ⛲",
+  "mood": "manana",
+  "barrio": "plaza-mayor",
+  "cast": ["rosi", "toni", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "La fuente de la plaza lleva una semana cumpliendo deseos. Todos. Sin fallar uno."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni... el frutero pidió encontrar a su perro. Y al día siguiente, perro.", "bubble": "¡MILAGRO!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen, doña Elvira pidió que su hijo la llamara. Y la llamó. ¡Desde Alemania!", "bubble": "¡ALEMANIA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Y el del bar pidió terraza. Hoy tiene ocho mesas y sombrilla."},
+    {"who": "rosi", "to": "toni", "text": "Dicen que el agua viene de un manantial bendito. Que es milagrosa."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que el ayuntamiento va a poner un torno y cobrar cinco euros por deseo!!", "bubble": "¡CINCO EUROS!", "react": ["rosi", "carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Chicos... tengo que confesaros algo. Yo sé quién cumple los deseos.", "bubble": "CONFESIÓN", "react": ["rosi", "toni"]},
+    {"who": "carmen", "to": "toni", "text": "Faustino, el barrendero. Escucha los deseos y los cumple con las monedas."},
+    {"who": "rosi", "to": "carmen", "text": "¿Y tú cómo sabes eso, Carmen?"},
+    {"who": "carmen", "to": "rosi", "text": "Porque soy su ayudante. El perro del frutero lo encontré yo.", "bubble": "¡ERA ELLA!", "react": ["rosi", "toni"]},
+    {"who": "toni", "to": "carmen", "text": "Entonces... mi bocadillo de calamares, ¿también lo ha oído?"},
+    {"who": "carmen", "to": "toni", "text": "Lo ha oído. Pero con veinte céntimos, Toni, te llega para la miga."}
+  ],
+  "outro": "¿Qué le pedirías tú a la fuente de tu plaza?"
+}
