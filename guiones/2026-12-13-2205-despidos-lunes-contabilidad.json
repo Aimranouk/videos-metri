@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El jefe escribe «despidos el lunes»… y lo borra 😱",
+  "group": "Oficina Contabilidad 🧾",
+  "theme": "menta",
+  "members": [
+    {"name": "Gerardo", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Begoña", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iván", "color": "#1f8f6a", "voz": "chico"},
+    {"name": "Loli", "color": "#c7781a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Viernes, ocho menos diez. El jefe escribe en el grupo... y lo borra."},
+    {"who": "Gerardo", "mode": "deleted", "text": "Lo de los despidos, el lunes a primera hora. Que no se enteren."},
+    {"who": "Begoña", "text": "Gerardo... ¿qué despidos? Que lo hemos leído todos.", "react": ["Iván"]},
+    {"who": "Iván", "text": "Yo he leído «despidos» y «que no se enteren». Estoy temblando."},
+    {"who": "Begoña", "text": "Somos cuatro. Si echa a dos, nos toca a Iván o a mí."},
+    {"who": "Loli", "text": "A mí no, que yo hago el café. Sin café esto se hunde."},
+    {"who": "Iván", "mode": "shout", "text": "¡¿Cómo que me toca a mí?! ¡Si me acabo de hipotecar!", "react": ["Begoña", "Loli"]},
+    {"who": "Gerardo", "text": "Pero qué despidos. Era «la despedida». La mía. Me caso en marzo."},
+    {"who": "Gerardo", "text": "Os iba a invitar a todos. Era sorpresa. Bueno... era.", "react": ["Loli"]},
+    {"who": "Iván", "text": "Ah. Pues ya he mandado el currículum a tres empresas."},
+    {"who": "Iván", "text": "Y me han cogido en dos. El lunes no vengo."}
+  ],
+  "outro": "¿Tú también habrías mandado el currículum?"
+}
