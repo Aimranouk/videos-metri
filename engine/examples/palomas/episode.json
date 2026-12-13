@@ -1,172 +1,133 @@
 {
- "title": "La de las cremas del mercadillo aparece con 20 años menos… 🧴",
+ "title": "Alguien escribe PERDÓNAME, CONCHI en la arena del paseo… 🏖️",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "pepe",
-  "lola"
+  "rosi",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Doña Pura vende cremas en el mercadillo desde hace cuarenta años. Hoy ha llegado... con veinte menos.",
+   "text": "Esta noche, bajo las farolas del paseo, apareció un mensaje gigante en la arena.",
    "at": 0.35,
-   "dur": 5.397
+   "dur": 4.224
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Carmen... pone PERDÓNAME, CONCHI. Con letras de tres metros.",
+   "at": 5.104,
+   "dur": 3.115,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡PERDÓNAME!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Eso es Eusebio, el marido. Algo gordo ha hecho, que nunca pide perdón.",
+   "at": 8.399,
+   "dur": 4.047,
+   "to": "rosi"
   },
   {
    "who": "toni",
-   "mode": "whisper",
-   "text": "Pepe... la de las cremas. Ni una arruga. Ni media.",
-   "at": 6.277,
-   "dur": 2.407,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡NI UNA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
+   "mode": "normal",
+   "text": "Dicen en el quiosco que Eusebio se ha jugado el piso al mus.",
+   "at": 12.626,
+   "dur": 3.067,
+   "to": "carmen"
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Eso es la crema nueva. La que vende a tres euros el bote.",
-   "at": 8.865,
-   "dur": 3.351,
-   "to": "lola",
-   "bubble": {
-    "text": "¡TRES EUROS!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Qué crema ni qué crema. Se ha ido a operar a escondidas.",
-   "at": 12.395,
-   "dur": 2.715,
+   "text": "Qué va. Que se ha escapado con la monitora de aquagym.",
+   "at": 15.873,
+   "dur": 2.729,
    "to": "toni",
    "bubble": {
-    "text": "¡OPERADA!",
+    "text": "¡FUGADO!",
     "over": "toni"
    },
    "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "A medianoche, medio barrio estaba asomado a la barandilla del paseo.",
+   "at": 18.782,
+   "dur": 3.627
+  },
+  {
+   "who": "toni",
+   "mode": "shout",
+   "text": "¡¡Que Conchi ha bajado a la playa con la zapatilla en la mano!!",
+   "at": 22.739,
+   "dur": 2.825,
+   "bubble": {
+    "text": "¡ZAPATILLA!",
+    "over": "toni"
+   },
+   "react": [
+    "rosi",
+    "carmen"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces baja la marea. Y aparece el final del mensaje.",
+   "at": 25.744,
+   "dur": 3.179
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pone: por ganarte el concurso de croquetas. Firmado: tu madre.",
+   "at": 29.103,
+   "dur": 3.305,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡SU MADRE!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen",
     "toni"
    ]
   },
   {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Y dice el de los calcetines que ya no reconoce ni a su marido.",
-   "at": 15.64,
-   "dur": 3.168,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡NI AL MARIDO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe",
-    "lola"
-   ]
-  },
-  {
-   "who": "narrador",
+   "who": "carmen",
    "mode": "normal",
-   "text": "En diez minutos, la cola para comprar crema daba la vuelta al mercadillo.",
-   "at": 18.988,
-   "dur": 3.925
-  },
-  {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡Que se han agotado los botes y se están pegando por el último!!",
-   "at": 23.243,
-   "dur": 3.313,
-   "bubble": {
-    "text": "¡AGOTADO!",
-    "over": "pepe"
-   },
-   "react": [
-    "toni",
-    "lola"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Entonces, por detrás del puesto, aparece Doña Pura. Con todas sus arrugas.",
-   "at": 26.736,
-   "dur": 4.175
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Ay, madre. Hay dos Puras. Una vieja y una nueva.",
-   "at": 31.091,
-   "dur": 2.466,
-   "to": "toni",
-   "bubble": {
-    "text": "¡DOS PURAS!",
-    "over": "toni"
-   },
-   "react": [
-    "toni",
-    "pepe"
-   ]
+   "text": "¿Su madre? ¿La que juró que ese año no se presentaba?",
+   "at": 32.588,
+   "dur": 2.994,
+   "to": "rosi"
   },
   {
    "who": "toni",
    "mode": "normal",
-   "text": "Es su gemela. Nadie sabía que existía. Vive en Canarias.",
-   "at": 33.738,
-   "dur": 3.106,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡GEMELA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe",
-    "lola"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Y lleva treinta años poniéndose la crema que le manda Pura.",
-   "at": 37.374,
-   "dur": 3.091,
-   "to": "lola",
-   "bubble": {
-    "text": "¡TREINTA AÑOS!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "O sea, que la crema funciona... y Pura no se la ha puesto en su vida.",
-   "at": 40.645,
-   "dur": 3.511,
-   "to": "lola"
+   "text": "Y Conchi ya le ha contestado en la arena: REVANCHA EN NOCHEBUENA.",
+   "at": 35.762,
+   "dur": 3.299
   }
  ],
  "outro": {
-  "text": "¿Tú habrías hecho cola por la crema?",
-  "at": 44.536
+  "text": "¿Quién crees que hace mejores croquetas, Conchi o su madre?",
+  "at": 39.441
  },
- "duration": 47.78
+ "duration": 43.77
 }
