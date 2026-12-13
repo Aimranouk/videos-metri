@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Engracia gana el bingo 7 jueves seguidos… y hay un sobre 🎱",
+  "group": "Bingo Centro Cívico · Jueves 🎱",
+  "theme": "noche",
+  "members": [
+    {"name": "Asunción", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Rafa", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Yoli", "color": "#16a34a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, 19:52. En el grupo del bingo alguien suelta la bomba."},
+    {"who": "Asunción", "text": "Engracia ha cantado bingo OTRA VEZ. Siete jueves seguidos."},
+    {"who": "Rafa", "text": "Eso no es suerte. Eso es estadística criminal.", "react": ["Asunción"]},
+    {"who": "Yoli", "text": "Tranquilos. Llevo tres jueves investigando. Tengo pruebas."},
+    {"who": "Yoli", "text": "Patricio, el que canta los números, le guiña un ojo antes de cada bola."},
+    {"who": "Yoli", "text": "Y al salir, Engracia le da un sobre gordo en el aparcamiento.", "react": ["Rafa"]},
+    {"who": "Rafa", "mode": "shout", "text": "¡¿Un sobre?! ¡Esto es una mafia del bingo!", "react": ["Asunción"]},
+    {"who": "Asunción", "mode": "deleted", "text": "Yo siempre dije que Patricio tenía cara de tahúr de película."},
+    {"who": "Yoli", "text": "He visto lo que hay dentro. Un táper de croquetas y una nota: «Come verdura, hijo»."},
+    {"who": "Rafa", "text": "¿HIJO? ¿Engracia es la madre de Patricio? ¡Pues es enchufe!"},
+    {"who": "Yoli", "text": "No. El guiño es un orzuelo. Y ella juega con cuarenta cartones en un carro de la compra."},
+    {"who": "Asunción", "text": "¿Cuarenta? El jueves llevo yo el carro... y a mi nuera."}
+  ],
+  "outro": "¿Tú qué habrías pensado del sobre?"
+}
