@@ -1,5 +1,5 @@
 {
- "title": "Desaparecen las lechugas del campeón del huerto… cada noche 🥬",
+ "title": "El club de lectura destapa lo de Ernesto y la viuda del 5º… 📖",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,124 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, 7:02. El grupo del huerto se despierta con una alarma.",
+   "text": "Martes, 22:14. En el club de lectura nadie ha leído el libro. Pero esto sí.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 4.627
   },
   {
-   "who": "Fermina",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "Otra vez. Falta una lechuga en el bancal catorce. El de Julián.",
-   "at": 5.197,
-   "dur": 3.608
+   "text": "Mañana os llevo lo de Ernesto y la viuda del quinto. Lo tengo todo escrito.",
+   "at": 5.707,
+   "dur": 4.403
   },
   {
-   "who": "Óscar",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Eso son conejos. Lo dije en la asamblea y nadie me hizo caso.",
-   "at": 9.535,
-   "dur": 3.62
-  },
-  {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "¿Conejos que dejan la tierra rastrillada? Eso es alguien con envidia.",
-   "at": 13.885,
-   "dur": 3.659
-  },
-  {
-   "who": "Fermina",
-   "mode": "normal",
-   "text": "Julián gana el concurso de lechugas desde hace once años. Envidia hay para dar y regalar.",
-   "at": 18.274,
-   "dur": 5.402,
+   "text": "¿Cómo que Ernesto y la viuda? ¿Nuestro Ernesto?",
+   "at": 10.84,
+   "dur": 2.347,
    "react": [
-    "Óscar"
+    "Dani"
    ]
   },
   {
-   "who": "Lucía",
+   "who": "Dani",
    "mode": "normal",
-   "text": "He puesto la cámara de mi abuelo apuntando al catorce. Esta noche lo pillamos.",
-   "at": 24.406,
-   "dur": 3.981
+   "text": "Ya decía yo que los martes venía oliendo a colonia.",
+   "at": 13.917,
+   "dur": 2.716
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "Y ahora subraya los libros en rosa. Eso es amor, chicos.",
+   "at": 17.363,
+   "dur": 3.221
+  },
+  {
+   "who": "Rosario",
+   "mode": "normal",
+   "text": "Capítulo tres: se fugan a la costa con el dinero de la parroquia.",
+   "at": 21.314,
+   "dur": 3.634,
+   "react": [
+    "Nuria",
+    "Dani"
+   ]
+  },
+  {
+   "who": "Dani",
+   "mode": "shout",
+   "text": "¡¡Ernesto se fuga con la viuda y la hucha del cura!!",
+   "at": 25.828,
+   "dur": 2.447,
+   "react": [
+    "Nuria"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 7:15. Lucía sube el vídeo.",
-   "at": 28.567,
-   "dur": 2.303
+   "text": "Entonces Ernesto, que lleva tres años sin escribir en el grupo, escribe.",
+   "at": 28.455,
+   "dur": 3.968
   },
   {
-   "who": "Lucía",
-   "mode": "shout",
-   "text": "¡¡Es Julián!! ¡¡Arranca las suyas y planta otras con pegatina!!",
-   "at": 31.749,
-   "dur": 2.819,
-   "react": [
-    "Fermina",
-    "Óscar"
-   ]
-  },
-  {
-   "who": "Óscar",
+   "who": "Ernesto",
    "mode": "normal",
-   "text": "¿Once años ganando con lechugas de supermercado?",
-   "at": 35.298,
-   "dur": 2.802
+   "text": "Rosario, te pedí que el malo de tu novela no se llamara como yo.",
+   "at": 33.153,
+   "dur": 3.721
   },
   {
-   "who": "Julián",
+   "who": "Rosario",
+   "mode": "normal",
+   "text": "Es mi primera novela, hijos. Mañana la presento. Ya traéis la reseña hecha.",
+   "at": 37.604,
+   "dur": 4.494
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "Pues será el primer libro que este club se lee entero.",
+   "at": 42.828,
+   "dur": 2.773
+  },
+  {
+   "who": "Ernesto",
    "mode": "deleted",
-   "text": "Es que las mías salen amargas. Las del súper no.",
-   "at": 38.831,
-   "dur": 2.827
-  },
-  {
-   "who": "Fermina",
-   "mode": "normal",
-   "text": "Pues este año el premio se lo damos al súper. Y a Julián, el de rastrillo.",
-   "at": 42.387,
-   "dur": 4.205
+   "text": "Lo de la colonia sí es verdad, eh.",
+   "at": 46.331,
+   "dur": 2.082
   }
  ],
  "outro": {
-  "text": "¿Le quitarías los once premios a Julián?",
-  "at": 46.972
+  "text": "¿Te leerías la novela de Rosario?",
+  "at": 48.793
  },
- "duration": 50.5,
- "group": "Huertos La Vaguada 🥕",
- "theme": "chicle",
+ "duration": 51.85,
+ "group": "Club de lectura Los Martes 📖",
+ "theme": "menta",
  "members": [
   {
-   "name": "Fermina",
-   "color": "#e0457a",
+   "name": "Rosario",
+   "color": "#b8478a",
    "voz": "abuela"
   },
   {
-   "name": "Óscar",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Nuria",
+   "color": "#1f7fbf",
+   "voz": "mujer"
   },
   {
-   "name": "Lucía",
-   "color": "#1f8f6a",
-   "voz": "chica"
+   "name": "Dani",
+   "color": "#2f9a4e",
+   "voz": "chico"
   },
   {
-   "name": "Julián",
-   "color": "#c7781a",
+   "name": "Ernesto",
+   "color": "#c46a1c",
    "voz": "abuelo"
   }
  ]
