@@ -1,5 +1,5 @@
 {
- "title": "El coche de la plaza 14 lleva 10 años parado… y hoy brilla 🚗",
+ "title": "El jefe escribe «despidos el lunes»… y lo borra 😱",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 7:12. En el grupo del garaje nadie había escrito en dos años.",
+   "text": "Viernes, ocho menos diez. El jefe escribe en el grupo... y lo borra.",
    "at": 0.35,
-   "dur": 4.023
+   "dur": 3.648
   },
   {
-   "who": "Aurora",
-   "mode": "normal",
-   "text": "El coche de la plaza catorce lleva diez años sin moverse. Y hoy está reluciente.",
-   "at": 5.103,
-   "dur": 4.764
-  },
-  {
-   "who": "Kike",
-   "mode": "normal",
-   "text": "Y tiene ambientador de pino. Lo he olido al pasar.",
-   "at": 10.597,
-   "dur": 2.648,
-   "react": [
-    "Marisa"
-   ]
-  },
-  {
-   "who": "Marisa",
-   "mode": "normal",
-   "text": "Anoche vi luz dentro. A las tres de la mañana.",
-   "at": 13.976,
-   "dur": 2.603
-  },
-  {
-   "who": "Aurora",
-   "mode": "normal",
-   "text": "Alguien vive ahí abajo. Lo sé. Tengo olfato de portera.",
-   "at": 17.308,
-   "dur": 3.27
-  },
-  {
-   "who": "Kike",
-   "mode": "normal",
-   "text": "Me he escondido detrás de una columna. Voy a investigar.",
-   "at": 21.308,
-   "dur": 2.912
-  },
-  {
-   "who": "Kike",
-   "mode": "shout",
-   "text": "¡¡Hay un señor dentro hablando solo y dice AURORA!!",
-   "at": 25.1,
-   "dur": 2.509,
-   "react": [
-    "Aurora",
-    "Marisa"
-   ]
-  },
-  {
-   "who": "Aurora",
+   "who": "Gerardo",
    "mode": "deleted",
-   "text": "Ay, madre. Que me lleva espiando diez años.",
-   "at": 28.339,
-   "dur": 2.508
+   "text": "Lo de los despidos, el lunes a primera hora. Que no se enteren.",
+   "at": 4.728,
+   "dur": 3.371
   },
   {
-   "who": "Venancio",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Soy yo, Aurora. El del primero. Aquí ensayo, que en casa me oye mi hermana.",
-   "at": 31.577,
-   "dur": 4.4
+   "text": "Gerardo... ¿qué despidos? Que lo hemos leído todos.",
+   "at": 8.829,
+   "dur": 2.496,
+   "react": [
+    "Iván"
+   ]
   },
   {
-   "who": "Venancio",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Diez años preparando cómo invitarte a un café. Hoy me sale.",
-   "at": 36.707,
-   "dur": 3.582
+   "text": "Yo he leído «despidos» y «que no se enteren». Estoy temblando.",
+   "at": 12.055,
+   "dur": 3.014
   },
   {
-   "who": "Aurora",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Venancio, sal del coche. Que sí. Pero lávame el mío también.",
-   "at": 41.019,
-   "dur": 3.454
+   "text": "Somos cuatro. Si echa a dos, nos toca a Iván o a mí.",
+   "at": 15.799,
+   "dur": 2.727
+  },
+  {
+   "who": "Loli",
+   "mode": "normal",
+   "text": "A mí no, que yo hago el café. Sin café esto se hunde.",
+   "at": 19.256,
+   "dur": 2.526
+  },
+  {
+   "who": "Iván",
+   "mode": "shout",
+   "text": "¡¿Cómo que me toca a mí?! ¡Si me acabo de hipotecar!",
+   "at": 22.662,
+   "dur": 2.231,
+   "react": [
+    "Begoña",
+    "Loli"
+   ]
+  },
+  {
+   "who": "Gerardo",
+   "mode": "normal",
+   "text": "Pero qué despidos. Era «la despedida». La mía. Me caso en marzo.",
+   "at": 25.623,
+   "dur": 3.443
+  },
+  {
+   "who": "Gerardo",
+   "mode": "normal",
+   "text": "Os iba a invitar a todos. Era sorpresa. Bueno... era.",
+   "at": 29.795,
+   "dur": 3.115,
+   "react": [
+    "Loli"
+   ]
+  },
+  {
+   "who": "Iván",
+   "mode": "normal",
+   "text": "Ah. Pues ya he mandado el currículum a tres empresas.",
+   "at": 33.64,
+   "dur": 2.581
+  },
+  {
+   "who": "Iván",
+   "mode": "normal",
+   "text": "Y me han cogido en dos. El lunes no vengo.",
+   "at": 36.951,
+   "dur": 2.202
   }
  ],
  "outro": {
-  "text": "¿Diez años ensayando o le habrías dicho algo antes?",
-  "at": 44.854
+  "text": "¿Tú también habrías mandado el currículum?",
+  "at": 39.533
  },
- "duration": 49.13,
- "group": "Garaje Portal 9 · Sótano 🚗",
- "theme": "cielo",
+ "duration": 42.96,
+ "group": "Oficina Contabilidad 🧾",
+ "theme": "menta",
  "members": [
   {
-   "name": "Aurora",
-   "color": "#d9468f",
-   "voz": "abuela"
-  },
-  {
-   "name": "Kike",
+   "name": "Gerardo",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Marisa",
-   "color": "#1f8f6a",
+   "name": "Begoña",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Venancio",
-   "color": "#b8641c",
-   "voz": "abuelo"
+   "name": "Iván",
+   "color": "#1f8f6a",
+   "voz": "chico"
+  },
+  {
+   "name": "Loli",
+   "color": "#c7781a",
+   "voz": "chica"
   }
  ]
 }
