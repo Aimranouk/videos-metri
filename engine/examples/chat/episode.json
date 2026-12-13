@@ -1,5 +1,5 @@
 {
- "title": "El monitor de spinning se fuga «con la de la bici 12» 🚴",
+ "title": "La redacción de Marcos: «Mi papá tiene otra casa secreta» 📝",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,123 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Miércoles, siete menos dos. La clase de spinning está llena. Y el monitor no aparece.",
+   "text": "Grupo de padres de tercero A. Domingo, diez de la noche. Alguien sube una foto.",
    "at": 0.35,
-   "dur": 4.672
+   "dur": 4.245
   },
   {
-   "who": "Vanesa",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Chicos. En recepción hay una nota de Álex: «Me voy con la de la bici doce».",
-   "at": 5.752,
-   "dur": 3.755
+   "text": "Mirad la redacción de Marcos. La han colgado en el pasillo del cole.",
+   "at": 5.325,
+   "dur": 3.477
   },
   {
-   "who": "Iker",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "¿La bici doce? ¡Si es la que viene siempre con mallas doradas!",
-   "at": 10.237,
-   "dur": 3.058,
+   "text": "«Mi papá tiene otra casa secreta. Va los domingos y no me deja ir».",
+   "at": 9.533,
+   "dur": 3.904,
    "react": [
-    "Vanesa"
+    "Susana",
+    "Pili"
    ]
   },
   {
-   "who": "Amparo",
+   "who": "Susana",
    "mode": "normal",
-   "text": "Dice la de recepción que llevaban semanas sudando juntos. Muy juntos.",
-   "at": 14.024,
-   "dur": 4.264
+   "text": "¿Otra casa? ¿El padre de Marcos? ¡Si parece un santo!",
+   "at": 14.167,
+   "dur": 2.747
   },
   {
-   "who": "Vanesa",
+   "who": "Pili",
+   "mode": "normal",
+   "text": "Yo lo veo salir cada domingo con bolsas de la ferretería. Muchas bolsas.",
+   "at": 17.644,
+   "dur": 4.53
+  },
+  {
+   "who": "Susana",
    "mode": "deleted",
-   "text": "Yo los vi compartiendo botella de agua. Eso ya es amor.",
-   "at": 19.019,
-   "dur": 3.028
+   "text": "Tanta ferretería... ese se está montando otra vida, os lo digo yo.",
+   "at": 22.904,
+   "dur": 3.466
   },
   {
-   "who": "Iker",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Y se ha llevado el altavoz. Que el altavoz es del gimnasio, eh.",
-   "at": 22.776,
-   "dur": 3.207
+   "text": "Y sigue: «Por teléfono le dice a una señora: llévate los bocadillos».",
+   "at": 27.1,
+   "dur": 3.627
   },
   {
-   "who": "Vanesa",
+   "who": "Pili",
    "mode": "shout",
-   "text": "¡¡Que la bici doce también ha desaparecido!! ¡La bici entera!",
-   "at": 26.864,
-   "dur": 3.051,
+   "text": "¡¡Que tiene otra familia en el pueblo!! ¡Lo sabe ya todo el patio!",
+   "at": 31.607,
+   "dur": 3.507,
    "react": [
-    "Iker",
-    "Amparo"
+    "Begoña",
+    "Susana"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Amparo, la de las mallas doradas, manda una foto al grupo.",
-   "at": 30.094,
-   "dur": 3.738
+   "text": "Entonces Raúl, el padre de Marcos, escribe por primera vez en el grupo.",
+   "at": 35.294,
+   "dur": 3.947
   },
   {
-   "who": "Amparo",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Estamos en el paseo. Le he puesto ruedas a la bici doce. Álex empuja.",
-   "at": 34.563,
-   "dur": 4.291
+   "text": "La otra casa es una casita en el árbol. Para el cumple de Marcos.",
+   "at": 39.97,
+   "dur": 3.602
   },
   {
-   "who": "Iker",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Amparo... ¿te has fugado en una bici estática?",
-   "at": 39.583,
-   "dur": 2.25
+   "text": "La señora es mi madre. Sujeta la escalera y trae los bocadillos.",
+   "at": 44.303,
+   "dur": 3.773
   },
   {
-   "who": "Amparo",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Me la he comprado. Clase privada, a mi ritmo. Y a las nueve, churros para los dos.",
-   "at": 42.564,
-   "dur": 4.658
+   "text": "Era sorpresa. Era. Gracias, grupo de padres de tercero A.",
+   "at": 48.805,
+   "dur": 3.344
   }
  ],
  "outro": {
-  "text": "¿Tú te fugarías con tu monitor de spinning?",
-  "at": 47.602
+  "text": "¿Qué habrías pensado tú al leer esa redacción?",
+  "at": 52.529
  },
- "duration": 51.17,
- "group": "Spinning 7:00 ☀️",
- "theme": "cielo",
+ "duration": 56.31,
+ "group": "Padres 3ºA · Cole 📚",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Vanesa",
-   "color": "#d6336c",
+   "name": "Begoña",
+   "color": "#c2255c",
    "voz": "mujer"
   },
   {
-   "name": "Iker",
-   "color": "#1971c2",
-   "voz": "chico"
+   "name": "Susana",
+   "color": "#7048e8",
+   "voz": "chica"
   },
   {
-   "name": "Amparo",
-   "color": "#e8590c",
+   "name": "Pili",
+   "color": "#2b8a3e",
    "voz": "abuela"
+  },
+  {
+   "name": "Raúl",
+   "color": "#1864ab",
+   "voz": "hombre"
   }
  ]
 }
