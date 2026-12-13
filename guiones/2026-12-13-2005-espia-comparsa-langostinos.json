@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Hay un espía en la comparsa… y está en el grupo 🦐",
+  "group": "Comparsa Los Salaos 🎭",
+  "theme": "chicle",
+  "members": [
+    {"name": "Maricarmen", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Josele", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Lorena", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Mamá Lorena", "color": "#c46a12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, diez de la noche. Una comparsa entera busca a un traidor."},
+    {"who": "Maricarmen", "text": "La comparsa de enfrente sale de langostinos. ¡Igual que nosotros!", "react": ["Josele"]},
+    {"who": "Josele", "text": "Y con nuestra coreografía. Hasta el paso de la pinza."},
+    {"who": "Maricarmen", "text": "Alguien de este grupo les ha pasado los bocetos. Y lo voy a averiguar."},
+    {"who": "Josele", "text": "Yo sospecho de Lorena. En los ensayos no suelta el móvil."},
+    {"who": "Lorena", "text": "¡Que hablo con mi novio! Sospecha de Josele, que les vende la tela."},
+    {"who": "Josele", "mode": "shout", "text": "¡¿Y quién ha metido en el grupo a Mamá Lorena?!", "react": ["Maricarmen"]},
+    {"who": "Lorena", "text": "Mi madre no tiene móvil. Y odia el carnaval.", "react": ["Maricarmen"]},
+    {"who": "Mamá Lorena", "mode": "deleted", "text": "Jefa, ahora le mando los bocetos del gorro. Los langostinos son nuestros."},
+    {"who": "Maricarmen", "text": "Lo hemos leído, Puri. Eres la directora de la otra comparsa."},
+    {"who": "Mamá Lorena", "text": "Pillada. Pero la idea del langostino os la vendí yo primero."},
+    {"who": "Josele", "text": "Eh... sí. Veinte euros me costó. Y me juró que era exclusiva."}
+  ],
+  "outro": "¿Tú habrías echado a Josele de la comparsa?"
+}
