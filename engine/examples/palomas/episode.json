@@ -1,122 +1,118 @@
 {
- "title": "El del 6 corta el seto de madrugada… y deja mensajes 🌳",
+ "title": "Alguien tira décimos a la fuente del pueblo cada noche… 🎟️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "pepe",
-  "paco",
-  "mari"
+  "toni",
+  "rosi",
+  "lola"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la urba nadie duerme desde que el del seis corta el seto a las cuatro.",
+   "text": "Faltan nueve días para la lotería. Y en la fuente del pueblo flotan décimos.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 4.203
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco... el seto del seis amaneció hoy con forma de corazón.",
-   "at": 4.699,
-   "dur": 3.172,
-   "to": "paco",
+   "text": "Rosi... anoche alguien tiró un décimo entero a la fuente.",
+   "at": 5.083,
+   "dur": 2.767,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CORAZÓN!",
-    "over": "paco"
+    "text": "¡UN DÉCIMO!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y apunta derechito a la casa del siete. La de la viuda Encarni.",
-   "at": 8.051,
-   "dur": 3.348,
-   "to": "mari",
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Pues Encarni ha recortado su seto esta noche. Con forma de cruz.",
-   "at": 11.929,
-   "dur": 3.305,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡UNA CRUZ!",
-    "over": "pepe"
-   }
+   "text": "Lola, que el de la tienda tira los décimos que no vende. Para no pagar.",
+   "at": 8.379,
+   "dur": 3.221,
+   "to": "lola",
+   "react": [
+    "lola"
+   ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Una cruz? Eso es que le ha dicho que no. Qué crueldad.",
-   "at": 15.414,
-   "dur": 2.692
+   "text": "¿Tirar? Eso es que sabe cuál va a tocar. Y tira los malos.",
+   "at": 11.78,
+   "dur": 2.862,
+   "to": "toni"
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "O que es un mapa del tesoro. Yo lo he visto en una película.",
-   "at": 18.286,
-   "dur": 3.14
+   "text": "Entonces el bueno se lo ha guardado. Ese se compra un yate.",
+   "at": 14.822,
+   "dur": 3.27
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres se posan en la farola a vigilar. Cuatro en punto. Se oyen tijeras.",
-   "at": 21.606,
-   "dur": 3.989
+   "text": "Las tres se posan en el caño a vigilar. Medianoche. Pasos en la plaza.",
+   "at": 18.272,
+   "dur": 4.053
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que el del seis acaba de hacer otro círculo!! ¡¡Y ella otra cruz!!",
-   "at": 25.926,
-   "dur": 3.005,
+   "text": "¡¡Que no es uno!! ¡¡Que hay cuarenta décimos en el fondo!!",
+   "at": 22.655,
+   "dur": 2.471,
    "bubble": {
-    "text": "¡OTRA!",
-    "over": "mari"
+    "text": "¡CUARENTA!",
+    "over": "rosi"
    },
    "react": [
-    "pepe",
-    "paco"
+    "toni",
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Esperad... círculo, cruz, círculo... ¡Si están jugando al tres en raya!",
-   "at": 29.111,
-   "dur": 3.982
+   "text": "Es el abuelo Celes. Besa cada décimo y lo moja tres veces.",
+   "at": 25.307,
+   "dur": 3.122
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Llevan tres semanas. Van empatados. Y el jardinero cobra de los dos.",
-   "at": 33.272,
-   "dur": 3.6
+   "text": "Dice que el agua de la fuente bendice los números. Luego los saca a secar.",
+   "at": 28.609,
+   "dur": 3.768
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Yo ya he votado. Me he posado en la casilla del medio. Y no pienso moverme.",
-   "at": 37.052,
-   "dur": 3.711
+   "text": "Lleva cuarenta años haciéndolo. Y no le ha tocado ni la pedrea.",
+   "at": 32.557,
+   "dur": 3.319
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Yo me he quedado uno para el nido. Si toca, la fuente me la compro yo.",
+   "at": 36.056,
+   "dur": 3.569
   }
  ],
  "outro": {
-  "text": "¿Tú a quién le darías la casilla del medio?",
-  "at": 41.143
+  "text": "¿Tú qué manía tienes con la lotería?",
+  "at": 40.005
  },
- "duration": 44.6
+ "duration": 43.19
 }
