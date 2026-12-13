@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El coche de la plaza 14 lleva 10 años parado… y hoy brilla 🚗",
+  "group": "Garaje Portal 9 · Sótano 🚗",
+  "theme": "cielo",
+  "members": [
+    {"name": "Aurora", "color": "#d9468f", "voz": "abuela"},
+    {"name": "Kike", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Marisa", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Venancio", "color": "#b8641c", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 7:12. En el grupo del garaje nadie había escrito en dos años."},
+    {"who": "Aurora", "text": "El coche de la plaza catorce lleva diez años sin moverse. Y hoy está reluciente."},
+    {"who": "Kike", "text": "Y tiene ambientador de pino. Lo he olido al pasar.", "react": ["Marisa"]},
+    {"who": "Marisa", "text": "Anoche vi luz dentro. A las tres de la mañana."},
+    {"who": "Aurora", "text": "Alguien vive ahí abajo. Lo sé. Tengo olfato de portera."},
+    {"who": "Kike", "text": "Me he escondido detrás de una columna. Voy a investigar."},
+    {"who": "Kike", "mode": "shout", "text": "¡¡Hay un señor dentro hablando solo y dice AURORA!!", "react": ["Aurora", "Marisa"]},
+    {"who": "Aurora", "mode": "deleted", "text": "Ay, madre. Que me lleva espiando diez años."},
+    {"who": "Venancio", "text": "Soy yo, Aurora. El del primero. Aquí ensayo, que en casa me oye mi hermana."},
+    {"who": "Venancio", "text": "Diez años preparando cómo invitarte a un café. Hoy me sale."},
+    {"who": "Aurora", "text": "Venancio, sal del coche. Que sí. Pero lávame el mío también."}
+  ],
+  "outro": "¿Diez años ensayando o le habrías dicho algo antes?"
+}
