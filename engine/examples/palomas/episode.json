@@ -1,141 +1,142 @@
 {
- "title": "La madre del abrigo verde lo apunta TODO en una libreta 📓",
+ "title": "La barca de Anselmo sale cada madrugada con alguien escondido 🚤",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "toni",
-  "pepe"
+  "rosi",
+  "paco",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el parque sabía qué apuntaba la madre del abrigo verde… hasta hoy.",
+   "text": "Este chisme salió del muelle a las seis. A las siete lo sabía todo el puerto.",
    "at": 0.35,
-   "dur": 3.963
+   "dur": 4.075
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Toni... la del abrigo verde lleva tres semanas apuntando en una libreta.",
-   "at": 4.843,
-   "dur": 3.618,
-   "to": "toni",
+   "text": "Paco... la barca de Anselmo sale cada madrugada con alguien tapado.",
+   "at": 4.955,
+   "dur": 3.489,
+   "to": "paco",
    "bubble": {
-    "text": "¡LIBRETA!",
-    "over": "toni"
+    "text": "¡TAPADO!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe, está puntuando a las madres. A la del carrito doble, un cuatro.",
-   "at": 8.991,
-   "dur": 3.644,
-   "to": "pepe",
+   "text": "Carmen, Anselmo saca a alguien escondido. Y vuelve sin un pescado.",
+   "at": 8.974,
+   "dur": 3.698,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN CUATRO!",
-    "over": "pepe"
+    "text": "¡ESCONDIDO!",
+    "over": "carmen"
    },
    "react": [
-    "pepe"
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Un cuatro? Esa es inspectora. De Hacienda o de columpios, pero inspectora.",
-   "at": 12.815,
-   "dur": 4.039,
-   "to": "lola"
+   "text": "Eso es una novia al otro lado de la bahía. Clarísimo.",
+   "at": 12.851,
+   "dur": 2.865,
+   "to": "rosi"
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Yo la he visto mirar el tobogán con lupa. Con lupa, Pepe.",
-   "at": 17.034,
-   "dur": 3.077,
-   "to": "pepe"
-  },
-  {
-   "who": "toni",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Dicen que cierra el parque. Y que ya sabe a quién culpar.",
-   "at": 20.641,
-   "dur": 2.895,
-   "to": "lola",
+   "text": "Dicen que se fuga con ella el día de Reyes. Con barca y todo.",
+   "at": 16.247,
+   "dur": 3.141,
+   "to": "carmen",
    "bubble": {
-    "text": "¡LO CIERRA!",
-    "over": "lola"
+    "text": "¡SE FUGA!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Pepe vuela hasta el banco y lee la libreta por encima del hombro.",
-   "at": 23.716,
-   "dur": 3.462
+   "text": "Esta madrugada, Carmen se posa en el mástil y mira bajo el chubasquero.",
+   "at": 19.568,
+   "dur": 3.791
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que no puntúa a las madres!! ¡¡Nos puntúa a NOSOTROS!!",
-   "at": 27.509,
-   "dur": 2.786,
+   "text": "¡¡Que no lleva a nadie escondido!! ¡¡El escondido es ÉL!!",
+   "at": 23.689,
+   "dur": 3.512,
    "bubble": {
-    "text": "¡A NOSOTROS!",
-    "over": "pepe"
+    "text": "¡ES ÉL!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "toni"
+    "rosi",
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿A nosotros? ¿Y qué pone de mí?",
-   "at": 30.474,
-   "dur": 1.457,
-   "to": "pepe"
+   "text": "¿Cómo que es él? ¿Y quién lleva el timón?",
+   "at": 27.382,
+   "dur": 2.163,
+   "to": "carmen"
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Lola, un nueve: elegante, buen lazo. Toni, un ocho. Y yo... un dos.",
-   "at": 32.112,
-   "dur": 3.604,
-   "to": "lola"
+   "text": "Dolores, su mujer. Ella pesca, ella vende. Y él va tapado porque se marea.",
+   "at": 29.725,
+   "dur": 4.038,
+   "to": "paco"
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Es ilustradora, hombre. Está dibujando un cuento de palomas para su niño.",
-   "at": 35.896,
-   "dur": 3.791,
-   "to": "pepe"
+   "text": "¿Anselmo? ¿El que cuenta en el bar que aguantó tres temporales solo?",
+   "at": 33.943,
+   "dur": 3.303,
+   "to": "carmen"
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Un dos por moverme? Desde hoy no parpadeo hasta el capítulo tres.",
-   "at": 39.868,
-   "dur": 3.562
+   "text": "Ese. Se marea hasta en la bañera.",
+   "at": 37.426,
+   "dur": 2.002,
+   "to": "rosi"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pues yo me apunto de grumete. A mí lo único que me marea es no comer sardinas.",
+   "at": 39.608,
+   "dur": 4.238
   }
  ],
  "outro": {
-  "text": "¿Qué nota le pondrías tú a Pepe?",
-  "at": 43.809
+  "text": "¿Conoces a algún «lobo de mar» que se marea?",
+  "at": 44.227
  },
- "duration": 46.78
+ "duration": 47.79
 }
