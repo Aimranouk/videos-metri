@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Desaparecen las lechugas del campeón del huerto… cada noche 🥬",
+  "group": "Huertos La Vaguada 🥕",
+  "theme": "chicle",
+  "members": [
+    {"name": "Fermina", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Lucía", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Julián", "color": "#c7781a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 7:02. El grupo del huerto se despierta con una alarma."},
+    {"who": "Fermina", "text": "Otra vez. Falta una lechuga en el bancal catorce. El de Julián."},
+    {"who": "Óscar", "text": "Eso son conejos. Lo dije en la asamblea y nadie me hizo caso."},
+    {"who": "Lucía", "text": "¿Conejos que dejan la tierra rastrillada? Eso es alguien con envidia."},
+    {"who": "Fermina", "text": "Julián gana el concurso de lechugas desde hace once años. Envidia hay para dar y regalar.", "react": ["Óscar"]},
+    {"who": "Lucía", "text": "He puesto la cámara de mi abuelo apuntando al catorce. Esta noche lo pillamos."},
+    {"who": "narrador", "text": "Lunes, 7:15. Lucía sube el vídeo."},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡Es Julián!! ¡¡Arranca las suyas y planta otras con pegatina!!", "react": ["Fermina", "Óscar"]},
+    {"who": "Óscar", "text": "¿Once años ganando con lechugas de supermercado?"},
+    {"who": "Julián", "mode": "deleted", "text": "Es que las mías salen amargas. Las del súper no."},
+    {"who": "Fermina", "text": "Pues este año el premio se lo damos al súper. Y a Julián, el de rastrillo."}
+  ],
+  "outro": "¿Le quitarías los once premios a Julián?"
+}
