@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La del cuarto saca dos sillas cada tarde… y vive sola 🍰",
+  "mood": "atardecer",
+  "barrio": "el-cuarto",
+  "cast": ["mari", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, a las siete, la del cuarto saca dos sillas al balcón. Y una tarta."},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen... pone dos tazas. Y vive sola desde hace años.", "bubble": "¡DOS TAZAS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Paco, tiene un novio secreto. Baja del quinto por la ropa tendida.", "bubble": "¡UN NOVIO!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "¿Un novio? Yo no he visto a nadie. Pero a nadie, ¿eh?"},
+    {"who": "mari", "to": "carmen", "text": "Pues la tarta desaparece entera. Eso no se lo come una señora sola."},
+    {"who": "carmen", "text": "Es un fantasma. El de su marido, que era muy goloso."},
+    {"who": "narrador", "text": "Mari y Carmen se esconden entre las sábanas tendidas. Siete en punto."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que se ha sentado alguien en la silla!! ¡¡Y lleva servilleta!!", "bubble": "¡LA SILLA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Paco... ¿qué haces tú en la silla con una servilleta al cuello?", "react": ["carmen"]},
+    {"who": "paco", "text": "Merendar. Doña Herminia me pone tarta de manzana desde marzo."},
+    {"who": "carmen", "to": "paco", "text": "¿Y por qué decías que no habías visto a nadie?"},
+    {"who": "paco", "text": "Porque si os lo cuento, mañana somos cuarenta palomas. Y la tarta es pequeña."}
+  ],
+  "outro": "¿Tú también esconderías un chollo así?"
+}
