@@ -1,5 +1,5 @@
 {
- "title": "El club de lectura destapa lo de Ernesto y la viuda del 5º… 📖",
+ "title": "El coche de la plaza 14 lleva 10 años parado… y hoy brilla 🚗",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,124 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, 22:14. En el club de lectura nadie ha leído el libro. Pero esto sí.",
+   "text": "Hoy, 7:12. En el grupo del garaje nadie había escrito en dos años.",
    "at": 0.35,
-   "dur": 4.627
+   "dur": 4.023
   },
   {
-   "who": "Rosario",
+   "who": "Aurora",
    "mode": "normal",
-   "text": "Mañana os llevo lo de Ernesto y la viuda del quinto. Lo tengo todo escrito.",
-   "at": 5.707,
-   "dur": 4.403
+   "text": "El coche de la plaza catorce lleva diez años sin moverse. Y hoy está reluciente.",
+   "at": 5.103,
+   "dur": 4.764
   },
   {
-   "who": "Nuria",
+   "who": "Kike",
    "mode": "normal",
-   "text": "¿Cómo que Ernesto y la viuda? ¿Nuestro Ernesto?",
-   "at": 10.84,
-   "dur": 2.347,
+   "text": "Y tiene ambientador de pino. Lo he olido al pasar.",
+   "at": 10.597,
+   "dur": 2.648,
    "react": [
-    "Dani"
+    "Marisa"
    ]
   },
   {
-   "who": "Dani",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "Ya decía yo que los martes venía oliendo a colonia.",
-   "at": 13.917,
-   "dur": 2.716
+   "text": "Anoche vi luz dentro. A las tres de la mañana.",
+   "at": 13.976,
+   "dur": 2.603
   },
   {
-   "who": "Nuria",
+   "who": "Aurora",
    "mode": "normal",
-   "text": "Y ahora subraya los libros en rosa. Eso es amor, chicos.",
-   "at": 17.363,
-   "dur": 3.221
+   "text": "Alguien vive ahí abajo. Lo sé. Tengo olfato de portera.",
+   "at": 17.308,
+   "dur": 3.27
   },
   {
-   "who": "Rosario",
+   "who": "Kike",
    "mode": "normal",
-   "text": "Capítulo tres: se fugan a la costa con el dinero de la parroquia.",
-   "at": 21.314,
-   "dur": 3.634,
-   "react": [
-    "Nuria",
-    "Dani"
-   ]
+   "text": "Me he escondido detrás de una columna. Voy a investigar.",
+   "at": 21.308,
+   "dur": 2.912
   },
   {
-   "who": "Dani",
+   "who": "Kike",
    "mode": "shout",
-   "text": "¡¡Ernesto se fuga con la viuda y la hucha del cura!!",
-   "at": 25.828,
-   "dur": 2.447,
+   "text": "¡¡Hay un señor dentro hablando solo y dice AURORA!!",
+   "at": 25.1,
+   "dur": 2.509,
    "react": [
-    "Nuria"
+    "Aurora",
+    "Marisa"
    ]
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Entonces Ernesto, que lleva tres años sin escribir en el grupo, escribe.",
-   "at": 28.455,
-   "dur": 3.968
-  },
-  {
-   "who": "Ernesto",
-   "mode": "normal",
-   "text": "Rosario, te pedí que el malo de tu novela no se llamara como yo.",
-   "at": 33.153,
-   "dur": 3.721
-  },
-  {
-   "who": "Rosario",
-   "mode": "normal",
-   "text": "Es mi primera novela, hijos. Mañana la presento. Ya traéis la reseña hecha.",
-   "at": 37.604,
-   "dur": 4.494
-  },
-  {
-   "who": "Nuria",
-   "mode": "normal",
-   "text": "Pues será el primer libro que este club se lee entero.",
-   "at": 42.828,
-   "dur": 2.773
-  },
-  {
-   "who": "Ernesto",
+   "who": "Aurora",
    "mode": "deleted",
-   "text": "Lo de la colonia sí es verdad, eh.",
-   "at": 46.331,
-   "dur": 2.082
+   "text": "Ay, madre. Que me lleva espiando diez años.",
+   "at": 28.339,
+   "dur": 2.508
+  },
+  {
+   "who": "Venancio",
+   "mode": "normal",
+   "text": "Soy yo, Aurora. El del primero. Aquí ensayo, que en casa me oye mi hermana.",
+   "at": 31.577,
+   "dur": 4.4
+  },
+  {
+   "who": "Venancio",
+   "mode": "normal",
+   "text": "Diez años preparando cómo invitarte a un café. Hoy me sale.",
+   "at": 36.707,
+   "dur": 3.582
+  },
+  {
+   "who": "Aurora",
+   "mode": "normal",
+   "text": "Venancio, sal del coche. Que sí. Pero lávame el mío también.",
+   "at": 41.019,
+   "dur": 3.454
   }
  ],
  "outro": {
-  "text": "¿Te leerías la novela de Rosario?",
-  "at": 48.793
+  "text": "¿Diez años ensayando o le habrías dicho algo antes?",
+  "at": 44.854
  },
- "duration": 51.85,
- "group": "Club de lectura Los Martes 📖",
- "theme": "menta",
+ "duration": 49.13,
+ "group": "Garaje Portal 9 · Sótano 🚗",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Rosario",
-   "color": "#b8478a",
+   "name": "Aurora",
+   "color": "#d9468f",
    "voz": "abuela"
   },
   {
-   "name": "Nuria",
-   "color": "#1f7fbf",
-   "voz": "mujer"
-  },
-  {
-   "name": "Dani",
-   "color": "#2f9a4e",
+   "name": "Kike",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Ernesto",
-   "color": "#c46a1c",
+   "name": "Marisa",
+   "color": "#1f8f6a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Venancio",
+   "color": "#b8641c",
    "voz": "abuelo"
   }
  ]
