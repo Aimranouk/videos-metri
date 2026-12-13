@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La barca de Anselmo sale cada madrugada con alguien escondido 🚤",
+  "mood": "noche",
+  "barrio": "el-puerto",
+  "cast": ["rosi", "paco", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme salió del muelle a las seis. A las siete lo sabía todo el puerto."},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Paco... la barca de Anselmo sale cada madrugada con alguien tapado.", "bubble": "¡TAPADO!", "react": ["paco"]},
+    {"who": "paco", "to": "carmen", "mode": "whisper", "text": "Carmen, Anselmo saca a alguien escondido. Y vuelve sin un pescado.", "bubble": "¡ESCONDIDO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Eso es una novia al otro lado de la bahía. Clarísimo."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Dicen que se fuga con ella el día de Reyes. Con barca y todo.", "bubble": "¡SE FUGA!", "react": ["carmen", "paco"]},
+    {"who": "narrador", "text": "Esta madrugada, Carmen se posa en el mástil y mira bajo el chubasquero."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que no lleva a nadie escondido!! ¡¡El escondido es ÉL!!", "bubble": "¡ES ÉL!", "react": ["rosi", "paco"]},
+    {"who": "paco", "to": "carmen", "text": "¿Cómo que es él? ¿Y quién lleva el timón?"},
+    {"who": "carmen", "to": "paco", "text": "Dolores, su mujer. Ella pesca, ella vende. Y él va tapado porque se marea."},
+    {"who": "rosi", "to": "carmen", "text": "¿Anselmo? ¿El que cuenta en el bar que aguantó tres temporales solo?"},
+    {"who": "carmen", "to": "rosi", "text": "Ese. Se marea hasta en la bañera."},
+    {"who": "paco", "text": "Pues yo me apunto de grumete. A mí lo único que me marea es no comer sardinas."}
+  ],
+  "outro": "¿Conoces a algún «lobo de mar» que se marea?"
+}
