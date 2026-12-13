@@ -1,5 +1,5 @@
 {
- "title": "La tía Maribel se tatúa «Gonzalo»… y el tío se llama Andrés 💉",
+ "title": "El monitor de spinning se fuga «con la de la bici 12» 🚴",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, comida familiar. La tía Maribel se arremanga para servir. Y se ve algo.",
+   "text": "Miércoles, siete menos dos. La clase de spinning está llena. Y el monitor no aparece.",
    "at": 0.35,
-   "dur": 4.37
+   "dur": 4.672
   },
   {
-   "who": "Yoli",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "¿Lo habéis visto? La tía lleva un tatuaje en la muñeca. Pone «Gonzalo».",
-   "at": 5.45,
-   "dur": 3.551
+   "text": "Chicos. En recepción hay una nota de Álex: «Me voy con la de la bici doce».",
+   "at": 5.752,
+   "dur": 3.755
   },
   {
-   "who": "Dani",
+   "who": "Iker",
    "mode": "normal",
-   "text": "¿Gonzalo? Pero si el tío se llama Andrés. De toda la vida.",
-   "at": 9.731,
-   "dur": 2.851,
+   "text": "¿La bici doce? ¡Si es la que viene siempre con mallas doradas!",
+   "at": 10.237,
+   "dur": 3.058,
    "react": [
-    "Amparo"
+    "Vanesa"
    ]
   },
   {
    "who": "Amparo",
    "mode": "normal",
-   "text": "Y debajo pone mil novecientos ochenta y cinco. Antes de la boda.",
-   "at": 13.311,
-   "dur": 3.557
+   "text": "Dice la de recepción que llevaban semanas sudando juntos. Muy juntos.",
+   "at": 14.024,
+   "dur": 4.264
   },
   {
-   "who": "Yoli",
+   "who": "Vanesa",
    "mode": "deleted",
-   "text": "Mi madre dice que Gonzalo era el novio de la mili. Y que ha vuelto.",
-   "at": 17.598,
-   "dur": 3.338
+   "text": "Yo los vi compartiendo botella de agua. Eso ya es amor.",
+   "at": 19.019,
+   "dur": 3.028
   },
   {
-   "who": "Dani",
+   "who": "Iker",
    "mode": "normal",
-   "text": "El tío Andrés lleva toda la comida callado. Mirando la muñeca.",
-   "at": 21.667,
-   "dur": 3.373
+   "text": "Y se ha llevado el altavoz. Que el altavoz es del gimnasio, eh.",
+   "at": 22.776,
+   "dur": 3.207
   },
   {
-   "who": "Amparo",
+   "who": "Vanesa",
    "mode": "shout",
-   "text": "¡¡Que la tía deja al tío por Gonzalo en Nochevieja!!",
-   "at": 25.919,
-   "dur": 2.624,
+   "text": "¡¡Que la bici doce también ha desaparecido!! ¡La bici entera!",
+   "at": 26.864,
+   "dur": 3.051,
    "react": [
-    "Yoli",
-    "Dani"
+    "Iker",
+    "Amparo"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces escribe alguien que nadie sabía que estaba en el grupo.",
-   "at": 28.723,
-   "dur": 3.648
+   "text": "Entonces Amparo, la de las mallas doradas, manda una foto al grupo.",
+   "at": 30.094,
+   "dur": 3.738
   },
   {
-   "who": "Tía Maribel",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Os leo, sobrinos. Gonzalo es vuestro tío. Andrés es su nombre de la mili.",
-   "at": 33.101,
-   "dur": 4.172
+   "text": "Estamos en el paseo. Le he puesto ruedas a la bici doce. Álex empuja.",
+   "at": 34.563,
+   "dur": 4.291
   },
   {
-   "who": "Tía Maribel",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Había tres Gonzalos en el cuartel. El cabo le llamó Andrés y se le quedó.",
-   "at": 38.003,
-   "dur": 4.421
+   "text": "Amparo... ¿te has fugado en una bici estática?",
+   "at": 39.583,
+   "dur": 2.25
   },
   {
-   "who": "Tía Maribel",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Cuarenta años casados y hoy me dice su nombre. Y yo le he dicho mi edad.",
-   "at": 43.154,
-   "dur": 4.411
+   "text": "Me la he comprado. Clase privada, a mi ritmo. Y a las nueve, churros para los dos.",
+   "at": 42.564,
+   "dur": 4.658
   }
  ],
  "outro": {
-  "text": "¿Tú sabes el nombre de verdad de tus tíos?",
-  "at": 47.945
+  "text": "¿Tú te fugarías con tu monitor de spinning?",
+  "at": 47.602
  },
- "duration": 51.49,
- "group": "Primos Ballesteros 🌶️",
- "theme": "menta",
+ "duration": 51.17,
+ "group": "Spinning 7:00 ☀️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Yoli",
+   "name": "Vanesa",
    "color": "#d6336c",
-   "voz": "chica"
+   "voz": "mujer"
   },
   {
-   "name": "Dani",
-   "color": "#3b5bdb",
+   "name": "Iker",
+   "color": "#1971c2",
    "voz": "chico"
   },
   {
    "name": "Amparo",
-   "color": "#e67700",
-   "voz": "mujer"
-  },
-  {
-   "name": "Tía Maribel",
-   "color": "#7048e8",
+   "color": "#e8590c",
    "voz": "abuela"
   }
  ]
