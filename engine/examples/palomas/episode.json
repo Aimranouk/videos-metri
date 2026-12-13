@@ -1,118 +1,134 @@
 {
- "title": "Alguien tira décimos a la fuente del pueblo cada noche… 🎟️",
+ "title": "La del cuarto saca dos sillas cada tarde… y vive sola 🍰",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "lola"
+  "mari",
+  "carmen",
+  "paco"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan nueve días para la lotería. Y en la fuente del pueblo flotan décimos.",
+   "text": "Cada tarde, a las siete, la del cuarto saca dos sillas al balcón. Y una tarta.",
    "at": 0.35,
-   "dur": 4.203
+   "dur": 4.267
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Rosi... anoche alguien tiró un décimo entero a la fuente.",
-   "at": 5.083,
-   "dur": 2.767,
-   "to": "rosi",
+   "text": "Carmen... pone dos tazas. Y vive sola desde hace años.",
+   "at": 5.147,
+   "dur": 2.714,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN DÉCIMO!",
-    "over": "rosi"
+    "text": "¡DOS TAZAS!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola, que el de la tienda tira los décimos que no vende. Para no pagar.",
-   "at": 8.379,
-   "dur": 3.221,
-   "to": "lola",
+   "text": "Paco, tiene un novio secreto. Baja del quinto por la ropa tendida.",
+   "at": 8.391,
+   "dur": 3.894,
+   "to": "paco",
+   "bubble": {
+    "text": "¡UN NOVIO!",
+    "over": "paco"
+   },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Tirar? Eso es que sabe cuál va a tocar. Y tira los malos.",
-   "at": 11.78,
-   "dur": 2.862,
-   "to": "toni"
+   "text": "¿Un novio? Yo no he visto a nadie. Pero a nadie, ¿eh?",
+   "at": 12.465,
+   "dur": 2.317,
+   "to": "mari"
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Entonces el bueno se lo ha guardado. Ese se compra un yate.",
-   "at": 14.822,
-   "dur": 3.27
+   "text": "Pues la tarta desaparece entera. Eso no se lo come una señora sola.",
+   "at": 14.962,
+   "dur": 3.605,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Es un fantasma. El de su marido, que era muy goloso.",
+   "at": 18.747,
+   "dur": 2.841
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres se posan en el caño a vigilar. Medianoche. Pasos en la plaza.",
-   "at": 18.272,
-   "dur": 4.053
+   "text": "Mari y Carmen se esconden entre las sábanas tendidas. Siete en punto.",
+   "at": 21.768,
+   "dur": 3.881
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que no es uno!! ¡¡Que hay cuarenta décimos en el fondo!!",
-   "at": 22.655,
-   "dur": 2.471,
+   "text": "¡¡Que se ha sentado alguien en la silla!! ¡¡Y lleva servilleta!!",
+   "at": 25.979,
+   "dur": 3.139,
    "bubble": {
-    "text": "¡CUARENTA!",
-    "over": "rosi"
+    "text": "¡LA SILLA!",
+    "over": "carmen"
    },
    "react": [
-    "toni",
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Es el abuelo Celes. Besa cada décimo y lo moja tres veces.",
-   "at": 25.307,
-   "dur": 3.122
+   "text": "Paco... ¿qué haces tú en la silla con una servilleta al cuello?",
+   "at": 29.298,
+   "dur": 2.832,
+   "to": "paco",
+   "react": [
+    "carmen"
+   ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Dice que el agua de la fuente bendice los números. Luego los saca a secar.",
-   "at": 28.609,
-   "dur": 3.768
+   "text": "Merendar. Doña Herminia me pone tarta de manzana desde marzo.",
+   "at": 32.31,
+   "dur": 3.148
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Lleva cuarenta años haciéndolo. Y no le ha tocado ni la pedrea.",
-   "at": 32.557,
-   "dur": 3.319
+   "text": "¿Y por qué decías que no habías visto a nadie?",
+   "at": 35.637,
+   "dur": 2.486,
+   "to": "paco"
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Yo me he quedado uno para el nido. Si toca, la fuente me la compro yo.",
-   "at": 36.056,
-   "dur": 3.569
+   "text": "Porque si os lo cuento, mañana somos cuarenta palomas. Y la tarta es pequeña.",
+   "at": 38.303,
+   "dur": 4.096
   }
  ],
  "outro": {
-  "text": "¿Tú qué manía tienes con la lotería?",
-  "at": 40.005
+  "text": "¿Tú también esconderías un chollo así?",
+  "at": 42.779
  },
- "duration": 43.19
+ "duration": 46.11
 }
