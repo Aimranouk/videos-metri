@@ -1,124 +1,124 @@
 {
- "title": "El abuelo del 7ºC grita «¡HUNDIDO!» cada noche mirando al mar 🚢",
+ "title": "El del chiringuito entierra algo en la arena cada tarde… 🏖️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en los apartamentos de la playa sabía lo del séptimo C. Hasta esta noche.",
+   "text": "Este chisme recorrió la playa más rápido que un cangrejo con prisa.",
    "at": 0.35,
-   "dur": 4.432
+   "dur": 3.669
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... el abuelo del séptimo C grita en el balcón a medianoche.",
-   "at": 5.312,
-   "dur": 3.196,
-   "to": "lola",
+   "text": "Rosi... Julián, el del chiringuito, entierra algo en la arena cada tarde.",
+   "at": 4.549,
+   "dur": 3.658,
+   "to": "rosi",
    "bubble": {
-    "text": "¡A MEDIANOCHE!",
-    "over": "lola"
+    "text": "¡ENTIERRA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari, grita «¡tocado!». En pleno diciembre. Y luego se ríe solo.",
-   "at": 9.038,
-   "dur": 3.267,
-   "to": "mari",
+   "text": "Carmen, una caja larga. Envuelta en una toalla. Y mirando a todos lados.",
+   "at": 8.737,
+   "dur": 3.895,
+   "to": "carmen",
    "bubble": {
-    "text": "¡TOCADO!",
-    "over": "mari"
+    "text": "¡UNA CAJA!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y anoche gritó «¡hundido!». Mirando al mar, Paco. Mirando al mar.",
-   "at": 12.485,
-   "dur": 3.039,
-   "to": "paco"
+   "text": "¿En diciembre? ¿Con el chiringuito cerrado? Eso es dinero escondido, fijo.",
+   "at": 12.812,
+   "dur": 3.978,
+   "to": "rosi"
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Ese hombre esconde algo. Un contrabandista jubilado, os lo digo yo.",
-   "at": 15.704,
-   "dur": 3.694
+   "text": "Pues se investiga. Con estas gafas veo huellas, chanclas... lo veo todo.",
+   "at": 16.97,
+   "dur": 3.768
   },
   {
-   "who": "lola",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y cada mañana vuelve, lo desentierra y se va silbando. Feliz.",
+   "at": 20.918,
+   "dur": 3.236,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que el abuelo del séptimo C ha hundido un barco en el puerto!!",
-   "at": 19.728,
-   "dur": 2.811,
+   "text": "¡¡Que Julián tiene enterrado en la arena el tesoro de todo el paseo!!",
+   "at": 24.484,
+   "dur": 3.385,
    "bubble": {
-    "text": "¡HUNDIDO!",
-    "over": "lola"
+    "text": "¡UN TESORO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres se asoman. Y ven una tablet. Y a un niño desayunando cereales.",
-   "at": 22.718,
-   "dur": 3.968
+   "text": "Las tres escarban con las patas. Y sale... un micrófono de karaoke.",
+   "at": 28.048,
+   "dur": 3.732
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Es su nieto. Vive en Australia. Allí ahora es por la mañana.",
-   "at": 26.866,
-   "dur": 2.787
+   "text": "Lo entierra su mujer, Encarni. Cada tarde. Para que él no cante.",
+   "at": 31.96,
+   "dur": 3.393
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Juegan a hundir la flota. Cada noche. Antes de que el niño vaya al cole.",
-   "at": 29.834,
-   "dur": 3.513,
-   "to": "lola"
+   "text": "Y él lo desentierra cada mañana. Llevan así desde agosto.",
+   "at": 35.533,
+   "dur": 3.186,
+   "to": "rosi"
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y quién va ganando?",
-   "at": 33.527,
-   "dur": 1.184,
-   "to": "mari"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "El niño. Normal. Llevo una semana posada en el papel del abuelo... tapándole los barcos.",
-   "at": 34.891,
-   "dur": 4.641
+   "text": "Pues hoy lo hemos desenterrado nosotras. Escuchad... ya está afinando.",
+   "at": 38.899,
+   "dur": 3.785
   }
  ],
  "outro": {
-  "text": "¿A qué jugarías tú con tu abuelo por videollamada?",
-  "at": 39.913
+  "text": "¿A quién le esconderías tú el micrófono?",
+  "at": 43.064
  },
- "duration": 43.78
+ "duration": 46.29
 }
