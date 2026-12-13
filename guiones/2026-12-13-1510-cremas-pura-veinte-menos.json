@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La de las cremas del mercadillo aparece con 20 años menos… 🧴",
+  "mood": "atardecer",
+  "barrio": "el-mercadillo",
+  "cast": ["toni", "pepe", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Doña Pura vende cremas en el mercadillo desde hace cuarenta años. Hoy ha llegado... con veinte menos."},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe... la de las cremas. Ni una arruga. Ni media.", "bubble": "¡NI UNA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "Eso es la crema nueva. La que vende a tres euros el bote.", "bubble": "¡TRES EUROS!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "text": "Qué crema ni qué crema. Se ha ido a operar a escondidas.", "bubble": "¡OPERADA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Y dice el de los calcetines que ya no reconoce ni a su marido.", "bubble": "¡NI AL MARIDO!", "react": ["pepe", "lola"]},
+    {"who": "narrador", "text": "En diez minutos, la cola para comprar crema daba la vuelta al mercadillo."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que se han agotado los botes y se están pegando por el último!!", "bubble": "¡AGOTADO!", "react": ["toni", "lola"]},
+    {"who": "narrador", "text": "Entonces, por detrás del puesto, aparece Doña Pura. Con todas sus arrugas."},
+    {"who": "lola", "to": "toni", "text": "Ay, madre. Hay dos Puras. Una vieja y una nueva.", "bubble": "¡DOS PURAS!", "react": ["toni", "pepe"]},
+    {"who": "toni", "to": "pepe", "text": "Es su gemela. Nadie sabía que existía. Vive en Canarias.", "bubble": "¡GEMELA!", "react": ["pepe", "lola"]},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Y lleva treinta años poniéndose la crema que le manda Pura.", "bubble": "¡TREINTA AÑOS!", "react": ["lola"]},
+    {"who": "pepe", "to": "lola", "text": "O sea, que la crema funciona... y Pura no se la ha puesto en su vida."}
+  ],
+  "outro": "¿Tú habrías hecho cola por la crema?"
+}
