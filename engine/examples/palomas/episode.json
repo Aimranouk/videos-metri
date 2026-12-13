@@ -1,124 +1,122 @@
 {
- "title": "El del chiringuito entierra algo en la arena cada tarde… 🏖️",
+ "title": "El del 6 corta el seto de madrugada… y deja mensajes 🌳",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "carmen"
+  "pepe",
+  "paco",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme recorrió la playa más rápido que un cangrejo con prisa.",
+   "text": "En la urba nadie duerme desde que el del seis corta el seto a las cuatro.",
    "at": 0.35,
-   "dur": 3.669
+   "dur": 3.819
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Rosi... Julián, el del chiringuito, entierra algo en la arena cada tarde.",
-   "at": 4.549,
-   "dur": 3.658,
-   "to": "rosi",
+   "text": "Paco... el seto del seis amaneció hoy con forma de corazón.",
+   "at": 4.699,
+   "dur": 3.172,
+   "to": "paco",
    "bubble": {
-    "text": "¡ENTIERRA!",
-    "over": "rosi"
+    "text": "¡CORAZÓN!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y apunta derechito a la casa del siete. La de la viuda Encarni.",
+   "at": 8.051,
+   "dur": 3.348,
+   "to": "mari",
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
    "mode": "whisper",
-   "text": "Carmen, una caja larga. Envuelta en una toalla. Y mirando a todos lados.",
-   "at": 8.737,
-   "dur": 3.895,
-   "to": "carmen",
+   "text": "Pues Encarni ha recortado su seto esta noche. Con forma de cruz.",
+   "at": 11.929,
+   "dur": 3.305,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UNA CAJA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
+    "text": "¡UNA CRUZ!",
+    "over": "pepe"
+   }
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿En diciembre? ¿Con el chiringuito cerrado? Eso es dinero escondido, fijo.",
-   "at": 12.812,
-   "dur": 3.978,
-   "to": "rosi"
+   "text": "¿Una cruz? Eso es que le ha dicho que no. Qué crueldad.",
+   "at": 15.414,
+   "dur": 2.692
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues se investiga. Con estas gafas veo huellas, chanclas... lo veo todo.",
-   "at": 16.97,
-   "dur": 3.768
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Y cada mañana vuelve, lo desentierra y se va silbando. Feliz.",
-   "at": 20.918,
-   "dur": 3.236,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
-   "mode": "shout",
-   "text": "¡¡Que Julián tiene enterrado en la arena el tesoro de todo el paseo!!",
-   "at": 24.484,
-   "dur": 3.385,
-   "bubble": {
-    "text": "¡UN TESORO!",
-    "over": "carmen"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
+   "text": "O que es un mapa del tesoro. Yo lo he visto en una película.",
+   "at": 18.286,
+   "dur": 3.14
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres escarban con las patas. Y sale... un micrófono de karaoke.",
-   "at": 28.048,
-   "dur": 3.732
+   "text": "Las tres se posan en la farola a vigilar. Cuatro en punto. Se oyen tijeras.",
+   "at": 21.606,
+   "dur": 3.989
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Lo entierra su mujer, Encarni. Cada tarde. Para que él no cante.",
-   "at": 31.96,
-   "dur": 3.393
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Que el del seis acaba de hacer otro círculo!! ¡¡Y ella otra cruz!!",
+   "at": 25.926,
+   "dur": 3.005,
+   "bubble": {
+    "text": "¡OTRA!",
+    "over": "mari"
+   },
+   "react": [
+    "pepe",
+    "paco"
+   ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y él lo desentierra cada mañana. Llevan así desde agosto.",
-   "at": 35.533,
-   "dur": 3.186,
-   "to": "rosi"
+   "text": "Esperad... círculo, cruz, círculo... ¡Si están jugando al tres en raya!",
+   "at": 29.111,
+   "dur": 3.982
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues hoy lo hemos desenterrado nosotras. Escuchad... ya está afinando.",
-   "at": 38.899,
-   "dur": 3.785
+   "text": "Llevan tres semanas. Van empatados. Y el jardinero cobra de los dos.",
+   "at": 33.272,
+   "dur": 3.6
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Yo ya he votado. Me he posado en la casilla del medio. Y no pienso moverme.",
+   "at": 37.052,
+   "dur": 3.711
   }
  ],
  "outro": {
-  "text": "¿A quién le esconderías tú el micrófono?",
-  "at": 43.064
+  "text": "¿Tú a quién le darías la casilla del medio?",
+  "at": 41.143
  },
- "duration": 46.29
+ "duration": 44.6
 }
