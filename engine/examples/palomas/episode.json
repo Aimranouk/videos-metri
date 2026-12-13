@@ -1,133 +1,133 @@
 {
- "title": "Alguien escribe PERDÓNAME, CONCHI en la arena del paseo… 🏖️",
+ "title": "Ramiro va a «dejar a la suegra» en el descampado esta noche 🛋️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "carmen",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche, bajo las farolas del paseo, apareció un mensaje gigante en la arena.",
+   "text": "Paco lo oyó desde la valla. Y ya no pudo dormir tranquilo.",
    "at": 0.35,
-   "dur": 4.224
+   "dur": 3.243
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... pone PERDÓNAME, CONCHI. Con letras de tres metros.",
-   "at": 5.104,
-   "dur": 3.115,
-   "to": "carmen",
+   "text": "Lola... Ramiro ha dicho: esta noche dejo a la suegra en el descampado.",
+   "at": 4.123,
+   "dur": 3.425,
+   "to": "lola",
    "bubble": {
-    "text": "¡PERDÓNAME!",
-    "over": "carmen"
+    "text": "¡LA SUEGRA!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Eso es Eusebio, el marido. Algo gordo ha hecho, que nunca pide perdón.",
-   "at": 8.399,
-   "dur": 4.047,
-   "to": "rosi"
+   "text": "¿Aquí? ¿Con las ortigas y el colchón ese del verano?",
+   "at": 7.727,
+   "dur": 2.664,
+   "to": "paco"
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Dicen en el quiosco que Eusebio se ha jugado el piso al mus.",
-   "at": 12.626,
-   "dur": 3.067,
-   "to": "carmen"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Qué va. Que se ha escapado con la monitora de aquagym.",
-   "at": 15.873,
-   "dur": 2.729,
-   "to": "toni",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, que Ramiro abandona a su suegra esta noche. Y sin rebeca.",
+   "at": 10.921,
+   "dur": 3.093,
+   "to": "mari",
    "bubble": {
-    "text": "¡FUGADO!",
-    "over": "toni"
+    "text": "¡SIN REBECA!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Normal. Dicen que lleva doce años en su salón y no se mueve ni para comer.",
+   "at": 14.194,
+   "dur": 3.743,
+   "to": "paco"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche, medio barrio estaba asomado a la barandilla del paseo.",
-   "at": 18.782,
-   "dur": 3.627
+   "text": "Cae el sol. Llega la furgoneta de Ramiro. Y se abre la puerta de atrás.",
+   "at": 18.117,
+   "dur": 3.648
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que Conchi ha bajado a la playa con la zapatilla en la mano!!",
-   "at": 22.739,
-   "dur": 2.825,
+   "text": "¡¡Que la está bajando entre él y su mujer... y su mujer va cantando!!",
+   "at": 22.095,
+   "dur": 3.304,
    "bubble": {
-    "text": "¡ZAPATILLA!",
-    "over": "toni"
+    "text": "¡CANTANDO!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces baja la marea. Y aparece el final del mensaje.",
-   "at": 25.744,
-   "dur": 3.179
+   "text": "Y la dejan junto a la valla. Marrón. De escay. Con tres plazas.",
+   "at": 25.578,
+   "dur": 3.278
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pone: por ganarte el concurso de croquetas. Firmado: tu madre.",
-   "at": 29.103,
-   "dur": 3.305,
-   "to": "carmen",
+   "text": "Paco... la suegra es un sofá. Lo llaman así porque pesa, es fea y nunca se va.",
+   "at": 29.037,
+   "dur": 4.045,
+   "to": "paco",
    "bubble": {
-    "text": "¡SU MADRE!",
-    "over": "carmen"
+    "text": "¡UN SOFÁ!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "toni"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Su madre? ¿La que juró que ese año no se presentaba?",
-   "at": 32.588,
-   "dur": 2.994,
-   "to": "rosi"
+   "text": "Pues el camión no pasa hasta el jueves.",
+   "at": 33.262,
+   "dur": 2.149,
+   "to": "lola"
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y Conchi ya le ha contestado en la arena: REVANCHA EN NOCHEBUENA.",
-   "at": 35.762,
-   "dur": 3.299
+   "text": "Yo ya me he mudado. Muelles, vistas al atardecer... y aquí nadie me echa.",
+   "at": 35.591,
+   "dur": 3.548
   }
  ],
  "outro": {
-  "text": "¿Quién crees que hace mejores croquetas, Conchi o su madre?",
-  "at": 39.441
+  "text": "¿Qué mueble de tu casa merece llamarse «la suegra»?",
+  "at": 39.519
  },
- "duration": 43.77
+ "duration": 43.49
 }
