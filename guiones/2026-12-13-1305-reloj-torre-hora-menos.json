@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Alguien adelanta el reloj de la torre una hora cada noche… ⏰",
+  "mood": "manana",
+  "barrio": "las-torres",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En las torres, alguien le está robando una hora al barrio. Cada noche."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el reloj de la torre va otra vez una hora adelantado.", "bubble": "¡OTRA VEZ!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Eso es el campanero. Toca antes y se larga al bar.", "bubble": "¡EL CAMPANERO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Qué va. Es el del bar. Abre una hora antes y hace caja doble.", "bubble": "¡CAJA DOBLE!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Y el panadero lleva tres días horneando a las cuatro de la mañana.", "bubble": "¡A LAS CUATRO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Esa noche, Paco y Lola montan guardia en la torre. Mari dice que le duele el ala."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Mira. Una sombra se posa en la aguja grande... y la aguja avanza.", "bubble": "¡LA SOMBRA!", "react": ["paco"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Te pillé, ladrona de horas!! ¡¡Da la cara!!", "bubble": "¡LADRONA!", "react": ["lola"]},
+    {"who": "narrador", "text": "La sombra se gira. Es Mari. Con su almohadita de plumas."},
+    {"who": "mari", "to": "paco", "text": "Es que ahí arriba se duerme calentito... y la aguja cede.", "bubble": "¡ERA YO!", "react": ["paco", "lola"]},
+    {"who": "lola", "to": "mari", "text": "Pues a dieta, que por tu culpa el barrio duerme una hora menos."}
+  ],
+  "outro": "¿Tú también pondrías a Mari a dieta?"
+}
