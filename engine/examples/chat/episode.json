@@ -1,5 +1,5 @@
 {
- "title": "En el plano de la boda pone «Mesa 4: La Otra» 💒",
+ "title": "Desaparecen las lechugas del campeón del huerto… cada noche 🥬",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan tres días para la boda. Alguien sube el plano de mesas al grupo.",
+   "text": "Domingo, 7:02. El grupo del huerto se despierta con una alarma.",
    "at": 0.35,
-   "dur": 4.006
+   "dur": 4.117
   },
   {
-   "who": "Noelia",
+   "who": "Fermina",
    "mode": "normal",
-   "text": "¿Quién ha puesto en la mesa cuatro a «La Otra»? 😳",
-   "at": 5.086,
-   "dur": 2.879
+   "text": "Otra vez. Falta una lechuga en el bancal catorce. El de Julián.",
+   "at": 5.197,
+   "dur": 3.608
   },
   {
-   "who": "Toño",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Eso lo ha escrito Alberto. Con su letra. Lo juro.",
-   "at": 8.695,
-   "dur": 2.624,
+   "text": "Eso son conejos. Lo dije en la asamblea y nadie me hizo caso.",
+   "at": 9.535,
+   "dur": 3.62
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "¿Conejos que dejan la tierra rastrillada? Eso es alguien con envidia.",
+   "at": 13.885,
+   "dur": 3.659
+  },
+  {
+   "who": "Fermina",
+   "mode": "normal",
+   "text": "Julián gana el concurso de lechugas desde hace once años. Envidia hay para dar y regalar.",
+   "at": 18.274,
+   "dur": 5.402,
    "react": [
-    "Noelia"
+    "Óscar"
    ]
   },
   {
-   "who": "Abuela Concha",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Yo ya sabía que ese chico tenía cara de dos bodas.",
-   "at": 12.049,
-   "dur": 3.099
+   "text": "He puesto la cámara de mi abuelo apuntando al catorce. Esta noche lo pillamos.",
+   "at": 24.406,
+   "dur": 3.981
   },
   {
-   "who": "Noelia",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Y le ha pedido menú especial. ¡Con langosta!",
-   "at": 15.878,
-   "dur": 2.273
+   "text": "Lunes, 7:15. Lucía sube el vídeo.",
+   "at": 28.567,
+   "dur": 2.303
   },
   {
-   "who": "Toño",
-   "mode": "deleted",
-   "text": "Igual es la ex de Murcia, la del karaoke...",
-   "at": 18.881,
-   "dur": 2.468
-  },
-  {
-   "who": "Abuela Concha",
-   "mode": "normal",
-   "text": "Me siento a su lado y le tiro el consomé encima.",
-   "at": 22.079,
-   "dur": 2.89
-  },
-  {
-   "who": "Noelia",
+   "who": "Lucía",
    "mode": "shout",
-   "text": "¡¡Vero dice que La Otra viene en avión y trae al niño!!",
-   "at": 25.849,
-   "dur": 2.529,
+   "text": "¡¡Es Julián!! ¡¡Arranca las suyas y planta otras con pegatina!!",
+   "at": 31.749,
+   "dur": 2.819,
    "react": [
-    "Toño",
-    "Abuela Concha"
+    "Fermina",
+    "Óscar"
    ]
   },
   {
-   "who": "Toño",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "¿¿Un niño?? Que alguien avise al cura, por favor.",
-   "at": 29.108,
-   "dur": 2.557
+   "text": "¿Once años ganando con lechugas de supermercado?",
+   "at": 35.298,
+   "dur": 2.802
   },
   {
-   "who": "Vero",
-   "mode": "normal",
-   "text": "La Otra es mi tía abuela de Argentina. Hay dos Otilias: la Otilia y La Otra.",
-   "at": 32.396,
-   "dur": 4.032
+   "who": "Julián",
+   "mode": "deleted",
+   "text": "Es que las mías salen amargas. Las del súper no.",
+   "at": 38.831,
+   "dur": 2.827
   },
   {
-   "who": "Vero",
+   "who": "Fermina",
    "mode": "normal",
-   "text": "Y «el niño» es su novio. Tiene ochenta y nueve años.",
-   "at": 37.158,
-   "dur": 2.752
-  },
-  {
-   "who": "Abuela Concha",
-   "mode": "normal",
-   "text": "Pues el consomé se lo tiro igual. Me quitó un novio en el cincuenta y ocho.",
-   "at": 40.64,
-   "dur": 4.335
+   "text": "Pues este año el premio se lo damos al súper. Y a Julián, el de rastrillo.",
+   "at": 42.387,
+   "dur": 4.205
   }
  ],
  "outro": {
-  "text": "¿Tú a quién sentarías en la mesa de La Otra?",
-  "at": 45.355
+  "text": "¿Le quitarías los once premios a Julián?",
+  "at": 46.972
  },
- "duration": 48.88,
- "group": "Boda Vero y Alberto 💒",
- "theme": "cielo",
+ "duration": 50.5,
+ "group": "Huertos La Vaguada 🥕",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Noelia",
+   "name": "Fermina",
    "color": "#e0457a",
-   "voz": "chica"
+   "voz": "abuela"
   },
   {
-   "name": "Toño",
+   "name": "Óscar",
    "color": "#2d7be0",
    "voz": "hombre"
   },
   {
-   "name": "Abuela Concha",
+   "name": "Lucía",
    "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "chica"
   },
   {
-   "name": "Vero",
-   "color": "#b45ad6",
-   "voz": "mujer"
+   "name": "Julián",
+   "color": "#c7781a",
+   "voz": "abuelo"
   }
  ]
 }
