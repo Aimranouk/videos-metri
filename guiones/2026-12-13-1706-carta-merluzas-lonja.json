@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Una carta en la caja de merluzas paraliza la lonja 🐟",
+  "mood": "manana",
+  "barrio": "la-lonja",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En treinta años, Remedios nunca había parado la subasta de la lonja. Hasta hoy."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... Remedios ha abierto una caja de merluzas y se ha quedado blanca.", "bubble": "¡PARADA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Dicen que dentro de la caja había una carta. Escondida en el hielo.", "bubble": "¡UNA CARTA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Y la firma Ginés, el del barco azul. Lo he visto con estos ojos.", "bubble": "¡GINÉS!", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Pero si Ginés está casado con la hermana de Remedios!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "Pues Remedios ha leído la carta y se ha puesto a llorar delante de todos."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Yo la he leído desde el cable. Empieza: Remedios, ya no puedo más.", "bubble": "¡AY, AY!", "react": ["mari"]},
+    {"who": "lola", "text": "Llevas treinta años bajándome el precio. O me pagas a dos euros o me jubilo.", "bubble": "¡¿QUÉ?!", "react": ["paco", "mari"]},
+    {"who": "mari", "to": "lola", "text": "¿Era una queja de la merluza? ¿Y por qué lloraba Remedios?"},
+    {"who": "paco", "text": "De risa. Le ha contestado: uno noventa, y no se hable más."}
+  ],
+  "outro": "¿Tú habrías subido el precio o le das el uno noventa?"
+}
