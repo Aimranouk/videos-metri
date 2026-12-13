@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Ramiro va a «dejar a la suegra» en el descampado esta noche 🛋️",
+  "mood": "atardecer",
+  "barrio": "el-descampado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Paco lo oyó desde la valla. Y ya no pudo dormir tranquilo."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Ramiro ha dicho: esta noche dejo a la suegra en el descampado.", "bubble": "¡LA SUEGRA!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "¿Aquí? ¿Con las ortigas y el colchón ese del verano?"},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que Ramiro abandona a su suegra esta noche. Y sin rebeca.", "bubble": "¡SIN REBECA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Normal. Dicen que lleva doce años en su salón y no se mueve ni para comer."},
+    {"who": "narrador", "text": "Cae el sol. Llega la furgoneta de Ramiro. Y se abre la puerta de atrás."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que la está bajando entre él y su mujer... y su mujer va cantando!!", "bubble": "¡CANTANDO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Y la dejan junto a la valla. Marrón. De escay. Con tres plazas."},
+    {"who": "lola", "to": "paco", "text": "Paco... la suegra es un sofá. Lo llaman así porque pesa, es fea y nunca se va.", "bubble": "¡UN SOFÁ!", "react": ["paco", "mari"]},
+    {"who": "paco", "to": "lola", "text": "Pues el camión no pasa hasta el jueves."},
+    {"who": "mari", "text": "Yo ya me he mudado. Muelles, vistas al atardecer... y aquí nadie me echa."}
+  ],
+  "outro": "¿Qué mueble de tu casa merece llamarse «la suegra»?"
+}
