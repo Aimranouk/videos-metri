@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El cartero deja cartas de amor sin sello en el 2ºA… 💌",
+  "mood": "noche",
+  "barrio": "calle-mayor",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme recorrió la calle mayor de cable en cable en cinco minutos."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el cartero deja cartas en el segundo A. Sin sello. Todos los días.", "bubble": "¡SIN SELLO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que el cartero le escribe cartas de amor a la del segundo A.", "bubble": "¡DE AMOR!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Y con perfume. Desde aquí arriba huele a colonia de abuelo.", "bubble": "¡PERFUME!"},
+    {"who": "paco", "text": "Ayer una llevaba un corazón. Y ponía: para mi fiel compañera.", "bubble": "¡CORAZÓN!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "¡Pero si la del segundo A está casada con el del butano!"},
+    {"who": "mari", "mode": "shout", "text": "¡¡QUE EL CARTERO SE FUGA CON LA DEL SEGUNDO A!!", "bubble": "¡SE FUGAN!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Esa tarde, la del segundo A abrió por fin una carta. En voz alta."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Dice: querida Canela, gracias por ser la única que no me ladra.", "bubble": "¡CANELA!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "¿Canela? ¡Pero si Canela es la perra!"},
+    {"who": "mari", "text": "Pues Canela ya le ha contestado. Le ha mordido el sobre."}
+  ],
+  "outro": "¿A quién le escribirías tú una carta así?"
+}
