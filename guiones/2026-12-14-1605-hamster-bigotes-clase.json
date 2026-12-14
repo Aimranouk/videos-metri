@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El hámster de 3ºB vuelve cada semana más gordo 🐹",
+  "group": "Familias 3ºB · Cole 🎒",
+  "theme": "menta",
+  "members": [
+    {"name": "Rocío", "color": "#d9480f", "voz": "mujer"},
+    {"name": "Íñigo", "color": "#3b5bdb", "voz": "hombre"},
+    {"name": "Yoli", "color": "#ae3ec9", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 20:15. El hámster de la clase vuelve de vacaciones. Y algo no cuadra."},
+    {"who": "Rocío", "text": "¿Soy yo, o Bigotes ha vuelto el doble de gordo?"},
+    {"who": "Íñigo", "text": "Estuvo en mi casa. Comía lo normal. Pipas y un poco de lechuga."},
+    {"who": "Yoli", "text": "¿Pipas? Bigotes era blanco. Este es marrón."},
+    {"who": "Rocío", "text": "Íñigo, en la foto de septiembre tenía una mancha. ¿Dónde está la mancha?"},
+    {"who": "Íñigo", "mode": "deleted", "text": "Se le habrá quitado con el champú."},
+    {"who": "Yoli", "text": "He comparado las fotos de todas las familias. Bigotes cambia cada semana."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¡QUE HAN PASADO SEIS HÁMSTERES DISTINTOS POR ESTA CLASE!!", "react": ["Íñigo", "Yoli"]},
+    {"who": "Íñigo", "text": "Vale. A mí se me escapó. Compré otro igual... más o menos."},
+    {"who": "Yoli", "text": "Y a mí. Por eso lo compré más grande. Para que no quepa por la reja."},
+    {"who": "Rocío", "text": "La profe dice que el de ahora no es un hámster. Es una cobaya."},
+    {"who": "Íñigo", "text": "Pues en Navidad me toca a mí. Ya tengo el conejo comprado. Por si acaso."}
+  ],
+  "outro": "¿Tú habrías confesado lo del hámster?"
+}
