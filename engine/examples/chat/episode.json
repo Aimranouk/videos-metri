@@ -1,5 +1,5 @@
 {
- "title": "Mamá escribe a las 3:12: «Ya no puedo más»… 🧩",
+ "title": "Alguien levanta 200 kilos a las 5:00… con el gimnasio cerrado 🏋️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,129 +10,129 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, tres y doce de la madrugada. Mamá escribe en el grupo de la familia.",
+   "text": "Hoy, seis y dos de la mañana. Alguien escribe en el grupo del gimnasio.",
    "at": 0.35,
-   "dur": 3.882
+   "dur": 3.691
   },
   {
-   "who": "Mamá Reme",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Ya no puedo más. Mañana a las nueve os lo cuento todo.",
-   "at": 4.962,
-   "dur": 2.878,
+   "text": "Cada mañana la barra aparece con DOSCIENTOS kilos. Y abrimos a las siete.",
+   "at": 4.771,
+   "dur": 3.923,
    "react": [
-    "Noelia"
+    "Julián"
    ]
   },
   {
-   "who": "Noelia",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Mamá, ¿qué pasa? Me estás asustando muchísimo.",
-   "at": 8.57,
-   "dur": 2.446
+   "text": "Será el monitor nuevo. Ese desayuna pechuga hasta en el café.",
+   "at": 9.424,
+   "dur": 3.669
   },
   {
-   "who": "Iván",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Papá lleva una semana durmiendo en el sofá. Lo sé por las migas.",
-   "at": 11.747,
-   "dur": 3.486
+   "text": "El monitor lleva un mes en el pueblo. Con la pierna escayolada.",
+   "at": 13.823,
+   "dur": 3.257
   },
   {
-   "who": "Noelia",
-   "mode": "normal",
-   "text": "Y ayer la vi en el banco. Sacando dinero. Con gafas de sol.",
-   "at": 15.963,
-   "dur": 2.999,
-   "react": [
-    "Iván"
-   ]
-  },
-  {
-   "who": "Iván",
-   "mode": "normal",
-   "text": "Se va. Se va a la playa con el de la academia de baile.",
-   "at": 19.691,
-   "dur": 2.667
-  },
-  {
-   "who": "Papá Julio",
-   "mode": "shout",
-   "text": "¡¡QUE NADIE TOQUE LA MESA DEL SALÓN!!",
-   "at": 23.238,
-   "dur": 2.091,
-   "react": [
-    "Noelia",
-    "Iván"
-   ]
-  },
-  {
-   "who": "Mamá Reme",
-   "mode": "normal",
-   "text": "Dos años con el puzle de cinco mil piezas. Esta noche lo he terminado.",
-   "at": 26.059,
-   "dur": 3.857,
-   "react": [
-    "Noelia",
-    "Iván"
-   ]
-  },
-  {
-   "who": "Mamá Reme",
-   "mode": "normal",
-   "text": "Bueno, casi. Falta una pieza. Una sola. Azul.",
-   "at": 30.646,
-   "dur": 2.731
-  },
-  {
-   "who": "Iván",
+   "who": "Toñi",
    "mode": "deleted",
-   "text": "Yo usé una pieza azul para calzar la mesa del ordenador.",
-   "at": 34.106,
-   "dur": 3.139
+   "text": "Yo creo que es mi marido. Por eso ya no duerme en casa.",
+   "at": 17.81,
+   "dur": 3.005
   },
   {
-   "who": "Noelia",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Iván, lo has borrado tarde. Te hemos leído todos.",
-   "at": 37.975,
-   "dur": 2.622
+   "text": "He mirado la cámara. Sale una sombra pequeñita... con boina.",
+   "at": 21.545,
+   "dur": 3.106,
+   "react": [
+    "Toñi"
+   ]
   },
   {
-   "who": "Mamá Reme",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Iván. Mañana a las nueve. Y trae la mesa del ordenador entera.",
-   "at": 41.328,
-   "dur": 3.392
+   "text": "¿Boina y doscientos kilos? Eso es un fantasma de la mili.",
+   "at": 25.381,
+   "dur": 3.207
+  },
+  {
+   "who": "Vanesa",
+   "mode": "shout",
+   "text": "¡¡QUE SE LE VE LA CARA Y ES DON CELSO EN PIJAMA!!",
+   "at": 29.468,
+   "dur": 2.338,
+   "react": [
+    "Julián",
+    "Toñi"
+   ]
+  },
+  {
+   "who": "Don Celso",
+   "mode": "normal",
+   "text": "Buenos días. Era yo. Tengo llave desde el noventa y dos.",
+   "at": 32.536,
+   "dur": 3.461
+  },
+  {
+   "who": "Julián",
+   "mode": "normal",
+   "text": "¿Doscientos kilos con ochenta y cuatro años, Don Celso?",
+   "at": 36.727,
+   "dur": 3.115
+  },
+  {
+   "who": "Don Celso",
+   "mode": "normal",
+   "text": "Los discos son de corcho. Los pinté yo, para que os animéis.",
+   "at": 40.571,
+   "dur": 3.57
+  },
+  {
+   "who": "Don Celso",
+   "mode": "normal",
+   "text": "Y la báscula de la entrada también es mía. Os quita tres kilos. De nada.",
+   "at": 44.872,
+   "dur": 4.159,
+   "react": [
+    "Vanesa",
+    "Toñi"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías confesado lo de la pieza?",
-  "at": 45.1
+  "text": "¿Tú te volverías a pesar en esa báscula?",
+  "at": 49.411
  },
- "duration": 48.37,
- "group": "Familia Cardeñosa 🏠",
- "theme": "noche",
+ "duration": 52.98,
+ "group": "Gimnasio Hierro Puro 🏋️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Mamá Reme",
-   "color": "#c2410c",
-   "voz": "mujer"
-  },
-  {
-   "name": "Noelia",
+   "name": "Vanesa",
    "color": "#db2777",
    "voz": "chica"
   },
   {
-   "name": "Iván",
+   "name": "Julián",
    "color": "#2563eb",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Papá Julio",
-   "color": "#15803d",
-   "voz": "hombre"
+   "name": "Toñi",
+   "color": "#0f766e",
+   "voz": "mujer"
+  },
+  {
+   "name": "Don Celso",
+   "color": "#a16207",
+   "voz": "abuelo"
   }
  ]
 }
