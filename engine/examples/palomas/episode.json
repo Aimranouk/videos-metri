@@ -1,151 +1,156 @@
 {
- "title": "La valla de Herminia cambia de color cada noche… 🎨",
+ "title": "El tractor que duerme en casa de la viuda",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En un pueblo donde todo es blanco, una valla amanece cada día de un color.",
+   "text": "En lo alto de la cuesta hay un tractor aparcado. Tres días. Y no es de allí.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 4.007
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... la valla de Herminia hoy es azul. Ayer era verde.",
-   "at": 4.933,
-   "dur": 2.747,
-   "to": "lola",
+   "text": "Rosi... el tractor de Baldomero duerme en la puerta de Asunción.",
+   "at": 4.887,
+   "dur": 3.08,
+   "to": "rosi",
    "bubble": {
-    "text": "¡AZUL!",
-    "over": "lola"
+    "text": "¡TRES NOCHES!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari, que Herminia manda mensajes en clave con la valla.",
-   "at": 8.21,
-   "dur": 2.914,
-   "to": "mari",
+   "text": "Pepe, que Baldomero y la viuda Asunción están juntos. Desde el lunes.",
+   "at": 8.496,
+   "dur": 3.702,
+   "to": "pepe",
    "bubble": {
-    "text": "¡EN CLAVE!",
-    "over": "mari"
+    "text": "¡JUNTOS!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Verde es que el marido se ha ido al huerto. Lo sabe todo el pueblo.",
-   "at": 11.304,
-   "dur": 3.196,
-   "to": "paco",
+   "text": "Pues yo he oído que se fugan. Con el tractor. Cuesta abajo.",
+   "at": 12.378,
+   "dur": 3.187,
+   "to": "toni",
    "bubble": {
-    "text": "¡SIN MARIDO!",
-    "over": "paco"
+    "text": "¡SE FUGAN!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Pues esta mañana... la ha pintado de rojo.",
-   "at": 15.03,
-   "dur": 2.105,
-   "to": "lola",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y ella ya ha vendido las gallinas. Todas menos una.",
+   "at": 15.745,
+   "dur": 2.662,
+   "to": "pepe",
    "bubble": {
-    "text": "¡ROJO!",
-    "over": "lola"
+    "text": "¡LAS GALLINAS!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Rojo es que el alcalde la quiere echar del pueblo!!",
-   "at": 17.465,
-   "dur": 2.338,
+   "text": "¡¡Y Baldomero le ha pedido que se vaya a vivir al tractor!!",
+   "at": 18.737,
+   "dur": 2.896,
    "bubble": {
-    "text": "¡¡FUERA!!",
-    "over": "lola"
+    "text": "¡AL TRACTOR!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "mari"
+    "toni",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al día siguiente, la valla amaneció... de lunares.",
-   "at": 19.982,
-   "dur": 2.556
+   "text": "Esta tarde, Baldomero sube la cuesta. Mira el tractor. Y suspira.",
+   "at": 21.813,
+   "dur": 3.729
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Vale. Lo confieso. Me poso cada noche en la pintura fresca.",
-   "at": 22.719,
-   "dur": 3.027,
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Rosi... que está averiado. Y nadie lo puede bajar de ahí.",
+   "at": 26.072,
+   "dur": 2.829,
+   "to": "rosi",
    "bubble": {
-    "text": "¡FUI YO!",
-    "over": "mari"
+    "text": "¡AVERIADO!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y Herminia la repinta cada mañana para tapar mis patitas.",
-   "at": 25.926,
-   "dur": 3.019
+   "text": "¿Y quién le ha roto el tractor al pobre hombre?",
+   "at": 29.081,
+   "dur": 2.266,
+   "to": "rosi"
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Y los lunares, Mari?",
-   "at": 29.125,
-   "dur": 1.239,
-   "to": "mari",
+   "text": "Asunción. Le quitó una pieza. Le da sombra a sus geranios.",
+   "at": 31.527,
+   "dur": 3.211,
+   "to": "toni",
    "bubble": {
-    "text": "¿LUNARES?",
-    "over": "mari"
-   }
+    "text": "¡SABOTAJE!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "pepe"
+   ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Anoche traje a mis primas. Mañana, la valla, a cuadros.",
-   "at": 30.545,
-   "dur": 2.853
+   "text": "Y Baldomero lo sabe. Ahora le cobra la sombra. A docena de huevos.",
+   "at": 34.919,
+   "dur": 3.529
   }
  ],
  "outro": {
-  "text": "¿De qué color amanece mañana la valla?",
-  "at": 33.778
+  "text": "¿Tú le devolverías la pieza a Baldomero?",
+  "at": 38.827
  },
- "duration": 37.15
+ "duration": 42.23
 }
