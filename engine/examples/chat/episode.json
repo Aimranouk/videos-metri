@@ -1,5 +1,5 @@
 {
- "title": "Alguien levanta 200 kilos a las 5:00… con el gimnasio cerrado 🏋️",
+ "title": "La tarta de boda dice «Edu y Vanessa»… pero la novia es Sara 🎂",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,129 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, seis y dos de la mañana. Alguien escribe en el grupo del gimnasio.",
+   "text": "Jueves, 22:40. Faltan dos días para la boda y llega una foto al grupo.",
    "at": 0.35,
-   "dur": 3.691
+   "dur": 4.606
   },
   {
-   "who": "Vanesa",
+   "who": "Marga",
    "mode": "normal",
-   "text": "Cada mañana la barra aparece con DOSCIENTOS kilos. Y abrimos a las siete.",
-   "at": 4.771,
-   "dur": 3.923,
+   "text": "¿Habéis visto la tarta? Pone en letras gordas: «Edu y Vanessa».",
+   "at": 5.686,
+   "dur": 3.129,
    "react": [
-    "Julián"
+    "Jonathan"
    ]
   },
   {
-   "who": "Julián",
+   "who": "Jonathan",
    "mode": "normal",
-   "text": "Será el monitor nuevo. Ese desayuna pechuga hasta en el café.",
-   "at": 9.424,
-   "dur": 3.669
+   "text": "¿Vanessa? La novia se llama Sara. Lo sé porque está en el grupo.",
+   "at": 9.545,
+   "dur": 3.376
   },
   {
-   "who": "Toñi",
+   "who": "Tía Pura",
    "mode": "normal",
-   "text": "El monitor lleva un mes en el pueblo. Con la pierna escayolada.",
-   "at": 13.823,
-   "dur": 3.257
+   "text": "Ay, Vanessa... la del dos mil quince. Qué chica tan maja.",
+   "at": 13.651,
+   "dur": 3.211
   },
   {
-   "who": "Toñi",
-   "mode": "deleted",
-   "text": "Yo creo que es mi marido. Por eso ya no duerme en casa.",
-   "at": 17.81,
-   "dur": 3.005
-  },
-  {
-   "who": "Vanesa",
+   "who": "Marga",
    "mode": "normal",
-   "text": "He mirado la cámara. Sale una sombra pequeñita... con boina.",
-   "at": 21.545,
-   "dur": 3.106,
+   "text": "Tía Pura, ¿cómo que maja? ¿Edu sigue viendo a su ex?",
+   "at": 17.592,
+   "dur": 2.795,
    "react": [
-    "Toñi"
+    "Jonathan"
    ]
   },
   {
-   "who": "Julián",
+   "who": "Jonathan",
    "mode": "normal",
-   "text": "¿Boina y doscientos kilos? Eso es un fantasma de la mili.",
-   "at": 25.381,
-   "dur": 3.207
+   "text": "El pastelero dice que lo escribió tal cual. Alguien llamó para encargarla.",
+   "at": 21.117,
+   "dur": 3.917
   },
   {
-   "who": "Vanesa",
+   "who": "Marga",
    "mode": "shout",
-   "text": "¡¡QUE SE LE VE LA CARA Y ES DON CELSO EN PIJAMA!!",
-   "at": 29.468,
-   "dur": 2.338,
+   "text": "¡¿Y quién encarga una tarta de boda con el nombre de la ex?!",
+   "at": 25.913,
+   "dur": 2.816,
    "react": [
-    "Julián",
-    "Toñi"
+    "Jonathan",
+    "Tía Pura"
    ]
   },
   {
-   "who": "Don Celso",
-   "mode": "normal",
-   "text": "Buenos días. Era yo. Tengo llave desde el noventa y dos.",
-   "at": 32.536,
-   "dur": 3.461
+   "who": "Tía Pura",
+   "mode": "deleted",
+   "text": "Yo solo dije «la novia de Edu, la morena».",
+   "at": 29.459,
+   "dur": 2.432
   },
   {
-   "who": "Julián",
+   "who": "Jonathan",
    "mode": "normal",
-   "text": "¿Doscientos kilos con ochenta y cuatro años, Don Celso?",
-   "at": 36.727,
-   "dur": 3.115
+   "text": "Tía Pura... que lo hemos leído todos.",
+   "at": 32.621,
+   "dur": 1.874
   },
   {
-   "who": "Don Celso",
+   "who": "Tía Pura",
    "mode": "normal",
-   "text": "Los discos son de corcho. Los pinté yo, para que os animéis.",
-   "at": 40.571,
-   "dur": 3.57
+   "text": "Vale, llamé yo. Para ayudar. Es que a las morenas las confundo.",
+   "at": 35.225,
+   "dur": 3.451
   },
   {
-   "who": "Don Celso",
+   "who": "Marga",
    "mode": "normal",
-   "text": "Y la báscula de la entrada también es mía. Os quita tres kilos. De nada.",
-   "at": 44.872,
-   "dur": 4.159,
-   "react": [
-    "Vanesa",
-    "Toñi"
-   ]
+   "text": "Sara dice que no pasa nada. Que la tarta se la come igual.",
+   "at": 39.406,
+   "dur": 3.264
+  },
+  {
+   "who": "Tía Pura",
+   "mode": "normal",
+   "text": "Ya he encargado otra. Esta pone: «Edu y Sara. Por fin, la buena».",
+   "at": 43.4,
+   "dur": 3.714
   }
  ],
  "outro": {
-  "text": "¿Tú te volverías a pesar en esa báscula?",
-  "at": 49.411
+  "text": "¿Tú te comerías esa tarta?",
+  "at": 47.494
  },
- "duration": 52.98,
- "group": "Gimnasio Hierro Puro 🏋️",
- "theme": "cielo",
+ "duration": 50.38,
+ "group": "Boda Sara y Edu · Invitados 💍",
+ "theme": "noche",
  "members": [
   {
-   "name": "Vanesa",
-   "color": "#db2777",
-   "voz": "chica"
-  },
-  {
-   "name": "Julián",
-   "color": "#2563eb",
-   "voz": "hombre"
-  },
-  {
-   "name": "Toñi",
-   "color": "#0f766e",
+   "name": "Marga",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Don Celso",
-   "color": "#a16207",
-   "voz": "abuelo"
+   "name": "Jonathan",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Tía Pura",
+   "color": "#8a4fd6",
+   "voz": "abuela"
   }
  ]
 }
