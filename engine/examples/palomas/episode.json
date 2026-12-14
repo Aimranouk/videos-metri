@@ -1,32 +1,70 @@
 {
- "title": "Nicasia cuelga en el balcón: «SE ALQUILA MARIDO»… 🪧",
+ "title": "La frutera lo deja todo… ¿pero a quién? 🍒",
  "subtitle": null,
  "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "pepe",
+  "lola"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche, en el casco antiguo, Nicasia ha colgado un cartel en su balcón.",
+   "text": "Anoche, en el mercado, tres palomas casi montan un motín. Por un candado.",
    "at": 0.35,
-   "dur": 3.989
+   "dur": 3.968
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... pone «SE ALQUILA MARIDO». Con letras rojas.",
-   "at": 4.869,
-   "dur": 2.386,
+   "text": "Pepe... Fermina, la frutera, ha puesto un candado gordísimo. Y un cartel.",
+   "at": 4.848,
+   "dur": 3.899,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡UN CANDADO!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Qué cartel? ¿Que vuelven a subir las cerezas?",
+   "at": 8.927,
+   "dur": 2.381,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Pone: «Último día. Lo dejo todo a quien más se lo merece».",
+   "at": 11.837,
+   "dur": 3.267,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡LO DEJA!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Lola, Fermina se retira. ¿A quién se lo deja? ¡Al carnicero, fijo!",
+   "at": 15.284,
+   "dur": 3.811,
    "to": "lola",
    "bubble": {
-    "text": "¡¿MARIDO?!",
+    "text": "¡AL CARNICERO!",
     "over": "lola"
    },
    "react": [
@@ -35,96 +73,80 @@
   },
   {
    "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, que Nicasia alquila a Eladio. Por horas. Y con teléfono.",
-   "at": 7.785,
-   "dur": 3.041,
-   "to": "mari",
-   "bubble": {
-    "text": "¡POR HORAS!",
-    "over": "mari"
-   },
+   "mode": "normal",
+   "text": "Qué va. Al sobrino. El que nos espanta con el paraguas.",
+   "at": 19.275,
+   "dur": 2.728,
+   "to": "pepe",
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues ya han llamado tres vecinas. Y la del estanco ha pedido dos tardes.",
-   "at": 11.006,
-   "dur": 3.753,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y Eladio se ha comprado colonia nueva. Y un cinturón con bolsillos.",
-   "at": 14.939,
-   "dur": 3.619
+   "text": "Si hereda el sobrino, se acabaron las cerezas del suelo. Para siempre.",
+   "at": 22.183,
+   "dur": 3.81,
+   "to": "lola"
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Eso es que va a pasar mucho tiempo fuera de casa. Yo lo veo claro.",
-   "at": 18.738,
-   "dur": 3.498
-  },
-  {
-   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que la viuda del cuarto lo ha reservado para Nochevieja!!",
-   "at": 22.566,
-   "dur": 2.635,
+   "text": "¡¡SI HEREDA EL DEL PARAGUAS, NOS ECHAN A TODAS DEL MERCADO!!",
+   "at": 26.323,
+   "dur": 2.766,
    "bubble": {
-    "text": "¡NOCHEVIEJA!",
-    "over": "mari"
+    "text": "¡NOS ECHAN!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "lola"
+    "pepe",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces sopla el viento. Y el cartel se despliega entero.",
-   "at": 25.381,
-   "dur": 3.243
+   "text": "Esta mañana, Fermina abrió el candado. Dentro había una caja enorme.",
+   "at": 29.269,
+   "dur": 3.984
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "«Se alquila marido... para colgar cuadros, lámparas y cortinas.»",
-   "at": 28.804,
-   "dur": 3.218,
+   "text": "Pone «Para mis palomas». Cerezas, peras y un saco de pipas.",
+   "at": 33.434,
+   "dur": 3.332,
+   "to": "lola",
    "bubble": {
-    "text": "¡MANITAS!",
-    "over": "paco"
+    "text": "¡PARA NOSOTRAS!",
+    "over": "lola"
    },
    "react": [
     "lola",
-    "mari"
+    "carmen"
    ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Nicasia cobra quince euros la hora. Ya ha sacado para el crucero.",
-   "at": 32.203,
-   "dur": 3.498
+   "text": "Dice que somos las únicas clientas que han venido cada día. Treinta años.",
+   "at": 36.945,
+   "dur": 3.867,
+   "to": "pepe"
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y en su casa, la persiana lleva tres años rota. Esa no la cobra.",
-   "at": 35.88,
-   "dur": 3.343
+   "text": "Y el candado es para que no entre el sobrino. Ni con paraguas.",
+   "at": 40.993,
+   "dur": 3.508
   }
  ],
  "outro": {
-  "text": "¿Tú alquilarías a tu pareja como manitas?",
-  "at": 39.603
+  "text": "¿A quién le dejarías tú tu puesto del mercado?",
+  "at": 44.881
  },
- "duration": 43.21
+ "duration": 48.43
 }
