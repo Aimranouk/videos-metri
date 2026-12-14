@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La estatua tapada de la rotonda: ¿la amante del alcalde? 🗿",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["toni", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana han puesto algo en la rotonda. Tapado con una sábana enorme."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... es una estatua. Tres metros. La inauguran a las doce.", "bubble": "¡ESTATUA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen, dice el del quiosco que es la amante secreta del alcalde.", "bubble": "¡AMANTE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "Y que la ha pagado con el dinero de arreglar los baches.", "bubble": "¡LOS BACHES!", "react": ["toni"]},
+    {"who": "toni", "text": "Por eso la tapan. La alcaldesa no sabe nada de nada."},
+    {"who": "rosi", "text": "Pues la alcaldesa viene a las doce. Y trae unas tijeras."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que la estatua va en bañador!! ¡¡Que se le ve un pie!!", "bubble": "¡EN BAÑADOR!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "A las doce en punto, el alcalde tira de la sábana. Silencio en la rotonda."},
+    {"who": "toni", "text": "Es un señor con bigote. Y pone: «Ilustre hijo de Valdebigote»."},
+    {"who": "rosi", "to": "carmen", "text": "¿Valdebigote? Si esto es Fuentepalomas. Esa es del pueblo de al lado.", "bubble": "¡NO ES NUESTRA!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Se han cambiado los camiones. Y en Valdebigote, encantados: les ha llegado una sirena en bañador."},
+    {"who": "toni", "text": "Esa sí que la pagaron con los baches."}
+  ],
+  "outro": "¿Tú qué estatua pondrías en tu rotonda?"
+}
