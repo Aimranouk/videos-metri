@@ -1,5 +1,5 @@
 {
- "title": "El hámster de 3ºB vuelve cada semana más gordo 🐹",
+ "title": "Hay un camello en el garaje de Fidel… desde octubre 🐫",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, 20:15. El hámster de la clase vuelve de vacaciones. Y algo no cuadra.",
+   "text": "Lunes, 23:10. Al grupo de la cabalgata llega una foto. Un camello. En un garaje.",
    "at": 0.35,
-   "dur": 4.693
+   "dur": 4.672
   },
   {
-   "who": "Rocío",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "¿Soy yo, o Bigotes ha vuelto el doble de gordo?",
-   "at": 5.773,
-   "dur": 2.517
+   "text": "¿Alguien me explica por qué hay un camello en el garaje de Fidel?",
+   "at": 5.752,
+   "dur": 3.107
   },
   {
-   "who": "Íñigo",
+   "who": "Ángel",
    "mode": "normal",
-   "text": "Estuvo en mi casa. Comía lo normal. Pipas y un poco de lechuga.",
-   "at": 9.021,
-   "dur": 3.691
+   "text": "Será el de la cabalgata. Lo alquilamos para Reyes, ¿no?",
+   "at": 9.589,
+   "dur": 2.881
   },
   {
-   "who": "Yoli",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "¿Pipas? Bigotes era blanco. Este es marrón.",
-   "at": 13.441,
-   "dur": 2.188
+   "text": "Ángel, la cabalgata es en tres semanas. Ese camello está ahí desde octubre.",
+   "at": 13.2,
+   "dur": 4.181
   },
   {
-   "who": "Rocío",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "Íñigo, en la foto de septiembre tenía una mancha. ¿Dónde está la mancha?",
-   "at": 16.36,
-   "dur": 3.904
+   "text": "Yo lo vi ayer en la panadería. Comiéndose una barra entera.",
+   "at": 18.111,
+   "dur": 3.503
   },
   {
-   "who": "Íñigo",
+   "who": "Ángel",
    "mode": "deleted",
-   "text": "Se le habrá quitado con el champú.",
-   "at": 20.994,
-   "dur": 1.899
+   "text": "A lo mejor Fidel lo está entrenando para que no se asuste.",
+   "at": 22.344,
+   "dur": 3.038
   },
   {
-   "who": "Yoli",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "He comparado las fotos de todas las familias. Bigotes cambia cada semana.",
-   "at": 23.623,
-   "dur": 3.938
+   "text": "He mirado las cuentas. Pagamos tres camellos. Y aquí solo hay uno.",
+   "at": 26.112,
+   "dur": 3.453
   },
   {
-   "who": "Rocío",
+   "who": "Rosario",
    "mode": "shout",
-   "text": "¡¡QUE HAN PASADO SEIS HÁMSTERES DISTINTOS POR ESTA CLASE!!",
-   "at": 28.44,
-   "dur": 2.944,
+   "text": "¡¡QUE FIDEL SE HA QUEDADO EL DINERO DE DOS CAMELLOS!!",
+   "at": 30.444,
+   "dur": 2.754,
    "react": [
-    "Íñigo",
-    "Yoli"
+    "Maribel",
+    "Ángel"
    ]
   },
   {
-   "who": "Íñigo",
+   "who": "Ángel",
    "mode": "normal",
-   "text": "Vale. A mí se me escapó. Compré otro igual... más o menos.",
-   "at": 32.114,
-   "dur": 3.051
+   "text": "Esperad, que Fidel dice que las facturas las firmó Rosario.",
+   "at": 33.929,
+   "dur": 3.041
   },
   {
-   "who": "Yoli",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "Y a mí. Por eso lo compré más grande. Para que no quepa por la reja.",
-   "at": 35.895,
-   "dur": 3.193
+   "text": "Bueno… el camello es mío. Lo cobro tres veces: Melchor, Gaspar y Baltasar.",
+   "at": 37.7,
+   "dur": 4.702
   },
   {
-   "who": "Rocío",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "La profe dice que el de ahora no es un hámster. Es una cobaya.",
-   "at": 39.818,
-   "dur": 3.136
+   "text": "¿Y por qué lo tienes en el garaje de Fidel?",
+   "at": 43.131,
+   "dur": 2.219
   },
   {
-   "who": "Íñigo",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "Pues en Navidad me toca a mí. Ya tengo el conejo comprado. Por si acaso.",
-   "at": 43.684,
-   "dur": 3.968
+   "text": "Porque en mi piso no cabe. Ya lo he intentado.",
+   "at": 46.08,
+   "dur": 2.575
   }
  ],
  "outro": {
-  "text": "¿Tú habrías confesado lo del hámster?",
-  "at": 48.032
+  "text": "¿Tú habrías pagado los tres camellos?",
+  "at": 49.035
  },
- "duration": 51.28,
- "group": "Familias 3ºB · Cole 🎒",
- "theme": "menta",
+ "duration": 52.26,
+ "group": "Comisión Cabalgata de Reyes 🐫",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Rocío",
-   "color": "#d9480f",
+   "name": "Maribel",
+   "color": "#c2255c",
    "voz": "mujer"
   },
   {
-   "name": "Íñigo",
-   "color": "#3b5bdb",
-   "voz": "hombre"
+   "name": "Ángel",
+   "color": "#1971c2",
+   "voz": "chico"
   },
   {
-   "name": "Yoli",
-   "color": "#ae3ec9",
-   "voz": "chica"
+   "name": "Rosario",
+   "color": "#e67700",
+   "voz": "abuela"
   }
  ]
 }
