@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La farola del parque parpadea cada noche… y es una señal 💡",
+  "mood": "atardecer",
+  "barrio": "el-parque",
+  "cast": ["lola", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Todo el parque lo ha visto. La farola del banco parpadea cada noche. Tres veces."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni... parpadea justo cuando Hortensia cierra el quiosco.", "bubble": "¡SEÑALES!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Pepe, que Hortensia le manda señales a alguien. Desde el quiosco.", "bubble": "¿A QUIÉN?", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "A Gregorio, el viudo del tercero. Contesta con la lámpara. Tres veces."},
+    {"who": "lola", "text": "Llevan así desde el verano. Y por la calle ni se saludan."},
+    {"who": "toni", "text": "Eso es un amor prohibido. Seguro que los hijos no los dejan.", "bubble": "¡AMOR!"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que esta noche Hortensia ha parpadeado SIETE veces!!", "bubble": "¡SIETE!", "react": ["lola", "toni"]},
+    {"who": "narrador", "text": "A las diez, Gregorio baja en zapatillas. Con un tablero bajo el brazo."},
+    {"who": "lola", "text": "Es ajedrez. Se cantan las jugadas con la luz. Siete es jaque mate.", "bubble": "¡JAQUE MATE!", "react": ["toni", "pepe"]},
+    {"who": "toni", "text": "¿Y por qué no juegan juntos en el banco, como personas normales?"},
+    {"who": "pepe", "text": "Porque cada uno dice que el otro hace trampas. Y los dos tienen razón."},
+    {"who": "lola", "text": "Gregorio ya ha pedido la revancha. Con la linterna del móvil."}
+  ],
+  "outro": "¿Tú a quién retarías a una partida a farolazos?"
+}
