@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Alguien levanta 200 kilos a las 5:00… con el gimnasio cerrado 🏋️",
+  "group": "Gimnasio Hierro Puro 🏋️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Vanesa", "color": "#db2777", "voz": "chica"},
+    {"name": "Julián", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Toñi", "color": "#0f766e", "voz": "mujer"},
+    {"name": "Don Celso", "color": "#a16207", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, seis y dos de la mañana. Alguien escribe en el grupo del gimnasio."},
+    {"who": "Vanesa", "text": "Cada mañana la barra aparece con DOSCIENTOS kilos. Y abrimos a las siete.", "react": ["Julián"]},
+    {"who": "Julián", "text": "Será el monitor nuevo. Ese desayuna pechuga hasta en el café."},
+    {"who": "Toñi", "text": "El monitor lleva un mes en el pueblo. Con la pierna escayolada."},
+    {"who": "Toñi", "mode": "deleted", "text": "Yo creo que es mi marido. Por eso ya no duerme en casa."},
+    {"who": "Vanesa", "text": "He mirado la cámara. Sale una sombra pequeñita... con boina.", "react": ["Toñi"]},
+    {"who": "Julián", "text": "¿Boina y doscientos kilos? Eso es un fantasma de la mili."},
+    {"who": "Vanesa", "mode": "shout", "text": "¡¡QUE SE LE VE LA CARA Y ES DON CELSO EN PIJAMA!!", "react": ["Julián", "Toñi"]},
+    {"who": "Don Celso", "text": "Buenos días. Era yo. Tengo llave desde el noventa y dos."},
+    {"who": "Julián", "text": "¿Doscientos kilos con ochenta y cuatro años, Don Celso?"},
+    {"who": "Don Celso", "text": "Los discos son de corcho. Los pinté yo, para que os animéis."},
+    {"who": "Don Celso", "text": "Y la báscula de la entrada también es mía. Os quita tres kilos. De nada.", "react": ["Vanesa", "Toñi"]}
+  ],
+  "outro": "¿Tú te volverías a pesar en esa báscula?"
+}
