@@ -1,156 +1,143 @@
 {
- "title": "El tractor que duerme en casa de la viuda",
+ "title": "El cartero deja cartas de amor sin sello en el 2ºA… 💌",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En lo alto de la cuesta hay un tractor aparcado. Tres días. Y no es de allí.",
+   "text": "Este chisme recorrió la calle mayor de cable en cable en cinco minutos.",
    "at": 0.35,
-   "dur": 4.007
+   "dur": 4.011
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... el tractor de Baldomero duerme en la puerta de Asunción.",
-   "at": 4.887,
-   "dur": 3.08,
-   "to": "rosi",
+   "text": "Lola... el cartero deja cartas en el segundo A. Sin sello. Todos los días.",
+   "at": 4.891,
+   "dur": 3.84,
+   "to": "lola",
    "bubble": {
-    "text": "¡TRES NOCHES!",
-    "over": "rosi"
+    "text": "¡SIN SELLO!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe, que Baldomero y la viuda Asunción están juntos. Desde el lunes.",
-   "at": 8.496,
-   "dur": 3.702,
-   "to": "pepe",
+   "text": "Mari, que el cartero le escribe cartas de amor a la del segundo A.",
+   "at": 9.261,
+   "dur": 3.166,
+   "to": "mari",
    "bubble": {
-    "text": "¡JUNTOS!",
-    "over": "pepe"
+    "text": "¡DE AMOR!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues yo he oído que se fugan. Con el tractor. Cuesta abajo.",
-   "at": 12.378,
-   "dur": 3.187,
-   "to": "toni",
+   "text": "Y con perfume. Desde aquí arriba huele a colonia de abuelo.",
+   "at": 12.607,
+   "dur": 2.913,
+   "to": "paco",
+   "bubble": {
+    "text": "¡PERFUME!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Ayer una llevaba un corazón. Y ponía: para mi fiel compañera.",
+   "at": 15.7,
+   "dur": 3.303,
+   "bubble": {
+    "text": "¡CORAZÓN!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¡Pero si la del segundo A está casada con el del butano!",
+   "at": 19.183,
+   "dur": 2.725
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡QUE EL CARTERO SE FUGA CON LA DEL SEGUNDO A!!",
+   "at": 22.238,
+   "dur": 2.154,
    "bubble": {
     "text": "¡SE FUGAN!",
-    "over": "toni"
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Y ella ya ha vendido las gallinas. Todas menos una.",
-   "at": 15.745,
-   "dur": 2.662,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡LAS GALLINAS!",
-    "over": "pepe"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡Y Baldomero le ha pedido que se vaya a vivir al tractor!!",
-   "at": 18.737,
-   "dur": 2.896,
-   "bubble": {
-    "text": "¡AL TRACTOR!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni",
-    "pepe"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta tarde, Baldomero sube la cuesta. Mira el tractor. Y suspira.",
-   "at": 21.813,
-   "dur": 3.729
+   "text": "Esa tarde, la del segundo A abrió por fin una carta. En voz alta.",
+   "at": 24.572,
+   "dur": 3.582
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... que está averiado. Y nadie lo puede bajar de ahí.",
-   "at": 26.072,
-   "dur": 2.829,
-   "to": "rosi",
+   "text": "Dice: querida Canela, gracias por ser la única que no me ladra.",
+   "at": 28.684,
+   "dur": 3.345,
+   "to": "paco",
    "bubble": {
-    "text": "¡AVERIADO!",
-    "over": "rosi"
+    "text": "¡CANELA!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Y quién le ha roto el tractor al pobre hombre?",
-   "at": 29.081,
-   "dur": 2.266,
-   "to": "rosi"
+   "text": "¿Canela? ¡Pero si Canela es la perra!",
+   "at": 32.209,
+   "dur": 1.766
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Asunción. Le quitó una pieza. Le da sombra a sus geranios.",
-   "at": 31.527,
-   "dur": 3.211,
-   "to": "toni",
-   "bubble": {
-    "text": "¡SABOTAJE!",
-    "over": "toni"
-   },
-   "react": [
-    "toni",
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Y Baldomero lo sabe. Ahora le cobra la sombra. A docena de huevos.",
-   "at": 34.919,
-   "dur": 3.529
+   "text": "Pues Canela ya le ha contestado. Le ha mordido el sobre.",
+   "at": 34.154,
+   "dur": 2.75
   }
  ],
  "outro": {
-  "text": "¿Tú le devolverías la pieza a Baldomero?",
-  "at": 38.827
+  "text": "¿A quién le escribirías tú una carta así?",
+  "at": 37.284
  },
- "duration": 42.23
+ "duration": 40.66
 }
