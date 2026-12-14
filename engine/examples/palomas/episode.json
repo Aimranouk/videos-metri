@@ -1,143 +1,146 @@
 {
- "title": "El cartero deja cartas de amor sin sello en el 2ºA… 💌",
+ "title": "El farero apaga el faro cada noche a las once… 🔦",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme recorrió la calle mayor de cable en cable en cinco minutos.",
+   "text": "Cada noche, a las once en punto, el faro se apaga. Diez minutos. Nadie sabe por qué.",
    "at": 0.35,
-   "dur": 4.011
+   "dur": 4.651
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... el cartero deja cartas en el segundo A. Sin sello. Todos los días.",
-   "at": 4.891,
-   "dur": 3.84,
-   "to": "lola",
+   "text": "Carmen... Evaristo, el farero, apaga el faro cada noche. A escondidas.",
+   "at": 5.531,
+   "dur": 3.468,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SIN SELLO!",
-    "over": "lola"
+    "text": "¡SE APAGA!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pepe, eso es para que pase alguien. Un barco sin luces.",
+   "at": 9.179,
+   "dur": 3.189,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡CONTRABANDO!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari, que el cartero le escribe cartas de amor a la del segundo A.",
-   "at": 9.261,
-   "dur": 3.166,
-   "to": "mari",
+   "text": "Y ayer compró dos copas y una vela en el mercadillo.",
+   "at": 12.898,
+   "dur": 2.862,
+   "to": "toni",
    "bubble": {
-    "text": "¡DE AMOR!",
-    "over": "mari"
+    "text": "¡DOS COPAS!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y con perfume. Desde aquí arriba huele a colonia de abuelo.",
-   "at": 12.607,
-   "dur": 2.913,
-   "to": "paco",
-   "bubble": {
-    "text": "¡PERFUME!",
-    "over": "paco"
-   }
+   "text": "Y a las once y diez sale sonriendo. Con la camisa al revés.",
+   "at": 15.94,
+   "dur": 3.284
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Ayer una llevaba un corazón. Y ponía: para mi fiel compañera.",
-   "at": 15.7,
-   "dur": 3.303,
-   "bubble": {
-    "text": "¡CORAZÓN!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¡Pero si la del segundo A está casada con el del butano!",
-   "at": 19.183,
-   "dur": 2.725
-  },
-  {
-   "who": "mari",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡QUE EL CARTERO SE FUGA CON LA DEL SEGUNDO A!!",
-   "at": 22.238,
-   "dur": 2.154,
+   "text": "¡¡Que Evaristo apaga el faro para verse con una novia secreta!!",
+   "at": 19.554,
+   "dur": 3.252,
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "mari"
+    "text": "¡NOVIA SECRETA!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa tarde, la del segundo A abrió por fin una carta. En voz alta.",
-   "at": 24.572,
-   "dur": 3.582
+   "text": "Esta noche, los tres se asoman a la ventana del faro. A las once en punto.",
+   "at": 22.986,
+   "dur": 3.989
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Dice: querida Canela, gracias por ser la única que no me ladra.",
-   "at": 28.684,
-   "dur": 3.345,
-   "to": "paco",
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Está solo. Con una copa de vino. Delante de la tele.",
+   "at": 27.156,
+   "dur": 2.805,
    "bubble": {
-    "text": "¡CANELA!",
-    "over": "paco"
+    "text": "¿LA TELE?",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Canela? ¡Pero si Canela es la perra!",
-   "at": 32.209,
-   "dur": 1.766
+   "text": "Si enciende el faro, la antena se vuelve loca. Y no ve la novela.",
+   "at": 30.141,
+   "dur": 3.289
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues Canela ya le ha contestado. Le ha mordido el sobre.",
-   "at": 34.154,
-   "dur": 2.75
+   "text": "¿Y el barco sin luces?",
+   "at": 33.61,
+   "dur": 1.401,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Es el de la lonja. Viene a verla con él. Y trae la tortilla.",
+   "at": 35.191,
+   "dur": 3.137,
+   "bubble": {
+    "text": "¡LA NOVELA!",
+    "over": "pepe"
+   },
+   "react": [
+    "toni",
+    "carmen"
+   ]
   }
  ],
  "outro": {
-  "text": "¿A quién le escribirías tú una carta así?",
-  "at": 37.284
+  "text": "¿Tú apagarías un faro por tu serie?",
+  "at": 38.708
  },
- "duration": 40.66
+ "duration": 41.98
 }
