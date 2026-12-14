@@ -1,5 +1,5 @@
 {
- "title": "Hay un camello en el garaje de Fidel… desde octubre 🐫",
+ "title": "Se oye llorar a un bebé en el 4ºC… y ahí vive un señor de 82 🎷",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 23:10. Al grupo de la cabalgata llega una foto. Un camello. En un garaje.",
+   "text": "Jueves, dos y catorce de la madrugada. En el grupo del edificio, alguien no puede dormir.",
    "at": 0.35,
-   "dur": 4.672
+   "dur": 4.949
   },
   {
-   "who": "Maribel",
+   "who": "Inma",
    "mode": "normal",
-   "text": "¿Alguien me explica por qué hay un camello en el garaje de Fidel?",
-   "at": 5.752,
-   "dur": 3.107
+   "text": "¿Nadie más oye llorar a un bebé en el cuarto C? Todas las noches.",
+   "at": 6.029,
+   "dur": 3.243
   },
   {
-   "who": "Ángel",
+   "who": "Borja",
    "mode": "normal",
-   "text": "Será el de la cabalgata. Lo alquilamos para Reyes, ¿no?",
-   "at": 9.589,
-   "dur": 2.881
+   "text": "En el cuarto C vive Don Anselmo. Solo. Tiene ochenta y dos años.",
+   "at": 10.002,
+   "dur": 3.488
   },
   {
-   "who": "Maribel",
+   "who": "Doña Petra",
    "mode": "normal",
-   "text": "Ángel, la cabalgata es en tres semanas. Ese camello está ahí desde octubre.",
-   "at": 13.2,
-   "dur": 4.181
+   "text": "Pues ayer salió de la farmacia con una bolsa enorme. Enorme.",
+   "at": 14.22,
+   "dur": 3.546
   },
   {
-   "who": "Rosario",
+   "who": "Inma",
    "mode": "normal",
-   "text": "Yo lo vi ayer en la panadería. Comiéndose una barra entera.",
-   "at": 18.111,
-   "dur": 3.503
+   "text": "Y en su balcón hay tendido algo pequeñito. Como un babero.",
+   "at": 18.495,
+   "dur": 3.072
   },
   {
-   "who": "Ángel",
+   "who": "Borja",
    "mode": "deleted",
-   "text": "A lo mejor Fidel lo está entrenando para que no se asuste.",
-   "at": 22.344,
-   "dur": 3.038
+   "text": "¿Y si es de alguna novia del baile de los jueves?",
+   "at": 22.297,
+   "dur": 2.36
   },
   {
-   "who": "Maribel",
-   "mode": "normal",
-   "text": "He mirado las cuentas. Pagamos tres camellos. Y aquí solo hay uno.",
-   "at": 26.112,
-   "dur": 3.453
-  },
-  {
-   "who": "Rosario",
+   "who": "Doña Petra",
    "mode": "shout",
-   "text": "¡¡QUE FIDEL SE HA QUEDADO EL DINERO DE DOS CAMELLOS!!",
-   "at": 30.444,
-   "dur": 2.754,
+   "text": "¡¡QUE DON ANSELMO HA SIDO PADRE A LOS OCHENTA Y DOS!!",
+   "at": 25.537,
+   "dur": 2.882,
    "react": [
-    "Maribel",
-    "Ángel"
+    "Inma",
+    "Borja"
    ]
   },
   {
-   "who": "Ángel",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Esperad, que Fidel dice que las facturas las firmó Rosario.",
-   "at": 33.929,
-   "dur": 3.041
+   "text": "A las tres, Borja sube al cuarto C. Y llama a la puerta.",
+   "at": 28.599,
+   "dur": 3.051
   },
   {
-   "who": "Rosario",
+   "who": "Borja",
    "mode": "normal",
-   "text": "Bueno… el camello es mío. Lo cobro tres veces: Melchor, Gaspar y Baltasar.",
-   "at": 37.7,
-   "dur": 4.702
+   "text": "Me ha abierto en pijama. Con un saxofón en la mano.",
+   "at": 32.38,
+   "dur": 2.669
   },
   {
-   "who": "Maribel",
+   "who": "Inma",
    "mode": "normal",
-   "text": "¿Y por qué lo tienes en el garaje de Fidel?",
-   "at": 43.131,
-   "dur": 2.219
+   "text": "¿Un saxofón? ¿Y el bebé?",
+   "at": 35.779,
+   "dur": 1.365
   },
   {
-   "who": "Rosario",
+   "who": "Borja",
    "mode": "normal",
-   "text": "Porque en mi piso no cabe. Ya lo he intentado.",
-   "at": 46.08,
-   "dur": 2.575
+   "text": "No hay bebé. Es él tocando. El babero es para la saliva.",
+   "at": 37.875,
+   "dur": 2.936
+  },
+  {
+   "who": "Doña Petra",
+   "mode": "normal",
+   "text": "Pues dile que vuelva a lo del bebé. Sonaba mejor.",
+   "at": 41.54,
+   "dur": 2.786
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pagado los tres camellos?",
-  "at": 49.035
+  "text": "¿Tú le habrías llamado a la puerta?",
+  "at": 44.706
  },
- "duration": 52.26,
- "group": "Comisión Cabalgata de Reyes 🐫",
- "theme": "cielo",
+ "duration": 47.8,
+ "group": "Edificio Los Almendros 🏢",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Maribel",
-   "color": "#c2255c",
+   "name": "Inma",
+   "color": "#d6336c",
    "voz": "mujer"
   },
   {
-   "name": "Ángel",
-   "color": "#1971c2",
+   "name": "Borja",
+   "color": "#1c7ed6",
    "voz": "chico"
   },
   {
-   "name": "Rosario",
-   "color": "#e67700",
+   "name": "Doña Petra",
+   "color": "#2b8a3e",
    "voz": "abuela"
   }
  ]
