@@ -1,5 +1,5 @@
 {
- "title": "Se oye llorar a un bebé en el 4ºC… y ahí vive un señor de 82 🎷",
+ "title": "Alguien desafina A PROPÓSITO en el coro… y el sábado cantan 🎶",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, dos y catorce de la madrugada. En el grupo del edificio, alguien no puede dormir.",
+   "text": "Martes, once y media de la noche. La directora del coro escribe en mayúsculas.",
    "at": 0.35,
-   "dur": 4.949
+   "dur": 4.326
   },
   {
-   "who": "Inma",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "¿Nadie más oye llorar a un bebé en el cuarto C? Todas las noches.",
-   "at": 6.029,
-   "dur": 3.243
+   "text": "Alguien en este coro desafina A PROPÓSITO. Y sé que está leyendo esto.",
+   "at": 5.406,
+   "dur": 3.904
   },
   {
-   "who": "Borja",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "En el cuarto C vive Don Anselmo. Solo. Tiene ochenta y dos años.",
-   "at": 10.002,
-   "dur": 3.488
+   "text": "¡Yo lo noté! En el villancico de los peces, en el estribillo.",
+   "at": 10.04,
+   "dur": 2.876
   },
   {
-   "who": "Doña Petra",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Pues ayer salió de la farmacia con una bolsa enorme. Enorme.",
-   "at": 14.22,
-   "dur": 3.546
+   "text": "Lo grabé con el móvil. Viene de la segunda fila.",
+   "at": 13.647,
+   "dur": 2.624
   },
   {
-   "who": "Inma",
+   "who": "Tomás",
    "mode": "normal",
-   "text": "Y en su balcón hay tendido algo pequeñito. Como un babero.",
-   "at": 18.495,
-   "dur": 3.072
+   "text": "En la segunda fila solo estamos Maribel, yo y el atril.",
+   "at": 17.001,
+   "dur": 3.146
   },
   {
-   "who": "Borja",
+   "who": "Maribel",
    "mode": "deleted",
-   "text": "¿Y si es de alguna novia del baile de los jueves?",
-   "at": 22.297,
-   "dur": 2.36
+   "text": "Pues Tomás lleva tres ensayos con un caramelo en la boca...",
+   "at": 20.877,
+   "dur": 3.093
   },
   {
-   "who": "Doña Petra",
+   "who": "Maribel",
    "mode": "shout",
-   "text": "¡¡QUE DON ANSELMO HA SIDO PADRE A LOS OCHENTA Y DOS!!",
-   "at": 25.537,
-   "dur": 2.882,
+   "text": "¡¡HAY UN SABOTEADOR EN EL CORO Y EL SÁBADO CANTAMOS!!",
+   "at": 24.85,
+   "dur": 2.569,
    "react": [
-    "Inma",
-    "Borja"
+    "Remedios",
+    "Tomás"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "A las tres, Borja sube al cuarto C. Y llama a la puerta.",
-   "at": 28.599,
-   "dur": 3.051
+   "text": "Mi sobrino separa las voces con el ordenador. Ya tengo el resultado.",
+   "at": 28.149,
+   "dur": 3.882
   },
   {
-   "who": "Borja",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Me ha abierto en pijama. Con un saxofón en la mano.",
-   "at": 32.38,
-   "dur": 2.669
+   "text": "Maribel. Eres tú. Dos tonos por debajo. En todas las canciones.",
+   "at": 32.761,
+   "dur": 3.452
   },
   {
-   "who": "Inma",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "¿Un saxofón? ¿Y el bebé?",
-   "at": 35.779,
-   "dur": 1.365
+   "text": "Vale, era yo. A los agudos no llego y bajaba para disimular.",
+   "at": 36.942,
+   "dur": 3.182
   },
   {
-   "who": "Borja",
+   "who": "Tomás",
    "mode": "normal",
-   "text": "No hay bebé. Es él tocando. El babero es para la saliva.",
-   "at": 37.875,
-   "dur": 2.936
+   "text": "Y yo tres semanas sin caramelos para nada.",
+   "at": 40.854,
+   "dur": 2.574
   },
   {
-   "who": "Doña Petra",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Pues dile que vuelva a lo del bebé. Sonaba mejor.",
-   "at": 41.54,
-   "dur": 2.786
+   "text": "El sábado tú haces playback. Y tú, Tomás, chupa lo que quieras.",
+   "at": 44.158,
+   "dur": 3.302
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías llamado a la puerta?",
-  "at": 44.706
+  "text": "¿Tú habrías delatado a Maribel?",
+  "at": 47.84
  },
- "duration": 47.8,
- "group": "Edificio Los Almendros 🏢",
- "theme": "chicle",
+ "duration": 50.87,
+ "group": "Coro Voces del Martes 🎶",
+ "theme": "noche",
  "members": [
   {
-   "name": "Inma",
-   "color": "#d6336c",
+   "name": "Remedios",
+   "color": "#7048e8",
    "voz": "mujer"
   },
   {
-   "name": "Borja",
-   "color": "#1c7ed6",
-   "voz": "chico"
+   "name": "Maribel",
+   "color": "#e8590c",
+   "voz": "chica"
   },
   {
-   "name": "Doña Petra",
-   "color": "#2b8a3e",
-   "voz": "abuela"
+   "name": "Tomás",
+   "color": "#0c8599",
+   "voz": "abuelo"
   }
  ]
 }
