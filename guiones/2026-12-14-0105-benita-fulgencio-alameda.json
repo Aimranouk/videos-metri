@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Benita ensaya cada noche: «Me voy con Fulgencio»… 🌳",
+  "mood": "noche",
+  "barrio": "la-alameda",
+  "cast": ["lola", "paco", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme corrió por la alameda más rápido que el cartero en bici."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... Benita la del estanco viene cada noche a hablar sola al banco.", "bubble": "¡SOLA!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Ensaya una despedida. Ha dicho: «Paulino, me voy con Fulgencio».", "bubble": "¿FULGENCIO?", "react": ["pepe", "lola"]},
+    {"who": "pepe", "to": "lola", "text": "¿Fulgencio? ¡Si en este pueblo no hay ningún Fulgencio!", "react": ["lola"]},
+    {"who": "lola", "to": "pepe", "text": "Será de fuera. Dice que el sábado la espera con el motor encendido.", "bubble": "¡EL SÁBADO!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Y que se van a vivir a la costa. Ella y Fulgencio, solitos.", "react": ["pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Benita deja a Paulino y se fuga con un forastero!!", "bubble": "¡SE FUGA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "El sábado, medio pueblo esperaba escondido detrás de los álamos."},
+    {"who": "lola", "text": "Y aparece Paulino... ¡con una furgoneta de camping recién pintada!", "bubble": "¿¡PAULINO!?", "react": ["paco", "pepe"]},
+    {"who": "paco", "text": "En el lateral pone «Fulgencio». Fulgencio es la furgoneta.", "bubble": "¡LA FURGO!", "react": ["lola", "pepe"]},
+    {"who": "lola", "text": "Ensayaba para decirle a su hijo que se jubilan y se van los dos."},
+    {"who": "pepe", "text": "Pues yo ya le había buscado novia a Paulino. Tres. Para el sábado."}
+  ],
+  "outro": "¿Tú le pondrías nombre a tu coche? ¿Cuál?"
+}
