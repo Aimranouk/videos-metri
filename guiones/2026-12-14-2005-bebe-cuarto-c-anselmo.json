@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Se oye llorar a un bebé en el 4ºC… y ahí vive un señor de 82 🎷",
+  "group": "Edificio Los Almendros 🏢",
+  "theme": "chicle",
+  "members": [
+    {"name": "Inma", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Borja", "color": "#1c7ed6", "voz": "chico"},
+    {"name": "Doña Petra", "color": "#2b8a3e", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, dos y catorce de la madrugada. En el grupo del edificio, alguien no puede dormir."},
+    {"who": "Inma", "text": "¿Nadie más oye llorar a un bebé en el cuarto C? Todas las noches."},
+    {"who": "Borja", "text": "En el cuarto C vive Don Anselmo. Solo. Tiene ochenta y dos años."},
+    {"who": "Doña Petra", "text": "Pues ayer salió de la farmacia con una bolsa enorme. Enorme."},
+    {"who": "Inma", "text": "Y en su balcón hay tendido algo pequeñito. Como un babero."},
+    {"who": "Borja", "mode": "deleted", "text": "¿Y si es de alguna novia del baile de los jueves?"},
+    {"who": "Doña Petra", "mode": "shout", "text": "¡¡QUE DON ANSELMO HA SIDO PADRE A LOS OCHENTA Y DOS!!", "react": ["Inma", "Borja"]},
+    {"who": "narrador", "text": "A las tres, Borja sube al cuarto C. Y llama a la puerta."},
+    {"who": "Borja", "text": "Me ha abierto en pijama. Con un saxofón en la mano."},
+    {"who": "Inma", "text": "¿Un saxofón? ¿Y el bebé?"},
+    {"who": "Borja", "text": "No hay bebé. Es él tocando. El babero es para la saliva."},
+    {"who": "Doña Petra", "text": "Pues dile que vuelva a lo del bebé. Sonaba mejor."}
+  ],
+  "outro": "¿Tú le habrías llamado a la puerta?"
+}
