@@ -1,5 +1,5 @@
 {
- "title": "Un loro grita «¡Ramón, que viene tu mujer!» cada noche 🦜",
+ "title": "Eusebio pesca la MISMA carpa gigante cada sábado… 🎣",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,129 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, 22:15. Desde esa noche, el patio de luces no ha vuelto a dormir.",
+   "text": "Sábado, siete y doce. Eusebio sube otra foto. Otra vez la carpa gigante.",
    "at": 0.35,
-   "dur": 4.565
+   "dur": 4.203
   },
   {
-   "who": "Leti",
+   "who": "Puri",
    "mode": "normal",
-   "text": "¿Alguien más oye al loro del patio gritar todas las noches?",
-   "at": 5.645,
-   "dur": 3.139
-  },
-  {
-   "who": "Gonzalo",
-   "mode": "normal",
-   "text": "Sí. Grita: «¡Ramón, que viene tu mujer!». Tal cual.",
-   "at": 9.515,
-   "dur": 2.564,
+   "text": "Cuarto sábado seguido. Aquí hay trampa, os lo digo yo.",
+   "at": 5.283,
+   "dur": 2.965,
    "react": [
-    "Pilar"
+    "Dani"
    ]
   },
   {
-   "who": "Leti",
+   "who": "Dani",
    "mode": "normal",
-   "text": "En el bloque hay tres Ramones. Esto hay que investigarlo.",
-   "at": 12.809,
-   "dur": 2.937
+   "text": "He ampliado las fotos. Es el MISMO pez. Misma cicatriz en la aleta.",
+   "at": 8.978,
+   "dur": 3.613
   },
   {
-   "who": "Gonzalo",
+   "who": "Tomás",
    "mode": "normal",
-   "text": "El del quinto va siempre en pijama y mirando a los lados. Sospechoso.",
-   "at": 16.476,
-   "dur": 3.712
+   "text": "La compra en el mercado y la tira al agua. Lo vi con una bolsa.",
+   "at": 13.321,
+   "dur": 3.349
   },
   {
-   "who": "Leti",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Pilar... el loro grita justo cuando tú vuelves del mercado.",
-   "at": 20.918,
-   "dur": 2.816,
+   "text": "Y en la bolsa ponía «pienso». Pienso, Tomás. Eso no es cebo.",
+   "at": 17.4,
+   "dur": 3.281,
    "react": [
-    "Gonzalo"
+    "Tomás"
    ]
   },
   {
-   "who": "Pilar",
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Mañana me escondo en el juncal. Con gorro de camuflaje y todo.",
+   "at": 21.412,
+   "dur": 3.314
+  },
+  {
+   "who": "Dani",
    "mode": "shout",
-   "text": "¡¿RAMÓN, ESE LORO ES NUESTRO?!",
-   "at": 24.613,
-   "dur": 1.589,
+   "text": "¡¡QUE EUSEBIO LE ESTÁ SILBANDO AL AGUA!! ¡Y EL AGUA CONTESTA!",
+   "at": 25.606,
+   "dur": 2.942,
    "react": [
-    "Leti",
-    "Gonzalo"
+    "Puri",
+    "Tomás"
    ]
   },
   {
-   "who": "Ramón",
+   "who": "Eusebio",
+   "mode": "normal",
+   "text": "Se llama Felisa. Le doy de comer desde hace nueve años.",
+   "at": 29.278,
+   "dur": 3.523,
+   "react": [
+    "Puri",
+    "Dani"
+   ]
+  },
+  {
+   "who": "Eusebio",
+   "mode": "normal",
+   "text": "Silbo, sale, foto, un besito y al agua. No la he pescado nunca.",
+   "at": 33.531,
+   "dur": 3.801
+  },
+  {
+   "who": "Tomás",
    "mode": "deleted",
-   "text": "Yo no sé nada de ningún loro. Ni de patios.",
-   "at": 26.933,
-   "dur": 2.756
+   "text": "Pues yo el sábado le pensaba echar el anzuelo gordo.",
+   "at": 38.063,
+   "dur": 2.983
   },
   {
-   "who": "Ramón",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Vale. Lo entrené para que me avisara. Y esconder la tortilla.",
-   "at": 30.419,
-   "dur": 3.493
+   "text": "¿Y por qué no nos lo has contado en nueve años?",
+   "at": 41.776,
+   "dur": 2.231
   },
   {
-   "who": "Pilar",
+   "who": "Eusebio",
    "mode": "normal",
-   "text": "Llevas tres meses a dieta, Ramón. La tortilla. A la mesa. Ya.",
-   "at": 34.641,
-   "dur": 3.371
-  },
-  {
-   "who": "Ramón",
-   "mode": "normal",
-   "text": "Que conste que el loro también se la come. Somos cómplices.",
-   "at": 38.742,
-   "dur": 3.485
+   "text": "Porque Felisa no quiere fotos con vosotros. Dice que pescáis fatal.",
+   "at": 44.737,
+   "dur": 4.253
   }
  ],
  "outro": {
-  "text": "¿Tú también tendrías un loro chivato?",
-  "at": 42.607
+  "text": "¿Tú le pondrías nombre a una carpa?",
+  "at": 49.371
  },
- "duration": 45.94,
- "group": "Vecinos Bloque 3 · Patio 🏢",
- "theme": "cielo",
+ "duration": 52.6,
+ "group": "Pescadores del Pantano 🎣",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Leti",
-   "color": "#db2777",
-   "voz": "chica"
-  },
-  {
-   "name": "Gonzalo",
+   "name": "Eusebio",
    "color": "#0e7490",
-   "voz": "hombre"
+   "voz": "abuelo"
   },
   {
-   "name": "Pilar",
-   "color": "#7c3aed",
+   "name": "Puri",
+   "color": "#be185d",
    "voz": "mujer"
   },
   {
-   "name": "Ramón",
+   "name": "Dani",
+   "color": "#6d28d9",
+   "voz": "chico"
+  },
+  {
+   "name": "Tomás",
    "color": "#b45309",
-   "voz": "abuelo"
+   "voz": "hombre"
   }
  ]
 }
