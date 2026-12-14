@@ -1,161 +1,141 @@
 {
- "title": "Benita ensaya cada noche: «Me voy con Fulgencio»… 🌳",
+ "title": "La farola del parque parpadea cada noche… y es una señal 💡",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
   "lola",
-  "paco",
+  "toni",
   "pepe"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme corrió por la alameda más rápido que el cartero en bici.",
+   "text": "Todo el parque lo ha visto. La farola del banco parpadea cada noche. Tres veces.",
    "at": 0.35,
-   "dur": 3.505
+   "dur": 4.373
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Paco... Benita la del estanco viene cada noche a hablar sola al banco.",
-   "at": 4.385,
-   "dur": 3.45,
-   "to": "paco",
+   "text": "Toni... parpadea justo cuando Hortensia cierra el quiosco.",
+   "at": 5.253,
+   "dur": 2.799,
+   "to": "toni",
    "bubble": {
-    "text": "¡SOLA!",
-    "over": "paco"
+    "text": "¡SEÑALES!",
+    "over": "toni"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Ensaya una despedida. Ha dicho: «Paulino, me voy con Fulgencio».",
-   "at": 8.364,
-   "dur": 3.492,
+   "text": "Pepe, que Hortensia le manda señales a alguien. Desde el quiosco.",
+   "at": 8.582,
+   "dur": 3.169,
    "to": "pepe",
    "bubble": {
-    "text": "¿FULGENCIO?",
+    "text": "¿A QUIÉN?",
     "over": "pepe"
    },
-   "react": [
-    "pepe",
-    "lola"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Fulgencio? ¡Si en este pueblo no hay ningún Fulgencio!",
-   "at": 12.037,
-   "dur": 2.842,
-   "to": "lola",
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Será de fuera. Dice que el sábado la espera con el motor encendido.",
-   "at": 15.059,
-   "dur": 3.343,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡EL SÁBADO!",
-    "over": "pepe"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Y que se van a vivir a la costa. Ella y Fulgencio, solitos.",
-   "at": 18.932,
-   "dur": 3.151,
-   "to": "pepe",
    "react": [
     "pepe"
    ]
   },
   {
    "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡Benita deja a Paulino y se fuga con un forastero!!",
-   "at": 22.412,
-   "dur": 2.862,
+   "mode": "normal",
+   "text": "A Gregorio, el viudo del tercero. Contesta con la lámpara. Tres veces.",
+   "at": 11.931,
+   "dur": 4.017,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Llevan así desde el verano. Y por la calle ni se saludan.",
+   "at": 16.128,
+   "dur": 2.872
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Eso es un amor prohibido. Seguro que los hijos no los dejan.",
+   "at": 19.18,
+   "dur": 3.268,
    "bubble": {
-    "text": "¡SE FUGA!",
+    "text": "¡AMOR!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Que esta noche Hortensia ha parpadeado SIETE veces!!",
+   "at": 22.778,
+   "dur": 2.863,
+   "bubble": {
+    "text": "¡SIETE!",
     "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "lola",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El sábado, medio pueblo esperaba escondido detrás de los álamos.",
-   "at": 25.455,
-   "dur": 3.52
+   "text": "A las diez, Gregorio baja en zapatillas. Con un tablero bajo el brazo.",
+   "at": 25.821,
+   "dur": 3.797
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Y aparece Paulino... ¡con una furgoneta de camping recién pintada!",
-   "at": 29.155,
-   "dur": 3.28,
+   "text": "Es ajedrez. Se cantan las jugadas con la luz. Siete es jaque mate.",
+   "at": 29.798,
+   "dur": 3.516,
    "bubble": {
-    "text": "¿¡PAULINO!?",
+    "text": "¡JAQUE MATE!",
     "over": "lola"
    },
    "react": [
-    "paco",
+    "toni",
     "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "En el lateral pone «Fulgencio». Fulgencio es la furgoneta.",
-   "at": 32.615,
-   "dur": 3.116,
-   "bubble": {
-    "text": "¡LA FURGO!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "pepe"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Ensayaba para decirle a su hijo que se jubilan y se van los dos.",
-   "at": 35.911,
-   "dur": 3.385
+   "text": "¿Y por qué no juegan juntos en el banco, como personas normales?",
+   "at": 33.494,
+   "dur": 3.383
   },
   {
    "who": "pepe",
    "mode": "normal",
-   "text": "Pues yo ya le había buscado novia a Paulino. Tres. Para el sábado.",
-   "at": 39.476,
-   "dur": 3.613
+   "text": "Porque cada uno dice que el otro hace trampas. Y los dos tienen razón.",
+   "at": 37.057,
+   "dur": 3.85
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Gregorio ya ha pedido la revancha. Con la linterna del móvil.",
+   "at": 41.087,
+   "dur": 3.27
   }
  ],
  "outro": {
-  "text": "¿Tú le pondrías nombre a tu coche? ¿Cuál?",
-  "at": 43.468
+  "text": "¿Tú a quién retarías a una partida a farolazos?",
+  "at": 44.737
  },
- "duration": 46.82
+ "duration": 48.56
 }
