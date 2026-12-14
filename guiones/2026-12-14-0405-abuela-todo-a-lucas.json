@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La abuela se lo deja TODO a «Lucas»… y nadie sabe quién es 📜",
+  "group": "Familia Quintana 👵",
+  "theme": "menta",
+  "members": [
+    {"name": "Remedios", "color": "#9d174d", "voz": "abuela"},
+    {"name": "Charo", "color": "#1d4ed8", "voz": "mujer"},
+    {"name": "Iván", "color": "#c2410c", "voz": "hombre"},
+    {"name": "Lucas", "color": "#047857", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 21:40. Un mensaje de la abuela hizo temblar a toda la familia."},
+    {"who": "Remedios", "text": "Hijos, vengo del notario. Se lo dejo todo a Lucas.", "react": ["Charo"]},
+    {"who": "Charo", "text": "¿Qué Lucas, mamá? En esta familia no hay ningún Lucas."},
+    {"who": "Iván", "text": "Será el chaval que le sube la compra. Tiene cara de listo."},
+    {"who": "Charo", "text": "Ayer la vi riéndose con el móvil. ¡Tiene un novio por internet!", "react": ["Iván"]},
+    {"who": "Iván", "text": "Le habrá sacado hasta el piso de la playa. Voy para allá ya."},
+    {"who": "Charo", "mode": "shout", "text": "¡¡MAMÁ, CONTESTA!! ¡¿QUIÉN ES LUCAS?!", "react": ["Iván"]},
+    {"who": "Lucas", "text": "Hola. Soy Lucas, el de la tía Encarna. Llevo seis años en este grupo.", "react": ["Charo", "Iván"]},
+    {"who": "Iván", "mode": "deleted", "text": "¿Y este quién es? Que alguien lo saque del grupo."},
+    {"who": "Remedios", "text": "Lucas viene a comer cada domingo. Vosotros, por mi cumpleaños. A veces."},
+    {"who": "Lucas", "text": "Charo, lo del piso de la playa... ya tengo las llaves."},
+    {"who": "Remedios", "text": "Y he cambiado la clave del wifi. Ahora es «venid más a menudo»."}
+  ],
+  "outro": "¿Quién es el Lucas de tu familia?"
+}
