@@ -1,141 +1,130 @@
 {
- "title": "La farola del parque parpadea cada noche… y es una señal 💡",
+ "title": "Nicasia cuelga en el balcón: «SE ALQUILA MARIDO»… 🪧",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
+  "paco",
   "lola",
-  "toni",
-  "pepe"
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Todo el parque lo ha visto. La farola del banco parpadea cada noche. Tres veces.",
+   "text": "Esta noche, en el casco antiguo, Nicasia ha colgado un cartel en su balcón.",
    "at": 0.35,
-   "dur": 4.373
+   "dur": 3.989
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Lola... pone «SE ALQUILA MARIDO». Con letras rojas.",
+   "at": 4.869,
+   "dur": 2.386,
+   "to": "lola",
+   "bubble": {
+    "text": "¡¿MARIDO?!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Toni... parpadea justo cuando Hortensia cierra el quiosco.",
-   "at": 5.253,
-   "dur": 2.799,
-   "to": "toni",
+   "text": "Mari, que Nicasia alquila a Eladio. Por horas. Y con teléfono.",
+   "at": 7.785,
+   "dur": 3.041,
+   "to": "mari",
    "bubble": {
-    "text": "¡SEÑALES!",
-    "over": "toni"
+    "text": "¡POR HORAS!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Pepe, que Hortensia le manda señales a alguien. Desde el quiosco.",
-   "at": 8.582,
-   "dur": 3.169,
-   "to": "pepe",
-   "bubble": {
-    "text": "¿A QUIÉN?",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "A Gregorio, el viudo del tercero. Contesta con la lámpara. Tres veces.",
-   "at": 11.931,
-   "dur": 4.017,
-   "to": "lola"
+   "text": "Pues ya han llamado tres vecinas. Y la del estanco ha pedido dos tardes.",
+   "at": 11.006,
+   "dur": 3.753,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y Eladio se ha comprado colonia nueva. Y un cinturón con bolsillos.",
+   "at": 14.939,
+   "dur": 3.619
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Llevan así desde el verano. Y por la calle ni se saludan.",
-   "at": 16.128,
-   "dur": 2.872
+   "text": "Eso es que va a pasar mucho tiempo fuera de casa. Yo lo veo claro.",
+   "at": 18.738,
+   "dur": 3.498
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Eso es un amor prohibido. Seguro que los hijos no los dejan.",
-   "at": 19.18,
-   "dur": 3.268,
-   "bubble": {
-    "text": "¡AMOR!",
-    "over": "toni"
-   }
-  },
-  {
-   "who": "pepe",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que esta noche Hortensia ha parpadeado SIETE veces!!",
-   "at": 22.778,
-   "dur": 2.863,
+   "text": "¡¡Que la viuda del cuarto lo ha reservado para Nochevieja!!",
+   "at": 22.566,
+   "dur": 2.635,
    "bubble": {
-    "text": "¡SIETE!",
-    "over": "pepe"
+    "text": "¡NOCHEVIEJA!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "toni"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las diez, Gregorio baja en zapatillas. Con un tablero bajo el brazo.",
-   "at": 25.821,
-   "dur": 3.797
+   "text": "Entonces sopla el viento. Y el cartel se despliega entero.",
+   "at": 25.381,
+   "dur": 3.243
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Es ajedrez. Se cantan las jugadas con la luz. Siete es jaque mate.",
-   "at": 29.798,
-   "dur": 3.516,
+   "text": "«Se alquila marido... para colgar cuadros, lámparas y cortinas.»",
+   "at": 28.804,
+   "dur": 3.218,
    "bubble": {
-    "text": "¡JAQUE MATE!",
-    "over": "lola"
+    "text": "¡MANITAS!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "pepe"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿Y por qué no juegan juntos en el banco, como personas normales?",
-   "at": 33.494,
-   "dur": 3.383
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Porque cada uno dice que el otro hace trampas. Y los dos tienen razón.",
-   "at": 37.057,
-   "dur": 3.85
-  },
-  {
    "who": "lola",
    "mode": "normal",
-   "text": "Gregorio ya ha pedido la revancha. Con la linterna del móvil.",
-   "at": 41.087,
-   "dur": 3.27
+   "text": "Nicasia cobra quince euros la hora. Ya ha sacado para el crucero.",
+   "at": 32.203,
+   "dur": 3.498
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y en su casa, la persiana lleva tres años rota. Esa no la cobra.",
+   "at": 35.88,
+   "dur": 3.343
   }
  ],
  "outro": {
-  "text": "¿Tú a quién retarías a una partida a farolazos?",
-  "at": 44.737
+  "text": "¿Tú alquilarías a tu pareja como manitas?",
+  "at": 39.603
  },
- "duration": 48.56
+ "duration": 43.21
 }
