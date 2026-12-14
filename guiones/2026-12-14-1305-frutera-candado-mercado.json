@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La frutera lo deja todo… ¿pero a quién? 🍒",
+  "mood": "noche",
+  "barrio": "el-mercado",
+  "cast": ["carmen", "pepe", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Anoche, en el mercado, tres palomas casi montan un motín. Por un candado."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... Fermina, la frutera, ha puesto un candado gordísimo. Y un cartel.", "bubble": "¡UN CANDADO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "text": "¿Qué cartel? ¿Que vuelven a subir las cerezas?"},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pone: «Último día. Lo dejo todo a quien más se lo merece».", "bubble": "¡LO DEJA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "Lola, Fermina se retira. ¿A quién se lo deja? ¡Al carnicero, fijo!", "bubble": "¡AL CARNICERO!", "react": ["lola"]},
+    {"who": "lola", "to": "pepe", "text": "Qué va. Al sobrino. El que nos espanta con el paraguas.", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "Si hereda el sobrino, se acabaron las cerezas del suelo. Para siempre."},
+    {"who": "lola", "mode": "shout", "text": "¡¡SI HEREDA EL DEL PARAGUAS, NOS ECHAN A TODAS DEL MERCADO!!", "bubble": "¡NOS ECHAN!", "react": ["pepe", "carmen"]},
+    {"who": "narrador", "text": "Esta mañana, Fermina abrió el candado. Dentro había una caja enorme."},
+    {"who": "pepe", "to": "lola", "text": "Pone «Para mis palomas». Cerezas, peras y un saco de pipas.", "bubble": "¡PARA NOSOTRAS!", "react": ["lola", "carmen"]},
+    {"who": "lola", "to": "pepe", "text": "Dice que somos las únicas clientas que han venido cada día. Treinta años."},
+    {"who": "carmen", "text": "Y el candado es para que no entre el sobrino. Ni con paraguas."}
+  ],
+  "outro": "¿A quién le dejarías tú tu puesto del mercado?"
+}
