@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Nicasia cuelga en el balcón: «SE ALQUILA MARIDO»… 🪧",
+  "mood": "noche",
+  "barrio": "casco-antiguo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Esta noche, en el casco antiguo, Nicasia ha colgado un cartel en su balcón."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... pone «SE ALQUILA MARIDO». Con letras rojas.", "bubble": "¡¿MARIDO?!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que Nicasia alquila a Eladio. Por horas. Y con teléfono.", "bubble": "¡POR HORAS!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Pues ya han llamado tres vecinas. Y la del estanco ha pedido dos tardes."},
+    {"who": "paco", "text": "Y Eladio se ha comprado colonia nueva. Y un cinturón con bolsillos."},
+    {"who": "lola", "text": "Eso es que va a pasar mucho tiempo fuera de casa. Yo lo veo claro."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que la viuda del cuarto lo ha reservado para Nochevieja!!", "bubble": "¡NOCHEVIEJA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Entonces sopla el viento. Y el cartel se despliega entero."},
+    {"who": "paco", "text": "«Se alquila marido... para colgar cuadros, lámparas y cortinas.»", "bubble": "¡MANITAS!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "Nicasia cobra quince euros la hora. Ya ha sacado para el crucero."},
+    {"who": "mari", "text": "Y en su casa, la persiana lleva tres años rota. Esa no la cobra."}
+  ],
+  "outro": "¿Tú alquilarías a tu pareja como manitas?"
+}
