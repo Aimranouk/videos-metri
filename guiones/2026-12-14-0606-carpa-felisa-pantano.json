@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Eusebio pesca la MISMA carpa gigante cada sábado… 🎣",
+  "group": "Pescadores del Pantano 🎣",
+  "theme": "chicle",
+  "members": [
+    {"name": "Eusebio", "color": "#0e7490", "voz": "abuelo"},
+    {"name": "Puri", "color": "#be185d", "voz": "mujer"},
+    {"name": "Dani", "color": "#6d28d9", "voz": "chico"},
+    {"name": "Tomás", "color": "#b45309", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Sábado, siete y doce. Eusebio sube otra foto. Otra vez la carpa gigante."},
+    {"who": "Puri", "text": "Cuarto sábado seguido. Aquí hay trampa, os lo digo yo.", "react": ["Dani"]},
+    {"who": "Dani", "text": "He ampliado las fotos. Es el MISMO pez. Misma cicatriz en la aleta."},
+    {"who": "Tomás", "text": "La compra en el mercado y la tira al agua. Lo vi con una bolsa."},
+    {"who": "Puri", "text": "Y en la bolsa ponía «pienso». Pienso, Tomás. Eso no es cebo.", "react": ["Tomás"]},
+    {"who": "Dani", "text": "Mañana me escondo en el juncal. Con gorro de camuflaje y todo."},
+    {"who": "Dani", "mode": "shout", "text": "¡¡QUE EUSEBIO LE ESTÁ SILBANDO AL AGUA!! ¡Y EL AGUA CONTESTA!", "react": ["Puri", "Tomás"]},
+    {"who": "Eusebio", "text": "Se llama Felisa. Le doy de comer desde hace nueve años.", "react": ["Puri", "Dani"]},
+    {"who": "Eusebio", "text": "Silbo, sale, foto, un besito y al agua. No la he pescado nunca."},
+    {"who": "Tomás", "mode": "deleted", "text": "Pues yo el sábado le pensaba echar el anzuelo gordo."},
+    {"who": "Puri", "text": "¿Y por qué no nos lo has contado en nueve años?"},
+    {"who": "Eusebio", "text": "Porque Felisa no quiere fotos con vosotros. Dice que pescáis fatal."}
+  ],
+  "outro": "¿Tú le pondrías nombre a una carpa?"
+}
