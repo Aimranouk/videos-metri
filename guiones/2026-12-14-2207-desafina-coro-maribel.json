@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien desafina A PROPÓSITO en el coro… y el sábado cantan 🎶",
+  "group": "Coro Voces del Martes 🎶",
+  "theme": "noche",
+  "members": [
+    {"name": "Remedios", "color": "#7048e8", "voz": "mujer"},
+    {"name": "Maribel", "color": "#e8590c", "voz": "chica"},
+    {"name": "Tomás", "color": "#0c8599", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, once y media de la noche. La directora del coro escribe en mayúsculas."},
+    {"who": "Remedios", "text": "Alguien en este coro desafina A PROPÓSITO. Y sé que está leyendo esto."},
+    {"who": "Maribel", "text": "¡Yo lo noté! En el villancico de los peces, en el estribillo."},
+    {"who": "Remedios", "text": "Lo grabé con el móvil. Viene de la segunda fila."},
+    {"who": "Tomás", "text": "En la segunda fila solo estamos Maribel, yo y el atril."},
+    {"who": "Maribel", "mode": "deleted", "text": "Pues Tomás lleva tres ensayos con un caramelo en la boca..."},
+    {"who": "Maribel", "mode": "shout", "text": "¡¡HAY UN SABOTEADOR EN EL CORO Y EL SÁBADO CANTAMOS!!", "react": ["Remedios", "Tomás"]},
+    {"who": "Remedios", "text": "Mi sobrino separa las voces con el ordenador. Ya tengo el resultado."},
+    {"who": "Remedios", "text": "Maribel. Eres tú. Dos tonos por debajo. En todas las canciones."},
+    {"who": "Maribel", "text": "Vale, era yo. A los agudos no llego y bajaba para disimular."},
+    {"who": "Tomás", "text": "Y yo tres semanas sin caramelos para nada."},
+    {"who": "Remedios", "text": "El sábado tú haces playback. Y tú, Tomás, chupa lo que quieras."}
+  ],
+  "outro": "¿Tú habrías delatado a Maribel?"
+}
