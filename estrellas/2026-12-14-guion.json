@@ -1,0 +1,78 @@
+{
+  "title": "La cera blanca escribe cartas que nadie puede leer",
+  "slug": "ceras",
+  "voces": {
+    "yema": "chica",
+    "carmin": "mujer",
+    "saca": "abuelo",
+    "blas": "chico"
+  },
+  "start": 0.15,
+  "cola": 1.4,
+  "lines": [
+    {
+      "who": "yema",
+      "mode": "shout",
+      "text": "¡¡La cera blanca se escapa cada noche de la caja... y vuelve más corta!!",
+      "gap": 0.1
+    },
+    {
+      "who": "narrador",
+      "text": "Estuche de Martina. Tres de la madrugada.",
+      "gap": 0.1
+    },
+    {
+      "who": "saca",
+      "text": "Tres afiladas esta semana. Ese se gasta por alguien.",
+      "gap": 0.1
+    },
+    {
+      "who": "carmin",
+      "mode": "whisper",
+      "text": "Yo le vi en un folio en blanco. Escribiendo... y escribiendo.",
+      "gap": 0.1
+    },
+    {
+      "who": "yema",
+      "mode": "shout",
+      "text": "¿¡Blanco sobre blanco!? ¡Eso no lo lee nadie! ¡Está fatal!",
+      "gap": 0.1
+    },
+    {
+      "who": "carmin",
+      "text": "Pues a mí que no me escriba, que yo salgo con el azul.",
+      "gap": 0.1
+    },
+    {
+      "who": "blas",
+      "mode": "shout",
+      "text": "¡Dejadme! ¡No es para nadie!",
+      "gap": 0.35
+    },
+    {
+      "who": "narrador",
+      "text": "Por la mañana, Martina pinta ese folio con acuarela...",
+      "gap": 1.1
+    },
+    {
+      "who": "yema",
+      "text": "¿Pone... Yema?",
+      "gap": 0.15
+    },
+    {
+      "who": "blas",
+      "text": "Un mes escribiéndote. Me gasto por ti. Eres mi sol.",
+      "gap": 0.2
+    },
+    {
+      "who": "carmin",
+      "mode": "shout",
+      "text": "¡Uy! ¡Que la amarilla se ha puesto naranja!",
+      "gap": 0.3
+    },
+    {
+      "who": "narrador",
+      "text": "¿A quién le escribirías tú en tinta invisible?"
+    }
+  ]
+}

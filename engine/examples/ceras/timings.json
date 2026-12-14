@@ -1,0 +1,93 @@
+{
+ "duration": 34.25,
+ "lines": [
+  {
+   "who": "yema",
+   "mode": "shout",
+   "text": "¡¡La cera blanca se escapa cada noche de la caja... y vuelve más corta!!",
+   "gap": 0.1,
+   "at": 0.15,
+   "dur": 3.436
+  },
+  {
+   "who": "narrador",
+   "text": "Estuche de Martina. Tres de la madrugada.",
+   "gap": 0.1,
+   "at": 3.686,
+   "dur": 2.232
+  },
+  {
+   "who": "saca",
+   "text": "Tres afiladas esta semana. Ese se gasta por alguien.",
+   "gap": 0.1,
+   "at": 6.018,
+   "dur": 3.352
+  },
+  {
+   "who": "carmin",
+   "mode": "whisper",
+   "text": "Yo le vi en un folio en blanco. Escribiendo... y escribiendo.",
+   "gap": 0.1,
+   "at": 9.47,
+   "dur": 3.029
+  },
+  {
+   "who": "yema",
+   "mode": "shout",
+   "text": "¿¡Blanco sobre blanco!? ¡Eso no lo lee nadie! ¡Está fatal!",
+   "gap": 0.1,
+   "at": 12.599,
+   "dur": 2.577
+  },
+  {
+   "who": "carmin",
+   "text": "Pues a mí que no me escriba, que yo salgo con el azul.",
+   "gap": 0.1,
+   "at": 15.277,
+   "dur": 2.752
+  },
+  {
+   "who": "blas",
+   "mode": "shout",
+   "text": "¡Dejadme! ¡No es para nadie!",
+   "gap": 0.35,
+   "at": 18.129,
+   "dur": 1.401
+  },
+  {
+   "who": "narrador",
+   "text": "Por la mañana, Martina pinta ese folio con acuarela...",
+   "gap": 1.1,
+   "at": 19.88,
+   "dur": 2.987
+  },
+  {
+   "who": "yema",
+   "text": "¿Pone... Yema?",
+   "gap": 0.15,
+   "at": 23.967,
+   "dur": 0.812
+  },
+  {
+   "who": "blas",
+   "text": "Un mes escribiéndote. Me gasto por ti. Eres mi sol.",
+   "gap": 0.2,
+   "at": 24.929,
+   "dur": 2.916
+  },
+  {
+   "who": "carmin",
+   "mode": "shout",
+   "text": "¡Uy! ¡Que la amarilla se ha puesto naranja!",
+   "gap": 0.3,
+   "at": 28.045,
+   "dur": 1.941
+  },
+  {
+   "who": "narrador",
+   "text": "¿A quién le escribirías tú en tinta invisible?",
+   "at": 30.286,
+   "dur": 2.368
+  }
+ ]
+}

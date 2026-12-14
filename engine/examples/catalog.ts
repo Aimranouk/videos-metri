@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  ceras: async () => {
+    const { CerasScene } = await import('./ceras/main');
+    return canvas => new CerasScene(canvas);
+  },
   encia: async () => {
     const { EnciaScene } = await import('./encia/main');
     return canvas => new EnciaScene(canvas);
