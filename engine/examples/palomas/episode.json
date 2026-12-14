@@ -1,34 +1,61 @@
 {
- "title": "Ramiro va a «dejar a la suegra» en el descampado esta noche 🛋️",
+ "title": "Benita ensaya cada noche: «Me voy con Fulgencio»… 🌳",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
   "lola",
-  "mari"
+  "paco",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Paco lo oyó desde la valla. Y ya no pudo dormir tranquilo.",
+   "text": "Este chisme corrió por la alameda más rápido que el cartero en bici.",
    "at": 0.35,
-   "dur": 3.243
+   "dur": 3.505
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Paco... Benita la del estanco viene cada noche a hablar sola al banco.",
+   "at": 4.385,
+   "dur": 3.45,
+   "to": "paco",
+   "bubble": {
+    "text": "¡SOLA!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
   },
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Lola... Ramiro ha dicho: esta noche dejo a la suegra en el descampado.",
-   "at": 4.123,
-   "dur": 3.425,
-   "to": "lola",
+   "text": "Ensaya una despedida. Ha dicho: «Paulino, me voy con Fulgencio».",
+   "at": 8.364,
+   "dur": 3.492,
+   "to": "pepe",
    "bubble": {
-    "text": "¡LA SUEGRA!",
-    "over": "lola"
+    "text": "¿FULGENCIO?",
+    "over": "pepe"
    },
+   "react": [
+    "pepe",
+    "lola"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Fulgencio? ¡Si en este pueblo no hay ningún Fulgencio!",
+   "at": 12.037,
+   "dur": 2.842,
+   "to": "lola",
    "react": [
     "lola"
    ]
@@ -36,98 +63,99 @@
   {
    "who": "lola",
    "mode": "normal",
-   "text": "¿Aquí? ¿Con las ortigas y el colchón ese del verano?",
-   "at": 7.727,
-   "dur": 2.664,
-   "to": "paco"
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, que Ramiro abandona a su suegra esta noche. Y sin rebeca.",
-   "at": 10.921,
-   "dur": 3.093,
-   "to": "mari",
+   "text": "Será de fuera. Dice que el sábado la espera con el motor encendido.",
+   "at": 15.059,
+   "dur": 3.343,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SIN REBECA!",
-    "over": "mari"
+    "text": "¡EL SÁBADO!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "paco"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Normal. Dicen que lleva doce años en su salón y no se mueve ni para comer.",
-   "at": 14.194,
-   "dur": 3.743,
-   "to": "paco"
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Y que se van a vivir a la costa. Ella y Fulgencio, solitos.",
+   "at": 18.932,
+   "dur": 3.151,
+   "to": "pepe",
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Benita deja a Paulino y se fuga con un forastero!!",
+   "at": 22.412,
+   "dur": 2.862,
+   "bubble": {
+    "text": "¡SE FUGA!",
+    "over": "pepe"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cae el sol. Llega la furgoneta de Ramiro. Y se abre la puerta de atrás.",
-   "at": 18.117,
-   "dur": 3.648
+   "text": "El sábado, medio pueblo esperaba escondido detrás de los álamos.",
+   "at": 25.455,
+   "dur": 3.52
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y aparece Paulino... ¡con una furgoneta de camping recién pintada!",
+   "at": 29.155,
+   "dur": 3.28,
+   "bubble": {
+    "text": "¿¡PAULINO!?",
+    "over": "lola"
+   },
+   "react": [
+    "paco",
+    "pepe"
+   ]
   },
   {
    "who": "paco",
-   "mode": "shout",
-   "text": "¡¡Que la está bajando entre él y su mujer... y su mujer va cantando!!",
-   "at": 22.095,
-   "dur": 3.304,
+   "mode": "normal",
+   "text": "En el lateral pone «Fulgencio». Fulgencio es la furgoneta.",
+   "at": 32.615,
+   "dur": 3.116,
    "bubble": {
-    "text": "¡CANTANDO!",
+    "text": "¡LA FURGO!",
     "over": "paco"
    },
    "react": [
     "lola",
-    "mari"
+    "pepe"
    ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Y la dejan junto a la valla. Marrón. De escay. Con tres plazas.",
-   "at": 25.578,
-   "dur": 3.278
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Paco... la suegra es un sofá. Lo llaman así porque pesa, es fea y nunca se va.",
-   "at": 29.037,
-   "dur": 4.045,
-   "to": "paco",
-   "bubble": {
-    "text": "¡UN SOFÁ!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+   "text": "Ensayaba para decirle a su hijo que se jubilan y se van los dos.",
+   "at": 35.911,
+   "dur": 3.385
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues el camión no pasa hasta el jueves.",
-   "at": 33.262,
-   "dur": 2.149,
-   "to": "lola"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Yo ya me he mudado. Muelles, vistas al atardecer... y aquí nadie me echa.",
-   "at": 35.591,
-   "dur": 3.548
+   "text": "Pues yo ya le había buscado novia a Paulino. Tres. Para el sábado.",
+   "at": 39.476,
+   "dur": 3.613
   }
  ],
  "outro": {
-  "text": "¿Qué mueble de tu casa merece llamarse «la suegra»?",
-  "at": 39.519
+  "text": "¿Tú le pondrías nombre a tu coche? ¿Cuál?",
+  "at": 43.468
  },
- "duration": 43.49
+ "duration": 46.82
 }
