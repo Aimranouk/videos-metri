@@ -1,5 +1,5 @@
 {
- "title": "Eusebio pesca la MISMA carpa gigante cada sábado… 🎣",
+ "title": "Mamá escribe a las 3:12: «Ya no puedo más»… 🧩",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,128 +10,128 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sábado, siete y doce. Eusebio sube otra foto. Otra vez la carpa gigante.",
+   "text": "Hoy, tres y doce de la madrugada. Mamá escribe en el grupo de la familia.",
    "at": 0.35,
-   "dur": 4.203
+   "dur": 3.882
   },
   {
-   "who": "Puri",
+   "who": "Mamá Reme",
    "mode": "normal",
-   "text": "Cuarto sábado seguido. Aquí hay trampa, os lo digo yo.",
-   "at": 5.283,
-   "dur": 2.965,
+   "text": "Ya no puedo más. Mañana a las nueve os lo cuento todo.",
+   "at": 4.962,
+   "dur": 2.878,
    "react": [
-    "Dani"
+    "Noelia"
    ]
   },
   {
-   "who": "Dani",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "He ampliado las fotos. Es el MISMO pez. Misma cicatriz en la aleta.",
-   "at": 8.978,
-   "dur": 3.613
+   "text": "Mamá, ¿qué pasa? Me estás asustando muchísimo.",
+   "at": 8.57,
+   "dur": 2.446
   },
   {
-   "who": "Tomás",
+   "who": "Iván",
    "mode": "normal",
-   "text": "La compra en el mercado y la tira al agua. Lo vi con una bolsa.",
-   "at": 13.321,
-   "dur": 3.349
+   "text": "Papá lleva una semana durmiendo en el sofá. Lo sé por las migas.",
+   "at": 11.747,
+   "dur": 3.486
   },
   {
-   "who": "Puri",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Y en la bolsa ponía «pienso». Pienso, Tomás. Eso no es cebo.",
-   "at": 17.4,
-   "dur": 3.281,
+   "text": "Y ayer la vi en el banco. Sacando dinero. Con gafas de sol.",
+   "at": 15.963,
+   "dur": 2.999,
    "react": [
-    "Tomás"
+    "Iván"
    ]
   },
   {
-   "who": "Dani",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Mañana me escondo en el juncal. Con gorro de camuflaje y todo.",
-   "at": 21.412,
-   "dur": 3.314
+   "text": "Se va. Se va a la playa con el de la academia de baile.",
+   "at": 19.691,
+   "dur": 2.667
   },
   {
-   "who": "Dani",
+   "who": "Papá Julio",
    "mode": "shout",
-   "text": "¡¡QUE EUSEBIO LE ESTÁ SILBANDO AL AGUA!! ¡Y EL AGUA CONTESTA!",
-   "at": 25.606,
-   "dur": 2.942,
+   "text": "¡¡QUE NADIE TOQUE LA MESA DEL SALÓN!!",
+   "at": 23.238,
+   "dur": 2.091,
    "react": [
-    "Puri",
-    "Tomás"
+    "Noelia",
+    "Iván"
    ]
   },
   {
-   "who": "Eusebio",
+   "who": "Mamá Reme",
    "mode": "normal",
-   "text": "Se llama Felisa. Le doy de comer desde hace nueve años.",
-   "at": 29.278,
-   "dur": 3.523,
+   "text": "Dos años con el puzle de cinco mil piezas. Esta noche lo he terminado.",
+   "at": 26.059,
+   "dur": 3.857,
    "react": [
-    "Puri",
-    "Dani"
+    "Noelia",
+    "Iván"
    ]
   },
   {
-   "who": "Eusebio",
+   "who": "Mamá Reme",
    "mode": "normal",
-   "text": "Silbo, sale, foto, un besito y al agua. No la he pescado nunca.",
-   "at": 33.531,
-   "dur": 3.801
+   "text": "Bueno, casi. Falta una pieza. Una sola. Azul.",
+   "at": 30.646,
+   "dur": 2.731
   },
   {
-   "who": "Tomás",
+   "who": "Iván",
    "mode": "deleted",
-   "text": "Pues yo el sábado le pensaba echar el anzuelo gordo.",
-   "at": 38.063,
-   "dur": 2.983
+   "text": "Yo usé una pieza azul para calzar la mesa del ordenador.",
+   "at": 34.106,
+   "dur": 3.139
   },
   {
-   "who": "Puri",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "¿Y por qué no nos lo has contado en nueve años?",
-   "at": 41.776,
-   "dur": 2.231
+   "text": "Iván, lo has borrado tarde. Te hemos leído todos.",
+   "at": 37.975,
+   "dur": 2.622
   },
   {
-   "who": "Eusebio",
+   "who": "Mamá Reme",
    "mode": "normal",
-   "text": "Porque Felisa no quiere fotos con vosotros. Dice que pescáis fatal.",
-   "at": 44.737,
-   "dur": 4.253
+   "text": "Iván. Mañana a las nueve. Y trae la mesa del ordenador entera.",
+   "at": 41.328,
+   "dur": 3.392
   }
  ],
  "outro": {
-  "text": "¿Tú le pondrías nombre a una carpa?",
-  "at": 49.371
+  "text": "¿Tú habrías confesado lo de la pieza?",
+  "at": 45.1
  },
- "duration": 52.6,
- "group": "Pescadores del Pantano 🎣",
- "theme": "chicle",
+ "duration": 48.37,
+ "group": "Familia Cardeñosa 🏠",
+ "theme": "noche",
  "members": [
   {
-   "name": "Eusebio",
-   "color": "#0e7490",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Puri",
-   "color": "#be185d",
+   "name": "Mamá Reme",
+   "color": "#c2410c",
    "voz": "mujer"
   },
   {
-   "name": "Dani",
-   "color": "#6d28d9",
+   "name": "Noelia",
+   "color": "#db2777",
+   "voz": "chica"
+  },
+  {
+   "name": "Iván",
+   "color": "#2563eb",
    "voz": "chico"
   },
   {
-   "name": "Tomás",
-   "color": "#b45309",
+   "name": "Papá Julio",
+   "color": "#15803d",
    "voz": "hombre"
   }
  ]
