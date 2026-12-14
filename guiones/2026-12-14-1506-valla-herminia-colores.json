@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La valla de Herminia cambia de color cada noche… 🎨",
+  "mood": "manana",
+  "barrio": "pueblo-blanco",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En un pueblo donde todo es blanco, una valla amanece cada día de un color."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... la valla de Herminia hoy es azul. Ayer era verde.", "bubble": "¡AZUL!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que Herminia manda mensajes en clave con la valla.", "bubble": "¡EN CLAVE!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Verde es que el marido se ha ido al huerto. Lo sabe todo el pueblo.", "bubble": "¡SIN MARIDO!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Pues esta mañana... la ha pintado de rojo.", "bubble": "¡ROJO!", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Rojo es que el alcalde la quiere echar del pueblo!!", "bubble": "¡¡FUERA!!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Al día siguiente, la valla amaneció... de lunares."},
+    {"who": "mari", "text": "Vale. Lo confieso. Me poso cada noche en la pintura fresca.", "bubble": "¡FUI YO!", "react": ["paco", "lola"]},
+    {"who": "mari", "text": "Y Herminia la repinta cada mañana para tapar mis patitas."},
+    {"who": "paco", "to": "mari", "text": "¿Y los lunares, Mari?", "bubble": "¿LUNARES?"},
+    {"who": "mari", "text": "Anoche traje a mis primas. Mañana, la valla, a cuadros."}
+  ],
+  "outro": "¿De qué color amanece mañana la valla?"
+}
