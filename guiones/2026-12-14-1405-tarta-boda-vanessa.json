@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La tarta de boda dice «Edu y Vanessa»… pero la novia es Sara 🎂",
+  "group": "Boda Sara y Edu · Invitados 💍",
+  "theme": "noche",
+  "members": [
+    {"name": "Marga", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Jonathan", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tía Pura", "color": "#8a4fd6", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, 22:40. Faltan dos días para la boda y llega una foto al grupo."},
+    {"who": "Marga", "text": "¿Habéis visto la tarta? Pone en letras gordas: «Edu y Vanessa».", "react": ["Jonathan"]},
+    {"who": "Jonathan", "text": "¿Vanessa? La novia se llama Sara. Lo sé porque está en el grupo."},
+    {"who": "Tía Pura", "text": "Ay, Vanessa... la del dos mil quince. Qué chica tan maja."},
+    {"who": "Marga", "text": "Tía Pura, ¿cómo que maja? ¿Edu sigue viendo a su ex?", "react": ["Jonathan"]},
+    {"who": "Jonathan", "text": "El pastelero dice que lo escribió tal cual. Alguien llamó para encargarla."},
+    {"who": "Marga", "mode": "shout", "text": "¡¿Y quién encarga una tarta de boda con el nombre de la ex?!", "react": ["Jonathan", "Tía Pura"]},
+    {"who": "Tía Pura", "mode": "deleted", "text": "Yo solo dije «la novia de Edu, la morena»."},
+    {"who": "Jonathan", "text": "Tía Pura... que lo hemos leído todos."},
+    {"who": "Tía Pura", "text": "Vale, llamé yo. Para ayudar. Es que a las morenas las confundo."},
+    {"who": "Marga", "text": "Sara dice que no pasa nada. Que la tarta se la come igual."},
+    {"who": "Tía Pura", "text": "Ya he encargado otra. Esta pone: «Edu y Sara. Por fin, la buena»."}
+  ],
+  "outro": "¿Tú te comerías esa tarta?"
+}
