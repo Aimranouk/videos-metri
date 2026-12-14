@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del bar se fuga a Brasil… o eso dice la nota 🍖",
+  "mood": "atardecer",
+  "barrio": "tejados-pueblo",
+  "cast": ["mari", "lola", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En el pueblo nadie toma café desde esta mañana. Y la culpa es de Mari."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... Severiano, el del bar, ha pegado una nota en la puerta.", "bubble": "¡UNA NOTA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "¿Qué pone? ¿Que sube otra vez el cortado?"},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Pone que mañana cierra... porque se va a Brasil.", "bubble": "¡A BRASIL!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco, Severiano se va a Brasil con la del estanco.", "bubble": "¡CON LA DEL ESTANCO!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "¡Y con el dinero de las fiestas, que el tesorero es él!", "react": ["mari"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡SEVERIANO SE FUGA A BRASIL CON LAS FIESTAS ENTERAS!!", "bubble": "¡SE FUGA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Medio pueblo fue al bar. Severiano salió con el delantal y cara de susto."},
+    {"who": "mari", "to": "paco", "text": "Eh... que he vuelto a leer la nota. Esta vez con las gafas."},
+    {"who": "mari", "to": "lola", "text": "No pone Brasil. Pone brasear. Mañana brasea el cordero de las fiestas.", "bubble": "¡BRASEAR!", "react": ["lola", "paco"]},
+    {"who": "lola", "text": "Pues yo ya le he regalado una maleta. Me la quedo y me voy yo."}
+  ],
+  "outro": "¿Tú habrías leído Brasil o brasear?"
+}
