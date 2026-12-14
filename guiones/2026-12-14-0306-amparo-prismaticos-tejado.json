@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Amparo sube al tejado cada mañana con prismáticos… 🔭",
+  "mood": "manana",
+  "barrio": "los-tejados",
+  "cast": ["paco", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el edificio sabía lo de Amparo, la del ático. Hasta esta mañana."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... Amparo sube al tejado cada mañana. Con prismáticos y una libreta.", "bubble": "¡PRISMÁTICOS!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen, que Amparo espía a todo el edificio. Lo apunta todo.", "bubble": "¡ESPÍA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Dicen que el del segundo ya ha cambiado las cortinas. Dos veces.", "bubble": "¡CORTINAS!"},
+    {"who": "paco", "to": "carmen", "text": "Y que lo va a vender todo a una revista. Con fotos.", "bubble": "¡CON FOTOS!", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que no apunta al edificio!! ¡¡Que nos apunta a nosotros!!", "bubble": "¡A NOSOTROS!", "react": ["paco", "carmen"]},
+    {"who": "narrador", "text": "Amparo baja a por café y se deja la libreta en la chimenea. Carmen la abre."},
+    {"who": "carmen", "text": "Es una novela. Se llama «Chismes de tejado». Y los protagonistas... somos nosotros.", "bubble": "¡UNA NOVELA!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Copia todo lo que decimos. Palabra por palabra. Ya va por el tercer tomo."},
+    {"who": "mari", "to": "carmen", "text": "Pues que ponga que yo soy la guapa del tejado."},
+    {"who": "carmen", "to": "paco", "text": "Lo pone, Mari. Y en el tomo tres, Paco sale de malo. Y calvo.", "bubble": "¡CALVO!", "react": ["paco"]}
+  ],
+  "outro": "¿Tú saldrías en la novela de Amparo?"
+}
