@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "¿Quién es el Jabalí Fantasma de la cumbre? 🥾",
+  "group": "Senderismo Los Jabalíes 🥾",
+  "theme": "chicle",
+  "members": [
+    {"name": "Andrés", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Merche", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Kevin", "color": "#1f8f6a", "voz": "chico"},
+    {"name": "Chelo", "color": "#c46a12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 21:12. En el grupo de senderismo ha aparecido un fantasma."},
+    {"who": "Andrés", "text": "Otra vez. En el libro de la cumbre: «Llegué el primero. El Jabalí Fantasma»."},
+    {"who": "Merche", "text": "¡Tres domingos ya! Y nosotros subimos a las siete de la mañana.", "react": ["Kevin"]},
+    {"who": "Kevin", "text": "He hecho cuentas. Ese tío sube a las cinco. Con linterna."},
+    {"who": "Chelo", "text": "Uy, qué miedo. Será uno de esos deportistas de mallas."},
+    {"who": "Kevin", "text": "Puse una cámara de caza en la cumbre. Ya tengo la foto.", "react": ["Andrés", "Merche"]},
+    {"who": "Andrés", "mode": "shout", "text": "¡Pásala ya, Kevin, que no duermo!"},
+    {"who": "Kevin", "text": "Sale un tractor subiendo. Y detrás, sentada, una señora con bastones rosas.", "react": ["Merche", "Andrés"]},
+    {"who": "Chelo", "mode": "deleted", "text": "Mis bastones son fucsia, que no es lo mismo."},
+    {"who": "Merche", "text": "Chelo... nadie había dicho que fueran tuyos."},
+    {"who": "Chelo", "text": "Vale, soy yo. Mi sobrino tiene tractor y yo ochenta y dos años."},
+    {"who": "Andrés", "text": "Pues el domingo subimos todos en el remolque. Yo llevo las sillas."}
+  ],
+  "outro": "¿Tú también habrías subido en tractor?"
+}
