@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Un loro grita «¡Ramón, que viene tu mujer!» cada noche 🦜",
+  "group": "Vecinos Bloque 3 · Patio 🏢",
+  "theme": "cielo",
+  "members": [
+    {"name": "Leti", "color": "#db2777", "voz": "chica"},
+    {"name": "Gonzalo", "color": "#0e7490", "voz": "hombre"},
+    {"name": "Pilar", "color": "#7c3aed", "voz": "mujer"},
+    {"name": "Ramón", "color": "#b45309", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, 22:15. Desde esa noche, el patio de luces no ha vuelto a dormir."},
+    {"who": "Leti", "text": "¿Alguien más oye al loro del patio gritar todas las noches?"},
+    {"who": "Gonzalo", "text": "Sí. Grita: «¡Ramón, que viene tu mujer!». Tal cual.", "react": ["Pilar"]},
+    {"who": "Leti", "text": "En el bloque hay tres Ramones. Esto hay que investigarlo."},
+    {"who": "Gonzalo", "text": "El del quinto va siempre en pijama y mirando a los lados. Sospechoso."},
+    {"who": "Leti", "text": "Pilar... el loro grita justo cuando tú vuelves del mercado.", "react": ["Gonzalo"]},
+    {"who": "Pilar", "mode": "shout", "text": "¡¿RAMÓN, ESE LORO ES NUESTRO?!", "react": ["Leti", "Gonzalo"]},
+    {"who": "Ramón", "mode": "deleted", "text": "Yo no sé nada de ningún loro. Ni de patios."},
+    {"who": "Ramón", "text": "Vale. Lo entrené para que me avisara. Y esconder la tortilla."},
+    {"who": "Pilar", "text": "Llevas tres meses a dieta, Ramón. La tortilla. A la mesa. Ya."},
+    {"who": "Ramón", "text": "Que conste que el loro también se la come. Somos cómplices."}
+  ],
+  "outro": "¿Tú también tendrías un loro chivato?"
+}
