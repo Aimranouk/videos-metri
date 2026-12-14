@@ -1,70 +1,32 @@
 {
- "title": "La frutera lo deja todo… ¿pero a quién? 🍒",
+ "title": "La valla de Herminia cambia de color cada noche… 🎨",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "lola"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Anoche, en el mercado, tres palomas casi montan un motín. Por un candado.",
+   "text": "En un pueblo donde todo es blanco, una valla amanece cada día de un color.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.053
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe... Fermina, la frutera, ha puesto un candado gordísimo. Y un cartel.",
-   "at": 4.848,
-   "dur": 3.899,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡UN CANDADO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Qué cartel? ¿Que vuelven a subir las cerezas?",
-   "at": 8.927,
-   "dur": 2.381,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Pone: «Último día. Lo dejo todo a quien más se lo merece».",
-   "at": 11.837,
-   "dur": 3.267,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡LO DEJA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Lola, Fermina se retira. ¿A quién se lo deja? ¡Al carnicero, fijo!",
-   "at": 15.284,
-   "dur": 3.811,
+   "text": "Lola... la valla de Herminia hoy es azul. Ayer era verde.",
+   "at": 4.933,
+   "dur": 2.747,
    "to": "lola",
    "bubble": {
-    "text": "¡AL CARNICERO!",
+    "text": "¡AZUL!",
     "over": "lola"
    },
    "react": [
@@ -73,80 +35,117 @@
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Qué va. Al sobrino. El que nos espanta con el paraguas.",
-   "at": 19.275,
-   "dur": 2.728,
-   "to": "pepe",
+   "mode": "whisper",
+   "text": "Mari, que Herminia manda mensajes en clave con la valla.",
+   "at": 8.21,
+   "dur": 2.914,
+   "to": "mari",
+   "bubble": {
+    "text": "¡EN CLAVE!",
+    "over": "mari"
+   },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Si hereda el sobrino, se acabaron las cerezas del suelo. Para siempre.",
-   "at": 22.183,
-   "dur": 3.81,
-   "to": "lola"
+   "text": "Verde es que el marido se ha ido al huerto. Lo sabe todo el pueblo.",
+   "at": 11.304,
+   "dur": 3.196,
+   "to": "paco",
+   "bubble": {
+    "text": "¡SIN MARIDO!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Pues esta mañana... la ha pintado de rojo.",
+   "at": 15.03,
+   "dur": 2.105,
+   "to": "lola",
+   "bubble": {
+    "text": "¡ROJO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
   },
   {
    "who": "lola",
    "mode": "shout",
-   "text": "¡¡SI HEREDA EL DEL PARAGUAS, NOS ECHAN A TODAS DEL MERCADO!!",
-   "at": 26.323,
-   "dur": 2.766,
+   "text": "¡¡Rojo es que el alcalde la quiere echar del pueblo!!",
+   "at": 17.465,
+   "dur": 2.338,
    "bubble": {
-    "text": "¡NOS ECHAN!",
+    "text": "¡¡FUERA!!",
     "over": "lola"
    },
    "react": [
-    "pepe",
-    "carmen"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, Fermina abrió el candado. Dentro había una caja enorme.",
-   "at": 29.269,
-   "dur": 3.984
+   "text": "Al día siguiente, la valla amaneció... de lunares.",
+   "at": 19.982,
+   "dur": 2.556
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pone «Para mis palomas». Cerezas, peras y un saco de pipas.",
-   "at": 33.434,
-   "dur": 3.332,
-   "to": "lola",
+   "text": "Vale. Lo confieso. Me poso cada noche en la pintura fresca.",
+   "at": 22.719,
+   "dur": 3.027,
    "bubble": {
-    "text": "¡PARA NOSOTRAS!",
-    "over": "lola"
+    "text": "¡FUI YO!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "carmen"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Dice que somos las únicas clientas que han venido cada día. Treinta años.",
-   "at": 36.945,
-   "dur": 3.867,
-   "to": "pepe"
+   "text": "Y Herminia la repinta cada mañana para tapar mis patitas.",
+   "at": 25.926,
+   "dur": 3.019
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y el candado es para que no entre el sobrino. Ni con paraguas.",
-   "at": 40.993,
-   "dur": 3.508
+   "text": "¿Y los lunares, Mari?",
+   "at": 29.125,
+   "dur": 1.239,
+   "to": "mari",
+   "bubble": {
+    "text": "¿LUNARES?",
+    "over": "mari"
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Anoche traje a mis primas. Mañana, la valla, a cuadros.",
+   "at": 30.545,
+   "dur": 2.853
   }
  ],
  "outro": {
-  "text": "¿A quién le dejarías tú tu puesto del mercado?",
-  "at": 44.881
+  "text": "¿De qué color amanece mañana la valla?",
+  "at": 33.778
  },
- "duration": 48.43
+ "duration": 37.15
 }
