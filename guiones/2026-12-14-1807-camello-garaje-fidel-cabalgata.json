@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Hay un camello en el garaje de Fidel… desde octubre 🐫",
+  "group": "Comisión Cabalgata de Reyes 🐫",
+  "theme": "cielo",
+  "members": [
+    {"name": "Maribel", "color": "#c2255c", "voz": "mujer"},
+    {"name": "Ángel", "color": "#1971c2", "voz": "chico"},
+    {"name": "Rosario", "color": "#e67700", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 23:10. Al grupo de la cabalgata llega una foto. Un camello. En un garaje."},
+    {"who": "Maribel", "text": "¿Alguien me explica por qué hay un camello en el garaje de Fidel?"},
+    {"who": "Ángel", "text": "Será el de la cabalgata. Lo alquilamos para Reyes, ¿no?"},
+    {"who": "Maribel", "text": "Ángel, la cabalgata es en tres semanas. Ese camello está ahí desde octubre."},
+    {"who": "Rosario", "text": "Yo lo vi ayer en la panadería. Comiéndose una barra entera."},
+    {"who": "Ángel", "mode": "deleted", "text": "A lo mejor Fidel lo está entrenando para que no se asuste."},
+    {"who": "Maribel", "text": "He mirado las cuentas. Pagamos tres camellos. Y aquí solo hay uno."},
+    {"who": "Rosario", "mode": "shout", "text": "¡¡QUE FIDEL SE HA QUEDADO EL DINERO DE DOS CAMELLOS!!", "react": ["Maribel", "Ángel"]},
+    {"who": "Ángel", "text": "Esperad, que Fidel dice que las facturas las firmó Rosario."},
+    {"who": "Rosario", "text": "Bueno… el camello es mío. Lo cobro tres veces: Melchor, Gaspar y Baltasar."},
+    {"who": "Maribel", "text": "¿Y por qué lo tienes en el garaje de Fidel?"},
+    {"who": "Rosario", "text": "Porque en mi piso no cabe. Ya lo he intentado."}
+  ],
+  "outro": "¿Tú habrías pagado los tres camellos?"
+}
