@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El farero apaga el faro cada noche a las once… 🔦",
+  "mood": "atardecer",
+  "barrio": "el-faro",
+  "cast": ["toni", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las once en punto, el faro se apaga. Diez minutos. Nadie sabe por qué."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... Evaristo, el farero, apaga el faro cada noche. A escondidas.", "bubble": "¡SE APAGA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "normal", "text": "Pepe, eso es para que pase alguien. Un barco sin luces.", "bubble": "¡CONTRABANDO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Y ayer compró dos copas y una vela en el mercadillo.", "bubble": "¡DOS COPAS!", "react": ["toni", "carmen"]},
+    {"who": "toni", "mode": "normal", "text": "Y a las once y diez sale sonriendo. Con la camisa al revés."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que Evaristo apaga el faro para verse con una novia secreta!!", "bubble": "¡NOVIA SECRETA!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "Esta noche, los tres se asoman a la ventana del faro. A las once en punto."},
+    {"who": "pepe", "mode": "normal", "text": "Está solo. Con una copa de vino. Delante de la tele.", "bubble": "¿LA TELE?", "react": ["carmen"]},
+    {"who": "toni", "mode": "normal", "text": "Si enciende el faro, la antena se vuelve loca. Y no ve la novela."},
+    {"who": "carmen", "to": "pepe", "mode": "normal", "text": "¿Y el barco sin luces?"},
+    {"who": "pepe", "mode": "normal", "text": "Es el de la lonja. Viene a verla con él. Y trae la tortilla.", "bubble": "¡LA NOVELA!", "react": ["toni", "carmen"]}
+  ],
+  "outro": "¿Tú apagarías un faro por tu serie?"
+}
