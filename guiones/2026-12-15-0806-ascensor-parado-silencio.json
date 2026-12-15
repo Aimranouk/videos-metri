@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Llevan 5 horas en el ascensor… y NO quieren salir 🛗",
+  "group": "Portal 22 · Ascensor 🛗",
+  "theme": "noche",
+  "members": [
+    {"name": "Merche", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Nacho 1ºB", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Evaristo", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Dos vecinos que no se hablan llevan cinco horas en un ascensor. Y no piden ayuda."},
+    {"who": "Merche", "text": "El ascensor sigue parado. Dentro están don Evaristo y la del sexto."},
+    {"who": "Nacho 1ºB", "text": "¡Pero si esos dos se odian desde la derrama!", "react": ["Merche"]},
+    {"who": "Merche", "text": "He pegado la oreja a la puerta. No se oye nada. Nada."},
+    {"who": "Nacho 1ºB", "mode": "deleted", "text": "Uno de los dos ya se ha comido al otro."},
+    {"who": "Merche", "text": "Ha venido el técnico. Dice que el ascensor funciona perfectamente."},
+    {"who": "Nacho 1ºB", "mode": "shout", "text": "¡¡QUE SE HAN ENCERRADO ELLOS!!", "react": ["Merche"]},
+    {"who": "narrador", "text": "De pronto, don Evaristo está escribiendo. Desde dentro."},
+    {"who": "Don Evaristo", "text": "Bajad la voz. Es el único sitio del edificio donde no se oye tu batería, Nacho.", "react": ["Nacho 1ºB"]},
+    {"who": "Merche", "text": "¿Y qué hacéis ahí cinco horas?"},
+    {"who": "Don Evaristo", "text": "La siesta. Ella trajo las hamacas y yo las mantas."},
+    {"who": "Merche", "text": "Hacedme un hueco, que subo con la almohada. Nacho, tú por las escaleras."}
+  ],
+  "outro": "¿Con qué vecino te encerrarías tú?"
+}
