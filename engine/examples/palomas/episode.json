@@ -1,47 +1,32 @@
 {
- "title": "Alguien se lleva la playa cada noche… en carretilla 🏖️",
+ "title": "La fuente del pueblo echa CALDO cada mañana… 🍲",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
-  "pepe",
-  "carmen"
+  "lola",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Alguien está robando la playa. Entera. Carretilla a carretilla.",
+   "text": "La fuente de este pueblo ya no echa agua. Echa caldo.",
    "at": 0.35,
-   "dur": 3.456
+   "dur": 2.923
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Pepe... es Quino, el del chiringuito. Cada noche, seis carretillas de arena.",
-   "at": 4.336,
-   "dur": 3.751,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡SEIS!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Carmen, Quino está enterrando algo. Algo muy grande.",
-   "at": 8.617,
-   "dur": 2.952,
+   "text": "Carmen... he bebido esta mañana. Y sabía a pollo.",
+   "at": 3.803,
+   "dur": 2.495,
    "to": "carmen",
    "bubble": {
-    "text": "¡ENTIERRA ALGO!",
+    "text": "¡A POLLO!",
     "over": "carmen"
    },
    "react": [
@@ -50,82 +35,107 @@
   },
   {
    "who": "carmen",
-   "mode": "normal",
-   "text": "Peor. Ayer se llevó también dos hamacas. Y una ducha.",
-   "at": 11.749,
-   "dur": 3.016,
-   "to": "rosi"
-  },
-  {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡Que Quino está vendiendo la playa por piezas!!",
-   "at": 15.095,
-   "dur": 2.533,
+   "mode": "whisper",
+   "text": "Pepe, la fuente da caldo. Y al del molino le ha quitado el hipo.",
+   "at": 6.827,
+   "dur": 3.505,
+   "to": "pepe",
    "bubble": {
-    "text": "¡LA VENDE!",
+    "text": "¡LO HA CURADO!",
     "over": "pepe"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Pues ya hay cola. Con termos. Y un autobús en la plaza.",
+   "at": 10.512,
+   "dur": 3.119,
+   "bubble": {
+    "text": "¡UN AUTOBÚS!",
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "carmen",
+   "mode": "shout",
+   "text": "¡¡MILAGRO!! ¡¡QUE LA FUENTE HACE MILAGROS!!",
+   "at": 13.962,
+   "dur": 2.018,
+   "bubble": {
+    "text": "¡MILAGRO!",
+    "over": "carmen"
+   },
+   "react": [
+    "lola",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, las tres siguen la carretilla. Hasta una azotea.",
-   "at": 17.808,
-   "dur": 3.221
+   "text": "Entonces se abre una ventana. Es Casilda. Con el cazo en la mano.",
+   "at": 16.16,
+   "dur": 3.581
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Ahí está toda la arena. Y en medio, su madre. En bañador.",
-   "at": 21.21,
-   "dur": 2.963,
+   "text": "Dice que lleva una semana haciendo caldo. Y que la olla se le vacía sola.",
+   "at": 19.921,
+   "dur": 3.846,
    "bubble": {
-    "text": "¡SU MADRE!",
-    "over": "rosi"
+    "text": "¡SE VACÍA!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
+    "carmen"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Ay... que su yerno le cambió las tuberías el lunes. Sin ser fontanero.",
+   "at": 23.947,
+   "dur": 3.72,
+   "bubble": {
+    "text": "¡EL YERNO!",
+    "over": "pepe"
+   },
+   "react": [
+    "lola",
     "carmen"
    ]
   },
   {
    "who": "carmen",
    "mode": "normal",
-   "text": "Con noventa años ya no puede bajar a la playa. Y él se la sube.",
-   "at": 24.353,
-   "dur": 3.714
+   "text": "¿Y qué hace ahora Casilda? ¿Lo arregla?",
+   "at": 27.847,
+   "dur": 2.255
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Ay... que se me ha metido arena en el ojo.",
-   "at": 28.247,
-   "dur": 2.035
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pues la madre ya ha clavado la sombrilla. A las seis. Para coger sitio.",
-   "at": 30.462,
-   "dur": 3.765,
+   "text": "¡Qué va! Ha puesto un cartel: mañana, con fideos. Y trae tu cuchara.",
+   "at": 30.282,
+   "dur": 3.317,
    "bubble": {
-    "text": "¡COGE SITIO!",
-    "over": "rosi"
+    "text": "¡CON FIDEOS!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "carmen"
+    "carmen",
+    "pepe"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú qué le subirías a tu madre?",
-  "at": 34.607
+  "text": "¿Tú qué querrías que saliera de la fuente?",
+  "at": 33.979
  },
- "duration": 37.59
+ "duration": 37.31
 }
