@@ -1,5 +1,5 @@
 {
- "title": "Alguien desafina A PROPÓSITO en el coro… y el sábado cantan 🎶",
+ "title": "La yaya está en una discoteca cada jueves a las 3:00 🪩",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, once y media de la noche. La directora del coro escribe en mayúsculas.",
+   "text": "Jueves, tres y cuarenta de la madrugada. Sandra mira la ubicación de la yaya. Y se le cae el móvil.",
    "at": 0.35,
-   "dur": 4.326
+   "dur": 5.305
   },
   {
-   "who": "Remedios",
+   "who": "Sandra",
    "mode": "normal",
-   "text": "Alguien en este coro desafina A PROPÓSITO. Y sé que está leyendo esto.",
-   "at": 5.406,
-   "dur": 3.904
-  },
-  {
-   "who": "Maribel",
-   "mode": "normal",
-   "text": "¡Yo lo noté! En el villancico de los peces, en el estribillo.",
-   "at": 10.04,
-   "dur": 2.876
-  },
-  {
-   "who": "Remedios",
-   "mode": "normal",
-   "text": "Lo grabé con el móvil. Viene de la segunda fila.",
-   "at": 13.647,
-   "dur": 2.624
-  },
-  {
-   "who": "Tomás",
-   "mode": "normal",
-   "text": "En la segunda fila solo estamos Maribel, yo y el atril.",
-   "at": 17.001,
-   "dur": 3.146
-  },
-  {
-   "who": "Maribel",
-   "mode": "deleted",
-   "text": "Pues Tomás lleva tres ensayos con un caramelo en la boca...",
-   "at": 20.877,
-   "dur": 3.093
-  },
-  {
-   "who": "Maribel",
-   "mode": "shout",
-   "text": "¡¡HAY UN SABOTEADOR EN EL CORO Y EL SÁBADO CANTAMOS!!",
-   "at": 24.85,
-   "dur": 2.569,
+   "text": "¿Por qué la yaya está ahora mismo en una discoteca del polígono?",
+   "at": 6.385,
+   "dur": 3.341,
    "react": [
-    "Remedios",
-    "Tomás"
+    "Óscar"
    ]
   },
   {
-   "who": "Remedios",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Mi sobrino separa las voces con el ordenador. Ya tengo el resultado.",
-   "at": 28.149,
-   "dur": 3.882
+   "text": "Se le habrá vuelto loco el móvil. La yaya a las diez ya está dormida.",
+   "at": 10.457,
+   "dur": 3.703
   },
   {
-   "who": "Remedios",
+   "who": "Tía Fefa",
    "mode": "normal",
-   "text": "Maribel. Eres tú. Dos tonos por debajo. En todas las canciones.",
-   "at": 32.761,
+   "text": "El jueves pasado, igual. Y el anterior. Siempre de tres a seis.",
+   "at": 14.89,
    "dur": 3.452
   },
   {
-   "who": "Maribel",
+   "who": "Sandra",
    "mode": "normal",
-   "text": "Vale, era yo. A los agudos no llego y bajaba para disimular.",
-   "at": 36.942,
-   "dur": 3.182
+   "text": "Y los viernes compra pilas. Muchísimas pilas. Y gafas de sol.",
+   "at": 19.072,
+   "dur": 3.298
   },
   {
-   "who": "Tomás",
-   "mode": "normal",
-   "text": "Y yo tres semanas sin caramelos para nada.",
-   "at": 40.854,
-   "dur": 2.574
+   "who": "Óscar",
+   "mode": "deleted",
+   "text": "¿Y si tiene un novio portero de discoteca?",
+   "at": 23.1,
+   "dur": 2.141
   },
   {
-   "who": "Remedios",
+   "who": "Tía Fefa",
+   "mode": "shout",
+   "text": "¡¡QUE LA YAYA LLEVA UNA VIDA SECRETA EN EL POLÍGONO!!",
+   "at": 26.12,
+   "dur": 2.603
+  },
+  {
+   "who": "narrador",
    "mode": "normal",
-   "text": "El sábado tú haces playback. Y tú, Tomás, chupa lo que quieras.",
-   "at": 44.158,
-   "dur": 3.302
+   "text": "A las cuatro, Óscar entra en la discoteca. Y manda una foto.",
+   "at": 28.903,
+   "dur": 3.179
+  },
+  {
+   "who": "Óscar",
+   "mode": "normal",
+   "text": "Está en la cabina. Con cascos. Y la gente grita su nombre.",
+   "at": 32.812,
+   "dur": 3.117
+  },
+  {
+   "who": "Sandra",
+   "mode": "normal",
+   "text": "¿Que la yaya pincha música? ¿Nuestra yaya?",
+   "at": 36.659,
+   "dur": 2.204
+  },
+  {
+   "who": "Óscar",
+   "mode": "normal",
+   "text": "La llaman la Yaya Bum. Llena cada jueves. Las pilas son del audífono.",
+   "at": 39.593,
+   "dur": 3.737
+  },
+  {
+   "who": "Tía Fefa",
+   "mode": "normal",
+   "text": "Ya le he pedido que pinche en mi boda. Dice que no somos su público.",
+   "at": 44.06,
+   "dur": 3.584
   }
  ],
  "outro": {
-  "text": "¿Tú habrías delatado a Maribel?",
-  "at": 47.84
+  "text": "¿Qué secreto tiene la abuela de tu familia?",
+  "at": 48.024
  },
- "duration": 50.87,
- "group": "Coro Voces del Martes 🎶",
- "theme": "noche",
+ "duration": 51.65,
+ "group": "Los Nietos de la Yaya 👵",
+ "theme": "menta",
  "members": [
   {
-   "name": "Remedios",
-   "color": "#7048e8",
-   "voz": "mujer"
-  },
-  {
-   "name": "Maribel",
-   "color": "#e8590c",
+   "name": "Sandra",
+   "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Tomás",
-   "color": "#0c8599",
-   "voz": "abuelo"
+   "name": "Óscar",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Tía Fefa",
+   "color": "#8a4fd8",
+   "voz": "mujer"
   }
  ]
 }
