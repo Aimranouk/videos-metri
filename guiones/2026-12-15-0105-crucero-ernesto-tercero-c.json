@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Luz en el 3ºC de la playa… y el dueño está de crucero 🌴",
+  "mood": "manana",
+  "barrio": "apartamentos-playa",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En diciembre, los apartamentos de la playa están vacíos. Todos. Menos uno."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... en el tercero C hay luz. Y alguien canta en la ducha.", "bubble": "¡HAY ALGUIEN!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, se ha metido un okupa en el tercero C. Seguro.", "bubble": "¡UN OKUPA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "normal", "text": "Pues hay toallas tendidas. Y un bigote asomando por la persiana.", "bubble": "¡UN BIGOTE!", "react": ["paco", "lola"]},
+    {"who": "paco", "mode": "normal", "text": "Ese piso es de don Ernesto. Y está de crucero por el Caribe."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que hay un fugitivo con bigote viviendo en casa de don Ernesto!!", "bubble": "¡UN FUGITIVO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "A la mañana siguiente, la persiana del tercero C se abre de golpe."},
+    {"who": "mari", "mode": "normal", "text": "¡Es don Ernesto! En bata. Haciéndose fotos con una piña.", "bubble": "¡ES ÉL!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "lola", "mode": "normal", "text": "El crucero costaba un dineral. Se ha venido aquí sin decir nada."},
+    {"who": "lola", "mode": "normal", "text": "Y cada noche le manda a la familia una foto del Caribe..."},
+    {"who": "mari", "mode": "normal", "text": "Con la palmera de plástico del chiringuito. Y la cuñada quiere un imán.", "bubble": "¡UN IMÁN!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú te irías de crucero… a tu propio balcón?"
+}
