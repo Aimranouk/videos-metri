@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Dos años de inglés… y en Londres nadie la entiende 💂",
+  "group": "Inglés Básico · Martes 💂",
+  "theme": "cielo",
+  "members": [
+    {"name": "Loli", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Sergio", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Matías", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Loli lleva dos años estudiando inglés. Hoy ha llegado a Londres. Y no la entiende nadie."},
+    {"who": "Loli", "text": "He pedido un café y el camarero ha llamado al encargado."},
+    {"who": "Sergio", "text": "Será el acento, mujer. ¿Se lo has dicho despacio?"},
+    {"who": "Loli", "text": "Tres veces. Me han traído un mapa y un vaso de agua."},
+    {"who": "Don Matías", "text": "Ya decía yo. El profe nunca quiere poner películas en inglés."},
+    {"who": "Sergio", "mode": "deleted", "text": "Y cobra en efectivo. A ver si no es ni profe."},
+    {"who": "Don Matías", "mode": "shout", "text": "¡¡QUE EL PROFE SE HA INVENTADO EL INGLÉS!!", "react": ["Loli", "Sergio"]},
+    {"who": "narrador", "text": "Sergio corre a la academia. Y por primera vez, lee el cartel de la puerta."},
+    {"who": "Sergio", "text": "Aula cuatro: holandés. El inglés era en el aula cinco.", "react": ["Loli"]},
+    {"who": "Loli", "text": "¿Que llevo dos años estudiando holandés?"},
+    {"who": "Sergio", "text": "Y el profe, encantado. Dice que nunca había tenido la clase llena."},
+    {"who": "Don Matías", "text": "Pues yo no me cambio. Que el martes tengo examen. Y voy el primero."}
+  ],
+  "outro": "¿Tú habrías leído el cartel?"
+}
