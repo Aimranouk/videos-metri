@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La del cuarto tiende billetes de 50 en el balcón… con pinzas 💶",
+  "mood": "noche",
+  "barrio": "el-cuarto",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "La del cuarto no tiende ropa. Tiende billetes de cincuenta. Con pinzas."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... he contado cuarenta. Y todavía gotean.", "bubble": "¡CUARENTA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que Puri fabrica billetes. Y los pone a secar.", "bubble": "¡LOS FABRICA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Pues huelen a suavizante. Será para que parezcan usados.", "bubble": "¡QUÉ LISTA!"},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que hay una fábrica de billetes en el cuarto piso!!", "bubble": "¡UNA FÁBRICA!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Entonces llega Fermín, el marido. Mira al balcón. Y se pone blanco."},
+    {"who": "paco", "text": "¡Son sus ahorros secretos! Los escondía en el abrigo viejo.", "bubble": "¡EL ABRIGO!", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "Y Puri ha lavado el abrigo. A sesenta grados."},
+    {"who": "lola", "text": "Ahora le pregunta: Fermín, ¿este dinero es tuyo? Y él dice que no.", "bubble": "¡DICE QUE NO!", "react": ["paco"]},
+    {"who": "paco", "text": "Pues Puri ya ha reservado un balneario. Para una.", "bubble": "¡PARA UNA!", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "Y a Fermín le ha dejado una nota: mañana lavo los otros abrigos."}
+  ],
+  "outro": "¿Tú habrías dicho que era tuyo?"
+}
