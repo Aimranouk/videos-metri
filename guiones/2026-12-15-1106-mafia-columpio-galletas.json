@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Hay una MAFIA en el columpio… y cobra en galletas 🍪",
+  "mood": "atardecer",
+  "barrio": "parque-infantil",
+  "cast": ["toni", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En este parque hay una mafia. Y controla el columpio."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... aquí nadie se columpia gratis. Una galleta por turno.", "bubble": "¡UNA GALLETA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen, que cobran. Y si no pagas, al balancín. Solo.", "bubble": "¡AL BALANCÍN!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Pues la jefa tiene una lista de morosos. Y un guardaespaldas con chupete.", "bubble": "¡CON CHUPETE!"},
+    {"who": "toni", "text": "Mirad, ahí viene. Con gafas de sol y un cubo lleno de galletas."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Pero si la jefa tiene cinco años!!", "bubble": "¡CINCO AÑOS!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Es Martina. Y justo entonces, aparece su padre. Muy serio."},
+    {"who": "carmen", "text": "Uy, la que le va a caer... Espera. ¿Está sacando una calculadora?", "bubble": "¿CALCULADORA?", "react": ["rosi"]},
+    {"who": "toni", "text": "¡Es inspector de impuestos! Le reclama la mitad de las galletas.", "bubble": "¡LA MITAD!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "text": "Y Martina le dice que hable con su abogado. El del chupete."},
+    {"who": "carmen", "text": "Toni... en la lista de morosos pone: paloma con gafas, doce galletas.", "bubble": "¡DOCE!", "react": ["toni"]}
+  ],
+  "outro": "¿Tú pagarías la galleta o te irías al balancín?"
+}
