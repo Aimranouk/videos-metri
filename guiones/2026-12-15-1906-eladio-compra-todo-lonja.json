@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Eladio compra TODO el pescado de la lonja… y odia el pescado 🦑",
+  "mood": "atardecer",
+  "barrio": "la-lonja",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Este jubilado ha comprado cuarenta cajas de calamares. Y odia el pescado."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Eladio ha vuelto a ganar la subasta. Toda la semana igual.", "bubble": "¡TODA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que Eladio es millonario. Y lo esconde en el congelador.", "bubble": "¡MILLONARIO!", "react": ["mari"]},
+    {"who": "mari", "text": "¿Y para quién es tanta comida? Eso no se lo come una persona.", "bubble": "¿PARA QUIÉN?", "react": ["paco"]},
+    {"who": "paco", "text": "Ayer compró un pulpo entero. Y salió de aquí llorando.", "bubble": "¡LLORANDO!", "react": ["lola", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Tiene un monstruo en la bañera!! ¡¡Y le está dando de cenar!!", "bubble": "¡UN MONSTRUO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Las palomas se cuelan en la subasta. Eladio entra y levanta la mano."},
+    {"who": "lola", "text": "Esperad... que no está pujando. ¡Está saludando!", "bubble": "¡SALUDA!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Claro. El de la subasta es su amigo Damián. Del colegio."},
+    {"who": "mari", "text": "Y como Damián no le contesta, saluda otra vez. ¡Más fuerte!", "bubble": "¡MÁS CARO!", "react": ["lola"]},
+    {"who": "paco", "text": "¡Pobre hombre! Voy a saludarle yo. ¡Eladio! ¡Aquí, aquí!", "bubble": "¡HOLA!"},
+    {"who": "lola", "text": "Paco, baja el ala. Que acabas de comprar un atún."}
+  ],
+  "outro": "¿Qué has comprado tú sin querer?"
+}
