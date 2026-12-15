@@ -1,147 +1,156 @@
 {
- "title": "Hay una MAFIA en el columpio… y cobra en galletas 🍪",
+ "title": "Alguien mueve TRES contenedores cada mañana… y uno esconde algo 🏗️",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "carmen"
+  "lola",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En este parque hay una mafia. Y controla el columpio.",
+   "text": "En este puerto, tres contenedores cambian de sitio cada mañana. Y uno esconde algo.",
    "at": 0.35,
-   "dur": 2.923
+   "dur": 4.629
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Rosi... aquí nadie se columpia gratis. Una galleta por turno.",
-   "at": 3.803,
-   "dur": 2.977,
-   "to": "rosi",
+   "text": "Lola... la Milagros, la de la grúa. Los mueve a toda prisa.",
+   "at": 5.509,
+   "dur": 3.114,
+   "to": "lola",
    "bubble": {
-    "text": "¡UNA GALLETA!",
-    "over": "rosi"
+    "text": "¡A TODA PRISA!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen, que cobran. Y si no pagas, al balancín. Solo.",
-   "at": 7.309,
-   "dur": 2.742,
-   "to": "carmen",
+   "text": "Mari, que es contrabando. De jamones. Lo noto en el pico.",
+   "at": 9.153,
+   "dur": 2.895,
+   "to": "mari",
    "bubble": {
-    "text": "¡AL BALANCÍN!",
-    "over": "carmen"
+    "text": "¡JAMONES!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues la jefa tiene una lista de morosos. Y un guardaespaldas con chupete.",
-   "at": 10.231,
-   "dur": 4.13,
+   "text": "Peor. Delante hay un señor de uniforme. Mirando. Y sudando.",
+   "at": 12.228,
+   "dur": 2.88,
    "bubble": {
-    "text": "¡CON CHUPETE!",
-    "over": "carmen"
+    "text": "¡DE UNIFORME!",
+    "over": "mari"
    }
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Mirad, ahí viene. Con gafas de sol y un cubo lleno de galletas.",
-   "at": 14.541,
-   "dur": 3.207
-  },
-  {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡Pero si la jefa tiene cinco años!!",
-   "at": 18.078,
-   "dur": 1.89,
+   "text": "Es Evelio, el de la aduana. ¡Y le está dando un billete!",
+   "at": 15.288,
+   "dur": 2.95,
    "bubble": {
-    "text": "¡CINCO AÑOS!",
-    "over": "rosi"
+    "text": "¡UN BILLETE!",
+    "over": "pepe"
    },
    "react": [
-    "toni",
-    "carmen"
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "shout",
+   "text": "¡¡Que la aduana está comprada!!",
+   "at": 18.569,
+   "dur": 1.484,
+   "bubble": {
+    "text": "¡COMPRADA!",
+    "over": "lola"
+   },
+   "react": [
+    "mari",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Es Martina. Y justo entonces, aparece su padre. Muy serio.",
-   "at": 20.148,
-   "dur": 3.281
+   "text": "Entonces Evelio levanta el dedo. Señala el del medio. Y Milagros lo abre.",
+   "at": 20.233,
+   "dur": 4.201
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Uy, la que le va a caer... Espera. ¿Está sacando una calculadora?",
-   "at": 23.609,
-   "dur": 3.505,
+   "text": "Está vacío. Y ella grita por el megáfono: ¡la bolita estaba en el otro!",
+   "at": 24.614,
+   "dur": 3.352,
    "bubble": {
-    "text": "¿CALCULADORA?",
-    "over": "carmen"
+    "text": "¿LA BOLITA?",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¡Es inspector de impuestos! Le reclama la mitad de las galletas.",
-   "at": 27.295,
-   "dur": 3.26,
+   "text": "¡Que no es contrabando! ¡Están jugando a los trileros! ¡Con la grúa!",
+   "at": 28.146,
+   "dur": 3.486,
    "bubble": {
-    "text": "¡LA MITAD!",
-    "over": "toni"
+    "text": "¡TRILEROS!",
+    "over": "pepe"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y Martina le dice que hable con su abogado. El del chupete.",
-   "at": 30.734,
-   "dur": 3.019
+   "text": "¿Y qué hay de bolita, si el pobre lleva once años sin acertar?",
+   "at": 31.812,
+   "dur": 3.189
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Toni... en la lista de morosos pone: paloma con gafas, doce galletas.",
-   "at": 33.933,
-   "dur": 3.784,
+   "text": "Su coche, Lola. Lleva once años viniendo en autobús.",
+   "at": 35.181,
+   "dur": 2.687,
    "bubble": {
-    "text": "¡DOCE!",
-    "over": "carmen"
+    "text": "¡SU COCHE!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "lola",
+    "pepe"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú pagarías la galleta o te irías al balancín?",
-  "at": 38.097
+  "text": "¿Izquierda, medio o derecha? ¿Dónde está el coche?",
+  "at": 38.248
  },
- "duration": 42.09
+ "duration": 42.15
 }
