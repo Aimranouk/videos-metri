@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Hay una mujer ENCERRADA en la torre… y solo baja una cesta 🧺",
+  "mood": "noche",
+  "barrio": "las-torres",
+  "cast": ["paco", "rosi", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En esta torre hay una mujer encerrada. Y cada noche baja una cesta con una cuerda."},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Rosi... la cesta baja vacía. Y sube con queso, pan y una revista.", "bubble": "¡CON QUESO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni, que la tienen secuestrada. Como a las princesas.", "bubble": "¡SECUESTRADA!", "react": ["toni"]},
+    {"who": "toni", "text": "Pues la princesa tiene ochenta y dos años. Es doña Virginia.", "bubble": "¡OCHENTA Y DOS!"},
+    {"who": "paco", "text": "Y no hay escalera. Alguien la ha serrado. Entera.", "bubble": "¡SERRADA!", "react": ["rosi", "toni"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que alguien salve a doña Virginia!!", "bubble": "¡SOCORRO!", "react": ["paco", "toni"]},
+    {"who": "narrador", "text": "Los tres suben volando a la ventana. Y allí está ella. Con el serrucho."},
+    {"who": "toni", "text": "¡La escalera la ha serrado ella! ¡Desde dentro!", "bubble": "¡FUE ELLA!", "react": ["paco", "rosi"]},
+    {"who": "paco", "text": "Dice que son veintidós en Navidad. Y que siempre cocina la misma.", "bubble": "¡VEINTIDÓS!"},
+    {"who": "rosi", "text": "Mirad, la familia ha puesto algo en la cesta. ¿Será una disculpa?"},
+    {"who": "toni", "text": "Es un pavo, Rosi. Crudo. Con una nota: para ocho más.", "bubble": "¡UN PAVO!", "react": ["paco", "rosi"]},
+    {"who": "paco", "text": "Pues ella ya ha contestado. Ha cortado la cuerda.", "bubble": "¡ZAS!", "react": ["rosi", "toni"]}
+  ],
+  "outro": "¿Quién cocina siempre en tu casa?"
+}
