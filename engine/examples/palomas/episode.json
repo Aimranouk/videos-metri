@@ -1,147 +1,131 @@
 {
- "title": "Luz en el 3ºC de la playa… y el dueño está de crucero 🌴",
+ "title": "Alguien se lleva la playa cada noche… en carretilla 🏖️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "pepe",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En diciembre, los apartamentos de la playa están vacíos. Todos. Menos uno.",
+   "text": "Alguien está robando la playa. Entera. Carretilla a carretilla.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 3.456
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... en el tercero C hay luz. Y alguien canta en la ducha.",
-   "at": 4.976,
-   "dur": 3.044,
-   "to": "lola",
+   "text": "Pepe... es Quino, el del chiringuito. Cada noche, seis carretillas de arena.",
+   "at": 4.336,
+   "dur": 3.751,
+   "to": "pepe",
    "bubble": {
-    "text": "¡HAY ALGUIEN!",
-    "over": "lola"
+    "text": "¡SEIS!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari, se ha metido un okupa en el tercero C. Seguro.",
-   "at": 8.55,
-   "dur": 2.78,
-   "to": "mari",
+   "text": "Carmen, Quino está enterrando algo. Algo muy grande.",
+   "at": 8.617,
+   "dur": 2.952,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN OKUPA!",
-    "over": "mari"
+    "text": "¡ENTIERRA ALGO!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues hay toallas tendidas. Y un bigote asomando por la persiana.",
-   "at": 11.51,
-   "dur": 3.289,
-   "to": "paco",
-   "bubble": {
-    "text": "¡UN BIGOTE!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
+   "text": "Peor. Ayer se llevó también dos hamacas. Y una ducha.",
+   "at": 11.749,
+   "dur": 3.016,
+   "to": "rosi"
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Ese piso es de don Ernesto. Y está de crucero por el Caribe.",
-   "at": 14.979,
-   "dur": 3.315
-  },
-  {
-   "who": "lola",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que hay un fugitivo con bigote viviendo en casa de don Ernesto!!",
-   "at": 18.625,
-   "dur": 3.086,
+   "text": "¡¡Que Quino está vendiendo la playa por piezas!!",
+   "at": 15.095,
+   "dur": 2.533,
    "bubble": {
-    "text": "¡UN FUGITIVO!",
-    "over": "lola"
+    "text": "¡LA VENDE!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, la persiana del tercero C se abre de golpe.",
-   "at": 21.89,
-   "dur": 3.605
+   "text": "Esa noche, las tres siguen la carretilla. Hasta una azotea.",
+   "at": 17.808,
+   "dur": 3.221
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¡Es don Ernesto! En bata. Haciéndose fotos con una piña.",
-   "at": 25.676,
-   "dur": 2.724,
+   "text": "Ahí está toda la arena. Y en medio, su madre. En bañador.",
+   "at": 21.21,
+   "dur": 2.963,
    "bubble": {
-    "text": "¡ES ÉL!",
-    "over": "mari"
+    "text": "¡SU MADRE!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "pepe",
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "El crucero costaba un dineral. Se ha venido aquí sin decir nada.",
-   "at": 28.58,
-   "dur": 3.447,
-   "to": "lola"
+   "text": "Con noventa años ya no puede bajar a la playa. Y él se la sube.",
+   "at": 24.353,
+   "dur": 3.714
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y cada noche le manda a la familia una foto del Caribe...",
-   "at": 32.207,
-   "dur": 2.962
+   "text": "Ay... que se me ha metido arena en el ojo.",
+   "at": 28.247,
+   "dur": 2.035
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Con la palmera de plástico del chiringuito. Y la cuñada quiere un imán.",
-   "at": 35.349,
-   "dur": 3.41,
+   "text": "Pues la madre ya ha clavado la sombrilla. A las seis. Para coger sitio.",
+   "at": 30.462,
+   "dur": 3.765,
    "bubble": {
-    "text": "¡UN IMÁN!",
-    "over": "mari"
+    "text": "¡COGE SITIO!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "pepe",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú te irías de crucero… a tu propio balcón?",
-  "at": 39.139
+  "text": "¿Tú qué le subirías a tu madre?",
+  "at": 34.607
  },
- "duration": 42.83
+ "duration": 37.59
 }
