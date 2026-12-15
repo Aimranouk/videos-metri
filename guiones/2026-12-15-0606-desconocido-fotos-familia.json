@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Un desconocido sale en TODAS las fotos de la familia 📸",
+  "group": "Familia Barrientos · Álbum 📸",
+  "theme": "chicle",
+  "members": [
+    {"name": "Noelia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Tío Quique", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Angelines", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hay un hombre en todas las fotos de esta familia. Y nadie sabe quién es."},
+    {"who": "Noelia", "text": "Estoy escaneando el álbum. ¿Quién es el señor del bigote?"},
+    {"who": "Tío Quique", "text": "Ni idea. Será de la familia de tu madre."},
+    {"who": "Noelia", "text": "Sale en mi bautizo. En tu boda. Y en nueve Nochebuenas."},
+    {"who": "Tío Quique", "text": "Espera... ¡En mi boda está abrazando a la abuela!", "react": ["Noelia"]},
+    {"who": "Tío Quique", "mode": "deleted", "text": "Ahora que lo pienso, yo tengo su misma nariz."},
+    {"who": "Noelia", "mode": "shout", "text": "¡¡LA ABUELA TIENE UN NOVIO SECRETO DESDE HACE TREINTA AÑOS!!", "react": ["Tío Quique"]},
+    {"who": "narrador", "text": "La abuela está en línea. La abuela está escribiendo."},
+    {"who": "Abuela Angelines", "text": "Es Eladio, el vecino. Le pedíamos que nos hiciera la foto."},
+    {"who": "Noelia", "text": "¿Y por qué sale él, abuela?", "react": ["Tío Quique"]},
+    {"who": "Abuela Angelines", "text": "Porque descubrió el temporizador. Y corre muchísimo."},
+    {"who": "Abuela Angelines", "text": "Y sale guapo en todas. No como tú, Quique, que en tu boda sales bostezando."}
+  ],
+  "outro": "¿Quién se cuela siempre en tus fotos?"
+}
