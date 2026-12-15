@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Hay una PUERTA en el descampado… pero NO hay casa 🚪",
+  "mood": "manana",
+  "barrio": "el-descampado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En este descampado hay una puerta sin casa. Y cada mañana sale un señor."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... sale en bata, coge el periódico y vuelve a entrar.", "bubble": "¡EN BATA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que esa puerta lleva a otro mundo. Por eso no se ve la casa.", "bubble": "¡OTRO MUNDO!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Pues se limpia los pies antes de entrar. Qué finos son allí."},
+    {"who": "paco", "to": "mari", "text": "Y ayer llegó una señora con dos maletas. Entró. Y no ha salido.", "bubble": "¡NO HA SALIDO!", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡La puerta se está tragando a la gente!!", "bubble": "¡SOCORRO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Las palomas miran por detrás. Hay un sofá, una lámpara y un señor: Isidro."},
+    {"who": "mari", "to": "paco", "text": "¡Es su piso! Lo compró sobre plano hace quince años. Y nunca lo construyeron.", "bubble": "¡SU PISO!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "Y se ha mudado igual. ¿Y la señora de las maletas?"},
+    {"who": "mari", "to": "paco", "text": "Otra vecina. También lo tiene pagado."},
+    {"who": "lola", "to": "mari", "text": "¿Y qué hace viviendo en lo alto de una escalera?", "bubble": "¿ESCALERA?"},
+    {"who": "mari", "to": "lola", "text": "Es que ella compró el ático. Y ya se ha quejado del ruido de abajo.", "bubble": "¡EL ÁTICO!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú también te habrías mudado?"
+}
