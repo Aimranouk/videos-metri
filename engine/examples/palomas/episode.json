@@ -1,32 +1,47 @@
 {
- "title": "La fuente del pueblo echa CALDO cada mañana… 🍲",
+ "title": "Hay una MAFIA en el columpio… y cobra en galletas 🍪",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "carmen",
-  "pepe"
+  "toni",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "La fuente de este pueblo ya no echa agua. Echa caldo.",
+   "text": "En este parque hay una mafia. Y controla el columpio.",
    "at": 0.35,
    "dur": 2.923
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Carmen... he bebido esta mañana. Y sabía a pollo.",
+   "text": "Rosi... aquí nadie se columpia gratis. Una galleta por turno.",
    "at": 3.803,
-   "dur": 2.495,
+   "dur": 2.977,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡UNA GALLETA!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Carmen, que cobran. Y si no pagas, al balancín. Solo.",
+   "at": 7.309,
+   "dur": 2.742,
    "to": "carmen",
    "bubble": {
-    "text": "¡A POLLO!",
+    "text": "¡AL BALANCÍN!",
     "over": "carmen"
    },
    "react": [
@@ -35,107 +50,98 @@
   },
   {
    "who": "carmen",
-   "mode": "whisper",
-   "text": "Pepe, la fuente da caldo. Y al del molino le ha quitado el hipo.",
-   "at": 6.827,
-   "dur": 3.505,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡LO HA CURADO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
    "mode": "normal",
-   "text": "Pues ya hay cola. Con termos. Y un autobús en la plaza.",
-   "at": 10.512,
-   "dur": 3.119,
+   "text": "Pues la jefa tiene una lista de morosos. Y un guardaespaldas con chupete.",
+   "at": 10.231,
+   "dur": 4.13,
    "bubble": {
-    "text": "¡UN AUTOBÚS!",
-    "over": "pepe"
+    "text": "¡CON CHUPETE!",
+    "over": "carmen"
    }
   },
   {
-   "who": "carmen",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Mirad, ahí viene. Con gafas de sol y un cubo lleno de galletas.",
+   "at": 14.541,
+   "dur": 3.207
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡MILAGRO!! ¡¡QUE LA FUENTE HACE MILAGROS!!",
-   "at": 13.962,
-   "dur": 2.018,
+   "text": "¡¡Pero si la jefa tiene cinco años!!",
+   "at": 18.078,
+   "dur": 1.89,
    "bubble": {
-    "text": "¡MILAGRO!",
-    "over": "carmen"
+    "text": "¡CINCO AÑOS!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "pepe"
+    "toni",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces se abre una ventana. Es Casilda. Con el cazo en la mano.",
-   "at": 16.16,
-   "dur": 3.581
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Dice que lleva una semana haciendo caldo. Y que la olla se le vacía sola.",
-   "at": 19.921,
-   "dur": 3.846,
-   "bubble": {
-    "text": "¡SE VACÍA!",
-    "over": "lola"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Ay... que su yerno le cambió las tuberías el lunes. Sin ser fontanero.",
-   "at": 23.947,
-   "dur": 3.72,
-   "bubble": {
-    "text": "¡EL YERNO!",
-    "over": "pepe"
-   },
-   "react": [
-    "lola",
-    "carmen"
-   ]
+   "text": "Es Martina. Y justo entonces, aparece su padre. Muy serio.",
+   "at": 20.148,
+   "dur": 3.281
   },
   {
    "who": "carmen",
    "mode": "normal",
-   "text": "¿Y qué hace ahora Casilda? ¿Lo arregla?",
-   "at": 27.847,
-   "dur": 2.255
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¡Qué va! Ha puesto un cartel: mañana, con fideos. Y trae tu cuchara.",
-   "at": 30.282,
-   "dur": 3.317,
+   "text": "Uy, la que le va a caer... Espera. ¿Está sacando una calculadora?",
+   "at": 23.609,
+   "dur": 3.505,
    "bubble": {
-    "text": "¡CON FIDEOS!",
-    "over": "lola"
+    "text": "¿CALCULADORA?",
+    "over": "carmen"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "rosi"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "¡Es inspector de impuestos! Le reclama la mitad de las galletas.",
+   "at": 27.295,
+   "dur": 3.26,
+   "bubble": {
+    "text": "¡LA MITAD!",
+    "over": "toni"
+   },
+   "react": [
+    "rosi",
+    "carmen"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Y Martina le dice que hable con su abogado. El del chupete.",
+   "at": 30.734,
+   "dur": 3.019
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Toni... en la lista de morosos pone: paloma con gafas, doce galletas.",
+   "at": 33.933,
+   "dur": 3.784,
+   "bubble": {
+    "text": "¡DOCE!",
+    "over": "carmen"
+   },
+   "react": [
+    "toni"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú qué querrías que saliera de la fuente?",
-  "at": 33.979
+  "text": "¿Tú pagarías la galleta o te irías al balancín?",
+  "at": 38.097
  },
- "duration": 37.31
+ "duration": 42.09
 }
