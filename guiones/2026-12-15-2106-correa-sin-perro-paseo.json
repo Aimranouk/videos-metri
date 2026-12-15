@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Pasea una correa SIN PERRO cada noche… y le habla 🐕",
+  "mood": "noche",
+  "barrio": "paseo-maritimo",
+  "cast": ["carmen", "pepe", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Este señor pasea al perro cada noche. El problema es que no hay perro."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... mira a Leandro. Lleva la correa. Y al final, nada.", "bubble": "¡NADA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola, que se le ha escapado el perro y no se ha dado cuenta.", "bubble": "¡SE ESCAPÓ!", "react": ["lola"]},
+    {"who": "lola", "text": "Qué va. Si le habla. Le ha dicho: Trueno, saluda a la señora.", "bubble": "¿TRUENO?", "react": ["carmen"]},
+    {"who": "carmen", "text": "Y ayer le tiró un palo. Y esperó veinte minutos.", "bubble": "¡VEINTE!", "react": ["pepe", "lola"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Es un perro fantasma!! ¡¡Y viene corriendo hacia aquí!!", "bubble": "¡FANTASMA!", "react": ["carmen", "lola"]},
+    {"who": "narrador", "text": "Entonces aparece Amelia, la viuda del quiosco. Con otra correa. También vacía."},
+    {"who": "lola", "text": "¡Ahora lo entiendo! Amelia solo se para a hablar con gente que tiene perro.", "bubble": "¡ES POR ELLA!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Por eso se lo inventó él. ¿Y ella? ¿Por qué lleva otra?"},
+    {"who": "lola", "text": "Porque ella tampoco tiene perro. ¡Se lo inventó para hablar con él!", "bubble": "¡LOS DOS!", "react": ["carmen", "pepe"]},
+    {"who": "carmen", "text": "Qué bonito. Dos enamorados y ningún perro en todo el paseo."},
+    {"who": "pepe", "text": "Ya. ¿Y entonces... qué es lo que acabo de pisar yo?", "bubble": "¡PUAJ!"}
+  ],
+  "outro": "¿Qué te has inventado tú para ligar?"
+}
