@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Alguien se lleva la playa cada noche… en carretilla 🏖️",
+  "mood": "noche",
+  "barrio": "el-chiringuito",
+  "cast": ["rosi", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Alguien está robando la playa. Entera. Carretilla a carretilla."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... es Quino, el del chiringuito. Cada noche, seis carretillas de arena.", "bubble": "¡SEIS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen, Quino está enterrando algo. Algo muy grande.", "bubble": "¡ENTIERRA ALGO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "mode": "normal", "text": "Peor. Ayer se llevó también dos hamacas. Y una ducha."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que Quino está vendiendo la playa por piezas!!", "bubble": "¡LA VENDE!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "Esa noche, las tres siguen la carretilla. Hasta una azotea."},
+    {"who": "rosi", "mode": "normal", "text": "Ahí está toda la arena. Y en medio, su madre. En bañador.", "bubble": "¡SU MADRE!", "react": ["pepe", "carmen"]},
+    {"who": "carmen", "mode": "normal", "text": "Con noventa años ya no puede bajar a la playa. Y él se la sube."},
+    {"who": "pepe", "mode": "normal", "text": "Ay... que se me ha metido arena en el ojo."},
+    {"who": "rosi", "mode": "normal", "text": "Pues la madre ya ha clavado la sombrilla. A las seis. Para coger sitio.", "bubble": "¡COGE SITIO!", "react": ["pepe", "carmen"]}
+  ],
+  "outro": "¿Tú qué le subirías a tu madre?"
+}
