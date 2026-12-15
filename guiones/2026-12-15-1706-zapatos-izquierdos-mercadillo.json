@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Este puesto solo vende zapatos IZQUIERDOS… ¿y los derechos? 👞",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["pepe", "lola", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Este puesto solo vende zapatos del pie izquierdo. Y tiene cola hasta la esquina."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola... ni un derecho. He mirado hasta debajo de la mesa.", "bubble": "¡NI UNO!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen, que Marcial roba zapatos. Pero solo la mitad.", "bubble": "¡LOS ROBA!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Pues en la otra punta hay una señora que solo vende derechos.", "bubble": "¡DERECHOS!", "react": ["pepe", "lola"]},
+    {"who": "pepe", "text": "Y se mandan papelitos. Escondidos dentro de los zapatos.", "bubble": "¡PAPELITOS!"},
+    {"who": "lola", "mode": "shout", "text": "¡¡Es una banda!! ¡¡Trabajan por pies!!", "bubble": "¡UNA BANDA!", "react": ["pepe", "carmen"]},
+    {"who": "narrador", "text": "Las palomas abren un zapato. Dentro hay una hoja firmada por un juez."},
+    {"who": "carmen", "text": "¡Es su divorcio! Dice: la zapatería, a medias.", "bubble": "¡A MEDIAS!", "react": ["pepe", "lola"]},
+    {"who": "pepe", "text": "Y se lo tomaron al pie de la letra."},
+    {"who": "lola", "text": "Esperad, que detrás hay otra nota. Pone: Marcial, te echo de menos.", "bubble": "¡AY!", "react": ["carmen"]},
+    {"who": "carmen", "text": "¡Que se vuelven a casar! El sábado, aquí, entre los dos puestos.", "bubble": "¡BODA!", "react": ["pepe", "lola"]},
+    {"who": "pepe", "text": "Y ella le ha prestado un zapato derecho. Para que entre con buen pie."}
+  ],
+  "outro": "¿Tú qué mitad te habrías quedado?"
+}
