@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Hay un MUERTO en la obra de teatro… y es una comedia romántica 🎭",
+  "group": "Teatro Aficionado · Ensayos 🎭",
+  "theme": "cielo",
+  "members": [
+    {"name": "Olga", "color": "#8a4fd0", "voz": "mujer"},
+    {"name": "Quino", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Adela", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Basilio", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "En esta obra hay un muerto en el escenario. Y es una comedia romántica."},
+    {"who": "Quino", "text": "Olga, una duda. ¿Quién es el señor que hace de muerto?"},
+    {"who": "Olga", "text": "¿Qué muerto? En mi obra no se muere nadie.", "react": ["Quino"]},
+    {"who": "Adela", "text": "Pues lleva tumbado en la alfombra desde octubre. Yo le salto para dar el beso."},
+    {"who": "Quino", "text": "Yo le dejo el abrigo encima. Pensaba que era atrezo."},
+    {"who": "Adela", "mode": "deleted", "text": "Ayer le puse una vela. Por si acaso."},
+    {"who": "Quino", "mode": "shout", "text": "¡¡QUE LLEVAMOS DOS MESES ENSAYANDO CON UN MUERTO DE VERDAD!!", "react": ["Olga", "Adela"]},
+    {"who": "narrador", "text": "Pánico en el grupo. Y de pronto, el muerto está escribiendo."},
+    {"who": "Basilio", "text": "Buenas. Hice la prueba para la obra de misterio. Olga me dijo: no te muevas hasta que yo te avise."},
+    {"who": "Olga", "text": "Ay, madre. Que cambié de obra. Y no te avisé.", "react": ["Adela"]},
+    {"who": "Basilio", "text": "¿Entonces ya me puedo levantar?"},
+    {"who": "Adela", "text": "Ni se te ocurra. Que eres el único que se sabe el papel."}
+  ],
+  "outro": "¿Cuánto habrías aguantado tú sin moverte?"
+}
