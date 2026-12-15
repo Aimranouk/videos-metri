@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Algo sale del chalet 7 cada noche… y duerme en el 2 🌙",
+  "mood": "atardecer",
+  "barrio": "la-urba",
+  "cast": ["toni", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, alguien se escapa del chalet siete. Y amanece en el dos."},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Mari... a las doce sale del siete una lucecita azul.", "bubble": "¡A LAS DOCE!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Paco, que el marido del siete se va con la del dos.", "bubble": "¡CON LA DEL DOS!", "react": ["paco"]},
+    {"who": "paco", "text": "Pues va a gatas. La luz iba a ras de suelo. Y zumbando.", "bubble": "¿A GATAS?"},
+    {"who": "mari", "mode": "shout", "text": "¡¡QUE EL DEL SIETE SE FUGA A GATAS CON LA DEL DOS!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "paco"]},
+    {"who": "narrador", "text": "Esa noche, se abre la verja. Y sale... el robot cortacésped."},
+    {"who": "toni", "text": "¡Cruza la calle solito! Y la del dos le abre la puerta.", "bubble": "¡EL ROBOT!", "react": ["mari"]},
+    {"who": "paco", "text": "Le deja un caminito de semillas. Y él le corta el césped gratis.", "bubble": "¡GRATIS!"},
+    {"who": "mari", "text": "Ay... ¿esas semillas eran para él? Yo me las comí ayer."},
+    {"who": "toni", "text": "Por eso se perdió, Mari. Le ha afeitado el felpudo al del cuatro.", "bubble": "¡RAPADO!", "react": ["mari", "paco"]}
+  ],
+  "outro": "¿Tú le perdonarías la escapada?"
+}
