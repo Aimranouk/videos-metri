@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Alguien mueve TRES contenedores cada mañana… y uno esconde algo 🏗️",
+  "mood": "manana",
+  "barrio": "el-puerto",
+  "cast": ["lola", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "En este puerto, tres contenedores cambian de sitio cada mañana. Y uno esconde algo."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola... la Milagros, la de la grúa. Los mueve a toda prisa.", "bubble": "¡A TODA PRISA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que es contrabando. De jamones. Lo noto en el pico.", "bubble": "¡JAMONES!", "react": ["mari"]},
+    {"who": "mari", "text": "Peor. Delante hay un señor de uniforme. Mirando. Y sudando.", "bubble": "¡DE UNIFORME!"},
+    {"who": "pepe", "text": "Es Evelio, el de la aduana. ¡Y le está dando un billete!", "bubble": "¡UN BILLETE!", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que la aduana está comprada!!", "bubble": "¡COMPRADA!", "react": ["mari", "pepe"]},
+    {"who": "narrador", "text": "Entonces Evelio levanta el dedo. Señala el del medio. Y Milagros lo abre."},
+    {"who": "mari", "text": "Está vacío. Y ella grita por el megáfono: ¡la bolita estaba en el otro!", "bubble": "¿LA BOLITA?", "react": ["lola"]},
+    {"who": "pepe", "text": "¡Que no es contrabando! ¡Están jugando a los trileros! ¡Con la grúa!", "bubble": "¡TRILEROS!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "¿Y qué hay de bolita, si el pobre lleva once años sin acertar?"},
+    {"who": "mari", "text": "Su coche, Lola. Lleva once años viniendo en autobús.", "bubble": "¡SU COCHE!", "react": ["lola", "pepe"]}
+  ],
+  "outro": "¿Izquierda, medio o derecha? ¿Dónde está el coche?"
+}
