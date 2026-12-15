@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "La fuente del pueblo echa CALDO cada mañana… 🍲",
+  "mood": "manana",
+  "barrio": "fuente-pueblo",
+  "cast": ["lola", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "La fuente de este pueblo ya no echa agua. Echa caldo."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... he bebido esta mañana. Y sabía a pollo.", "bubble": "¡A POLLO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe, la fuente da caldo. Y al del molino le ha quitado el hipo.", "bubble": "¡LO HA CURADO!", "react": ["pepe"]},
+    {"who": "pepe", "text": "Pues ya hay cola. Con termos. Y un autobús en la plaza.", "bubble": "¡UN AUTOBÚS!"},
+    {"who": "carmen", "mode": "shout", "text": "¡¡MILAGRO!! ¡¡QUE LA FUENTE HACE MILAGROS!!", "bubble": "¡MILAGRO!", "react": ["lola", "pepe"]},
+    {"who": "narrador", "text": "Entonces se abre una ventana. Es Casilda. Con el cazo en la mano."},
+    {"who": "lola", "text": "Dice que lleva una semana haciendo caldo. Y que la olla se le vacía sola.", "bubble": "¡SE VACÍA!", "react": ["carmen"]},
+    {"who": "pepe", "text": "Ay... que su yerno le cambió las tuberías el lunes. Sin ser fontanero.", "bubble": "¡EL YERNO!", "react": ["lola", "carmen"]},
+    {"who": "carmen", "text": "¿Y qué hace ahora Casilda? ¿Lo arregla?"},
+    {"who": "lola", "text": "¡Qué va! Ha puesto un cartel: mañana, con fideos. Y trae tu cuchara.", "bubble": "¡CON FIDEOS!", "react": ["carmen", "pepe"]}
+  ],
+  "outro": "¿Tú qué querrías que saliera de la fuente?"
+}
