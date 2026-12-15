@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Faltan 63 CUCHARAS en la residencia… y el suelo suena a hueco 🥄",
+  "group": "Residencia · Turno de noche 🥄",
+  "theme": "menta",
+  "members": [
+    {"name": "Nerea", "color": "#e0457a", "voz": "chica"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Pilar", "color": "#b8741a", "voz": "abuela"},
+    {"name": "Directora", "color": "#7a4fc0", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "En esta residencia han desaparecido sesenta y tres cucharas. Y ningún tenedor."},
+    {"who": "Nerea", "text": "Iván, hoy han cenado la sopa con pajita. No queda ni una cuchara."},
+    {"who": "Iván", "text": "Pues los geranios del patio tienen el doble de tierra que ayer.", "react": ["Nerea"]},
+    {"who": "Nerea", "text": "Y Doña Pilar ha pedido un casco. Dice que es para la siesta."},
+    {"who": "Iván", "mode": "deleted", "text": "El casco se lo he dado yo."},
+    {"who": "Iván", "mode": "shout", "text": "¡¡HAY UN TÚNEL DETRÁS DEL ARMARIO!! ¡¡SE FUGAN TODOS!!", "react": ["Nerea"]},
+    {"who": "narrador", "text": "Doña Pilar se ha unido al grupo. Tiene noventa y un años."},
+    {"who": "Doña Pilar", "text": "Aquí no se fuga nadie, hijo. El túnel es para que entren."},
+    {"who": "Nerea", "text": "¿Para que entre quién, Doña Pilar?"},
+    {"who": "Doña Pilar", "text": "Los de la residencia de enfrente. Nos faltaban hombres para el baile.", "react": ["Iván"]},
+    {"who": "Directora", "text": "Mañana a primera hora se tapa ese túnel. Es una vergüenza."},
+    {"who": "Doña Pilar", "text": "Claro, directora. Pero recoja su zapato, que se lo dejó anoche en la conga."}
+  ],
+  "outro": "¿Tú taparías el túnel o irías al baile?"
+}
