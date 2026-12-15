@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La marquesa del cuadro lleva GAFAS… y ayer no las llevaba 🖼️",
+  "group": "Museo · Turno de noche 🖼️",
+  "theme": "noche",
+  "members": [
+    {"name": "Berta", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Moi", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Leandro", "color": "#b8741a", "voz": "abuelo"},
+    {"name": "Doña Paz", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "El cuadro de este museo tiene trescientos años. Y cada noche cambia solo."},
+    {"who": "Berta", "text": "Moi, la marquesa de la sala tres lleva gafas. Ayer no las llevaba."},
+    {"who": "Moi", "text": "Pues el lunes le quitaron la corona. Y le salieron rulos.", "react": ["Berta"]},
+    {"who": "Berta", "text": "Acabo de volver a mirar. Ahora tiene un churro en la mano."},
+    {"who": "Moi", "mode": "deleted", "text": "Yo anoche le di las buenas noches. Por si acaso."},
+    {"who": "Berta", "mode": "shout", "text": "¡¡HAY UN SEÑOR DENTRO DEL MUSEO!! ¡¡CON UN PINCEL!!", "react": ["Moi"]},
+    {"who": "narrador", "text": "Berta ha añadido al señor del pincel. Tiene ochenta y seis años."},
+    {"who": "Don Leandro", "text": "Buenas noches. Ese cuadro lo pinté yo. Y no es una marquesa. Es mi mujer."},
+    {"who": "Moi", "text": "¿Cómo que su mujer? ¡Si pone siglo diecisiete!", "react": ["Berta"]},
+    {"who": "Don Leandro", "text": "Pone piso diecisiete. Es donde vivimos. El director no lleva las gafas."},
+    {"who": "Don Leandro", "text": "Y ella me dijo que ya no se parecía. Así que la voy actualizando."},
+    {"who": "Doña Paz", "text": "Leandro, el churro era tuyo. Y píntate tú al lado. Con la calva."}
+  ],
+  "outro": "¿Cómo saldrías tú en tu retrato de hoy?"
+}
