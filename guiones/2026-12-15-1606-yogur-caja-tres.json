@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Compra UN yogur 9 veces al día… y siempre en la caja 3 🛒",
+  "group": "Súper La Esquina · Cajas 🛒",
+  "theme": "cielo",
+  "members": [
+    {"name": "Tere", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Adrián", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Lucía", "color": "#8a4fd0", "voz": "chica"},
+    {"name": "Doña Angustias", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Una señora compra un solo yogur nueve veces al día. Y siempre en la misma caja."},
+    {"who": "Tere", "text": "Adrián, ha vuelto la del yogur. Otra vez a tu caja."},
+    {"who": "Adrián", "text": "La uno está vacía. Y hace cola en la mía. ¡Veinte minutos!", "react": ["Tere"]},
+    {"who": "Tere", "text": "Hoy te ha cronometrado. Lleva un reloj colgado al cuello."},
+    {"who": "Adrián", "mode": "deleted", "text": "Ayer me pidió que le enseñara las uñas. Y se las enseñé."},
+    {"who": "Tere", "mode": "shout", "text": "¡¡ES UNA INSPECTORA SECRETA!! ¡¡NOS CIERRAN EL SÚPER!!", "react": ["Adrián"]},
+    {"who": "Lucía", "text": "Chicos... no es inspectora. Es mi abuela."},
+    {"who": "Tere", "text": "¿Y qué quiere tu abuela de Adrián?"},
+    {"who": "Lucía", "text": "Es que Adrián y yo llevamos tres meses saliendo. Y se me escapó en casa.", "react": ["Tere"]},
+    {"who": "narrador", "text": "Lucía ha añadido a doña Angustias. Doña Angustias está escribiendo."},
+    {"who": "Doña Angustias", "text": "Sesenta y tres yogures llevo. El chico es limpio, rápido y educado. Aprobado."},
+    {"who": "Doña Angustias", "text": "El domingo, a comer a casa. De postre, adivina."}
+  ],
+  "outro": "¿Tu suegra te habría aprobado?"
+}
