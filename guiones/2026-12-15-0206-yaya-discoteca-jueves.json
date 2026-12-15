@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La yaya está en una discoteca cada jueves a las 3:00 🪩",
+  "group": "Los Nietos de la Yaya 👵",
+  "theme": "menta",
+  "members": [
+    {"name": "Sandra", "color": "#e0457a", "voz": "chica"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tía Fefa", "color": "#8a4fd8", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, tres y cuarenta de la madrugada. Sandra mira la ubicación de la yaya. Y se le cae el móvil."},
+    {"who": "Sandra", "text": "¿Por qué la yaya está ahora mismo en una discoteca del polígono?", "react": ["Óscar"]},
+    {"who": "Óscar", "text": "Se le habrá vuelto loco el móvil. La yaya a las diez ya está dormida."},
+    {"who": "Tía Fefa", "text": "El jueves pasado, igual. Y el anterior. Siempre de tres a seis."},
+    {"who": "Sandra", "text": "Y los viernes compra pilas. Muchísimas pilas. Y gafas de sol."},
+    {"who": "Óscar", "mode": "deleted", "text": "¿Y si tiene un novio portero de discoteca?"},
+    {"who": "Tía Fefa", "mode": "shout", "text": "¡¡QUE LA YAYA LLEVA UNA VIDA SECRETA EN EL POLÍGONO!!"},
+    {"who": "narrador", "text": "A las cuatro, Óscar entra en la discoteca. Y manda una foto."},
+    {"who": "Óscar", "text": "Está en la cabina. Con cascos. Y la gente grita su nombre."},
+    {"who": "Sandra", "text": "¿Que la yaya pincha música? ¿Nuestra yaya?"},
+    {"who": "Óscar", "text": "La llaman la Yaya Bum. Llena cada jueves. Las pilas son del audífono."},
+    {"who": "Tía Fefa", "text": "Ya le he pedido que pinche en mi boda. Dice que no somos su público."}
+  ],
+  "outro": "¿Qué secreto tiene la abuela de tu familia?"
+}
