@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Piden 12 PIZZAS cada noche… a una casa ABANDONADA 🍕",
+  "group": "Pizzería Genaro · Reparto 🍕",
+  "theme": "chicle",
+  "members": [
+    {"name": "Hugo", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Sonia", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Don Genaro", "color": "#b8741a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche piden doce pizzas a una casa donde no vive nadie."},
+    {"who": "Hugo", "text": "Sonia, otra vez la casa abandonada. Doce pizzas. Y sin cortar."},
+    {"who": "Sonia", "text": "Ahí no hay ni luz, Hugo. ¿Quién te abre la puerta?"},
+    {"who": "Hugo", "text": "Nadie. Sale una mano con un guante blanco y me da el dinero.", "react": ["Sonia"]},
+    {"who": "Sonia", "mode": "deleted", "text": "Yo le pediría propina a la mano."},
+    {"who": "Hugo", "text": "Espera, que miro por la ventana. Hay velas. Y gente sentada en silencio."},
+    {"who": "Sonia", "mode": "shout", "text": "¡¡ES UNA SECTA!! ¡¡SAL DE AHÍ CORRIENDO!!", "react": ["Hugo"]},
+    {"who": "narrador", "text": "Hugo no corre. Da la vuelta a la casa y encuentra un cartel."},
+    {"who": "Hugo", "text": "No es una secta. ¡Es un restaurante de lujo! ¡Y sirven nuestras pizzas!", "react": ["Sonia"]},
+    {"who": "Sonia", "text": "¿Las de nueve euros? ¿Y a cuánto las cobran?"},
+    {"who": "Hugo", "text": "A cuarenta. Les ponen una hojita encima. Jefe, ¿usted sabía algo?"},
+    {"who": "Don Genaro", "text": "Yo cené allí el viernes. Y les dije que la nuestra no le llega ni a la suela."}
+  ],
+  "outro": "¿Tú notarías la diferencia o pagarías los cuarenta?"
+}
