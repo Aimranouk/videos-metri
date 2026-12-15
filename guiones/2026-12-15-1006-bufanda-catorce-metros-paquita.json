@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Paquita teje una bufanda de 14 metros… ¿para QUIÉN? 🧶",
+  "group": "Taller de Punto · Lunes 🧶",
+  "theme": "menta",
+  "members": [
+    {"name": "Asun", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Hugo", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Paquita", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Paquita teje una bufanda de catorce metros. Y no quiere decir para quién es."},
+    {"who": "Asun", "text": "La he medido mientras iba al baño. Catorce metros. Y sigue."},
+    {"who": "Hugo", "text": "¿Pero qué cuello tiene ese señor?", "react": ["Asun"]},
+    {"who": "Asun", "text": "Le pregunté. Se puso roja y pidió más lana."},
+    {"who": "Hugo", "mode": "deleted", "text": "Vive en un tercero. Es para descolgarse por la ventana."},
+    {"who": "Asun", "text": "Hoy ha venido con una maleta. Vacía no estaba."},
+    {"who": "Hugo", "mode": "shout", "text": "¡¡QUE PAQUITA SE FUGA POR EL BALCÓN!!", "react": ["Asun"]},
+    {"who": "narrador", "text": "Silencio en el grupo. Y entonces, Paquita está escribiendo."},
+    {"who": "Paquita", "text": "No me fugo. En la maleta va la bufanda, que ya no cabe en el bolso."},
+    {"who": "Paquita", "text": "Es que falté el día que explicasteis cómo se termina. Y me daba apuro preguntar.", "react": ["Hugo"]},
+    {"who": "Asun", "text": "¿Ocho meses tejiendo por no preguntar?"},
+    {"who": "Hugo", "text": "Paquita, yo también falté ese día. Mi calcetín ya llega al portal."}
+  ],
+  "outro": "¿Qué llevas años sin atreverte a preguntar?"
+}
