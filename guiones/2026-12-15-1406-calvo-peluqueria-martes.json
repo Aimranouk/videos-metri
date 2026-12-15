@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Un señor CALVO va a la peluquería cada martes… ¿a qué? 💈",
+  "group": "Peluquería Rizos · Equipo 💈",
+  "theme": "chicle",
+  "members": [
+    {"name": "Chelo", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Izan", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Arturo", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Un señor completamente calvo va a la peluquería cada martes. Y se queda dos horas."},
+    {"who": "Izan", "text": "Chelo, don Arturo ha vuelto a pedir cita. Lavar y peinar."},
+    {"who": "Chelo", "text": "¿Peinar el qué, Izan?", "react": ["Izan"]},
+    {"who": "Izan", "text": "Eso digo yo. Hoy le he pasado el secador por educación."},
+    {"who": "Chelo", "text": "Pues yo le he visto una libreta. Apunta todo lo que decimos."},
+    {"who": "Izan", "mode": "deleted", "text": "Ayer le conté lo de tu cuñada. Enterito."},
+    {"who": "Chelo", "mode": "shout", "text": "¡¡QUE ES UN ESPÍA DE LA PELUQUERÍA DE ENFRENTE!!", "react": ["Izan"]},
+    {"who": "narrador", "text": "Nadie recordaba que él también está en el grupo. Don Arturo está escribiendo."},
+    {"who": "Don Arturo", "text": "De espía nada. Me manda mi mujer. Se cambió de peluquería y allí no cuentan nada."},
+    {"who": "Chelo", "text": "¿Que viene usted a por los chismes?", "react": ["Izan"]},
+    {"who": "Don Arturo", "text": "Se los leo en la cena. Llevamos tres temporadas."},
+    {"who": "Don Arturo", "text": "Y lo de tu cuñada, Chelo, lo hemos tenido que partir en dos capítulos."}
+  ],
+  "outro": "¿Qué chisme de tu barrio daría para una serie?"
+}
