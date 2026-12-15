@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Un BUZO sube al autobús cada noche… y aquí NO hay mar 🤿",
+  "group": "Conductores · Línea Nocturna 🚌",
+  "theme": "noche",
+  "members": [
+    {"name": "Marga", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Evaristo", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, un buzo sube a este autobús. Y el mar está a cuatrocientos kilómetros."},
+    {"who": "Dani", "text": "Marga, ha vuelto. Gafas, tubo y aletas. Y ha pagado con monedas secas."},
+    {"who": "Marga", "text": "¿Y dónde se baja?", "react": ["Dani"]},
+    {"who": "Dani", "text": "En ningún sitio. Da la vuelta entera y se va a su casa."},
+    {"who": "Dani", "text": "Detrás va una señora con esquís. Pero esa es normal, que hace frío."},
+    {"who": "Dani", "mode": "deleted", "text": "Ayer le pregunté si picaban."},
+    {"who": "Marga", "mode": "shout", "text": "¡¡ESE SABE QUE SE VA A INUNDAR LA CIUDAD!!", "react": ["Dani"]},
+    {"who": "narrador", "text": "Dani para el autobús. Y mete al buzo en el grupo."},
+    {"who": "Evaristo", "text": "Buenas noches. Aquí no se inunda nada. El traje me costó seiscientos euros."},
+    {"who": "Evaristo", "text": "Y luego descubrí que me mareo en el mar.", "react": ["Marga"]},
+    {"who": "Evaristo", "text": "Mi mujer dijo: eso no te lo pones ni dos veces. Pues llevo noventa."},
+    {"who": "Marga", "text": "¿Y su mujer qué dice ahora, Evaristo?"},
+    {"who": "Evaristo", "text": "Nada. Está ahí detrás, amortizando los esquís."}
+  ],
+  "outro": "¿Qué compraste tú y no has usado nunca?"
+}
