@@ -1,0 +1,22 @@
+{
+  "title": "¡Mi dueño se ha ido con OTRA! (y yo dando vueltas en la cinta tres)",
+  "slug": "cinta",
+  "voces": { "petra": "mujer", "baul": "abuela", "kike": "chico", "manolo": "hombre" },
+  "start": 0.12,
+  "cola": 1.5,
+  "lines": [
+    { "who": "petra", "mode": "shout", "text": "¡¡Mi dueño se ha ido... con otra!!", "gap": 0.1 },
+    { "who": "narrador", "text": "Aeropuerto. Cinta tres. Una maleta, abandonada.", "gap": 0.1 },
+    { "who": "petra", "text": "¡Negra, cuatro ruedas... igualita que yo!", "gap": 0.1 },
+    { "who": "baul", "mode": "whisper", "text": "Yo los vi salir. La llevaba cogidita del asa.", "gap": 0.1 },
+    { "who": "kike", "text": "Uf. Y la otra es más nueva. No le chirría ni una rueda.", "gap": 0.1 },
+    { "who": "petra", "mode": "shout", "text": "¡Quince años juntos! ¡Y con un lazo rojo, para que me distinguiera!", "gap": 0.2 },
+    { "who": "narrador", "text": "Mientras, en el taxi, él abre a la otra...", "gap": 0.55 },
+    { "who": "manolo", "mode": "shout", "text": "¿¡Doce quesos y un traje de flamenca!?", "gap": 0.25 },
+    { "who": "narrador", "text": "Vuelve corriendo. Pero la cinta tres... está vacía.", "gap": 0.2 },
+    { "who": "manolo", "mode": "shout", "text": "¡Petra! ¿¡Dónde está mi Petra!?", "gap": 0.15 },
+    { "who": "baul", "text": "Se ha ido, guapo. Con la dueña de la otra.", "gap": 0.3 },
+    { "who": "petra", "mode": "shout", "text": "¡Me voy de gira, cariño! ¡Olé!", "gap": 0.35 },
+    { "who": "narrador", "text": "¿Tú le habrías perdonado?" }
+  ]
+}

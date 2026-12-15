@@ -1,0 +1,101 @@
+{
+ "duration": 34.01,
+ "lines": [
+  {
+   "who": "petra",
+   "mode": "shout",
+   "text": "¡¡Mi dueño se ha ido... con otra!!",
+   "gap": 0.1,
+   "at": 0.12,
+   "dur": 1.664
+  },
+  {
+   "who": "narrador",
+   "text": "Aeropuerto. Cinta tres. Una maleta, abandonada.",
+   "gap": 0.1,
+   "at": 1.884,
+   "dur": 2.773
+  },
+  {
+   "who": "petra",
+   "text": "¡Negra, cuatro ruedas... igualita que yo!",
+   "gap": 0.1,
+   "at": 4.757,
+   "dur": 2.24
+  },
+  {
+   "who": "baul",
+   "mode": "whisper",
+   "text": "Yo los vi salir. La llevaba cogidita del asa.",
+   "gap": 0.1,
+   "at": 7.097,
+   "dur": 2.827
+  },
+  {
+   "who": "kike",
+   "text": "Uf. Y la otra es más nueva. No le chirría ni una rueda.",
+   "gap": 0.1,
+   "at": 10.024,
+   "dur": 2.739
+  },
+  {
+   "who": "petra",
+   "mode": "shout",
+   "text": "¡Quince años juntos! ¡Y con un lazo rojo, para que me distinguiera!",
+   "gap": 0.2,
+   "at": 12.863,
+   "dur": 3.371
+  },
+  {
+   "who": "narrador",
+   "text": "Mientras, en el taxi, él abre a la otra...",
+   "gap": 0.55,
+   "at": 16.433,
+   "dur": 2.219
+  },
+  {
+   "who": "manolo",
+   "mode": "shout",
+   "text": "¿¡Doce quesos y un traje de flamenca!?",
+   "gap": 0.25,
+   "at": 19.202,
+   "dur": 2.091
+  },
+  {
+   "who": "narrador",
+   "text": "Vuelve corriendo. Pero la cinta tres... está vacía.",
+   "gap": 0.2,
+   "at": 21.543,
+   "dur": 2.731
+  },
+  {
+   "who": "manolo",
+   "mode": "shout",
+   "text": "¡Petra! ¿¡Dónde está mi Petra!?",
+   "gap": 0.15,
+   "at": 24.473,
+   "dur": 1.579
+  },
+  {
+   "who": "baul",
+   "text": "Se ha ido, guapo. Con la dueña de la otra.",
+   "gap": 0.3,
+   "at": 26.202,
+   "dur": 2.347
+  },
+  {
+   "who": "petra",
+   "mode": "shout",
+   "text": "¡Me voy de gira, cariño! ¡Olé!",
+   "gap": 0.35,
+   "at": 28.849,
+   "dur": 1.664
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú le habrías perdonado?",
+   "at": 30.863,
+   "dur": 1.451
+  }
+ ]
+}
