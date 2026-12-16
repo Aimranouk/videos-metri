@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Ha visto la MISMA peli 41 veces… y SIEMPRE se va en el minuto 12 🎬",
+  "group": "Cine Mirador · Sala 2 🍿",
+  "theme": "noche",
+  "members": [
+    {"name": "Vero", "color": "#e0457a", "voz": "chica"},
+    {"name": "Nando", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Eugenio", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Ha visto esta película cuarenta y una veces. Siempre se va en el minuto doce."},
+    {"who": "Vero", "text": "Nando, ya está aquí. Con traje y una señora."},
+    {"who": "Nando", "text": "Es un espía. Le pasan un mensaje.", "react": ["Vero"]},
+    {"who": "Vero", "text": "Pues la señora llora. Y él le tapa los ojos."},
+    {"who": "Nando", "text": "Entro. Minuto once... Sale un camarero..."},
+    {"who": "Nando", "mode": "shout", "text": "¡¡VERO, QUE EL CAMARERO ES ÉL!!", "react": ["Vero"]},
+    {"who": "narrador", "text": "Y entonces, él entra en el grupo."},
+    {"who": "Don Eugenio", "text": "Salgo cuatro segundos. Llevo una sopa."},
+    {"who": "Vero", "text": "¿Y por qué no se queda al final?"},
+    {"who": "Don Eugenio", "text": "Porque en el minuto trece me caigo por la escalera.", "react": ["Nando"]},
+    {"who": "Don Eugenio", "text": "Y la señora es mi madre. Cree que sigo trabajando allí."}
+  ],
+  "outro": "¿Tú le contarías a su madre lo del minuto trece?"
+}
