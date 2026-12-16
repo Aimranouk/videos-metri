@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Un ASTRONAUTA deja su traje cada lunes en la tintorería 👨‍🚀",
+  "group": "Tintorería La Plancha 🧺",
+  "theme": "menta",
+  "members": [
+    {"name": "Puri", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Álex", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Anselmo", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cada lunes, alguien deja un traje de astronauta en esta tintorería."},
+    {"who": "Álex", "text": "Puri, ha vuelto el del traje espacial. Con casco y todo."},
+    {"who": "Puri", "text": "¿Otra vez? ¿Y qué manchas trae hoy?"},
+    {"who": "Álex", "text": "Unas verdes. Y otras naranjas. Y huele... a otro planeta.", "react": ["Puri"]},
+    {"who": "Puri", "mode": "deleted", "text": "Yo creo que ha tocado a un marciano."},
+    {"who": "Álex", "mode": "shout", "text": "¡¡Hay una huella de una mano DIMINUTA en el casco!!", "react": ["Puri"]},
+    {"who": "narrador", "text": "Puri mete en el grupo al dueño del traje."},
+    {"who": "Don Anselmo", "text": "Buenas. No soy astronauta. Soy abuelo. De trillizos.", "react": ["Álex"]},
+    {"who": "Don Anselmo", "text": "El traje es para los pañales. El casco, para el puré."},
+    {"who": "Puri", "text": "¿Y por qué siempre los lunes, don Anselmo?"},
+    {"who": "Don Anselmo", "text": "Porque el domingo mi hija dice: papá, es solo un ratito."},
+    {"who": "Don Anselmo", "text": "Para el lunes, dos trajes. Mi mujer ya no quiere quedarse en la nave."}
+  ],
+  "outro": "¿Tú cambiarías tres pañales sin casco?"
+}
