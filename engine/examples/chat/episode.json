@@ -1,5 +1,5 @@
 {
- "title": "Ha visto la MISMA peli 41 veces… y SIEMPRE se va en el minuto 12 🎬",
+ "title": "El mago hizo DESAPARECER a su marido el sábado… y NO ha vuelto 🎩",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,111 +10,108 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ha visto esta película cuarenta y una veces. Siempre se va en el minuto doce.",
+   "text": "El sábado, un mago hizo desaparecer a un señor. Hoy es miércoles. Y no ha vuelto.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 4.306
   },
   {
-   "who": "Vero",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Nando, ya está aquí. Con traje y una señora.",
-   "at": 5.347,
-   "dur": 2.361
+   "text": "Merche, ¿ha aparecido ya tu marido?",
+   "at": 5.386,
+   "dur": 1.905
   },
   {
-   "who": "Nando",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Es un espía. Le pasan un mensaje.",
-   "at": 8.437,
-   "dur": 1.919,
+   "text": "No. Ha salido una paloma. Pero él, no.",
+   "at": 8.021,
+   "dur": 1.96,
    "react": [
-    "Vero"
+    "Yoli"
    ]
   },
   {
-   "who": "Vero",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Pues la señora llora. Y él le tapa los ojos.",
-   "at": 11.086,
-   "dur": 2.338
+   "text": "¿Y si lo ha mandado a otra dimensión?",
+   "at": 10.711,
+   "dur": 1.892
   },
   {
-   "who": "Nando",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Entro. Minuto once... Sale un camarero...",
-   "at": 14.154,
-   "dur": 2.168
+   "text": "Pues se ha ido sin la chaqueta.",
+   "at": 13.333,
+   "dur": 1.579
   },
   {
-   "who": "Nando",
+   "who": "Yoli",
+   "mode": "normal",
+   "text": "He metido al mago en el grupo. ¡Que dé la cara!",
+   "at": 15.642,
+   "dur": 2.249
+  },
+  {
+   "who": "Mago Benito",
+   "mode": "normal",
+   "text": "Buenas. La señora contrató el pack básico. Solo desaparecer.",
+   "at": 18.62,
+   "dur": 3.692
+  },
+  {
+   "who": "Yoli",
    "mode": "shout",
-   "text": "¡¡VERO, QUE EL CAMARERO ES ÉL!!",
-   "at": 17.202,
-   "dur": 1.431,
+   "text": "¡¡¿CÓMO QUE VOLVER SE PAGA APARTE?!!",
+   "at": 23.192,
+   "dur": 1.673,
    "react": [
-    "Vero"
+    "Merche"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Mago Benito",
    "mode": "normal",
-   "text": "Y entonces, él entra en el grupo.",
-   "at": 18.813,
-   "dur": 1.877
+   "text": "Cuarenta euros. Se lo ofrecí. Y me dijo: déjeme pensarlo.",
+   "at": 25.595,
+   "dur": 3.585
   },
   {
-   "who": "Don Eugenio",
-   "mode": "normal",
-   "text": "Salgo cuatro segundos. Llevo una sopa.",
-   "at": 21.42,
-   "dur": 2.374
+   "who": "Merche",
+   "mode": "deleted",
+   "text": "Y lo sigo pensando.",
+   "at": 29.911,
+   "dur": 1.216
   },
   {
-   "who": "Vero",
+   "who": "Mago Benito",
    "mode": "normal",
-   "text": "¿Y por qué no se queda al final?",
-   "at": 24.525,
-   "dur": 1.558
-  },
-  {
-   "who": "Don Eugenio",
-   "mode": "normal",
-   "text": "Porque en el minuto trece me caigo por la escalera.",
-   "at": 26.813,
-   "dur": 2.995,
-   "react": [
-    "Nando"
-   ]
-  },
-  {
-   "who": "Don Eugenio",
-   "mode": "normal",
-   "text": "Y la señora es mi madre. Cree que sigo trabajando allí.",
-   "at": 30.538,
-   "dur": 3.425
+   "text": "Señora, se lo devuelvo gratis. Lleva cuatro días explicándome mis trucos.",
+   "at": 31.857,
+   "dur": 4.546
   }
  ],
  "outro": {
-  "text": "¿Tú le contarías a su madre lo del minuto trece?",
-  "at": 34.343
+  "text": "¿Tú habrías pagado los cuarenta euros?",
+  "at": 36.783
  },
- "duration": 38.3,
- "group": "Cine Mirador · Sala 2 🍿",
- "theme": "noche",
+ "duration": 40.12,
+ "group": "Cumple de Merche 🎂",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Vero",
+   "name": "Yoli",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Nando",
-   "color": "#2d7be0",
-   "voz": "chico"
+   "name": "Merche",
+   "color": "#1f8f6a",
+   "voz": "mujer"
   },
   {
-   "name": "Don Eugenio",
-   "color": "#1f8f6a",
+   "name": "Mago Benito",
+   "color": "#8a4fd0",
    "voz": "abuelo"
   }
  ]
