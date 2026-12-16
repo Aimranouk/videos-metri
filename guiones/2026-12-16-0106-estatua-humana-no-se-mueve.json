@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Esta estatua HUMANA lleva 4 días sin moverse… ni para comer 🗿",
+  "mood": "atardecer",
+  "barrio": "plaza-mayor",
+  "cast": ["toni", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Esta estatua humana lleva cuatro días sin moverse. Ni para comer."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... le he quitado el sombrero. Y no ha pestañeado.", "bubble": "¡NI PESTAÑEA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe, que de noche tampoco se va. Y anoche heló.", "bubble": "¡HELÓ!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Yo llevo desde el lunes sentado en su cabeza. Y ni una queja."},
+    {"who": "toni", "to": "pepe", "text": "Pues la gente le aplaude. Ayer sacó trescientos euros.", "bubble": "¡300 EUROS!", "react": ["pepe"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Ese hombre se ha convertido en piedra de verdad!!", "bubble": "¡DE PIEDRA!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "Entonces llega un señor en chanclas, muy moreno. Y vacía el bote."},
+    {"who": "toni", "to": "rosi", "text": "¡Es él! ¡El artista! Ha puesto una estatua suya y se ha ido a la playa.", "bubble": "¡ES ÉL!", "react": ["rosi", "pepe"]},
+    {"who": "pepe", "to": "toni", "text": "¿Y nadie ha notado la diferencia?"},
+    {"who": "toni", "to": "pepe", "text": "Sí. Dicen que esta semana actúa mucho mejor.", "bubble": "¡MEJOR!"},
+    {"who": "rosi", "to": "toni", "text": "¿Y el señor del banco, que lleva tres días mirándola?"},
+    {"who": "toni", "to": "rosi", "text": "Ese es el inspector. Espera a que se mueva. Y ya le han echado doce euros.", "bubble": "¡12 EUROS!", "react": ["rosi", "pepe"]}
+  ],
+  "outro": "¿A quién mandarías tú a trabajar en tu lugar?"
+}
