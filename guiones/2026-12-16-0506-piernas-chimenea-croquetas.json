@@ -1,0 +1,23 @@
+{
+  "format": "palomas",
+  "title": "Hay unas PIERNAS saliendo de la chimenea… desde el viernes 🎅",
+  "mood": "noche",
+  "barrio": "los-tejados",
+  "cast": ["toni", "lola", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Hay unas piernas saliendo de esta chimenea. Desde el viernes."},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Lola... y se mueven. Anoche me dieron una patada.", "bubble": "¡SE MUEVEN!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen, que llevan botas negras. Y estamos en diciembre.", "bubble": "¡BOTAS!", "react": ["carmen"]},
+    {"who": "toni", "to": "carmen", "text": "Y huele a horno. Ese ha venido con una semana de adelanto."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Papá Noel se ha atascado y este año no hay regalos!!", "bubble": "¡ATASCADO!", "react": ["toni", "lola"]},
+    {"who": "narrador", "text": "Entonces Toni se asoma a la ventana de la cocina."},
+    {"who": "toni", "to": "lola", "text": "¡Es Evaristo, el del quinto! Quería copiar la receta de las croquetas.", "bubble": "¿EVARISTO?", "react": ["lola", "carmen"]},
+    {"who": "lola", "to": "toni", "text": "¿Las de Remedios? ¿Y ella no lo ha visto?"},
+    {"who": "toni", "to": "lola", "text": "Desde el primer día. Le cuelga los trapos en las orejas.", "bubble": "¡LOS TRAPOS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "¿Y por qué no lo saca?"},
+    {"who": "toni", "to": "carmen", "text": "Porque le da a probar veinte al día. Y cada vez cabe menos.", "bubble": "¡20 AL DÍA!"},
+    {"who": "lola", "to": "toni", "text": "Bueno, pero al menos ya tiene la receta."},
+    {"who": "toni", "to": "lola", "text": "Sí. Y es de su madre. Con haberla llamado, le bastaba.", "bubble": "¡DE SU MADRE!", "react": ["lola", "carmen"]}
+  ],
+  "outro": "¿Cuánto hace que no llamas tú a tu madre?"
+}
