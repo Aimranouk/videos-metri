@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Se examina de conducir vestida de NOVIA… y ya van 14 veces 👰",
+  "group": "Autoescuela Primera · Profes 🚗",
+  "theme": "menta",
+  "members": [
+    {"name": "Tamara", "color": "#e0457a", "voz": "chica"},
+    {"name": "Quique", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Encarnita", "color": "#8a4fd0", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Esta mujer se examina de conducir vestida de novia. Y ya van catorce veces."},
+    {"who": "Tamara", "text": "Quique, ha vuelto Encarnita. Con velo y ramo."},
+    {"who": "Quique", "text": "Es que se casa el día que apruebe. Lo prometió.", "react": ["Tamara"]},
+    {"who": "Tamara", "text": "¡Pero si conduce genial! ¿Por qué suspende?"},
+    {"who": "Quique", "text": "La última vez, por parpadear en un semáforo."},
+    {"who": "Tamara", "mode": "shout", "text": "¡¡QUIQUE, QUE EL EXAMINADOR ES EL NOVIO!!", "react": ["Quique"]},
+    {"who": "narrador", "text": "Y entonces, la novia entra en el grupo."},
+    {"who": "Encarnita", "text": "Ya lo sé. Por eso hoy he pedido otro.", "react": ["Tamara", "Quique"]},
+    {"who": "Encarnita", "text": "Aprobada. Y el novio ha salido corriendo."},
+    {"who": "Quique", "text": "¿A pie? ¿Y por qué no coge el coche?"},
+    {"who": "Encarnita", "text": "Porque el que no tiene carnet es él. Voy detrás, en segunda."}
+  ],
+  "outro": "¿Tú le alcanzarías o le dejarías correr?"
+}
