@@ -1,32 +1,32 @@
 {
- "title": "Alguien mueve TRES contenedores cada mañana… y uno esconde algo 🏗️",
+ "title": "Hay una COLA de 40 personas cada mañana… y NADIE sabe para qué 🧍",
  "subtitle": null,
  "mood": "manana",
  "handle": null,
  "cast": [
+  "paco",
   "lola",
-  "mari",
-  "pepe"
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En este puerto, tres contenedores cambian de sitio cada mañana. Y uno esconde algo.",
+   "text": "Cuarenta personas hacen cola en esta alameda. Y nadie sabe para qué.",
    "at": 0.35,
-   "dur": 4.629
+   "dur": 3.776
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Lola... la Milagros, la de la grúa. Los mueve a toda prisa.",
-   "at": 5.509,
-   "dur": 3.114,
+   "text": "Lola... llevan desde las seis. Y al final de la cola no hay nada.",
+   "at": 4.656,
+   "dur": 3.135,
    "to": "lola",
    "bubble": {
-    "text": "¡A TODA PRISA!",
+    "text": "¡NO HAY NADA!",
     "over": "lola"
    },
    "react": [
@@ -36,9 +36,9 @@
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari, que es contrabando. De jamones. Lo noto en el pico.",
-   "at": 9.153,
-   "dur": 2.895,
+   "text": "Mari, que dicen que regalan jamones. Uno por persona.",
+   "at": 8.321,
+   "dur": 2.896,
    "to": "mari",
    "bubble": {
     "text": "¡JAMONES!",
@@ -51,23 +51,21 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Peor. Delante hay un señor de uniforme. Mirando. Y sudando.",
-   "at": 12.228,
-   "dur": 2.88,
-   "bubble": {
-    "text": "¡DE UNIFORME!",
-    "over": "mari"
-   }
+   "text": "A mí me han dicho pisos. Con trastero.",
+   "at": 11.397,
+   "dur": 1.785,
+   "to": "paco"
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Es Evelio, el de la aduana. ¡Y le está dando un billete!",
-   "at": 15.288,
-   "dur": 2.95,
+   "text": "Pues uno ya vende su sitio. Por ochenta euros.",
+   "at": 13.363,
+   "dur": 2.607,
+   "to": "mari",
    "bubble": {
-    "text": "¡UN BILLETE!",
-    "over": "pepe"
+    "text": "¡80 EUROS!",
+    "over": "mari"
    },
    "react": [
     "lola",
@@ -77,80 +75,97 @@
   {
    "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que la aduana está comprada!!",
-   "at": 18.569,
-   "dur": 1.484,
+   "text": "¡¡Que se acaba el mundo y están repartiendo los asientos!!",
+   "at": 16.299,
+   "dur": 2.715,
    "bubble": {
-    "text": "¡COMPRADA!",
+    "text": "¡EL FIN!",
     "over": "lola"
    },
    "react": [
-    "mari",
-    "pepe"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Evelio levanta el dedo. Señala el del medio. Y Milagros lo abre.",
-   "at": 20.233,
-   "dur": 4.201
+   "text": "Entonces Mari vuela hasta el primero de la cola. Y vuelve pálida.",
+   "at": 19.195,
+   "dur": 3.627
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Está vacío. Y ella grita por el megáfono: ¡la bolita estaba en el otro!",
-   "at": 24.614,
-   "dur": 3.352,
+   "text": "Es Hilario. Se paró el lunes a esperar a su mujer.",
+   "at": 23.002,
+   "dur": 2.421,
+   "to": "lola",
    "bubble": {
-    "text": "¿LA BOLITA?",
-    "over": "mari"
+    "text": "¿HILARIO?",
+    "over": "lola"
    },
    "react": [
+    "paco",
     "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "¡Que no es contrabando! ¡Están jugando a los trileros! ¡Con la grúa!",
-   "at": 28.146,
-   "dur": 3.486,
-   "bubble": {
-    "text": "¡TRILEROS!",
-    "over": "pepe"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
+   "text": "Alguien se puso detrás, por si acaso. Y luego otro.",
+   "at": 25.602,
+   "dur": 2.571,
+   "to": "paco"
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Y qué hay de bolita, si el pobre lleva once años sin acertar?",
-   "at": 31.812,
-   "dur": 3.189
+   "text": "¿Y por qué no se va a su casa?",
+   "at": 28.353,
+   "dur": 1.613,
+   "to": "mari"
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Su coche, Lola. Lleva once años viniendo en autobús.",
-   "at": 35.181,
-   "dur": 2.687,
+   "text": "Porque va el primero. Y eso no le había pasado nunca.",
+   "at": 30.146,
+   "dur": 2.557,
+   "to": "paco",
    "bubble": {
-    "text": "¡SU COCHE!",
-    "over": "mari"
+    "text": "¡EL PRIMERO!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Y su mujer, no ha venido?",
+   "at": 32.884,
+   "dur": 1.338,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Sí, hoy. Pero la han mandado al final de la cola.",
+   "at": 34.402,
+   "dur": 2.191,
+   "to": "lola",
+   "bubble": {
+    "text": "¡AL FINAL!",
+    "over": "lola"
    },
    "react": [
-    "lola",
-    "pepe"
+    "paco",
+    "lola"
    ]
   }
  ],
  "outro": {
-  "text": "¿Izquierda, medio o derecha? ¿Dónde está el coche?",
-  "at": 38.248
+  "text": "¿Tú te habrías puesto a la cola sin preguntar?",
+  "at": 36.973
  },
- "duration": 42.15
+ "duration": 40.63
 }
