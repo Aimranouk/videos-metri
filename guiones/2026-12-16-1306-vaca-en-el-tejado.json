@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Hay una VACA en el tejado… y NADIE sabe cómo ha subido 🐄",
+  "mood": "manana",
+  "barrio": "tejados-pueblo",
+  "cast": ["toni", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Hay una vaca en un tejado. Y nadie en el pueblo sabe cómo ha subido."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... no te gires. Tienes una vaca detrás.", "bubble": "¡UNA VACA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "Es Margarita, la de Cosme. Habrá subido por la escalera."},
+    {"who": "carmen", "to": "rosi", "text": "¿Qué escalera? Si la casa no tiene. Yo digo que saltó.", "bubble": "¡SALTÓ!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "Pues la panadera dice que vuela. De noche. Y bajito."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "He mirado las fotos viejas del pueblo. La vaca ya estaba ahí."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Lo que no estaba era la casa!!", "bubble": "¡LA CASA!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "La vaca nunca subió. Le hicieron la casa debajo."},
+    {"who": "toni", "to": "rosi", "text": "¿Debajo? ¿Y no era más fácil apartarla?"},
+    {"who": "rosi", "to": "toni", "text": "Cosme se lo pidió tres veces. Y ella dijo que mu.", "bubble": "¡MUUU!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "Pues espabila, Toni. El albañil lleva un rato midiéndote a ti."}
+  ],
+  "outro": "¿Tú habrías movido la vaca o la casa?"
+}
