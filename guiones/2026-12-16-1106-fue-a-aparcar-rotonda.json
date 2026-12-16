@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Bajó a APARCAR el coche… y lleva 3 DÍAS dando vueltas 🚗",
+  "mood": "noche",
+  "barrio": "la-rotonda",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Este hombre bajó a aparcar el coche. Y de eso hace ya tres días."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el coche azul. Otra vuelta a la rotonda. Van mil doscientas.", "bubble": "¡MIL!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Es Ernesto, el del quinto. Será que no encuentra sitio."},
+    {"who": "mari", "to": "lola", "text": "¿Sitio? Su mujer le pasa la cena por la ventanilla. En marcha.", "bubble": "¡EN MARCHA!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "A mí me han dicho que le persiguen."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Pues ayer se afeitó en el ceda el paso. Yo lo vi."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Pero si tiene cuatro plazas libres en la puerta!!", "bubble": "¡CUATRO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "No buscaba sitio. Se estaba escondiendo."},
+    {"who": "lola", "to": "mari", "text": "¿Escondiendo? ¿De quién?"},
+    {"who": "mari", "to": "lola", "text": "De su cuñado. Vino a enseñarles las fotos del viaje. Cuatro mil.", "bubble": "¡4.000 FOTOS!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Pero si el cuñado se fue el lunes, con la maleta."},
+    {"who": "mari", "to": "paco", "text": "Ya. Pero su mujer no piensa decírselo. Dice que nunca ha dormido mejor."}
+  ],
+  "outro": "¿Tú se lo dirías o le dejas dando vueltas?"
+}
