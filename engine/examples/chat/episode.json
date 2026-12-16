@@ -1,5 +1,5 @@
 {
- "title": "La yaya está en una discoteca cada jueves a las 3:00 🪩",
+ "title": "Hay un PINGÜINO de más en el zoo… y mide 1,80 🐧",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, tres y cuarenta de la madrugada. Sandra mira la ubicación de la yaya. Y se le cae el móvil.",
+   "text": "En este zoo hay veintidós pingüinos. Hoy han contado veintitrés.",
    "at": 0.35,
-   "dur": 5.305
+   "dur": 3.604
   },
   {
-   "who": "Sandra",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "¿Por qué la yaya está ahora mismo en una discoteca del polígono?",
-   "at": 6.385,
-   "dur": 3.341,
+   "text": "Fabián, sobra uno. Lo he contado cuatro veces.",
+   "at": 4.684,
+   "dur": 2.498
+  },
+  {
+   "who": "Fabián",
+   "mode": "normal",
+   "text": "Será una cría. ¿Es pequeñito?",
+   "at": 7.913,
+   "dur": 1.728
+  },
+  {
+   "who": "Nerea",
+   "mode": "normal",
+   "text": "Mide uno ochenta. Y lleva zapatos.",
+   "at": 10.37,
+   "dur": 1.942,
    "react": [
-    "Óscar"
+    "Fabián"
    ]
   },
   {
-   "who": "Óscar",
-   "mode": "normal",
-   "text": "Se le habrá vuelto loco el móvil. La yaya a las diez ya está dormida.",
-   "at": 10.457,
-   "dur": 3.703
-  },
-  {
-   "who": "Tía Fefa",
-   "mode": "normal",
-   "text": "El jueves pasado, igual. Y el anterior. Siempre de tres a seis.",
-   "at": 14.89,
-   "dur": 3.452
-  },
-  {
-   "who": "Sandra",
-   "mode": "normal",
-   "text": "Y los viernes compra pilas. Muchísimas pilas. Y gafas de sol.",
-   "at": 19.072,
-   "dur": 3.298
-  },
-  {
-   "who": "Óscar",
+   "who": "Fabián",
    "mode": "deleted",
-   "text": "¿Y si tiene un novio portero de discoteca?",
-   "at": 23.1,
-   "dur": 2.141
+   "text": "Llevo una semana dándole sardinas.",
+   "at": 13.042,
+   "dur": 2.125
   },
   {
-   "who": "Tía Fefa",
+   "who": "Nerea",
    "mode": "shout",
-   "text": "¡¡QUE LA YAYA LLEVA UNA VIDA SECRETA EN EL POLÍGONO!!",
-   "at": 26.12,
-   "dur": 2.603
+   "text": "¡¡Ha levantado un ala y se han callado TODOS a la vez!!",
+   "at": 16.047,
+   "dur": 2.602,
+   "react": [
+    "Fabián"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las cuatro, Óscar entra en la discoteca. Y manda una foto.",
-   "at": 28.903,
-   "dur": 3.179
+   "text": "Nerea le pasa el móvil al pingüino número veintitrés.",
+   "at": 18.829,
+   "dur": 3.133
   },
   {
-   "who": "Óscar",
+   "who": "Don Leandro",
    "mode": "normal",
-   "text": "Está en la cabina. Con cascos. Y la gente grita su nombre.",
-   "at": 32.812,
-   "dur": 3.117
+   "text": "Buenas tardes. No soy un pingüino. Soy director de orquesta.",
+   "at": 22.692,
+   "dur": 3.427,
+   "react": [
+    "Nerea",
+    "Fabián"
+   ]
   },
   {
-   "who": "Sandra",
+   "who": "Fabián",
    "mode": "normal",
-   "text": "¿Que la yaya pincha música? ¿Nuestra yaya?",
-   "at": 36.659,
-   "dur": 2.204
+   "text": "¿Y qué hace usted ahí dentro, con el frac?",
+   "at": 26.85,
+   "dur": 2.212
   },
   {
-   "who": "Óscar",
+   "who": "Don Leandro",
    "mode": "normal",
-   "text": "La llaman la Yaya Bum. Llena cada jueves. Las pilas son del audífono.",
-   "at": 39.593,
+   "text": "Ensayar. Estos me miran cuando muevo la batuta. Mis músicos, no.",
+   "at": 29.791,
    "dur": 3.737
   },
   {
-   "who": "Tía Fefa",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Ya le he pedido que pinche en mi boda. Dice que no somos su público.",
-   "at": 44.06,
-   "dur": 3.584
+   "text": "¿Y las sardinas? ¿Se las comía?",
+   "at": 34.259,
+   "dur": 1.603
+  },
+  {
+   "who": "Don Leandro",
+   "mode": "normal",
+   "text": "Por educación. Pero el sábado hay concierto. Necesito veintidós pajaritas.",
+   "at": 36.592,
+   "dur": 4.634
   }
  ],
  "outro": {
-  "text": "¿Qué secreto tiene la abuela de tu familia?",
-  "at": 48.024
+  "text": "¿Tú irías a un concierto de pingüinos?",
+  "at": 41.606
  },
- "duration": 51.65,
- "group": "Los Nietos de la Yaya 👵",
- "theme": "menta",
+ "duration": 44.94,
+ "group": "Zoo · Cuidadores 🐧",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Sandra",
+   "name": "Nerea",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Óscar",
+   "name": "Fabián",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Tía Fefa",
-   "color": "#8a4fd8",
-   "voz": "mujer"
+   "name": "Don Leandro",
+   "color": "#1f8f6a",
+   "voz": "abuelo"
   }
  ]
 }
