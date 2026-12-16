@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Una familia CENA cada noche en la tienda de muebles… CERRADA 🛋️",
+  "group": "Muebles Cerezo · Noche 🛋️",
+  "theme": "chicle",
+  "members": [
+    {"name": "Rocío", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Samu", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Braulio", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, una familia cena en esta tienda de muebles. Y está cerrada."},
+    {"who": "Samu", "text": "Rocío, han vuelto. Están en el salón de la exposición. Hoy hay lentejas."},
+    {"who": "Rocío", "text": "¿Lentejas? ¡Si esa cocina es de cartón!", "react": ["Samu"]},
+    {"who": "Samu", "text": "Las traen en táper. Y el niño hace los deberes en el escritorio de oferta."},
+    {"who": "Samu", "mode": "deleted", "text": "A mí me han puesto un plato. Estaban buenísimas."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¡SAMU, QUE HAN COLGADO SUS FOTOS EN LA PARED!!", "react": ["Samu"]},
+    {"who": "narrador", "text": "Entonces escribe el dueño de la tienda."},
+    {"who": "Don Braulio", "text": "Tranquilos. Son mi mujer, mi hija y mi nieto.", "react": ["Rocío", "Samu"]},
+    {"who": "Don Braulio", "text": "Dicen que nunca ceno en casa. Así que me han traído la casa aquí."},
+    {"who": "Rocío", "text": "Ay, qué bonito. ¿Y la abuela que duerme en el sofá?"},
+    {"who": "Don Braulio", "text": "¿Qué abuela?", "react": ["Rocío"]},
+    {"who": "Samu", "text": "La del sofá de tres plazas. Dice que ella venía incluida."}
+  ],
+  "outro": "¿Tú te llevarías el sofá con la abuela?"
+}
