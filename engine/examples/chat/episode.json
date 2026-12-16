@@ -1,5 +1,5 @@
 {
- "title": "Hay un PINGÜINO de más en el zoo… y mide 1,80 🐧",
+ "title": "Ha visto la MISMA peli 41 veces… y SIEMPRE se va en el minuto 12 🎬",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En este zoo hay veintidós pingüinos. Hoy han contado veintitrés.",
+   "text": "Ha visto esta película cuarenta y una veces. Siempre se va en el minuto doce.",
    "at": 0.35,
-   "dur": 3.604
+   "dur": 4.267
   },
   {
-   "who": "Nerea",
+   "who": "Vero",
    "mode": "normal",
-   "text": "Fabián, sobra uno. Lo he contado cuatro veces.",
-   "at": 4.684,
-   "dur": 2.498
+   "text": "Nando, ya está aquí. Con traje y una señora.",
+   "at": 5.347,
+   "dur": 2.361
   },
   {
-   "who": "Fabián",
+   "who": "Nando",
    "mode": "normal",
-   "text": "Será una cría. ¿Es pequeñito?",
-   "at": 7.913,
-   "dur": 1.728
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Mide uno ochenta. Y lleva zapatos.",
-   "at": 10.37,
-   "dur": 1.942,
+   "text": "Es un espía. Le pasan un mensaje.",
+   "at": 8.437,
+   "dur": 1.919,
    "react": [
-    "Fabián"
+    "Vero"
    ]
   },
   {
-   "who": "Fabián",
-   "mode": "deleted",
-   "text": "Llevo una semana dándole sardinas.",
-   "at": 13.042,
-   "dur": 2.125
+   "who": "Vero",
+   "mode": "normal",
+   "text": "Pues la señora llora. Y él le tapa los ojos.",
+   "at": 11.086,
+   "dur": 2.338
   },
   {
-   "who": "Nerea",
+   "who": "Nando",
+   "mode": "normal",
+   "text": "Entro. Minuto once... Sale un camarero...",
+   "at": 14.154,
+   "dur": 2.168
+  },
+  {
+   "who": "Nando",
    "mode": "shout",
-   "text": "¡¡Ha levantado un ala y se han callado TODOS a la vez!!",
-   "at": 16.047,
-   "dur": 2.602,
+   "text": "¡¡VERO, QUE EL CAMARERO ES ÉL!!",
+   "at": 17.202,
+   "dur": 1.431,
    "react": [
-    "Fabián"
+    "Vero"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nerea le pasa el móvil al pingüino número veintitrés.",
-   "at": 18.829,
-   "dur": 3.133
+   "text": "Y entonces, él entra en el grupo.",
+   "at": 18.813,
+   "dur": 1.877
   },
   {
-   "who": "Don Leandro",
+   "who": "Don Eugenio",
    "mode": "normal",
-   "text": "Buenas tardes. No soy un pingüino. Soy director de orquesta.",
-   "at": 22.692,
-   "dur": 3.427,
+   "text": "Salgo cuatro segundos. Llevo una sopa.",
+   "at": 21.42,
+   "dur": 2.374
+  },
+  {
+   "who": "Vero",
+   "mode": "normal",
+   "text": "¿Y por qué no se queda al final?",
+   "at": 24.525,
+   "dur": 1.558
+  },
+  {
+   "who": "Don Eugenio",
+   "mode": "normal",
+   "text": "Porque en el minuto trece me caigo por la escalera.",
+   "at": 26.813,
+   "dur": 2.995,
    "react": [
-    "Nerea",
-    "Fabián"
+    "Nando"
    ]
   },
   {
-   "who": "Fabián",
+   "who": "Don Eugenio",
    "mode": "normal",
-   "text": "¿Y qué hace usted ahí dentro, con el frac?",
-   "at": 26.85,
-   "dur": 2.212
-  },
-  {
-   "who": "Don Leandro",
-   "mode": "normal",
-   "text": "Ensayar. Estos me miran cuando muevo la batuta. Mis músicos, no.",
-   "at": 29.791,
-   "dur": 3.737
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "¿Y las sardinas? ¿Se las comía?",
-   "at": 34.259,
-   "dur": 1.603
-  },
-  {
-   "who": "Don Leandro",
-   "mode": "normal",
-   "text": "Por educación. Pero el sábado hay concierto. Necesito veintidós pajaritas.",
-   "at": 36.592,
-   "dur": 4.634
+   "text": "Y la señora es mi madre. Cree que sigo trabajando allí.",
+   "at": 30.538,
+   "dur": 3.425
   }
  ],
  "outro": {
-  "text": "¿Tú irías a un concierto de pingüinos?",
-  "at": 41.606
+  "text": "¿Tú le contarías a su madre lo del minuto trece?",
+  "at": 34.343
  },
- "duration": 44.94,
- "group": "Zoo · Cuidadores 🐧",
- "theme": "cielo",
+ "duration": 38.3,
+ "group": "Cine Mirador · Sala 2 🍿",
+ "theme": "noche",
  "members": [
   {
-   "name": "Nerea",
+   "name": "Vero",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Fabián",
+   "name": "Nando",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "chico"
   },
   {
-   "name": "Don Leandro",
+   "name": "Don Eugenio",
    "color": "#1f8f6a",
    "voz": "abuelo"
   }
