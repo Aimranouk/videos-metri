@@ -1,0 +1,24 @@
+{
+  "format": "chat",
+  "title": "Espera a GUSTAVO en el aeropuerto desde hace 11 meses… ¿quién es? ✈️",
+  "group": "Aeropuerto · Llegadas ✈️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Sonia", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Honorio", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Este señor lleva once meses en el aeropuerto esperando a Gustavo."},
+    {"who": "Iker", "text": "Sonia, ha vuelto. Mismo cartel, misma puerta. Y Gustavo no sale."},
+    {"who": "Sonia", "text": "He mirado las listas. No ha volado ni un Gustavo."},
+    {"who": "Iker", "mode": "shout", "text": "¡¡GUSTAVO NO EXISTE!!", "react": ["Sonia"]},
+    {"who": "narrador", "text": "Sonia mete al señor del cartel en el grupo."},
+    {"who": "Honorio", "text": "Es el primo de mi mujer. Me mandó a recogerlo en enero."},
+    {"who": "Honorio", "text": "Me dormí en el banco. Y a ver quién vuelve a casa sin él.", "react": ["Sonia"]},
+    {"who": "Sonia", "text": "Honorio... Gustavo llegó en tren. Vive en su casa."},
+    {"who": "Honorio", "text": "¿Once meses en mi sillón?", "react": ["Iker"]},
+    {"who": "Iker", "text": "Sí. Y mañana viene él a buscarle. Ya tiene el cartel: Honorio."}
+  ],
+  "outro": "¿Tú habrías vuelto a casa sin Gustavo?"
+}
