@@ -1,5 +1,5 @@
 {
- "title": "Hay una COLA de 40 personas cada mañana… y NADIE sabe para qué 🧍",
+ "title": "Este banco se MUEVE un metro cada mañana… y va a por alguien 🪑",
  "subtitle": null,
  "mood": "manana",
  "handle": null,
@@ -9,163 +9,131 @@
   "mari"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuarenta personas hacen cola en esta alameda. Y nadie sabe para qué.",
+   "text": "Este banco del parque se mueve un metro cada mañana. Él solo.",
    "at": 0.35,
-   "dur": 3.776
+   "dur": 3.392
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Paco... ayer estaba junto a la farola. Hoy, no.",
+   "at": 4.272,
+   "dur": 2.276,
+   "to": "paco",
+   "bubble": {
+    "text": "¡SE MUEVE!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Es Anselmo, el jubilado. Lo empuja cuando no mira nadie.",
+   "at": 6.728,
+   "dur": 3.17,
+   "to": "lola"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Y adónde va ese hombre con un banco?",
+   "at": 10.078,
+   "dur": 1.928,
+   "to": "paco",
+   "bubble": {
+    "text": "¿ADÓNDE?",
+    "over": "paco"
+   }
   },
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Lola... llevan desde las seis. Y al final de la cola no hay nada.",
-   "at": 4.656,
-   "dur": 3.135,
-   "to": "lola",
+   "text": "Al banco de enfrente. Al de Remedios. Le da vergüenza ir de golpe.",
+   "at": 12.537,
+   "dur": 3.439,
+   "to": "mari",
    "bubble": {
-    "text": "¡NO HAY NADA!",
-    "over": "lola"
+    "text": "¡AMOR!",
+    "over": "mari"
    },
    "react": [
+    "mari",
     "lola"
    ]
   },
   {
    "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, que dicen que regalan jamones. Uno por persona.",
-   "at": 8.321,
-   "dur": 2.896,
-   "to": "mari",
-   "bubble": {
-    "text": "¡JAMONES!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
    "mode": "normal",
-   "text": "A mí me han dicho pisos. Con trastero.",
-   "at": 11.397,
-   "dur": 1.785,
+   "text": "¡Qué bonito! Pues ya casi habrá llegado, ¿no?",
+   "at": 16.156,
+   "dur": 2.127,
    "to": "paco"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Pues uno ya vende su sitio. Por ochenta euros.",
-   "at": 13.363,
-   "dur": 2.607,
-   "to": "mari",
+   "text": "Qué va. Lleva ocho meses. Y sigue igual de lejos.",
+   "at": 18.463,
+   "dur": 2.49,
+   "to": "lola"
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Porque Remedios también mueve el suyo... para el otro lado!!",
+   "at": 21.283,
+   "dur": 2.643,
    "bubble": {
-    "text": "¡80 EUROS!",
+    "text": "¡HUYE!",
     "over": "mari"
    },
    "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Que se acaba el mundo y están repartiendo los asientos!!",
-   "at": 16.299,
-   "dur": 2.715,
-   "bubble": {
-    "text": "¡EL FIN!",
-    "over": "lola"
-   },
-   "react": [
     "paco",
-    "mari"
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Mari vuela hasta el primero de la cola. Y vuelve pálida.",
-   "at": 19.195,
-   "dur": 3.627
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Es Hilario. Se paró el lunes a esperar a su mujer.",
-   "at": 23.002,
-   "dur": 2.421,
-   "to": "lola",
-   "bubble": {
-    "text": "¿HILARIO?",
-    "over": "lola"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Alguien se puso detrás, por si acaso. Y luego otro.",
-   "at": 25.602,
-   "dur": 2.571,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Y por qué no se va a su casa?",
-   "at": 28.353,
-   "dur": 1.613,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Porque va el primero. Y eso no le había pasado nunca.",
-   "at": 30.146,
-   "dur": 2.557,
-   "to": "paco",
-   "bubble": {
-    "text": "¡EL PRIMERO!",
-    "over": "paco"
-   }
+   "text": "Pero Remedios no huía. Lo estaba llevando a un sitio.",
+   "at": 24.105,
+   "dur": 3.007
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "¿Y su mujer, no ha venido?",
-   "at": 32.884,
-   "dur": 1.338,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Sí, hoy. Pero la han mandado al final de la cola.",
-   "at": 34.402,
-   "dur": 2.191,
-   "to": "lola",
+   "text": "¡A su portal! Hoy han llegado. Y ella ha bajado el chocolate con churros.",
+   "at": 27.292,
+   "dur": 3.544,
+   "to": "mari",
    "bubble": {
-    "text": "¡AL FINAL!",
-    "over": "lola"
+    "text": "¡CHURROS!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "lola"
+    "mari"
    ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Muy romántico. Pero yo tenía el nido debajo... y ahora vivo en otro barrio.",
+   "at": 31.016,
+   "dur": 3.774,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías puesto a la cola sin preguntar?",
-  "at": 36.973
+  "text": "¿Tú habrías tardado ocho meses?",
+  "at": 35.17
  },
- "duration": 40.63
+ "duration": 38.38
 }
