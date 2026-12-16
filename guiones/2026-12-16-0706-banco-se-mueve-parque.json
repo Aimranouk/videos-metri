@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Este banco se MUEVE un metro cada mañana… y va a por alguien 🪑",
+  "mood": "manana",
+  "barrio": "el-parque",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Este banco del parque se mueve un metro cada mañana. Él solo."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... ayer estaba junto a la farola. Hoy, no.", "bubble": "¡SE MUEVE!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Es Anselmo, el jubilado. Lo empuja cuando no mira nadie."},
+    {"who": "mari", "to": "paco", "text": "¿Y adónde va ese hombre con un banco?", "bubble": "¿ADÓNDE?"},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Al banco de enfrente. Al de Remedios. Le da vergüenza ir de golpe.", "bubble": "¡AMOR!", "react": ["mari", "lola"]},
+    {"who": "lola", "to": "paco", "text": "¡Qué bonito! Pues ya casi habrá llegado, ¿no?"},
+    {"who": "paco", "to": "lola", "text": "Qué va. Lleva ocho meses. Y sigue igual de lejos."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Porque Remedios también mueve el suyo... para el otro lado!!", "bubble": "¡HUYE!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Pero Remedios no huía. Lo estaba llevando a un sitio."},
+    {"who": "lola", "to": "mari", "text": "¡A su portal! Hoy han llegado. Y ella ha bajado el chocolate con churros.", "bubble": "¡CHURROS!", "react": ["mari"]},
+    {"who": "paco", "to": "lola", "text": "Muy romántico. Pero yo tenía el nido debajo... y ahora vivo en otro barrio."}
+  ],
+  "outro": "¿Tú habrías tardado ocho meses?"
+}
