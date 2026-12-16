@@ -1,0 +1,23 @@
+{
+  "format": "palomas",
+  "title": "Hay una COLA de 40 personas cada mañana… y NADIE sabe para qué 🧍",
+  "mood": "manana",
+  "barrio": "la-alameda",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cuarenta personas hacen cola en esta alameda. Y nadie sabe para qué."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... llevan desde las seis. Y al final de la cola no hay nada.", "bubble": "¡NO HAY NADA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que dicen que regalan jamones. Uno por persona.", "bubble": "¡JAMONES!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "A mí me han dicho pisos. Con trastero."},
+    {"who": "paco", "to": "mari", "text": "Pues uno ya vende su sitio. Por ochenta euros.", "bubble": "¡80 EUROS!", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que se acaba el mundo y están repartiendo los asientos!!", "bubble": "¡EL FIN!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Entonces Mari vuela hasta el primero de la cola. Y vuelve pálida."},
+    {"who": "mari", "to": "lola", "text": "Es Hilario. Se paró el lunes a esperar a su mujer.", "bubble": "¿HILARIO?", "react": ["paco", "lola"]},
+    {"who": "mari", "to": "paco", "text": "Alguien se puso detrás, por si acaso. Y luego otro."},
+    {"who": "paco", "to": "mari", "text": "¿Y por qué no se va a su casa?"},
+    {"who": "mari", "to": "paco", "text": "Porque va el primero. Y eso no le había pasado nunca.", "bubble": "¡EL PRIMERO!"},
+    {"who": "lola", "to": "mari", "text": "¿Y su mujer, no ha venido?"},
+    {"who": "mari", "to": "lola", "text": "Sí, hoy. Pero la han mandado al final de la cola.", "bubble": "¡AL FINAL!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú te habrías puesto a la cola sin preguntar?"
+}
