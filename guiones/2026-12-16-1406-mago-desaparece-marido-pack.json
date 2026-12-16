@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El mago hizo DESAPARECER a su marido el sábado… y NO ha vuelto 🎩",
+  "group": "Cumple de Merche 🎂",
+  "theme": "cielo",
+  "members": [
+    {"name": "Yoli", "color": "#e0457a", "voz": "chica"},
+    {"name": "Merche", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Mago Benito", "color": "#8a4fd0", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "El sábado, un mago hizo desaparecer a un señor. Hoy es miércoles. Y no ha vuelto."},
+    {"who": "Yoli", "text": "Merche, ¿ha aparecido ya tu marido?"},
+    {"who": "Merche", "text": "No. Ha salido una paloma. Pero él, no.", "react": ["Yoli"]},
+    {"who": "Yoli", "text": "¿Y si lo ha mandado a otra dimensión?"},
+    {"who": "Merche", "text": "Pues se ha ido sin la chaqueta."},
+    {"who": "Yoli", "text": "He metido al mago en el grupo. ¡Que dé la cara!"},
+    {"who": "Mago Benito", "text": "Buenas. La señora contrató el pack básico. Solo desaparecer."},
+    {"who": "Yoli", "mode": "shout", "text": "¡¡¿CÓMO QUE VOLVER SE PAGA APARTE?!!", "react": ["Merche"]},
+    {"who": "Mago Benito", "text": "Cuarenta euros. Se lo ofrecí. Y me dijo: déjeme pensarlo."},
+    {"who": "Merche", "mode": "deleted", "text": "Y lo sigo pensando."},
+    {"who": "Mago Benito", "text": "Señora, se lo devuelvo gratis. Lleva cuatro días explicándome mis trucos."}
+  ],
+  "outro": "¿Tú habrías pagado los cuarenta euros?"
+}
