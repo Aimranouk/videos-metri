@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Hay un PINGÜINO de más en el zoo… y mide 1,80 🐧",
+  "group": "Zoo · Cuidadores 🐧",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nerea", "color": "#e0457a", "voz": "chica"},
+    {"name": "Fabián", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Don Leandro", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "En este zoo hay veintidós pingüinos. Hoy han contado veintitrés."},
+    {"who": "Nerea", "text": "Fabián, sobra uno. Lo he contado cuatro veces."},
+    {"who": "Fabián", "text": "Será una cría. ¿Es pequeñito?"},
+    {"who": "Nerea", "text": "Mide uno ochenta. Y lleva zapatos.", "react": ["Fabián"]},
+    {"who": "Fabián", "mode": "deleted", "text": "Llevo una semana dándole sardinas."},
+    {"who": "Nerea", "mode": "shout", "text": "¡¡Ha levantado un ala y se han callado TODOS a la vez!!", "react": ["Fabián"]},
+    {"who": "narrador", "text": "Nerea le pasa el móvil al pingüino número veintitrés."},
+    {"who": "Don Leandro", "text": "Buenas tardes. No soy un pingüino. Soy director de orquesta.", "react": ["Nerea", "Fabián"]},
+    {"who": "Fabián", "text": "¿Y qué hace usted ahí dentro, con el frac?"},
+    {"who": "Don Leandro", "text": "Ensayar. Estos me miran cuando muevo la batuta. Mis músicos, no."},
+    {"who": "Nerea", "text": "¿Y las sardinas? ¿Se las comía?"},
+    {"who": "Don Leandro", "text": "Por educación. Pero el sábado hay concierto. Necesito veintidós pajaritas."}
+  ],
+  "outro": "¿Tú irías a un concierto de pingüinos?"
+}
