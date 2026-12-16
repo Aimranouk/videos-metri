@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Todo un edificio APLAUDE a un balcón VACÍO… cada tarde a las 7 👏",
+  "mood": "atardecer",
+  "barrio": "casco-antiguo",
+  "cast": ["rosi", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, a las siete, todo este edificio aplaude a un balcón vacío."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... ahí no hay nadie. Y la del segundo está llorando.", "bubble": "¡VACÍO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Será por un tenor. Dicen que ahí vivía uno muy famoso."},
+    {"who": "carmen", "to": "pepe", "text": "¿Un tenor? A mí me han dicho que es su fantasma.", "bubble": "¡FANTASMA!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Pues yo me asomé ayer. Y detrás de la cortina... algo rugía.", "bubble": "¡RUGÍA!", "react": ["carmen"]},
+    {"who": "pepe", "to": "rosi", "text": "¿Y a las siete en punto, qué pasa?"},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que Cipriano se despierta de la siesta... y deja de roncar!!", "bubble": "¡RONCABA!", "react": ["rosi", "pepe"]},
+    {"who": "narrador", "text": "No aplaudían a un artista. Aplaudían al silencio."},
+    {"who": "rosi", "to": "carmen", "text": "¿Y él sabe por qué le aplauden?"},
+    {"who": "carmen", "to": "rosi", "text": "Qué va. Cree que es por sus geranios. Hoy ha salido a saludar.", "bubble": "¡BRAVO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "text": "Y está tan emocionado... que mañana hace doble siesta."}
+  ],
+  "outro": "¿Y en tu casa, quién ronca así?"
+}
