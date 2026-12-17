@@ -1,0 +1,21 @@
+{
+  "title": "Un SEMÁFORO en un pueblo sin coches… y lleva 3 días en ROJO 🚦",
+  "mood": "noche",
+  "barrio": "pueblo-blanco",
+  "cast": ["lola", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En este pueblo no hay ni un coche. Y el martes apareció un semáforo."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni... sigue en rojo. Hay quince vecinos esperando para cruzar.", "bubble": "¡EN ROJO!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Eso es que nos ponen una autopista. Por la calle de la fuente."},
+    {"who": "rosi", "to": "lola", "text": "¿Autopista? A mí me han dicho que es para que aparquen los ovnis.", "bubble": "¡OVNIS!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Pues el cura lleva ahí dos días. Ya ha dado misa en la acera."},
+    {"who": "toni", "to": "rosi", "text": "Rosi, tú que ves bien. Acércate a mirar la luz roja."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Pero si la luz roja es un tomate con una linterna!!", "bubble": "¡UN TOMATE!", "react": ["lola", "toni"]},
+    {"who": "narrador", "text": "Lo había plantado Paulina. Justo delante de su bar."},
+    {"who": "lola", "to": "rosi", "text": "¡Qué lista! Tres días sirviendo cafés a los que esperan.", "bubble": "¡NEGOCIO!"},
+    {"who": "toni", "to": "rosi", "text": "¿Y cuándo se pone en verde?"},
+    {"who": "rosi", "to": "toni", "text": "Al cerrar el bar. Quita el tomate y pone un pimiento."},
+    {"who": "toni", "to": "lola", "text": "¿Un pimiento? Ay... Pues hoy no cruza nadie. Me lo acabo de cenar.", "bubble": "¡UPS!", "react": ["lola", "rosi"]}
+  ],
+  "outro": "¿Tú habrías cruzado en rojo?"
+}
