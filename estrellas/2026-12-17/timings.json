@@ -1,0 +1,116 @@
+{
+ "duration": 38.83,
+ "lines": [
+  {
+   "who": "golondrina",
+   "mode": "shout",
+   "text": "¡¡Que van a borrar a Vanesa!!",
+   "gap": 0.12,
+   "at": 0.1,
+   "dur": 1.33
+  },
+  {
+   "who": "narrador",
+   "text": "Brazo derecho de Rober. Aquí, los tatuajes se enteran de todo.",
+   "gap": 0.1,
+   "at": 1.55,
+   "dur": 3.456
+  },
+  {
+   "who": "ancla",
+   "text": "Once años de novios... y le ha dejado con un audio de siete minutos.",
+   "gap": 0.1,
+   "at": 5.106,
+   "dur": 3.906
+  },
+  {
+   "who": "golondrina",
+   "mode": "shout",
+   "text": "¡Eso no es un audio, es un pódcast!",
+   "gap": 0.15,
+   "at": 9.112,
+   "dur": 1.714
+  },
+  {
+   "who": "calavera",
+   "mode": "whisper",
+   "text": "Pues ya hay otra. La oí anoche, cantando en el coche.",
+   "gap": 0.12,
+   "at": 10.977,
+   "dur": 2.944
+  },
+  {
+   "who": "vanesa",
+   "mode": "shout",
+   "text": "¿¡Cómo que otra!? ¡Si yo le dolí tres horas!",
+   "gap": 0.15,
+   "at": 14.041,
+   "dur": 2.105
+  },
+  {
+   "who": "ancla",
+   "text": "A las ex las tapan con un tigre. Ese de ahí... antes era Jennifer.",
+   "gap": 0.25,
+   "at": 16.295,
+   "dur": 3.997
+  },
+  {
+   "who": "tigre",
+   "text": "Miau.",
+   "gap": 0.35,
+   "at": 20.542,
+   "dur": 0.52
+  },
+  {
+   "who": "narrador",
+   "text": "Y entonces... se enciende la aguja.",
+   "gap": 0.35,
+   "at": 21.411,
+   "dur": 1.899
+  },
+  {
+   "who": "vanesa",
+   "mode": "shout",
+   "text": "¡Un tigre no! ¡Por favor, un tigre no!",
+   "gap": 0.2,
+   "at": 23.66,
+   "dur": 1.835
+  },
+  {
+   "who": "calavera",
+   "text": "Espera... que no te tapa. Está escribiendo un dos.",
+   "gap": 0.2,
+   "at": 25.695,
+   "dur": 2.785
+  },
+  {
+   "who": "golondrina",
+   "mode": "shout",
+   "text": "¡¡La nueva también se llama Vanesa!!",
+   "gap": 0.25,
+   "at": 28.68,
+   "dur": 1.834
+  },
+  {
+   "who": "vanesa",
+   "text": "Once años de amor... y ahora soy una saga.",
+   "gap": 0.25,
+   "at": 30.764,
+   "dur": 2.347
+  },
+  {
+   "who": "calavera",
+   "mode": "whisper",
+   "text": "Y ha dejado hueco... para la tres.",
+   "gap": 0.3,
+   "at": 33.361,
+   "dur": 1.934
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú te tatuarías un nombre?",
+   "at": 35.594,
+   "dur": 1.536
+  }
+ ]
+}

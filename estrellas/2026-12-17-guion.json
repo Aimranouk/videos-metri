@@ -1,0 +1,24 @@
+{
+  "title": "¡Van a BORRAR a Vanesa! (lo cuentan los tatuajes)",
+  "slug": "tinta",
+  "voces": { "golondrina": "chica", "ancla": "abuelo", "calavera": "hombre", "vanesa": "mujer", "tigre": "bicho" },
+  "start": 0.1,
+  "cola": 1.5,
+  "lines": [
+    { "who": "golondrina", "mode": "shout", "text": "¡¡Que van a borrar a Vanesa!!", "gap": 0.12 },
+    { "who": "narrador", "text": "Brazo derecho de Rober. Aquí, los tatuajes se enteran de todo.", "gap": 0.1 },
+    { "who": "ancla", "text": "Once años de novios... y le ha dejado con un audio de siete minutos.", "gap": 0.1 },
+    { "who": "golondrina", "mode": "shout", "text": "¡Eso no es un audio, es un pódcast!", "gap": 0.15 },
+    { "who": "calavera", "mode": "whisper", "text": "Pues ya hay otra. La oí anoche, cantando en el coche.", "gap": 0.12 },
+    { "who": "vanesa", "mode": "shout", "text": "¿¡Cómo que otra!? ¡Si yo le dolí tres horas!", "gap": 0.15 },
+    { "who": "ancla", "text": "A las ex las tapan con un tigre. Ese de ahí... antes era Jennifer.", "gap": 0.25 },
+    { "who": "tigre", "text": "Miau.", "gap": 0.35 },
+    { "who": "narrador", "text": "Y entonces... se enciende la aguja.", "gap": 0.35 },
+    { "who": "vanesa", "mode": "shout", "text": "¡Un tigre no! ¡Por favor, un tigre no!", "gap": 0.2 },
+    { "who": "calavera", "text": "Espera... que no te tapa. Está escribiendo un dos.", "gap": 0.2 },
+    { "who": "golondrina", "mode": "shout", "text": "¡¡La nueva también se llama Vanesa!!", "gap": 0.25 },
+    { "who": "vanesa", "text": "Once años de amor... y ahora soy una saga.", "gap": 0.25 },
+    { "who": "calavera", "mode": "whisper", "text": "Y ha dejado hueco... para la tres.", "gap": 0.3 },
+    { "who": "narrador", "text": "¿Tú te tatuarías un nombre?" }
+  ]
+}

@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  tinta: async () => {
+    const { TintaScene } = await import('./tinta/main');
+    return canvas => new TintaScene(canvas);
+  },
   cinta: async () => {
     const { CintaScene } = await import('./cinta/main');
     return canvas => new CintaScene(canvas);
