@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Pasea una SANDÍA en un carrito de bebé… y le canta nanas 🍉",
+  "mood": "atardecer",
+  "barrio": "el-mercado",
+  "cast": ["paco", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mujer pasea una sandía en un carrito de bebé. Y le canta nanas."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... asómate al carrito. Lleva gorrito y todo.", "bubble": "¡UNA SANDÍA!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Pues la pescadera ha dicho que tiene los ojos de su padre."},
+    {"who": "pepe", "to": "paco", "text": "A mí me han contado que el padre es un melón.", "bubble": "¡UN MELÓN!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "text": "Y el sábado la bautizan. Con padrino y peladillas."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Callad, que llega a la frutería. Hay veinte personas esperando..."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que la dejan pasar la primera!!", "bubble": "¡SE CUELA!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "No era locura. Con bebé, en este mercado, no se hace cola."},
+    {"who": "mari", "to": "paco", "text": "Once meses colándose. Y la frutera le regala plátanos para la niña."},
+    {"who": "paco", "to": "pepe", "text": "¿Y el del carrito de al lado? Ese melón calvo también canta mucho."},
+    {"who": "pepe", "to": "paco", "text": "Baja la voz, Paco. Ese sí que es un niño. Y la madre te ha oído.", "bubble": "¡UY!", "react": ["paco"]}
+  ],
+  "outro": "¿Tú qué meterías en el carrito para no hacer cola?"
+}
