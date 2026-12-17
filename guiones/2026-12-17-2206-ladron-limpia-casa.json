@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Un LADRÓN entra cada noche… y deja la casa más LIMPIA 🧽",
+  "group": "Casa Pedraza · Quién friega 🧽",
+  "theme": "chicle",
+  "members": [
+    {"name": "Marga", "color": "#b0356b", "voz": "mujer"},
+    {"name": "Iván", "color": "#2563c9", "voz": "chico"},
+    {"name": "Papá (móvil perdido)", "color": "#a16207", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Un ladrón entra cada noche en esta casa. Y la deja más limpia."},
+    {"who": "Marga", "text": "Iván, ¿has fregado tú la cocina?"},
+    {"who": "Iván", "text": "Mamá, por favor. Que tengo diecinueve años.", "react": ["Marga"]},
+    {"who": "Marga", "text": "Pues ayer, las ventanas. Y hoy, los calcetines por colores."},
+    {"who": "Iván", "text": "Habrá sido papá."},
+    {"who": "Marga", "text": "Tu padre está de pesca desde el domingo. Y no sabe dónde está la fregona."},
+    {"who": "narrador", "text": "De pronto, escribe el móvil que papá perdió en agosto."},
+    {"who": "Papá (móvil perdido)", "text": "Buenas noches. Soy el ladrón. El móvil estaba dentro del sofá."},
+    {"who": "Marga", "mode": "shout", "text": "¡¡¿LLEVA NUEVE NOCHES ROBANDO EN MI CASA?!!", "react": ["Iván"]},
+    {"who": "Papá (móvil perdido)", "text": "Robando, no. ¡Buscando! Con este desorden no encuentro nada de valor."},
+    {"who": "Iván", "text": "¿Y ya ha encontrado algo?"},
+    {"who": "Papá (móvil perdido)", "text": "Sí. A su padre. Debajo de la ropa de planchar. Pregunta qué hay de cena."}
+  ],
+  "outro": "¿Tú le darías las llaves al ladrón?"
+}
