@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Lleva 3 semanas en la oficina… y NADIE lo ha contratado 😳",
+  "group": "Cuarta planta · SIN la jefa 🤫",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nuria", "color": "#c2410c", "voz": "chica"},
+    {"name": "Óscar", "color": "#6d3fc4", "voz": "hombre"},
+    {"name": "Begoña (jefa)", "color": "#0f766e", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "El nuevo lleva tres semanas en la oficina. Y nadie lo ha contratado."},
+    {"who": "Nuria", "text": "Óscar, he mirado la lista. Ese chico no existe."},
+    {"who": "Óscar", "text": "¿Cómo que no existe? ¡Si ayer me aprobó las vacaciones!"},
+    {"who": "Nuria", "text": "Pues tiene mesa, taza y planta. Y la planta está mejor que la mía."},
+    {"who": "Óscar", "mode": "deleted", "text": "Es un espía. Yo ya le he contado todo."},
+    {"who": "Nuria", "text": "Se lo he preguntado. Dice que entró solo para ir al baño."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¡Y al salir lo metieron en una reunión y lo ASCENDIERON!!", "react": ["Óscar"]},
+    {"who": "narrador", "text": "Y entonces, la jefa se une al grupo."},
+    {"who": "Begoña (jefa)", "text": "A ese chico no me lo toca nadie."},
+    {"who": "Óscar", "text": "Pero jefa, ¡que no trabaja aquí!"},
+    {"who": "Begoña (jefa)", "text": "Yo tampoco. Vine a arreglar el aire acondicionado. Hace quince años."},
+    {"who": "Nuria", "text": "¡Por eso aquí siempre hace frío!"}
+  ],
+  "outro": "¿Y a ti, quién te contrató?"
+}
