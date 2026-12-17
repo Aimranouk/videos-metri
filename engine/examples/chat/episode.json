@@ -1,5 +1,5 @@
 {
- "title": "El mago hizo DESAPARECER a su marido el sábado… y NO ha vuelto 🎩",
+ "title": "Alguien ARRANCA el final de TODAS las novelas… y lo COBRA 📚",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,108 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El sábado, un mago hizo desaparecer a un señor. Hoy es miércoles. Y no ha vuelto.",
+   "text": "En esta biblioteca, a todas las novelas de misterio les falta la última página.",
    "at": 0.35,
-   "dur": 4.306
+   "dur": 4.373
   },
   {
-   "who": "Yoli",
+   "who": "Pilar",
    "mode": "normal",
-   "text": "Merche, ¿ha aparecido ya tu marido?",
-   "at": 5.386,
-   "dur": 1.905
+   "text": "Hugo, otra más. Ya van ochenta y seis novelas sin final.",
+   "at": 5.453,
+   "dur": 3.221
   },
   {
-   "who": "Merche",
+   "who": "Hugo",
    "mode": "normal",
-   "text": "No. Ha salido una paloma. Pero él, no.",
-   "at": 8.021,
-   "dur": 1.96,
+   "text": "¿Y quién es el asesino?",
+   "at": 9.405,
+   "dur": 1.309
+  },
+  {
+   "who": "Pilar",
+   "mode": "normal",
+   "text": "¡Pues eso! ¡Que no lo sabe nadie!",
+   "at": 11.444,
+   "dur": 1.741,
    "react": [
-    "Yoli"
+    "Hugo"
    ]
   },
   {
-   "who": "Yoli",
-   "mode": "normal",
-   "text": "¿Y si lo ha mandado a otra dimensión?",
-   "at": 10.711,
-   "dur": 1.892
-  },
-  {
-   "who": "Merche",
-   "mode": "normal",
-   "text": "Pues se ha ido sin la chaqueta.",
-   "at": 13.333,
-   "dur": 1.579
-  },
-  {
-   "who": "Yoli",
-   "mode": "normal",
-   "text": "He metido al mago en el grupo. ¡Que dé la cara!",
-   "at": 15.642,
-   "dur": 2.249
-  },
-  {
-   "who": "Mago Benito",
-   "mode": "normal",
-   "text": "Buenas. La señora contrató el pack básico. Solo desaparecer.",
-   "at": 18.62,
-   "dur": 3.692
-  },
-  {
-   "who": "Yoli",
-   "mode": "shout",
-   "text": "¡¡¿CÓMO QUE VOLVER SE PAGA APARTE?!!",
-   "at": 23.192,
-   "dur": 1.673,
-   "react": [
-    "Merche"
-   ]
-  },
-  {
-   "who": "Mago Benito",
-   "mode": "normal",
-   "text": "Cuarenta euros. Se lo ofrecí. Y me dijo: déjeme pensarlo.",
-   "at": 25.595,
-   "dur": 3.585
-  },
-  {
-   "who": "Merche",
+   "who": "Hugo",
    "mode": "deleted",
-   "text": "Y lo sigo pensando.",
-   "at": 29.911,
-   "dur": 1.216
+   "text": "El mayordomo. Siempre es el mayordomo.",
+   "at": 13.915,
+   "dur": 2.116
   },
   {
-   "who": "Mago Benito",
+   "who": "Pilar",
    "mode": "normal",
-   "text": "Señora, se lo devuelvo gratis. Lleva cuatro días explicándome mis trucos.",
-   "at": 31.857,
-   "dur": 4.546
+   "text": "Espera, hay una nota: «Si quiere saber el final, llame al tercero B».",
+   "at": 16.761,
+   "dur": 3.669
+  },
+  {
+   "who": "Hugo",
+   "mode": "normal",
+   "text": "He llamado. Abre un señor con un delantal. Y pide una tortilla.",
+   "at": 21.16,
+   "dur": 3.32
+  },
+  {
+   "who": "Pilar",
+   "mode": "shout",
+   "text": "¡¡¿COBRA LOS FINALES EN TORTILLAS?!!",
+   "at": 25.36,
+   "dur": 1.707,
+   "react": [
+    "Hugo"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Y entonces escribe Don Evaristo, el socio más antiguo.",
+   "at": 27.247,
+   "dur": 3.328
+  },
+  {
+   "who": "Don Evaristo",
+   "mode": "normal",
+   "text": "Con cebolla, digo el asesino. Sin cebolla, solo una pista.",
+   "at": 31.305,
+   "dur": 3.67
+  },
+  {
+   "who": "Pilar",
+   "mode": "normal",
+   "text": "¡Devuelva las páginas ahora mismo!",
+   "at": 35.705,
+   "dur": 1.941
+  },
+  {
+   "who": "Don Evaristo",
+   "mode": "normal",
+   "text": "Imposible. Se me han mezclado con las recetas de mi mujer.",
+   "at": 38.376,
+   "dur": 3.379
+  },
+  {
+   "who": "Hugo",
+   "mode": "normal",
+   "text": "¡Por eso me dijo que a la condesa la mataron a fuego lento!",
+   "at": 42.485,
+   "dur": 3.145
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pagado los cuarenta euros?",
-  "at": 36.783
+  "text": "¿Tú con cebolla o sin cebolla?",
+  "at": 46.01
  },
- "duration": 40.12,
- "group": "Cumple de Merche 🎂",
- "theme": "cielo",
+ "duration": 48.96,
+ "group": "Biblioteca · Turno de tarde 📚",
+ "theme": "noche",
  "members": [
   {
-   "name": "Yoli",
-   "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Merche",
-   "color": "#1f8f6a",
+   "name": "Pilar",
+   "color": "#c0417a",
    "voz": "mujer"
   },
   {
-   "name": "Mago Benito",
-   "color": "#8a4fd0",
+   "name": "Hugo",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Don Evaristo",
+   "color": "#b45309",
    "voz": "abuelo"
   }
  ]
