@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Sube la cuesta DE ESPALDAS cada mañana… y NADIE sabe por qué 🧀",
+  "mood": "manana",
+  "barrio": "la-cuesta",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, este señor sube la cuesta de espaldas. Y nadie sabe por qué."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... ahí viene otra vez. Marcha atrás y con la fiambrera.", "bubble": "¡MARCHA ATRÁS!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Eso es una promesa. Al santo de los cangrejos."},
+    {"who": "mari", "to": "lola", "text": "A mí me han dicho que le sigue alguien. Y que no le quita ojo.", "bubble": "¿QUIÉN?", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Pues es Clemente, el vigilante nocturno de la quesería. Y la jefa le dice adiós."},
+    {"who": "mari", "to": "paco", "mode": "shout", "text": "¡¡Porque de espaldas parece que se va... y está LLEGANDO!!", "bubble": "¡QUÉ MORRO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Clemente duerme toda la noche en su cama. Y a las ocho finge que sale del turno."},
+    {"who": "lola", "to": "mari", "text": "¿Y la jefa no ha notado nada raro?"},
+    {"who": "mari", "to": "lola", "text": "Solo una cosa. Que cuanto más se aleja, más grande lo ve.", "bubble": "¡MÁS GRANDE!"},
+    {"who": "paco", "to": "mari", "text": "Entonces, ¿quién vigila los quesos por la noche?"},
+    {"who": "mari", "to": "paco", "text": "Nadie. Ayer un ladrón salió de espaldas con veinte. Y la jefa le dio las gracias por traerlos.", "bubble": "¡GRACIAS!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú de qué trabajo saldrías de espaldas?"
+}
