@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Esta tienda CIERRA MAÑANA… desde hace 19 años ☂️",
+  "mood": "atardecer",
+  "barrio": "calle-mayor",
+  "cast": ["rosi", "pepe", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Esta tienda cierra mañana. Lo pone en el cartel. Desde hace diecinueve años."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... la paragüería de Casimiro. Que mañana cierra.", "bubble": "¿OTRA VEZ?", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Pobre hombre. Yo ya he ido a siete despedidas."},
+    {"who": "paco", "to": "pepe", "text": "Y mi prima lloró en todas. Tiene once paraguas y vive en un túnel.", "bubble": "¡ONCE!"},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Pues cada tarde viene un señor con un maletín vacío. Lee el cartel y se va."},
+    {"who": "pepe", "to": "rosi", "text": "¿Un maletín? Eso es un espía. O un cliente muy indeciso."},
+    {"who": "rosi", "to": "pepe", "mode": "shout", "text": "¡¡Es el CASERO!! ¡¡Y lleva diecinueve años sin cobrar!!", "bubble": "¡SIN COBRAR!", "react": ["pepe", "paco"]},
+    {"who": "narrador", "text": "Lo dice el contrato: Casimiro paga todo el alquiler el día que cierre."},
+    {"who": "paco", "to": "rosi", "text": "Y como siempre cierra mañana...", "bubble": "¡QUÉ LISTO!"},
+    {"who": "pepe", "to": "rosi", "text": "Pero hoy el casero ha entrado hecho una furia. ¿Qué ha pasado?"},
+    {"who": "rosi", "to": "pepe", "text": "Que ha salido con tres paraguas. Por si mañana cierra.", "bubble": "¡HA PICADO!", "react": ["pepe", "paco"]}
+  ],
+  "outro": "¿Qué tienda de tu barrio lleva años cerrando?"
+}
