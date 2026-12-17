@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Cada noche sube a un taxi y dice: «¡SIGA A ESE COCHE!» 🚕",
+  "group": "Radio Taxi · Turno de noche 🚕",
+  "theme": "menta",
+  "members": [
+    {"name": "Charo", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Toñín", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Amadeo", "color": "#b5651d", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, este señor sube a un taxi y grita: ¡siga a ese coche!"},
+    {"who": "Toñín", "text": "Charo, lo llevo otra vez detrás. Gabardina, sombrero y prismáticos."},
+    {"who": "Charo", "text": "Ese es detective. O un marido celoso."},
+    {"who": "Toñín", "text": "Pues siempre es el mismo coche. Y dentro va una mujer con peluca."},
+    {"who": "Charo", "mode": "deleted", "text": "Yo creo que es una espía. Y que tú no sales de esta."},
+    {"who": "Toñín", "mode": "shout", "text": "¡¡Charo, que el coche de delante TAMBIÉN es un taxi nuestro!!", "react": ["Charo"]},
+    {"who": "narrador", "text": "Y entonces, el señor de la gabardina entra en el grupo."},
+    {"who": "Don Amadeo", "text": "Buenas noches. La de la peluca es mi mujer. Jugamos al pillapilla."},
+    {"who": "Charo", "text": "¿Al pillapilla? ¿En taxi?"},
+    {"who": "Don Amadeo", "text": "Es que tenemos ochenta años. Corriendo nos cansamos."},
+    {"who": "Toñín", "text": "¿Y quién va ganando, don Amadeo?"},
+    {"who": "Don Amadeo", "text": "Vosotros, hijo. Llevamos novecientos euros. Y mañana toca el escondite."}
+  ],
+  "outro": "¿Tú a quién perseguirías en taxi?"
+}
