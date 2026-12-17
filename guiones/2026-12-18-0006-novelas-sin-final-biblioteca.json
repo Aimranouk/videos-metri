@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Alguien ARRANCA el final de TODAS las novelas… y lo COBRA 📚",
+  "group": "Biblioteca · Turno de tarde 📚",
+  "theme": "noche",
+  "members": [
+    {"name": "Pilar", "color": "#c0417a", "voz": "mujer"},
+    {"name": "Hugo", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Evaristo", "color": "#b45309", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "En esta biblioteca, a todas las novelas de misterio les falta la última página."},
+    {"who": "Pilar", "text": "Hugo, otra más. Ya van ochenta y seis novelas sin final."},
+    {"who": "Hugo", "text": "¿Y quién es el asesino?"},
+    {"who": "Pilar", "text": "¡Pues eso! ¡Que no lo sabe nadie!", "react": ["Hugo"]},
+    {"who": "Hugo", "mode": "deleted", "text": "El mayordomo. Siempre es el mayordomo."},
+    {"who": "Pilar", "text": "Espera, hay una nota: «Si quiere saber el final, llame al tercero B»."},
+    {"who": "Hugo", "text": "He llamado. Abre un señor con un delantal. Y pide una tortilla."},
+    {"who": "Pilar", "mode": "shout", "text": "¡¡¿COBRA LOS FINALES EN TORTILLAS?!!", "react": ["Hugo"]},
+    {"who": "narrador", "text": "Y entonces escribe Don Evaristo, el socio más antiguo."},
+    {"who": "Don Evaristo", "text": "Con cebolla, digo el asesino. Sin cebolla, solo una pista."},
+    {"who": "Pilar", "text": "¡Devuelva las páginas ahora mismo!"},
+    {"who": "Don Evaristo", "text": "Imposible. Se me han mezclado con las recetas de mi mujer."},
+    {"who": "Hugo", "text": "¡Por eso me dijo que a la condesa la mataron a fuego lento!"}
+  ],
+  "outro": "¿Tú con cebolla o sin cebolla?"
+}
