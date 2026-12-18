@@ -1,62 +1,62 @@
 {
- "title": "El farero manda mensajes en MORSE cada noche… y NO son de amor 🔦",
+ "title": "Lleva desde AGOSTO tomando el sol en el balcón… y es DICIEMBRE 🏖️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
   "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres noches lleva el farero mandando mensajes secretos con la luz del faro.",
+   "text": "En diciembre no queda nadie en la playa. Bueno… casi nadie.",
    "at": 0.35,
-   "dur": 4.195
+   "dur": 3.243
   },
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Lola... largo, corto, largo. ¡Eso es morse!",
-   "at": 5.075,
-   "dur": 2.17,
-   "to": "lola",
+   "text": "Rosi... el del séptimo C sigue en bañador en el balcón.",
+   "at": 4.123,
+   "dur": 2.708,
+   "to": "rosi",
    "bubble": {
-    "text": "¡MORSE!",
-    "over": "lola"
+    "text": "¡EN BAÑADOR!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari, que el farero está mandando una declaración de amor.",
-   "at": 7.775,
-   "dur": 2.865,
-   "to": "mari",
+   "text": "Toni, que no se ha movido desde agosto. Ni para comer.",
+   "at": 7.361,
+   "dur": 2.891,
+   "to": "toni",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "mari"
+    "text": "¡DESDE AGOSTO!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "¡A la viuda del muelle! Lleva un mes regalándole pescado.",
-   "at": 10.819,
-   "dur": 2.714,
+   "text": "Lo vigilo con mis gafas cada tarde. Ni parpadea, Paco.",
+   "at": 10.431,
+   "dur": 3.142,
    "to": "paco",
    "bubble": {
-    "text": "¡LA VIUDA!",
+    "text": "¡NI PARPADEA!",
     "over": "paco"
    },
    "react": [
@@ -64,108 +64,86 @@
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y la viuda ha puesto una vela en la ventana. ¡Le contesta!",
-   "at": 13.713,
-   "dur": 2.837,
-   "to": "mari",
-   "bubble": {
-    "text": "¡LE CONTESTA!",
-    "over": "mari"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Dicen que se casan el domingo, aquí mismo, en el faro.",
-   "at": 17.081,
-   "dur": 2.766,
-   "to": "mari",
+   "text": "Dicen que su mujer le dijo «vuelvo en verano»… y la espera ahí.",
+   "at": 14.103,
+   "dur": 3.078,
+   "to": "paco",
    "bubble": {
-    "text": "¡BODA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Y nos van a echar del faro para poner las flores!!",
-   "at": 20.177,
-   "dur": 2.237,
-   "bubble": {
-    "text": "¡NOS ECHAN!",
-    "over": "mari"
+    "text": "¡LA ESPERA!",
+    "over": "paco"
    },
    "react": [
     "paco",
-    "lola"
+    "toni"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡Que ese señor se va a quedar ahí hasta el agosto que viene!!",
+   "at": 17.512,
+   "dur": 2.91,
+   "bubble": {
+    "text": "¡ESCÁNDALO!",
+    "over": "paco"
+   },
+   "react": [
+    "rosi",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Mari, que aprendió morse de su abuelo, lee el mensaje entero.",
-   "at": 22.594,
-   "dur": 3.819
+   "text": "Toni vuela al balcón, le da un toquecito con el ala… y el señor se cae plano.",
+   "at": 20.602,
+   "dur": 4.053
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Dice: «Palomas del faro, dejad de hacer caca en la lente».",
-   "at": 26.592,
-   "dur": 2.865,
-   "to": "paco",
+   "text": "¡Es de cartón! Detrás pone: «Piso ocupado. Ladrones, fuera».",
+   "at": 24.835,
+   "dur": 3.019,
+   "to": "rosi",
    "bubble": {
-    "text": "¡¿QUÉ?!",
-    "over": "paco"
+    "text": "¡DE CARTÓN!",
+    "over": "rosi"
    },
    "react": [
     "paco",
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Y la vela de la viuda? ¿Qué le contesta?",
-   "at": 29.637,
-   "dur": 1.944,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "«Ni se te ocurra mandármelas a mí, que tengo ropa tendida».",
-   "at": 31.761,
-   "dur": 2.856,
-   "to": "paco",
+   "text": "Toni… ¿y a quién le contabas tú tus penas cada tarde?",
+   "at": 28.034,
+   "dur": 2.653,
+   "to": "toni",
    "bubble": {
-    "text": "¡NI HABLAR!",
-    "over": "paco"
+    "text": "¡¿A QUIÉN?!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues que se aguanten. Yo sin vistas al mar no hago nada.",
-   "at": 34.797,
-   "dur": 3.026
+   "text": "Pues a él. Y te digo una cosa: escuchaba mejor que tú.",
+   "at": 30.867,
+   "dur": 2.852,
+   "to": "rosi"
   }
  ],
  "outro": {
-  "text": "¿Tú qué le contestarías al farero?",
-  "at": 38.203
+  "text": "¿Tú también le habrías contado tus penas?",
+  "at": 34.1
  },
- "duration": 41.34
+ "duration": 37.53
 }
