@@ -1,145 +1,152 @@
 {
- "title": "Lleva 3 tardes CAVANDO en la playa… y NO dice qué busca 🏖️",
+ "title": "Cada noche aparece un GNOMO nuevo en su jardín… y ya van 31 🧙",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "carmen",
-  "pepe"
+  "toni",
+  "mari",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Diciembre. Chiringuito cerrado. Y Ramón lleva tres tardes cavando en la arena.",
+   "text": "En la urbanización, cada noche aparece un gnomo nuevo en el jardín de Anselmo.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 4.038
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Carmen... Ramón ha enterrado algo. Algo grande.",
-   "at": 4.976,
-   "dur": 2.323,
-   "to": "carmen",
+   "text": "Mari, los he contado. Treinta y un gnomos. Uno por noche.",
+   "at": 4.918,
+   "dur": 3.067,
+   "to": "mari",
    "bubble": {
-    "text": "¡ENTERRADO!",
-    "over": "carmen"
+    "text": "¡31 GNOMOS!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Pepe, dicen que Ramón ha encontrado un cofre pirata.",
-   "at": 7.829,
-   "dur": 3.132,
-   "to": "pepe",
+   "text": "Rosi, Toni dice que Anselmo tiene una secta de gnomos.",
+   "at": 8.515,
+   "dur": 2.666,
+   "to": "rosi",
    "bubble": {
-    "text": "¿UN COFRE?",
-    "over": "pepe"
+    "text": "¡UNA SECTA!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Un cofre lleno de monedas de oro, me han dicho.",
-   "at": 11.141,
-   "dur": 2.612,
-   "to": "lola",
+   "text": "Y que los gnomos le miran por la ventana mientras duerme.",
+   "at": 11.361,
+   "dur": 2.988,
+   "to": "toni",
    "bubble": {
-    "text": "¡ORO!",
-    "over": "lola"
+    "text": "¡LE MIRAN!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Por eso cerró en septiembre. Para cavar tranquilo.",
-   "at": 13.933,
-   "dur": 2.551
+   "text": "Pista número dos: todos miran hacia la casa de la señora Pura.",
+   "at": 14.529,
+   "dur": 3.36
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Ramón es MILLONARIO y se va a vivir a una isla!!",
-   "at": 16.814,
-   "dur": 2.634,
+   "text": "¡¡Anselmo está VIGILANDO a Pura con un ejército de gnomos!!",
+   "at": 18.219,
+   "dur": 2.887,
    "bubble": {
-    "text": "¡MILLONARIO!",
-    "over": "pepe"
+    "text": "¡EJÉRCITO!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "carmen"
+    "toni",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Ramón saca algo de la arena y lo levanta al sol.",
-   "at": 19.628,
-   "dur": 3.26
+   "text": "Esa noche, Toni se esconde detrás de la valla. A las tres, se abre una puerta.",
+   "at": 21.286,
+   "dur": 4.307
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "Eso no es oro. Eso son... unas llaves.",
-   "at": 23.068,
-   "dur": 2.232
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Las llaves del chiringuito. Las perdió el uno de agosto.",
-   "at": 25.48,
-   "dur": 2.819,
-   "to": "pepe",
+   "text": "No es Anselmo. Es Pura. En bata. Con un gnomo en brazos.",
+   "at": 25.773,
+   "dur": 2.813,
    "bubble": {
-    "text": "¡LAS LLAVES!",
-    "over": "pepe"
+    "text": "¡ES PURA!",
+    "over": "toni"
    },
    "react": [
-    "pepe",
-    "carmen"
+    "mari",
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Y cómo abrió todo el verano?",
-   "at": 28.479,
-   "dur": 1.721
+   "text": "¿Pura le deja los gnomos? ¿Por qué?",
+   "at": 28.766,
+   "dur": 1.544
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "No abrió. Sirvió las cañas por la ventanilla. Cuatro meses.",
-   "at": 30.38,
-   "dur": 3.255
+   "text": "Lleva un mes pidiéndole perdón. Un gnomo cada noche.",
+   "at": 30.49,
+   "dur": 2.764
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Normal que nadie lo notara. Las bravas tardaban lo mismo.",
-   "at": 33.814,
-   "dur": 3.453
+   "text": "¿Perdón? ¿Pero qué le hizo?",
+   "at": 33.434,
+   "dur": 1.342,
+   "to": "toni",
+   "bubble": {
+    "text": "¿QUÉ LE HIZO?",
+    "over": "toni"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Regalarle el primer gnomo. Anselmo odia los gnomos.",
+   "at": 34.956,
+   "dur": 2.69
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías dado cuenta de lo de la ventanilla?",
-  "at": 37.647
+  "text": "¿Tú cuántos gnomos aguantarías antes de perdonarla?",
+  "at": 38.026
  },
- "duration": 41.54
+ "duration": 42.17
 }
