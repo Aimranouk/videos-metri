@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Un perro llega SOLO al parque… con una NOTA en el collar 🐕",
+  "group": "Perros del Parque Sur 🐾",
+  "theme": "noche",
+  "members": [
+    {"name": "Encarni", "color": "#c2255c", "voz": "abuela"},
+    {"name": "Jonathan", "color": "#1971c2", "voz": "chico"},
+    {"name": "Sole", "color": "#2f9e44", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Parque Sur, siete de la mañana. Llega un perro solo… con una nota en el collar."},
+    {"who": "Encarni", "text": "¿Habéis leído la nota del salchicha? Pone: «Sole, ese chándal no»."},
+    {"who": "Sole", "text": "¿Perdona? ¿Quién escribe eso de mí?", "react": ["Jonathan"]},
+    {"who": "Jonathan", "text": "Ayer la mía decía: «Jonathan, devuélvele el táper a tu madre»."},
+    {"who": "Encarni", "text": "Pues a mí me pone cosas bonitas. Que soy la más elegante del parque."},
+    {"who": "Sole", "text": "Qué casualidad, Encarni. Qué casualidad."},
+    {"who": "Jonathan", "text": "Le he seguido. El perro entra en TU portal, Encarni.", "react": ["Sole"]},
+    {"who": "Encarni", "mode": "deleted", "text": "Será otro portal, hijo, que son todos iguales."},
+    {"who": "Sole", "mode": "shout", "text": "¡¡Encarni, las notas las escribes TÚ!!", "react": ["Jonathan"]},
+    {"who": "narrador", "text": "Y el perro ni siquiera es suyo. Se lo alquila a su vecina por dos euros la mañana."},
+    {"who": "Encarni", "text": "Vale, sí. Pero esta mañana el perro me ha traído una nota a mí."},
+    {"who": "Jonathan", "text": "¿Y qué pone?"},
+    {"who": "Encarni", "text": "«Encarni, o me subes a cinco euros… o lo cuento todo». Firmado: el perro."}
+  ],
+  "outro": "¿Quién crees que escribe ahora las notas?"
+}
