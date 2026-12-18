@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La abuela escribe: «He VENDIDO la casa del pueblo»… y arde el grupo 🏚️",
+  "group": "Familia Ortega 🎄 (sin tío Ramón)",
+  "theme": "noche",
+  "members": [
+    {"name": "Abuela Fina", "color": "#c026d3", "voz": "abuela"},
+    {"name": "Nuria", "color": "#0891b2", "voz": "mujer"},
+    {"name": "Javi (primo)", "color": "#ea580c", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Seis de la mañana. La abuela Fina manda un mensaje que despierta a toda la familia."},
+    {"who": "Abuela Fina", "text": "Buenos días. Que sepáis que he vendido la casa del pueblo."},
+    {"who": "Nuria", "text": "¿¿Cómo que la has vendido?? ¡Si ahí pasamos todas las Navidades!", "react": ["Javi (primo)"]},
+    {"who": "Javi (primo)", "text": "Me han dicho que se la ha vendido a un señor de la feria."},
+    {"who": "Nuria", "text": "Y que el señor quiere montar ahí una discoteca."},
+    {"who": "Javi (primo)", "mode": "deleted", "text": "Yo ya había elegido mi cuarto para cuando heredáramos."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¡ABUELA, CONTESTA, QUE VA PAPÁ CON LA FURGONETA!!", "react": ["Javi (primo)"]},
+    {"who": "Abuela Fina", "text": "Qué escándalo. Hablo de la casita de muñecas del desván."},
+    {"who": "Abuela Fina", "text": "La que hizo vuestro abuelo. Me han dado cuatro mil euros por internet."},
+    {"who": "Javi (primo)", "text": "¿¿Cuatro mil por la casita?? ¿Y la casa de verdad cuánto vale?", "react": ["Nuria"]},
+    {"who": "Abuela Fina", "text": "Esa no la vendo, Javi. Pero acabo de leer lo de tu cuarto."}
+  ],
+  "outro": "¿Qué habrías pensado tú al leer el mensaje de la abuela?"
+}
