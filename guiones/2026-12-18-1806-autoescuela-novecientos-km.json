@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El coche de la autoescuela amanece con 900 KM más 🚗",
+  "group": "Autoescuela Semáforo · Profes 🚦",
+  "theme": "menta",
+  "members": [
+    {"name": "Merche (directora)", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Andrés", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Fermín", "color": "#7c3aed", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 8:12. En el grupo de profes de la autoescuela, nadie respira."},
+    {"who": "Andrés", "text": "¿Habéis visto el coche de prácticas? Tiene novecientos kilómetros más que ayer."},
+    {"who": "Merche (directora)", "text": "¿Novecientos? Si ayer solo dimos tres clases por el polígono."},
+    {"who": "Andrés", "text": "Y hay nieve en las ruedas. Y un gorro de pompón en el asiento."},
+    {"who": "Merche (directora)", "mode": "deleted", "text": "Yo sospecho de Fermín, que hoy viene muy colorado."},
+    {"who": "Andrés", "text": "El GPS lo dice clarito: la sierra, ida y vuelta, de madrugada."},
+    {"who": "Merche (directora)", "mode": "shout", "text": "¡¿Alguien se ha llevado el coche de prácticas a la NIEVE?!", "react": ["Andrés", "Fermín"]},
+    {"who": "Fermín", "text": "Fui yo. Bueno… conducía Doña Paquita, mi alumna."},
+    {"who": "Andrés", "text": "¿Doña Paquita? ¡Si ha suspendido veintitrés veces!"},
+    {"who": "Fermín", "text": "Por eso. Nunca había visto la nieve. Y ahora sabe entrar en la autovía."},
+    {"who": "Merche (directora)", "text": "Fermín… el freno de tu lado lo usaste, ¿no?"},
+    {"who": "Fermín", "text": "Ni una vez. Frenaba ella. Yo solo cantaba rancheras."}
+  ],
+  "outro": "¿Aprobará Doña Paquita a la vigésimo cuarta?"
+}
