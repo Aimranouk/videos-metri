@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Moja un DÉCIMO en la fuente cada mañana… a 4 días del sorteo 🎟️",
+  "mood": "manana",
+  "barrio": "fuente-pueblo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana a las siete, Tomasa moja un papel en la fuente del pueblo."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... es un décimo de lotería. Lo moja para que le dé suerte.", "bubble": "¡UN DÉCIMO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, dice Paco que a Tomasa le ha tocado el gordo. Antes del sorteo.", "bubble": "¡EL GORDO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Qué va. Yo digo que lo lava porque es dinero sucio.", "bubble": "¿SUCIO?", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "¿Tomasa? ¡Si devuelve el cambio hasta de un céntimo!"},
+    {"who": "lola", "to": "paco", "text": "Pues ayer compró cava, turrón del caro y un bañador. En diciembre.", "bubble": "¡SOSPECHOSO!", "react": ["paco", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que Tomasa está BLANQUEANDO el gordo en la fuente del pueblo!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Entonces Tomasa levanta la vista… y mira fijamente a las tres palomas."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Ay. Que el décimo lo deja secando cada mañana… en esta cornisa.", "bubble": "¡AY!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "text": "Justo debajo de donde desayunamos nosotras."},
+    {"who": "mari", "to": "paco", "text": "Bueno, dicen que si te cae encima, da suerte."},
+    {"who": "paco", "to": "mari", "text": "Mari, eso es si te cae a ti. No al número premiado."}
+  ],
+  "outro": "¿Y tú dónde guardas tu décimo?"
+}
