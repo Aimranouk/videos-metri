@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Un barco lleva 9 días en el puerto… y NADIE baja de él ⚓",
+  "mood": "atardecer",
+  "barrio": "el-puerto",
+  "cast": ["pepe", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Hay un barco en el puerto que lleva nueve días sin que baje nadie."},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Mari… nueve días. Ni el capitán, ni los marineros. Nadie.", "bubble": "¡NADIE!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "text": "Carmen, dice Pepe que es un barco fantasma, sin tripulación.", "bubble": "¡FANTASMA!"},
+    {"who": "carmen", "to": "pepe", "text": "Qué fantasma. Por la noche se ven luces y huele a guiso.", "bubble": "¡GUISO!", "react": ["pepe"]},
+    {"who": "pepe", "text": "Pues entonces son contrabandistas esperando a que se vaya la policía."},
+    {"who": "mari", "mode": "whisper", "text": "Y anoche alguien sacó un catalejo y miró al muelle temblando.", "bubble": "¡TEMBLANDO!", "react": ["carmen"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que dentro hay un tesoro y alguien lo vigila desde el muelle!!", "bubble": "¡TESORO!", "react": ["pepe", "mari"]},
+    {"who": "narrador", "text": "En el muelle, en una silla plegable, lleva nueve días la misma señora."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Es la suegra del capitán. Con una nevera y un táper de croquetas.", "bubble": "¡LA SUEGRA!", "react": ["carmen", "mari"]},
+    {"who": "mari", "text": "Él le prometió una cena en casa… y se escondió en el barco."},
+    {"who": "carmen", "to": "mari", "text": "¿Y cómo supo la señora en qué barco estaba?"},
+    {"who": "mari", "text": "Se lo dije yo. Me dio tres croquetas.", "bubble": "¡TRAIDORA!", "react": ["pepe", "carmen"]}
+  ],
+  "outro": "¿Tú te esconderías nueve días de tu suegra?"
+}
