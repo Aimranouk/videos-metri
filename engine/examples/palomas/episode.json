@@ -1,149 +1,145 @@
 {
- "title": "Lleva desde AGOSTO tomando el sol en el balcón… y es DICIEMBRE 🏖️",
+ "title": "Lleva 3 tardes CAVANDO en la playa… y NO dice qué busca 🏖️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "rosi",
-  "toni"
+  "lola",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En diciembre no queda nadie en la playa. Bueno… casi nadie.",
+   "text": "Diciembre. Chiringuito cerrado. Y Ramón lleva tres tardes cavando en la arena.",
    "at": 0.35,
-   "dur": 3.243
+   "dur": 4.096
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... el del séptimo C sigue en bañador en el balcón.",
-   "at": 4.123,
-   "dur": 2.708,
-   "to": "rosi",
+   "text": "Carmen... Ramón ha enterrado algo. Algo grande.",
+   "at": 4.976,
+   "dur": 2.323,
+   "to": "carmen",
    "bubble": {
-    "text": "¡EN BAÑADOR!",
-    "over": "rosi"
+    "text": "¡ENTERRADO!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Toni, que no se ha movido desde agosto. Ni para comer.",
-   "at": 7.361,
-   "dur": 2.891,
-   "to": "toni",
+   "text": "Pepe, dicen que Ramón ha encontrado un cofre pirata.",
+   "at": 7.829,
+   "dur": 3.132,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DESDE AGOSTO!",
-    "over": "toni"
+    "text": "¿UN COFRE?",
+    "over": "pepe"
    },
    "react": [
-    "toni"
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Lo vigilo con mis gafas cada tarde. Ni parpadea, Paco.",
-   "at": 10.431,
-   "dur": 3.142,
-   "to": "paco",
+   "text": "Un cofre lleno de monedas de oro, me han dicho.",
+   "at": 11.141,
+   "dur": 2.612,
+   "to": "lola",
    "bubble": {
-    "text": "¡NI PARPADEA!",
-    "over": "paco"
+    "text": "¡ORO!",
+    "over": "lola"
    },
    "react": [
-    "paco"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Dicen que su mujer le dijo «vuelvo en verano»… y la espera ahí.",
-   "at": 14.103,
-   "dur": 3.078,
-   "to": "paco",
-   "bubble": {
-    "text": "¡LA ESPERA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "toni"
-   ]
+   "who": "lola",
+   "mode": "normal",
+   "text": "Por eso cerró en septiembre. Para cavar tranquilo.",
+   "at": 13.933,
+   "dur": 2.551
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que ese señor se va a quedar ahí hasta el agosto que viene!!",
-   "at": 17.512,
-   "dur": 2.91,
+   "text": "¡¡Ramón es MILLONARIO y se va a vivir a una isla!!",
+   "at": 16.814,
+   "dur": 2.634,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "paco"
+    "text": "¡MILLONARIO!",
+    "over": "pepe"
    },
    "react": [
-    "rosi",
-    "toni"
+    "lola",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Toni vuela al balcón, le da un toquecito con el ala… y el señor se cae plano.",
-   "at": 20.602,
-   "dur": 4.053
+   "text": "Entonces Ramón saca algo de la arena y lo levanta al sol.",
+   "at": 19.628,
+   "dur": 3.26
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¡Es de cartón! Detrás pone: «Piso ocupado. Ladrones, fuera».",
-   "at": 24.835,
-   "dur": 3.019,
-   "to": "rosi",
+   "text": "Eso no es oro. Eso son... unas llaves.",
+   "at": 23.068,
+   "dur": 2.232
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Las llaves del chiringuito. Las perdió el uno de agosto.",
+   "at": 25.48,
+   "dur": 2.819,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DE CARTÓN!",
-    "over": "rosi"
+    "text": "¡LAS LLAVES!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "rosi"
+    "pepe",
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Toni… ¿y a quién le contabas tú tus penas cada tarde?",
-   "at": 28.034,
-   "dur": 2.653,
-   "to": "toni",
-   "bubble": {
-    "text": "¡¿A QUIÉN?!",
-    "over": "toni"
-   },
-   "react": [
-    "paco"
-   ]
+   "text": "¿Y cómo abrió todo el verano?",
+   "at": 28.479,
+   "dur": 1.721
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues a él. Y te digo una cosa: escuchaba mejor que tú.",
-   "at": 30.867,
-   "dur": 2.852,
-   "to": "rosi"
+   "text": "No abrió. Sirvió las cañas por la ventanilla. Cuatro meses.",
+   "at": 30.38,
+   "dur": 3.255
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Normal que nadie lo notara. Las bravas tardaban lo mismo.",
+   "at": 33.814,
+   "dur": 3.453
   }
  ],
  "outro": {
-  "text": "¿Tú también le habrías contado tus penas?",
-  "at": 34.1
+  "text": "¿Tú te habrías dado cuenta de lo de la ventanilla?",
+  "at": 37.647
  },
- "duration": 37.53
+ "duration": 41.54
 }

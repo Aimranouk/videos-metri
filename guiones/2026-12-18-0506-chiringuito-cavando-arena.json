@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Lleva 3 tardes CAVANDO en la playa… y NO dice qué busca 🏖️",
+  "mood": "atardecer",
+  "barrio": "el-chiringuito",
+  "cast": ["lola", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Diciembre. Chiringuito cerrado. Y Ramón lleva tres tardes cavando en la arena."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... Ramón ha enterrado algo. Algo grande.", "bubble": "¡ENTERRADO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe, dicen que Ramón ha encontrado un cofre pirata.", "bubble": "¿UN COFRE?", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "Un cofre lleno de monedas de oro, me han dicho.", "bubble": "¡ORO!", "react": ["lola"]},
+    {"who": "lola", "text": "Por eso cerró en septiembre. Para cavar tranquilo."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Ramón es MILLONARIO y se va a vivir a una isla!!", "bubble": "¡MILLONARIO!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Entonces Ramón saca algo de la arena y lo levanta al sol."},
+    {"who": "carmen", "text": "Eso no es oro. Eso son... unas llaves."},
+    {"who": "lola", "to": "pepe", "text": "Las llaves del chiringuito. Las perdió el uno de agosto.", "bubble": "¡LAS LLAVES!", "react": ["pepe", "carmen"]},
+    {"who": "pepe", "text": "¿Y cómo abrió todo el verano?"},
+    {"who": "carmen", "text": "No abrió. Sirvió las cañas por la ventanilla. Cuatro meses."},
+    {"who": "pepe", "text": "Normal que nadie lo notara. Las bravas tardaban lo mismo."}
+  ],
+  "outro": "¿Tú te habrías dado cuenta de lo de la ventanilla?"
+}
