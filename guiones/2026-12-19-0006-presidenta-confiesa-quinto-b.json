@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La presidenta confiesa: «Llevo 3 AÑOS entrando en el 5ºB» 🚪",
+  "group": "Vecinos Portal 12",
+  "theme": "cielo",
+  "members": [
+    {"name": "Charo (presi)", "color": "#d6457a", "voz": "mujer"},
+    {"name": "Adrián 1ºC", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Ramiro", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, una y doce de la madrugada. La presidenta escribe algo que no debería."},
+    {"who": "Charo (presi)", "mode": "deleted", "text": "Tengo que confesar algo. Llevo tres años entrando en el quinto B."},
+    {"who": "Adrián 1ºC", "text": "Charo, lo hemos leído TODOS. ¿Cómo que entras en el quinto B?", "react": ["Don Ramiro"]},
+    {"who": "Don Ramiro", "text": "¡Si el quinto B está vacío desde que se fue el notario!"},
+    {"who": "Charo (presi)", "text": "Vacío, lo que se dice vacío... no está."},
+    {"who": "Don Ramiro", "text": "Yo oigo un ruido grave ahí arriba. Todas las noches. Como un lamento."},
+    {"who": "Adrián 1ºC", "mode": "shout", "text": "¡¿TIENES AL NOTARIO ENCERRADO EN EL QUINTO?!", "react": ["Don Ramiro"]},
+    {"who": "Charo (presi)", "text": "¡Que no! El notario me dejó la llave antes de irse."},
+    {"who": "narrador", "text": "El quinto B está insonorizado. Y Charo lleva tres años aprendiendo a tocar la tuba."},
+    {"who": "Charo (presi)", "text": "El lamento soy yo, Ramiro. Toco la tuba en la banda de Reyes."},
+    {"who": "Don Ramiro", "text": "¿Y por qué lo confiesas a la una de la mañana?"},
+    {"who": "Charo (presi)", "text": "Porque mañana vuelve el notario. Así que desde mañana ensayo en el portal. Buenas noches."}
+  ],
+  "outro": "¿Qué preferirías: tuba en el portal o el misterio del quinto?"
+}
