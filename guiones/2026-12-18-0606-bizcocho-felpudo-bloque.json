@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Aparece un BIZCOCHO en cada felpudo… y NADIE sabe de quién 🍰",
+  "group": "Bloque 9 · Vecinos 🏢",
+  "theme": "cielo",
+  "members": [
+    {"name": "Rocío 2ºB", "color": "#d97706", "voz": "mujer"},
+    {"name": "Iker 3ºA", "color": "#2563eb", "voz": "chico"},
+    {"name": "Abelardo", "color": "#15803d", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Bloque nueve. Lleva un mes apareciendo un bizcocho en cada felpudo. Cada mañana."},
+    {"who": "Rocío 2ºB", "text": "Hoy otro. De limón. ¿Quién narices está haciendo esto?"},
+    {"who": "Iker 3ºA", "text": "Yo me los como todos. Pero ya me está dando miedo.", "react": ["Rocío 2ºB"]},
+    {"who": "Rocío 2ºB", "text": "Dicen que es una vecina que quiere casarse con alguien del bloque."},
+    {"who": "Iker 3ºA", "text": "A mí me han dicho que es para tenernos contentos antes de subir la cuota."},
+    {"who": "Rocío 2ºB", "mode": "deleted", "text": "Yo creo que llevan algo. Desde el de chocolate duermo como un bebé."},
+    {"who": "Abelardo", "text": "Tengo que confesar algo. Los bizcochos son míos."},
+    {"who": "Iker 3ºA", "mode": "shout", "text": "¡¿ABELARDO?! ¡¿El que nos denuncia por tender la ropa?!", "react": ["Rocío 2ºB"]},
+    {"who": "Abelardo", "text": "Me presento a un concurso de repostería de la tele. Necesitaba catadores."},
+    {"who": "Rocío 2ºB", "text": "Qué bonito, Abelardo. ¿Y por qué el mío siempre está quemado?"},
+    {"who": "Abelardo", "text": "Porque los quemados son para la presidenta. Y la presidenta eres tú.", "react": ["Iker 3ºA"]},
+    {"who": "Rocío 2ºB", "text": "Pues apunta otra receta, Abelardo: la cuota sube el lunes."}
+  ],
+  "outro": "¿Tú te comerías un bizcocho de un vecino misterioso?"
+}
