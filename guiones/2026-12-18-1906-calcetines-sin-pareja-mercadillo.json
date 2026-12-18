@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Vende calcetines SIN PAREJA… y se los quitan de las manos 🧦",
+  "mood": "noche",
+  "barrio": "el-mercadillo",
+  "cast": ["carmen", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En el mercadillo hay un puesto que solo vende calcetines sueltos. Ninguno tiene pareja."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni, esto huele a misterio. Hoy investigamos. Tú vigila el puesto.", "bubble": "¡A INVESTIGAR!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "Pista uno: lleva doscientos calcetines vendidos. Y ni uno repetido.", "bubble": "¿DOSCIENTOS?", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Pista dos: la gente los compra… y se va llorando de emoción.", "bubble": "¿LLORANDO?"},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Pista tres: llega cada domingo en la furgoneta de una lavandería.", "bubble": "¡LAVANDERÍA!", "react": ["toni", "rosi"]},
+    {"who": "toni", "to": "rosi", "text": "Ya lo tengo. Abre lavadoras de noche y se queda uno de cada par."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que es él quien se lleva los calcetines de todo el barrio!!", "bubble": "¡ERA ÉL!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Carmen se acerca al puesto. Hay un cartelito: «Objetos perdidos de la lavandería»."},
+    {"who": "carmen", "to": "toni", "text": "Son los que se tragan las lavadoras. Los devuelve a sus dueños por un euro.", "bubble": "¡UN EURO!"},
+    {"who": "toni", "to": "carmen", "text": "Por eso lloraban. Se reencontraban con su calcetín perdido."},
+    {"who": "rosi", "to": "carmen", "text": "Pues yo le he comprado uno de rayas precioso. Me queda que ni pintado.", "bubble": "¡PRECIOSO!"},
+    {"who": "carmen", "to": "rosi", "text": "Rosi… es tuyo. Lo perdiste en agosto. Y aún lleva tu nombre bordado.", "bubble": "¡ERA SUYO!", "react": ["toni"]}
+  ],
+  "outro": "¿Cuántos calcetines te ha robado a ti la lavadora?"
+}
