@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Aparece un TOBOGÁN gigante en el parque… y nadie lo ha pedido 🛝",
+  "mood": "noche",
+  "barrio": "parque-infantil",
+  "cast": ["paco", "lola", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana, en el parque, había un tobogán gigante que ayer no estaba."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola… nadie del ayuntamiento lo ha pedido. Apareció de madrugada.", "bubble": "¡DE MADRUGADA!", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "text": "Rosi, dice Paco que lo ha puesto un concejal para ganar votos.", "bubble": "¡VOTOS!"},
+    {"who": "rosi", "to": "paco", "text": "Qué concejal. Es un millonario que quiere comprar el parque entero.", "bubble": "¡MILLONARIO!", "react": ["paco"]},
+    {"who": "paco", "text": "Pues mide once metros. Y la bajada termina dentro del seto."},
+    {"who": "lola", "mode": "whisper", "text": "Y anoche se oyeron martillazos. Y alguien cantando boleros.", "bubble": "¡BOLEROS!", "react": ["rosi"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que el tobogán es un túnel secreto a la casa de alguien!!", "bubble": "¡TÚNEL!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "A las tres de la madrugada llega alguien con herramientas… y una niña con casco."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Es Julián, el del cuarto. Y su hija Vega, dando órdenes.", "bubble": "¡JULIÁN!", "react": ["lola", "rosi"]},
+    {"who": "lola", "text": "Perdió una apuesta. Si ella aprendía la bici, le hacía el tobogán."},
+    {"who": "rosi", "to": "lola", "text": "¿Y cuál es la apuesta nueva?"},
+    {"who": "paco", "text": "Si aprende a nadar, una piscina. Julián ya está midiendo el arenero.", "bubble": "¡PISCINA!", "react": ["lola", "rosi"]}
+  ],
+  "outro": "¿Tú habrías aceptado la apuesta de Vega?"
+}
