@@ -1,5 +1,5 @@
 {
- "title": "La AZOTEA lleva cerrada 15 años… y cada noche se ENCIENDE la luz 🌙",
+ "title": "Manda rosas a «la mujer de su vida»… a 37 casas DISTINTAS 💐",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta azotea lleva quince años cerrada. Y anoche, a las tres y media, se encendió la luz.",
+   "text": "Floristería Las Camelias. Cada lunes, el mismo señor encarga el mismo ramo.",
    "at": 0.35,
-   "dur": 4.881
+   "dur": 4.263
   },
   {
-   "who": "Amparo (presi)",
+   "who": "Puri (jefa)",
    "mode": "normal",
-   "text": "¿Quién tiene la llave de la azotea? Que hable ahora.",
-   "at": 5.961,
-   "dur": 2.653
+   "text": "Doce rosas rojas. Tarjeta: «Para la mujer de mi vida». Como siempre.",
+   "at": 5.343,
+   "dur": 3.541
   },
   {
-   "who": "Kevin 4ºD",
+   "who": "Dani (reparto)",
    "mode": "normal",
-   "text": "Yo lo oigo todas las noches. Pasos, cacharros… y un ruido como de aceite.",
-   "at": 9.344,
-   "dur": 3.874
-  },
-  {
-   "who": "Amparo (presi)",
-   "mode": "normal",
-   "text": "¡Aceite a las tres de la mañana! Eso es un laboratorio.",
-   "at": 13.948,
-   "dur": 3.11,
+   "text": "Ya. Pero cada lunes me da una dirección DIFERENTE.",
+   "at": 9.614,
+   "dur": 2.766,
    "react": [
-    "Kevin 4ºD"
+    "Puri (jefa)"
    ]
   },
   {
-   "who": "Kevin 4ºD",
+   "who": "Doña Consuelo",
+   "mode": "normal",
+   "text": "¿Cuántas llevas ya, hijo?",
+   "at": 13.11,
+   "dur": 1.692
+  },
+  {
+   "who": "Dani (reparto)",
+   "mode": "normal",
+   "text": "Treinta y siete. Treinta y siete mujeres de su vida.",
+   "at": 15.532,
+   "dur": 2.888
+  },
+  {
+   "who": "Doña Consuelo",
    "mode": "deleted",
-   "text": "O un vampiro que fríe cosas.",
-   "at": 17.788,
-   "dur": 1.695
+   "text": "Ese hombre tiene más novias que yo macetas.",
+   "at": 19.15,
+   "dur": 2.669
   },
   {
-   "who": "Kevin 4ºD",
+   "who": "Puri (jefa)",
    "mode": "normal",
-   "text": "He subido a mirar. Hay cola en la escalera. Gente en pijama. Con dinero en la mano.",
-   "at": 20.213,
-   "dur": 3.978
-  },
-  {
-   "who": "Amparo (presi)",
-   "mode": "shout",
-   "text": "¡¡¿COLA EN MI AZOTEA?!! ¡¡LLAMO A TODO EL MUNDO!!",
-   "at": 25.071,
-   "dur": 2.219,
-   "react": [
-    "Kevin 4ºD"
-   ]
+   "text": "Dani, hoy le sigues. Discretito, que te conozco.",
+   "at": 22.55,
+   "dur": 2.581
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, por primera vez en quince años, escribe el portero.",
-   "at": 27.47,
-   "dur": 3.456
+   "text": "Una hora después, Dani escribe desde un portal.",
+   "at": 25.311,
+   "dur": 2.581
   },
   {
-   "who": "Celestino (portero)",
-   "mode": "normal",
-   "text": "Tranquilidad. Es mi churrería. Abro de tres y media a cinco.",
-   "at": 31.656,
-   "dur": 3.658
+   "who": "Dani (reparto)",
+   "mode": "shout",
+   "text": "¡¡NO LAS MANDA ÉL!! ¡ELLAS LE PAGAN A ÉL!",
+   "at": 28.772,
+   "dur": 1.843,
+   "react": [
+    "Puri (jefa)",
+    "Doña Consuelo"
+   ]
   },
   {
-   "who": "Kevin 4ºD",
+   "who": "Dani (reparto)",
    "mode": "normal",
-   "text": "¿Una churrería clandestina en la azotea?",
-   "at": 36.044,
-   "dur": 2.09
+   "text": "Se las manda para que sus maridos se pongan celosos. Treinta euros.",
+   "at": 31.346,
+   "dur": 3.489
   },
   {
-   "who": "Celestino (portero)",
+   "who": "Doña Consuelo",
    "mode": "normal",
-   "text": "Y no es la primera vez que la presidenta pasa por aquí.",
-   "at": 38.864,
-   "dur": 3.396
+   "text": "Qué espabilado. ¿Y eso funciona?",
+   "at": 35.565,
+   "dur": 1.948
   },
   {
-   "who": "Celestino (portero)",
+   "who": "Puri (jefa)",
    "mode": "normal",
-   "text": "Amparo, guapa, lo tuyo de siempre: media docena y dos porras. Ya está la masa.",
-   "at": 42.99,
-   "dur": 4.742
+   "text": "Funciona. El ramo del jueves es mío. Y mi Andrés ya friega.",
+   "at": 38.243,
+   "dur": 3.243
   }
  ],
  "outro": {
-  "text": "¿Tú subirías a la azotea a las tres y media?",
-  "at": 48.113
+  "text": "¿Tú contratarías al señor de las rosas?",
+  "at": 41.865
  },
- "duration": 51.83,
- "group": "Comunidad Calle Olmo 12 🏢",
- "theme": "menta",
+ "duration": 45.33,
+ "group": "Floristería Las Camelias · Pedidos 💐",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Amparo (presi)",
-   "color": "#d9468f",
-   "voz": "abuela"
+   "name": "Puri (jefa)",
+   "color": "#c2410c",
+   "voz": "mujer"
   },
   {
-   "name": "Kevin 4ºD",
+   "name": "Dani (reparto)",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Celestino (portero)",
-   "color": "#b45309",
-   "voz": "abuelo"
+   "name": "Doña Consuelo",
+   "color": "#7c3aed",
+   "voz": "abuela"
   }
  ]
 }
