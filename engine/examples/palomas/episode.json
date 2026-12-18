@@ -1,158 +1,158 @@
 {
- "title": "Aparece un TOBOGÁN gigante en el parque… y nadie lo ha pedido 🛝",
+ "title": "Un barco lleva 9 días en el puerto… y NADIE baja de él ⚓",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "rosi"
+  "pepe",
+  "mari",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, en el parque, había un tobogán gigante que ayer no estaba.",
+   "text": "Hay un barco en el puerto que lleva nueve días sin que baje nadie.",
    "at": 0.35,
-   "dur": 3.797
+   "dur": 3.456
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Lola… nadie del ayuntamiento lo ha pedido. Apareció de madrugada.",
-   "at": 4.677,
-   "dur": 3.3,
-   "to": "lola",
+   "text": "Mari… nueve días. Ni el capitán, ni los marineros. Nadie.",
+   "at": 4.336,
+   "dur": 3.162,
+   "to": "mari",
    "bubble": {
-    "text": "¡DE MADRUGADA!",
-    "over": "lola"
+    "text": "¡NADIE!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Rosi, dice Paco que lo ha puesto un concejal para ganar votos.",
-   "at": 8.158,
-   "dur": 3.098,
-   "to": "rosi",
+   "text": "Carmen, dice Pepe que es un barco fantasma, sin tripulación.",
+   "at": 7.678,
+   "dur": 3.044,
+   "to": "carmen",
    "bubble": {
-    "text": "¡VOTOS!",
-    "over": "rosi"
+    "text": "¡FANTASMA!",
+    "over": "carmen"
    }
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Qué concejal. Es un millonario que quiere comprar el parque entero.",
-   "at": 11.435,
-   "dur": 3.32,
-   "to": "paco",
+   "text": "Qué fantasma. Por la noche se ven luces y huele a guiso.",
+   "at": 10.902,
+   "dur": 3.039,
+   "to": "pepe",
    "bubble": {
-    "text": "¡MILLONARIO!",
-    "over": "paco"
+    "text": "¡GUISO!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues mide once metros. Y la bajada termina dentro del seto.",
-   "at": 14.935,
-   "dur": 3.46
+   "text": "Pues entonces son contrabandistas esperando a que se vaya la policía.",
+   "at": 14.121,
+   "dur": 4.109
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Y anoche se oyeron martillazos. Y alguien cantando boleros.",
-   "at": 18.925,
-   "dur": 3.322,
+   "text": "Y anoche alguien sacó un catalejo y miró al muelle temblando.",
+   "at": 18.76,
+   "dur": 3.008,
    "bubble": {
-    "text": "¡BOLEROS!",
-    "over": "lola"
+    "text": "¡TEMBLANDO!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que el tobogán es un túnel secreto a la casa de alguien!!",
-   "at": 22.577,
-   "dur": 2.871,
+   "text": "¡¡Que dentro hay un tesoro y alguien lo vigila desde el muelle!!",
+   "at": 22.098,
+   "dur": 3.187,
    "bubble": {
-    "text": "¡TÚNEL!",
-    "over": "rosi"
+    "text": "¡TESORO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "pepe",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las tres de la madrugada llega alguien con herramientas… y una niña con casco.",
-   "at": 25.628,
-   "dur": 4.095
+   "text": "En el muelle, en una silla plegable, lleva nueve días la misma señora.",
+   "at": 25.465,
+   "dur": 3.947
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Es Julián, el del cuarto. Y su hija Vega, dando órdenes.",
-   "at": 30.253,
-   "dur": 3.045,
-   "to": "lola",
+   "text": "Es la suegra del capitán. Con una nevera y un táper de croquetas.",
+   "at": 29.941,
+   "dur": 3.467,
+   "to": "carmen",
    "bubble": {
-    "text": "¡JULIÁN!",
-    "over": "lola"
+    "text": "¡LA SUEGRA!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "rosi"
+    "carmen",
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Perdió una apuesta. Si ella aprendía la bici, le hacía el tobogán.",
-   "at": 33.478,
-   "dur": 3.322
+   "text": "Él le prometió una cena en casa… y se escondió en el barco.",
+   "at": 33.588,
+   "dur": 2.742
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y cuál es la apuesta nueva?",
-   "at": 36.98,
-   "dur": 1.534,
-   "to": "lola"
+   "text": "¿Y cómo supo la señora en qué barco estaba?",
+   "at": 36.511,
+   "dur": 2.415,
+   "to": "mari"
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Si aprende a nadar, una piscina. Julián ya está midiendo el arenero.",
-   "at": 38.694,
-   "dur": 3.578,
+   "text": "Se lo dije yo. Me dio tres croquetas.",
+   "at": 39.105,
+   "dur": 1.926,
    "bubble": {
-    "text": "¡PISCINA!",
-    "over": "paco"
+    "text": "¡TRAIDORA!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "rosi"
+    "pepe",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías aceptado la apuesta de Vega?",
-  "at": 42.652
+  "text": "¿Tú te esconderías nueve días de tu suegra?",
+  "at": 41.411
  },
- "duration": 46.07
+ "duration": 45.06
 }
