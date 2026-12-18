@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Rosario baila con OTRO en el paseo… y su marido no aparece 💃",
+  "mood": "manana",
+  "barrio": "paseo-maritimo",
+  "cast": ["mari", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el paseo marítimo se esperaba lo de Rosario y Leandro."},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Carmen... Rosario lleva dos mañanas bailando con otro señor.", "bubble": "¡CON OTRO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "mari", "mode": "normal", "text": "¿Y Leandro? ¡Si llevan cuarenta años bailando ahí mismo!"},
+    {"who": "mari", "to": "carmen", "mode": "normal", "text": "Leandro no aparece desde el lunes. Ni rastro.", "bubble": "¡DESAPARECIDO!"},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni, dicen que Rosario ha echado a Leandro de casa.", "bubble": "¡FUERA!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "mode": "normal", "text": "Y el nuevo es un pimpollo de pelo negro, sin bigote."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que se fugan juntos en el crucero del jueves!!", "bubble": "¡SE FUGAN!", "react": ["mari", "carmen"]},
+    {"who": "narrador", "text": "Esta mañana, al del pelo negro se le ha volado el sombrero."},
+    {"who": "mari", "mode": "normal", "text": "¡Era Leandro! Afeitado y teñido de arriba abajo.", "bubble": "¡ERA ÉL!", "react": ["carmen", "toni"]},
+    {"who": "carmen", "mode": "normal", "text": "Quería saber si Rosario lo reconocía solo por cómo baila."},
+    {"who": "toni", "mode": "normal", "text": "Y ella, tan pancha: «Lo sabía desde el lunes... pero el crucero me lo pagas.»", "bubble": "¡ZAS!"}
+  ],
+  "outro": "¿Tú reconocerías a tu pareja sin bigote?"
+}
