@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Sebas lleva un ANILLO para Margarita… y ella está CASADA 💍",
+  "mood": "atardecer",
+  "barrio": "la-lonja",
+  "cast": ["paco", "lola", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "En la lonja solo se habla de una cosa: el anillo de Sebas."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... dicen que el anillo es para Margarita, la de las almejas.", "bubble": "¡UN ANILLO!", "react": ["lola"]},
+    {"who": "lola", "text": "¿Margarita? ¡Si lleva treinta años casada con Fermín!"},
+    {"who": "pepe", "text": "Pues Fermín lo sabe. Lleva dos días llorando en la cámara frigorífica."},
+    {"who": "lola", "to": "pepe", "text": "Y que se lo da hoy. Delante de toda la lonja."},
+    {"who": "paco", "text": "¡Callad, callad! Sebas se está subiendo al cajón de la subasta..."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que va a SUBASTAR el anillo!! ¡Salida, diez euros!", "bubble": "¡SUBASTA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "El anillo no era de Sebas. Le salió esta mañana de dentro de una merluza."},
+    {"who": "lola", "text": "¡Es el de Margarita! Se le cayó al mar en la luna de miel."},
+    {"who": "paco", "text": "¿Y quién se lo ha llevado?"},
+    {"who": "pepe", "text": "Fermín. Trescientos euros por su propio anillo."},
+    {"who": "lola", "text": "Y Margarita, encantada. Dice que la primera vez le costó la mitad."}
+  ],
+  "outro": "¿Tú habrías pujado por recuperarlo?"
+}
