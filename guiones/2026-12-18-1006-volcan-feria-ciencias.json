@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El volcán que GANÓ la feria de ciencias… no lo hizo el niño 🌋",
+  "group": "Padres 4ºA · Cole Los Almendros 🎒",
+  "theme": "menta",
+  "members": [
+    {"name": "Loli (mamá Iker)", "color": "#db2777", "voz": "mujer"},
+    {"name": "Tomás", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Seño Elvira", "color": "#059669", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Once y diez de la noche. En el grupo de padres alguien escribe: tengo que confesar algo."},
+    {"who": "Loli (mamá Iker)", "text": "Tengo que confesar algo. El volcán que ganó la feria… no lo hizo mi Iker."},
+    {"who": "Seño Elvira", "text": "¿¿Cómo que no?? ¡Si echaba humo de verdad y tenía luces!", "react": ["Tomás"]},
+    {"who": "Tomás", "text": "Yo he oído que lo hizo un ingeniero. Que cobró trescientos euros."},
+    {"who": "Seño Elvira", "text": "Pues ese volcán va a la final regional. Con foto en el periódico del barrio."},
+    {"who": "Tomás", "mode": "deleted", "text": "Con lo que me costó que la lava saliera naranja…"},
+    {"who": "Loli (mamá Iker)", "text": "Es peor. Apareció hecho en mi cocina a las cuatro de la mañana."},
+    {"who": "Seño Elvira", "mode": "shout", "text": "¡¡LOLI, QUE YA HE RESERVADO EL AUTOBÚS PARA LA FINAL!!", "react": ["Tomás"]},
+    {"who": "Loli (mamá Iker)", "text": "Lo he visto en la cámara del salón. Un señor en pijama de dinosaurios."},
+    {"who": "Loli (mamá Iker)", "text": "Tomás, cariño… ese pijama es el tuyo.", "react": ["Seño Elvira"]},
+    {"who": "Tomás", "text": "Iker me dijo que eran mis deberes. Y yo en cuarto suspendí ciencias."},
+    {"who": "Seño Elvira", "text": "Aprobado, Tomás. Pero a la final te vas tú solito en el autobús."}
+  ],
+  "outro": "¿Tú alguna vez le has hecho los deberes a tu hijo?"
+}
