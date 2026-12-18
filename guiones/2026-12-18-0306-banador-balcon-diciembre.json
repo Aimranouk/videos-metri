@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Lleva desde AGOSTO tomando el sol en el balcón… y es DICIEMBRE 🏖️",
+  "mood": "manana",
+  "barrio": "apartamentos-playa",
+  "cast": ["paco", "rosi", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En diciembre no queda nadie en la playa. Bueno… casi nadie."},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Rosi... el del séptimo C sigue en bañador en el balcón.", "bubble": "¡EN BAÑADOR!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni, que no se ha movido desde agosto. Ni para comer.", "bubble": "¡DESDE AGOSTO!", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "text": "Lo vigilo con mis gafas cada tarde. Ni parpadea, Paco.", "bubble": "¡NI PARPADEA!", "react": ["paco"]},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Dicen que su mujer le dijo «vuelvo en verano»… y la espera ahí.", "bubble": "¡LA ESPERA!", "react": ["paco", "toni"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que ese señor se va a quedar ahí hasta el agosto que viene!!", "bubble": "¡ESCÁNDALO!", "react": ["rosi", "toni"]},
+    {"who": "narrador", "text": "Toni vuela al balcón, le da un toquecito con el ala… y el señor se cae plano."},
+    {"who": "toni", "to": "rosi", "text": "¡Es de cartón! Detrás pone: «Piso ocupado. Ladrones, fuera».", "bubble": "¡DE CARTÓN!", "react": ["paco", "rosi"]},
+    {"who": "rosi", "to": "toni", "text": "Toni… ¿y a quién le contabas tú tus penas cada tarde?", "bubble": "¡¿A QUIÉN?!", "react": ["paco"]},
+    {"who": "toni", "to": "rosi", "text": "Pues a él. Y te digo una cosa: escuchaba mejor que tú."}
+  ],
+  "outro": "¿Tú también le habrías contado tus penas?"
+}
