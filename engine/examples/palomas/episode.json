@@ -1,7 +1,7 @@
 {
- "title": "Este banco se MUEVE un metro cada mañana… y va a por alguien 🪑",
+ "title": "El farero manda mensajes en MORSE cada noche… y NO son de amor 🔦",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
   "paco",
@@ -9,24 +9,54 @@
   "mari"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este banco del parque se mueve un metro cada mañana. Él solo.",
+   "text": "Tres noches lleva el farero mandando mensajes secretos con la luz del faro.",
    "at": 0.35,
-   "dur": 3.392
+   "dur": 4.195
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Lola... largo, corto, largo. ¡Eso es morse!",
+   "at": 5.075,
+   "dur": 2.17,
+   "to": "lola",
+   "bubble": {
+    "text": "¡MORSE!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Paco... ayer estaba junto a la farola. Hoy, no.",
-   "at": 4.272,
-   "dur": 2.276,
+   "text": "Mari, que el farero está mandando una declaración de amor.",
+   "at": 7.775,
+   "dur": 2.865,
+   "to": "mari",
+   "bubble": {
+    "text": "¡AMOR!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¡A la viuda del muelle! Lleva un mes regalándole pescado.",
+   "at": 10.819,
+   "dur": 2.714,
    "to": "paco",
    "bubble": {
-    "text": "¡SE MUEVE!",
+    "text": "¡LA VIUDA!",
     "over": "paco"
    },
    "react": [
@@ -36,63 +66,42 @@
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Es Anselmo, el jubilado. Lo empuja cuando no mira nadie.",
-   "at": 6.728,
-   "dur": 3.17,
-   "to": "lola"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿Y adónde va ese hombre con un banco?",
-   "at": 10.078,
-   "dur": 1.928,
-   "to": "paco",
-   "bubble": {
-    "text": "¿ADÓNDE?",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Al banco de enfrente. Al de Remedios. Le da vergüenza ir de golpe.",
-   "at": 12.537,
-   "dur": 3.439,
+   "text": "Y la viuda ha puesto una vela en la ventana. ¡Le contesta!",
+   "at": 13.713,
+   "dur": 2.837,
    "to": "mari",
    "bubble": {
-    "text": "¡AMOR!",
+    "text": "¡LE CONTESTA!",
     "over": "mari"
    },
    "react": [
-    "mari",
-    "lola"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "¡Qué bonito! Pues ya casi habrá llegado, ¿no?",
-   "at": 16.156,
-   "dur": 2.127,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Qué va. Lleva ocho meses. Y sigue igual de lejos.",
-   "at": 18.463,
-   "dur": 2.49,
-   "to": "lola"
+   "mode": "whisper",
+   "text": "Dicen que se casan el domingo, aquí mismo, en el faro.",
+   "at": 17.081,
+   "dur": 2.766,
+   "to": "mari",
+   "bubble": {
+    "text": "¡BODA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
    "who": "mari",
    "mode": "shout",
-   "text": "¡¡Porque Remedios también mueve el suyo... para el otro lado!!",
-   "at": 21.283,
-   "dur": 2.643,
+   "text": "¡¡Y nos van a echar del faro para poner las flores!!",
+   "at": 20.177,
+   "dur": 2.237,
    "bubble": {
-    "text": "¡HUYE!",
+    "text": "¡NOS ECHAN!",
     "over": "mari"
    },
    "react": [
@@ -103,37 +112,60 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Pero Remedios no huía. Lo estaba llevando a un sitio.",
-   "at": 24.105,
-   "dur": 3.007
+   "text": "Entonces Mari, que aprendió morse de su abuelo, lee el mensaje entero.",
+   "at": 22.594,
+   "dur": 3.819
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "¡A su portal! Hoy han llegado. Y ella ha bajado el chocolate con churros.",
-   "at": 27.292,
-   "dur": 3.544,
-   "to": "mari",
+   "text": "Dice: «Palomas del faro, dejad de hacer caca en la lente».",
+   "at": 26.592,
+   "dur": 2.865,
+   "to": "paco",
    "bubble": {
-    "text": "¡CHURROS!",
-    "over": "mari"
+    "text": "¡¿QUÉ?!",
+    "over": "paco"
    },
    "react": [
-    "mari"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Muy romántico. Pero yo tenía el nido debajo... y ahora vivo en otro barrio.",
-   "at": 31.016,
-   "dur": 3.774,
-   "to": "lola"
+   "text": "¿Y la vela de la viuda? ¿Qué le contesta?",
+   "at": 29.637,
+   "dur": 1.944,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "«Ni se te ocurra mandármelas a mí, que tengo ropa tendida».",
+   "at": 31.761,
+   "dur": 2.856,
+   "to": "paco",
+   "bubble": {
+    "text": "¡NI HABLAR!",
+    "over": "paco"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pues que se aguanten. Yo sin vistas al mar no hago nada.",
+   "at": 34.797,
+   "dur": 3.026
   }
  ],
  "outro": {
-  "text": "¿Tú habrías tardado ocho meses?",
-  "at": 35.17
+  "text": "¿Tú qué le contestarías al farero?",
+  "at": 38.203
  },
- "duration": 38.38
+ "duration": 41.34
 }
