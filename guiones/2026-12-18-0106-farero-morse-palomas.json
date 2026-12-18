@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El farero manda mensajes en MORSE cada noche… y NO son de amor 🔦",
+  "mood": "noche",
+  "barrio": "el-faro",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches lleva el farero mandando mensajes secretos con la luz del faro."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... largo, corto, largo. ¡Eso es morse!", "bubble": "¡MORSE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, que el farero está mandando una declaración de amor.", "bubble": "¡AMOR!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "¡A la viuda del muelle! Lleva un mes regalándole pescado.", "bubble": "¡LA VIUDA!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Y la viuda ha puesto una vela en la ventana. ¡Le contesta!", "bubble": "¡LE CONTESTA!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Dicen que se casan el domingo, aquí mismo, en el faro.", "bubble": "¡BODA!", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Y nos van a echar del faro para poner las flores!!", "bubble": "¡NOS ECHAN!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Entonces Mari, que aprendió morse de su abuelo, lee el mensaje entero."},
+    {"who": "mari", "to": "paco", "text": "Dice: «Palomas del faro, dejad de hacer caca en la lente».", "bubble": "¡¿QUÉ?!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "¿Y la vela de la viuda? ¿Qué le contesta?"},
+    {"who": "mari", "to": "paco", "text": "«Ni se te ocurra mandármelas a mí, que tengo ropa tendida».", "bubble": "¡NI HABLAR!", "react": ["lola"]},
+    {"who": "paco", "text": "Pues que se aguanten. Yo sin vistas al mar no hago nada."}
+  ],
+  "outro": "¿Tú qué le contestarías al farero?"
+}
