@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El reloj de la torre lleva 7 DÍAS parado… A PROPÓSITO 🕰️",
+  "mood": "manana",
+  "barrio": "las-torres",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "El reloj de la torre lleva siete días marcando las siete y cuarto."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... lo ha parado Don Leandro, el relojero. A propósito. Con llave.", "bubble": "¡A PROPÓSITO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, dice Paco que Leandro ha parado el reloj para no hacerse viejo.", "bubble": "¡NO ENVEJECE!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Qué va. A las siete y cuarto le dejó la novia. En el setenta.", "bubble": "¡LA NOVIA!", "react": ["paco"]},
+    {"who": "paco", "text": "Pues ayer subió a la torre con una caja enorme y un sombrero de copa."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que Leandro ha parado el tiempo y nos va a cobrar por arrancarlo!!", "bubble": "¡EL TIEMPO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "A mediodía, Leandro cuelga un cartel enorme desde lo alto de la torre."},
+    {"who": "lola", "text": "Pone... «Me jubilo. Lo paré para ver si alguien lo echaba de menos».", "bubble": "¡SE JUBILA!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Siete días parado... y en todo el barrio no se ha quejado nadie."},
+    {"who": "mari", "text": "Alguien sí. El gallo de la señora Reme."},
+    {"who": "lola", "to": "mari", "text": "¿El gallo?"},
+    {"who": "mari", "text": "Lleva una semana cantando a las siete y cuarto. De la tarde."}
+  ],
+  "outro": "¿Tú te habrías dado cuenta del reloj?"
+}
