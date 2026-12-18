@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Han elegido REINA de las fiestas a alguien que NO existe 👑",
+  "group": "Comisión Fiestas San Roque 🎉",
+  "theme": "chicle",
+  "members": [
+    {"name": "Begoña (presi)", "color": "#c026d3", "voz": "mujer"},
+    {"name": "Rubén", "color": "#ea580c", "voz": "chico"},
+    {"name": "Tío Ceferino", "color": "#0d9488", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nueve de la noche. En el grupo de la comisión de fiestas, alguien suelta una bomba."},
+    {"who": "Rubén", "text": "Ya está el recuento. La nueva reina de las fiestas es… Margarita."},
+    {"who": "Begoña (presi)", "text": "¿Qué Margarita? ¡Si en el pueblo no hay ninguna Margarita!", "react": ["Tío Ceferino"]},
+    {"who": "Tío Ceferino", "text": "Hubo una. Se fue a Alemania en el setenta y dos."},
+    {"who": "Rubén", "text": "Pues ha sacado ciento doce votos. Y en el pueblo somos noventa."},
+    {"who": "Begoña (presi)", "text": "Eso es tongo. Alguien ha metido papeletas a puñados."},
+    {"who": "Tío Ceferino", "mode": "deleted", "text": "Yo solo he votado tres veces. Bueno, cinco."},
+    {"who": "Rubén", "mode": "shout", "text": "¡¡QUE MARGARITA ESTÁ AHORA MISMO EN LA PLAZA CON LA CORONA!!", "react": ["Begoña (presi)"]},
+    {"who": "Rubén", "text": "Con banda y todo… y se está comiendo los geranios del ayuntamiento."},
+    {"who": "Tío Ceferino", "text": "Es mi cabra. Le hice campaña en el bar. Se lo merece."},
+    {"who": "Begoña (presi)", "text": "Bueno… peor pregón que el del año pasado no va a dar."}
+  ],
+  "outro": "¿A quién votarías tú de reina de las fiestas?"
+}
