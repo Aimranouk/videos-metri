@@ -1,5 +1,5 @@
 {
- "title": "El coche de la autoescuela amanece con 900 KM más 🚗",
+ "title": "Su amigo invisible le regala una LLAVE… y es de un COCHE 🔑",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 8:12. En el grupo de profes de la autoescuela, nadie respira.",
+   "text": "Hoy, 21:12. Grupo del amigo invisible del pádel. Alguien va a confesar.",
    "at": 0.35,
-   "dur": 3.947
+   "dur": 4.245
   },
   {
-   "who": "Andrés",
+   "who": "Pili",
    "mode": "normal",
-   "text": "¿Habéis visto el coche de prácticas? Tiene novecientos kilómetros más que ayer.",
-   "at": 5.027,
-   "dur": 4.068
+   "text": "Tengo que contaros algo. Mi amigo invisible me ha regalado una llave.",
+   "at": 5.325,
+   "dur": 3.857
   },
   {
-   "who": "Merche (directora)",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "¿Novecientos? Si ayer solo dimos tres clases por el polígono.",
-   "at": 9.824,
+   "text": "¿Una llave de qué? Pusimos diez euros de límite.",
+   "at": 9.912,
+   "dur": 2.603
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "Venía con una nota: «Garaje catorce. Ve sola a medianoche».",
+   "at": 13.245,
    "dur": 3.221
   },
   {
-   "who": "Andrés",
+   "who": "Yaiza",
    "mode": "normal",
-   "text": "Y hay nieve en las ruedas. Y un gorro de pompón en el asiento.",
-   "at": 13.776,
-   "dur": 3.117
-  },
-  {
-   "who": "Merche (directora)",
-   "mode": "deleted",
-   "text": "Yo sospecho de Fermín, que hoy viene muy colorado.",
-   "at": 17.622,
-   "dur": 2.645
-  },
-  {
-   "who": "Andrés",
-   "mode": "normal",
-   "text": "El GPS lo dice clarito: la sierra, ida y vuelta, de madrugada.",
-   "at": 20.998,
-   "dur": 3.639
-  },
-  {
-   "who": "Merche (directora)",
-   "mode": "shout",
-   "text": "¡¿Alguien se ha llevado el coche de prácticas a la NIEVE?!",
-   "at": 25.517,
-   "dur": 2.667,
+   "text": "Pili, eso es de peli de miedo. Ni se te ocurra ir.",
+   "at": 17.196,
+   "dur": 2.693,
    "react": [
-    "Andrés",
-    "Fermín"
+    "Pili"
    ]
   },
   {
-   "who": "Fermín",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Fui yo. Bueno… conducía Doña Paquita, mi alumna.",
-   "at": 28.914,
-   "dur": 2.948
+   "text": "Ya he ido. Dentro había un coche tapado con una lona.",
+   "at": 20.619,
+   "dur": 2.667
   },
   {
-   "who": "Andrés",
-   "mode": "normal",
-   "text": "¿Doña Paquita? ¡Si ha suspendido veintitrés veces!",
-   "at": 32.592,
-   "dur": 2.593
+   "who": "Gonzalo",
+   "mode": "shout",
+   "text": "¡¿Un coche?! ¡¿Quién regala un coche en un amigo invisible?!",
+   "at": 24.166,
+   "dur": 2.837,
+   "react": [
+    "Yaiza"
+   ]
   },
   {
-   "who": "Fermín",
-   "mode": "normal",
-   "text": "Por eso. Nunca había visto la nieve. Y ahora sabe entrar en la autovía.",
-   "at": 35.915,
-   "dur": 4.046
+   "who": "Yaiza",
+   "mode": "deleted",
+   "text": "Yo creo que es robado y nos van a detener a todos.",
+   "at": 27.733,
+   "dur": 2.647
   },
   {
-   "who": "Merche (directora)",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Fermín… el freno de tu lado lo usaste, ¿no?",
-   "at": 40.691,
-   "dur": 2.389
+   "text": "Espera. Garaje catorce… Pili, ese garaje es MÍO.",
+   "at": 31.11,
+   "dur": 3.648,
+   "react": [
+    "Pili",
+    "Yaiza"
+   ]
   },
   {
-   "who": "Fermín",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Ni una vez. Frenaba ella. Yo solo cantaba rancheras.",
-   "at": 43.81,
-   "dur": 3.354
+   "text": "La llave se me cayó en la pista. Y la nota era de mi mujer, para mí.",
+   "at": 35.488,
+   "dur": 3.475
+  },
+  {
+   "who": "Yaiza",
+   "mode": "normal",
+   "text": "Entonces tu regalo de verdad era el mío. Un llavero. Vacío.",
+   "at": 39.693,
+   "dur": 3.314
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "Vale… ¿y si os digo que esta mañana lo he pintado de rosa?",
+   "at": 43.737,
+   "dur": 2.944
   }
  ],
  "outro": {
-  "text": "¿Aprobará Doña Paquita a la vigésimo cuarta?",
-  "at": 47.544
+  "text": "¿Qué es lo más raro que te ha tocado en un amigo invisible?",
+  "at": 47.061
  },
- "duration": 51.37,
- "group": "Autoescuela Semáforo · Profes 🚦",
- "theme": "menta",
+ "duration": 51.35,
+ "group": "Amigo invisible Pádel 🎾",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Merche (directora)",
-   "color": "#c2410c",
+   "name": "Pili",
+   "color": "#d6336c",
    "voz": "mujer"
   },
   {
-   "name": "Andrés",
-   "color": "#2d7be0",
-   "voz": "chico"
+   "name": "Gonzalo",
+   "color": "#1c7ed6",
+   "voz": "hombre"
   },
   {
-   "name": "Fermín",
-   "color": "#7c3aed",
-   "voz": "abuelo"
+   "name": "Yaiza",
+   "color": "#2b8a3e",
+   "voz": "chica"
   }
  ]
 }
