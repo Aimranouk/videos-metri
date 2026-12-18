@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Su amigo invisible le regala una LLAVE… y es de un COCHE 🔑",
+  "group": "Amigo invisible Pádel 🎾",
+  "theme": "chicle",
+  "members": [
+    {"name": "Pili", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Gonzalo", "color": "#1c7ed6", "voz": "hombre"},
+    {"name": "Yaiza", "color": "#2b8a3e", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 21:12. Grupo del amigo invisible del pádel. Alguien va a confesar."},
+    {"who": "Pili", "text": "Tengo que contaros algo. Mi amigo invisible me ha regalado una llave."},
+    {"who": "Gonzalo", "text": "¿Una llave de qué? Pusimos diez euros de límite."},
+    {"who": "Pili", "text": "Venía con una nota: «Garaje catorce. Ve sola a medianoche»."},
+    {"who": "Yaiza", "text": "Pili, eso es de peli de miedo. Ni se te ocurra ir.", "react": ["Pili"]},
+    {"who": "Pili", "text": "Ya he ido. Dentro había un coche tapado con una lona."},
+    {"who": "Gonzalo", "mode": "shout", "text": "¡¿Un coche?! ¡¿Quién regala un coche en un amigo invisible?!", "react": ["Yaiza"]},
+    {"who": "Yaiza", "mode": "deleted", "text": "Yo creo que es robado y nos van a detener a todos."},
+    {"who": "Gonzalo", "text": "Espera. Garaje catorce… Pili, ese garaje es MÍO.", "react": ["Pili", "Yaiza"]},
+    {"who": "Gonzalo", "text": "La llave se me cayó en la pista. Y la nota era de mi mujer, para mí."},
+    {"who": "Yaiza", "text": "Entonces tu regalo de verdad era el mío. Un llavero. Vacío."},
+    {"who": "Pili", "text": "Vale… ¿y si os digo que esta mañana lo he pintado de rosa?"}
+  ],
+  "outro": "¿Qué es lo más raro que te ha tocado en un amigo invisible?"
+}
