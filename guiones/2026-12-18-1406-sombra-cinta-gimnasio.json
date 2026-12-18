@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien corre 42 KM cada noche en el gimnasio CERRADO 🏃",
+  "group": "Gym Hierro Fino 🏋️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Quique", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Vanesa (monitora)", "color": "#e0457a", "voz": "chica"},
+    {"name": "Don Aurelio", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el gimnasio sabía quién corría de madrugada… hasta esta noche."},
+    {"who": "Quique", "text": "La cinta tres marca cuarenta y dos kilómetros. Y cerramos a las diez."},
+    {"who": "Vanesa (monitora)", "text": "Yo cierro con llave, os lo juro. Ahí no entra nadie."},
+    {"who": "Quique", "text": "Pues en la cámara se ve una sombra corriendo. Toda la noche."},
+    {"who": "Vanesa (monitora)", "text": "Antes aquí había una academia de baile. Y cerró de repente…"},
+    {"who": "Don Aurelio", "text": "Yo no digo nada. Pero las mancuernas amanecen calentitas."},
+    {"who": "Quique", "mode": "shout", "text": "¡¡QUE LA SOMBRA ESTÁ AHORA MISMO HACIENDO SENTADILLAS!!", "react": ["Vanesa (monitora)"]},
+    {"who": "narrador", "text": "Vanesa enciende la luz. En la cinta, con mallas fosforito, hay una señora de ochenta años."},
+    {"who": "Don Aurelio", "text": "Es mi Pilar. Se está preparando la San Silvestre del pueblo."},
+    {"who": "Don Aurelio", "text": "Le dije que yo también corría. Para picarla."},
+    {"who": "Vanesa (monitora)", "text": "Aurelio, si tú no te has apuntado a nada."},
+    {"who": "Don Aurelio", "text": "Ya. Pero desde que entrena, duerme como un tronco y no ronca."}
+  ],
+  "outro": "¿Tú le dirías a Pilar la verdad?"
+}
