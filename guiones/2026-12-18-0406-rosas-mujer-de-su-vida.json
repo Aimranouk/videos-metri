@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Manda rosas a «la mujer de su vida»… a 37 casas DISTINTAS 💐",
+  "group": "Floristería Las Camelias · Pedidos 💐",
+  "theme": "chicle",
+  "members": [
+    {"name": "Puri (jefa)", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Dani (reparto)", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Consuelo", "color": "#7c3aed", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Floristería Las Camelias. Cada lunes, el mismo señor encarga el mismo ramo."},
+    {"who": "Puri (jefa)", "text": "Doce rosas rojas. Tarjeta: «Para la mujer de mi vida». Como siempre."},
+    {"who": "Dani (reparto)", "text": "Ya. Pero cada lunes me da una dirección DIFERENTE.", "react": ["Puri (jefa)"]},
+    {"who": "Doña Consuelo", "text": "¿Cuántas llevas ya, hijo?"},
+    {"who": "Dani (reparto)", "text": "Treinta y siete. Treinta y siete mujeres de su vida."},
+    {"who": "Doña Consuelo", "mode": "deleted", "text": "Ese hombre tiene más novias que yo macetas."},
+    {"who": "Puri (jefa)", "text": "Dani, hoy le sigues. Discretito, que te conozco."},
+    {"who": "narrador", "text": "Una hora después, Dani escribe desde un portal."},
+    {"who": "Dani (reparto)", "mode": "shout", "text": "¡¡NO LAS MANDA ÉL!! ¡ELLAS LE PAGAN A ÉL!", "react": ["Puri (jefa)", "Doña Consuelo"]},
+    {"who": "Dani (reparto)", "text": "Se las manda para que sus maridos se pongan celosos. Treinta euros."},
+    {"who": "Doña Consuelo", "text": "Qué espabilado. ¿Y eso funciona?"},
+    {"who": "Puri (jefa)", "text": "Funciona. El ramo del jueves es mío. Y mi Andrés ya friega."}
+  ],
+  "outro": "¿Tú contratarías al señor de las rosas?"
+}
