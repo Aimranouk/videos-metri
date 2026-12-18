@@ -1,5 +1,5 @@
 {
- "title": "La abuela escribe: «He VENDIDO la casa del pueblo»… y arde el grupo 🏚️",
+ "title": "El volcán que GANÓ la feria de ciencias… no lo hizo el niño 🌋",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Seis de la mañana. La abuela Fina manda un mensaje que despierta a toda la familia.",
+   "text": "Once y diez de la noche. En el grupo de padres alguien escribe: tengo que confesar algo.",
    "at": 0.35,
-   "dur": 4.456
+   "dur": 4.864
   },
   {
-   "who": "Abuela Fina",
+   "who": "Loli (mamá Iker)",
    "mode": "normal",
-   "text": "Buenos días. Que sepáis que he vendido la casa del pueblo.",
-   "at": 5.536,
-   "dur": 3.246
+   "text": "Tengo que confesar algo. El volcán que ganó la feria… no lo hizo mi Iker.",
+   "at": 5.944,
+   "dur": 3.903
   },
   {
-   "who": "Nuria",
+   "who": "Seño Elvira",
    "mode": "normal",
-   "text": "¿¿Cómo que la has vendido?? ¡Si ahí pasamos todas las Navidades!",
-   "at": 9.512,
-   "dur": 3.093,
+   "text": "¿¿Cómo que no?? ¡Si echaba humo de verdad y tenía luces!",
+   "at": 10.577,
+   "dur": 2.643,
    "react": [
-    "Javi (primo)"
+    "Tomás"
    ]
   },
   {
-   "who": "Javi (primo)",
+   "who": "Tomás",
    "mode": "normal",
-   "text": "Me han dicho que se la ha vendido a un señor de la feria.",
-   "at": 13.335,
-   "dur": 3.072
+   "text": "Yo he oído que lo hizo un ingeniero. Que cobró trescientos euros.",
+   "at": 13.95,
+   "dur": 3.563
   },
   {
-   "who": "Nuria",
+   "who": "Seño Elvira",
    "mode": "normal",
-   "text": "Y que el señor quiere montar ahí una discoteca.",
-   "at": 17.137,
-   "dur": 2.432
+   "text": "Pues ese volcán va a la final regional. Con foto en el periódico del barrio.",
+   "at": 18.243,
+   "dur": 3.897
   },
   {
-   "who": "Javi (primo)",
+   "who": "Tomás",
    "mode": "deleted",
-   "text": "Yo ya había elegido mi cuarto para cuando heredáramos.",
-   "at": 20.299,
-   "dur": 2.88
+   "text": "Con lo que me costó que la lava saliera naranja…",
+   "at": 22.869,
+   "dur": 2.603
   },
   {
-   "who": "Nuria",
+   "who": "Loli (mamá Iker)",
+   "mode": "normal",
+   "text": "Es peor. Apareció hecho en mi cocina a las cuatro de la mañana.",
+   "at": 26.202,
+   "dur": 2.982
+  },
+  {
+   "who": "Seño Elvira",
    "mode": "shout",
-   "text": "¡¡ABUELA, CONTESTA, QUE VA PAPÁ CON LA FURGONETA!!",
-   "at": 24.059,
-   "dur": 2.579,
+   "text": "¡¡LOLI, QUE YA HE RESERVADO EL AUTOBÚS PARA LA FINAL!!",
+   "at": 30.064,
+   "dur": 2.468,
    "react": [
-    "Javi (primo)"
+    "Tomás"
    ]
   },
   {
-   "who": "Abuela Fina",
+   "who": "Loli (mamá Iker)",
    "mode": "normal",
-   "text": "Qué escándalo. Hablo de la casita de muñecas del desván.",
-   "at": 27.368,
-   "dur": 3.183
+   "text": "Lo he visto en la cámara del salón. Un señor en pijama de dinosaurios.",
+   "at": 33.262,
+   "dur": 3.776
   },
   {
-   "who": "Abuela Fina",
+   "who": "Loli (mamá Iker)",
    "mode": "normal",
-   "text": "La que hizo vuestro abuelo. Me han dado cuatro mil euros por internet.",
-   "at": 31.281,
-   "dur": 3.86
-  },
-  {
-   "who": "Javi (primo)",
-   "mode": "normal",
-   "text": "¿¿Cuatro mil por la casita?? ¿Y la casa de verdad cuánto vale?",
-   "at": 35.871,
-   "dur": 3.371,
+   "text": "Tomás, cariño… ese pijama es el tuyo.",
+   "at": 37.768,
+   "dur": 2.219,
    "react": [
-    "Nuria"
+    "Seño Elvira"
    ]
   },
   {
-   "who": "Abuela Fina",
+   "who": "Tomás",
    "mode": "normal",
-   "text": "Esa no la vendo, Javi. Pero acabo de leer lo de tu cuarto.",
-   "at": 39.972,
-   "dur": 3.359
+   "text": "Iker me dijo que eran mis deberes. Y yo en cuarto suspendí ciencias.",
+   "at": 40.717,
+   "dur": 3.989
+  },
+  {
+   "who": "Seño Elvira",
+   "mode": "normal",
+   "text": "Aprobado, Tomás. Pero a la final te vas tú solito en el autobús.",
+   "at": 45.436,
+   "dur": 3.286
   }
  ],
  "outro": {
-  "text": "¿Qué habrías pensado tú al leer el mensaje de la abuela?",
-  "at": 43.711
+  "text": "¿Tú alguna vez le has hecho los deberes a tu hijo?",
+  "at": 49.102
  },
- "duration": 47.78,
- "group": "Familia Ortega 🎄 (sin tío Ramón)",
- "theme": "noche",
+ "duration": 53.1,
+ "group": "Padres 4ºA · Cole Los Almendros 🎒",
+ "theme": "menta",
  "members": [
   {
-   "name": "Abuela Fina",
-   "color": "#c026d3",
-   "voz": "abuela"
-  },
-  {
-   "name": "Nuria",
-   "color": "#0891b2",
+   "name": "Loli (mamá Iker)",
+   "color": "#db2777",
    "voz": "mujer"
   },
   {
-   "name": "Javi (primo)",
-   "color": "#ea580c",
+   "name": "Tomás",
+   "color": "#2563eb",
    "voz": "hombre"
+  },
+  {
+   "name": "Seño Elvira",
+   "color": "#059669",
+   "voz": "chica"
   }
  ]
 }
