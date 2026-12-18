@@ -1,5 +1,5 @@
 {
- "title": "El volcán que GANÓ la feria de ciencias… no lo hizo el niño 🌋",
+ "title": "Han elegido REINA de las fiestas a alguien que NO existe 👑",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Once y diez de la noche. En el grupo de padres alguien escribe: tengo que confesar algo.",
+   "text": "Nueve de la noche. En el grupo de la comisión de fiestas, alguien suelta una bomba.",
    "at": 0.35,
-   "dur": 4.864
+   "dur": 4.245
   },
   {
-   "who": "Loli (mamá Iker)",
+   "who": "Rubén",
    "mode": "normal",
-   "text": "Tengo que confesar algo. El volcán que ganó la feria… no lo hizo mi Iker.",
-   "at": 5.944,
-   "dur": 3.903
+   "text": "Ya está el recuento. La nueva reina de las fiestas es… Margarita.",
+   "at": 5.325,
+   "dur": 3.442
   },
   {
-   "who": "Seño Elvira",
+   "who": "Begoña (presi)",
    "mode": "normal",
-   "text": "¿¿Cómo que no?? ¡Si echaba humo de verdad y tenía luces!",
-   "at": 10.577,
-   "dur": 2.643,
+   "text": "¿Qué Margarita? ¡Si en el pueblo no hay ninguna Margarita!",
+   "at": 9.497,
+   "dur": 2.773,
    "react": [
-    "Tomás"
+    "Tío Ceferino"
    ]
   },
   {
-   "who": "Tomás",
+   "who": "Tío Ceferino",
    "mode": "normal",
-   "text": "Yo he oído que lo hizo un ingeniero. Que cobró trescientos euros.",
-   "at": 13.95,
-   "dur": 3.563
+   "text": "Hubo una. Se fue a Alemania en el setenta y dos.",
+   "at": 13.001,
+   "dur": 2.991
   },
   {
-   "who": "Seño Elvira",
+   "who": "Rubén",
    "mode": "normal",
-   "text": "Pues ese volcán va a la final regional. Con foto en el periódico del barrio.",
-   "at": 18.243,
-   "dur": 3.897
+   "text": "Pues ha sacado ciento doce votos. Y en el pueblo somos noventa.",
+   "at": 16.722,
+   "dur": 3.363
   },
   {
-   "who": "Tomás",
+   "who": "Begoña (presi)",
+   "mode": "normal",
+   "text": "Eso es tongo. Alguien ha metido papeletas a puñados.",
+   "at": 20.815,
+   "dur": 2.981
+  },
+  {
+   "who": "Tío Ceferino",
    "mode": "deleted",
-   "text": "Con lo que me costó que la lava saliera naranja…",
-   "at": 22.869,
-   "dur": 2.603
+   "text": "Yo solo he votado tres veces. Bueno, cinco.",
+   "at": 24.526,
+   "dur": 2.835
   },
   {
-   "who": "Loli (mamá Iker)",
-   "mode": "normal",
-   "text": "Es peor. Apareció hecho en mi cocina a las cuatro de la mañana.",
-   "at": 26.202,
-   "dur": 2.982
-  },
-  {
-   "who": "Seño Elvira",
+   "who": "Rubén",
    "mode": "shout",
-   "text": "¡¡LOLI, QUE YA HE RESERVADO EL AUTOBÚS PARA LA FINAL!!",
-   "at": 30.064,
-   "dur": 2.468,
+   "text": "¡¡QUE MARGARITA ESTÁ AHORA MISMO EN LA PLAZA CON LA CORONA!!",
+   "at": 28.241,
+   "dur": 2.931,
    "react": [
-    "Tomás"
+    "Begoña (presi)"
    ]
   },
   {
-   "who": "Loli (mamá Iker)",
+   "who": "Rubén",
    "mode": "normal",
-   "text": "Lo he visto en la cámara del salón. Un señor en pijama de dinosaurios.",
-   "at": 33.262,
-   "dur": 3.776
+   "text": "Con banda y todo… y se está comiendo los geranios del ayuntamiento.",
+   "at": 31.902,
+   "dur": 3.468
   },
   {
-   "who": "Loli (mamá Iker)",
+   "who": "Tío Ceferino",
    "mode": "normal",
-   "text": "Tomás, cariño… ese pijama es el tuyo.",
-   "at": 37.768,
-   "dur": 2.219,
-   "react": [
-    "Seño Elvira"
-   ]
+   "text": "Es mi cabra. Le hice campaña en el bar. Se lo merece.",
+   "at": 36.101,
+   "dur": 3.054
   },
   {
-   "who": "Tomás",
+   "who": "Begoña (presi)",
    "mode": "normal",
-   "text": "Iker me dijo que eran mis deberes. Y yo en cuarto suspendí ciencias.",
-   "at": 40.717,
-   "dur": 3.989
-  },
-  {
-   "who": "Seño Elvira",
-   "mode": "normal",
-   "text": "Aprobado, Tomás. Pero a la final te vas tú solito en el autobús.",
-   "at": 45.436,
-   "dur": 3.286
+   "text": "Bueno… peor pregón que el del año pasado no va a dar.",
+   "at": 39.885,
+   "dur": 2.752
   }
  ],
  "outro": {
-  "text": "¿Tú alguna vez le has hecho los deberes a tu hijo?",
-  "at": 49.102
+  "text": "¿A quién votarías tú de reina de las fiestas?",
+  "at": 43.017
  },
- "duration": 53.1,
- "group": "Padres 4ºA · Cole Los Almendros 🎒",
- "theme": "menta",
+ "duration": 46.58,
+ "group": "Comisión Fiestas San Roque 🎉",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Loli (mamá Iker)",
-   "color": "#db2777",
+   "name": "Begoña (presi)",
+   "color": "#c026d3",
    "voz": "mujer"
   },
   {
-   "name": "Tomás",
-   "color": "#2563eb",
-   "voz": "hombre"
+   "name": "Rubén",
+   "color": "#ea580c",
+   "voz": "chico"
   },
   {
-   "name": "Seño Elvira",
-   "color": "#059669",
-   "voz": "chica"
+   "name": "Tío Ceferino",
+   "color": "#0d9488",
+   "voz": "abuelo"
   }
  ]
 }
