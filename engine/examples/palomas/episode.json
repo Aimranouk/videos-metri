@@ -1,32 +1,47 @@
 {
- "title": "Cada noche aparece un GNOMO nuevo en su jardín… y ya van 31 🧙",
+ "title": "Moja un DÉCIMO en la fuente cada mañana… a 4 días del sorteo 🎟️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "mari",
-  "rosi"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la urbanización, cada noche aparece un gnomo nuevo en el jardín de Anselmo.",
+   "text": "Cada mañana a las siete, Tomasa moja un papel en la fuente del pueblo.",
    "at": 0.35,
-   "dur": 4.038
+   "dur": 3.648
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari, los he contado. Treinta y un gnomos. Uno por noche.",
-   "at": 4.918,
-   "dur": 3.067,
+   "text": "Lola... es un décimo de lotería. Lo moja para que le dé suerte.",
+   "at": 4.528,
+   "dur": 3.193,
+   "to": "lola",
+   "bubble": {
+    "text": "¡UN DÉCIMO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, dice Paco que a Tomasa le ha tocado el gordo. Antes del sorteo.",
+   "at": 8.251,
+   "dur": 3.638,
    "to": "mari",
    "bubble": {
-    "text": "¡31 GNOMOS!",
+    "text": "¡EL GORDO!",
     "over": "mari"
    },
    "react": [
@@ -35,118 +50,109 @@
   },
   {
    "who": "mari",
-   "mode": "whisper",
-   "text": "Rosi, Toni dice que Anselmo tiene una secta de gnomos.",
-   "at": 8.515,
-   "dur": 2.666,
-   "to": "rosi",
+   "mode": "normal",
+   "text": "Qué va. Yo digo que lo lava porque es dinero sucio.",
+   "at": 12.069,
+   "dur": 2.44,
+   "to": "paco",
    "bubble": {
-    "text": "¡UNA SECTA!",
-    "over": "rosi"
+    "text": "¿SUCIO?",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y que los gnomos le miran por la ventana mientras duerme.",
-   "at": 11.361,
-   "dur": 2.988,
-   "to": "toni",
-   "bubble": {
-    "text": "¡LE MIRAN!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
+   "text": "¿Tomasa? ¡Si devuelve el cambio hasta de un céntimo!",
+   "at": 14.689,
+   "dur": 2.577,
+   "to": "mari"
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pista número dos: todos miran hacia la casa de la señora Pura.",
-   "at": 14.529,
-   "dur": 3.36
-  },
-  {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡Anselmo está VIGILANDO a Pura con un ejército de gnomos!!",
-   "at": 18.219,
-   "dur": 2.887,
+   "text": "Pues ayer compró cava, turrón del caro y un bañador. En diciembre.",
+   "at": 17.447,
+   "dur": 3.389,
+   "to": "paco",
    "bubble": {
-    "text": "¡EJÉRCITO!",
-    "over": "rosi"
+    "text": "¡SOSPECHOSO!",
+    "over": "paco"
    },
    "react": [
-    "toni",
+    "paco",
     "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Que Tomasa está BLANQUEANDO el gordo en la fuente del pueblo!!",
+   "at": 21.166,
+   "dur": 2.767,
+   "bubble": {
+    "text": "¡ESCÁNDALO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, Toni se esconde detrás de la valla. A las tres, se abre una puerta.",
-   "at": 21.286,
-   "dur": 4.307
+   "text": "Entonces Tomasa levanta la vista… y mira fijamente a las tres palomas.",
+   "at": 24.112,
+   "dur": 4.117
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "No es Anselmo. Es Pura. En bata. Con un gnomo en brazos.",
-   "at": 25.773,
-   "dur": 2.813,
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Ay. Que el décimo lo deja secando cada mañana… en esta cornisa.",
+   "at": 28.76,
+   "dur": 3.37,
+   "to": "lola",
    "bubble": {
-    "text": "¡ES PURA!",
-    "over": "toni"
+    "text": "¡AY!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "rosi"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿Pura le deja los gnomos? ¿Por qué?",
-   "at": 28.766,
-   "dur": 1.544
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Lleva un mes pidiéndole perdón. Un gnomo cada noche.",
-   "at": 30.49,
-   "dur": 2.764
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Perdón? ¿Pero qué le hizo?",
-   "at": 33.434,
-   "dur": 1.342,
-   "to": "toni",
-   "bubble": {
-    "text": "¿QUÉ LE HIZO?",
-    "over": "toni"
-   },
-   "react": [
+    "lola",
     "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Regalarle el primer gnomo. Anselmo odia los gnomos.",
-   "at": 34.956,
-   "dur": 2.69
+   "text": "Justo debajo de donde desayunamos nosotras.",
+   "at": 32.31,
+   "dur": 2.462,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Bueno, dicen que si te cae encima, da suerte.",
+   "at": 34.952,
+   "dur": 2.319,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Mari, eso es si te cae a ti. No al número premiado.",
+   "at": 37.451,
+   "dur": 2.644,
+   "to": "mari"
   }
  ],
  "outro": {
-  "text": "¿Tú cuántos gnomos aguantarías antes de perdonarla?",
-  "at": 38.026
+  "text": "¿Y tú dónde guardas tu décimo?",
+  "at": 40.475
  },
- "duration": 42.17
+ "duration": 43.64
 }
