@@ -1,121 +1,140 @@
 {
- "title": "Sebas lleva un ANILLO para Margarita… y ella está CASADA 💍",
+ "title": "Rosario baila con OTRO en el paseo… y su marido no aparece 💃",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "pepe"
+  "mari",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la lonja solo se habla de una cosa: el anillo de Sebas.",
+   "text": "Nadie en el paseo marítimo se esperaba lo de Rosario y Leandro.",
    "at": 0.35,
-   "dur": 3.198
+   "dur": 3.47
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Lola... dicen que el anillo es para Margarita, la de las almejas.",
-   "at": 4.078,
-   "dur": 3.064,
-   "to": "lola",
+   "text": "Carmen... Rosario lleva dos mañanas bailando con otro señor.",
+   "at": 4.35,
+   "dur": 3.09,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN ANILLO!",
-    "over": "lola"
+    "text": "¡CON OTRO!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Margarita? ¡Si lleva treinta años casada con Fermín!",
-   "at": 7.322,
-   "dur": 2.823
+   "text": "¿Y Leandro? ¡Si llevan cuarenta años bailando ahí mismo!",
+   "at": 7.62,
+   "dur": 3.052,
+   "to": "mari"
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues Fermín lo sabe. Lleva dos días llorando en la cámara frigorífica.",
-   "at": 10.325,
-   "dur": 4.012
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y que se lo da hoy. Delante de toda la lonja.",
-   "at": 14.517,
-   "dur": 2.256,
-   "to": "pepe"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¡Callad, callad! Sebas se está subiendo al cajón de la subasta...",
-   "at": 16.953,
-   "dur": 3.182
-  },
-  {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡Que va a SUBASTAR el anillo!! ¡Salida, diez euros!",
-   "at": 20.465,
-   "dur": 2.659,
+   "text": "Leandro no aparece desde el lunes. Ni rastro.",
+   "at": 10.852,
+   "dur": 2.343,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SUBASTA!",
-    "over": "pepe"
+    "text": "¡DESAPARECIDO!",
+    "over": "carmen"
+   }
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Toni, dicen que Rosario ha echado a Leandro de casa.",
+   "at": 13.725,
+   "dur": 3.124,
+   "to": "toni",
+   "bubble": {
+    "text": "¡FUERA!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y el nuevo es un pimpollo de pelo negro, sin bigote.",
+   "at": 17.029,
+   "dur": 2.614,
+   "to": "carmen"
+  },
+  {
+   "who": "toni",
+   "mode": "shout",
+   "text": "¡¡Que se fugan juntos en el crucero del jueves!!",
+   "at": 19.973,
+   "dur": 2.358,
+   "bubble": {
+    "text": "¡SE FUGAN!",
+    "over": "toni"
+   },
+   "react": [
+    "mari",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El anillo no era de Sebas. Le salió esta mañana de dentro de una merluza.",
-   "at": 23.304,
-   "dur": 3.904
+   "text": "Esta mañana, al del pelo negro se le ha volado el sombrero.",
+   "at": 22.511,
+   "dur": 3.049
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "¡Es el de Margarita! Se le cayó al mar en la luna de miel.",
-   "at": 27.388,
-   "dur": 2.724
+   "text": "¡Era Leandro! Afeitado y teñido de arriba abajo.",
+   "at": 25.739,
+   "dur": 2.422,
+   "bubble": {
+    "text": "¡ERA ÉL!",
+    "over": "mari"
+   },
+   "react": [
+    "carmen",
+    "toni"
+   ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y quién se lo ha llevado?",
-   "at": 30.292,
-   "dur": 1.257
+   "text": "Quería saber si Rosario lo reconocía solo por cómo baila.",
+   "at": 28.341,
+   "dur": 3.505
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "normal",
-   "text": "Fermín. Trescientos euros por su propio anillo.",
-   "at": 31.729,
-   "dur": 2.638
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y Margarita, encantada. Dice que la primera vez le costó la mitad.",
-   "at": 34.547,
-   "dur": 3.537
+   "text": "Y ella, tan pancha: «Lo sabía desde el lunes... pero el crucero me lo pagas.»",
+   "at": 32.026,
+   "dur": 3.748,
+   "bubble": {
+    "text": "¡ZAS!",
+    "over": "toni"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pujado por recuperarlo?",
-  "at": 38.464
+  "text": "¿Tú reconocerías a tu pareja sin bigote?",
+  "at": 36.154
  },
- "duration": 41.78
+ "duration": 39.78
 }
