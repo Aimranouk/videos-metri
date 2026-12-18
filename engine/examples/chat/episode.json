@@ -1,5 +1,5 @@
 {
- "title": "Alguien corre 42 KM cada noche en el gimnasio CERRADO 🏃",
+ "title": "Mamá trae a «alguien especial» a Nochebuena… y tiene 32 AÑOS 🎄",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el gimnasio sabía quién corría de madrugada… hasta esta noche.",
+   "text": "Once y doce de la noche. Mamá escribe en el grupo de la familia… y se lía.",
    "at": 0.35,
-   "dur": 3.691
+   "dur": 4.096
   },
   {
-   "who": "Quique",
+   "who": "Mamá",
    "mode": "normal",
-   "text": "La cinta tres marca cuarenta y dos kilómetros. Y cerramos a las diez.",
-   "at": 4.771,
-   "dur": 3.81
+   "text": "Este año en Nochebuena viene alguien especial. Poned un plato más.",
+   "at": 5.176,
+   "dur": 3.707
   },
   {
-   "who": "Vanesa (monitora)",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Yo cierro con llave, os lo juro. Ahí no entra nadie.",
-   "at": 9.311,
-   "dur": 2.629
-  },
-  {
-   "who": "Quique",
-   "mode": "normal",
-   "text": "Pues en la cámara se ve una sombra corriendo. Toda la noche.",
-   "at": 12.67,
-   "dur": 3.04
-  },
-  {
-   "who": "Vanesa (monitora)",
-   "mode": "normal",
-   "text": "Antes aquí había una academia de baile. Y cerró de repente…",
-   "at": 16.44,
-   "dur": 3.046
-  },
-  {
-   "who": "Don Aurelio",
-   "mode": "normal",
-   "text": "Yo no digo nada. Pero las mancuernas amanecen calentitas.",
-   "at": 20.215,
-   "dur": 3.659
-  },
-  {
-   "who": "Quique",
-   "mode": "shout",
-   "text": "¡¡QUE LA SOMBRA ESTÁ AHORA MISMO HACIENDO SENTADILLAS!!",
-   "at": 24.755,
-   "dur": 2.712,
+   "text": "¿Alguien especial? Mamá, ¿tienes novio y no nos lo has contado?",
+   "at": 9.613,
+   "dur": 3.014,
    "react": [
-    "Vanesa (monitora)"
+    "Iván"
+   ]
+  },
+  {
+   "who": "Mamá",
+   "mode": "deleted",
+   "text": "Se llama Bruno y cocina de maravilla.",
+   "at": 13.357,
+   "dur": 2.197
+  },
+  {
+   "who": "Iván",
+   "mode": "normal",
+   "text": "Lucía, ¿lo has visto? Lo ha borrado. Se llama Bruno.",
+   "at": 16.284,
+   "dur": 2.587
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "Ya lo he buscado. Treinta y dos años. Y lleva un cucharón tatuado.",
+   "at": 19.602,
+   "dur": 3.463
+  },
+  {
+   "who": "Iván",
+   "mode": "shout",
+   "text": "¡¡QUE MAMÁ SE TRAE UN NOVIO MÁS JOVEN QUE YO!!",
+   "at": 23.945,
+   "dur": 2.19,
+   "react": [
+    "Lucía"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Vanesa enciende la luz. En la cinta, con mallas fosforito, hay una señora de ochenta años.",
-   "at": 27.647,
-   "dur": 4.926
+   "text": "Mamá tarda cuatro minutos en contestar. Cuatro minutos eternos.",
+   "at": 26.315,
+   "dur": 3.705
   },
   {
-   "who": "Don Aurelio",
+   "who": "Mamá",
    "mode": "normal",
-   "text": "Es mi Pilar. Se está preparando la San Silvestre del pueblo.",
-   "at": 33.303,
-   "dur": 3.537
+   "text": "Bruno es el cocinero. Lo he contratado. Este año no friego ni un plato.",
+   "at": 30.75,
+   "dur": 3.947
   },
   {
-   "who": "Don Aurelio",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Le dije que yo también corría. Para picarla.",
-   "at": 37.57,
-   "dur": 2.711
+   "text": "Mamá… ¿y entonces por qué lo has borrado?",
+   "at": 35.426,
+   "dur": 1.996
   },
   {
-   "who": "Vanesa (monitora)",
+   "who": "Mamá",
    "mode": "normal",
-   "text": "Aurelio, si tú no te has apuntado a nada.",
-   "at": 41.011,
-   "dur": 2.166
-  },
-  {
-   "who": "Don Aurelio",
-   "mode": "normal",
-   "text": "Ya. Pero desde que entrena, duerme como un tronco y no ronca.",
-   "at": 43.907,
-   "dur": 3.574
+   "text": "Porque cobra trescientos euros. Bizum de cien cada uno, cariños.",
+   "at": 38.152,
+   "dur": 3.623
   }
  ],
  "outro": {
-  "text": "¿Tú le dirías a Pilar la verdad?",
-  "at": 47.861
+  "text": "¿Tú pagarías tu parte del cocinero?",
+  "at": 42.155
  },
- "duration": 50.98,
- "group": "Gym Hierro Fino 🏋️",
- "theme": "cielo",
+ "duration": 45.38,
+ "group": "Los Navarro 🍽️",
+ "theme": "noche",
  "members": [
   {
-   "name": "Quique",
-   "color": "#2d7be0",
-   "voz": "chico"
+   "name": "Mamá",
+   "color": "#e0457a",
+   "voz": "mujer"
   },
   {
-   "name": "Vanesa (monitora)",
-   "color": "#e0457a",
+   "name": "Lucía",
+   "color": "#1f8f6a",
    "voz": "chica"
   },
   {
-   "name": "Don Aurelio",
-   "color": "#1f8f6a",
-   "voz": "abuelo"
+   "name": "Iván",
+   "color": "#2d7be0",
+   "voz": "chico"
   }
  ]
 }
