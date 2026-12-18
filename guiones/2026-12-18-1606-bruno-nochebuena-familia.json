@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Mamá trae a «alguien especial» a Nochebuena… y tiene 32 AÑOS 🎄",
+  "group": "Los Navarro 🍽️",
+  "theme": "noche",
+  "members": [
+    {"name": "Mamá", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Lucía", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Once y doce de la noche. Mamá escribe en el grupo de la familia… y se lía."},
+    {"who": "Mamá", "text": "Este año en Nochebuena viene alguien especial. Poned un plato más."},
+    {"who": "Lucía", "text": "¿Alguien especial? Mamá, ¿tienes novio y no nos lo has contado?", "react": ["Iván"]},
+    {"who": "Mamá", "mode": "deleted", "text": "Se llama Bruno y cocina de maravilla."},
+    {"who": "Iván", "text": "Lucía, ¿lo has visto? Lo ha borrado. Se llama Bruno."},
+    {"who": "Lucía", "text": "Ya lo he buscado. Treinta y dos años. Y lleva un cucharón tatuado."},
+    {"who": "Iván", "mode": "shout", "text": "¡¡QUE MAMÁ SE TRAE UN NOVIO MÁS JOVEN QUE YO!!", "react": ["Lucía"]},
+    {"who": "narrador", "text": "Mamá tarda cuatro minutos en contestar. Cuatro minutos eternos."},
+    {"who": "Mamá", "text": "Bruno es el cocinero. Lo he contratado. Este año no friego ni un plato."},
+    {"who": "Lucía", "text": "Mamá… ¿y entonces por qué lo has borrado?"},
+    {"who": "Mamá", "text": "Porque cobra trescientos euros. Bizum de cien cada uno, cariños."}
+  ],
+  "outro": "¿Tú pagarías tu parte del cocinero?"
+}
