@@ -1,5 +1,5 @@
 {
- "title": "Han elegido REINA de las fiestas a alguien que NO existe 👑",
+ "title": "Alguien corre 42 KM cada noche en el gimnasio CERRADO 🏃",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,108 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nueve de la noche. En el grupo de la comisión de fiestas, alguien suelta una bomba.",
+   "text": "Nadie en el gimnasio sabía quién corría de madrugada… hasta esta noche.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 3.691
   },
   {
-   "who": "Rubén",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Ya está el recuento. La nueva reina de las fiestas es… Margarita.",
-   "at": 5.325,
-   "dur": 3.442
+   "text": "La cinta tres marca cuarenta y dos kilómetros. Y cerramos a las diez.",
+   "at": 4.771,
+   "dur": 3.81
   },
   {
-   "who": "Begoña (presi)",
+   "who": "Vanesa (monitora)",
    "mode": "normal",
-   "text": "¿Qué Margarita? ¡Si en el pueblo no hay ninguna Margarita!",
-   "at": 9.497,
-   "dur": 2.773,
-   "react": [
-    "Tío Ceferino"
-   ]
+   "text": "Yo cierro con llave, os lo juro. Ahí no entra nadie.",
+   "at": 9.311,
+   "dur": 2.629
   },
   {
-   "who": "Tío Ceferino",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Hubo una. Se fue a Alemania en el setenta y dos.",
-   "at": 13.001,
-   "dur": 2.991
+   "text": "Pues en la cámara se ve una sombra corriendo. Toda la noche.",
+   "at": 12.67,
+   "dur": 3.04
   },
   {
-   "who": "Rubén",
+   "who": "Vanesa (monitora)",
    "mode": "normal",
-   "text": "Pues ha sacado ciento doce votos. Y en el pueblo somos noventa.",
-   "at": 16.722,
-   "dur": 3.363
+   "text": "Antes aquí había una academia de baile. Y cerró de repente…",
+   "at": 16.44,
+   "dur": 3.046
   },
   {
-   "who": "Begoña (presi)",
+   "who": "Don Aurelio",
    "mode": "normal",
-   "text": "Eso es tongo. Alguien ha metido papeletas a puñados.",
-   "at": 20.815,
-   "dur": 2.981
+   "text": "Yo no digo nada. Pero las mancuernas amanecen calentitas.",
+   "at": 20.215,
+   "dur": 3.659
   },
   {
-   "who": "Tío Ceferino",
-   "mode": "deleted",
-   "text": "Yo solo he votado tres veces. Bueno, cinco.",
-   "at": 24.526,
-   "dur": 2.835
-  },
-  {
-   "who": "Rubén",
+   "who": "Quique",
    "mode": "shout",
-   "text": "¡¡QUE MARGARITA ESTÁ AHORA MISMO EN LA PLAZA CON LA CORONA!!",
-   "at": 28.241,
-   "dur": 2.931,
+   "text": "¡¡QUE LA SOMBRA ESTÁ AHORA MISMO HACIENDO SENTADILLAS!!",
+   "at": 24.755,
+   "dur": 2.712,
    "react": [
-    "Begoña (presi)"
+    "Vanesa (monitora)"
    ]
   },
   {
-   "who": "Rubén",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Con banda y todo… y se está comiendo los geranios del ayuntamiento.",
-   "at": 31.902,
-   "dur": 3.468
+   "text": "Vanesa enciende la luz. En la cinta, con mallas fosforito, hay una señora de ochenta años.",
+   "at": 27.647,
+   "dur": 4.926
   },
   {
-   "who": "Tío Ceferino",
+   "who": "Don Aurelio",
    "mode": "normal",
-   "text": "Es mi cabra. Le hice campaña en el bar. Se lo merece.",
-   "at": 36.101,
-   "dur": 3.054
+   "text": "Es mi Pilar. Se está preparando la San Silvestre del pueblo.",
+   "at": 33.303,
+   "dur": 3.537
   },
   {
-   "who": "Begoña (presi)",
+   "who": "Don Aurelio",
    "mode": "normal",
-   "text": "Bueno… peor pregón que el del año pasado no va a dar.",
-   "at": 39.885,
-   "dur": 2.752
+   "text": "Le dije que yo también corría. Para picarla.",
+   "at": 37.57,
+   "dur": 2.711
+  },
+  {
+   "who": "Vanesa (monitora)",
+   "mode": "normal",
+   "text": "Aurelio, si tú no te has apuntado a nada.",
+   "at": 41.011,
+   "dur": 2.166
+  },
+  {
+   "who": "Don Aurelio",
+   "mode": "normal",
+   "text": "Ya. Pero desde que entrena, duerme como un tronco y no ronca.",
+   "at": 43.907,
+   "dur": 3.574
   }
  ],
  "outro": {
-  "text": "¿A quién votarías tú de reina de las fiestas?",
-  "at": 43.017
+  "text": "¿Tú le dirías a Pilar la verdad?",
+  "at": 47.861
  },
- "duration": 46.58,
- "group": "Comisión Fiestas San Roque 🎉",
- "theme": "chicle",
+ "duration": 50.98,
+ "group": "Gym Hierro Fino 🏋️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Begoña (presi)",
-   "color": "#c026d3",
-   "voz": "mujer"
-  },
-  {
-   "name": "Rubén",
-   "color": "#ea580c",
+   "name": "Quique",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Tío Ceferino",
-   "color": "#0d9488",
+   "name": "Vanesa (monitora)",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Don Aurelio",
+   "color": "#1f8f6a",
    "voz": "abuelo"
   }
  ]
