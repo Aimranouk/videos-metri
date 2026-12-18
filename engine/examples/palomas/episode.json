@@ -1,158 +1,162 @@
 {
- "title": "Un barco lleva 9 días en el puerto… y NADIE baja de él ⚓",
+ "title": "Vende calcetines SIN PAREJA… y se los quitan de las manos 🧦",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "pepe",
-  "mari",
-  "carmen"
+  "carmen",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hay un barco en el puerto que lleva nueve días sin que baje nadie.",
+   "text": "En el mercadillo hay un puesto que solo vende calcetines sueltos. Ninguno tiene pareja.",
    "at": 0.35,
-   "dur": 3.456
+   "dur": 4.8
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari… nueve días. Ni el capitán, ni los marineros. Nadie.",
-   "at": 4.336,
-   "dur": 3.162,
-   "to": "mari",
+   "text": "Toni, esto huele a misterio. Hoy investigamos. Tú vigila el puesto.",
+   "at": 5.68,
+   "dur": 3.681,
+   "to": "toni",
    "bubble": {
-    "text": "¡NADIE!",
-    "over": "mari"
+    "text": "¡A INVESTIGAR!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Carmen, dice Pepe que es un barco fantasma, sin tripulación.",
-   "at": 7.678,
-   "dur": 3.044,
+   "text": "Pista uno: lleva doscientos calcetines vendidos. Y ni uno repetido.",
+   "at": 9.541,
+   "dur": 3.598,
    "to": "carmen",
    "bubble": {
-    "text": "¡FANTASMA!",
+    "text": "¿DOSCIENTOS?",
+    "over": "carmen"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pista dos: la gente los compra… y se va llorando de emoción.",
+   "at": 13.319,
+   "dur": 3.233,
+   "to": "carmen",
+   "bubble": {
+    "text": "¿LLORANDO?",
+    "over": "carmen"
+   }
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Pista tres: llega cada domingo en la furgoneta de una lavandería.",
+   "at": 17.082,
+   "dur": 3.661,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡LAVANDERÍA!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni",
+    "rosi"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Ya lo tengo. Abre lavadoras de noche y se queda uno de cada par.",
+   "at": 20.923,
+   "dur": 3.429,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "shout",
+   "text": "¡¡Que es él quien se lleva los calcetines de todo el barrio!!",
+   "at": 24.682,
+   "dur": 2.861,
+   "bubble": {
+    "text": "¡ERA ÉL!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni",
+    "carmen"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Carmen se acerca al puesto. Hay un cartelito: «Objetos perdidos de la lavandería».",
+   "at": 27.723,
+   "dur": 4.48
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Son los que se tragan las lavadoras. Los devuelve a sus dueños por un euro.",
+   "at": 32.383,
+   "dur": 4.15,
+   "to": "toni",
+   "bubble": {
+    "text": "¡UN EURO!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Por eso lloraban. Se reencontraban con su calcetín perdido.",
+   "at": 36.712,
+   "dur": 3.289,
+   "to": "carmen"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues yo le he comprado uno de rayas precioso. Me queda que ni pintado.",
+   "at": 40.182,
+   "dur": 3.867,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡PRECIOSO!",
     "over": "carmen"
    }
   },
   {
    "who": "carmen",
    "mode": "normal",
-   "text": "Qué fantasma. Por la noche se ven luces y huele a guiso.",
-   "at": 10.902,
-   "dur": 3.039,
-   "to": "pepe",
+   "text": "Rosi… es tuyo. Lo perdiste en agosto. Y aún lleva tu nombre bordado.",
+   "at": 44.228,
+   "dur": 3.979,
+   "to": "rosi",
    "bubble": {
-    "text": "¡GUISO!",
-    "over": "pepe"
+    "text": "¡ERA SUYO!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Pues entonces son contrabandistas esperando a que se vaya la policía.",
-   "at": 14.121,
-   "dur": 4.109
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Y anoche alguien sacó un catalejo y miró al muelle temblando.",
-   "at": 18.76,
-   "dur": 3.008,
-   "bubble": {
-    "text": "¡TEMBLANDO!",
-    "over": "mari"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "shout",
-   "text": "¡¡Que dentro hay un tesoro y alguien lo vigila desde el muelle!!",
-   "at": 22.098,
-   "dur": 3.187,
-   "bubble": {
-    "text": "¡TESORO!",
-    "over": "carmen"
-   },
-   "react": [
-    "pepe",
-    "mari"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "En el muelle, en una silla plegable, lleva nueve días la misma señora.",
-   "at": 25.465,
-   "dur": 3.947
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Es la suegra del capitán. Con una nevera y un táper de croquetas.",
-   "at": 29.941,
-   "dur": 3.467,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡LA SUEGRA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen",
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Él le prometió una cena en casa… y se escondió en el barco.",
-   "at": 33.588,
-   "dur": 2.742
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Y cómo supo la señora en qué barco estaba?",
-   "at": 36.511,
-   "dur": 2.415,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Se lo dije yo. Me dio tres croquetas.",
-   "at": 39.105,
-   "dur": 1.926,
-   "bubble": {
-    "text": "¡TRAIDORA!",
-    "over": "mari"
-   },
-   "react": [
-    "pepe",
-    "carmen"
+    "toni"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú te esconderías nueve días de tu suegra?",
-  "at": 41.411
+  "text": "¿Cuántos calcetines te ha robado a ti la lavadora?",
+  "at": 48.588
  },
- "duration": 45.06
+ "duration": 52.48
 }
