@@ -1,5 +1,5 @@
 {
- "title": "Un perro llega SOLO al parque… con una NOTA en el collar 🐕",
+ "title": "La presidenta confiesa: «Llevo 3 AÑOS entrando en el 5ºB» 🚪",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,126 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Parque Sur, siete de la mañana. Llega un perro solo… con una nota en el collar.",
+   "text": "Hoy, una y doce de la madrugada. La presidenta escribe algo que no debería.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 4.245
   },
   {
-   "who": "Encarni",
-   "mode": "normal",
-   "text": "¿Habéis leído la nota del salchicha? Pone: «Sole, ese chándal no».",
-   "at": 5.176,
-   "dur": 3.903
-  },
-  {
-   "who": "Sole",
-   "mode": "normal",
-   "text": "¿Perdona? ¿Quién escribe eso de mí?",
-   "at": 9.809,
-   "dur": 1.831,
-   "react": [
-    "Jonathan"
-   ]
-  },
-  {
-   "who": "Jonathan",
-   "mode": "normal",
-   "text": "Ayer la mía decía: «Jonathan, devuélvele el táper a tu madre».",
-   "at": 12.37,
-   "dur": 3.211
-  },
-  {
-   "who": "Encarni",
-   "mode": "normal",
-   "text": "Pues a mí me pone cosas bonitas. Que soy la más elegante del parque.",
-   "at": 16.311,
-   "dur": 4.132
-  },
-  {
-   "who": "Sole",
-   "mode": "normal",
-   "text": "Qué casualidad, Encarni. Qué casualidad.",
-   "at": 21.174,
-   "dur": 2.347
-  },
-  {
-   "who": "Jonathan",
-   "mode": "normal",
-   "text": "Le he seguido. El perro entra en TU portal, Encarni.",
-   "at": 24.25,
-   "dur": 2.746,
-   "react": [
-    "Sole"
-   ]
-  },
-  {
-   "who": "Encarni",
+   "who": "Charo (presi)",
    "mode": "deleted",
-   "text": "Será otro portal, hijo, que son todos iguales.",
-   "at": 27.726,
-   "dur": 2.729
+   "text": "Tengo que confesar algo. Llevo tres años entrando en el quinto B.",
+   "at": 5.325,
+   "dur": 3.732
   },
   {
-   "who": "Sole",
-   "mode": "shout",
-   "text": "¡¡Encarni, las notas las escribes TÚ!!",
-   "at": 31.335,
-   "dur": 2.667,
+   "who": "Adrián 1ºC",
+   "mode": "normal",
+   "text": "Charo, lo hemos leído TODOS. ¿Cómo que entras en el quinto B?",
+   "at": 9.787,
+   "dur": 3.101,
    "react": [
-    "Jonathan"
+    "Don Ramiro"
    ]
+  },
+  {
+   "who": "Don Ramiro",
+   "mode": "normal",
+   "text": "¡Si el quinto B está vacío desde que se fue el notario!",
+   "at": 13.618,
+   "dur": 3.144
+  },
+  {
+   "who": "Charo (presi)",
+   "mode": "normal",
+   "text": "Vacío, lo que se dice vacío... no está.",
+   "at": 17.492,
+   "dur": 2.219
+  },
+  {
+   "who": "Don Ramiro",
+   "mode": "normal",
+   "text": "Yo oigo un ruido grave ahí arriba. Todas las noches. Como un lamento.",
+   "at": 20.44,
+   "dur": 4.045
+  },
+  {
+   "who": "Adrián 1ºC",
+   "mode": "shout",
+   "text": "¡¿TIENES AL NOTARIO ENCERRADO EN EL QUINTO?!",
+   "at": 25.365,
+   "dur": 2.034,
+   "react": [
+    "Don Ramiro"
+   ]
+  },
+  {
+   "who": "Charo (presi)",
+   "mode": "normal",
+   "text": "¡Que no! El notario me dejó la llave antes de irse.",
+   "at": 28.129,
+   "dur": 2.579
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y el perro ni siquiera es suyo. Se lo alquila a su vecina por dos euros la mañana.",
-   "at": 34.181,
-   "dur": 4.352
+   "text": "El quinto B está insonorizado. Y Charo lleva tres años aprendiendo a tocar la tuba.",
+   "at": 30.888,
+   "dur": 4.779
   },
   {
-   "who": "Encarni",
+   "who": "Charo (presi)",
    "mode": "normal",
-   "text": "Vale, sí. Pero esta mañana el perro me ha traído una nota a mí.",
-   "at": 39.263,
-   "dur": 3.373
+   "text": "El lamento soy yo, Ramiro. Toco la tuba en la banda de Reyes.",
+   "at": 36.396,
+   "dur": 3.243
   },
   {
-   "who": "Jonathan",
+   "who": "Don Ramiro",
    "mode": "normal",
-   "text": "¿Y qué pone?",
-   "at": 43.367,
-   "dur": 0.81
+   "text": "¿Y por qué lo confiesas a la una de la mañana?",
+   "at": 40.369,
+   "dur": 2.563
   },
   {
-   "who": "Encarni",
+   "who": "Charo (presi)",
    "mode": "normal",
-   "text": "«Encarni, o me subes a cinco euros… o lo cuento todo». Firmado: el perro.",
-   "at": 44.907,
-   "dur": 4.124
+   "text": "Porque mañana vuelve el notario. Así que desde mañana ensayo en el portal. Buenas noches.",
+   "at": 43.662,
+   "dur": 4.864
   }
  ],
  "outro": {
-  "text": "¿Quién crees que escribe ahora las notas?",
-  "at": 49.411
+  "text": "¿Qué preferirías: tuba en el portal o el misterio del quinto?",
+  "at": 48.906
  },
- "duration": 52.81,
- "group": "Perros del Parque Sur 🐾",
- "theme": "noche",
+ "duration": 53.16,
+ "group": "Vecinos Portal 12",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Encarni",
-   "color": "#c2255c",
-   "voz": "abuela"
+   "name": "Charo (presi)",
+   "color": "#d6457a",
+   "voz": "mujer"
   },
   {
-   "name": "Jonathan",
-   "color": "#1971c2",
+   "name": "Adrián 1ºC",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Sole",
-   "color": "#2f9e44",
-   "voz": "mujer"
+   "name": "Don Ramiro",
+   "color": "#1f8f6a",
+   "voz": "abuelo"
   }
  ]
 }
