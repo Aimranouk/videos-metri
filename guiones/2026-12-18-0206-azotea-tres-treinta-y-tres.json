@@ -1,0 +1,82 @@
+{
+  "format": "chat",
+  "title": "La AZOTEA lleva cerrada 15 años… y cada noche se ENCIENDE la luz 🌙",
+  "group": "Comunidad Calle Olmo 12 🏢",
+  "theme": "menta",
+  "members": [
+    {
+      "name": "Amparo (presi)",
+      "color": "#d9468f",
+      "voz": "abuela"
+    },
+    {
+      "name": "Kevin 4ºD",
+      "color": "#2d7be0",
+      "voz": "chico"
+    },
+    {
+      "name": "Celestino (portero)",
+      "color": "#b45309",
+      "voz": "abuelo"
+    }
+  ],
+  "lines": [
+    {
+      "who": "narrador",
+      "text": "Esta azotea lleva quince años cerrada. Y anoche, a las tres y media, se encendió la luz."
+    },
+    {
+      "who": "Amparo (presi)",
+      "text": "¿Quién tiene la llave de la azotea? Que hable ahora."
+    },
+    {
+      "who": "Kevin 4ºD",
+      "text": "Yo lo oigo todas las noches. Pasos, cacharros… y un ruido como de aceite."
+    },
+    {
+      "who": "Amparo (presi)",
+      "text": "¡Aceite a las tres de la mañana! Eso es un laboratorio.",
+      "react": [
+        "Kevin 4ºD"
+      ]
+    },
+    {
+      "who": "Kevin 4ºD",
+      "mode": "deleted",
+      "text": "O un vampiro que fríe cosas."
+    },
+    {
+      "who": "Kevin 4ºD",
+      "text": "He subido a mirar. Hay cola en la escalera. Gente en pijama. Con dinero en la mano."
+    },
+    {
+      "who": "Amparo (presi)",
+      "mode": "shout",
+      "text": "¡¡¿COLA EN MI AZOTEA?!! ¡¡LLAMO A TODO EL MUNDO!!",
+      "react": [
+        "Kevin 4ºD"
+      ]
+    },
+    {
+      "who": "narrador",
+      "text": "Y entonces, por primera vez en quince años, escribe el portero."
+    },
+    {
+      "who": "Celestino (portero)",
+      "text": "Tranquilidad. Es mi churrería. Abro de tres y media a cinco."
+    },
+    {
+      "who": "Kevin 4ºD",
+      "text": "¿Una churrería clandestina en la azotea?"
+    },
+    {
+      "who": "Celestino (portero)",
+      "text": "Y no es la primera vez que la presidenta pasa por aquí."
+    },
+    {
+      "who": "Celestino (portero)",
+      "text": "Amparo, guapa, lo tuyo de siempre: media docena y dos porras. Ya está la masa."
+    }
+  ],
+  "outro": "¿Tú subirías a la azotea a las tres y media?"
+}
