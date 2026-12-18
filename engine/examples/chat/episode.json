@@ -1,5 +1,5 @@
 {
- "title": "Aparece un BIZCOCHO en cada felpudo… y NADIE sabe de quién 🍰",
+ "title": "La abuela escribe: «He VENDIDO la casa del pueblo»… y arde el grupo 🏚️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Bloque nueve. Lleva un mes apareciendo un bizcocho en cada felpudo. Cada mañana.",
+   "text": "Seis de la mañana. La abuela Fina manda un mensaje que despierta a toda la familia.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.456
   },
   {
-   "who": "Rocío 2ºB",
+   "who": "Abuela Fina",
    "mode": "normal",
-   "text": "Hoy otro. De limón. ¿Quién narices está haciendo esto?",
-   "at": 5.325,
-   "dur": 2.667
+   "text": "Buenos días. Que sepáis que he vendido la casa del pueblo.",
+   "at": 5.536,
+   "dur": 3.246
   },
   {
-   "who": "Iker 3ºA",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Yo me los como todos. Pero ya me está dando miedo.",
-   "at": 8.722,
-   "dur": 2.593,
+   "text": "¿¿Cómo que la has vendido?? ¡Si ahí pasamos todas las Navidades!",
+   "at": 9.512,
+   "dur": 3.093,
    "react": [
-    "Rocío 2ºB"
+    "Javi (primo)"
    ]
   },
   {
-   "who": "Rocío 2ºB",
+   "who": "Javi (primo)",
    "mode": "normal",
-   "text": "Dicen que es una vecina que quiere casarse con alguien del bloque.",
-   "at": 12.045,
-   "dur": 3.456
+   "text": "Me han dicho que se la ha vendido a un señor de la feria.",
+   "at": 13.335,
+   "dur": 3.072
   },
   {
-   "who": "Iker 3ºA",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "A mí me han dicho que es para tenernos contentos antes de subir la cuota.",
-   "at": 16.231,
-   "dur": 3.813
+   "text": "Y que el señor quiere montar ahí una discoteca.",
+   "at": 17.137,
+   "dur": 2.432
   },
   {
-   "who": "Rocío 2ºB",
+   "who": "Javi (primo)",
    "mode": "deleted",
-   "text": "Yo creo que llevan algo. Desde el de chocolate duermo como un bebé.",
-   "at": 20.773,
-   "dur": 3.648
+   "text": "Yo ya había elegido mi cuarto para cuando heredáramos.",
+   "at": 20.299,
+   "dur": 2.88
   },
   {
-   "who": "Abelardo",
-   "mode": "normal",
-   "text": "Tengo que confesar algo. Los bizcochos son míos.",
-   "at": 25.151,
-   "dur": 3.159
-  },
-  {
-   "who": "Iker 3ºA",
+   "who": "Nuria",
    "mode": "shout",
-   "text": "¡¿ABELARDO?! ¡¿El que nos denuncia por tender la ropa?!",
-   "at": 29.19,
-   "dur": 2.488,
+   "text": "¡¡ABUELA, CONTESTA, QUE VA PAPÁ CON LA FURGONETA!!",
+   "at": 24.059,
+   "dur": 2.579,
    "react": [
-    "Rocío 2ºB"
+    "Javi (primo)"
    ]
   },
   {
-   "who": "Abelardo",
+   "who": "Abuela Fina",
    "mode": "normal",
-   "text": "Me presento a un concurso de repostería de la tele. Necesitaba catadores.",
-   "at": 32.408,
-   "dur": 4.484
+   "text": "Qué escándalo. Hablo de la casita de muñecas del desván.",
+   "at": 27.368,
+   "dur": 3.183
   },
   {
-   "who": "Rocío 2ºB",
+   "who": "Abuela Fina",
    "mode": "normal",
-   "text": "Qué bonito, Abelardo. ¿Y por qué el mío siempre está quemado?",
-   "at": 37.622,
-   "dur": 3.007
+   "text": "La que hizo vuestro abuelo. Me han dado cuatro mil euros por internet.",
+   "at": 31.281,
+   "dur": 3.86
   },
   {
-   "who": "Abelardo",
+   "who": "Javi (primo)",
    "mode": "normal",
-   "text": "Porque los quemados son para la presidenta. Y la presidenta eres tú.",
-   "at": 41.359,
-   "dur": 4.017,
+   "text": "¿¿Cuatro mil por la casita?? ¿Y la casa de verdad cuánto vale?",
+   "at": 35.871,
+   "dur": 3.371,
    "react": [
-    "Iker 3ºA"
+    "Nuria"
    ]
   },
   {
-   "who": "Rocío 2ºB",
+   "who": "Abuela Fina",
    "mode": "normal",
-   "text": "Pues apunta otra receta, Abelardo: la cuota sube el lunes.",
-   "at": 46.106,
-   "dur": 3.392
+   "text": "Esa no la vendo, Javi. Pero acabo de leer lo de tu cuarto.",
+   "at": 39.972,
+   "dur": 3.359
   }
  ],
  "outro": {
-  "text": "¿Tú te comerías un bizcocho de un vecino misterioso?",
-  "at": 49.878
+  "text": "¿Qué habrías pensado tú al leer el mensaje de la abuela?",
+  "at": 43.711
  },
- "duration": 54.11,
- "group": "Bloque 9 · Vecinos 🏢",
- "theme": "cielo",
+ "duration": 47.78,
+ "group": "Familia Ortega 🎄 (sin tío Ramón)",
+ "theme": "noche",
  "members": [
   {
-   "name": "Rocío 2ºB",
-   "color": "#d97706",
+   "name": "Abuela Fina",
+   "color": "#c026d3",
+   "voz": "abuela"
+  },
+  {
+   "name": "Nuria",
+   "color": "#0891b2",
    "voz": "mujer"
   },
   {
-   "name": "Iker 3ºA",
-   "color": "#2563eb",
-   "voz": "chico"
-  },
-  {
-   "name": "Abelardo",
-   "color": "#15803d",
-   "voz": "abuelo"
+   "name": "Javi (primo)",
+   "color": "#ea580c",
+   "voz": "hombre"
   }
  ]
 }
