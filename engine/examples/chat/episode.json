@@ -1,5 +1,5 @@
 {
- "title": "Alguien ARRANCA el final de TODAS las novelas… y lo COBRA 📚",
+ "title": "La AZOTEA lleva cerrada 15 años… y cada noche se ENCIENDE la luz 🌙",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En esta biblioteca, a todas las novelas de misterio les falta la última página.",
+   "text": "Esta azotea lleva quince años cerrada. Y anoche, a las tres y media, se encendió la luz.",
    "at": 0.35,
-   "dur": 4.373
+   "dur": 4.881
   },
   {
-   "who": "Pilar",
+   "who": "Amparo (presi)",
    "mode": "normal",
-   "text": "Hugo, otra más. Ya van ochenta y seis novelas sin final.",
-   "at": 5.453,
-   "dur": 3.221
+   "text": "¿Quién tiene la llave de la azotea? Que hable ahora.",
+   "at": 5.961,
+   "dur": 2.653
   },
   {
-   "who": "Hugo",
+   "who": "Kevin 4ºD",
    "mode": "normal",
-   "text": "¿Y quién es el asesino?",
-   "at": 9.405,
-   "dur": 1.309
+   "text": "Yo lo oigo todas las noches. Pasos, cacharros… y un ruido como de aceite.",
+   "at": 9.344,
+   "dur": 3.874
   },
   {
-   "who": "Pilar",
+   "who": "Amparo (presi)",
    "mode": "normal",
-   "text": "¡Pues eso! ¡Que no lo sabe nadie!",
-   "at": 11.444,
-   "dur": 1.741,
+   "text": "¡Aceite a las tres de la mañana! Eso es un laboratorio.",
+   "at": 13.948,
+   "dur": 3.11,
    "react": [
-    "Hugo"
+    "Kevin 4ºD"
    ]
   },
   {
-   "who": "Hugo",
+   "who": "Kevin 4ºD",
    "mode": "deleted",
-   "text": "El mayordomo. Siempre es el mayordomo.",
-   "at": 13.915,
-   "dur": 2.116
+   "text": "O un vampiro que fríe cosas.",
+   "at": 17.788,
+   "dur": 1.695
   },
   {
-   "who": "Pilar",
+   "who": "Kevin 4ºD",
    "mode": "normal",
-   "text": "Espera, hay una nota: «Si quiere saber el final, llame al tercero B».",
-   "at": 16.761,
-   "dur": 3.669
+   "text": "He subido a mirar. Hay cola en la escalera. Gente en pijama. Con dinero en la mano.",
+   "at": 20.213,
+   "dur": 3.978
   },
   {
-   "who": "Hugo",
-   "mode": "normal",
-   "text": "He llamado. Abre un señor con un delantal. Y pide una tortilla.",
-   "at": 21.16,
-   "dur": 3.32
-  },
-  {
-   "who": "Pilar",
+   "who": "Amparo (presi)",
    "mode": "shout",
-   "text": "¡¡¿COBRA LOS FINALES EN TORTILLAS?!!",
-   "at": 25.36,
-   "dur": 1.707,
+   "text": "¡¡¿COLA EN MI AZOTEA?!! ¡¡LLAMO A TODO EL MUNDO!!",
+   "at": 25.071,
+   "dur": 2.219,
    "react": [
-    "Hugo"
+    "Kevin 4ºD"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces escribe Don Evaristo, el socio más antiguo.",
-   "at": 27.247,
-   "dur": 3.328
+   "text": "Y entonces, por primera vez en quince años, escribe el portero.",
+   "at": 27.47,
+   "dur": 3.456
   },
   {
-   "who": "Don Evaristo",
+   "who": "Celestino (portero)",
    "mode": "normal",
-   "text": "Con cebolla, digo el asesino. Sin cebolla, solo una pista.",
-   "at": 31.305,
-   "dur": 3.67
+   "text": "Tranquilidad. Es mi churrería. Abro de tres y media a cinco.",
+   "at": 31.656,
+   "dur": 3.658
   },
   {
-   "who": "Pilar",
+   "who": "Kevin 4ºD",
    "mode": "normal",
-   "text": "¡Devuelva las páginas ahora mismo!",
-   "at": 35.705,
-   "dur": 1.941
+   "text": "¿Una churrería clandestina en la azotea?",
+   "at": 36.044,
+   "dur": 2.09
   },
   {
-   "who": "Don Evaristo",
+   "who": "Celestino (portero)",
    "mode": "normal",
-   "text": "Imposible. Se me han mezclado con las recetas de mi mujer.",
-   "at": 38.376,
-   "dur": 3.379
+   "text": "Y no es la primera vez que la presidenta pasa por aquí.",
+   "at": 38.864,
+   "dur": 3.396
   },
   {
-   "who": "Hugo",
+   "who": "Celestino (portero)",
    "mode": "normal",
-   "text": "¡Por eso me dijo que a la condesa la mataron a fuego lento!",
-   "at": 42.485,
-   "dur": 3.145
+   "text": "Amparo, guapa, lo tuyo de siempre: media docena y dos porras. Ya está la masa.",
+   "at": 42.99,
+   "dur": 4.742
   }
  ],
  "outro": {
-  "text": "¿Tú con cebolla o sin cebolla?",
-  "at": 46.01
+  "text": "¿Tú subirías a la azotea a las tres y media?",
+  "at": 48.113
  },
- "duration": 48.96,
- "group": "Biblioteca · Turno de tarde 📚",
- "theme": "noche",
+ "duration": 51.83,
+ "group": "Comunidad Calle Olmo 12 🏢",
+ "theme": "menta",
  "members": [
   {
-   "name": "Pilar",
-   "color": "#c0417a",
-   "voz": "mujer"
+   "name": "Amparo (presi)",
+   "color": "#d9468f",
+   "voz": "abuela"
   },
   {
-   "name": "Hugo",
+   "name": "Kevin 4ºD",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Don Evaristo",
+   "name": "Celestino (portero)",
    "color": "#b45309",
    "voz": "abuelo"
   }
