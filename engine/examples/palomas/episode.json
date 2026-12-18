@@ -1,158 +1,143 @@
 {
- "title": "Moja un DÉCIMO en la fuente cada mañana… a 4 días del sorteo 🎟️",
+ "title": "Cuelga una sábana con UNA LETRA cada día… y ya van 9 🧺",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana a las siete, Tomasa moja un papel en la fuente del pueblo.",
+   "text": "Nadie en el bloque sabía qué tramaba la del cuarto… hasta hoy.",
    "at": 0.35,
-   "dur": 3.648
+   "dur": 3.164
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... es un décimo de lotería. Lo moja para que le dé suerte.",
-   "at": 4.528,
-   "dur": 3.193,
-   "to": "lola",
+   "text": "Carmen… cada día tiende una sábana con una letra. Ya van nueve.",
+   "at": 4.044,
+   "dur": 3.322,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN DÉCIMO!",
-    "over": "lola"
+    "text": "¡NUEVE!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Es una declaración de amor. Para el del bloque de enfrente, fijo.",
+   "at": 7.546,
+   "dur": 3.289,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡AMOR!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari, dice Paco que a Tomasa le ha tocado el gordo. Antes del sorteo.",
-   "at": 8.251,
-   "dur": 3.638,
-   "to": "mari",
+   "text": "Qué amor ni qué amor. Es un mensaje en clave. Para el amante.",
+   "at": 11.365,
+   "dur": 3.168,
+   "to": "toni",
    "bubble": {
-    "text": "¡EL GORDO!",
-    "over": "mari"
+    "text": "¡AMANTE!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Qué va. Yo digo que lo lava porque es dinero sucio.",
-   "at": 12.069,
-   "dur": 2.44,
-   "to": "paco",
+   "text": "Las últimas cuatro dicen… ce, a, ce, a.",
+   "at": 14.713,
+   "dur": 2.118,
+   "to": "carmen",
    "bubble": {
-    "text": "¿SUCIO?",
-    "over": "paco"
+    "text": "¿C-A-C-A?",
+    "over": "carmen"
+   }
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¡Que se lo dice al marido! ¡Que lo echa de casa por las sábanas!",
+   "at": 17.012,
+   "dur": 3.357,
+   "bubble": {
+    "text": "¡LO ECHA!",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Tomasa? ¡Si devuelve el cambio hasta de un céntimo!",
-   "at": 14.689,
-   "dur": 2.577,
-   "to": "mari"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Pues ayer compró cava, turrón del caro y un bañador. En diciembre.",
-   "at": 17.447,
-   "dur": 3.389,
-   "to": "paco",
-   "bubble": {
-    "text": "¡SOSPECHOSO!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que Tomasa está BLANQUEANDO el gordo en la fuente del pueblo!!",
-   "at": 21.166,
-   "dur": 2.767,
+   "text": "¡¡Callaos, que acaba de colgar la décima!!",
+   "at": 20.699,
+   "dur": 1.985,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "mari"
+    "text": "¡LA DÉCIMA!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Tomasa levanta la vista… y mira fijamente a las tres palomas.",
-   "at": 24.112,
-   "dur": 4.117
+   "text": "Diez sábanas. Diez letras. Fuera cacas. Y debajo, una paloma pintada y tachada.",
+   "at": 22.864,
+   "dur": 4.544
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Ay. Que el décimo lo deja secando cada mañana… en esta cornisa.",
-   "at": 28.76,
-   "dur": 3.37,
-   "to": "lola",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pepe… la paloma tachada lleva gorra.",
+   "at": 27.588,
+   "dur": 2.23,
+   "to": "pepe",
    "bubble": {
-    "text": "¡AY!",
-    "over": "lola"
+    "text": "¡GORRA!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Justo debajo de donde desayunamos nosotras.",
-   "at": 32.31,
-   "dur": 2.462,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Bueno, dicen que si te cae encima, da suerte.",
-   "at": 34.952,
-   "dur": 2.319,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Mari, eso es si te cae a ti. No al número premiado.",
-   "at": 37.451,
-   "dur": 2.644,
-   "to": "mari"
+   "text": "Pues mañana me mudo. Al balcón del quinto, que ese no tiende.",
+   "at": 29.998,
+   "dur": 3.438
   }
  ],
  "outro": {
-  "text": "¿Y tú dónde guardas tu décimo?",
-  "at": 40.475
+  "text": "¿Qué pondría la sábana número once?",
+  "at": 33.816
  },
- "duration": 43.64
+ "duration": 36.96
 }
