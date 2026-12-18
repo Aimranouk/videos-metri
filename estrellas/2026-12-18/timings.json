@@ -1,0 +1,107 @@
+{
+ "duration": 38.9,
+ "lines": [
+  {
+   "who": "nieves",
+   "mode": "shout",
+   "text": "¡¡El muñeco de nieve se escapa cada noche de la bola!!",
+   "gap": 0.12,
+   "at": 0.1,
+   "dur": 2.595
+  },
+  {
+   "who": "narrador",
+   "text": "Una bola de nieve, en la estantería del salón. Aquí no cae un copo sin que se sepa.",
+   "gap": 0.1,
+   "at": 2.815,
+   "dur": 4.501
+  },
+  {
+   "who": "pina",
+   "mode": "whisper",
+   "text": "Sale por el tapón de abajo. Yo le he visto, con un cubo.",
+   "gap": 0.12,
+   "at": 7.417,
+   "dur": 3.174
+  },
+  {
+   "who": "casita",
+   "text": "Y vuelve de madrugada. Mojado... y lleno de arena.",
+   "gap": 0.12,
+   "at": 10.71,
+   "dur": 2.829
+  },
+  {
+   "who": "nieves",
+   "mode": "shout",
+   "text": "¿¡Arena!? ¡¡Tiene un lío en la bola de la playa!!",
+   "gap": 0.12,
+   "at": 13.659,
+   "dur": 1.943
+  },
+  {
+   "who": "pina",
+   "text": "Con la de la palmera. La del bikini de purpurina.",
+   "gap": 0.3,
+   "at": 15.722,
+   "dur": 2.68
+  },
+  {
+   "who": "narrador",
+   "text": "Y entonces... se abre el tapón.",
+   "gap": 0.3,
+   "at": 18.702,
+   "dur": 1.728
+  },
+  {
+   "who": "bolo",
+   "text": "¿Un lío? Qué va. Le vendo nieve. En la playa la pagan a precio de oro.",
+   "gap": 0.15,
+   "at": 20.73,
+   "dur": 3.691
+  },
+  {
+   "who": "casita",
+   "text": "¿Nieve? ¿Qué nieve?",
+   "gap": 0.15,
+   "at": 24.571,
+   "dur": 1.149
+  },
+  {
+   "who": "bolo",
+   "text": "La nuestra. Llevo un mes vendiéndola, cubo a cubo.",
+   "gap": 0.3,
+   "at": 25.87,
+   "dur": 2.718
+  },
+  {
+   "who": "narrador",
+   "text": "Justo entonces... alguien agita la bola.",
+   "gap": 0.25,
+   "at": 28.889,
+   "dur": 2.154
+  },
+  {
+   "who": "nieves",
+   "mode": "shout",
+   "text": "¡¡No cae nada!! ¡¡Nos hemos quedado sin nieve!!",
+   "gap": 0.25,
+   "at": 31.293,
+   "dur": 2.113
+  },
+  {
+   "who": "bolo",
+   "mode": "whisper",
+   "text": "Bueno... os queda la purpurina.",
+   "gap": 0.35,
+   "at": 33.655,
+   "dur": 1.706
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú le habrías delatado?",
+   "at": 35.712,
+   "dur": 1.387
+  }
+ ]
+}
