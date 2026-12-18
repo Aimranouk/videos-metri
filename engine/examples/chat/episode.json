@@ -1,5 +1,5 @@
 {
- "title": "Mamá trae a «alguien especial» a Nochebuena… y tiene 32 AÑOS 🎄",
+ "title": "El coche de la autoescuela amanece con 900 KM más 🚗",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Once y doce de la noche. Mamá escribe en el grupo de la familia… y se lía.",
+   "text": "Hoy, 8:12. En el grupo de profes de la autoescuela, nadie respira.",
    "at": 0.35,
-   "dur": 4.096
-  },
-  {
-   "who": "Mamá",
-   "mode": "normal",
-   "text": "Este año en Nochebuena viene alguien especial. Poned un plato más.",
-   "at": 5.176,
-   "dur": 3.707
-  },
-  {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "¿Alguien especial? Mamá, ¿tienes novio y no nos lo has contado?",
-   "at": 9.613,
-   "dur": 3.014,
-   "react": [
-    "Iván"
-   ]
-  },
-  {
-   "who": "Mamá",
-   "mode": "deleted",
-   "text": "Se llama Bruno y cocina de maravilla.",
-   "at": 13.357,
-   "dur": 2.197
-  },
-  {
-   "who": "Iván",
-   "mode": "normal",
-   "text": "Lucía, ¿lo has visto? Lo ha borrado. Se llama Bruno.",
-   "at": 16.284,
-   "dur": 2.587
-  },
-  {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "Ya lo he buscado. Treinta y dos años. Y lleva un cucharón tatuado.",
-   "at": 19.602,
-   "dur": 3.463
-  },
-  {
-   "who": "Iván",
-   "mode": "shout",
-   "text": "¡¡QUE MAMÁ SE TRAE UN NOVIO MÁS JOVEN QUE YO!!",
-   "at": 23.945,
-   "dur": 2.19,
-   "react": [
-    "Lucía"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Mamá tarda cuatro minutos en contestar. Cuatro minutos eternos.",
-   "at": 26.315,
-   "dur": 3.705
-  },
-  {
-   "who": "Mamá",
-   "mode": "normal",
-   "text": "Bruno es el cocinero. Lo he contratado. Este año no friego ni un plato.",
-   "at": 30.75,
    "dur": 3.947
   },
   {
-   "who": "Lucía",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Mamá… ¿y entonces por qué lo has borrado?",
-   "at": 35.426,
-   "dur": 1.996
+   "text": "¿Habéis visto el coche de prácticas? Tiene novecientos kilómetros más que ayer.",
+   "at": 5.027,
+   "dur": 4.068
   },
   {
-   "who": "Mamá",
+   "who": "Merche (directora)",
    "mode": "normal",
-   "text": "Porque cobra trescientos euros. Bizum de cien cada uno, cariños.",
-   "at": 38.152,
-   "dur": 3.623
+   "text": "¿Novecientos? Si ayer solo dimos tres clases por el polígono.",
+   "at": 9.824,
+   "dur": 3.221
+  },
+  {
+   "who": "Andrés",
+   "mode": "normal",
+   "text": "Y hay nieve en las ruedas. Y un gorro de pompón en el asiento.",
+   "at": 13.776,
+   "dur": 3.117
+  },
+  {
+   "who": "Merche (directora)",
+   "mode": "deleted",
+   "text": "Yo sospecho de Fermín, que hoy viene muy colorado.",
+   "at": 17.622,
+   "dur": 2.645
+  },
+  {
+   "who": "Andrés",
+   "mode": "normal",
+   "text": "El GPS lo dice clarito: la sierra, ida y vuelta, de madrugada.",
+   "at": 20.998,
+   "dur": 3.639
+  },
+  {
+   "who": "Merche (directora)",
+   "mode": "shout",
+   "text": "¡¿Alguien se ha llevado el coche de prácticas a la NIEVE?!",
+   "at": 25.517,
+   "dur": 2.667,
+   "react": [
+    "Andrés",
+    "Fermín"
+   ]
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Fui yo. Bueno… conducía Doña Paquita, mi alumna.",
+   "at": 28.914,
+   "dur": 2.948
+  },
+  {
+   "who": "Andrés",
+   "mode": "normal",
+   "text": "¿Doña Paquita? ¡Si ha suspendido veintitrés veces!",
+   "at": 32.592,
+   "dur": 2.593
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Por eso. Nunca había visto la nieve. Y ahora sabe entrar en la autovía.",
+   "at": 35.915,
+   "dur": 4.046
+  },
+  {
+   "who": "Merche (directora)",
+   "mode": "normal",
+   "text": "Fermín… el freno de tu lado lo usaste, ¿no?",
+   "at": 40.691,
+   "dur": 2.389
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Ni una vez. Frenaba ella. Yo solo cantaba rancheras.",
+   "at": 43.81,
+   "dur": 3.354
   }
  ],
  "outro": {
-  "text": "¿Tú pagarías tu parte del cocinero?",
-  "at": 42.155
+  "text": "¿Aprobará Doña Paquita a la vigésimo cuarta?",
+  "at": 47.544
  },
- "duration": 45.38,
- "group": "Los Navarro 🍽️",
- "theme": "noche",
+ "duration": 51.37,
+ "group": "Autoescuela Semáforo · Profes 🚦",
+ "theme": "menta",
  "members": [
   {
-   "name": "Mamá",
-   "color": "#e0457a",
+   "name": "Merche (directora)",
+   "color": "#c2410c",
    "voz": "mujer"
   },
   {
-   "name": "Lucía",
-   "color": "#1f8f6a",
-   "voz": "chica"
-  },
-  {
-   "name": "Iván",
+   "name": "Andrés",
    "color": "#2d7be0",
    "voz": "chico"
+  },
+  {
+   "name": "Fermín",
+   "color": "#7c3aed",
+   "voz": "abuelo"
   }
  ]
 }
