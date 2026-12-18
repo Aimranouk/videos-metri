@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Cada noche aparece un GNOMO nuevo en su jardín… y ya van 31 🧙",
+  "mood": "noche",
+  "barrio": "la-urba",
+  "cast": ["toni", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En la urbanización, cada noche aparece un gnomo nuevo en el jardín de Anselmo."},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Mari, los he contado. Treinta y un gnomos. Uno por noche.", "bubble": "¡31 GNOMOS!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi, Toni dice que Anselmo tiene una secta de gnomos.", "bubble": "¡UNA SECTA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "Y que los gnomos le miran por la ventana mientras duerme.", "bubble": "¡LE MIRAN!", "react": ["toni"]},
+    {"who": "toni", "text": "Pista número dos: todos miran hacia la casa de la señora Pura."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Anselmo está VIGILANDO a Pura con un ejército de gnomos!!", "bubble": "¡EJÉRCITO!", "react": ["toni", "mari"]},
+    {"who": "narrador", "text": "Esa noche, Toni se esconde detrás de la valla. A las tres, se abre una puerta."},
+    {"who": "toni", "text": "No es Anselmo. Es Pura. En bata. Con un gnomo en brazos.", "bubble": "¡ES PURA!", "react": ["mari", "rosi"]},
+    {"who": "mari", "text": "¿Pura le deja los gnomos? ¿Por qué?"},
+    {"who": "toni", "text": "Lleva un mes pidiéndole perdón. Un gnomo cada noche."},
+    {"who": "rosi", "to": "toni", "text": "¿Perdón? ¿Pero qué le hizo?", "bubble": "¿QUÉ LE HIZO?", "react": ["mari"]},
+    {"who": "toni", "text": "Regalarle el primer gnomo. Anselmo odia los gnomos."}
+  ],
+  "outro": "¿Tú cuántos gnomos aguantarías antes de perdonarla?"
+}
