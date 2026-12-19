@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El banco de la alameda amanece ROSA… y nadie sabe quién fue 🎨",
+  "mood": "noche",
+  "barrio": "la-alameda",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Esta noche el pueblo entero quiere saber quién pintó de rosa el banco."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari, he mirado el banco con lupa. La pintura aún está fresca.", "bubble": "¡FRESCA!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Lola, hay huellas rosas que van hacia la panadería.", "bubble": "PISTAS"},
+    {"who": "lola", "to": "paco", "text": "Pues claro, la panadera. Siempre dice que el gris le deprime.", "bubble": "¡LA PANADERA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Las huellas no son de zapato. Son pequeñitas... y de tres dedos.", "bubble": "¿TRES DEDOS?", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "Tres dedos... eso es un pájaro. Y de nuestro tamaño."},
+    {"who": "paco", "mode": "shout", "text": "¡¡El culpable es una paloma de esta alameda!!", "bubble": "¡UNA PALOMA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces Paco y Mari se giran despacio... y miran a Lola."},
+    {"who": "mari", "to": "lola", "text": "Lola... ¿tú siempre has sido rosa?", "bubble": "¿ROSA?", "react": ["paco"]},
+    {"who": "lola", "text": "Yo antes era gris. Lo pinté yo, y me senté sin querer."},
+    {"who": "lola", "text": "Pero me queda tan bien que mañana pinto la farola.", "bubble": "¡LA FAROLA!", "react": ["paco", "mari"]}
+  ],
+  "outro": "¿Tú habrías delatado a Lola?"
+}
