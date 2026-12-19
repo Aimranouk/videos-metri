@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Le cantan a doña Remedios cada medianoche… y tiene 84 AÑOS 🎸",
+  "mood": "noche",
+  "barrio": "casco-antiguo",
+  "cast": ["toni", "carmen", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada medianoche, un chico canta bajo el balcón de doña Remedios."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... a doña Remedios le canta un chaval con guitarra. Todas las noches.", "bubble": "¡SERENATA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "¿A Remedios? ¡Si tiene ochenta y cuatro años y mecedora!", "bubble": "¿PERDONA?"},
+    {"who": "toni", "to": "carmen", "text": "Y ella sale al balcón y le tira un clavel. Cada noche."},
+    {"who": "carmen", "to": "mari", "mode": "whisper", "text": "Mari, que Remedios tiene un novio de veinte años. Guitarrista.", "bubble": "¡NOVIO!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "text": "¿Veinte? Yo he oído que se fugan juntos al Caribe en enero.", "bubble": "¡SE FUGAN!"},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Remedios se escapa al Caribe con el guitarrista!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "mari"]},
+    {"who": "toni", "text": "Pues esta noche ella le ha gritado: ¡Así no, Rubén! ¡Otra vez!", "bubble": "¿OTRA VEZ?", "react": ["carmen", "mari"]},
+    {"who": "mari", "text": "Claro. Remedios fue cantante de copla. Le da clase desde el balcón."},
+    {"who": "carmen", "to": "mari", "text": "¿Y el clavel de cada noche?"},
+    {"who": "mari", "to": "carmen", "text": "Es la nota. Clavel blanco, aprobado. Clavel rojo, suspenso."},
+    {"who": "toni", "text": "Pues lleva tres meses de rojos. Ya ha suspendido la maceta entera."}
+  ],
+  "outro": "¿Aprobará Rubén antes de que se acaben los claveles?"
+}
