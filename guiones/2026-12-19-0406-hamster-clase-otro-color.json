@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El hámster de la clase vuelve del finde… de OTRO COLOR 🐹",
+  "group": "Familias 2ºC 🎒",
+  "theme": "chicle",
+  "members": [
+    {"name": "Begoña", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Chelo", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Seño Marisa", "color": "#8a4fd6", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, diez de la noche. Mañana el hámster de clase vuelve al cole."},
+    {"who": "Begoña", "text": "Familias, Bigotes ha pasado el finde en casa. Todo perfecto."},
+    {"who": "Iván", "text": "Begoña, Bigotes era marrón. En tu foto sale blanco.", "react": ["Abuela Chelo"]},
+    {"who": "Begoña", "text": "Será la luz del salón. Con el frío les cambia el pelo."},
+    {"who": "Abuela Chelo", "text": "He repasado las fotos de cada finde desde septiembre. Agarraos."},
+    {"who": "Abuela Chelo", "text": "Marrón, gris, rubio, con manchas… y uno con el pelo rizado."},
+    {"who": "Iván", "mode": "shout", "text": "¡¡Llevamos seis hámsteres distintos y nadie ha dicho nada!!", "react": ["Begoña", "Abuela Chelo"]},
+    {"who": "Begoña", "mode": "deleted", "text": "Yo el sábado lo perdí detrás del sofá. Perdón."},
+    {"who": "narrador", "text": "Entonces la profesora escribe en el grupo. Por primera vez en todo el curso."},
+    {"who": "Seño Marisa", "text": "Tranquilas, familias. El primero se me escapó a mí en septiembre."},
+    {"who": "Seño Marisa", "text": "El Bigotes de verdad vive con el conserje. Y ya tiene novia."}
+  ],
+  "outro": "¿Tú también habrías cambiado el hámster?"
+}
