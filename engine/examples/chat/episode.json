@@ -1,5 +1,5 @@
 {
- "title": "La presidenta confiesa: «Llevo 3 AÑOS entrando en el 5ºB» 🚪",
+ "title": "El loro de papá dice «ROSA, a las 3»… y mamá se llama Pilar 🦜",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, una y doce de la madrugada. La presidenta escribe algo que no debería.",
+   "text": "Hoy, nueve de la noche. Los hermanos Cano cuidan el loro de su padre… y el loro habla.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.395
   },
   {
-   "who": "Charo (presi)",
-   "mode": "deleted",
-   "text": "Tengo que confesar algo. Llevo tres años entrando en el quinto B.",
-   "at": 5.325,
-   "dur": 3.732
-  },
-  {
-   "who": "Adrián 1ºC",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Charo, lo hemos leído TODOS. ¿Cómo que entras en el quinto B?",
-   "at": 9.787,
-   "dur": 3.101,
+   "text": "Urgente. El loro de papá acaba de decir: «Rosa, esta noche, a las tres».",
+   "at": 5.475,
+   "dur": 3.644
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "¿Rosa? Mamá se llama Pilar. Desde siempre.",
+   "at": 9.849,
+   "dur": 2.267,
    "react": [
-    "Don Ramiro"
+    "Tía Fina"
    ]
   },
   {
-   "who": "Don Ramiro",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "¡Si el quinto B está vacío desde que se fue el notario!",
-   "at": 13.618,
-   "dur": 3.144
+   "text": "Ahora dice: «Rosa, nadie puede saber lo nuestro». Con la voz de papá.",
+   "at": 12.846,
+   "dur": 3.382
   },
   {
-   "who": "Charo (presi)",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Vacío, lo que se dice vacío... no está.",
-   "at": 17.492,
-   "dur": 2.219
+   "text": "Papá tiene una alarma en el móvil. Todos los días, a las tres de la mañana.",
+   "at": 16.958,
+   "dur": 3.867
   },
   {
-   "who": "Don Ramiro",
-   "mode": "normal",
-   "text": "Yo oigo un ruido grave ahí arriba. Todas las noches. Como un lamento.",
-   "at": 20.44,
-   "dur": 4.045
-  },
-  {
-   "who": "Adrián 1ºC",
+   "who": "Lucía",
    "mode": "shout",
-   "text": "¡¿TIENES AL NOTARIO ENCERRADO EN EL QUINTO?!",
-   "at": 25.365,
-   "dur": 2.034,
+   "text": "¡¡Papá tiene una Rosa y la ve a las tres!!",
+   "at": 21.705,
+   "dur": 2.002,
    "react": [
-    "Don Ramiro"
+    "Dani",
+    "Tía Fina"
    ]
   },
   {
-   "who": "Charo (presi)",
-   "mode": "normal",
-   "text": "¡Que no! El notario me dejó la llave antes de irse.",
-   "at": 28.129,
-   "dur": 2.579
+   "who": "Tía Fina",
+   "mode": "deleted",
+   "text": "Ay, hijos. A esa Rosa la conozco yo de hace años.",
+   "at": 24.438,
+   "dur": 3.1
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El quinto B está insonorizado. Y Charo lleva tres años aprendiendo a tocar la tuba.",
-   "at": 30.888,
-   "dur": 4.779
+   "text": "A las tres en punto, el padre se encierra en la cocina… y enciende la radio.",
+   "at": 27.718,
+   "dur": 3.947
   },
   {
-   "who": "Charo (presi)",
+   "who": "Tía Fina",
    "mode": "normal",
-   "text": "El lamento soy yo, Ramiro. Toco la tuba en la banda de Reyes.",
-   "at": 36.396,
-   "dur": 3.243
+   "text": "Vuestro padre escribe la radionovela de la madrugada. Rosa es la protagonista.",
+   "at": 32.395,
+   "dur": 4.57
   },
   {
-   "who": "Don Ramiro",
+   "who": "Dani",
    "mode": "normal",
-   "text": "¿Y por qué lo confiesas a la una de la mañana?",
-   "at": 40.369,
-   "dur": 2.563
+   "text": "¿Y por qué lo esconde como si fuera un crimen?",
+   "at": 37.695,
+   "dur": 2.184
   },
   {
-   "who": "Charo (presi)",
+   "who": "Tía Fina",
    "mode": "normal",
-   "text": "Porque mañana vuelve el notario. Así que desde mañana ensayo en el portal. Buenas noches.",
-   "at": 43.662,
-   "dur": 4.864
+   "text": "Porque Rosa es vuestra madre. Y en el capítulo diez la deja por el fontanero.",
+   "at": 40.609,
+   "dur": 4.596
   }
  ],
  "outro": {
-  "text": "¿Qué preferirías: tuba en el portal o el misterio del quinto?",
-  "at": 48.906
+  "text": "¿Se lo contarías a Pilar?",
+  "at": 45.584
  },
- "duration": 53.16,
- "group": "Vecinos Portal 12",
- "theme": "cielo",
+ "duration": 48.38,
+ "group": "Hermanos Cano 🦜 (sin papá)",
+ "theme": "menta",
  "members": [
   {
-   "name": "Charo (presi)",
-   "color": "#d6457a",
-   "voz": "mujer"
+   "name": "Lucía",
+   "color": "#d94f8a",
+   "voz": "chica"
   },
   {
-   "name": "Adrián 1ºC",
-   "color": "#2d7be0",
+   "name": "Dani",
+   "color": "#2f6fd6",
    "voz": "chico"
   },
   {
-   "name": "Don Ramiro",
-   "color": "#1f8f6a",
-   "voz": "abuelo"
+   "name": "Tía Fina",
+   "color": "#b8641c",
+   "voz": "abuela"
   }
  ]
 }
