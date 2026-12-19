@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien se lleva la TORTILLA del bar cada noche… y deja 1 € 🍳",
+  "group": "Bar El Rincón · Cocina 🍳",
+  "theme": "noche",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "chica"},
+    {"name": "Fermín", "color": "#e08a2d", "voz": "hombre"},
+    {"name": "Salva", "color": "#2d9be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 23:12. Grupo de la cocina del bar. Alguien tiene pruebas."},
+    {"who": "Nuria", "text": "Confirmado: alguien se lleva la tortilla del escaparate CADA noche."},
+    {"who": "Fermín", "text": "Imposible. Cierro yo con llave, y la llave solo la tengo yo."},
+    {"who": "Nuria", "text": "Pues desaparece entera. Y siempre deja un euro en el plato."},
+    {"who": "Salva", "text": "Anoche eché harina en el suelo. Como en las pelis de detectives."},
+    {"who": "Salva", "text": "Huellas pequeñitas. Con tacón. Van de la puerta a la nevera.", "react": ["Nuria"]},
+    {"who": "Fermín", "mode": "shout", "text": "¡¿A LA NEVERA?! ¡Ahí no entra nadie más que yo!"},
+    {"who": "Salva", "text": "Puse una cámara. Os paso el vídeo… Fermín, es tu madre.", "react": ["Fermín", "Nuria"]},
+    {"who": "Nuria", "mode": "deleted", "text": "Yo sospechaba del repartidor del pan, perdón."},
+    {"who": "Salva", "text": "Se lleva tu tortilla y deja una suya en la nevera. Desde hace tres años."},
+    {"who": "Nuria", "text": "Fermín… la tortilla que ganó el concurso del barrio… era la de tu madre."},
+    {"who": "Fermín", "text": "Mañana le dejo dos euros. A ver si me hace también las croquetas."}
+  ],
+  "outro": "¿Tú le dirías al barrio quién hace la tortilla?"
+}
