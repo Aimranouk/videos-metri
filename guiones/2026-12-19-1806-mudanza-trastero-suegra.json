@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Los del 1ºA vacían su casa a las 3 AM… y dejan un CARTEL 📦",
+  "group": "Vecinos Calle Olmo 12 🏠",
+  "theme": "noche",
+  "members": [
+    {"name": "Reme", "color": "#d9822b", "voz": "abuela"},
+    {"name": "Lucía", "color": "#e0457a", "voz": "chica"},
+    {"name": "Joaquín", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Maruja", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres y diez de la madrugada. En la escalera se oyen muebles."},
+    {"who": "Reme", "text": "¿Quién baja un ARMARIO a estas horas? Me ha despertado el canario."},
+    {"who": "Lucía", "text": "Son los del primero A. Llevan cuatro viajes. Sofá, tele, hasta la cama.", "react": ["Joaquín"]},
+    {"who": "Joaquín", "text": "Eso es que se largan sin pagar la comunidad. Lo he visto mil veces."},
+    {"who": "Reme", "mode": "deleted", "text": "Yo he oído que él tiene otra familia en otro pueblo."},
+    {"who": "Lucía", "text": "Les he seguido con la linterna del móvil. Lo meten todo en el trastero."},
+    {"who": "Joaquín", "text": "¿En el trastero? ¿Y dónde van a dormir? ¿En la bañera?"},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡Han dejado la casa VACÍA y un cartel: NO HAY SITIO!!", "react": ["Reme", "Joaquín"]},
+    {"who": "Reme", "text": "Ay, madre. Que mañana llega la madre de él a pasar las fiestas."},
+    {"who": "Maruja", "text": "Buenas noches. Soy Maruja, la madre. Estoy en el portal desde las tres."},
+    {"who": "Maruja", "text": "Tranquilos, vecinos. Traigo colchón hinchable. Y me quedo hasta Reyes."}
+  ],
+  "outro": "¿Tú qué esconderías antes de que llegara tu suegra?"
+}
