@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El solista del coro canta como un ÁNGEL… y la voz NO es suya 🎶",
+  "group": "Coro del Barrio 🎶",
+  "theme": "menta",
+  "members": [
+    {"name": "Conchi", "color": "#c2185b", "voz": "abuela"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Ramiro", "color": "#e07b00", "voz": "abuelo"},
+    {"name": "Amparo", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el coro sabía el secreto de Ramiro. Hasta el concierto de Navidad."},
+    {"who": "Conchi", "text": "Chicos, Ramiro en los ensayos no da ni una. Y hoy, solo perfecto."},
+    {"who": "Dani", "text": "Y el agudo final. Se ha quedado la parroquia entera llorando."},
+    {"who": "Conchi", "text": "Yo estaba a su lado. Y la voz no le salía de la boca. Le salía de la tripa."},
+    {"who": "Dani", "text": "Y del jersey le salía un cable hasta el bolsillo."},
+    {"who": "Conchi", "mode": "shout", "text": "¡¡Lleva un ALTAVOZ en el jersey de renos!!", "react": ["Dani"]},
+    {"who": "Ramiro", "mode": "deleted", "text": "Eso es mentira. Es un audífono muy gordo."},
+    {"who": "narrador", "text": "Entonces la directora escribe. Ella, que nunca canta delante de nadie."},
+    {"who": "Amparo", "text": "La voz es mía. La grabé en la ducha. Ramiro solo mueve la boca."},
+    {"who": "Dani", "text": "Amparo… ¿y por qué no cantas tú?"},
+    {"who": "Amparo", "text": "Porque me da vergüenza. A Ramiro no le da vergüenza nada."},
+    {"who": "Ramiro", "text": "Para Reyes, Amparo, grábame también los aplausos."}
+  ],
+  "outro": "¿Tú lo habrías descubierto?"
+}
