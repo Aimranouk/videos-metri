@@ -1,5 +1,5 @@
 {
- "title": "Ponen un BÚHO en el balcón… y esta noche ha PESTAÑEADO 🦉",
+ "title": "El solista del coro canta como un ÁNGEL… y la voz NO es suya 🎶",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 7:12. El grupo de las palomas del barrio echa humo.",
+   "text": "Nadie en el coro sabía el secreto de Ramiro. Hasta el concierto de Navidad.",
    "at": 0.35,
-   "dur": 3.349
+   "dur": 3.926
   },
   {
-   "who": "Lola",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Alerta: en el sexto A han puesto un BÚHO en la barandilla.",
-   "at": 4.429,
-   "dur": 2.739
+   "text": "Chicos, Ramiro en los ensayos no da ni una. Y hoy, solo perfecto.",
+   "at": 5.006,
+   "dur": 3.833
   },
   {
-   "who": "Paco",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Tranquila. Es de plástico. Lo ponen para asustarnos.",
-   "at": 7.899,
-   "dur": 3.006
+   "text": "Y el agudo final. Se ha quedado la parroquia entera llorando.",
+   "at": 9.569,
+   "dur": 3.069
   },
   {
-   "who": "Mari",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Pues anoche giró la cabeza. Entera. Para mirarme a mí.",
-   "at": 11.634,
-   "dur": 2.875,
+   "text": "Yo estaba a su lado. Y la voz no le salía de la boca. Le salía de la tripa.",
+   "at": 13.368,
+   "dur": 4.312
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Y del jersey le salía un cable hasta el bolsillo.",
+   "at": 18.411,
+   "dur": 2.631
+  },
+  {
+   "who": "Conchi",
+   "mode": "shout",
+   "text": "¡¡Lleva un ALTAVOZ en el jersey de renos!!",
+   "at": 21.922,
+   "dur": 2.206,
    "react": [
-    "Lola"
+    "Dani"
    ]
   },
   {
-   "who": "Paco",
+   "who": "Ramiro",
+   "mode": "deleted",
+   "text": "Eso es mentira. Es un audífono muy gordo.",
+   "at": 24.858,
+   "dur": 2.779
+  },
+  {
+   "who": "narrador",
    "mode": "normal",
-   "text": "Y esta mañana mis migas habían desaparecido. Todas.",
-   "at": 15.239,
+   "text": "Entonces la directora escribe. Ella, que nunca canta delante de nadie.",
+   "at": 27.816,
+   "dur": 3.968
+  },
+  {
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "La voz es mía. La grabé en la ducha. Ramiro solo mueve la boca.",
+   "at": 32.514,
+   "dur": 3.477
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Amparo… ¿y por qué no cantas tú?",
+   "at": 36.722,
+   "dur": 1.738
+  },
+  {
+   "who": "Amparo",
+   "mode": "normal",
+   "text": "Porque me da vergüenza. A Ramiro no le da vergüenza nada.",
+   "at": 39.19,
    "dur": 3.093
   },
   {
-   "who": "Lola",
+   "who": "Ramiro",
    "mode": "normal",
-   "text": "Y ha pestañeado. Lo he visto yo con estos ojitos.",
-   "at": 19.062,
-   "dur": 2.686,
-   "react": [
-    "Paco"
-   ]
-  },
-  {
-   "who": "Paco",
-   "mode": "shout",
-   "text": "¡¡Que es de verdad!! ¡¡Nos mudamos al cable de la iglesia YA!!",
-   "at": 22.628,
-   "dur": 3.264,
-   "react": [
-    "Lola",
-    "Mari"
-   ]
-  },
-  {
-   "who": "Mari",
-   "mode": "deleted",
-   "text": "Calma, que he hablado con él.",
-   "at": 26.622,
-   "dur": 1.515
-  },
-  {
-   "who": "Lola",
-   "mode": "normal",
-   "text": "Mari, ¿cómo que has HABLADO con el búho?",
-   "at": 28.867,
-   "dur": 1.998
-  },
-  {
-   "who": "Mari",
-   "mode": "normal",
-   "text": "Dice que el que tiene miedo es él. Lleva tres noches sin dormir.",
-   "at": 31.595,
-   "dur": 3.541
-  },
-  {
-   "who": "Paco",
-   "mode": "normal",
-   "text": "¿Y mis migas?",
-   "at": 35.866,
-   "dur": 0.966
-  },
-  {
-   "who": "Mari",
-   "mode": "normal",
-   "text": "Se las come de los nervios. Y pide que Lola deje de cantar a las seis.",
-   "at": 37.562,
-   "dur": 3.476
+   "text": "Para Reyes, Amparo, grábame también los aplausos.",
+   "at": 43.014,
+   "dur": 3.076
   }
  ],
  "outro": {
-  "text": "¿Quién asusta más: el búho o las palomas?",
-  "at": 41.418
+  "text": "¿Tú lo habrías descubierto?",
+  "at": 46.47
  },
- "duration": 44.86,
- "group": "Palomas del Cable 🕊️",
- "theme": "cielo",
+ "duration": 49.27,
+ "group": "Coro del Barrio 🎶",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lola",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Conchi",
+   "color": "#c2185b",
+   "voz": "abuela"
   },
   {
-   "name": "Paco",
+   "name": "Dani",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "chico"
   },
   {
-   "name": "Mari",
-   "color": "#b8641c",
+   "name": "Ramiro",
+   "color": "#e07b00",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Amparo",
+   "color": "#1f8f6a",
    "voz": "mujer"
   }
  ]
