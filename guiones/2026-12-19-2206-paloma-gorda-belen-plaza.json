@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Aparece una paloma NUEVA en el belén… y anoche RONCÓ 🎄",
+  "group": "Cable de la Plaza 🕊️ (urgente)",
+  "theme": "cielo",
+  "members": [
+    {"name": "Lola", "color": "#e0457a", "voz": "chica"},
+    {"name": "Mari", "color": "#b8641c", "voz": "mujer"},
+    {"name": "Paco", "color": "#2d7be0", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 8:03. Lola manda una foto del belén de la plaza."},
+    {"who": "Lola", "text": "Mari, en el belén hay una figura NUEVA. Una paloma gorda."},
+    {"who": "Mari", "text": "La habrán puesto los del ayuntamiento. Es de barro, Lola."},
+    {"who": "Lola", "text": "¿De barro? Pues acaba de bostezar.", "react": ["Mari"]},
+    {"who": "Mari", "text": "Y se ha comido el musgo del pesebre. Lo veo desde la farola."},
+    {"who": "Lola", "text": "Ahora se ha subido encima del buey. Y está roncando.", "react": ["Mari"]},
+    {"who": "Mari", "mode": "shout", "text": "¡¡Que hay una paloma okupa en el belén y nadie hace nada!!", "react": ["Lola"]},
+    {"who": "narrador", "text": "Y entonces Paco, que llevaba tres días sin escribir, escribe."},
+    {"who": "Paco", "mode": "deleted", "text": "Hablad más bajo, que me despertáis."},
+    {"who": "Lola", "text": "Paco... ¿la paloma gorda del belén eres TÚ?", "react": ["Mari"]},
+    {"who": "Paco", "text": "Los niños me echan migas y me hacen fotos. Soy la estrella del belén."},
+    {"who": "Mari", "text": "¿Y lo de gorda?"},
+    {"who": "Paco", "text": "Lo de gorda lo hablamos después de Reyes."}
+  ],
+  "outro": "¿Paco se queda en el belén o vuelve al cable?"
+}
