@@ -1,5 +1,5 @@
 {
- "title": "El loro de papá dice «ROSA, a las 3»… y mamá se llama Pilar 🦜",
+ "title": "El hámster de la clase vuelve del finde… de OTRO COLOR 🐹",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, nueve de la noche. Los hermanos Cano cuidan el loro de su padre… y el loro habla.",
+   "text": "Domingo, diez de la noche. Mañana el hámster de clase vuelve al cole.",
    "at": 0.35,
-   "dur": 4.395
+   "dur": 3.755
   },
   {
-   "who": "Lucía",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Urgente. El loro de papá acaba de decir: «Rosa, esta noche, a las tres».",
-   "at": 5.475,
-   "dur": 3.644
+   "text": "Familias, Bigotes ha pasado el finde en casa. Todo perfecto.",
+   "at": 4.835,
+   "dur": 3.307
   },
   {
-   "who": "Dani",
+   "who": "Iván",
    "mode": "normal",
-   "text": "¿Rosa? Mamá se llama Pilar. Desde siempre.",
-   "at": 9.849,
-   "dur": 2.267,
+   "text": "Begoña, Bigotes era marrón. En tu foto sale blanco.",
+   "at": 8.871,
+   "dur": 3.043,
    "react": [
-    "Tía Fina"
+    "Abuela Chelo"
    ]
   },
   {
-   "who": "Lucía",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Ahora dice: «Rosa, nadie puede saber lo nuestro». Con la voz de papá.",
-   "at": 12.846,
-   "dur": 3.382
+   "text": "Será la luz del salón. Con el frío les cambia el pelo.",
+   "at": 12.645,
+   "dur": 2.853
   },
   {
-   "who": "Dani",
+   "who": "Abuela Chelo",
    "mode": "normal",
-   "text": "Papá tiene una alarma en el móvil. Todos los días, a las tres de la mañana.",
-   "at": 16.958,
-   "dur": 3.867
+   "text": "He repasado las fotos de cada finde desde septiembre. Agarraos.",
+   "at": 16.228,
+   "dur": 3.739
   },
   {
-   "who": "Lucía",
+   "who": "Abuela Chelo",
+   "mode": "normal",
+   "text": "Marrón, gris, rubio, con manchas… y uno con el pelo rizado.",
+   "at": 20.697,
+   "dur": 3.59
+  },
+  {
+   "who": "Iván",
    "mode": "shout",
-   "text": "¡¡Papá tiene una Rosa y la ve a las tres!!",
-   "at": 21.705,
-   "dur": 2.002,
+   "text": "¡¡Llevamos seis hámsteres distintos y nadie ha dicho nada!!",
+   "at": 25.167,
+   "dur": 3.221,
    "react": [
-    "Dani",
-    "Tía Fina"
+    "Begoña",
+    "Abuela Chelo"
    ]
   },
   {
-   "who": "Tía Fina",
+   "who": "Begoña",
    "mode": "deleted",
-   "text": "Ay, hijos. A esa Rosa la conozco yo de hace años.",
-   "at": 24.438,
-   "dur": 3.1
+   "text": "Yo el sábado lo perdí detrás del sofá. Perdón.",
+   "at": 29.118,
+   "dur": 2.517
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las tres en punto, el padre se encierra en la cocina… y enciende la radio.",
-   "at": 27.718,
-   "dur": 3.947
+   "text": "Entonces la profesora escribe en el grupo. Por primera vez en todo el curso.",
+   "at": 31.815,
+   "dur": 4.181
   },
   {
-   "who": "Tía Fina",
+   "who": "Seño Marisa",
    "mode": "normal",
-   "text": "Vuestro padre escribe la radionovela de la madrugada. Rosa es la protagonista.",
-   "at": 32.395,
-   "dur": 4.57
+   "text": "Tranquilas, familias. El primero se me escapó a mí en septiembre.",
+   "at": 36.727,
+   "dur": 3.419
   },
   {
-   "who": "Dani",
+   "who": "Seño Marisa",
    "mode": "normal",
-   "text": "¿Y por qué lo esconde como si fuera un crimen?",
-   "at": 37.695,
-   "dur": 2.184
-  },
-  {
-   "who": "Tía Fina",
-   "mode": "normal",
-   "text": "Porque Rosa es vuestra madre. Y en el capítulo diez la deja por el fontanero.",
-   "at": 40.609,
-   "dur": 4.596
+   "text": "El Bigotes de verdad vive con el conserje. Y ya tiene novia.",
+   "at": 40.875,
+   "dur": 3.185
   }
  ],
  "outro": {
-  "text": "¿Se lo contarías a Pilar?",
-  "at": 45.584
+  "text": "¿Tú también habrías cambiado el hámster?",
+  "at": 44.44
  },
- "duration": 48.38,
- "group": "Hermanos Cano 🦜 (sin papá)",
- "theme": "menta",
+ "duration": 47.69,
+ "group": "Familias 2ºC 🎒",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Lucía",
-   "color": "#d94f8a",
-   "voz": "chica"
+   "name": "Begoña",
+   "color": "#e0457a",
+   "voz": "mujer"
   },
   {
-   "name": "Dani",
-   "color": "#2f6fd6",
-   "voz": "chico"
+   "name": "Iván",
+   "color": "#2d7be0",
+   "voz": "hombre"
   },
   {
-   "name": "Tía Fina",
-   "color": "#b8641c",
+   "name": "Abuela Chelo",
+   "color": "#1f8f6a",
    "voz": "abuela"
+  },
+  {
+   "name": "Seño Marisa",
+   "color": "#8a4fd6",
+   "voz": "chica"
   }
  ]
 }
