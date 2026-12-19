@@ -1,151 +1,147 @@
 {
- "title": "El banco de la alameda amanece ROSA… y nadie sabe quién fue 🎨",
+ "title": "El del ático sube al tejado cada mañana… con PRISMÁTICOS 🔭",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "carmen",
+  "paco"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche el pueblo entero quiere saber quién pintó de rosa el banco.",
+   "text": "Don Anselmo, el del ático, lleva un mes haciendo algo muy raro.",
    "at": 0.35,
-   "dur": 3.691
+   "dur": 3.488
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari, he mirado el banco con lupa. La pintura aún está fresca.",
-   "at": 4.571,
-   "dur": 3.4,
-   "to": "mari",
+   "text": "Carmen... sube al tejado a las siete con unos prismáticos.",
+   "at": 4.368,
+   "dur": 2.913,
+   "to": "carmen",
    "bubble": {
-    "text": "¡FRESCA!",
-    "over": "mari"
+    "text": "¡PRISMÁTICOS!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Lola, hay huellas rosas que van hacia la panadería.",
-   "at": 8.15,
-   "dur": 2.416,
-   "to": "lola",
+   "text": "Paco, el del ático vigila el cuarto A. Lo apunta todo en una libreta.",
+   "at": 7.461,
+   "dur": 4.014,
+   "to": "paco",
    "bubble": {
-    "text": "PISTAS",
-    "over": "lola"
+    "text": "¡LIBRETA!",
+    "over": "paco"
    }
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Pues claro, la panadera. Siempre dice que el gris le deprime.",
-   "at": 10.746,
-   "dur": 3.124,
-   "to": "paco",
-   "bubble": {
-    "text": "¡LA PANADERA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
    "who": "paco",
    "mode": "whisper",
-   "text": "Las huellas no son de zapato. Son pequeñitas... y de tres dedos.",
-   "at": 14.4,
-   "dur": 3.403,
-   "to": "lola",
+   "text": "Dicen que es espía. Que tiene fichado a todo el barrio.",
+   "at": 12.005,
+   "dur": 2.895,
+   "to": "toni",
    "bubble": {
-    "text": "¿TRES DEDOS?",
-    "over": "lola"
+    "text": "¡ESPÍA!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Tres dedos... eso es un pájaro. Y de nuestro tamaño.",
-   "at": 17.982,
-   "dur": 2.401
+   "text": "Y que el viernes lo vende todo a la tele.",
+   "at": 15.08,
+   "dur": 2.12
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡El culpable es una paloma de esta alameda!!",
-   "at": 20.713,
-   "dur": 2.173,
+   "text": "¡¡Nos está apuntando a TODOS, hasta a nosotras!!",
+   "at": 17.53,
+   "dur": 2.569,
    "bubble": {
-    "text": "¡UNA PALOMA!",
-    "over": "paco"
+    "text": "¡A TODOS!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Paco y Mari se giran despacio... y miran a Lola.",
-   "at": 23.066,
-   "dur": 3.371
+   "text": "Paco vuela hasta la libreta abierta... y lee en voz alta.",
+   "at": 20.279,
+   "dur": 3.007
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "Lola... ¿tú siempre has sido rosa?",
-   "at": 26.617,
-   "dur": 1.591,
-   "to": "lola",
+   "text": "Nubes por el norte. Palomas calladas. Mañana, lluvia.",
+   "at": 23.466,
+   "dur": 2.874,
    "bubble": {
-    "text": "¿ROSA?",
-    "over": "lola"
+    "text": "¿LLUVIA?",
+    "over": "paco"
    },
    "react": [
-    "paco"
+    "toni",
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Yo antes era gris. Lo pinté yo, y me senté sin querer.",
-   "at": 28.387,
-   "dur": 3.064
+   "text": "No es espía. Es el hombre del tiempo del grupo de vecinos.",
+   "at": 26.521,
+   "dur": 2.913
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pero me queda tan bien que mañana pinto la farola.",
-   "at": 31.632,
-   "dur": 2.575,
+   "text": "Y acierta porque nos mira a nosotras. Si nos callamos, llueve.",
+   "at": 29.613,
+   "dur": 3.316,
    "bubble": {
-    "text": "¡LA FAROLA!",
-    "over": "lola"
+    "text": "¡NOSOTRAS!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Callarnos? Pues en este barrio no vuelve a llover en la vida.",
+   "at": 33.109,
+   "dur": 3.061,
+   "bubble": {
+    "text": "¡JAMÁS!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "toni",
+    "paco"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías delatado a Lola?",
-  "at": 34.587
+  "text": "¿Tú te fiarías del pronóstico de las palomas?",
+  "at": 36.551
  },
- "duration": 37.54
+ "duration": 40.11
 }
