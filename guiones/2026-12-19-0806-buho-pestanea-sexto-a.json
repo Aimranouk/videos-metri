@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Ponen un BÚHO en el balcón… y esta noche ha PESTAÑEADO 🦉",
+  "group": "Palomas del Cable 🕊️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Lola", "color": "#e0457a", "voz": "chica"},
+    {"name": "Paco", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Mari", "color": "#b8641c", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 7:12. El grupo de las palomas del barrio echa humo."},
+    {"who": "Lola", "text": "Alerta: en el sexto A han puesto un BÚHO en la barandilla."},
+    {"who": "Paco", "text": "Tranquila. Es de plástico. Lo ponen para asustarnos."},
+    {"who": "Mari", "text": "Pues anoche giró la cabeza. Entera. Para mirarme a mí.", "react": ["Lola"]},
+    {"who": "Paco", "text": "Y esta mañana mis migas habían desaparecido. Todas."},
+    {"who": "Lola", "text": "Y ha pestañeado. Lo he visto yo con estos ojitos.", "react": ["Paco"]},
+    {"who": "Paco", "mode": "shout", "text": "¡¡Que es de verdad!! ¡¡Nos mudamos al cable de la iglesia YA!!", "react": ["Lola", "Mari"]},
+    {"who": "Mari", "mode": "deleted", "text": "Calma, que he hablado con él."},
+    {"who": "Lola", "text": "Mari, ¿cómo que has HABLADO con el búho?"},
+    {"who": "Mari", "text": "Dice que el que tiene miedo es él. Lleva tres noches sin dormir."},
+    {"who": "Paco", "text": "¿Y mis migas?"},
+    {"who": "Mari", "text": "Se las come de los nervios. Y pide que Lola deje de cantar a las seis."}
+  ],
+  "outro": "¿Quién asusta más: el búho o las palomas?"
+}
