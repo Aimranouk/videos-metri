@@ -1,5 +1,5 @@
 {
- "title": "El solista del coro canta como un ÁNGEL… y la voz NO es suya 🎶",
+ "title": "El vecino soltero del 4º pasea un CARRITO DE BEBÉ… a las 7 AM 👶",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el coro sabía el secreto de Ramiro. Hasta el concierto de Navidad.",
+   "text": "Hoy, 7:12. Nadie en el edificio sabía lo del cuarto. Hasta esta mañana.",
    "at": 0.35,
-   "dur": 3.926
+   "dur": 4.117
   },
   {
-   "who": "Conchi",
+   "who": "Inma 2ºB",
    "mode": "normal",
-   "text": "Chicos, Ramiro en los ensayos no da ni una. Y hoy, solo perfecto.",
-   "at": 5.006,
-   "dur": 3.833
+   "text": "Acabo de ver a Jacinto salir del portal empujando un carrito de bebé.",
+   "at": 5.197,
+   "dur": 3.627
   },
   {
-   "who": "Dani",
+   "who": "Doña Paquita",
    "mode": "normal",
-   "text": "Y el agudo final. Se ha quedado la parroquia entera llorando.",
-   "at": 9.569,
-   "dur": 3.069
-  },
-  {
-   "who": "Conchi",
-   "mode": "normal",
-   "text": "Yo estaba a su lado. Y la voz no le salía de la boca. Le salía de la tripa.",
-   "at": 13.368,
-   "dur": 4.312
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "Y del jersey le salía un cable hasta el bolsillo.",
-   "at": 18.411,
-   "dur": 2.631
-  },
-  {
-   "who": "Conchi",
-   "mode": "shout",
-   "text": "¡¡Lleva un ALTAVOZ en el jersey de renos!!",
-   "at": 21.922,
-   "dur": 2.206,
+   "text": "¿Jacinto? ¡Si tiene setenta y ocho años y vive solo!",
+   "at": 9.554,
+   "dur": 3.309,
    "react": [
-    "Dani"
+    "Kevin 1ºA"
    ]
   },
   {
-   "who": "Ramiro",
+   "who": "Kevin 1ºA",
+   "mode": "normal",
+   "text": "Le sigo. Voy en chándal, no sospechará nada.",
+   "at": 13.593,
+   "dur": 2.394
+  },
+  {
+   "who": "Kevin 1ºA",
+   "mode": "normal",
+   "text": "Va al parque. Le habla al carrito. Le canta nanas.",
+   "at": 16.718,
+   "dur": 2.699
+  },
+  {
+   "who": "Doña Paquita",
    "mode": "deleted",
-   "text": "Eso es mentira. Es un audífono muy gordo.",
-   "at": 24.858,
-   "dur": 2.779
+   "text": "Yo siempre dije que Jacinto tuvo un amor en Benidorm.",
+   "at": 20.147,
+   "dur": 3.162
   },
   {
-   "who": "narrador",
+   "who": "Inma 2ºB",
    "mode": "normal",
-   "text": "Entonces la directora escribe. Ella, que nunca canta delante de nadie.",
-   "at": 27.816,
-   "dur": 3.968
+   "text": "Y ayer subió tres cajas de lechuga. TRES.",
+   "at": 24.039,
+   "dur": 2.368
   },
   {
-   "who": "Amparo",
-   "mode": "normal",
-   "text": "La voz es mía. La grabé en la ducha. Ramiro solo mueve la boca.",
-   "at": 32.514,
-   "dur": 3.477
+   "who": "Kevin 1ºA",
+   "mode": "shout",
+   "text": "¡¡Ha abierto la manta y lo que hay dentro tiene CAPARAZÓN!!",
+   "at": 27.287,
+   "dur": 2.786,
+   "react": [
+    "Inma 2ºB",
+    "Doña Paquita"
+   ]
   },
   {
-   "who": "Dani",
+   "who": "Kevin 1ºA",
    "mode": "normal",
-   "text": "Amparo… ¿y por qué no cantas tú?",
-   "at": 36.722,
-   "dur": 1.738
+   "text": "Es una tortuga. Se llama Remigio. Tiene noventa años.",
+   "at": 30.803,
+   "dur": 2.943
   },
   {
-   "who": "Amparo",
+   "who": "Inma 2ºB",
    "mode": "normal",
-   "text": "Porque me da vergüenza. A Ramiro no le da vergüenza nada.",
-   "at": 39.19,
-   "dur": 3.093
+   "text": "¿Y por qué en carrito?",
+   "at": 34.476,
+   "dur": 1.109
   },
   {
-   "who": "Ramiro",
+   "who": "Kevin 1ºA",
    "mode": "normal",
-   "text": "Para Reyes, Amparo, grábame también los aplausos.",
-   "at": 43.014,
-   "dur": 3.076
+   "text": "Dice que andando tardan cuatro horas en llegar al banco.",
+   "at": 36.315,
+   "dur": 2.87
+  },
+  {
+   "who": "Doña Paquita",
+   "mode": "normal",
+   "text": "Pues Remigio sale más que yo. Y encima le cantan.",
+   "at": 39.915,
+   "dur": 2.927
   }
  ],
  "outro": {
-  "text": "¿Tú lo habrías descubierto?",
-  "at": 46.47
+  "text": "¿Tú también pasearías a tu tortuga en carrito?",
+  "at": 43.222
  },
- "duration": 49.27,
- "group": "Coro del Barrio 🎶",
- "theme": "menta",
+ "duration": 46.98,
+ "group": "Comunidad Edificio Girasol",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Conchi",
-   "color": "#c2185b",
-   "voz": "abuela"
+   "name": "Inma 2ºB",
+   "color": "#e0457a",
+   "voz": "mujer"
   },
   {
-   "name": "Dani",
+   "name": "Kevin 1ºA",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Ramiro",
-   "color": "#e07b00",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Amparo",
-   "color": "#1f8f6a",
-   "voz": "mujer"
+   "name": "Doña Paquita",
+   "color": "#8a4fd8",
+   "voz": "abuela"
   }
  ]
 }
