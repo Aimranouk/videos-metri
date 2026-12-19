@@ -1,67 +1,47 @@
 {
- "title": "Le cantan a doña Remedios cada medianoche… y tiene 84 AÑOS 🎸",
+ "title": "La báscula de la frutera marca 300 GRAMOS de más ⚖️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "carmen",
+  "paco",
+  "lola",
   "mari"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada medianoche, un chico canta bajo el balcón de doña Remedios.",
+   "text": "Este chisme empezó en el mercado a las siete. A las ocho ya era un escándalo.",
    "at": 0.35,
-   "dur": 3.556
+   "dur": 4.075
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... a doña Remedios le canta un chaval con guitarra. Todas las noches.",
-   "at": 4.436,
-   "dur": 3.919,
-   "to": "carmen",
+   "text": "Lola... la báscula de la frutera está trucada.",
+   "at": 4.955,
+   "dur": 2.291,
+   "to": "lola",
    "bubble": {
-    "text": "¡SERENATA!",
-    "over": "carmen"
+    "text": "¡TRUCADA!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿A Remedios? ¡Si tiene ochenta y cuatro años y mecedora!",
-   "at": 8.535,
-   "dur": 3.074,
-   "to": "toni",
-   "bubble": {
-    "text": "¿PERDONA?",
-    "over": "toni"
-   }
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Y ella sale al balcón y le tira un clavel. Cada noche.",
-   "at": 11.789,
-   "dur": 2.843,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari, que Remedios tiene un novio de veinte años. Guitarrista.",
-   "at": 15.162,
-   "dur": 3.336,
+   "text": "Mari, dicen que marca trescientos gramos de más. A todo el barrio.",
+   "at": 7.775,
+   "dur": 3.289,
    "to": "mari",
    "bubble": {
-    "text": "¡NOVIO!",
+    "text": "¡DE MÁS!",
     "over": "mari"
    },
    "react": [
@@ -71,79 +51,99 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Veinte? Yo he oído que se fugan juntos al Caribe en enero.",
-   "at": 18.678,
-   "dur": 2.763,
-   "to": "carmen",
+   "text": "Veinte años así... ya tiene para un chalet en la playa.",
+   "at": 11.244,
+   "dur": 2.709,
+   "to": "paco",
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "carmen"
-   }
+    "text": "¡UN CHALET!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Han venido dos señores con maletín a revisarla. Esto sale en la tele.",
+   "at": 14.133,
+   "dur": 3.829,
+   "to": "lola",
+   "bubble": {
+    "text": "¡INSPECCIÓN!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Remedios se escapa al Caribe con el guitarrista!!",
-   "at": 21.772,
-   "dur": 2.613,
+   "text": "¡¡La báscula está perfecta!! ¡¡Solo falla por las mañanas!!",
+   "at": 18.291,
+   "dur": 2.685,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "carmen"
+    "text": "¡¿CÓMO?!",
+    "over": "lola"
    },
    "react": [
-    "toni",
+    "paco",
     "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Pues esta noche ella le ha gritado: ¡Así no, Rubén! ¡Otra vez!",
-   "at": 24.565,
-   "dur": 3.026,
+   "text": "Los inspectores volvieron al día siguiente. Escondidos detrás de las sandías.",
+   "at": 21.156,
+   "dur": 4.288
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Mari... ¿tú dónde echas la cabezadita de las siete?",
+   "at": 25.974,
+   "dur": 2.448,
+   "to": "mari",
    "bubble": {
-    "text": "¿OTRA VEZ?",
-    "over": "toni"
+    "text": "¿DÓNDE?",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "mari"
+    "lola"
    ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Claro. Remedios fue cantante de copla. Le da clase desde el balcón.",
-   "at": 27.77,
-   "dur": 3.514
+   "text": "En el platito de la báscula. Está calentito y huele a melocotón.",
+   "at": 28.602,
+   "dur": 3.299,
+   "to": "paco",
+   "bubble": {
+    "text": "¡ERA ELLA!",
+    "over": "paco"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Y el clavel de cada noche?",
-   "at": 31.464,
-   "dur": 1.696,
+   "text": "Trescientos gramos, Mari. Te dije que dejaras las croquetas.",
+   "at": 32.081,
+   "dur": 3.027,
    "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Es la nota. Clavel blanco, aprobado. Clavel rojo, suspenso.",
-   "at": 33.341,
-   "dur": 3.155,
-   "to": "carmen"
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues lleva tres meses de rojos. Ya ha suspendido la maceta entera.",
-   "at": 36.675,
-   "dur": 3.52
   }
  ],
  "outro": {
-  "text": "¿Aprobará Rubén antes de que se acaben los claveles?",
-  "at": 40.575
+  "text": "¿Quién paga los gramos de más: la frutera o Mari?",
+  "at": 35.488
  },
- "duration": 44.63
+ "duration": 39.39
 }
