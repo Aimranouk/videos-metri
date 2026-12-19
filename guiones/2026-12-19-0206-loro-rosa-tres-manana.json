@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El loro de papá dice «ROSA, a las 3»… y mamá se llama Pilar 🦜",
+  "group": "Hermanos Cano 🦜 (sin papá)",
+  "theme": "menta",
+  "members": [
+    {"name": "Lucía", "color": "#d94f8a", "voz": "chica"},
+    {"name": "Dani", "color": "#2f6fd6", "voz": "chico"},
+    {"name": "Tía Fina", "color": "#b8641c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, nueve de la noche. Los hermanos Cano cuidan el loro de su padre… y el loro habla."},
+    {"who": "Lucía", "text": "Urgente. El loro de papá acaba de decir: «Rosa, esta noche, a las tres»."},
+    {"who": "Dani", "text": "¿Rosa? Mamá se llama Pilar. Desde siempre.", "react": ["Tía Fina"]},
+    {"who": "Lucía", "text": "Ahora dice: «Rosa, nadie puede saber lo nuestro». Con la voz de papá."},
+    {"who": "Dani", "text": "Papá tiene una alarma en el móvil. Todos los días, a las tres de la mañana."},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡Papá tiene una Rosa y la ve a las tres!!", "react": ["Dani", "Tía Fina"]},
+    {"who": "Tía Fina", "mode": "deleted", "text": "Ay, hijos. A esa Rosa la conozco yo de hace años."},
+    {"who": "narrador", "text": "A las tres en punto, el padre se encierra en la cocina… y enciende la radio."},
+    {"who": "Tía Fina", "text": "Vuestro padre escribe la radionovela de la madrugada. Rosa es la protagonista."},
+    {"who": "Dani", "text": "¿Y por qué lo esconde como si fuera un crimen?"},
+    {"who": "Tía Fina", "text": "Porque Rosa es vuestra madre. Y en el capítulo diez la deja por el fontanero."}
+  ],
+  "outro": "¿Se lo contarías a Pilar?"
+}
