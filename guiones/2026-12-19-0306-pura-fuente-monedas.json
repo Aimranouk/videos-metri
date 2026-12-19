@@ -1,0 +1,93 @@
+{
+  "format": "palomas",
+  "title": "Doña Pura tira ALGO a la fuente cada tarde… y no son llaves ⛲",
+  "mood": "atardecer",
+  "barrio": "plaza-mayor",
+  "cast": [
+    "lola",
+    "pepe",
+    "rosi"
+  ],
+  "lines": [
+    {
+      "who": "narrador",
+      "text": "En la plaza mayor solo se habla de lo que hace doña Pura en la fuente."
+    },
+    {
+      "who": "lola",
+      "to": "pepe",
+      "mode": "whisper",
+      "text": "Pepe… doña Pura tira algo a la fuente cada tarde.",
+      "bubble": "¿A LA FUENTE?",
+      "react": [
+        "pepe"
+      ]
+    },
+    {
+      "who": "pepe",
+      "to": "rosi",
+      "mode": "whisper",
+      "text": "Rosi, dicen que tira las llaves de los nuevos. Los de la batería.",
+      "bubble": "¡LAS LLAVES!",
+      "react": [
+        "rosi"
+      ]
+    },
+    {
+      "who": "rosi",
+      "to": "lola",
+      "text": "Claro, para que no puedan entrar y no toquen la batería.",
+      "bubble": "¡NI UN REDOBLE!"
+    },
+    {
+      "who": "lola",
+      "to": "pepe",
+      "text": "Y el chico bajó anoche a buscarlas… con el colador de la paella.",
+      "bubble": "¡CON COLADOR!",
+      "react": [
+        "pepe",
+        "rosi"
+      ]
+    },
+    {
+      "who": "pepe",
+      "mode": "shout",
+      "text": "¡¡Que dicen que ya hay veintitrés llaves en el fondo!!",
+      "bubble": "¡VEINTITRÉS!",
+      "react": [
+        "lola",
+        "rosi"
+      ]
+    },
+    {
+      "who": "rosi",
+      "to": "lola",
+      "mode": "whisper",
+      "text": "Y que el cerrajero ya la saluda por su nombre.",
+      "bubble": "¡POR SU NOMBRE!"
+    },
+    {
+      "who": "narrador",
+      "text": "Pero el chico metió el colador… y no sacó ni una sola llave."
+    },
+    {
+      "who": "narrador",
+      "text": "Sacó monedas. Cuarenta euros en monedas. Y cada una, con un deseo."
+    },
+    {
+      "who": "lola",
+      "text": "Doña Pura no les quitaba las llaves… pedía que se mudaran ya.",
+      "bubble": "¡AL REVÉS!",
+      "react": [
+        "pepe",
+        "rosi"
+      ]
+    },
+    {
+      "who": "pepe",
+      "text": "Pues con cuarenta euros en deseos… ya les paga ella la mudanza.",
+      "bubble": "¡LA MUDANZA!"
+    }
+  ],
+  "outro": "¿Y tú qué le pedirías a la fuente para tus vecinos?"
+}
