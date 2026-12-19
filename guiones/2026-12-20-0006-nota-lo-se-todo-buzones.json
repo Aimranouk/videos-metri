@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Aparece la MISMA nota en todos los buzones: «LO SÉ TODO» ✉️",
+  "group": "Bloque Las Acacias 🌳",
+  "theme": "menta",
+  "members": [
+    {"name": "Vanesa", "color": "#e0457a", "voz": "chica"},
+    {"name": "Julián", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Remedios", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 9:12. En todos los buzones del bloque aparece la misma nota."},
+    {"who": "Vanesa", "text": "¿Os ha llegado? «Lo sé todo. Sábado, a las ocho, en el portal.»"},
+    {"who": "Julián", "text": "A mí también. Sin firma. Y con la letra temblando.", "react": ["Vanesa"]},
+    {"who": "Vanesa", "text": "Vale, lo confieso: le robo el wifi al primero desde hace cinco años."},
+    {"who": "Julián", "text": "Si es por eso... yo aparco la moto en la plaza del cuarto. Cada día."},
+    {"who": "Vanesa", "text": "Y el gato que se perdió en verano... duerme en mi casa. Se llama Pancho.", "react": ["Julián"]},
+    {"who": "Julián", "mode": "shout", "text": "¡¡Vale, sí!! ¡¡Me comí yo las uvas de la fiesta de Nochevieja!!", "react": ["Vanesa"]},
+    {"who": "narrador", "text": "Y entonces escribe doña Remedios, la del bajo."},
+    {"who": "Remedios", "text": "Hijos, la nota es mía. Es la invitación a mi cumpleaños. Cumplo noventa."},
+    {"who": "Remedios", "mode": "deleted", "text": "Pensaba que no vendría nadie."},
+    {"who": "Vanesa", "text": "Ay, Remedios... ¿y por qué pone «lo sé todo»?"},
+    {"who": "Remedios", "text": "Porque ahora sí lo sé. El sábado traéis regalo. Y al gato."}
+  ],
+  "outro": "¿Tú qué habrías confesado?"
+}
