@@ -1,5 +1,5 @@
 {
- "title": "El vecino soltero del 4º pasea un CARRITO DE BEBÉ… a las 7 AM 👶",
+ "title": "La taquilla 47 lleva 3 AÑOS cerrada… y cada lunes SUENA 🔔",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 7:12. Nadie en el edificio sabía lo del cuarto. Hasta esta mañana.",
+   "text": "Lunes, siete de la mañana. En el gimnasio, una taquilla empieza a sonar.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 3.797
   },
   {
-   "who": "Inma 2ºB",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Acabo de ver a Jacinto salir del portal empujando un carrito de bebé.",
-   "at": 5.197,
-   "dur": 3.627
+   "text": "¿De quién es la taquilla cuarenta y siete? Lleva tres años con candado.",
+   "at": 4.877,
+   "dur": 3.732
   },
   {
-   "who": "Doña Paquita",
+   "who": "Iker",
    "mode": "normal",
-   "text": "¿Jacinto? ¡Si tiene setenta y ocho años y vive solo!",
-   "at": 9.554,
-   "dur": 3.309,
+   "text": "Dentro suena un despertador. Todos los lunes. A las siete en punto.",
+   "at": 9.339,
+   "dur": 3.416,
    "react": [
-    "Kevin 1ºA"
+    "Toñi"
    ]
   },
   {
-   "who": "Kevin 1ºA",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Le sigo. Voy en chándal, no sospechará nada.",
-   "at": 13.593,
-   "dur": 2.394
+   "text": "Eso es alguien que vive aquí. Duerme en la sauna, fijo.",
+   "at": 13.485,
+   "dur": 3.255
   },
   {
-   "who": "Kevin 1ºA",
-   "mode": "normal",
-   "text": "Va al parque. Le habla al carrito. Le canta nanas.",
-   "at": 16.718,
-   "dur": 2.699
-  },
-  {
-   "who": "Doña Paquita",
+   "who": "Toñi",
    "mode": "deleted",
-   "text": "Yo siempre dije que Jacinto tuvo un amor en Benidorm.",
-   "at": 20.147,
-   "dur": 3.162
+   "text": "Yo creo que es del de zumba. Nunca le he visto llegar.",
+   "at": 17.471,
+   "dur": 2.996
   },
   {
-   "who": "Inma 2ºB",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Y ayer subió tres cajas de lechuga. TRES.",
-   "at": 24.039,
-   "dur": 2.368
+   "text": "He llamado al cerrajero. A las ocho la abrimos delante de todos.",
+   "at": 21.197,
+   "dur": 3.371
   },
   {
-   "who": "Kevin 1ºA",
+   "who": "Toñi",
+   "mode": "normal",
+   "text": "¿Hace falta? Igual es mejor no tocar nada, ¿eh?",
+   "at": 25.298,
+   "dur": 2.884
+  },
+  {
+   "who": "Iker",
    "mode": "shout",
-   "text": "¡¡Ha abierto la manta y lo que hay dentro tiene CAPARAZÓN!!",
-   "at": 27.287,
-   "dur": 2.786,
+   "text": "¡¡Ya está abierta y la alarma del móvil pone HOY SÍ!!",
+   "at": 29.062,
+   "dur": 3.783,
    "react": [
-    "Inma 2ºB",
-    "Doña Paquita"
+    "Vane",
+    "Toñi"
    ]
   },
   {
-   "who": "Kevin 1ºA",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Es una tortuga. Se llama Remigio. Tiene noventa años.",
-   "at": 30.803,
-   "dur": 2.943
+   "text": "Hay unas zapatillas con la etiqueta puesta. Y un carné de socia.",
+   "at": 33.575,
+   "dur": 3.456
   },
   {
-   "who": "Inma 2ºB",
+   "who": "Vane",
    "mode": "normal",
-   "text": "¿Y por qué en carrito?",
-   "at": 34.476,
-   "dur": 1.109
+   "text": "Toñi. Sale tu foto.",
+   "at": 37.761,
+   "dur": 1.301
   },
   {
-   "who": "Kevin 1ºA",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Dice que andando tardan cuatro horas en llegar al banco.",
-   "at": 36.315,
-   "dur": 2.87
+   "text": "Me apunté en enero. Cada lunes suena aquí… y yo en el sofá.",
+   "at": 39.792,
+   "dur": 3.526
   },
   {
-   "who": "Doña Paquita",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Pues Remigio sale más que yo. Y encima le cantan.",
-   "at": 39.915,
-   "dur": 2.927
+   "text": "Toñi, llevas tres años pagando para guardar unas zapatillas.",
+   "at": 44.048,
+   "dur": 3.242
   }
  ],
  "outro": {
-  "text": "¿Tú también pasearías a tu tortuga en carrito?",
-  "at": 43.222
+  "text": "¿Tú cuántos lunes llevas diciendo «hoy sí»?",
+  "at": 47.67
  },
- "duration": 46.98,
- "group": "Comunidad Edificio Girasol",
- "theme": "chicle",
+ "duration": 51.22,
+ "group": "Gym Fuerza Barrio · Socios 💪",
+ "theme": "menta",
  "members": [
   {
-   "name": "Inma 2ºB",
+   "name": "Vane",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Kevin 1ºA",
-   "color": "#2d7be0",
-   "voz": "chico"
+   "name": "Toñi",
+   "color": "#8a4fd6",
+   "voz": "abuela"
   },
   {
-   "name": "Doña Paquita",
-   "color": "#8a4fd8",
-   "voz": "abuela"
+   "name": "Iker",
+   "color": "#2d7be0",
+   "voz": "chico"
   }
  ]
 }
