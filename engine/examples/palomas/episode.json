@@ -1,153 +1,149 @@
 {
- "title": "Juega al AJEDREZ solo cada tarde… y PIERDE ♟️",
+ "title": "Le cantan a doña Remedios cada medianoche… y tiene 84 AÑOS 🎸",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "rosi",
-  "pepe"
+  "toni",
+  "carmen",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el parque sabía por qué don Elías perdía cada tarde. Hasta hoy.",
+   "text": "Cada medianoche, un chico canta bajo el balcón de doña Remedios.",
    "at": 0.35,
-   "dur": 3.876
+   "dur": 3.556
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Rosi... don Elías juega al ajedrez él solo. Y pierde.",
-   "at": 4.756,
-   "dur": 2.741,
-   "to": "rosi",
+   "text": "Carmen... a doña Remedios le canta un chaval con guitarra. Todas las noches.",
+   "at": 4.436,
+   "dur": 3.919,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SOLO!",
-    "over": "rosi"
+    "text": "¡SERENATA!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Cómo va a perder contra sí mismo? Eso es imposible.",
-   "at": 7.677,
-   "dur": 2.822,
-   "to": "lola",
+   "text": "¿A Remedios? ¡Si tiene ochenta y cuatro años y mecedora!",
+   "at": 8.535,
+   "dur": 3.074,
+   "to": "toni",
    "bubble": {
-    "text": "¿PERO QUÉ?",
-    "over": "lola"
+    "text": "¿PERDONA?",
+    "over": "toni"
    }
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y hoy le ha dicho al tablero: mañana te gano, granuja.",
-   "at": 10.679,
-   "dur": 2.721,
-   "to": "rosi"
+   "text": "Y ella sale al balcón y le tira un clavel. Cada noche.",
+   "at": 11.789,
+   "dur": 2.843,
+   "to": "carmen"
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Pepe, dicen que juega contra un fantasma del parque.",
-   "at": 13.929,
-   "dur": 2.837,
-   "to": "pepe",
+   "text": "Mari, que Remedios tiene un novio de veinte años. Guitarrista.",
+   "at": 15.162,
+   "dur": 3.336,
+   "to": "mari",
    "bubble": {
-    "text": "¡FANTASMA!",
-    "over": "pepe"
+    "text": "¡NOVIO!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Un fantasma? Qué cosas... Yo de eso no sé nada.",
-   "at": 16.947,
-   "dur": 2.625,
-   "to": "rosi"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¡Las piezas se mueven solas cuando él va a por pipas!",
-   "at": 19.752,
-   "dur": 2.62,
+   "text": "¿Veinte? Yo he oído que se fugan juntos al Caribe en enero.",
+   "at": 18.678,
+   "dur": 2.763,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SOLAS!",
-    "over": "lola"
-   },
-   "react": [
-    "rosi",
-    "pepe"
-   ]
+    "text": "¡SE FUGAN!",
+    "over": "carmen"
+   }
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Hay un fantasma jugando al ajedrez en nuestro banco!!",
-   "at": 22.702,
-   "dur": 2.715,
+   "text": "¡¡Remedios se escapa al Caribe con el guitarrista!!",
+   "at": 21.772,
+   "dur": 2.613,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "pepe"
+    "toni",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "normal",
-   "text": "Bueno... fantasma, fantasma... tampoco.",
-   "at": 25.596,
-   "dur": 2.309,
+   "text": "Pues esta noche ella le ha gritado: ¡Así no, Rubén! ¡Otra vez!",
+   "at": 24.565,
+   "dur": 3.026,
    "bubble": {
-    "text": "¿PEPE?",
-    "over": "pepe"
+    "text": "¿OTRA VEZ?",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "rosi"
+    "carmen",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Llevo tres meses moviendo yo las piezas. Con el pico.",
-   "at": 28.086,
-   "dur": 3.166
+   "text": "Claro. Remedios fue cantante de copla. Le da clase desde el balcón.",
+   "at": 27.77,
+   "dur": 3.514
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y le ganas todas las tardes?",
-   "at": 31.432,
-   "dur": 1.575,
-   "to": "pepe"
+   "text": "¿Y el clavel de cada noche?",
+   "at": 31.464,
+   "dur": 1.696,
+   "to": "mari"
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Todas. Mañana se trae a su hermano. Necesito que me cubráis el alfil.",
-   "at": 33.187,
-   "dur": 3.949,
-   "to": "lola"
+   "text": "Es la nota. Clavel blanco, aprobado. Clavel rojo, suspenso.",
+   "at": 33.341,
+   "dur": 3.155,
+   "to": "carmen"
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Pues lleva tres meses de rojos. Ya ha suspendido la maceta entera.",
+   "at": 36.675,
+   "dur": 3.52
   }
  ],
  "outro": {
-  "text": "¿Quién ganaría la revancha: don Elías o Pepe?",
-  "at": 37.517
+  "text": "¿Aprobará Rubén antes de que se acaben los claveles?",
+  "at": 40.575
  },
- "duration": 41.23
+ "duration": 44.63
 }
