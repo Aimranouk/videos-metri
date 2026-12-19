@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El portero va al descampado cada noche… con una BOLSA 🌑",
+  "mood": "noche",
+  "barrio": "el-descampado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Medianoche. Las tres palomas votan qué esconde el portero del catorce."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Julián viene aquí cada noche. Con capucha y una bolsa enorme.", "bubble": "¡CAPUCHA!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Eso es una novia secreta. Le trae regalos. Lo sé yo.", "bubble": "¡NOVIA!"},
+    {"who": "mari", "text": "¿Novia? Esa bolsa pesa. Ahí lleva el dinero de la quiniela.", "bubble": "¡DINERO!", "react": ["paco"]},
+    {"who": "paco", "mode": "whisper", "text": "Pues yo le he visto agacharse junto a la valla. Y escarbar.", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Está enterrando la herencia de su suegra!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Entonces Julián abre la bolsa. Y la vacía en el suelo."},
+    {"who": "mari", "text": "Son... migas. De pan del bueno. Y de magdalena.", "bubble": "¡MIGAS!", "react": ["lola"]},
+    {"who": "paco", "text": "Un momento. ¿Las migas que comemos cada noche son de Julián?"},
+    {"who": "lola", "text": "Llevamos dos años cotilleando del que nos da de cenar."},
+    {"who": "mari", "text": "Pues que entierre lo que quiera. Pero que no falte la magdalena."}
+  ],
+  "outro": "¿Tú habrías votado novia, dinero o herencia?"
+}
