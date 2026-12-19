@@ -1,5 +1,5 @@
 {
- "title": "Los del 1ºA vacían su casa a las 3 AM… y dejan un CARTEL 📦",
+ "title": "Alquilan 300 SILLAS para una boda de 60… y no es un error 💒",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres y diez de la madrugada. En la escalera se oyen muebles.",
+   "text": "Faltan tres días para la boda. Y alguien ha visto la factura.",
    "at": 0.35,
-   "dur": 3.392
+   "dur": 3.328
   },
   {
-   "who": "Reme",
+   "who": "Tía Rosana",
    "mode": "normal",
-   "text": "¿Quién baja un ARMARIO a estas horas? Me ha despertado el canario.",
-   "at": 4.472,
-   "dur": 3.693
-  },
-  {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "Son los del primero A. Llevan cuatro viajes. Sofá, tele, hasta la cama.",
-   "at": 8.895,
-   "dur": 3.505,
+   "text": "¿Por qué hay trescientas sillas alquiladas si somos sesenta invitados?",
+   "at": 4.408,
+   "dur": 3.435,
    "react": [
-    "Joaquín"
+    "Borja"
    ]
   },
   {
-   "who": "Joaquín",
+   "who": "Borja",
    "mode": "normal",
-   "text": "Eso es que se largan sin pagar la comunidad. Lo he visto mil veces.",
-   "at": 13.13,
-   "dur": 3.981
+   "text": "Doscientas cuarenta sillas de más. Eso no es una boda, es un concierto.",
+   "at": 8.573,
+   "dur": 3.645
   },
   {
-   "who": "Reme",
+   "who": "Nerea",
+   "mode": "normal",
+   "text": "Yo he oído que Sara ha invitado a todos sus ex.",
+   "at": 12.947,
+   "dur": 2.358
+  },
+  {
+   "who": "Borja",
    "mode": "deleted",
-   "text": "Yo he oído que él tiene otra familia en otro pueblo.",
-   "at": 17.84,
-   "dur": 2.961
+   "text": "Pues entonces se queda corta de sillas.",
+   "at": 16.036,
+   "dur": 2.188
   },
   {
-   "who": "Lucía",
+   "who": "Tía Rosana",
    "mode": "normal",
-   "text": "Les he seguido con la linterna del móvil. Lo meten todo en el trastero.",
-   "at": 21.532,
-   "dur": 3.543
+   "text": "Y Toño no dice nada. Sospechoso. Muy sospechoso.",
+   "at": 18.954,
+   "dur": 2.944
   },
   {
-   "who": "Joaquín",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "¿En el trastero? ¿Y dónde van a dormir? ¿En la bañera?",
-   "at": 25.805,
-   "dur": 2.933
+   "text": "Esperad. Mi vecina dice que tiene ENTRADA para la boda.",
+   "at": 22.628,
+   "dur": 2.764
   },
   {
-   "who": "Lucía",
+   "who": "Borja",
    "mode": "shout",
-   "text": "¡¡Han dejado la casa VACÍA y un cartel: NO HAY SITIO!!",
-   "at": 29.617,
-   "dur": 2.523,
+   "text": "¡¿Cómo que ENTRADA?! ¡¿Se venden entradas para la boda?!",
+   "at": 26.273,
+   "dur": 2.566,
    "react": [
-    "Reme",
-    "Joaquín"
+    "Tía Rosana",
+    "Nerea"
    ]
   },
   {
-   "who": "Reme",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Ay, madre. Que mañana llega la madre de él a pasar las fiestas.",
-   "at": 32.87,
-   "dur": 3.415
+   "text": "Cinco euros, fila uno. Las vende la abuela de Sara en el mercado.",
+   "at": 29.569,
+   "dur": 3.468
   },
   {
-   "who": "Maruja",
+   "who": "Tía Rosana",
    "mode": "normal",
-   "text": "Buenas noches. Soy Maruja, la madre. Estoy en el portal desde las tres.",
-   "at": 37.015,
-   "dur": 3.776
+   "text": "Dice que con lo que cobra el cura, la boda se tiene que pagar sola.",
+   "at": 33.767,
+   "dur": 3.499
   },
   {
-   "who": "Maruja",
+   "who": "Borja",
    "mode": "normal",
-   "text": "Tranquilos, vecinos. Traigo colchón hinchable. Y me quedo hasta Reyes.",
-   "at": 41.521,
-   "dur": 3.733
+   "text": "Abuela empresaria. Respeto.",
+   "at": 37.995,
+   "dur": 1.652
+  },
+  {
+   "who": "Tía Rosana",
+   "mode": "normal",
+   "text": "Yo ya me he pillado tres. Delante del novio, para verle llorar.",
+   "at": 40.377,
+   "dur": 3.326
   }
  ],
  "outro": {
-  "text": "¿Tú qué esconderías antes de que llegara tu suegra?",
-  "at": 45.634
+  "text": "¿Pagarías cinco euros por ver una boda ajena?",
+  "at": 44.083
  },
- "duration": 49.48,
- "group": "Vecinos Calle Olmo 12 🏠",
- "theme": "noche",
+ "duration": 47.8,
+ "group": "Boda Sara y Toño 💍",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Reme",
-   "color": "#d9822b",
-   "voz": "abuela"
-  },
-  {
-   "name": "Lucía",
-   "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Joaquín",
-   "color": "#2d7be0",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Maruja",
-   "color": "#1f8f6a",
+   "name": "Tía Rosana",
+   "color": "#c2410c",
    "voz": "mujer"
+  },
+  {
+   "name": "Borja",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Nerea",
+   "color": "#9333ea",
+   "voz": "chica"
   }
  ]
 }
