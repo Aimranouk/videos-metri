@@ -1,5 +1,5 @@
 {
- "title": "Alguien se lleva la TORTILLA del bar cada noche… y deja 1 € 🍳",
+ "title": "Ponen un BÚHO en el balcón… y esta noche ha PESTAÑEADO 🦉",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 23:12. Grupo de la cocina del bar. Alguien tiene pruebas.",
+   "text": "Hoy, 7:12. El grupo de las palomas del barrio echa humo.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 3.349
   },
   {
-   "who": "Nuria",
+   "who": "Lola",
    "mode": "normal",
-   "text": "Confirmado: alguien se lleva la tortilla del escaparate CADA noche.",
-   "at": 4.899,
-   "dur": 3.495
+   "text": "Alerta: en el sexto A han puesto un BÚHO en la barandilla.",
+   "at": 4.429,
+   "dur": 2.739
   },
   {
-   "who": "Fermín",
+   "who": "Paco",
    "mode": "normal",
-   "text": "Imposible. Cierro yo con llave, y la llave solo la tengo yo.",
-   "at": 9.123,
-   "dur": 3.338
+   "text": "Tranquila. Es de plástico. Lo ponen para asustarnos.",
+   "at": 7.899,
+   "dur": 3.006
   },
   {
-   "who": "Nuria",
+   "who": "Mari",
    "mode": "normal",
-   "text": "Pues desaparece entera. Y siempre deja un euro en el plato.",
-   "at": 13.191,
-   "dur": 3.022
-  },
-  {
-   "who": "Salva",
-   "mode": "normal",
-   "text": "Anoche eché harina en el suelo. Como en las pelis de detectives.",
-   "at": 16.943,
-   "dur": 3.213
-  },
-  {
-   "who": "Salva",
-   "mode": "normal",
-   "text": "Huellas pequeñitas. Con tacón. Van de la puerta a la nevera.",
-   "at": 20.887,
-   "dur": 3.167,
+   "text": "Pues anoche giró la cabeza. Entera. Para mirarme a mí.",
+   "at": 11.634,
+   "dur": 2.875,
    "react": [
-    "Nuria"
+    "Lola"
    ]
   },
   {
-   "who": "Fermín",
+   "who": "Paco",
+   "mode": "normal",
+   "text": "Y esta mañana mis migas habían desaparecido. Todas.",
+   "at": 15.239,
+   "dur": 3.093
+  },
+  {
+   "who": "Lola",
+   "mode": "normal",
+   "text": "Y ha pestañeado. Lo he visto yo con estos ojitos.",
+   "at": 19.062,
+   "dur": 2.686,
+   "react": [
+    "Paco"
+   ]
+  },
+  {
+   "who": "Paco",
    "mode": "shout",
-   "text": "¡¿A LA NEVERA?! ¡Ahí no entra nadie más que yo!",
-   "at": 24.934,
-   "dur": 2.146
-  },
-  {
-   "who": "Salva",
-   "mode": "normal",
-   "text": "Puse una cámara. Os paso el vídeo… Fermín, es tu madre.",
-   "at": 27.81,
-   "dur": 2.966,
+   "text": "¡¡Que es de verdad!! ¡¡Nos mudamos al cable de la iglesia YA!!",
+   "at": 22.628,
+   "dur": 3.264,
    "react": [
-    "Fermín",
-    "Nuria"
+    "Lola",
+    "Mari"
    ]
   },
   {
-   "who": "Nuria",
+   "who": "Mari",
    "mode": "deleted",
-   "text": "Yo sospechaba del repartidor del pan, perdón.",
-   "at": 31.506,
-   "dur": 2.424
+   "text": "Calma, que he hablado con él.",
+   "at": 26.622,
+   "dur": 1.515
   },
   {
-   "who": "Salva",
+   "who": "Lola",
    "mode": "normal",
-   "text": "Se lleva tu tortilla y deja una suya en la nevera. Desde hace tres años.",
-   "at": 34.659,
-   "dur": 4.033
+   "text": "Mari, ¿cómo que has HABLADO con el búho?",
+   "at": 28.867,
+   "dur": 1.998
   },
   {
-   "who": "Nuria",
+   "who": "Mari",
    "mode": "normal",
-   "text": "Fermín… la tortilla que ganó el concurso del barrio… era la de tu madre.",
-   "at": 39.423,
-   "dur": 3.613
+   "text": "Dice que el que tiene miedo es él. Lleva tres noches sin dormir.",
+   "at": 31.595,
+   "dur": 3.541
   },
   {
-   "who": "Fermín",
+   "who": "Paco",
    "mode": "normal",
-   "text": "Mañana le dejo dos euros. A ver si me hace también las croquetas.",
-   "at": 43.766,
-   "dur": 3.772
+   "text": "¿Y mis migas?",
+   "at": 35.866,
+   "dur": 0.966
+  },
+  {
+   "who": "Mari",
+   "mode": "normal",
+   "text": "Se las come de los nervios. Y pide que Lola deje de cantar a las seis.",
+   "at": 37.562,
+   "dur": 3.476
   }
  ],
  "outro": {
-  "text": "¿Tú le dirías al barrio quién hace la tortilla?",
-  "at": 47.918
+  "text": "¿Quién asusta más: el búho o las palomas?",
+  "at": 41.418
  },
- "duration": 51.72,
- "group": "Bar El Rincón · Cocina 🍳",
- "theme": "noche",
+ "duration": 44.86,
+ "group": "Palomas del Cable 🕊️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Nuria",
+   "name": "Lola",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Fermín",
-   "color": "#e08a2d",
+   "name": "Paco",
+   "color": "#2d7be0",
    "voz": "hombre"
   },
   {
-   "name": "Salva",
-   "color": "#2d9be0",
-   "voz": "chico"
+   "name": "Mari",
+   "color": "#b8641c",
+   "voz": "mujer"
   }
  ]
 }
