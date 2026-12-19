@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Sube la cuesta cada noche con una MALETA… y nadie sabe POR QUÉ 🧳",
+  "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Doña Petra sube la cuesta cada noche con una maleta. Nadie sabe por qué."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... dicen que la maleta sube llenísima y baja vacía.", "bubble": "¡VACÍA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, se está llevando la casa entera, cachito a cachito.", "bubble": "¡LA CASA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Eso es que se muda arriba sin que se entere su marido.", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "¿Sin que se entere? Si el marido le engrasa las ruedas."},
+    {"who": "lola", "text": "Pues entonces arriba la espera alguien. Alguien con bigote.", "bubble": "¡CON BIGOTE!", "react": ["paco", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que doña Petra tiene un novio secreto en lo alto de la cuesta!!", "bubble": "¡NOVIO SECRETO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Esa noche, las tres palomas la siguieron cuesta arriba."},
+    {"who": "paco", "text": "Un momento... la maleta sube vacía. ¡Y baja llena de libretas!", "bubble": "¡LIBRETAS!", "react": ["lola", "mari"]},
+    {"who": "lola", "text": "Se sienta debajo de nuestro cable y apunta todo lo que decimos.", "react": ["paco", "mari"]},
+    {"who": "mari", "to": "paco", "text": "Cuarenta libretas, Paco. El chisme del pueblo somos nosotras.", "bubble": "¡SOMOS NOSOTRAS!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "Ya decía yo que me miraba raro. ¿Y salgo guapo, por lo menos?"}
+  ],
+  "outro": "¿Quién es el verdadero cotilla del pueblo?"
+}
