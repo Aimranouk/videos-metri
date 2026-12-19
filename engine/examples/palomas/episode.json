@@ -1,147 +1,162 @@
 {
- "title": "Doña Engracia teje una BUFANDA… y ya cruza el PUEBLO entero 🧶",
+ "title": "Sube la cuesta cada noche con una MALETA… y nadie sabe POR QUÉ 🧳",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "rosi"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Doña Engracia empezó una bufanda hace dos semanas. Hoy mide medio pueblo.",
+   "text": "Doña Petra sube la cuesta cada noche con una maleta. Nadie sabe por qué.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 4.052
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe... ya ha pasado la valla, la plaza y la iglesia.",
-   "at": 4.933,
-   "dur": 2.883,
-   "to": "pepe",
+   "text": "Lola... dicen que la maleta sube llenísima y baja vacía.",
+   "at": 4.932,
+   "dur": 2.937,
+   "to": "lola",
    "bubble": {
-    "text": "¡MEDIO PUEBLO!",
-    "over": "pepe"
+    "text": "¡VACÍA!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Eso es para un novio. Un novio altísimo. De tres pisos.",
-   "at": 7.996,
-   "dur": 3.082,
-   "to": "rosi"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Qué novio ni qué novio. Está midiendo el pueblo para venderlo.",
-   "at": 11.258,
-   "dur": 3.171,
-   "to": "carmen",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, se está llevando la casa entera, cachito a cachito.",
+   "at": 8.399,
+   "dur": 2.991,
+   "to": "mari",
    "bubble": {
-    "text": "¡LO VENDE!",
-    "over": "carmen"
+    "text": "¡LA CASA!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues yo digo récord del mundo. Ya ha venido uno de la tele.",
-   "at": 14.609,
-   "dur": 3.339,
-   "to": "rosi"
+   "text": "Eso es que se muda arriba sin que se entere su marido.",
+   "at": 11.57,
+   "dur": 2.636,
+   "to": "paco",
+   "react": [
+    "paco"
+   ]
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Lo raro es que nunca compra lana. Ni un ovillo. Nada.",
-   "at": 18.478,
-   "dur": 2.933,
-   "to": "carmen"
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Sin que se entere? Si el marido le engrasa las ruedas.",
+   "at": 14.385,
+   "dur": 2.597,
+   "to": "mari"
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues vamos a seguir el hilo. Hasta el final.",
-   "at": 21.591,
-   "dur": 2.246,
-   "to": "pepe"
+   "text": "Pues entonces arriba la espera alguien. Alguien con bigote.",
+   "at": 17.162,
+   "dur": 3.166,
+   "bubble": {
+    "text": "¡CON BIGOTE!",
+    "over": "lola"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Que doña Petra tiene un novio secreto en lo alto de la cuesta!!",
+   "at": 20.658,
+   "dur": 2.786,
+   "bubble": {
+    "text": "¡NOVIO SECRETO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Calle abajo. Puente. Cuesta. Y una puerta verde.",
-   "at": 24.017,
-   "dur": 2.496
+   "text": "Esa noche, las tres palomas la siguieron cuesta arriba.",
+   "at": 23.624,
+   "dur": 2.944
   },
   {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡El hilo sale del jersey de Fermín, su ex de toda la vida!!",
-   "at": 26.843,
-   "dur": 2.768,
+   "who": "paco",
+   "mode": "normal",
+   "text": "Un momento... la maleta sube vacía. ¡Y baja llena de libretas!",
+   "at": 26.748,
+   "dur": 3.177,
    "bubble": {
-    "text": "¡FERMÍN!",
-    "over": "rosi"
+    "text": "¡LIBRETAS!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Y Fermín no se ha dado cuenta en dos semanas?",
-   "at": 29.79,
-   "dur": 2.358,
-   "to": "rosi"
+   "text": "Se sienta debajo de nuestro cable y apunta todo lo que decimos.",
+   "at": 30.105,
+   "dur": 3.164,
+   "react": [
+    "paco",
+    "mari"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Sí. Dice que es la única forma de que Engracia venga a verle.",
-   "at": 32.329,
-   "dur": 3.23,
-   "to": "pepe",
+   "text": "Cuarenta libretas, Paco. El chisme del pueblo somos nosotras.",
+   "at": 33.449,
+   "dur": 3.024,
+   "to": "paco",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pues que corra, que al pobre ya solo le quedan las mangas.",
-   "at": 35.739,
-   "dur": 2.982,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡LAS MANGAS!",
-    "over": "carmen"
+    "text": "¡SOMOS NOSOTRAS!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "paco",
+    "lola"
    ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Ya decía yo que me miraba raro. ¿Y salgo guapo, por lo menos?",
+   "at": 36.653,
+   "dur": 3.279
   }
  ],
  "outro": {
-  "text": "¿Tú deshilacharías tu jersey por amor?",
-  "at": 39.101
+  "text": "¿Quién es el verdadero cotilla del pueblo?",
+  "at": 40.312
  },
- "duration": 42.43
+ "duration": 43.69
 }
