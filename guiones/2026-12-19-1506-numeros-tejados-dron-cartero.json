@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Alguien pinta NÚMEROS en los tejados del pueblo… y hay uno de MÁS 🔢",
+  "mood": "atardecer",
+  "barrio": "tejados-pueblo",
+  "cast": ["pepe", "carmen", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Doce tejados. Doce números gigantes. Y nadie en el pueblo ha visto quién los pinta."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... esta noche han pintado un siete en el tejado de la panadera.", "bubble": "¡UN SIETE!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "text": "Eso es el ayuntamiento. Van a cobrar un impuesto por teja.", "bubble": "¿IMPUESTO?"},
+    {"who": "rosi", "to": "carmen", "text": "Qué va. Es un mapa. Alguien busca un tesoro en el pueblo.", "react": ["pepe"]},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Y por la noche se oye un zumbido. Como un moscardón enorme.", "bubble": "¡ZUMBIDO!", "react": ["pepe", "rosi"]},
+    {"who": "pepe", "text": "Yo os lo digo: eso son marcianos buscando dónde aparcar.", "react": ["rosi"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Hay un número TRECE... y está pintado en el tejado del cura!!", "bubble": "¡EL TRECE!", "react": ["pepe", "carmen"]},
+    {"who": "narrador", "text": "Era Cipriano, el cartero. Ahora reparte las cartas con un dron."},
+    {"who": "carmen", "to": "pepe", "text": "Y el dron no sabe leer los buzones. Solo números grandes.", "bubble": "¡UN DRON!"},
+    {"who": "rosi", "text": "El trece era su casa. Pero se equivocó de tejado al pintarlo.", "react": ["pepe"]},
+    {"who": "pepe", "mode": "whisper", "text": "Por eso al cura le llega el bocadillo de Cipriano. Y él le bendice el dron.", "bubble": "¡BENDITO!", "react": ["carmen", "rosi"]}
+  ],
+  "outro": "¿Tú qué número pintarías en tu tejado?"
+}
