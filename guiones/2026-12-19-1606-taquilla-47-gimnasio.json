@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La taquilla 47 lleva 3 AÑOS cerrada… y cada lunes SUENA 🔔",
+  "group": "Gym Fuerza Barrio · Socios 💪",
+  "theme": "menta",
+  "members": [
+    {"name": "Vane", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Toñi", "color": "#8a4fd6", "voz": "abuela"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, siete de la mañana. En el gimnasio, una taquilla empieza a sonar."},
+    {"who": "Vane", "text": "¿De quién es la taquilla cuarenta y siete? Lleva tres años con candado."},
+    {"who": "Iker", "text": "Dentro suena un despertador. Todos los lunes. A las siete en punto.", "react": ["Toñi"]},
+    {"who": "Toñi", "text": "Eso es alguien que vive aquí. Duerme en la sauna, fijo."},
+    {"who": "Toñi", "mode": "deleted", "text": "Yo creo que es del de zumba. Nunca le he visto llegar."},
+    {"who": "Vane", "text": "He llamado al cerrajero. A las ocho la abrimos delante de todos."},
+    {"who": "Toñi", "text": "¿Hace falta? Igual es mejor no tocar nada, ¿eh?"},
+    {"who": "Iker", "mode": "shout", "text": "¡¡Ya está abierta y la alarma del móvil pone HOY SÍ!!", "react": ["Vane", "Toñi"]},
+    {"who": "Vane", "text": "Hay unas zapatillas con la etiqueta puesta. Y un carné de socia."},
+    {"who": "Vane", "text": "Toñi. Sale tu foto."},
+    {"who": "Toñi", "text": "Me apunté en enero. Cada lunes suena aquí… y yo en el sofá."},
+    {"who": "Iker", "text": "Toñi, llevas tres años pagando para guardar unas zapatillas."}
+  ],
+  "outro": "¿Tú cuántos lunes llevas diciendo «hoy sí»?"
+}
