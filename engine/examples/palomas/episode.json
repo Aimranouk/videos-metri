@@ -1,147 +1,153 @@
 {
- "title": "El del ático sube al tejado cada mañana… con PRISMÁTICOS 🔭",
+ "title": "Juega al AJEDREZ solo cada tarde… y PIERDE ♟️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "carmen",
-  "paco"
+  "lola",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Don Anselmo, el del ático, lleva un mes haciendo algo muy raro.",
+   "text": "Nadie en el parque sabía por qué don Elías perdía cada tarde. Hasta hoy.",
    "at": 0.35,
-   "dur": 3.488
+   "dur": 3.876
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen... sube al tejado a las siete con unos prismáticos.",
-   "at": 4.368,
-   "dur": 2.913,
-   "to": "carmen",
+   "text": "Rosi... don Elías juega al ajedrez él solo. Y pierde.",
+   "at": 4.756,
+   "dur": 2.741,
+   "to": "rosi",
    "bubble": {
-    "text": "¡PRISMÁTICOS!",
-    "over": "carmen"
+    "text": "¡SOLO!",
+    "over": "rosi"
    },
    "react": [
-    "carmen"
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Paco, el del ático vigila el cuarto A. Lo apunta todo en una libreta.",
-   "at": 7.461,
-   "dur": 4.014,
-   "to": "paco",
+   "text": "¿Cómo va a perder contra sí mismo? Eso es imposible.",
+   "at": 7.677,
+   "dur": 2.822,
+   "to": "lola",
    "bubble": {
-    "text": "¡LIBRETA!",
-    "over": "paco"
+    "text": "¿PERO QUÉ?",
+    "over": "lola"
    }
   },
   {
-   "who": "paco",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y hoy le ha dicho al tablero: mañana te gano, granuja.",
+   "at": 10.679,
+   "dur": 2.721,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Dicen que es espía. Que tiene fichado a todo el barrio.",
-   "at": 12.005,
-   "dur": 2.895,
-   "to": "toni",
+   "text": "Pepe, dicen que juega contra un fantasma del parque.",
+   "at": 13.929,
+   "dur": 2.837,
+   "to": "pepe",
    "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "toni"
+    "text": "¡FANTASMA!",
+    "over": "pepe"
    },
    "react": [
-    "toni",
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y que el viernes lo vende todo a la tele.",
-   "at": 15.08,
-   "dur": 2.12
+   "text": "¿Un fantasma? Qué cosas... Yo de eso no sé nada.",
+   "at": 16.947,
+   "dur": 2.625,
+   "to": "rosi"
   },
   {
-   "who": "carmen",
+   "who": "lola",
+   "mode": "normal",
+   "text": "¡Las piezas se mueven solas cuando él va a por pipas!",
+   "at": 19.752,
+   "dur": 2.62,
+   "bubble": {
+    "text": "¡SOLAS!",
+    "over": "lola"
+   },
+   "react": [
+    "rosi",
+    "pepe"
+   ]
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Nos está apuntando a TODOS, hasta a nosotras!!",
-   "at": 17.53,
-   "dur": 2.569,
+   "text": "¡¡Hay un fantasma jugando al ajedrez en nuestro banco!!",
+   "at": 22.702,
+   "dur": 2.715,
    "bubble": {
-    "text": "¡A TODOS!",
-    "over": "carmen"
+    "text": "¡ESCÁNDALO!",
+    "over": "rosi"
    },
    "react": [
-    "toni",
-    "paco"
+    "lola",
+    "pepe"
    ]
   },
   {
-   "who": "narrador",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Paco vuela hasta la libreta abierta... y lee en voz alta.",
-   "at": 20.279,
-   "dur": 3.007
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Nubes por el norte. Palomas calladas. Mañana, lluvia.",
-   "at": 23.466,
-   "dur": 2.874,
+   "text": "Bueno... fantasma, fantasma... tampoco.",
+   "at": 25.596,
+   "dur": 2.309,
    "bubble": {
-    "text": "¿LLUVIA?",
-    "over": "paco"
+    "text": "¿PEPE?",
+    "over": "pepe"
    },
    "react": [
-    "toni",
-    "carmen"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "normal",
-   "text": "No es espía. Es el hombre del tiempo del grupo de vecinos.",
-   "at": 26.521,
-   "dur": 2.913
+   "text": "Llevo tres meses moviendo yo las piezas. Con el pico.",
+   "at": 28.086,
+   "dur": 3.166
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y acierta porque nos mira a nosotras. Si nos callamos, llueve.",
-   "at": 29.613,
-   "dur": 3.316,
-   "bubble": {
-    "text": "¡NOSOTRAS!",
-    "over": "paco"
-   }
+   "text": "¿Y le ganas todas las tardes?",
+   "at": 31.432,
+   "dur": 1.575,
+   "to": "pepe"
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Callarnos? Pues en este barrio no vuelve a llover en la vida.",
-   "at": 33.109,
-   "dur": 3.061,
-   "bubble": {
-    "text": "¡JAMÁS!",
-    "over": "carmen"
-   },
-   "react": [
-    "toni",
-    "paco"
-   ]
+   "text": "Todas. Mañana se trae a su hermano. Necesito que me cubráis el alfil.",
+   "at": 33.187,
+   "dur": 3.949,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú te fiarías del pronóstico de las palomas?",
-  "at": 36.551
+  "text": "¿Quién ganaría la revancha: don Elías o Pepe?",
+  "at": 37.517
  },
- "duration": 40.11
+ "duration": 41.23
 }
