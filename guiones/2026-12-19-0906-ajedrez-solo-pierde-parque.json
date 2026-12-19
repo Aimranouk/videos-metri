@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Juega al AJEDREZ solo cada tarde… y PIERDE ♟️",
+  "mood": "atardecer",
+  "barrio": "el-parque",
+  "cast": ["lola", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el parque sabía por qué don Elías perdía cada tarde. Hasta hoy."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... don Elías juega al ajedrez él solo. Y pierde.", "bubble": "¡SOLO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "text": "¿Cómo va a perder contra sí mismo? Eso es imposible.", "bubble": "¿PERO QUÉ?"},
+    {"who": "lola", "to": "rosi", "text": "Y hoy le ha dicho al tablero: mañana te gano, granuja."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe, dicen que juega contra un fantasma del parque.", "bubble": "¡FANTASMA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "¿Un fantasma? Qué cosas... Yo de eso no sé nada."},
+    {"who": "lola", "text": "¡Las piezas se mueven solas cuando él va a por pipas!", "bubble": "¡SOLAS!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Hay un fantasma jugando al ajedrez en nuestro banco!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "pepe"]},
+    {"who": "pepe", "text": "Bueno... fantasma, fantasma... tampoco.", "bubble": "¿PEPE?", "react": ["lola", "rosi"]},
+    {"who": "pepe", "text": "Llevo tres meses moviendo yo las piezas. Con el pico."},
+    {"who": "lola", "to": "pepe", "text": "¿Y le ganas todas las tardes?"},
+    {"who": "pepe", "to": "lola", "text": "Todas. Mañana se trae a su hermano. Necesito que me cubráis el alfil."}
+  ],
+  "outro": "¿Quién ganaría la revancha: don Elías o Pepe?"
+}
