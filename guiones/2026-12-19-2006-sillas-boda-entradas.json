@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alquilan 300 SILLAS para una boda de 60… y no es un error 💒",
+  "group": "Boda Sara y Toño 💍",
+  "theme": "chicle",
+  "members": [
+    {"name": "Tía Rosana", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Borja", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Nerea", "color": "#9333ea", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan tres días para la boda. Y alguien ha visto la factura."},
+    {"who": "Tía Rosana", "text": "¿Por qué hay trescientas sillas alquiladas si somos sesenta invitados?", "react": ["Borja"]},
+    {"who": "Borja", "text": "Doscientas cuarenta sillas de más. Eso no es una boda, es un concierto."},
+    {"who": "Nerea", "text": "Yo he oído que Sara ha invitado a todos sus ex."},
+    {"who": "Borja", "mode": "deleted", "text": "Pues entonces se queda corta de sillas."},
+    {"who": "Tía Rosana", "text": "Y Toño no dice nada. Sospechoso. Muy sospechoso."},
+    {"who": "Nerea", "text": "Esperad. Mi vecina dice que tiene ENTRADA para la boda."},
+    {"who": "Borja", "mode": "shout", "text": "¡¿Cómo que ENTRADA?! ¡¿Se venden entradas para la boda?!", "react": ["Tía Rosana", "Nerea"]},
+    {"who": "Nerea", "text": "Cinco euros, fila uno. Las vende la abuela de Sara en el mercado."},
+    {"who": "Tía Rosana", "text": "Dice que con lo que cobra el cura, la boda se tiene que pagar sola."},
+    {"who": "Borja", "text": "Abuela empresaria. Respeto."},
+    {"who": "Tía Rosana", "text": "Yo ya me he pillado tres. Delante del novio, para verle llorar."}
+  ],
+  "outro": "¿Pagarías cinco euros por ver una boda ajena?"
+}
