@@ -1,152 +1,151 @@
 {
- "title": "Doña Pura tira ALGO a la fuente cada tarde… y no son llaves ⛲",
+ "title": "El banco de la alameda amanece ROSA… y nadie sabe quién fue 🎨",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
+  "paco",
   "lola",
-  "pepe",
-  "rosi"
+  "mari"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la plaza mayor solo se habla de lo que hace doña Pura en la fuente.",
+   "text": "Esta noche el pueblo entero quiere saber quién pintó de rosa el banco.",
    "at": 0.35,
-   "dur": 3.755
+   "dur": 3.691
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe… doña Pura tira algo a la fuente cada tarde.",
-   "at": 4.635,
-   "dur": 2.65,
-   "to": "pepe",
+   "text": "Mari, he mirado el banco con lupa. La pintura aún está fresca.",
+   "at": 4.571,
+   "dur": 3.4,
+   "to": "mari",
    "bubble": {
-    "text": "¿A LA FUENTE?",
-    "over": "pepe"
+    "text": "¡FRESCA!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Rosi, dicen que tira las llaves de los nuevos. Los de la batería.",
-   "at": 7.815,
-   "dur": 3.466,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡LAS LLAVES!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Claro, para que no puedan entrar y no toquen la batería.",
-   "at": 11.461,
-   "dur": 2.994,
+   "text": "Lola, hay huellas rosas que van hacia la panadería.",
+   "at": 8.15,
+   "dur": 2.416,
    "to": "lola",
    "bubble": {
-    "text": "¡NI UN REDOBLE!",
+    "text": "PISTAS",
     "over": "lola"
    }
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Y el chico bajó anoche a buscarlas… con el colador de la paella.",
-   "at": 14.635,
-   "dur": 3.132,
-   "to": "pepe",
+   "text": "Pues claro, la panadera. Siempre dice que el gris le deprime.",
+   "at": 10.746,
+   "dur": 3.124,
+   "to": "paco",
    "bubble": {
-    "text": "¡CON COLADOR!",
-    "over": "pepe"
+    "text": "¡LA PANADERA!",
+    "over": "paco"
    },
    "react": [
-    "pepe",
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡Que dicen que ya hay veintitrés llaves en el fondo!!",
-   "at": 18.096,
-   "dur": 2.848,
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Las huellas no son de zapato. Son pequeñitas... y de tres dedos.",
+   "at": 14.4,
+   "dur": 3.403,
+   "to": "lola",
    "bubble": {
-    "text": "¡VEINTITRÉS!",
-    "over": "pepe"
+    "text": "¿TRES DEDOS?",
+    "over": "lola"
    },
    "react": [
     "lola",
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Y que el cerrajero ya la saluda por su nombre.",
-   "at": 21.474,
-   "dur": 2.444,
+   "who": "mari",
+   "mode": "normal",
+   "text": "Tres dedos... eso es un pájaro. Y de nuestro tamaño.",
+   "at": 17.982,
+   "dur": 2.401
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡El culpable es una paloma de esta alameda!!",
+   "at": 20.713,
+   "dur": 2.173,
+   "bubble": {
+    "text": "¡UNA PALOMA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces Paco y Mari se giran despacio... y miran a Lola.",
+   "at": 23.066,
+   "dur": 3.371
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Lola... ¿tú siempre has sido rosa?",
+   "at": 26.617,
+   "dur": 1.591,
    "to": "lola",
    "bubble": {
-    "text": "¡POR SU NOMBRE!",
+    "text": "¿ROSA?",
     "over": "lola"
-   }
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Pero el chico metió el colador… y no sacó ni una sola llave.",
-   "at": 24.098,
-   "dur": 3.157
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Sacó monedas. Cuarenta euros en monedas. Y cada una, con un deseo.",
-   "at": 27.435,
-   "dur": 3.563
+   },
+   "react": [
+    "paco"
+   ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Doña Pura no les quitaba las llaves… pedía que se mudaran ya.",
-   "at": 31.178,
-   "dur": 3.119,
+   "text": "Yo antes era gris. Lo pinté yo, y me senté sin querer.",
+   "at": 28.387,
+   "dur": 3.064
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pero me queda tan bien que mañana pinto la farola.",
+   "at": 31.632,
+   "dur": 2.575,
    "bubble": {
-    "text": "¡AL REVÉS!",
+    "text": "¡LA FAROLA!",
     "over": "lola"
    },
    "react": [
-    "pepe",
-    "rosi"
+    "paco",
+    "mari"
    ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Pues con cuarenta euros en deseos… ya les paga ella la mudanza.",
-   "at": 34.477,
-   "dur": 3.766,
-   "bubble": {
-    "text": "¡LA MUDANZA!",
-    "over": "pepe"
-   }
   }
  ],
  "outro": {
-  "text": "¿Y tú qué le pedirías a la fuente para tus vecinos?",
-  "at": 38.623
+  "text": "¿Tú habrías delatado a Lola?",
+  "at": 34.587
  },
- "duration": 42.6
+ "duration": 37.54
 }
