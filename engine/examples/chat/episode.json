@@ -1,5 +1,5 @@
 {
- "title": "La taquilla 47 lleva 3 AÑOS cerrada… y cada lunes SUENA 🔔",
+ "title": "Los del 1ºA vacían su casa a las 3 AM… y dejan un CARTEL 📦",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, siete de la mañana. En el gimnasio, una taquilla empieza a sonar.",
+   "text": "Tres y diez de la madrugada. En la escalera se oyen muebles.",
    "at": 0.35,
-   "dur": 3.797
+   "dur": 3.392
   },
   {
-   "who": "Vane",
+   "who": "Reme",
    "mode": "normal",
-   "text": "¿De quién es la taquilla cuarenta y siete? Lleva tres años con candado.",
-   "at": 4.877,
-   "dur": 3.732
+   "text": "¿Quién baja un ARMARIO a estas horas? Me ha despertado el canario.",
+   "at": 4.472,
+   "dur": 3.693
   },
   {
-   "who": "Iker",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Dentro suena un despertador. Todos los lunes. A las siete en punto.",
-   "at": 9.339,
-   "dur": 3.416,
+   "text": "Son los del primero A. Llevan cuatro viajes. Sofá, tele, hasta la cama.",
+   "at": 8.895,
+   "dur": 3.505,
    "react": [
-    "Toñi"
+    "Joaquín"
    ]
   },
   {
-   "who": "Toñi",
+   "who": "Joaquín",
    "mode": "normal",
-   "text": "Eso es alguien que vive aquí. Duerme en la sauna, fijo.",
-   "at": 13.485,
-   "dur": 3.255
+   "text": "Eso es que se largan sin pagar la comunidad. Lo he visto mil veces.",
+   "at": 13.13,
+   "dur": 3.981
   },
   {
-   "who": "Toñi",
+   "who": "Reme",
    "mode": "deleted",
-   "text": "Yo creo que es del de zumba. Nunca le he visto llegar.",
-   "at": 17.471,
-   "dur": 2.996
+   "text": "Yo he oído que él tiene otra familia en otro pueblo.",
+   "at": 17.84,
+   "dur": 2.961
   },
   {
-   "who": "Vane",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "He llamado al cerrajero. A las ocho la abrimos delante de todos.",
-   "at": 21.197,
-   "dur": 3.371
+   "text": "Les he seguido con la linterna del móvil. Lo meten todo en el trastero.",
+   "at": 21.532,
+   "dur": 3.543
   },
   {
-   "who": "Toñi",
+   "who": "Joaquín",
    "mode": "normal",
-   "text": "¿Hace falta? Igual es mejor no tocar nada, ¿eh?",
-   "at": 25.298,
-   "dur": 2.884
+   "text": "¿En el trastero? ¿Y dónde van a dormir? ¿En la bañera?",
+   "at": 25.805,
+   "dur": 2.933
   },
   {
-   "who": "Iker",
+   "who": "Lucía",
    "mode": "shout",
-   "text": "¡¡Ya está abierta y la alarma del móvil pone HOY SÍ!!",
-   "at": 29.062,
-   "dur": 3.783,
+   "text": "¡¡Han dejado la casa VACÍA y un cartel: NO HAY SITIO!!",
+   "at": 29.617,
+   "dur": 2.523,
    "react": [
-    "Vane",
-    "Toñi"
+    "Reme",
+    "Joaquín"
    ]
   },
   {
-   "who": "Vane",
+   "who": "Reme",
    "mode": "normal",
-   "text": "Hay unas zapatillas con la etiqueta puesta. Y un carné de socia.",
-   "at": 33.575,
-   "dur": 3.456
+   "text": "Ay, madre. Que mañana llega la madre de él a pasar las fiestas.",
+   "at": 32.87,
+   "dur": 3.415
   },
   {
-   "who": "Vane",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Toñi. Sale tu foto.",
-   "at": 37.761,
-   "dur": 1.301
+   "text": "Buenas noches. Soy Maruja, la madre. Estoy en el portal desde las tres.",
+   "at": 37.015,
+   "dur": 3.776
   },
   {
-   "who": "Toñi",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Me apunté en enero. Cada lunes suena aquí… y yo en el sofá.",
-   "at": 39.792,
-   "dur": 3.526
-  },
-  {
-   "who": "Iker",
-   "mode": "normal",
-   "text": "Toñi, llevas tres años pagando para guardar unas zapatillas.",
-   "at": 44.048,
-   "dur": 3.242
+   "text": "Tranquilos, vecinos. Traigo colchón hinchable. Y me quedo hasta Reyes.",
+   "at": 41.521,
+   "dur": 3.733
   }
  ],
  "outro": {
-  "text": "¿Tú cuántos lunes llevas diciendo «hoy sí»?",
-  "at": 47.67
+  "text": "¿Tú qué esconderías antes de que llegara tu suegra?",
+  "at": 45.634
  },
- "duration": 51.22,
- "group": "Gym Fuerza Barrio · Socios 💪",
- "theme": "menta",
+ "duration": 49.48,
+ "group": "Vecinos Calle Olmo 12 🏠",
+ "theme": "noche",
  "members": [
   {
-   "name": "Vane",
-   "color": "#e0457a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Toñi",
-   "color": "#8a4fd6",
+   "name": "Reme",
+   "color": "#d9822b",
    "voz": "abuela"
   },
   {
-   "name": "Iker",
+   "name": "Lucía",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Joaquín",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "abuelo"
+  },
+  {
+   "name": "Maruja",
+   "color": "#1f8f6a",
+   "voz": "mujer"
   }
  ]
 }
