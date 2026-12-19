@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Un señor CALVO pide cita cada viernes… y siempre deja PROPINA 💈",
+  "group": "Barbería El Tupé · Equipo ✂️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Rafa", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Yoli", "color": "#e0457a", "voz": "chica"},
+    {"name": "Jonathan", "color": "#1f8f6a", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Seis viernes seguidos viniendo. Hoy, por fin, sabemos quién es."},
+    {"who": "Rafa", "text": "Ha vuelto el señor del sombrero. Pide cita, se sienta… y es calvo."},
+    {"who": "Yoli", "text": "Le paso la máquina por el aire diez minutos. Y me deja veinte euros.", "react": ["Jonathan"]},
+    {"who": "Jonathan", "text": "Eso es un espía. Mira la calle por el espejo, lo he visto."},
+    {"who": "Yoli", "mode": "deleted", "text": "Yo creo que está enamorado de Rafa. Le mira mucho las manos."},
+    {"who": "Rafa", "text": "Hoy ha traído un maletín de cuero. No lo suelta ni para sentarse."},
+    {"who": "Jonathan", "text": "Llamad a alguien. Os lo digo en serio."},
+    {"who": "Rafa", "mode": "shout", "text": "¡¡Lo ha abierto y ha sacado unas TIJERAS de plata!!", "react": ["Yoli", "Jonathan"]},
+    {"who": "Rafa", "text": "Dice que esta barbería era suya. Hace cuarenta años. Que el sillón lo eligió él."},
+    {"who": "Yoli", "text": "¿Y entonces por qué viene cada viernes?"},
+    {"who": "Rafa", "text": "A ver cómo barremos. Dice que fatal. Y que el viernes nos enseña."},
+    {"who": "Jonathan", "text": "O sea, que el espía nos va a poner a barrer."}
+  ],
+  "outro": "¿Tú dejarías que el señor del sombrero te enseñara a barrer?"
+}
