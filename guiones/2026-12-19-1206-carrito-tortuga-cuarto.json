@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El vecino soltero del 4º pasea un CARRITO DE BEBÉ… a las 7 AM 👶",
+  "group": "Comunidad Edificio Girasol",
+  "theme": "chicle",
+  "members": [
+    {"name": "Inma 2ºB", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Kevin 1ºA", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Paquita", "color": "#8a4fd8", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 7:12. Nadie en el edificio sabía lo del cuarto. Hasta esta mañana."},
+    {"who": "Inma 2ºB", "text": "Acabo de ver a Jacinto salir del portal empujando un carrito de bebé."},
+    {"who": "Doña Paquita", "text": "¿Jacinto? ¡Si tiene setenta y ocho años y vive solo!", "react": ["Kevin 1ºA"]},
+    {"who": "Kevin 1ºA", "text": "Le sigo. Voy en chándal, no sospechará nada."},
+    {"who": "Kevin 1ºA", "text": "Va al parque. Le habla al carrito. Le canta nanas."},
+    {"who": "Doña Paquita", "mode": "deleted", "text": "Yo siempre dije que Jacinto tuvo un amor en Benidorm."},
+    {"who": "Inma 2ºB", "text": "Y ayer subió tres cajas de lechuga. TRES."},
+    {"who": "Kevin 1ºA", "mode": "shout", "text": "¡¡Ha abierto la manta y lo que hay dentro tiene CAPARAZÓN!!", "react": ["Inma 2ºB", "Doña Paquita"]},
+    {"who": "Kevin 1ºA", "text": "Es una tortuga. Se llama Remigio. Tiene noventa años."},
+    {"who": "Inma 2ºB", "text": "¿Y por qué en carrito?"},
+    {"who": "Kevin 1ºA", "text": "Dice que andando tardan cuatro horas en llegar al banco."},
+    {"who": "Doña Paquita", "text": "Pues Remigio sale más que yo. Y encima le cantan."}
+  ],
+  "outro": "¿Tú también pasearías a tu tortuga en carrito?"
+}
