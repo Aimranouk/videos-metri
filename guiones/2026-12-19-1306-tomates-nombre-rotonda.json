@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Crecen TOMATES en la rotonda… y cada uno lleva un NOMBRE 🍅",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En la rotonda no crecía ni el césped. Hasta este lunes."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... alrededor de la fuente han salido tomateras. Y nadie las ha plantado.", "bubble": "¡TOMATES!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Eso es el ayuntamiento, que quiere ahorrarse las flores.", "bubble": "¿EL AYUNTA?"},
+    {"who": "mari", "to": "lola", "text": "Qué va. Eso es un vecino que se ha quedado sin terraza.", "react": ["paco"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Pues yo he visto a alguien regando a las cinco de la mañana.", "bubble": "¡DE NOCHE!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Con gorra, chaleco y un silbato. Lo vi yo también.", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Y cada tomate lleva una etiqueta con el NOMBRE de un conductor!!", "bubble": "¡NOMBRES!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Era don Anselmo. Cuarenta años dirigiendo el tráfico en esa rotonda."},
+    {"who": "lola", "to": "paco", "text": "Lo jubilaron y no sabía qué hacer con las manos.", "bubble": "¡JUBILADO!"},
+    {"who": "mari", "text": "Le planta un tomate a cada conductor que le pitó. Por Navidad se los regala.", "react": ["paco"]},
+    {"who": "paco", "mode": "whisper", "text": "Pues al de la furgoneta blanca le ha tocado una calabaza.", "bubble": "¡CALABAZA!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿Qué te plantaría a ti don Anselmo?"
+}
