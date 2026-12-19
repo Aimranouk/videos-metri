@@ -1,32 +1,47 @@
 {
- "title": "Sube la cuesta cada noche con una MALETA… y nadie sabe POR QUÉ 🧳",
+ "title": "Aparece un cartel de SE BUSCA en la calle Mayor… con la cara de LOLA 🪧",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "rosi",
+  "lola"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Doña Petra sube la cuesta cada noche con una maleta. Nadie sabe por qué.",
+   "text": "Esta tarde apareció un cartel en la calle Mayor. Media ciudad se paró a mirarlo.",
    "at": 0.35,
-   "dur": 4.052
+   "dur": 4.395
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... dicen que la maleta sube llenísima y baja vacía.",
-   "at": 4.932,
-   "dur": 2.937,
+   "text": "Rosi... pone SE BUSCA. Y la foto es de una paloma rosa con lazo.",
+   "at": 5.275,
+   "dur": 3.218,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡SE BUSCA!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Lola, no te asustes. Pero hay un cartel con tu cara.",
+   "at": 9.023,
+   "dur": 2.714,
    "to": "lola",
    "bubble": {
-    "text": "¡VACÍA!",
+    "text": "¡TU CARA!",
     "over": "lola"
    },
    "react": [
@@ -35,128 +50,110 @@
   },
   {
    "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, se está llevando la casa entera, cachito a cachito.",
-   "at": 8.399,
-   "dur": 2.991,
-   "to": "mari",
-   "bubble": {
-    "text": "¡LA CASA!",
-    "over": "mari"
-   },
+   "mode": "normal",
+   "text": "¿Mi cara? Yo no he hecho nada. Bueno... nada grave.",
+   "at": 11.917,
+   "dur": 2.47,
    "react": [
-    "mari"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Eso es que se muda arriba sin que se entere su marido.",
-   "at": 11.57,
-   "dur": 2.636,
-   "to": "paco",
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Sin que se entere? Si el marido le engrasa las ruedas.",
-   "at": 14.385,
-   "dur": 2.597,
-   "to": "mari"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Pues entonces arriba la espera alguien. Alguien con bigote.",
-   "at": 17.162,
-   "dur": 3.166,
+   "text": "Dicen que hay recompensa. Y que te busca medio barrio.",
+   "at": 14.567,
+   "dur": 2.96,
+   "to": "lola",
    "bubble": {
-    "text": "¡CON BIGOTE!",
+    "text": "¡RECOMPENSA!",
     "over": "lola"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que doña Petra tiene un novio secreto en lo alto de la cuesta!!",
-   "at": 20.658,
-   "dur": 2.786,
+   "text": "¡¡Que soy inocente y a mí no me mete nadie en una jaula!!",
+   "at": 17.857,
+   "dur": 2.611,
    "bubble": {
-    "text": "¡NOVIO SECRETO!",
-    "over": "mari"
+    "text": "¡INOCENTE!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, las tres palomas la siguieron cuesta arriba.",
-   "at": 23.624,
-   "dur": 2.944
+   "text": "Entonces Toni bajó a leer la letra pequeña.",
+   "at": 20.648,
+   "dur": 2.453
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Un momento... la maleta sube vacía. ¡Y baja llena de libretas!",
-   "at": 26.748,
-   "dur": 3.177,
+   "text": "Lo ha puesto la panadería. Buscan a la paloma que les robó un cruasán.",
+   "at": 23.281,
+   "dur": 3.617,
    "bubble": {
-    "text": "¡LIBRETAS!",
-    "over": "paco"
+    "text": "¡UN CRUASÁN!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Lola... ¿tú le robaste un cruasán al panadero?",
+   "at": 27.079,
+   "dur": 2.248,
+   "to": "lola",
+   "react": [
+    "toni"
    ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Se sienta debajo de nuestro cable y apunta todo lo que decimos.",
-   "at": 30.105,
-   "dur": 3.164,
-   "react": [
-    "paco",
-    "mari"
-   ]
+   "text": "Robar, robar... se le cayó y yo lo adopté.",
+   "at": 29.507,
+   "dur": 2.078
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Cuarenta libretas, Paco. El chisme del pueblo somos nosotras.",
-   "at": 33.449,
-   "dur": 3.024,
-   "to": "paco",
+   "text": "Pues la recompensa por encontrarte es... otro cruasán.",
+   "at": 31.764,
+   "dur": 2.97,
    "bubble": {
-    "text": "¡SOMOS NOSOTRAS!",
-    "over": "paco"
+    "text": "¡OTRO!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "lola"
+    "lola",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "normal",
-   "text": "Ya decía yo que me miraba raro. ¿Y salgo guapo, por lo menos?",
-   "at": 36.653,
-   "dur": 3.279
+   "text": "Entonces me entrego. Pero que esta vez sea de chocolate.",
+   "at": 34.914,
+   "dur": 2.954
   }
  ],
  "outro": {
-  "text": "¿Quién es el verdadero cotilla del pueblo?",
-  "at": 40.312
+  "text": "¿Lola se entrega o se escapa con el cruasán?",
+  "at": 38.248
  },
- "duration": 43.69
+ "duration": 41.92
 }
