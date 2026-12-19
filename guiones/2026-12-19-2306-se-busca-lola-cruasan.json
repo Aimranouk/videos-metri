@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Aparece un cartel de SE BUSCA en la calle Mayor… con la cara de LOLA 🪧",
+  "mood": "atardecer",
+  "barrio": "calle-mayor",
+  "cast": ["toni", "rosi", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Esta tarde apareció un cartel en la calle Mayor. Media ciudad se paró a mirarlo."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... pone SE BUSCA. Y la foto es de una paloma rosa con lazo.", "bubble": "¡SE BUSCA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Lola, no te asustes. Pero hay un cartel con tu cara.", "bubble": "¡TU CARA!", "react": ["lola"]},
+    {"who": "lola", "text": "¿Mi cara? Yo no he hecho nada. Bueno... nada grave.", "react": ["toni", "rosi"]},
+    {"who": "toni", "to": "lola", "text": "Dicen que hay recompensa. Y que te busca medio barrio.", "bubble": "¡RECOMPENSA!", "react": ["lola"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que soy inocente y a mí no me mete nadie en una jaula!!", "bubble": "¡INOCENTE!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Entonces Toni bajó a leer la letra pequeña."},
+    {"who": "toni", "text": "Lo ha puesto la panadería. Buscan a la paloma que les robó un cruasán.", "bubble": "¡UN CRUASÁN!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "text": "Lola... ¿tú le robaste un cruasán al panadero?", "react": ["toni"]},
+    {"who": "lola", "text": "Robar, robar... se le cayó y yo lo adopté."},
+    {"who": "toni", "text": "Pues la recompensa por encontrarte es... otro cruasán.", "bubble": "¡OTRO!", "react": ["lola", "rosi"]},
+    {"who": "lola", "text": "Entonces me entrego. Pero que esta vez sea de chocolate."}
+  ],
+  "outro": "¿Lola se entrega o se escapa con el cruasán?"
+}
