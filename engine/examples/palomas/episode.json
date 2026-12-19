@@ -1,149 +1,147 @@
 {
- "title": "La báscula de la frutera marca 300 GRAMOS de más ⚖️",
+ "title": "Doña Engracia teje una BUFANDA… y ya cruza el PUEBLO entero 🧶",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "pepe",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme empezó en el mercado a las siete. A las ocho ya era un escándalo.",
+   "text": "Doña Engracia empezó una bufanda hace dos semanas. Hoy mide medio pueblo.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 4.053
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... la báscula de la frutera está trucada.",
-   "at": 4.955,
-   "dur": 2.291,
-   "to": "lola",
+   "text": "Pepe... ya ha pasado la valla, la plaza y la iglesia.",
+   "at": 4.933,
+   "dur": 2.883,
+   "to": "pepe",
    "bubble": {
-    "text": "¡TRUCADA!",
-    "over": "lola"
+    "text": "¡MEDIO PUEBLO!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Eso es para un novio. Un novio altísimo. De tres pisos.",
+   "at": 7.996,
+   "dur": 3.082,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Qué novio ni qué novio. Está midiendo el pueblo para venderlo.",
+   "at": 11.258,
+   "dur": 3.171,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡LO VENDE!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pues yo digo récord del mundo. Ya ha venido uno de la tele.",
+   "at": 14.609,
+   "dur": 3.339,
+   "to": "rosi"
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari, dicen que marca trescientos gramos de más. A todo el barrio.",
-   "at": 7.775,
-   "dur": 3.289,
-   "to": "mari",
-   "bubble": {
-    "text": "¡DE MÁS!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
+   "text": "Lo raro es que nunca compra lana. Ni un ovillo. Nada.",
+   "at": 18.478,
+   "dur": 2.933,
+   "to": "carmen"
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Veinte años así... ya tiene para un chalet en la playa.",
-   "at": 11.244,
-   "dur": 2.709,
-   "to": "paco",
-   "bubble": {
-    "text": "¡UN CHALET!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Han venido dos señores con maletín a revisarla. Esto sale en la tele.",
-   "at": 14.133,
-   "dur": 3.829,
-   "to": "lola",
-   "bubble": {
-    "text": "¡INSPECCIÓN!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡La báscula está perfecta!! ¡¡Solo falla por las mañanas!!",
-   "at": 18.291,
-   "dur": 2.685,
-   "bubble": {
-    "text": "¡¿CÓMO?!",
-    "over": "lola"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+   "text": "Pues vamos a seguir el hilo. Hasta el final.",
+   "at": 21.591,
+   "dur": 2.246,
+   "to": "pepe"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Los inspectores volvieron al día siguiente. Escondidos detrás de las sandías.",
-   "at": 21.156,
-   "dur": 4.288
+   "text": "Calle abajo. Puente. Cuesta. Y una puerta verde.",
+   "at": 24.017,
+   "dur": 2.496
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Mari... ¿tú dónde echas la cabezadita de las siete?",
-   "at": 25.974,
-   "dur": 2.448,
-   "to": "mari",
+   "who": "rosi",
+   "mode": "shout",
+   "text": "¡¡El hilo sale del jersey de Fermín, su ex de toda la vida!!",
+   "at": 26.843,
+   "dur": 2.768,
    "bubble": {
-    "text": "¿DÓNDE?",
-    "over": "mari"
+    "text": "¡FERMÍN!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "carmen",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "En el platito de la báscula. Está calentito y huele a melocotón.",
-   "at": 28.602,
-   "dur": 3.299,
-   "to": "paco",
-   "bubble": {
-    "text": "¡ERA ELLA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
+   "text": "¿Y Fermín no se ha dado cuenta en dos semanas?",
+   "at": 29.79,
+   "dur": 2.358,
+   "to": "rosi"
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Trescientos gramos, Mari. Te dije que dejaras las croquetas.",
-   "at": 32.081,
-   "dur": 3.027,
-   "to": "mari"
+   "text": "Sí. Dice que es la única forma de que Engracia venga a verle.",
+   "at": 32.329,
+   "dur": 3.23,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡AMOR!",
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues que corra, que al pobre ya solo le quedan las mangas.",
+   "at": 35.739,
+   "dur": 2.982,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡LAS MANGAS!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen",
+    "pepe"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Quién paga los gramos de más: la frutera o Mari?",
-  "at": 35.488
+  "text": "¿Tú deshilacharías tu jersey por amor?",
+  "at": 39.101
  },
- "duration": 39.39
+ "duration": 42.43
 }
