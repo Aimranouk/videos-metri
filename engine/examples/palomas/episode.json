@@ -1,136 +1,152 @@
 {
- "title": "El portero va al descampado cada noche… con una BOLSA 🌑",
+ "title": "Doña Pura tira ALGO a la fuente cada tarde… y no son llaves ⛲",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
   "lola",
-  "mari"
+  "pepe",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. Las tres palomas votan qué esconde el portero del catorce.",
+   "text": "En la plaza mayor solo se habla de lo que hace doña Pura en la fuente.",
    "at": 0.35,
-   "dur": 3.904
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Julián viene aquí cada noche. Con capucha y una bolsa enorme.",
-   "at": 4.784,
-   "dur": 3.365,
-   "to": "lola",
-   "bubble": {
-    "text": "¡CAPUCHA!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
+   "dur": 3.755
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "Eso es una novia secreta. Le trae regalos. Lo sé yo.",
-   "at": 8.329,
-   "dur": 2.938,
-   "to": "paco",
+   "mode": "whisper",
+   "text": "Pepe… doña Pura tira algo a la fuente cada tarde.",
+   "at": 4.635,
+   "dur": 2.65,
+   "to": "pepe",
    "bubble": {
-    "text": "¡NOVIA!",
-    "over": "paco"
+    "text": "¿A LA FUENTE?",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Rosi, dicen que tira las llaves de los nuevos. Los de la batería.",
+   "at": 7.815,
+   "dur": 3.466,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡LAS LLAVES!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Claro, para que no puedan entrar y no toquen la batería.",
+   "at": 11.461,
+   "dur": 2.994,
+   "to": "lola",
+   "bubble": {
+    "text": "¡NI UN REDOBLE!",
+    "over": "lola"
    }
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Novia? Esa bolsa pesa. Ahí lleva el dinero de la quiniela.",
-   "at": 11.447,
-   "dur": 2.834,
+   "text": "Y el chico bajó anoche a buscarlas… con el colador de la paella.",
+   "at": 14.635,
+   "dur": 3.132,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DINERO!",
-    "over": "mari"
+    "text": "¡CON COLADOR!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Pues yo le he visto agacharse junto a la valla. Y escarbar.",
-   "at": 14.811,
-   "dur": 2.929,
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Que dicen que ya hay veintitrés llaves en el fondo!!",
+   "at": 18.096,
+   "dur": 2.848,
+   "bubble": {
+    "text": "¡VEINTITRÉS!",
+    "over": "pepe"
+   },
    "react": [
     "lola",
-    "mari"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Está enterrando la herencia de su suegra!!",
-   "at": 18.07,
-   "dur": 1.898,
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Y que el cerrajero ya la saluda por su nombre.",
+   "at": 21.474,
+   "dur": 2.444,
+   "to": "lola",
    "bubble": {
-    "text": "¡ESCÁNDALO!",
+    "text": "¡POR SU NOMBRE!",
     "over": "lola"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+   }
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Julián abre la bolsa. Y la vacía en el suelo.",
-   "at": 20.149,
-   "dur": 3.243
+   "text": "Pero el chico metió el colador… y no sacó ni una sola llave.",
+   "at": 24.098,
+   "dur": 3.157
   },
   {
-   "who": "mari",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Son... migas. De pan del bueno. Y de magdalena.",
-   "at": 23.571,
-   "dur": 2.15,
-   "bubble": {
-    "text": "¡MIGAS!",
-    "over": "mari"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Un momento. ¿Las migas que comemos cada noche son de Julián?",
-   "at": 25.902,
-   "dur": 3.25
+   "text": "Sacó monedas. Cuarenta euros en monedas. Y cada una, con un deseo.",
+   "at": 27.435,
+   "dur": 3.563
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Llevamos dos años cotilleando del que nos da de cenar.",
-   "at": 29.332,
-   "dur": 2.795
+   "text": "Doña Pura no les quitaba las llaves… pedía que se mudaran ya.",
+   "at": 31.178,
+   "dur": 3.119,
+   "bubble": {
+    "text": "¡AL REVÉS!",
+    "over": "lola"
+   },
+   "react": [
+    "pepe",
+    "rosi"
+   ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues que entierre lo que quiera. Pero que no falte la magdalena.",
-   "at": 32.307,
-   "dur": 3.026
+   "text": "Pues con cuarenta euros en deseos… ya les paga ella la mudanza.",
+   "at": 34.477,
+   "dur": 3.766,
+   "bubble": {
+    "text": "¡LA MUDANZA!",
+    "over": "pepe"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú habrías votado novia, dinero o herencia?",
-  "at": 35.713
+  "text": "¿Y tú qué le pedirías a la fuente para tus vecinos?",
+  "at": 38.623
  },
- "duration": 39.37
+ "duration": 42.6
 }
