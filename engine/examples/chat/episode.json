@@ -1,5 +1,5 @@
 {
- "title": "Aparece una paloma NUEVA en el belén… y anoche RONCÓ 🎄",
+ "title": "Aparece la MISMA nota en todos los buzones: «LO SÉ TODO» ✉️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,129 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 8:03. Lola manda una foto del belén de la plaza.",
+   "text": "Hoy, 9:12. En todos los buzones del bloque aparece la misma nota.",
    "at": 0.35,
-   "dur": 3.541
+   "dur": 3.968
   },
   {
-   "who": "Lola",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Mari, en el belén hay una figura NUEVA. Una paloma gorda.",
-   "at": 4.621,
-   "dur": 2.872
+   "text": "¿Os ha llegado? «Lo sé todo. Sábado, a las ocho, en el portal.»",
+   "at": 5.048,
+   "dur": 3.122
   },
   {
-   "who": "Mari",
+   "who": "Julián",
    "mode": "normal",
-   "text": "La habrán puesto los del ayuntamiento. Es de barro, Lola.",
-   "at": 8.223,
-   "dur": 2.923
-  },
-  {
-   "who": "Lola",
-   "mode": "normal",
-   "text": "¿De barro? Pues acaba de bostezar.",
-   "at": 11.876,
-   "dur": 1.734,
+   "text": "A mí también. Sin firma. Y con la letra temblando.",
+   "at": 8.9,
+   "dur": 2.731,
    "react": [
-    "Mari"
+    "Vanesa"
    ]
   },
   {
-   "who": "Mari",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Y se ha comido el musgo del pesebre. Lo veo desde la farola.",
-   "at": 14.34,
-   "dur": 3.221
+   "text": "Vale, lo confieso: le robo el wifi al primero desde hace cinco años.",
+   "at": 12.361,
+   "dur": 3.721
   },
   {
-   "who": "Lola",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Ahora se ha subido encima del buey. Y está roncando.",
-   "at": 18.291,
-   "dur": 2.612,
+   "text": "Si es por eso... yo aparco la moto en la plaza del cuarto. Cada día.",
+   "at": 16.812,
+   "dur": 3.563
+  },
+  {
+   "who": "Vanesa",
+   "mode": "normal",
+   "text": "Y el gato que se perdió en verano... duerme en mi casa. Se llama Pancho.",
+   "at": 21.105,
+   "dur": 3.571,
    "react": [
-    "Mari"
+    "Julián"
    ]
   },
   {
-   "who": "Mari",
+   "who": "Julián",
    "mode": "shout",
-   "text": "¡¡Que hay una paloma okupa en el belén y nadie hace nada!!",
-   "at": 21.783,
-   "dur": 2.816,
+   "text": "¡¡Vale, sí!! ¡¡Me comí yo las uvas de la fiesta de Nochevieja!!",
+   "at": 25.556,
+   "dur": 3.026,
    "react": [
-    "Lola"
+    "Vanesa"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces Paco, que llevaba tres días sin escribir, escribe.",
-   "at": 24.779,
-   "dur": 3.392
+   "text": "Y entonces escribe doña Remedios, la del bajo.",
+   "at": 28.762,
+   "dur": 2.706
   },
   {
-   "who": "Paco",
+   "who": "Remedios",
+   "mode": "normal",
+   "text": "Hijos, la nota es mía. Es la invitación a mi cumpleaños. Cumplo noventa.",
+   "at": 32.199,
+   "dur": 4.404
+  },
+  {
+   "who": "Remedios",
    "mode": "deleted",
-   "text": "Hablad más bajo, que me despertáis.",
-   "at": 28.901,
-   "dur": 2.081
+   "text": "Pensaba que no vendría nadie.",
+   "at": 37.333,
+   "dur": 1.955
   },
   {
-   "who": "Lola",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Paco... ¿la paloma gorda del belén eres TÚ?",
-   "at": 31.712,
-   "dur": 2.723,
-   "react": [
-    "Mari"
-   ]
+   "text": "Ay, Remedios... ¿y por qué pone «lo sé todo»?",
+   "at": 40.018,
+   "dur": 2.082
   },
   {
-   "who": "Paco",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Los niños me echan migas y me hacen fotos. Soy la estrella del belén.",
-   "at": 35.165,
-   "dur": 3.912
-  },
-  {
-   "who": "Mari",
-   "mode": "normal",
-   "text": "¿Y lo de gorda?",
-   "at": 39.807,
-   "dur": 0.884
-  },
-  {
-   "who": "Paco",
-   "mode": "normal",
-   "text": "Lo de gorda lo hablamos después de Reyes.",
-   "at": 41.421,
-   "dur": 2.406
+   "text": "Porque ahora sí lo sé. El sábado traéis regalo. Y al gato.",
+   "at": 42.83,
+   "dur": 3.529
   }
  ],
  "outro": {
-  "text": "¿Paco se queda en el belén o vuelve al cable?",
-  "at": 44.206
+  "text": "¿Tú qué habrías confesado?",
+  "at": 46.739
  },
- "duration": 47.81,
- "group": "Cable de la Plaza 🕊️ (urgente)",
- "theme": "cielo",
+ "duration": 49.54,
+ "group": "Bloque Las Acacias 🌳",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lola",
+   "name": "Vanesa",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Mari",
-   "color": "#b8641c",
-   "voz": "mujer"
-  },
-  {
-   "name": "Paco",
+   "name": "Julián",
    "color": "#2d7be0",
    "voz": "hombre"
+  },
+  {
+   "name": "Remedios",
+   "color": "#1f8f6a",
+   "voz": "abuela"
   }
  ]
 }
