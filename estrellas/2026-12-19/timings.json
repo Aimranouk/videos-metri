@@ -1,0 +1,108 @@
+{
+ "duration": 36.21,
+ "lines": [
+  {
+   "who": "menta",
+   "mode": "shout",
+   "text": "¡¡Bruno ha estado en OTRA BOCA!!",
+   "gap": 0.12,
+   "at": 0.1,
+   "dur": 1.438
+  },
+  {
+   "who": "narrador",
+   "text": "El vaso de los cepillos de un piso compartido. Aquí se sabe todo.",
+   "gap": 0.1,
+   "at": 1.658,
+   "dur": 3.732
+  },
+  {
+   "who": "pasta",
+   "mode": "whisper",
+   "text": "Lleva tres noches fuera del vaso. Y vuelve con las cerdas despeinadas.",
+   "gap": 0.12,
+   "at": 5.49,
+   "dur": 4.238
+  },
+  {
+   "who": "patito",
+   "text": "¡Y huele a limón! ¡Esa no es nuestra pasta!",
+   "gap": 0.12,
+   "at": 9.848,
+   "dur": 2.161
+  },
+  {
+   "who": "menta",
+   "mode": "shout",
+   "text": "¡¡Es la boca del cuñado!! ¡¡El que duerme en el sofá!!",
+   "gap": 0.12,
+   "at": 12.129,
+   "dur": 2.416
+  },
+  {
+   "who": "pasta",
+   "text": "Con ese aliento, hija... pobre Bruno.",
+   "gap": 0.3,
+   "at": 14.664,
+   "dur": 2.375
+  },
+  {
+   "who": "narrador",
+   "text": "Y entonces... vuelve Bruno.",
+   "gap": 0.25,
+   "at": 17.339,
+   "dur": 1.536
+  },
+  {
+   "who": "bruno",
+   "text": "¿Otra boca? Ojalá. Me han jubilado... al váter.",
+   "gap": 0.12,
+   "at": 19.125,
+   "dur": 2.517
+  },
+  {
+   "who": "menta",
+   "mode": "shout",
+   "text": "¿¡Al váter!?",
+   "gap": 0.12,
+   "at": 21.762,
+   "dur": 0.653
+  },
+  {
+   "who": "bruno",
+   "text": "A frotar las juntas. Con lejía. Por eso huelo a limón.",
+   "gap": 0.3,
+   "at": 22.535,
+   "dur": 3.093
+  },
+  {
+   "who": "narrador",
+   "text": "Justo entonces... entra el cuñado. Medio dormido.",
+   "gap": 0.2,
+   "at": 25.928,
+   "dur": 2.556
+  },
+  {
+   "who": "menta",
+   "mode": "shout",
+   "text": "¡¡NO!! ¡¡ESE NO!!",
+   "gap": 0.9,
+   "at": 28.685,
+   "dur": 0.781
+  },
+  {
+   "who": "bruno",
+   "mode": "whisper",
+   "text": "Bueno... ahora sí he estado en otra boca.",
+   "gap": 0.35,
+   "at": 30.365,
+   "dur": 2.048
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú se lo dirías al cuñado?",
+   "at": 32.763,
+   "dur": 1.643
+  }
+ ]
+}
