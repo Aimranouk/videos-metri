@@ -1,5 +1,5 @@
 {
- "title": "Alquilan 300 SILLAS para una boda de 60… y no es un error 💒",
+ "title": "Aparece una paloma NUEVA en el belén… y anoche RONCÓ 🎄",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,129 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan tres días para la boda. Y alguien ha visto la factura.",
+   "text": "Hoy, 8:03. Lola manda una foto del belén de la plaza.",
    "at": 0.35,
-   "dur": 3.328
+   "dur": 3.541
   },
   {
-   "who": "Tía Rosana",
+   "who": "Lola",
    "mode": "normal",
-   "text": "¿Por qué hay trescientas sillas alquiladas si somos sesenta invitados?",
-   "at": 4.408,
-   "dur": 3.435,
+   "text": "Mari, en el belén hay una figura NUEVA. Una paloma gorda.",
+   "at": 4.621,
+   "dur": 2.872
+  },
+  {
+   "who": "Mari",
+   "mode": "normal",
+   "text": "La habrán puesto los del ayuntamiento. Es de barro, Lola.",
+   "at": 8.223,
+   "dur": 2.923
+  },
+  {
+   "who": "Lola",
+   "mode": "normal",
+   "text": "¿De barro? Pues acaba de bostezar.",
+   "at": 11.876,
+   "dur": 1.734,
    "react": [
-    "Borja"
+    "Mari"
    ]
   },
   {
-   "who": "Borja",
+   "who": "Mari",
    "mode": "normal",
-   "text": "Doscientas cuarenta sillas de más. Eso no es una boda, es un concierto.",
-   "at": 8.573,
-   "dur": 3.645
+   "text": "Y se ha comido el musgo del pesebre. Lo veo desde la farola.",
+   "at": 14.34,
+   "dur": 3.221
   },
   {
-   "who": "Nerea",
+   "who": "Lola",
    "mode": "normal",
-   "text": "Yo he oído que Sara ha invitado a todos sus ex.",
-   "at": 12.947,
-   "dur": 2.358
+   "text": "Ahora se ha subido encima del buey. Y está roncando.",
+   "at": 18.291,
+   "dur": 2.612,
+   "react": [
+    "Mari"
+   ]
   },
   {
-   "who": "Borja",
-   "mode": "deleted",
-   "text": "Pues entonces se queda corta de sillas.",
-   "at": 16.036,
-   "dur": 2.188
-  },
-  {
-   "who": "Tía Rosana",
-   "mode": "normal",
-   "text": "Y Toño no dice nada. Sospechoso. Muy sospechoso.",
-   "at": 18.954,
-   "dur": 2.944
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Esperad. Mi vecina dice que tiene ENTRADA para la boda.",
-   "at": 22.628,
-   "dur": 2.764
-  },
-  {
-   "who": "Borja",
+   "who": "Mari",
    "mode": "shout",
-   "text": "¡¿Cómo que ENTRADA?! ¡¿Se venden entradas para la boda?!",
-   "at": 26.273,
-   "dur": 2.566,
+   "text": "¡¡Que hay una paloma okupa en el belén y nadie hace nada!!",
+   "at": 21.783,
+   "dur": 2.816,
    "react": [
-    "Tía Rosana",
-    "Nerea"
+    "Lola"
    ]
   },
   {
-   "who": "Nerea",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Cinco euros, fila uno. Las vende la abuela de Sara en el mercado.",
-   "at": 29.569,
-   "dur": 3.468
+   "text": "Y entonces Paco, que llevaba tres días sin escribir, escribe.",
+   "at": 24.779,
+   "dur": 3.392
   },
   {
-   "who": "Tía Rosana",
-   "mode": "normal",
-   "text": "Dice que con lo que cobra el cura, la boda se tiene que pagar sola.",
-   "at": 33.767,
-   "dur": 3.499
+   "who": "Paco",
+   "mode": "deleted",
+   "text": "Hablad más bajo, que me despertáis.",
+   "at": 28.901,
+   "dur": 2.081
   },
   {
-   "who": "Borja",
+   "who": "Lola",
    "mode": "normal",
-   "text": "Abuela empresaria. Respeto.",
-   "at": 37.995,
-   "dur": 1.652
+   "text": "Paco... ¿la paloma gorda del belén eres TÚ?",
+   "at": 31.712,
+   "dur": 2.723,
+   "react": [
+    "Mari"
+   ]
   },
   {
-   "who": "Tía Rosana",
+   "who": "Paco",
    "mode": "normal",
-   "text": "Yo ya me he pillado tres. Delante del novio, para verle llorar.",
-   "at": 40.377,
-   "dur": 3.326
+   "text": "Los niños me echan migas y me hacen fotos. Soy la estrella del belén.",
+   "at": 35.165,
+   "dur": 3.912
+  },
+  {
+   "who": "Mari",
+   "mode": "normal",
+   "text": "¿Y lo de gorda?",
+   "at": 39.807,
+   "dur": 0.884
+  },
+  {
+   "who": "Paco",
+   "mode": "normal",
+   "text": "Lo de gorda lo hablamos después de Reyes.",
+   "at": 41.421,
+   "dur": 2.406
   }
  ],
  "outro": {
-  "text": "¿Pagarías cinco euros por ver una boda ajena?",
-  "at": 44.083
+  "text": "¿Paco se queda en el belén o vuelve al cable?",
+  "at": 44.206
  },
- "duration": 47.8,
- "group": "Boda Sara y Toño 💍",
- "theme": "chicle",
+ "duration": 47.81,
+ "group": "Cable de la Plaza 🕊️ (urgente)",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Tía Rosana",
-   "color": "#c2410c",
+   "name": "Lola",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Mari",
+   "color": "#b8641c",
    "voz": "mujer"
   },
   {
-   "name": "Borja",
+   "name": "Paco",
    "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Nerea",
-   "color": "#9333ea",
-   "voz": "chica"
+   "voz": "hombre"
   }
  ]
 }
