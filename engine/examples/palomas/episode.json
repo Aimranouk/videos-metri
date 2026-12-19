@@ -1,140 +1,136 @@
 {
- "title": "Rosario baila con OTRO en el paseo… y su marido no aparece 💃",
+ "title": "El portero va al descampado cada noche… con una BOLSA 🌑",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "mari",
-  "carmen",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el paseo marítimo se esperaba lo de Rosario y Leandro.",
+   "text": "Medianoche. Las tres palomas votan qué esconde el portero del catorce.",
    "at": 0.35,
-   "dur": 3.47
+   "dur": 3.904
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... Rosario lleva dos mañanas bailando con otro señor.",
-   "at": 4.35,
-   "dur": 3.09,
-   "to": "carmen",
+   "text": "Julián viene aquí cada noche. Con capucha y una bolsa enorme.",
+   "at": 4.784,
+   "dur": 3.365,
+   "to": "lola",
    "bubble": {
-    "text": "¡CON OTRO!",
-    "over": "carmen"
+    "text": "¡CAPUCHA!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Y Leandro? ¡Si llevan cuarenta años bailando ahí mismo!",
-   "at": 7.62,
-   "dur": 3.052,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Leandro no aparece desde el lunes. Ni rastro.",
-   "at": 10.852,
-   "dur": 2.343,
-   "to": "carmen",
+   "text": "Eso es una novia secreta. Le trae regalos. Lo sé yo.",
+   "at": 8.329,
+   "dur": 2.938,
+   "to": "paco",
    "bubble": {
-    "text": "¡DESAPARECIDO!",
-    "over": "carmen"
+    "text": "¡NOVIA!",
+    "over": "paco"
    }
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Toni, dicen que Rosario ha echado a Leandro de casa.",
-   "at": 13.725,
-   "dur": 3.124,
-   "to": "toni",
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Novia? Esa bolsa pesa. Ahí lleva el dinero de la quiniela.",
+   "at": 11.447,
+   "dur": 2.834,
    "bubble": {
-    "text": "¡FUERA!",
-    "over": "toni"
+    "text": "¡DINERO!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Y el nuevo es un pimpollo de pelo negro, sin bigote.",
-   "at": 17.029,
-   "dur": 2.614,
-   "to": "carmen"
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Pues yo le he visto agacharse junto a la valla. Y escarbar.",
+   "at": 14.811,
+   "dur": 2.929,
+   "react": [
+    "lola",
+    "mari"
+   ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que se fugan juntos en el crucero del jueves!!",
-   "at": 19.973,
-   "dur": 2.358,
+   "text": "¡¡Está enterrando la herencia de su suegra!!",
+   "at": 18.07,
+   "dur": 1.898,
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "toni"
+    "text": "¡ESCÁNDALO!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "carmen"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, al del pelo negro se le ha volado el sombrero.",
-   "at": 22.511,
-   "dur": 3.049
+   "text": "Entonces Julián abre la bolsa. Y la vacía en el suelo.",
+   "at": 20.149,
+   "dur": 3.243
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¡Era Leandro! Afeitado y teñido de arriba abajo.",
-   "at": 25.739,
-   "dur": 2.422,
+   "text": "Son... migas. De pan del bueno. Y de magdalena.",
+   "at": 23.571,
+   "dur": 2.15,
    "bubble": {
-    "text": "¡ERA ÉL!",
+    "text": "¡MIGAS!",
     "over": "mari"
    },
    "react": [
-    "carmen",
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Quería saber si Rosario lo reconocía solo por cómo baila.",
-   "at": 28.341,
-   "dur": 3.505
+   "text": "Un momento. ¿Las migas que comemos cada noche son de Julián?",
+   "at": 25.902,
+   "dur": 3.25
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y ella, tan pancha: «Lo sabía desde el lunes... pero el crucero me lo pagas.»",
-   "at": 32.026,
-   "dur": 3.748,
-   "bubble": {
-    "text": "¡ZAS!",
-    "over": "toni"
-   }
+   "text": "Llevamos dos años cotilleando del que nos da de cenar.",
+   "at": 29.332,
+   "dur": 2.795
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues que entierre lo que quiera. Pero que no falte la magdalena.",
+   "at": 32.307,
+   "dur": 3.026
   }
  ],
  "outro": {
-  "text": "¿Tú reconocerías a tu pareja sin bigote?",
-  "at": 36.154
+  "text": "¿Tú habrías votado novia, dinero o herencia?",
+  "at": 35.713
  },
- "duration": 39.78
+ "duration": 39.37
 }
