@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del ático sube al tejado cada mañana… con PRISMÁTICOS 🔭",
+  "mood": "manana",
+  "barrio": "los-tejados",
+  "cast": ["toni", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Don Anselmo, el del ático, lleva un mes haciendo algo muy raro."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... sube al tejado a las siete con unos prismáticos.", "bubble": "¡PRISMÁTICOS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Paco, el del ático vigila el cuarto A. Lo apunta todo en una libreta.", "bubble": "¡LIBRETA!"},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Dicen que es espía. Que tiene fichado a todo el barrio.", "bubble": "¡ESPÍA!", "react": ["toni", "carmen"]},
+    {"who": "toni", "text": "Y que el viernes lo vende todo a la tele."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Nos está apuntando a TODOS, hasta a nosotras!!", "bubble": "¡A TODOS!", "react": ["toni", "paco"]},
+    {"who": "narrador", "text": "Paco vuela hasta la libreta abierta... y lee en voz alta."},
+    {"who": "paco", "text": "Nubes por el norte. Palomas calladas. Mañana, lluvia.", "bubble": "¿LLUVIA?", "react": ["toni", "carmen"]},
+    {"who": "toni", "text": "No es espía. Es el hombre del tiempo del grupo de vecinos."},
+    {"who": "paco", "text": "Y acierta porque nos mira a nosotras. Si nos callamos, llueve.", "bubble": "¡NOSOTRAS!"},
+    {"who": "carmen", "text": "¿Callarnos? Pues en este barrio no vuelve a llover en la vida.", "bubble": "¡JAMÁS!", "react": ["toni", "paco"]}
+  ],
+  "outro": "¿Tú te fiarías del pronóstico de las palomas?"
+}
