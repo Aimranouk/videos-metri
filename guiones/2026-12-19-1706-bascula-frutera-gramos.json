@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "La báscula de la frutera marca 300 GRAMOS de más ⚖️",
+  "mood": "manana",
+  "barrio": "el-mercado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme empezó en el mercado a las siete. A las ocho ya era un escándalo."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... la báscula de la frutera está trucada.", "bubble": "¡TRUCADA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, dicen que marca trescientos gramos de más. A todo el barrio.", "bubble": "¡DE MÁS!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Veinte años así... ya tiene para un chalet en la playa.", "bubble": "¡UN CHALET!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Han venido dos señores con maletín a revisarla. Esto sale en la tele.", "bubble": "¡INSPECCIÓN!", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡La báscula está perfecta!! ¡¡Solo falla por las mañanas!!", "bubble": "¡¿CÓMO?!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Los inspectores volvieron al día siguiente. Escondidos detrás de las sandías."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... ¿tú dónde echas la cabezadita de las siete?", "bubble": "¿DÓNDE?", "react": ["lola"]},
+    {"who": "mari", "to": "paco", "text": "En el platito de la báscula. Está calentito y huele a melocotón.", "bubble": "¡ERA ELLA!", "react": ["paco", "lola"]},
+    {"who": "lola", "to": "mari", "text": "Trescientos gramos, Mari. Te dije que dejaras las croquetas."}
+  ],
+  "outro": "¿Quién paga los gramos de más: la frutera o Mari?"
+}
