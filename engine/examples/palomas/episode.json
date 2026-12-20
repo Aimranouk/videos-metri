@@ -1,32 +1,32 @@
 {
- "title": "Llega una BOTELLA al faro cada mañana… con una carta de AMOR 🌊",
+ "title": "La luz del 4ºC parpadea cada noche… y el piso está VACÍO 💡",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
+  "toni",
   "paco",
-  "lola",
-  "mari"
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana, la marea deja una botella en las rocas del faro.",
+   "text": "A las once en punto, la luz del cuarto C parpadea. Y el piso está vacío.",
    "at": 0.35,
-   "dur": 3.325
+   "dur": 4.006
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco... dentro hay una carta. Y pone «te espero el domingo».",
-   "at": 4.205,
-   "dur": 2.817,
+   "text": "Paco... encendido, apagado, encendido. Eso es morse. Alguien pide socorro.",
+   "at": 4.886,
+   "dur": 4.006,
    "to": "paco",
    "bubble": {
-    "text": "¡TE ESPERO!",
+    "text": "¡SOCORRO!",
     "over": "paco"
    },
    "react": [
@@ -35,119 +35,119 @@
   },
   {
    "who": "paco",
-   "mode": "whisper",
-   "text": "Mari, el farero tiene una novia al otro lado del mar.",
-   "at": 7.552,
-   "dur": 2.702,
-   "to": "mari",
+   "mode": "normal",
+   "text": "Carmen, los dueños se fueron en agosto. Ahí no debería haber nadie.",
+   "at": 9.072,
+   "dur": 3.634,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UNA NOVIA!",
-    "over": "mari"
+    "text": "¡VACÍO!",
+    "over": "carmen"
+   }
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Pues alguien se ha colado. Okupas de playa, de los que veranean gratis.",
+   "at": 12.886,
+   "dur": 3.862,
+   "to": "toni",
+   "bubble": {
+    "text": "¡OKUPAS!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y firma con un corazón. Eso es amor del bueno.",
-   "at": 10.433,
-   "dur": 2.566,
-   "to": "lola",
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Treinta y dos botellas llevo contadas. Esa mujer no duerme.",
-   "at": 13.18,
-   "dur": 3.363,
+   "text": "¿Okupas? Si hacen señales al mar, es que están esperando un barco.",
+   "at": 16.928,
+   "dur": 3.44,
+   "to": "carmen",
    "bubble": {
-    "text": "¡TREINTA Y DOS!",
-    "over": "lola"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+    "text": "¡UN BARCO!",
+    "over": "carmen"
+   }
   },
   {
    "who": "paco",
-   "mode": "normal",
-   "text": "Y él cada domingo se pone colonia y se va en la barca.",
-   "at": 16.723,
-   "dur": 2.894,
+   "mode": "whisper",
+   "text": "Contrabando. Esta noche desembarcan. Lo sé por cómo parpadea.",
+   "at": 20.898,
+   "dur": 3.448,
+   "to": "toni",
+   "bubble": {
+    "text": "¡ALIJO!",
+    "over": "toni"
+   },
    "react": [
-    "lola",
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que el farero se casa con una sirena y nadie nos ha invitado!!",
-   "at": 19.947,
-   "dur": 2.991,
+   "text": "¡¡Que hay una banda de piratas en el cuarto C y nadie hace nada!!",
+   "at": 24.676,
+   "dur": 3.463,
    "bubble": {
-    "text": "¡UNA SIRENA!",
-    "over": "mari"
+    "text": "¡PIRATAS!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El domingo, las tres palomas siguieron la barca hasta la cala de al lado.",
-   "at": 23.118,
-   "dur": 3.662
+   "text": "Esa noche, las tres palomas se asomaron a la ventana del cuarto C.",
+   "at": 28.319,
+   "dur": 3.648
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es una señora de noventa años... con una paella gigante.",
-   "at": 26.96,
-   "dur": 2.957,
+   "text": "Es... un robot aspirador. Choca con el interruptor cada vez que gira.",
+   "at": 32.147,
+   "dur": 3.491,
+   "to": "paco",
    "bubble": {
-    "text": "¡NOVENTA AÑOS!",
-    "over": "lola"
+    "text": "¡UN ROBOT!",
+    "over": "paco"
    },
    "react": [
     "paco",
-    "mari"
+    "carmen"
    ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Lo dejaron programado en agosto. Lleva cuatro meses limpiando un piso vacío.",
+   "at": 35.818,
+   "dur": 4.587,
+   "to": "toni"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Es su madre. No sabe usar el móvil y le escribe en botellas.",
-   "at": 30.096,
-   "dur": 3.034
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Y la de hoy tiene posdata: «Y dile a las palomas que no lean mis cartas».",
-   "at": 33.31,
-   "dur": 3.605,
+   "text": "Solo, con vistas al mar y sin nadie que le mande. Vive mejor que nosotros.",
+   "at": 40.585,
+   "dur": 3.834,
    "bubble": {
-    "text": "¡PILLADAS!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
+    "text": "¡QUÉ VIDA!",
+    "over": "paco"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú habrías abierto la botella?",
-  "at": 37.294
+  "text": "¿Tú qué pensabas que era esa luz?",
+  "at": 44.8
  },
- "duration": 40.37
+ "duration": 47.85
 }
