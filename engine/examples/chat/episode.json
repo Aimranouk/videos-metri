@@ -1,5 +1,5 @@
 {
- "title": "Viene a hacerse la MISMA foto cada mes… y ya van 14 📸",
+ "title": "Pide una tarta de «LO SIENTO» cada lunes… y cambia el NOMBRE 🎂",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Catorce meses. Catorce fotos idénticas. Y hoy ese señor ha vuelto al estudio.",
+   "text": "Lunes, nueve de la mañana. Llega el mismo encargo al obrador. Por duodécima vez.",
    "at": 0.35,
-   "dur": 4.331
+   "dur": 4.281
   },
   {
-   "who": "Yoli",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Ha vuelto. El de la corbata de patos. Mismo fondo azul.",
-   "at": 5.411,
-   "dur": 2.911
+   "text": "Ha vuelto el chico del abrigo verde. Tarta de fresa. Pone «Lo siento, Amparo».",
+   "at": 5.361,
+   "dur": 3.87
   },
   {
-   "who": "Adri",
+   "who": "Kevin",
    "mode": "normal",
-   "text": "Llevo la cuenta. Catorce meses seguidos. Y siempre pide no sonreír.",
-   "at": 9.052,
-   "dur": 3.788,
-   "react": [
-    "Yoli"
-   ]
+   "text": "¿Amparo? La semana pasada era «Lo siento, Julián». Y antes, Maribel.",
+   "at": 9.961,
+   "dur": 3.441
   },
   {
-   "who": "Yoli",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Eso es para una mujer. Le manda una foto cada mes.",
-   "at": 13.57,
-   "dur": 2.688
+   "text": "Doce semanas, doce nombres. Este chico va rompiendo corazones por todo el barrio.",
+   "at": 14.131,
+   "dur": 4.386
   },
   {
-   "who": "Adri",
+   "who": "Kevin",
    "mode": "normal",
-   "text": "O es un espía. Comprueba que su cara sigue siendo la suya.",
-   "at": 16.988,
-   "dur": 3.019
+   "text": "O peor. Pide perdón por algo gordo. Cada semana a una víctima nueva.",
+   "at": 19.248,
+   "dur": 3.716
   },
   {
-   "who": "Adri",
-   "mode": "normal",
-   "text": "He comparado las catorce. Cada mes tiene una arruga menos.",
-   "at": 20.737,
-   "dur": 3.112,
-   "react": [
-    "Yoli"
-   ]
-  },
-  {
-   "who": "Yoli",
-   "mode": "shout",
-   "text": "¡¡Que este señor está REJUVENECIENDO en nuestro estudio!!",
-   "at": 24.729,
-   "dur": 2.636,
-   "react": [
-    "Adri",
-    "Benito"
-   ]
-  },
-  {
-   "who": "Benito",
-   "mode": "normal",
-   "text": "Tranquilos. Es Anselmo. Le rechazan la foto del carné cada mes.",
-   "at": 28.095,
-   "dur": 4.082
-  },
-  {
-   "who": "Benito",
-   "mode": "normal",
-   "text": "Dicen que sale con cara de sospechoso. Y él, venga a intentarlo.",
-   "at": 32.907,
-   "dur": 4.035
-  },
-  {
-   "who": "Adri",
+   "who": "Nuria",
    "mode": "deleted",
-   "text": "Las arrugas se las quito yo con el retoque. Por pena.",
-   "at": 37.673,
-   "dur": 2.693
+   "text": "Yo creo que es de una secta del perdón.",
+   "at": 23.693,
+   "dur": 2.03
   },
   {
-   "who": "Yoli",
-   "mode": "normal",
-   "text": "¿Y por qué no le haces una foto decente, Benito?",
-   "at": 41.095,
-   "dur": 2.392
+   "who": "Kevin",
+   "mode": "shout",
+   "text": "¡¡Llevamos tres meses haciendo TARTAS a un delincuente!!",
+   "at": 26.603,
+   "dur": 2.858,
+   "react": [
+    "Nuria"
+   ]
   },
   {
-   "who": "Benito",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Porque la sombra de sospechoso se la pongo yo. Es mi mejor cliente.",
-   "at": 44.217,
-   "dur": 4.014
+   "text": "Y entonces escribe Charo, la dueña. Doce semanas sin decir ni mu.",
+   "at": 29.641,
+   "dur": 3.958
+  },
+  {
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Tranquilos. Amparo, Julián, Maribel... son vecinos de mi bloque.",
+   "at": 34.329,
+   "dur": 3.349
+  },
+  {
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Es el del tercero. Toca la batería los domingos. Y los lunes, tarta.",
+   "at": 38.408,
+   "dur": 3.52
+  },
+  {
+   "who": "Kevin",
+   "mode": "normal",
+   "text": "¿Y la de hoy? Porque la de la tarde pone «Lo siento, Charo».",
+   "at": 42.658,
+   "dur": 2.788
+  },
+  {
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Ya decía yo que anoche el solo duró dos horas. Ponle doble de nata.",
+   "at": 46.176,
+   "dur": 3.392
   }
  ],
  "outro": {
-  "text": "¿Cuántas veces has tenido que repetir tú la foto del carné?",
-  "at": 48.611
+  "text": "¿Tú perdonarías al batería por una tarta?",
+  "at": 49.948
  },
- "duration": 52.99,
- "group": "Foto Estudio Luz · Equipo 📸",
- "theme": "noche",
+ "duration": 53.52,
+ "group": "Pastelería La Espiga · Obrador 🧁",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Yoli",
-   "color": "#e0457a",
+   "name": "Nuria",
+   "color": "#d6457e",
    "voz": "chica"
   },
   {
-   "name": "Adri",
-   "color": "#2d7be0",
+   "name": "Kevin",
+   "color": "#2f6fd6",
    "voz": "chico"
   },
   {
-   "name": "Benito",
-   "color": "#c46a12",
-   "voz": "abuelo"
+   "name": "Charo",
+   "color": "#c7741c",
+   "voz": "mujer"
   }
  ]
 }
