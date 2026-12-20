@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Solo vende calcetines IZQUIERDOS… y el de enfrente, solo DERECHOS 🧦",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["paco", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el mercadillo sabía por qué Nicasio solo vende calcetines izquierdos."},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari... y el puesto de enfrente vende solo los derechos. Del mismo color.", "bubble": "¡LOS DERECHOS!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "text": "Eso es una guerra. Se pelearon y se repartieron los calcetines.", "bubble": "¡GUERRA!"},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Yo he oído que te obligan a comprar en los dos puestos.", "bubble": "¡ESTAFA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "text": "Y nunca se les ve juntos. Ni a la hora del bocadillo."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que llevan diez años sin hablarse por un calcetín!!", "bubble": "¡¡DIEZ AÑOS!!", "react": ["paco", "rosi"]},
+    {"who": "narrador", "text": "Entonces sopla el viento. Y el toldo de Nicasio sale volando."},
+    {"who": "paco", "to": "mari", "text": "Chicas... debajo del puesto hay un túnel. Llega hasta el de enfrente.", "bubble": "¡UN TÚNEL!", "react": ["mari", "rosi"]},
+    {"who": "rosi", "text": "Es el mismo señor. Se cambia el bigote y cruza por debajo.", "bubble": "¡ES ÉL!"},
+    {"who": "mari", "to": "paco", "text": "¿Y tanto lío para qué? ¡Si son los mismos calcetines!"},
+    {"who": "paco", "to": "mari", "text": "Porque cada par lo cobra dos veces. Y nadie se lleva uno solo."},
+    {"who": "rosi", "text": "Pues yo llevo diez años con dos izquierdos. Nunca crucé la calle."}
+  ],
+  "outro": "¿Tú habrías cruzado la calle?"
+}
