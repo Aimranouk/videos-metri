@@ -1,153 +1,136 @@
 {
- "title": "La luz del 4ºC parpadea cada noche… y el piso está VACÍO 💡",
+ "title": "El Papá Noel de la urba amanece DESINFLADO 🎅",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
   "paco",
-  "carmen"
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las once en punto, la luz del cuarto C parpadea. Y el piso está vacío.",
+   "text": "En la urba, el Papá Noel hinchable del número doce amanece desinflado. Cada día.",
    "at": 0.35,
-   "dur": 4.006
+   "dur": 4.416
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Paco... encendido, apagado, encendido. Eso es morse. Alguien pide socorro.",
-   "at": 4.886,
-   "dur": 4.006,
-   "to": "paco",
+   "text": "Mari... esto es sabotaje. El del catorce perdió el concurso de adornos.",
+   "at": 5.296,
+   "dur": 3.728,
+   "to": "mari",
    "bubble": {
-    "text": "¡SOCORRO!",
+    "text": "¡SABOTAJE!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Lola, dicen que el del catorce sale de noche con unas tijeras.",
+   "at": 9.204,
+   "dur": 2.999,
+   "to": "lola",
+   "bubble": {
+    "text": "¡TIJERAS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Tijeras? Bueno, bueno... tampoco hay que acusar a nadie, ¿eh?",
+   "at": 12.383,
+   "dur": 2.917
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y el del doce ha puesto una cámara. Mañana sale el culpable.",
+   "at": 15.48,
+   "dur": 3.173,
+   "bubble": {
+    "text": "¡CÁMARA!",
     "over": "paco"
    },
    "react": [
-    "paco"
+    "lola"
    ]
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Carmen, los dueños se fueron en agosto. Ahí no debería haber nadie.",
-   "at": 9.072,
-   "dur": 3.634,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡VACÍO!",
-    "over": "carmen"
-   }
+   "text": "Dicen que va a llamar a la policía. Y a la tele local.",
+   "at": 18.833,
+   "dur": 2.529
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pues alguien se ha colado. Okupas de playa, de los que veranean gratis.",
-   "at": 12.886,
-   "dur": 3.862,
-   "to": "toni",
-   "bubble": {
-    "text": "¡OKUPAS!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿Okupas? Si hacen señales al mar, es que están esperando un barco.",
-   "at": 16.928,
-   "dur": 3.44,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡UN BARCO!",
-    "over": "carmen"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Contrabando. Esta noche desembarcan. Lo sé por cómo parpadea.",
-   "at": 20.898,
-   "dur": 3.448,
-   "to": "toni",
-   "bubble": {
-    "text": "¡ALIJO!",
-    "over": "toni"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que hay una banda de piratas en el cuarto C y nadie hace nada!!",
-   "at": 24.676,
-   "dur": 3.463,
+   "text": "¡¡Vale, he sido yo!! ¡¡Duermo encima porque está calentito!!",
+   "at": 21.692,
+   "dur": 2.723,
    "bubble": {
-    "text": "¡PIRATAS!",
-    "over": "carmen"
+    "text": "¡HE SIDO YO!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "paco"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, las tres palomas se asomaron a la ventana del cuarto C.",
-   "at": 28.319,
-   "dur": 3.648
+   "text": "Paco y Mari se miraron. Algo no cuadraba.",
+   "at": 24.595,
+   "dur": 2.347
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Es... un robot aspirador. Choca con el interruptor cada vez que gira.",
-   "at": 32.147,
-   "dur": 3.491,
-   "to": "paco",
-   "bubble": {
-    "text": "¡UN ROBOT!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "carmen"
-   ]
+   "text": "Lola, tú pesas cuatro plumas. Tú sola no desinflas eso.",
+   "at": 27.122,
+   "dur": 2.849,
+   "to": "lola"
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Lo dejaron programado en agosto. Lleva cuatro meses limpiando un piso vacío.",
-   "at": 35.818,
-   "dur": 4.587,
-   "to": "toni"
+   "text": "Sola no. Le he hecho un hostal. Anoche dormimos cuarenta palomas.",
+   "at": 30.151,
+   "dur": 3.287
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Solo, con vistas al mar y sin nadie que le mande. Vive mejor que nosotros.",
-   "at": 40.585,
-   "dur": 3.834,
-   "bubble": {
-    "text": "¡QUÉ VIDA!",
-    "over": "paco"
-   }
+   "text": "¿Un hostal? ¿Y cobras algo?",
+   "at": 33.618,
+   "dur": 1.432
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Una miga por noche. Y tú, Paco, me debes tres.",
+   "at": 35.23,
+   "dur": 2.404
   }
  ],
  "outro": {
-  "text": "¿Tú qué pensabas que era esa luz?",
-  "at": 44.8
+  "text": "¿Tú también dormirías en el hostal de Lola?",
+  "at": 38.014
  },
- "duration": 47.85
+ "duration": 41.5
 }
