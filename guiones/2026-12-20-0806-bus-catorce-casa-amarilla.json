@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El bus 14 para CADA mañana en la casa amarilla… y no hay parada 🚌",
+  "group": "Los del 14 · 7:40",
+  "theme": "menta",
+  "members": [
+    {"name": "Mamen", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Óliver", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Don Eusebio", "color": "#c46a12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, a las siete y cincuenta y dos. Alguien escribe en el grupo del autobús."},
+    {"who": "Mamen", "text": "¿Os habéis fijado? El conductor para cada mañana en la casa amarilla."},
+    {"who": "Óliver", "text": "Y allí no hay parada. Para, pita dos veces y sonríe."},
+    {"who": "Don Eusebio", "text": "Yo lo vi ayer. Sale una señora a la ventana. En bata."},
+    {"who": "Mamen", "text": "Esto es un amor secreto. Lo tengo clarísimo.", "react": ["Óliver"]},
+    {"who": "Óliver", "text": "Hoy lo he grabado. La señora le ha enseñado un cartel."},
+    {"who": "Óliver", "mode": "shout", "text": "¡¡Un cuatro!! ¡¡Le ha puesto un cuatro sobre diez!!", "react": ["Mamen", "Don Eusebio"]},
+    {"who": "Don Eusebio", "text": "Normal. Es Pilar. Condujo el catorce cuarenta años."},
+    {"who": "Don Eusebio", "text": "Se jubiló, pero cada mañana le pone nota al nuevo."},
+    {"who": "Don Eusebio", "mode": "deleted", "text": "Y el frenazo del martes se lo chivé yo."},
+    {"who": "Mamen", "text": "¿Y hoy por qué un cuatro, Eusebio?"},
+    {"who": "Don Eusebio", "text": "Por llegar puntual. Dice que así no hay quien coja el catorce."}
+  ],
+  "outro": "¿Qué nota le pondrías tú al conductor de tu autobús?"
+}
