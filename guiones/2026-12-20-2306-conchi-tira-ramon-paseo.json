@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "«Mañana TIRO a Ramón al mar»… y Ramón es su MARIDO 🌊",
+  "mood": "noche",
+  "barrio": "paseo-maritimo",
+  "cast": ["paco", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Once de la noche en el paseo. Conchi habla por teléfono. Demasiado alto."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... Conchi ha dicho: «Mañana a las ocho tiro a Ramón al mar».", "bubble": "¡AL MAR!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "¿Ramón? Ramón es su marido, Mari. Cuarenta años casados.", "bubble": "¡SU MARIDO!"},
+    {"who": "pepe", "mode": "whisper", "text": "Y ha añadido: «Ya no le aguanto más. Que se lo lleven las olas».", "react": ["mari", "paco"]},
+    {"who": "mari", "text": "Esta tarde la he visto comprando una cuerda. Y un flotador. Uno solo."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que la Conchi va a tirar a su marido al mar en diciembre!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "A las ocho en punto, las tres vuelan hasta la playa. Medio barrio ya está allí."},
+    {"who": "paco", "text": "Chicas... Ramón está en bañador. Y Conchi lleva gorro de natación."},
+    {"who": "mari", "text": "Le empuja al agua... ¡y Ramón la agarra y caen los dos!", "bubble": "¡PLAF!", "react": ["pepe", "paco"]},
+    {"who": "pepe", "text": "Es el baño de Navidad. Se tiran el uno al otro cada año. Desde mil novecientos ochenta y cuatro."},
+    {"who": "paco", "text": "¿Y la cuerda y el flotador? Si tenían que ser para algo."},
+    {"who": "mari", "text": "Para mí. Que el año que viene, Paco, me tiras tú."}
+  ],
+  "outro": "¿Tú te tirarías al mar en diciembre por amor?"
+}
