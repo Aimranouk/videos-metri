@@ -1,146 +1,160 @@
 {
- "title": "Doña Herminia vive SOLA… y tiende camisas de HOMBRE 👔",
+ "title": "La fuente del pueblo echa CHOCOLATE… y nadie sabe por qué 🍫",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "rosi"
+  "paco",
+  "pepe",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el patio sabía lo de doña Herminia... hasta esta noche.",
+   "text": "Desde el lunes, el agua de la fuente del pueblo sabe a chocolate.",
    "at": 0.35,
-   "dur": 3.221
+   "dur": 3.328
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari... doña Herminia vive sola. Y mira lo que tiene tendido.",
-   "at": 4.101,
-   "dur": 2.915,
-   "to": "mari",
+   "text": "Carmen... yo he bebido. Es chocolate de verdad, con su espumita.",
+   "at": 4.208,
+   "dur": 3.414,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CAMISAS!",
-    "over": "mari"
+    "text": "¡CHOCOLATE!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Camisa de hombre. Talla equis equis ele. Y ayer había otra distinta.",
-   "at": 7.196,
-   "dur": 3.281,
+   "text": "Eso es un milagro. Llegan las fiestas y el pueblo está bendecido.",
+   "at": 7.802,
+   "dur": 3.729,
    "bubble": {
-    "text": "¡OTRA!",
-    "over": "mari"
+    "text": "¡MILAGRO!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "rosi"
+    "pepe",
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Yo llevo la cuenta. Siete camisas. Una por cada día de la semana.",
-   "at": 10.657,
-   "dur": 3.584,
+   "text": "¿Milagro? Han encontrado una mina de cacao debajo de la plaza.",
+   "at": 11.711,
+   "dur": 3.193,
    "bubble": {
-    "text": "¡SIETE!",
-    "over": "rosi"
+    "text": "¡UNA MINA!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Ni milagro ni mina. Alguien está echando algo. Y yo sé quién.",
+   "at": 15.084,
+   "dur": 3.475
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Y la del jueves olía a colonia de señor. Lo he comprobado.",
-   "at": 14.771,
-   "dur": 3.189,
-   "to": "rosi",
+   "text": "La del estanco. Lleva toda la semana comprando cazos a escondidas.",
+   "at": 19.09,
+   "dur": 3.83,
+   "to": "paco",
    "bubble": {
-    "text": "¡COLONIA!",
-    "over": "rosi"
+    "text": "¡CAZOS!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Siete camisas, siete días... Herminia tiene siete novios.",
-   "at": 18.141,
-   "dur": 2.912
+   "text": "Cazos, chocolate gratis, y todas las palomas comiendo aquí...",
+   "at": 23.1,
+   "dur": 3.523
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Siete novios y ninguno ha subido nunca por la escalera!!",
-   "at": 21.382,
-   "dur": 2.934,
+   "text": "¡¡Que nos están engordando para la cena de Nochebuena!!",
+   "at": 26.953,
+   "dur": 2.803,
    "bubble": {
-    "text": "¡SIETE NOVIOS!",
-    "over": "rosi"
+    "text": "¡NOS ENGORDAN!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "paco",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces se abre el balcón. Herminia sale con otra camisa... y un cartel.",
-   "at": 24.496,
-   "dur": 3.984
+   "text": "Entonces llega el fontanero, mira la fuente... y se pone blanco.",
+   "at": 29.936,
+   "dur": 3.52
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pone: «Fuera, palomas cotillas». Las camisas son espantapalomas.",
-   "at": 28.66,
-   "dur": 3.451,
+   "text": "El churrero nuevo enganchó su olla a la tubería del pueblo. Al revés.",
+   "at": 33.636,
+   "dur": 3.717,
    "bubble": {
-    "text": "¡SOMOS NOSOTRAS!",
-    "over": "lola"
+    "text": "¡AL REVÉS!",
+    "over": "carmen"
    },
    "react": [
-    "rosi",
-    "mari"
+    "pepe",
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y la colonia es para que no nos posemos. Nos lleva semanas oyendo.",
-   "at": 32.291,
-   "dur": 3.603
+   "text": "O sea, que en la churrería sale agua del grifo... y aquí, chocolate.",
+   "at": 37.533,
+   "dur": 3.507
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Pues que sepa que la camisa azul le queda fatal.",
-   "at": 36.424,
-   "dur": 2.494,
-   "to": "lola"
+   "text": "Y tú llevas cinco días bebiendo aquí. Por eso ya no despegas.",
+   "at": 41.57,
+   "dur": 3.465,
+   "to": "paco",
+   "bubble": {
+    "text": "¡NO DESPEGA!",
+    "over": "paco"
+   },
+   "react": [
+    "pepe"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Qué pondrías tú en el balcón contra los vecinos cotillas?",
-  "at": 39.298
+  "text": "¿Tú qué habrías pensado que era?",
+  "at": 45.415
  },
- "duration": 43.62
+ "duration": 48.32
 }
