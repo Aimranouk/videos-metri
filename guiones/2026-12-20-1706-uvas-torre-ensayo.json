@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Gritos y doce golpes en la torre… cada medianoche",
+  "mood": "noche",
+  "barrio": "las-torres",
+  "cast": ["lola", "toni", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las doce, alguien grita en lo alto de la torre. Y luego, doce golpes."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni... es el señor Saturnino. Sube solo. Con una bolsa misteriosa.", "bubble": "¡SOLO!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "¿Una bolsa? Ese esconde algo ahí arriba. Fijo.", "bubble": "¡ESCONDE!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Y tira cosas por la ventana. Pequeñas. Redondas.", "bubble": "¡REDONDAS!", "react": ["lola"]},
+    {"who": "lola", "text": "Cosas redondas y doce golpes... Eso es un ritual. Está invocando algo.", "bubble": "¡RITUAL!", "react": ["toni", "pepe"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que nos va a echar una maldición a todo el casco antiguo!!", "bubble": "¡MALDICIÓN!", "react": ["lola", "pepe"]},
+    {"who": "narrador", "text": "Esa noche, Pepe se asoma a la ventana de la torre. Con la gorra calada."},
+    {"who": "pepe", "text": "Chicas... tiene un reloj, una bolsa de uvas y cara de pánico.", "bubble": "¡UVAS!", "react": ["lola", "toni"]},
+    {"who": "pepe", "text": "Es el que da las campanadas en Nochevieja. Y está ensayando.", "bubble": "¡ENSAYO!", "react": ["lola", "toni"]},
+    {"who": "toni", "text": "Claro. El año pasado se lió con los cuartos. Nadie se comió las uvas a tiempo."},
+    {"who": "lola", "text": "Pues lo redondo son las uvas que falla. Que siga fallando: yo ceno gratis desde el lunes."}
+  ],
+  "outro": "¿Tú te comes las doce a tiempo?"
+}
