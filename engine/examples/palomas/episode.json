@@ -1,149 +1,141 @@
 {
- "title": "Solo vende calcetines IZQUIERDOS… y el de enfrente, solo DERECHOS 🧦",
+ "title": "Vuelve cada tarde con las redes VACÍAS… y los bolsillos LLENOS 🎣",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "rosi"
+  "lola",
+  "toni",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el mercadillo sabía por qué Nicasio solo vende calcetines izquierdos.",
+   "text": "Cada atardecer, el barco de Telmo vuelve a la lonja con las redes vacías.",
    "at": 0.35,
-   "dur": 4.523
+   "dur": 4.075
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari... y el puesto de enfrente vende solo los derechos. Del mismo color.",
-   "at": 5.403,
-   "dur": 3.616,
-   "to": "mari",
+   "text": "Toni... y Telmo baja silbando. Con los bolsillos llenos de billetes.",
+   "at": 4.955,
+   "dur": 3.398,
+   "to": "toni",
    "bubble": {
-    "text": "¡LOS DERECHOS!",
-    "over": "mari"
+    "text": "¡BILLETES!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Eso es una guerra. Se pelearon y se repartieron los calcetines.",
-   "at": 9.199,
-   "dur": 3.178,
-   "to": "rosi",
+   "text": "Eso es contrabando. En alta mar cambia la carga, seguro.",
+   "at": 8.533,
+   "dur": 3.148,
+   "to": "carmen",
    "bubble": {
-    "text": "¡GUERRA!",
-    "over": "rosi"
+    "text": "¡CONTRABANDO!",
+    "over": "carmen"
    }
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Yo he oído que te obligan a comprar en los dos puestos.",
-   "at": 12.907,
-   "dur": 2.704,
-   "to": "rosi",
+   "text": "Yo he oído que se cita con otro barco. Con las luces apagadas.",
+   "at": 12.211,
+   "dur": 3.561,
+   "to": "lola",
    "bubble": {
-    "text": "¡ESTAFA!",
-    "over": "rosi"
+    "text": "¡SIN LUCES!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y nunca se les ve juntos. Ni a la hora del bocadillo.",
-   "at": 15.792,
-   "dur": 2.83,
-   "to": "paco"
+   "text": "Y la red vuelve seca. Seca, Carmen. Esa red no ha visto el agua.",
+   "at": 15.952,
+   "dur": 3.419,
+   "to": "carmen"
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que llevan diez años sin hablarse por un calcetín!!",
-   "at": 18.951,
-   "dur": 2.374,
+   "text": "¡¡Que Telmo no sale a pescar, que sale a esconder algo!!",
+   "at": 19.701,
+   "dur": 2.62,
    "bubble": {
-    "text": "¡¡DIEZ AÑOS!!",
-    "over": "mari"
+    "text": "¡¡ESCONDE ALGO!!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "rosi"
+    "lola",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces sopla el viento. Y el toldo de Nicasio sale volando.",
-   "at": 21.506,
-   "dur": 3.371
+   "text": "Esa tarde, las tres le siguen volando hasta detrás del espigón.",
+   "at": 22.501,
+   "dur": 3.624
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Chicas... debajo del puesto hay un túnel. Llega hasta el de enfrente.",
-   "at": 25.056,
-   "dur": 3.283,
-   "to": "mari",
+   "text": "Chicos... ha atado un móvil a un palo. Se está grabando.",
+   "at": 26.305,
+   "dur": 3.02,
+   "to": "toni",
    "bubble": {
-    "text": "¡UN TÚNEL!",
-    "over": "mari"
+    "text": "¡SE GRABA!",
+    "over": "toni"
    },
    "react": [
-    "mari",
-    "rosi"
+    "toni",
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Es el mismo señor. Se cambia el bigote y cruza por debajo.",
-   "at": 28.519,
-   "dur": 3.321,
+   "text": "Saca una merluza congelada de una nevera y grita: ¡recién pescada!",
+   "at": 29.505,
+   "dur": 3.462,
    "bubble": {
-    "text": "¡ES ÉL!",
-    "over": "rosi"
+    "text": "¡RECIÉN PESCADA!",
+    "over": "lola"
    }
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Y tanto lío para qué? ¡Si son los mismos calcetines!",
-   "at": 32.021,
-   "dur": 2.729,
-   "to": "paco"
+   "text": "Tiene doscientos mil seguidores. Le llaman el pescador más auténtico del mar.",
+   "at": 33.147,
+   "dur": 4.24,
+   "to": "carmen"
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Porque cada par lo cobra dos veces. Y nadie se lleva uno solo.",
-   "at": 34.929,
-   "dur": 3.39,
-   "to": "mari"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pues yo llevo diez años con dos izquierdos. Nunca crucé la calle.",
-   "at": 38.5,
-   "dur": 3.701
+   "text": "Ya decía yo que sus merluzas venían con código de barras.",
+   "at": 37.567,
+   "dur": 3.4
   }
  ],
  "outro": {
-  "text": "¿Tú habrías cruzado la calle?",
-  "at": 42.58
+  "text": "¿Tú le darías a seguir a Telmo?",
+  "at": 41.347
  },
- "duration": 45.47
+ "duration": 44.32
 }
