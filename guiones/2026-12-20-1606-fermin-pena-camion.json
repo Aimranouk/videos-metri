@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Fermín tiene 79 años… y llega PRIMERO a la cima cada domingo 🚴",
+  "group": "Peña Ciclista Los Pedales 🚴",
+  "theme": "menta",
+  "members": [
+    {"name": "Conchi", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Rober", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Fermín", "color": "#c27a12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Fermín tiene setenta y nueve años. Y cada domingo llega primero a la cima."},
+    {"who": "Conchi", "text": "Hoy otra vez. Llego yo arriba muerta y Fermín ya está con el café."},
+    {"who": "Rober", "text": "Y ni suda. Ese hombre lleva un motor escondido en la bici."},
+    {"who": "Conchi", "text": "He mirado el cuadro. Nada. Pero la bici tiene telarañas."},
+    {"who": "Rober", "text": "Pues yo lo he visto subir el puerto hablando por teléfono."},
+    {"who": "Conchi", "mode": "shout", "text": "¡¡Y hoy me ha adelantado en la curva comiendo pipas!!", "react": ["Rober"]},
+    {"who": "Rober", "mode": "deleted", "text": "Este domingo le pincho la rueda y salimos de dudas."},
+    {"who": "narrador", "text": "Y entonces escribe Fermín. Que en dos años solo había mandado un pulgar."},
+    {"who": "Fermín", "text": "Os leo. Yo no subo en bici. Me sube el camión de la basura."},
+    {"who": "Fermín", "text": "Lo conduce mi nieto. Me deja arriba con la bici en el contenedor amarillo."},
+    {"who": "Conchi", "text": "¿Y el trofeo al más constante del año? ¿Lo devuelves?"},
+    {"who": "Fermín", "text": "Ni hablar. Subirse a un camión en marcha a mi edad tiene más mérito."}
+  ],
+  "outro": "¿Le quitarías el trofeo a Fermín?"
+}
