@@ -1,136 +1,147 @@
 {
- "title": "El Papá Noel de la urba amanece DESINFLADO 🎅",
+ "title": "El del chiringuito va a PEDIR LA MANO… en pleno diciembre 💍",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "toni",
+  "paco"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la urba, el Papá Noel hinchable del número doce amanece desinflado. Cada día.",
+   "text": "Diciembre. El chiringuito lleva tres meses cerrado. Y hoy hay una mesa puesta para dos.",
    "at": 0.35,
-   "dur": 4.416
+   "dur": 4.544
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari... esto es sabotaje. El del catorce perdió el concurso de adornos.",
-   "at": 5.296,
-   "dur": 3.728,
-   "to": "mari",
+   "text": "Toni... he oído a Julián por teléfono. Va a pedir la mano de Rocío.",
+   "at": 5.424,
+   "dur": 3.721,
+   "to": "toni",
    "bubble": {
-    "text": "¡SABOTAJE!",
-    "over": "mari"
+    "text": "¡LA MANO!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Lola, dicen que el del catorce sale de noche con unas tijeras.",
-   "at": 9.204,
-   "dur": 2.999,
-   "to": "lola",
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Paco, Julián se casa hoy en el chiringuito. Con una tal Rocío.",
+   "at": 9.675,
+   "dur": 3.343,
+   "to": "paco",
    "bubble": {
-    "text": "¡TIJERAS!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Tijeras? Bueno, bueno... tampoco hay que acusar a nadie, ¿eh?",
-   "at": 12.383,
-   "dur": 2.917
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y el del doce ha puesto una cámara. Mañana sale el culpable.",
-   "at": 15.48,
-   "dur": 3.173,
-   "bubble": {
-    "text": "¡CÁMARA!",
+    "text": "¡BODA!",
     "over": "paco"
    },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "Dicen que va a llamar a la policía. Y a la tele local.",
-   "at": 18.833,
-   "dur": 2.529
-  },
-  {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Vale, he sido yo!! ¡¡Duermo encima porque está calentito!!",
-   "at": 21.692,
-   "dur": 2.723,
+   "text": "¿Rocío? ¿La del faro? ¡Pero si está casada con el farero!",
+   "at": 13.198,
+   "dur": 2.839,
    "bubble": {
-    "text": "¡HE SIDO YO!",
-    "over": "lola"
+    "text": "¡CASADA!",
+    "over": "paco"
    },
    "react": [
-    "paco",
-    "mari"
+    "carmen",
+    "toni"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Y ha comprado velas. Y un mantel de cuadros nuevecito.",
+   "at": 16.218,
+   "dur": 3.058
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Dicen que el farero viene ya por el paseo. Y con mucha prisa.",
+   "at": 19.455,
+   "dur": 3.21,
+   "bubble": {
+    "text": "¡QUE VIENE!",
+    "over": "toni"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡Que alguien avise a Julián, que el farero lo tira al mar!!",
+   "at": 22.995,
+   "dur": 2.709,
+   "bubble": {
+    "text": "¡AL MAR!",
+    "over": "paco"
+   },
+   "react": [
+    "carmen",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Paco y Mari se miraron. Algo no cuadraba.",
-   "at": 24.595,
-   "dur": 2.347
+   "text": "Y entonces llega Rocío. Ochenta y siete años. En chándal y con muñequeras.",
+   "at": 25.884,
+   "dur": 4.197
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Lola, tú pesas cuatro plumas. Tú sola no desinflas eso.",
-   "at": 27.122,
-   "dur": 2.849,
-   "to": "lola"
+   "text": "Ay, madre... Que Rocío es su madre. Y la mano es para un pulso.",
+   "at": 30.261,
+   "dur": 3.341,
+   "react": [
+    "paco",
+    "toni"
+   ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Sola no. Le he hecho un hostal. Anoche dormimos cuarenta palomas.",
-   "at": 30.151,
-   "dur": 3.287
+   "text": "Cada invierno se juegan quién lleva el chiringuito en verano.",
+   "at": 33.782,
+   "dur": 3.131
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "¿Un hostal? ¿Y cobras algo?",
-   "at": 33.618,
-   "dur": 1.432
+   "text": "¿Y las velas? ¿Y el mantel de cuadros?",
+   "at": 37.093,
+   "dur": 1.894
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Una miga por noche. Y tú, Paco, me debes tres.",
-   "at": 35.23,
-   "dur": 2.404
+   "text": "Para secarse las lágrimas. Ganó Rocío. Noveno invierno seguido.",
+   "at": 39.167,
+   "dur": 3.638
   }
  ],
  "outro": {
-  "text": "¿Tú también dormirías en el hostal de Lola?",
-  "at": 38.014
+  "text": "¿Tú le echarías un pulso a Rocío?",
+  "at": 43.185
  },
- "duration": 41.5
+ "duration": 46.37
 }
