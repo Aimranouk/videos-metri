@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Desaparece UN JARRÓN del taller cada jueves… y ya van 23 🏺",
+  "group": "Taller de Cerámica · Jueves 🏺",
+  "theme": "noche",
+  "members": [
+    {"name": "Pili", "color": "#d9483b", "voz": "mujer"},
+    {"name": "Dani", "color": "#7a4fd6", "voz": "chico"},
+    {"name": "Chelo", "color": "#c98a12", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, 22:15. En el taller de cerámica falta otro jarrón. Y ya van veintitrés."},
+    {"who": "Pili", "text": "¿Otra vez? Mi jarrón azul ha desaparecido del horno. Con lo feo que era."},
+    {"who": "Dani", "text": "Se acabó. Esta noche me quedo vigilando detrás del torno.", "react": ["Pili"]},
+    {"who": "Dani", "text": "Primera pista: la puerta, cerrada. Y huellas de zapatilla de andar por casa."},
+    {"who": "Pili", "text": "Zapatillas de casa... Eso es alguien mayor. O alguien muy cómodo."},
+    {"who": "Dani", "text": "Segunda pista: en el mercadillo hay un puesto de «cerámica antigua».", "react": ["Pili"]},
+    {"who": "Dani", "mode": "shout", "text": "¡¡Venden mi cenicero como si fuera del siglo dieciocho!! ¡¡A noventa euros!!", "react": ["Pili"]},
+    {"who": "Pili", "text": "¿Noventa euros? ¿Por ese churro? Pues el mío valdrá un piso."},
+    {"who": "narrador", "text": "Y entonces escribe Chelo, la alumna más veterana."},
+    {"who": "Chelo", "text": "Dejad de investigar, hijos. El puesto es mío. Y las zapatillas también."},
+    {"who": "Chelo", "mode": "deleted", "text": "Lo del siglo dieciocho lo pongo yo con rotulador."},
+    {"who": "Chelo", "text": "Con eso os pago las clases. ¿Creíais que eran gratis porque sí?"},
+    {"who": "Chelo", "text": "Y Dani, tu cenicero lo ha comprado un museo. Dicen que es ritual."}
+  ],
+  "outro": "¿Tú denunciarías a Chelo… o le darías más jarrones?"
+}
