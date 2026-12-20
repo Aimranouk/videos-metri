@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Llega una BOTELLA al faro cada mañana… con una carta de AMOR 🌊",
+  "mood": "manana",
+  "barrio": "el-faro",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, la marea deja una botella en las rocas del faro."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... dentro hay una carta. Y pone «te espero el domingo».", "bubble": "¡TE ESPERO!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari, el farero tiene una novia al otro lado del mar.", "bubble": "¡UNA NOVIA!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Y firma con un corazón. Eso es amor del bueno.", "react": ["lola"]},
+    {"who": "lola", "text": "Treinta y dos botellas llevo contadas. Esa mujer no duerme.", "bubble": "¡TREINTA Y DOS!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Y él cada domingo se pone colonia y se va en la barca.", "react": ["lola", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que el farero se casa con una sirena y nadie nos ha invitado!!", "bubble": "¡UNA SIRENA!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "El domingo, las tres palomas siguieron la barca hasta la cala de al lado."},
+    {"who": "lola", "text": "Es una señora de noventa años... con una paella gigante.", "bubble": "¡NOVENTA AÑOS!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Es su madre. No sabe usar el móvil y le escribe en botellas."},
+    {"who": "mari", "text": "Y la de hoy tiene posdata: «Y dile a las palomas que no lean mis cartas».", "bubble": "¡PILLADAS!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú habrías abierto la botella?"
+}
