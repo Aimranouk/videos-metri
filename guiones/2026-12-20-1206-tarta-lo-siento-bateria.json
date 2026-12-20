@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Pide una tarta de «LO SIENTO» cada lunes… y cambia el NOMBRE 🎂",
+  "group": "Pastelería La Espiga · Obrador 🧁",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nuria", "color": "#d6457e", "voz": "chica"},
+    {"name": "Kevin", "color": "#2f6fd6", "voz": "chico"},
+    {"name": "Charo", "color": "#c7741c", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, nueve de la mañana. Llega el mismo encargo al obrador. Por duodécima vez."},
+    {"who": "Nuria", "text": "Ha vuelto el chico del abrigo verde. Tarta de fresa. Pone «Lo siento, Amparo»."},
+    {"who": "Kevin", "text": "¿Amparo? La semana pasada era «Lo siento, Julián». Y antes, Maribel."},
+    {"who": "Nuria", "text": "Doce semanas, doce nombres. Este chico va rompiendo corazones por todo el barrio."},
+    {"who": "Kevin", "text": "O peor. Pide perdón por algo gordo. Cada semana a una víctima nueva."},
+    {"who": "Nuria", "mode": "deleted", "text": "Yo creo que es de una secta del perdón."},
+    {"who": "Kevin", "mode": "shout", "text": "¡¡Llevamos tres meses haciendo TARTAS a un delincuente!!", "react": ["Nuria"]},
+    {"who": "narrador", "text": "Y entonces escribe Charo, la dueña. Doce semanas sin decir ni mu."},
+    {"who": "Charo", "text": "Tranquilos. Amparo, Julián, Maribel... son vecinos de mi bloque."},
+    {"who": "Charo", "text": "Es el del tercero. Toca la batería los domingos. Y los lunes, tarta."},
+    {"who": "Kevin", "text": "¿Y la de hoy? Porque la de la tarde pone «Lo siento, Charo»."},
+    {"who": "Charo", "text": "Ya decía yo que anoche el solo duró dos horas. Ponle doble de nata."}
+  ],
+  "outro": "¿Tú perdonarías al batería por una tarta?"
+}
