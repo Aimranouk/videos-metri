@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Las cuatro señoras de la sala de la Momia",
+  "group": "Escape Room El Enigma · Staff 🔐",
+  "theme": "cielo",
+  "members": [
+    {"name": "Lucía", "color": "#7a3fe0", "voz": "chica"},
+    {"name": "Dani", "color": "#e07a1f", "voz": "chico"},
+    {"name": "Tere", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Once sábados seguidos. Las mismas cuatro señoras. Y nunca salen a tiempo."},
+    {"who": "Lucía", "text": "Han vuelto las de los bolsos enormes. Sala de la Momia. Otra vez."},
+    {"who": "Dani", "text": "Once veces y no la resuelven. Ni con pistas. Ni con el mapa."},
+    {"who": "Lucía", "text": "Por las cámaras se ve que miden el suelo con un metro."},
+    {"who": "Dani", "text": "Lo tengo claro. Están haciendo un túnel hasta la joyería de al lado."},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡Hoy han sacado una PALA del bolso!!", "react": ["Dani"]},
+    {"who": "narrador", "text": "Y entonces escribe Tere, la dueña. Que hasta hoy solo mandaba pegatinas."},
+    {"who": "Tere", "text": "Tranquilos. Son mis tías. La resolvieron el primer día en cuatro minutos."},
+    {"who": "Tere", "text": "Dicen que la sala era muy cutre. Y cada sábado me la reforman gratis."},
+    {"who": "Dani", "text": "¿Y la pala y el metro?"},
+    {"who": "Tere", "text": "Arena nueva para el sarcófago. Y medidas para la momia nueva."},
+    {"who": "Lucía", "text": "¿Qué momia nueva? Si la vieja está en el almacén."},
+    {"who": "Tere", "text": "La de hoy es el tío Rufino. En casa no le dejan dormir la siesta."}
+  ],
+  "outro": "¿Tú qué pensabas que tramaban las señoras?"
+}
