@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La abuela: «He vendido la CASA del pueblo»… y viene en FURGONETA 🏠",
+  "group": "Familia Ortega 🎄",
+  "theme": "chicle",
+  "members": [
+    {"name": "Abuela Felisa", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Tía Puri", "color": "#8a4fd0", "voz": "mujer"},
+    {"name": "Sergio", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 21:13. La abuela escribe en el grupo de la familia."},
+    {"who": "Abuela Felisa", "text": "Ya está. He vendido la casa del pueblo. No me preguntéis."},
+    {"who": "Tía Puri", "text": "¿Cómo que la has vendido? ¡Si ahí nacimos todos!", "react": ["Sergio"]},
+    {"who": "Sergio", "text": "Abuela, ¿a quién se la has vendido?"},
+    {"who": "Abuela Felisa", "text": "A un señor muy majo. Viene mañana a por ella con una furgoneta."},
+    {"who": "Sergio", "mode": "deleted", "text": "Yo ya me había pedido la habitación de arriba."},
+    {"who": "Tía Puri", "mode": "shout", "text": "¡¿Con una furgoneta?! ¡¡Una casa no cabe en una furgoneta!!", "react": ["Sergio"]},
+    {"who": "Abuela Felisa", "text": "Pues claro que cabe, hija. Mide medio metro."},
+    {"who": "Abuela Felisa", "text": "La casita de muñecas. La que hizo el abuelo igualita a la del pueblo."},
+    {"who": "Tía Puri", "text": "Ay, mamá, qué susto. ¿Y qué has hecho con el dinero?"},
+    {"who": "Abuela Felisa", "text": "Lotería de Navidad para todos. Los guardé en la casita, para que no se perdieran."},
+    {"who": "Sergio", "text": "Abuela... ¿la casita que se lleva mañana el señor majo?"}
+  ],
+  "outro": "¿Llamarías tú al señor majo?"
+}
