@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Vuelve cada tarde con las redes VACÍAS… y los bolsillos LLENOS 🎣",
+  "mood": "atardecer",
+  "barrio": "la-lonja",
+  "cast": ["lola", "toni", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada atardecer, el barco de Telmo vuelve a la lonja con las redes vacías."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni... y Telmo baja silbando. Con los bolsillos llenos de billetes.", "bubble": "¡BILLETES!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "Eso es contrabando. En alta mar cambia la carga, seguro.", "bubble": "¡CONTRABANDO!"},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Yo he oído que se cita con otro barco. Con las luces apagadas.", "bubble": "¡SIN LUCES!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "text": "Y la red vuelve seca. Seca, Carmen. Esa red no ha visto el agua."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que Telmo no sale a pescar, que sale a esconder algo!!", "bubble": "¡¡ESCONDE ALGO!!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Esa tarde, las tres le siguen volando hasta detrás del espigón."},
+    {"who": "carmen", "to": "toni", "text": "Chicos... ha atado un móvil a un palo. Se está grabando.", "bubble": "¡SE GRABA!", "react": ["toni", "lola"]},
+    {"who": "lola", "text": "Saca una merluza congelada de una nevera y grita: ¡recién pescada!", "bubble": "¡RECIÉN PESCADA!"},
+    {"who": "toni", "to": "carmen", "text": "Tiene doscientos mil seguidores. Le llaman el pescador más auténtico del mar."},
+    {"who": "carmen", "text": "Ya decía yo que sus merluzas venían con código de barras."}
+  ],
+  "outro": "¿Tú le darías a seguir a Telmo?"
+}
