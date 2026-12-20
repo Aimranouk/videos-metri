@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Una COMETA vuela sola sobre el parque… y NADIE la sujeta 🪁",
+  "mood": "manana",
+  "barrio": "parque-infantil",
+  "cast": ["rosi", "lola", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Tres días lleva una cometa roja volando sobre el parque. Y nadie la sujeta."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Lola... las madres del parque dicen que es un fantasma.", "bubble": "¡FANTASMA!", "react": ["lola"]},
+    {"who": "lola", "text": "¿Fantasma? Eso lleva una cámara. Nos está espiando alguien.", "bubble": "¡ESPÍAS!", "react": ["toni", "rosi"]},
+    {"who": "toni", "text": "Y además nos sigue. Vamos a la fuente, va a la fuente. Vamos al banco, al banco.", "bubble": "¡NOS SIGUE!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Yo he oído que es el de la tele. Para un programa de bromas."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que nos van a sacar en la tele sin peinar!!", "bubble": "¡EN LA TELE!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Toni se pone las gafas de sol. Y sigue el hilo, metro a metro."},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Lola... el hilo no va al edificio. Baja hasta aquí.", "bubble": "¡AQUÍ!", "react": ["lola"]},
+    {"who": "lola", "text": "Rosi, cariño. Mírate la pata.", "bubble": "¡LA PATA!", "react": ["rosi", "toni"]},
+    {"who": "rosi", "text": "Ay. Me lo enganché el jueves en el columpio. Y yo contando lo del fantasma."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Por eso llevas tres días volando sin mover las alas.", "bubble": "¡SIN ALAS!", "react": ["lola"]}
+  ],
+  "outro": "¿Tú habrías seguido el hilo o creído lo del fantasma?"
+}
