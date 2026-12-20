@@ -1,5 +1,5 @@
 {
- "title": "Alguien paga el ASCENSOR entero… y nadie sabe quién 🛗",
+ "title": "Viene a hacerse la MISMA foto cada mes… y ya van 14 📸",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, 20:40. Alguien ha pagado el ascensor nuevo. Entero. Y sin firmar.",
+   "text": "Catorce meses. Catorce fotos idénticas. Y hoy ese señor ha vuelto al estudio.",
    "at": 0.35,
-   "dur": 4.565
+   "dur": 4.331
   },
   {
-   "who": "Begoña",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "¿Lo habéis leído? Doce mil euros. En efectivo. Y en un sobre.",
-   "at": 5.645,
-   "dur": 3.051
+   "text": "Ha vuelto. El de la corbata de patos. Mismo fondo azul.",
+   "at": 5.411,
+   "dur": 2.911
   },
   {
-   "who": "Iván",
+   "who": "Adri",
    "mode": "normal",
-   "text": "Yo voto por la del segundo. Lleva tres semanas con abrigo de pieles.",
-   "at": 9.426,
-   "dur": 3.667
-  },
-  {
-   "who": "Begoña",
-   "mode": "normal",
-   "text": "Qué va. Es el del cuarto. Le ha tocado la lotería y lo esconde.",
-   "at": 13.823,
-   "dur": 3.282,
+   "text": "Llevo la cuenta. Catorce meses seguidos. Y siempre pide no sonreír.",
+   "at": 9.052,
+   "dur": 3.788,
    "react": [
-    "Iván"
+    "Yoli"
    ]
   },
   {
-   "who": "Iván",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Pues yo digo novio rico. Llegan flores al bajo cada viernes.",
-   "at": 17.835,
-   "dur": 3.37
+   "text": "Eso es para una mujer. Le manda una foto cada mes.",
+   "at": 13.57,
+   "dur": 2.688
   },
   {
-   "who": "Begoña",
-   "mode": "deleted",
-   "text": "O Ceferino, que no gasta ni en bombillas.",
-   "at": 21.936,
-   "dur": 2.232
+   "who": "Adri",
+   "mode": "normal",
+   "text": "O es un espía. Comprueba que su cara sigue siendo la suya.",
+   "at": 16.988,
+   "dur": 3.019
   },
   {
-   "who": "Iván",
+   "who": "Adri",
+   "mode": "normal",
+   "text": "He comparado las catorce. Cada mes tiene una arruga menos.",
+   "at": 20.737,
+   "dur": 3.112,
+   "react": [
+    "Yoli"
+   ]
+  },
+  {
+   "who": "Yoli",
    "mode": "shout",
-   "text": "¡¡Hay un MILLONARIO en la escalera y baja la basura en pijama!!",
-   "at": 25.048,
-   "dur": 2.933
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Y entonces escribe don Ceferino, el del sexto. Noventa y un años.",
-   "at": 28.161,
-   "dur": 3.923
-  },
-  {
-   "who": "Ceferino",
-   "mode": "normal",
-   "text": "He sido yo. Cuarenta años subiendo seis pisos. Ya está bien.",
-   "at": 32.813,
-   "dur": 3.659,
+   "text": "¡¡Que este señor está REJUVENECIENDO en nuestro estudio!!",
+   "at": 24.729,
+   "dur": 2.636,
    "react": [
-    "Begoña",
-    "Iván"
+    "Adri",
+    "Benito"
    ]
   },
   {
-   "who": "Ceferino",
+   "who": "Benito",
    "mode": "normal",
-   "text": "El ascensor es mío. Viaje, cincuenta céntimos. Para Begoña, el doble.",
-   "at": 37.202,
-   "dur": 4.142
+   "text": "Tranquilos. Es Anselmo. Le rechazan la foto del carné cada mes.",
+   "at": 28.095,
+   "dur": 4.082
   },
   {
-   "who": "Begoña",
+   "who": "Benito",
    "mode": "normal",
-   "text": "¿El doble? ¡Si lo he borrado!",
-   "at": 42.074,
-   "dur": 1.387
+   "text": "Dicen que sale con cara de sospechoso. Y él, venga a intentarlo.",
+   "at": 32.907,
+   "dur": 4.035
   },
   {
-   "who": "Ceferino",
+   "who": "Adri",
+   "mode": "deleted",
+   "text": "Las arrugas se las quito yo con el retoque. Por pena.",
+   "at": 37.673,
+   "dur": 2.693
+  },
+  {
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Lo leí antes. A mi edad, uno lee rápido. Y no gasta en bombillas.",
-   "at": 44.19,
-   "dur": 3.828
+   "text": "¿Y por qué no le haces una foto decente, Benito?",
+   "at": 41.095,
+   "dur": 2.392
+  },
+  {
+   "who": "Benito",
+   "mode": "normal",
+   "text": "Porque la sombra de sospechoso se la pongo yo. Es mi mejor cliente.",
+   "at": 44.217,
+   "dur": 4.014
   }
  ],
  "outro": {
-  "text": "¿Tú pagarías el viaje en el ascensor de Ceferino?",
-  "at": 48.399
+  "text": "¿Cuántas veces has tenido que repetir tú la foto del carné?",
+  "at": 48.611
  },
- "duration": 52.3,
- "group": "Vecinos Escalera B 🏢",
- "theme": "cielo",
+ "duration": 52.99,
+ "group": "Foto Estudio Luz · Equipo 📸",
+ "theme": "noche",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#d9480f",
-   "voz": "mujer"
+   "name": "Yoli",
+   "color": "#e0457a",
+   "voz": "chica"
   },
   {
-   "name": "Iván",
-   "color": "#5f3dc4",
+   "name": "Adri",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Ceferino",
-   "color": "#2b8a3e",
+   "name": "Benito",
+   "color": "#c46a12",
    "voz": "abuelo"
   }
  ]
