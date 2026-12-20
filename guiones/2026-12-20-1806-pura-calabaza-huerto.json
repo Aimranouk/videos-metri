@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "«Mañana llevo a PURA al concurso… pesa 140 KILOS» 🎃",
+  "group": "Huerto Las Moreras 🥕",
+  "theme": "noche",
+  "members": [
+    {"name": "Benito", "color": "#e08a2d", "voz": "abuelo"},
+    {"name": "Amparo", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Quique", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Pura", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Once de la noche. Benito escribe en el grupo del huerto. Y se lía."},
+    {"who": "Benito", "text": "Mañana me llevo a Pura al concurso. Ciento cuarenta kilos. Va a ganar."},
+    {"who": "Amparo", "text": "¿A Pura? ¿A su mujer? ¿La va a pesar delante de todo el pueblo?"},
+    {"who": "Quique", "text": "Y dice que va a ganar. Este hombre la ha estado cebando a escondidas."},
+    {"who": "Amparo", "text": "Por eso no sale de casa desde agosto. La tiene en el invernadero."},
+    {"who": "Quique", "mode": "shout", "text": "¡¡Y la riega a las cuatro de la mañana!! ¡¡Yo lo he visto!!", "react": ["Amparo"]},
+    {"who": "Benito", "text": "Pura es la calabaza, animales. Le puse el nombre de mi mujer."},
+    {"who": "narrador", "text": "Y entonces escribe alguien que nadie sabía que estaba en el grupo."},
+    {"who": "Pura", "text": "Soy Pura. La de verdad. Os leo a todos desde agosto."},
+    {"who": "Pura", "text": "Que sepáis que la calabaza ya no va al concurso."},
+    {"who": "Quique", "text": "¿Cómo que no? ¡Si pesa ciento cuarenta kilos!"},
+    {"who": "Pura", "text": "Pesaba. Esta tarde he hecho crema para todo el huerto. Mañana os la subo."}
+  ],
+  "outro": "¿Quién tiene razón, Benito o Pura?"
+}
