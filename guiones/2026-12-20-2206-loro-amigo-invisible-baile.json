@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Le toca un LORO en el amigo invisible… y cuenta SECRETOS 🦜",
+  "group": "Academia Compás · Grupo Martes 💃",
+  "theme": "cielo",
+  "members": [
+    {"name": "Lucía", "color": "#d6336c", "voz": "chica"},
+    {"name": "Andrés", "color": "#1c7ed6", "voz": "hombre"},
+    {"name": "Reme", "color": "#e8590c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Once de la noche. A Lucía le ha tocado un amigo invisible que habla."},
+    {"who": "Lucía", "text": "Me ha tocado un loro. Vivo. Y no se calla ni un segundo."},
+    {"who": "Andrés", "text": "¿Y qué dice? Porque yo sospecho de alguien."},
+    {"who": "Lucía", "text": "Dice «Andrés pisa». «Andrés pisa». Lleva así toda la noche.", "react": ["Andrés"]},
+    {"who": "Andrés", "text": "Eso lo ha enseñado alguien que baila conmigo. O sea, todas."},
+    {"who": "Lucía", "text": "Ahora dice «la profe se tiñe» y «Reme amaña la rifa»."},
+    {"who": "Reme", "text": "Mentira. Ese loro está muy mal informado."},
+    {"who": "Andrés", "mode": "shout", "text": "¡¡Ese bicho sabe todos los secretos de la academia!!"},
+    {"who": "narrador", "text": "Y entonces Reme confiesa. A las once y cuarto. Con faltas de ortografía."},
+    {"who": "Reme", "text": "Vale. El loro es mío. Diez años viniendo a clase conmigo."},
+    {"who": "Lucía", "text": "Reme... ahora dice «Reme y el profe de salsa». ¿Me lo explicas?", "react": ["Andrés"]},
+    {"who": "Reme", "mode": "deleted", "text": "Mañana te lo cambio por un pañuelo. Y a ese loro, ni agua."},
+    {"who": "Andrés", "text": "Que se quede el loro. Es el único del grupo que lleva el compás."}
+  ],
+  "outro": "¿Qué secreto contaría el loro de tu grupo?"
+}
