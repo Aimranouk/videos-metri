@@ -1,5 +1,5 @@
 {
- "title": "Fermín tiene 79 años… y llega PRIMERO a la cima cada domingo 🚴",
+ "title": "Le toca un LORO en el amigo invisible… y cuenta SECRETOS 🦜",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,123 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Fermín tiene setenta y nueve años. Y cada domingo llega primero a la cima.",
+   "text": "Once de la noche. A Lucía le ha tocado un amigo invisible que habla.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 3.582
   },
   {
-   "who": "Conchi",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Hoy otra vez. Llego yo arriba muerta y Fermín ya está con el café.",
-   "at": 5.347,
-   "dur": 3.477
+   "text": "Me ha tocado un loro. Vivo. Y no se calla ni un segundo.",
+   "at": 4.662,
+   "dur": 2.782
   },
   {
-   "who": "Rober",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Y ni suda. Ese hombre lleva un motor escondido en la bici.",
-   "at": 9.554,
-   "dur": 3.162
+   "text": "¿Y qué dice? Porque yo sospecho de alguien.",
+   "at": 8.175,
+   "dur": 2.411
   },
   {
-   "who": "Conchi",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "He mirado el cuadro. Nada. Pero la bici tiene telarañas.",
-   "at": 13.446,
-   "dur": 2.944
-  },
-  {
-   "who": "Rober",
-   "mode": "normal",
-   "text": "Pues yo lo he visto subir el puerto hablando por teléfono.",
-   "at": 17.12,
-   "dur": 3.029
-  },
-  {
-   "who": "Conchi",
-   "mode": "shout",
-   "text": "¡¡Y hoy me ha adelantado en la curva comiendo pipas!!",
-   "at": 21.03,
-   "dur": 2.684,
+   "text": "Dice «Andrés pisa». «Andrés pisa». Lleva así toda la noche.",
+   "at": 11.315,
+   "dur": 3.243,
    "react": [
-    "Rober"
+    "Andrés"
    ]
   },
   {
-   "who": "Rober",
-   "mode": "deleted",
-   "text": "Este domingo le pincho la rueda y salimos de dudas.",
-   "at": 24.444,
-   "dur": 2.944
+   "who": "Andrés",
+   "mode": "normal",
+   "text": "Eso lo ha enseñado alguien que baila conmigo. O sea, todas.",
+   "at": 15.289,
+   "dur": 3.451
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "Ahora dice «la profe se tiñe» y «Reme amaña la rifa».",
+   "at": 19.469,
+   "dur": 2.672
+  },
+  {
+   "who": "Reme",
+   "mode": "normal",
+   "text": "Mentira. Ese loro está muy mal informado.",
+   "at": 22.871,
+   "dur": 2.615
+  },
+  {
+   "who": "Andrés",
+   "mode": "shout",
+   "text": "¡¡Ese bicho sabe todos los secretos de la academia!!",
+   "at": 26.366,
+   "dur": 2.795
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces escribe Fermín. Que en dos años solo había mandado un pulgar.",
-   "at": 27.568,
-   "dur": 4.075
+   "text": "Y entonces Reme confiesa. A las once y cuarto. Con faltas de ortografía.",
+   "at": 29.341,
+   "dur": 4.177
   },
   {
-   "who": "Fermín",
+   "who": "Reme",
    "mode": "normal",
-   "text": "Os leo. Yo no subo en bici. Me sube el camión de la basura.",
-   "at": 32.373,
-   "dur": 3.416
+   "text": "Vale. El loro es mío. Diez años viniendo a clase conmigo.",
+   "at": 34.248,
+   "dur": 3.456
   },
   {
-   "who": "Fermín",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Lo conduce mi nieto. Me deja arriba con la bici en el contenedor amarillo.",
-   "at": 36.518,
-   "dur": 4.559
+   "text": "Reme... ahora dice «Reme y el profe de salsa». ¿Me lo explicas?",
+   "at": 38.435,
+   "dur": 2.956,
+   "react": [
+    "Andrés"
+   ]
   },
   {
-   "who": "Conchi",
-   "mode": "normal",
-   "text": "¿Y el trofeo al más constante del año? ¿Lo devuelves?",
-   "at": 41.808,
-   "dur": 2.773
+   "who": "Reme",
+   "mode": "deleted",
+   "text": "Mañana te lo cambio por un pañuelo. Y a ese loro, ni agua.",
+   "at": 42.121,
+   "dur": 3.46
   },
   {
-   "who": "Fermín",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Ni hablar. Subirse a un camión en marcha a mi edad tiene más mérito.",
-   "at": 45.311,
-   "dur": 4.049
+   "text": "Que se quede el loro. Es el único del grupo que lleva el compás.",
+   "at": 46.311,
+   "dur": 3.43
   }
  ],
  "outro": {
-  "text": "¿Le quitarías el trofeo a Fermín?",
-  "at": 49.74
+  "text": "¿Qué secreto contaría el loro de tu grupo?",
+  "at": 50.122
  },
- "duration": 52.94,
- "group": "Peña Ciclista Los Pedales 🚴",
- "theme": "menta",
+ "duration": 53.75,
+ "group": "Academia Compás · Grupo Martes 💃",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Conchi",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Lucía",
+   "color": "#d6336c",
+   "voz": "chica"
   },
   {
-   "name": "Rober",
-   "color": "#2d7be0",
+   "name": "Andrés",
+   "color": "#1c7ed6",
    "voz": "hombre"
   },
   {
-   "name": "Fermín",
-   "color": "#c27a12",
-   "voz": "abuelo"
+   "name": "Reme",
+   "color": "#e8590c",
+   "voz": "abuela"
   }
  ]
 }
