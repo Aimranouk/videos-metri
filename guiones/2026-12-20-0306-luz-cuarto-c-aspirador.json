@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La luz del 4ºC parpadea cada noche… y el piso está VACÍO 💡",
+  "mood": "noche",
+  "barrio": "apartamentos-playa",
+  "cast": ["toni", "paco", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "A las once en punto, la luz del cuarto C parpadea. Y el piso está vacío."},
+    {"who": "toni", "to": "paco", "mode": "whisper", "text": "Paco... encendido, apagado, encendido. Eso es morse. Alguien pide socorro.", "bubble": "¡SOCORRO!", "react": ["paco"]},
+    {"who": "paco", "to": "carmen", "text": "Carmen, los dueños se fueron en agosto. Ahí no debería haber nadie.", "bubble": "¡VACÍO!"},
+    {"who": "carmen", "to": "toni", "text": "Pues alguien se ha colado. Okupas de playa, de los que veranean gratis.", "bubble": "¡OKUPAS!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "¿Okupas? Si hacen señales al mar, es que están esperando un barco.", "bubble": "¡UN BARCO!"},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Contrabando. Esta noche desembarcan. Lo sé por cómo parpadea.", "bubble": "¡ALIJO!", "react": ["carmen"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que hay una banda de piratas en el cuarto C y nadie hace nada!!", "bubble": "¡PIRATAS!", "react": ["toni", "paco"]},
+    {"who": "narrador", "text": "Esa noche, las tres palomas se asomaron a la ventana del cuarto C."},
+    {"who": "toni", "to": "paco", "text": "Es... un robot aspirador. Choca con el interruptor cada vez que gira.", "bubble": "¡UN ROBOT!", "react": ["paco", "carmen"]},
+    {"who": "carmen", "to": "toni", "text": "Lo dejaron programado en agosto. Lleva cuatro meses limpiando un piso vacío."},
+    {"who": "paco", "text": "Solo, con vistas al mar y sin nadie que le mande. Vive mejor que nosotros.", "bubble": "¡QUÉ VIDA!"}
+  ],
+  "outro": "¿Tú qué pensabas que era esa luz?"
+}
