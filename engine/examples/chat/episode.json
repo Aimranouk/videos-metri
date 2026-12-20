@@ -1,5 +1,5 @@
 {
- "title": "Aparece la MISMA nota en todos los buzones: «LO SÉ TODO» ✉️",
+ "title": "Desaparece UN JARRÓN del taller cada jueves… y ya van 23 🏺",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,125 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 9:12. En todos los buzones del bloque aparece la misma nota.",
+   "text": "Jueves, 22:15. En el taller de cerámica falta otro jarrón. Y ya van veintitrés.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.992
   },
   {
-   "who": "Vanesa",
+   "who": "Pili",
    "mode": "normal",
-   "text": "¿Os ha llegado? «Lo sé todo. Sábado, a las ocho, en el portal.»",
-   "at": 5.048,
-   "dur": 3.122
+   "text": "¿Otra vez? Mi jarrón azul ha desaparecido del horno. Con lo feo que era.",
+   "at": 6.072,
+   "dur": 3.669
   },
   {
-   "who": "Julián",
+   "who": "Dani",
    "mode": "normal",
-   "text": "A mí también. Sin firma. Y con la letra temblando.",
-   "at": 8.9,
-   "dur": 2.731,
+   "text": "Se acabó. Esta noche me quedo vigilando detrás del torno.",
+   "at": 10.471,
+   "dur": 3.039,
    "react": [
-    "Vanesa"
+    "Pili"
    ]
   },
   {
-   "who": "Vanesa",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Vale, lo confieso: le robo el wifi al primero desde hace cinco años.",
-   "at": 12.361,
-   "dur": 3.721
+   "text": "Primera pista: la puerta, cerrada. Y huellas de zapatilla de andar por casa.",
+   "at": 14.24,
+   "dur": 4.19
   },
   {
-   "who": "Julián",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Si es por eso... yo aparco la moto en la plaza del cuarto. Cada día.",
-   "at": 16.812,
-   "dur": 3.563
+   "text": "Zapatillas de casa... Eso es alguien mayor. O alguien muy cómodo.",
+   "at": 19.16,
+   "dur": 3.371
   },
   {
-   "who": "Vanesa",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Y el gato que se perdió en verano... duerme en mi casa. Se llama Pancho.",
-   "at": 21.105,
-   "dur": 3.571,
+   "text": "Segunda pista: en el mercadillo hay un puesto de «cerámica antigua».",
+   "at": 23.261,
+   "dur": 3.493,
    "react": [
-    "Julián"
+    "Pili"
    ]
   },
   {
-   "who": "Julián",
+   "who": "Dani",
    "mode": "shout",
-   "text": "¡¡Vale, sí!! ¡¡Me comí yo las uvas de la fiesta de Nochevieja!!",
-   "at": 25.556,
-   "dur": 3.026,
+   "text": "¡¡Venden mi cenicero como si fuera del siglo dieciocho!! ¡¡A noventa euros!!",
+   "at": 27.634,
+   "dur": 3.64,
    "react": [
-    "Vanesa"
+    "Pili"
    ]
+  },
+  {
+   "who": "Pili",
+   "mode": "normal",
+   "text": "¿Noventa euros? ¿Por ese churro? Pues el mío valdrá un piso.",
+   "at": 32.004,
+   "dur": 3.157
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces escribe doña Remedios, la del bajo.",
-   "at": 28.762,
-   "dur": 2.706
+   "text": "Y entonces escribe Chelo, la alumna más veterana.",
+   "at": 35.341,
+   "dur": 2.944
   },
   {
-   "who": "Remedios",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "Hijos, la nota es mía. Es la invitación a mi cumpleaños. Cumplo noventa.",
-   "at": 32.199,
-   "dur": 4.404
+   "text": "Dejad de investigar, hijos. El puesto es mío. Y las zapatillas también.",
+   "at": 39.015,
+   "dur": 4.011
   },
   {
-   "who": "Remedios",
+   "who": "Chelo",
    "mode": "deleted",
-   "text": "Pensaba que no vendría nadie.",
-   "at": 37.333,
-   "dur": 1.955
+   "text": "Lo del siglo dieciocho lo pongo yo con rotulador.",
+   "at": 43.757,
+   "dur": 3.141
   },
   {
-   "who": "Vanesa",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "Ay, Remedios... ¿y por qué pone «lo sé todo»?",
-   "at": 40.018,
-   "dur": 2.082
+   "text": "Con eso os pago las clases. ¿Creíais que eran gratis porque sí?",
+   "at": 47.628,
+   "dur": 3.726
   },
   {
-   "who": "Remedios",
+   "who": "Chelo",
    "mode": "normal",
-   "text": "Porque ahora sí lo sé. El sábado traéis regalo. Y al gato.",
-   "at": 42.83,
-   "dur": 3.529
+   "text": "Y Dani, tu cenicero lo ha comprado un museo. Dicen que es ritual.",
+   "at": 52.084,
+   "dur": 3.899
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías confesado?",
-  "at": 46.739
+  "text": "¿Tú denunciarías a Chelo… o le darías más jarrones?",
+  "at": 56.363
  },
- "duration": 49.54,
- "group": "Bloque Las Acacias 🌳",
- "theme": "menta",
+ "duration": 60.38,
+ "group": "Taller de Cerámica · Jueves 🏺",
+ "theme": "noche",
  "members": [
   {
-   "name": "Vanesa",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Pili",
+   "color": "#d9483b",
+   "voz": "mujer"
   },
   {
-   "name": "Julián",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Dani",
+   "color": "#7a4fd6",
+   "voz": "chico"
   },
   {
-   "name": "Remedios",
-   "color": "#1f8f6a",
+   "name": "Chelo",
+   "color": "#c98a12",
    "voz": "abuela"
   }
  ]
