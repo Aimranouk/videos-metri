@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El del chiringuito va a PEDIR LA MANO… en pleno diciembre 💍",
+  "mood": "manana",
+  "barrio": "el-chiringuito",
+  "cast": ["carmen", "toni", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Diciembre. El chiringuito lleva tres meses cerrado. Y hoy hay una mesa puesta para dos."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni... he oído a Julián por teléfono. Va a pedir la mano de Rocío.", "bubble": "¡LA MANO!", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "mode": "whisper", "text": "Paco, Julián se casa hoy en el chiringuito. Con una tal Rocío.", "bubble": "¡BODA!", "react": ["paco"]},
+    {"who": "paco", "text": "¿Rocío? ¿La del faro? ¡Pero si está casada con el farero!", "bubble": "¡CASADA!", "react": ["carmen", "toni"]},
+    {"who": "carmen", "text": "Y ha comprado velas. Y un mantel de cuadros nuevecito."},
+    {"who": "toni", "text": "Dicen que el farero viene ya por el paseo. Y con mucha prisa.", "bubble": "¡QUE VIENE!", "react": ["carmen"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que alguien avise a Julián, que el farero lo tira al mar!!", "bubble": "¡AL MAR!", "react": ["carmen", "toni"]},
+    {"who": "narrador", "text": "Y entonces llega Rocío. Ochenta y siete años. En chándal y con muñequeras."},
+    {"who": "carmen", "text": "Ay, madre... Que Rocío es su madre. Y la mano es para un pulso.", "react": ["paco", "toni"]},
+    {"who": "toni", "text": "Cada invierno se juegan quién lleva el chiringuito en verano."},
+    {"who": "paco", "text": "¿Y las velas? ¿Y el mantel de cuadros?"},
+    {"who": "carmen", "text": "Para secarse las lágrimas. Ganó Rocío. Noveno invierno seguido."}
+  ],
+  "outro": "¿Tú le echarías un pulso a Rocío?"
+}
