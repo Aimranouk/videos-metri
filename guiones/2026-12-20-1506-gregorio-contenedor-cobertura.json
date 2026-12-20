@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Le habla a un CONTENEDOR cada tarde… y le dice «te echo de menos» 📦",
+  "mood": "atardecer",
+  "barrio": "el-puerto",
+  "cast": ["paco", "mari", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, a las siete, Gregorio el del puerto le habla a un contenedor azul."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... le dice «te echo de menos». A una caja de hierro.", "bubble": "¡A UNA CAJA!", "react": ["mari"]},
+    {"who": "mari", "text": "Eso es que dentro hay alguien. Una novia escondida, fijo.", "bubble": "¡UNA NOVIA!", "react": ["carmen", "paco"]},
+    {"who": "carmen", "text": "¿Una novia? Una familia entera. Con abuela y todo.", "bubble": "¡CON ABUELA!", "react": ["paco"]},
+    {"who": "paco", "text": "Y he oído que mañana sale ese contenedor en un barco. Lejísimos.", "bubble": "¡SE LA LLEVAN!", "react": ["mari", "carmen"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que mandan a la abuela a otro continente en una caja!!", "bubble": "¡LA ABUELA!", "react": ["paco", "carmen"]},
+    {"who": "narrador", "text": "Carmen se recoloca las gafas. Y se acerca a escuchar."},
+    {"who": "carmen", "to": "mari", "mode": "whisper", "text": "Mari... no le habla a la caja. Lleva un auricular en la oreja.", "bubble": "¡AURICULAR!", "react": ["mari", "paco"]},
+    {"who": "carmen", "text": "Habla con su mujer. Ese contenedor es el único sitio del puerto con cobertura."},
+    {"who": "mari", "text": "¿Y por qué le dice que la echa de menos?"},
+    {"who": "carmen", "text": "Porque ella trabaja en la oficina de enfrente. Y dentro tampoco hay cobertura.", "bubble": "¡ENFRENTE!", "react": ["paco", "mari"]},
+    {"who": "paco", "to": "carmen", "mode": "whisper", "text": "Nosotros casi llamamos a la tele. Y ellos se ven por la ventana.", "bubble": "¡POR LA VENTANA!", "react": ["mari"]}
+  ],
+  "outro": "¿Tú también habrías pensado que había alguien dentro?"
+}
