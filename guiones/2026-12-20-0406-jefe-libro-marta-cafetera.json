@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El jefe escribe «me libro de Marta»… y lo BORRA ☕",
+  "group": "Oficina 2ª planta ☕",
+  "theme": "chicle",
+  "members": [
+    {"name": "Marta", "color": "#e0457a", "voz": "chica"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Raúl (jefe)", "color": "#1f8f6a", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 8:03. El jefe escribe en el grupo de la oficina. Y lo borra."},
+    {"who": "Raúl (jefe)", "mode": "deleted", "text": "Esta semana por fin me libro de Marta. Ya era hora."},
+    {"who": "Marta", "text": "¿Lo habéis visto? ¿Me acaba de despedir por el grupo?", "react": ["Óscar"]},
+    {"who": "Óscar", "text": "Tranquila, seguro que hay otra Marta... Ah, no. Solo estás tú."},
+    {"who": "Marta", "text": "Con razón ayer me preguntó cuántos días de vacaciones me quedan."},
+    {"who": "Óscar", "text": "Y a mí me ha pedido que mida tu mesa. Para ver si cabe un ficus.", "react": ["Marta"]},
+    {"who": "Marta", "mode": "shout", "text": "¡¡Me echa en Navidad y encima me cambia por un FICUS!!", "react": ["Óscar"]},
+    {"who": "narrador", "text": "Y entonces el jefe vuelve a escribir."},
+    {"who": "Raúl (jefe)", "text": "Perdón, era para mi mujer. Marta es la cafetera vieja de la oficina."},
+    {"who": "Raúl (jefe)", "text": "Le pusimos tu nombre porque es la que más trabaja aquí."},
+    {"who": "Marta", "text": "Vale. Pues la nueva que se llame Raúl. Mucho ruido y poco café."}
+  ],
+  "outro": "¿Tú qué nombre le pondrías a la cafetera nueva?"
+}
