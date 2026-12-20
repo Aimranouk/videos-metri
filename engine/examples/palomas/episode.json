@@ -1,141 +1,137 @@
 {
- "title": "Vuelve cada tarde con las redes VACÍAS… y los bolsillos LLENOS 🎣",
+ "title": "«Mañana TIRO a Ramón al mar»… y Ramón es su MARIDO 🌊",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "toni",
-  "carmen"
+  "paco",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada atardecer, el barco de Telmo vuelve a la lonja con las redes vacías.",
+   "text": "Once de la noche en el paseo. Conchi habla por teléfono. Demasiado alto.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 4.027
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Toni... y Telmo baja silbando. Con los bolsillos llenos de billetes.",
-   "at": 4.955,
-   "dur": 3.398,
-   "to": "toni",
+   "text": "Paco... Conchi ha dicho: «Mañana a las ocho tiro a Ramón al mar».",
+   "at": 4.907,
+   "dur": 3.016,
+   "to": "paco",
    "bubble": {
-    "text": "¡BILLETES!",
-    "over": "toni"
+    "text": "¡AL MAR!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Eso es contrabando. En alta mar cambia la carga, seguro.",
-   "at": 8.533,
-   "dur": 3.148,
-   "to": "carmen",
+   "text": "¿Ramón? Ramón es su marido, Mari. Cuarenta años casados.",
+   "at": 8.104,
+   "dur": 2.959,
+   "to": "mari",
    "bubble": {
-    "text": "¡CONTRABANDO!",
-    "over": "carmen"
+    "text": "¡SU MARIDO!",
+    "over": "mari"
    }
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Yo he oído que se cita con otro barco. Con las luces apagadas.",
-   "at": 12.211,
-   "dur": 3.561,
-   "to": "lola",
-   "bubble": {
-    "text": "¡SIN LUCES!",
-    "over": "lola"
-   },
+   "text": "Y ha añadido: «Ya no le aguanto más. Que se lo lleven las olas».",
+   "at": 11.593,
+   "dur": 3.308,
    "react": [
-    "lola"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y la red vuelve seca. Seca, Carmen. Esa red no ha visto el agua.",
-   "at": 15.952,
-   "dur": 3.419,
-   "to": "carmen"
+   "text": "Esta tarde la he visto comprando una cuerda. Y un flotador. Uno solo.",
+   "at": 15.081,
+   "dur": 3.433
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que Telmo no sale a pescar, que sale a esconder algo!!",
-   "at": 19.701,
-   "dur": 2.62,
+   "text": "¡¡Que la Conchi va a tirar a su marido al mar en diciembre!!",
+   "at": 18.845,
+   "dur": 3.028,
    "bubble": {
-    "text": "¡¡ESCONDE ALGO!!",
-    "over": "toni"
+    "text": "¡ESCÁNDALO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "carmen"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa tarde, las tres le siguen volando hasta detrás del espigón.",
-   "at": 22.501,
-   "dur": 3.624
+   "text": "A las ocho en punto, las tres vuelan hasta la playa. Medio barrio ya está allí.",
+   "at": 22.052,
+   "dur": 4.327
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Chicos... ha atado un móvil a un palo. Se está grabando.",
-   "at": 26.305,
-   "dur": 3.02,
-   "to": "toni",
+   "text": "Chicas... Ramón está en bañador. Y Conchi lleva gorro de natación.",
+   "at": 26.559,
+   "dur": 3.348
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Le empuja al agua... ¡y Ramón la agarra y caen los dos!",
+   "at": 30.087,
+   "dur": 2.551,
    "bubble": {
-    "text": "¡SE GRABA!",
-    "over": "toni"
+    "text": "¡PLAF!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "lola"
+    "pepe",
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Saca una merluza congelada de una nevera y grita: ¡recién pescada!",
-   "at": 29.505,
-   "dur": 3.462,
-   "bubble": {
-    "text": "¡RECIÉN PESCADA!",
-    "over": "lola"
-   }
+   "text": "Es el baño de Navidad. Se tiran el uno al otro cada año. Desde mil novecientos ochenta y cuatro.",
+   "at": 32.819,
+   "dur": 5.386
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Tiene doscientos mil seguidores. Le llaman el pescador más auténtico del mar.",
-   "at": 33.147,
-   "dur": 4.24,
-   "to": "carmen"
+   "text": "¿Y la cuerda y el flotador? Si tenían que ser para algo.",
+   "at": 38.384,
+   "dur": 2.916
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Ya decía yo que sus merluzas venían con código de barras.",
-   "at": 37.567,
-   "dur": 3.4
+   "text": "Para mí. Que el año que viene, Paco, me tiras tú.",
+   "at": 41.48,
+   "dur": 2.357
   }
  ],
  "outro": {
-  "text": "¿Tú le darías a seguir a Telmo?",
-  "at": 41.347
+  "text": "¿Tú te tirarías al mar en diciembre por amor?",
+  "at": 44.217
  },
- "duration": 44.32
+ "duration": 48.02
 }
