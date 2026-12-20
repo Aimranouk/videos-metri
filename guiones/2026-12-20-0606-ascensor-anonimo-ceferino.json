@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien paga el ASCENSOR entero… y nadie sabe quién 🛗",
+  "group": "Vecinos Escalera B 🏢",
+  "theme": "cielo",
+  "members": [
+    {"name": "Begoña", "color": "#d9480f", "voz": "mujer"},
+    {"name": "Iván", "color": "#5f3dc4", "voz": "chico"},
+    {"name": "Ceferino", "color": "#2b8a3e", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, 20:40. Alguien ha pagado el ascensor nuevo. Entero. Y sin firmar."},
+    {"who": "Begoña", "text": "¿Lo habéis leído? Doce mil euros. En efectivo. Y en un sobre."},
+    {"who": "Iván", "text": "Yo voto por la del segundo. Lleva tres semanas con abrigo de pieles."},
+    {"who": "Begoña", "text": "Qué va. Es el del cuarto. Le ha tocado la lotería y lo esconde.", "react": ["Iván"]},
+    {"who": "Iván", "text": "Pues yo digo novio rico. Llegan flores al bajo cada viernes."},
+    {"who": "Begoña", "mode": "deleted", "text": "O Ceferino, que no gasta ni en bombillas."},
+    {"who": "Iván", "mode": "shout", "text": "¡¡Hay un MILLONARIO en la escalera y baja la basura en pijama!!"},
+    {"who": "narrador", "text": "Y entonces escribe don Ceferino, el del sexto. Noventa y un años."},
+    {"who": "Ceferino", "text": "He sido yo. Cuarenta años subiendo seis pisos. Ya está bien.", "react": ["Begoña", "Iván"]},
+    {"who": "Ceferino", "text": "El ascensor es mío. Viaje, cincuenta céntimos. Para Begoña, el doble."},
+    {"who": "Begoña", "text": "¿El doble? ¡Si lo he borrado!"},
+    {"who": "Ceferino", "text": "Lo leí antes. A mi edad, uno lee rápido. Y no gasta en bombillas."}
+  ],
+  "outro": "¿Tú pagarías el viaje en el ascensor de Ceferino?"
+}
