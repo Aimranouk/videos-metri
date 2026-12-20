@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Doña Herminia vive SOLA… y tiende camisas de HOMBRE 👔",
+  "mood": "noche",
+  "barrio": "el-cuarto",
+  "cast": ["lola", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el patio sabía lo de doña Herminia... hasta esta noche."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... doña Herminia vive sola. Y mira lo que tiene tendido.", "bubble": "¡CAMISAS!", "react": ["mari"]},
+    {"who": "mari", "text": "Camisa de hombre. Talla equis equis ele. Y ayer había otra distinta.", "bubble": "¡OTRA!", "react": ["lola", "rosi"]},
+    {"who": "rosi", "text": "Yo llevo la cuenta. Siete camisas. Una por cada día de la semana.", "bubble": "¡SIETE!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Y la del jueves olía a colonia de señor. Lo he comprobado.", "bubble": "¡COLONIA!", "react": ["rosi"]},
+    {"who": "mari", "text": "Siete camisas, siete días... Herminia tiene siete novios."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Siete novios y ninguno ha subido nunca por la escalera!!", "bubble": "¡SIETE NOVIOS!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces se abre el balcón. Herminia sale con otra camisa... y un cartel."},
+    {"who": "lola", "text": "Pone: «Fuera, palomas cotillas». Las camisas son espantapalomas.", "bubble": "¡SOMOS NOSOTRAS!", "react": ["rosi", "mari"]},
+    {"who": "rosi", "text": "Y la colonia es para que no nos posemos. Nos lleva semanas oyendo."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Pues que sepa que la camisa azul le queda fatal."}
+  ],
+  "outro": "¿Qué pondrías tú en el balcón contra los vecinos cotillas?"
+}
