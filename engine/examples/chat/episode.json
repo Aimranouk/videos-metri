@@ -1,5 +1,5 @@
 {
- "title": "Las cuatro señoras de la sala de la Momia",
+ "title": "Fermín tiene 79 años… y llega PRIMERO a la cima cada domingo 🚴",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Once sábados seguidos. Las mismas cuatro señoras. Y nunca salen a tiempo.",
+   "text": "Fermín tiene setenta y nueve años. Y cada domingo llega primero a la cima.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.267
   },
   {
-   "who": "Lucía",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Han vuelto las de los bolsos enormes. Sala de la Momia. Otra vez.",
-   "at": 5.325,
-   "dur": 3.404
+   "text": "Hoy otra vez. Llego yo arriba muerta y Fermín ya está con el café.",
+   "at": 5.347,
+   "dur": 3.477
   },
   {
-   "who": "Dani",
+   "who": "Rober",
    "mode": "normal",
-   "text": "Once veces y no la resuelven. Ni con pistas. Ni con el mapa.",
-   "at": 9.459,
-   "dur": 3.233
+   "text": "Y ni suda. Ese hombre lleva un motor escondido en la bici.",
+   "at": 9.554,
+   "dur": 3.162
   },
   {
-   "who": "Lucía",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Por las cámaras se ve que miden el suelo con un metro.",
-   "at": 13.422,
-   "dur": 2.738
+   "text": "He mirado el cuadro. Nada. Pero la bici tiene telarañas.",
+   "at": 13.446,
+   "dur": 2.944
   },
   {
-   "who": "Dani",
+   "who": "Rober",
    "mode": "normal",
-   "text": "Lo tengo claro. Están haciendo un túnel hasta la joyería de al lado.",
-   "at": 16.891,
-   "dur": 3.571
+   "text": "Pues yo lo he visto subir el puerto hablando por teléfono.",
+   "at": 17.12,
+   "dur": 3.029
   },
   {
-   "who": "Lucía",
+   "who": "Conchi",
    "mode": "shout",
-   "text": "¡¡Hoy han sacado una PALA del bolso!!",
-   "at": 21.342,
-   "dur": 1.798,
+   "text": "¡¡Y hoy me ha adelantado en la curva comiendo pipas!!",
+   "at": 21.03,
+   "dur": 2.684,
    "react": [
-    "Dani"
+    "Rober"
    ]
+  },
+  {
+   "who": "Rober",
+   "mode": "deleted",
+   "text": "Este domingo le pincho la rueda y salimos de dudas.",
+   "at": 24.444,
+   "dur": 2.944
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces escribe Tere, la dueña. Que hasta hoy solo mandaba pegatinas.",
-   "at": 23.32,
-   "dur": 4.201
+   "text": "Y entonces escribe Fermín. Que en dos años solo había mandado un pulgar.",
+   "at": 27.568,
+   "dur": 4.075
   },
   {
-   "who": "Tere",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Tranquilos. Son mis tías. La resolvieron el primer día en cuatro minutos.",
-   "at": 28.251,
-   "dur": 3.902
+   "text": "Os leo. Yo no subo en bici. Me sube el camión de la basura.",
+   "at": 32.373,
+   "dur": 3.416
   },
   {
-   "who": "Tere",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Dicen que la sala era muy cutre. Y cada sábado me la reforman gratis.",
-   "at": 32.883,
-   "dur": 3.903
+   "text": "Lo conduce mi nieto. Me deja arriba con la bici en el contenedor amarillo.",
+   "at": 36.518,
+   "dur": 4.559
   },
   {
-   "who": "Dani",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "¿Y la pala y el metro?",
-   "at": 37.516,
-   "dur": 1.249
+   "text": "¿Y el trofeo al más constante del año? ¿Lo devuelves?",
+   "at": 41.808,
+   "dur": 2.773
   },
   {
-   "who": "Tere",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Arena nueva para el sarcófago. Y medidas para la momia nueva.",
-   "at": 39.495,
-   "dur": 3.349
-  },
-  {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "¿Qué momia nueva? Si la vieja está en el almacén.",
-   "at": 43.574,
-   "dur": 2.316
-  },
-  {
-   "who": "Tere",
-   "mode": "normal",
-   "text": "La de hoy es el tío Rufino. En casa no le dejan dormir la siesta.",
-   "at": 46.62,
-   "dur": 3.755
+   "text": "Ni hablar. Subirse a un camión en marcha a mi edad tiene más mérito.",
+   "at": 45.311,
+   "dur": 4.049
   }
  ],
  "outro": {
-  "text": "¿Tú qué pensabas que tramaban las señoras?",
-  "at": 50.755
+  "text": "¿Le quitarías el trofeo a Fermín?",
+  "at": 49.74
  },
- "duration": 54.28,
- "group": "Escape Room El Enigma · Staff 🔐",
- "theme": "cielo",
+ "duration": 52.94,
+ "group": "Peña Ciclista Los Pedales 🚴",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lucía",
-   "color": "#7a3fe0",
-   "voz": "chica"
-  },
-  {
-   "name": "Dani",
-   "color": "#e07a1f",
-   "voz": "chico"
-  },
-  {
-   "name": "Tere",
-   "color": "#1f8f6a",
+   "name": "Conchi",
+   "color": "#e0457a",
    "voz": "mujer"
+  },
+  {
+   "name": "Rober",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Fermín",
+   "color": "#c27a12",
+   "voz": "abuelo"
   }
  ]
 }
