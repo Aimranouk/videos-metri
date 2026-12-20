@@ -1,0 +1,24 @@
+{
+  "title": "¡El sofá se muere… y tiene un HIJO SECRETO!",
+  "slug": "pliegues",
+  "voces": { "borla": "chica", "lampara": "abuela", "puf": "hombre", "mando": "bicho", "sofa": "abuelo", "duena": "mujer" },
+  "start": 0.1,
+  "cola": 1.6,
+  "lines": [
+    { "who": "borla", "mode": "shout", "text": "¡¡El sofá se muere mañana… y tiene un HIJO SECRETO!!", "gap": 0.12 },
+    { "who": "narrador", "text": "Medianoche. Mañana el sofá viejo se va a la basura. Y ha dejado testamento.", "gap": 0.12 },
+    { "who": "lampara", "text": "Leo. «A mis cojines… nada.»", "gap": 0.1 },
+    { "who": "borla", "mode": "shout", "text": "¿¡NADA!? ¡¡Veinte años aguantando culos!!", "gap": 0.12 },
+    { "who": "lampara", "text": "«Todo lo que guardo entre mis pliegues… para mi hijo.»", "gap": 0.12 },
+    { "who": "puf", "mode": "whisper", "text": "¿Qué hijo? Si no ha salido de este salón en veinte años.", "gap": 0.35 },
+    { "who": "mando", "text": "Papá…", "gap": 0.15 },
+    { "who": "borla", "mode": "shout", "text": "¡¡EL MANDO!! ¡¡Llevan seis años buscándolo!!", "gap": 0.15 },
+    { "who": "sofa", "text": "Hijo, te dejo tres euros, cuarenta palomitas… y esto.", "gap": 0.2 },
+    { "who": "narrador", "text": "El anillo de compromiso que la dueña perdió hace seis años.", "gap": 0.12 },
+    { "who": "duena", "mode": "shout", "text": "¡¡MI ANILLO!! ¡¡Este sofá no se tira!!", "gap": 0.15 },
+    { "who": "duena", "text": "Y el mando viejo, a la basura. Que ya tenemos otro.", "gap": 0.15 },
+    { "who": "mando", "mode": "shout", "text": "¿¡Papá!?", "gap": 0.2 },
+    { "who": "sofa", "mode": "whisper", "text": "Tú, al cojín. Ahí no te encuentra nadie.", "gap": 0.35 },
+    { "who": "narrador", "text": "¿Y en el tuyo, qué hay?" }
+  ]
+}

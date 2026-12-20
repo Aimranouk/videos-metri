@@ -1,0 +1,116 @@
+{
+ "duration": 38.23,
+ "lines": [
+  {
+   "who": "borla",
+   "mode": "shout",
+   "text": "¡¡El sofá se muere mañana… y tiene un HIJO SECRETO!!",
+   "gap": 0.12,
+   "at": 0.1,
+   "dur": 2.483
+  },
+  {
+   "who": "narrador",
+   "text": "Medianoche. Mañana el sofá viejo se va a la basura. Y ha dejado testamento.",
+   "gap": 0.12,
+   "at": 2.703,
+   "dur": 4.245
+  },
+  {
+   "who": "lampara",
+   "text": "Leo. «A mis cojines… nada.»",
+   "gap": 0.1,
+   "at": 7.069,
+   "dur": 1.603
+  },
+  {
+   "who": "borla",
+   "mode": "shout",
+   "text": "¿¡NADA!? ¡¡Veinte años aguantando culos!!",
+   "gap": 0.12,
+   "at": 8.771,
+   "dur": 1.973
+  },
+  {
+   "who": "lampara",
+   "text": "«Todo lo que guardo entre mis pliegues… para mi hijo.»",
+   "gap": 0.12,
+   "at": 10.864,
+   "dur": 2.651
+  },
+  {
+   "who": "puf",
+   "mode": "whisper",
+   "text": "¿Qué hijo? Si no ha salido de este salón en veinte años.",
+   "gap": 0.35,
+   "at": 13.636,
+   "dur": 3.051
+  },
+  {
+   "who": "mando",
+   "text": "Papá…",
+   "gap": 0.15,
+   "at": 17.036,
+   "dur": 0.522
+  },
+  {
+   "who": "borla",
+   "mode": "shout",
+   "text": "¡¡EL MANDO!! ¡¡Llevan seis años buscándolo!!",
+   "gap": 0.15,
+   "at": 17.708,
+   "dur": 1.99
+  },
+  {
+   "who": "sofa",
+   "text": "Hijo, te dejo tres euros, cuarenta palomitas… y esto.",
+   "gap": 0.2,
+   "at": 19.849,
+   "dur": 3.277
+  },
+  {
+   "who": "narrador",
+   "text": "El anillo de compromiso que la dueña perdió hace seis años.",
+   "gap": 0.12,
+   "at": 23.326,
+   "dur": 3.323
+  },
+  {
+   "who": "duena",
+   "mode": "shout",
+   "text": "¡¡MI ANILLO!! ¡¡Este sofá no se tira!!",
+   "gap": 0.15,
+   "at": 26.769,
+   "dur": 1.835
+  },
+  {
+   "who": "duena",
+   "text": "Y el mando viejo, a la basura. Que ya tenemos otro.",
+   "gap": 0.15,
+   "at": 28.754,
+   "dur": 2.857
+  },
+  {
+   "who": "mando",
+   "mode": "shout",
+   "text": "¿¡Papá!?",
+   "gap": 0.2,
+   "at": 31.761,
+   "dur": 0.546
+  },
+  {
+   "who": "sofa",
+   "mode": "whisper",
+   "text": "Tú, al cojín. Ahí no te encuentra nadie.",
+   "gap": 0.35,
+   "at": 32.507,
+   "dur": 2.354
+  },
+  {
+   "who": "narrador",
+   "text": "¿Y en el tuyo, qué hay?",
+   "at": 35.211,
+   "dur": 1.216
+  }
+ ]
+}
