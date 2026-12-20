@@ -1,168 +1,153 @@
 {
- "title": "Le habla a un CONTENEDOR cada tarde… y le dice «te echo de menos» 📦",
+ "title": "Gritos y doce golpes en la torre… cada medianoche",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "carmen"
+  "lola",
+  "toni",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, a las siete, Gregorio el del puerto le habla a un contenedor azul.",
+   "text": "Cada noche, a las doce, alguien grita en lo alto de la torre. Y luego, doce golpes.",
    "at": 0.35,
-   "dur": 4.269
+   "dur": 4.501
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari... le dice «te echo de menos». A una caja de hierro.",
-   "at": 5.149,
-   "dur": 2.665,
-   "to": "mari",
+   "text": "Toni... es el señor Saturnino. Sube solo. Con una bolsa misteriosa.",
+   "at": 5.381,
+   "dur": 3.592,
+   "to": "toni",
    "bubble": {
-    "text": "¡A UNA CAJA!",
-    "over": "mari"
+    "text": "¡SOLO!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Eso es que dentro hay alguien. Una novia escondida, fijo.",
-   "at": 7.994,
-   "dur": 2.785,
+   "text": "¿Una bolsa? Ese esconde algo ahí arriba. Fijo.",
+   "at": 9.153,
+   "dur": 2.397,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UNA NOVIA!",
-    "over": "mari"
+    "text": "¡ESCONDE!",
+    "over": "pepe"
    },
    "react": [
-    "carmen",
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Y tira cosas por la ventana. Pequeñas. Redondas.",
+   "at": 12.08,
+   "dur": 2.813,
+   "to": "lola",
+   "bubble": {
+    "text": "¡REDONDAS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Una novia? Una familia entera. Con abuela y todo.",
-   "at": 10.959,
-   "dur": 2.782,
+   "text": "Cosas redondas y doce golpes... Eso es un ritual. Está invocando algo.",
+   "at": 15.073,
+   "dur": 3.596,
    "bubble": {
-    "text": "¡CON ABUELA!",
-    "over": "carmen"
+    "text": "¡RITUAL!",
+    "over": "lola"
    },
    "react": [
-    "paco"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y he oído que mañana sale ese contenedor en un barco. Lejísimos.",
-   "at": 13.921,
-   "dur": 3.433,
-   "bubble": {
-    "text": "¡SE LA LLEVAN!",
-    "over": "paco"
-   },
-   "react": [
-    "mari",
-    "carmen"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que mandan a la abuela a otro continente en una caja!!",
-   "at": 17.684,
-   "dur": 2.618,
+   "text": "¡¡Que nos va a echar una maldición a todo el casco antiguo!!",
+   "at": 18.999,
+   "dur": 2.722,
    "bubble": {
-    "text": "¡LA ABUELA!",
-    "over": "mari"
+    "text": "¡MALDICIÓN!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "carmen"
+    "lola",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Carmen se recoloca las gafas. Y se acerca a escuchar.",
-   "at": 20.481,
-   "dur": 3.006
+   "text": "Esa noche, Pepe se asoma a la ventana de la torre. Con la gorra calada.",
+   "at": 21.902,
+   "dur": 3.605
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Mari... no le habla a la caja. Lleva un auricular en la oreja.",
-   "at": 24.018,
-   "dur": 3.308,
-   "to": "mari",
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Chicas... tiene un reloj, una bolsa de uvas y cara de pánico.",
+   "at": 25.687,
+   "dur": 3.317,
    "bubble": {
-    "text": "¡AURICULAR!",
-    "over": "mari"
+    "text": "¡UVAS!",
+    "over": "pepe"
    },
    "react": [
-    "mari",
-    "paco"
+    "lola",
+    "toni"
    ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Habla con su mujer. Ese contenedor es el único sitio del puerto con cobertura.",
-   "at": 27.506,
-   "dur": 4.686
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿Y por qué le dice que la echa de menos?",
-   "at": 32.372,
-   "dur": 1.805
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Porque ella trabaja en la oficina de enfrente. Y dentro tampoco hay cobertura.",
-   "at": 34.356,
-   "dur": 4.468,
+   "text": "Es el que da las campanadas en Nochevieja. Y está ensayando.",
+   "at": 29.184,
+   "dur": 3.336,
    "bubble": {
-    "text": "¡ENFRENTE!",
-    "over": "carmen"
+    "text": "¡ENSAYO!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "toni"
    ]
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Nosotros casi llamamos a la tele. Y ellos se ven por la ventana.",
-   "at": 39.355,
-   "dur": 3.471,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡POR LA VENTANA!",
-    "over": "carmen"
-   },
-   "react": [
-    "mari"
-   ]
+   "who": "toni",
+   "mode": "normal",
+   "text": "Claro. El año pasado se lió con los cuartos. Nadie se comió las uvas a tiempo.",
+   "at": 32.7,
+   "dur": 4.241
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues lo redondo son las uvas que falla. Que siga fallando: yo ceno gratis desde el lunes.",
+   "at": 37.121,
+   "dur": 4.734
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado que había alguien dentro?",
-  "at": 43.206
+  "text": "¿Tú te comes las doce a tiempo?",
+  "at": 42.235
  },
- "duration": 47.11
+ "duration": 45.25
 }
