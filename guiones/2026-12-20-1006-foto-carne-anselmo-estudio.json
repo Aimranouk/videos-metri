@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Viene a hacerse la MISMA foto cada mes… y ya van 14 📸",
+  "group": "Foto Estudio Luz · Equipo 📸",
+  "theme": "noche",
+  "members": [
+    {"name": "Yoli", "color": "#e0457a", "voz": "chica"},
+    {"name": "Adri", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Benito", "color": "#c46a12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Catorce meses. Catorce fotos idénticas. Y hoy ese señor ha vuelto al estudio."},
+    {"who": "Yoli", "text": "Ha vuelto. El de la corbata de patos. Mismo fondo azul."},
+    {"who": "Adri", "text": "Llevo la cuenta. Catorce meses seguidos. Y siempre pide no sonreír.", "react": ["Yoli"]},
+    {"who": "Yoli", "text": "Eso es para una mujer. Le manda una foto cada mes."},
+    {"who": "Adri", "text": "O es un espía. Comprueba que su cara sigue siendo la suya."},
+    {"who": "Adri", "text": "He comparado las catorce. Cada mes tiene una arruga menos.", "react": ["Yoli"]},
+    {"who": "Yoli", "mode": "shout", "text": "¡¡Que este señor está REJUVENECIENDO en nuestro estudio!!", "react": ["Adri", "Benito"]},
+    {"who": "Benito", "text": "Tranquilos. Es Anselmo. Le rechazan la foto del carné cada mes."},
+    {"who": "Benito", "text": "Dicen que sale con cara de sospechoso. Y él, venga a intentarlo."},
+    {"who": "Adri", "mode": "deleted", "text": "Las arrugas se las quito yo con el retoque. Por pena."},
+    {"who": "Yoli", "text": "¿Y por qué no le haces una foto decente, Benito?"},
+    {"who": "Benito", "text": "Porque la sombra de sospechoso se la pongo yo. Es mi mejor cliente."}
+  ],
+  "outro": "¿Cuántas veces has tenido que repetir tú la foto del carné?"
+}
