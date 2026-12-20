@@ -1,5 +1,5 @@
 {
- "title": "Le toca un LORO en el amigo invisible… y cuenta SECRETOS 🦜",
+ "title": "Todos SUSPENDEN con el mismo examinador… menos Paquita, de 74 🚗",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Once de la noche. A Lucía le ha tocado un amigo invisible que habla.",
+   "text": "Medianoche. En el grupo de la autoescuela alguien ha hecho cuentas.",
    "at": 0.35,
-   "dur": 3.582
+   "dur": 3.499
   },
   {
-   "who": "Lucía",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Me ha tocado un loro. Vivo. Y no se calla ni un segundo.",
-   "at": 4.662,
-   "dur": 2.782
+   "text": "Once suspensos seguidos. Todos con el mismo examinador. Todos.",
+   "at": 4.579,
+   "dur": 3.346
   },
   {
-   "who": "Andrés",
+   "who": "Iván",
    "mode": "normal",
-   "text": "¿Y qué dice? Porque yo sospecho de alguien.",
-   "at": 8.175,
-   "dur": 2.411
-  },
-  {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "Dice «Andrés pisa». «Andrés pisa». Lleva así toda la noche.",
-   "at": 11.315,
-   "dur": 3.243,
+   "text": "Menos Paquita. Teórico aprobado a la primera. Con setenta y cuatro años.",
+   "at": 8.655,
+   "dur": 3.847,
    "react": [
-    "Andrés"
+    "Nerea"
    ]
   },
   {
-   "who": "Andrés",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Eso lo ha enseñado alguien que baila conmigo. O sea, todas.",
-   "at": 15.289,
-   "dur": 3.451
+   "text": "La he seguido. Le lleva un táper en cada examen.",
+   "at": 13.232,
+   "dur": 2.504
   },
   {
-   "who": "Lucía",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Ahora dice «la profe se tiñe» y «Reme amaña la rifa».",
-   "at": 19.469,
-   "dur": 2.672
+   "text": "¿Un táper? Eso es soborno con croquetas. Clarísimo.",
+   "at": 16.466,
+   "dur": 2.614
   },
   {
-   "who": "Reme",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Mentira. Ese loro está muy mal informado.",
-   "at": 22.871,
-   "dur": 2.615
+   "text": "Y hay más. Cada tarde lo recoge en su coche. Ella conduce.",
+   "at": 19.81,
+   "dur": 2.99
   },
   {
-   "who": "Andrés",
+   "who": "Iván",
    "mode": "shout",
-   "text": "¡¡Ese bicho sabe todos los secretos de la academia!!",
-   "at": 26.366,
-   "dur": 2.795
+   "text": "¡¡El examinador se sube al coche de Paquita todos los días!!",
+   "at": 23.68,
+   "dur": 2.927,
+   "react": [
+    "Nerea"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces Reme confiesa. A las once y cuarto. Con faltas de ortografía.",
-   "at": 29.341,
-   "dur": 4.177
+   "text": "Y entonces Paquita, que estaba en línea, empieza a escribir.",
+   "at": 26.787,
+   "dur": 3.221
   },
   {
-   "who": "Reme",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Vale. El loro es mío. Diez años viniendo a clase conmigo.",
-   "at": 34.248,
-   "dur": 3.456
+   "text": "Criaturas, es mi hijo. Lo llevo a casa porque no tiene coche.",
+   "at": 30.738,
+   "dur": 3.658
   },
   {
-   "who": "Lucía",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Reme... ahora dice «Reme y el profe de salsa». ¿Me lo explicas?",
-   "at": 38.435,
-   "dur": 2.956,
-   "react": [
-    "Andrés"
-   ]
+   "text": "¿Tu hijo es examinador y no tiene coche?",
+   "at": 35.126,
+   "dur": 2.206
   },
   {
-   "who": "Reme",
+   "who": "Paquita",
+   "mode": "normal",
+   "text": "Ha suspendido el carnet cuatro veces. Por eso es tan duro.",
+   "at": 38.062,
+   "dur": 3.311
+  },
+  {
+   "who": "Paquita",
    "mode": "deleted",
-   "text": "Mañana te lo cambio por un pañuelo. Y a ese loro, ni agua.",
-   "at": 42.121,
-   "dur": 3.46
+   "text": "Y las croquetas son para que me apruebe a mí también el práctico.",
+   "at": 42.103,
+   "dur": 3.533
   },
   {
-   "who": "Andrés",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Que se quede el loro. Es el único del grupo que lleva el compás.",
-   "at": 46.311,
-   "dur": 3.43
+   "text": "Pues el martes me presento con lentejas. A ver qué pasa.",
+   "at": 46.366,
+   "dur": 3.127
   }
  ],
  "outro": {
-  "text": "¿Qué secreto contaría el loro de tu grupo?",
-  "at": 50.122
+  "text": "¿Cuántas veces suspendiste tú el carnet?",
+  "at": 49.873
  },
- "duration": 53.75,
- "group": "Academia Compás · Grupo Martes 💃",
- "theme": "cielo",
+ "duration": 53.3,
+ "group": "Autoescuela La Glorieta · Teórico 🚦",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lucía",
-   "color": "#d6336c",
+   "name": "Nerea",
+   "color": "#7048e8",
    "voz": "chica"
   },
   {
-   "name": "Andrés",
-   "color": "#1c7ed6",
-   "voz": "hombre"
+   "name": "Iván",
+   "color": "#0b7285",
+   "voz": "chico"
   },
   {
-   "name": "Reme",
-   "color": "#e8590c",
+   "name": "Paquita",
+   "color": "#c2255c",
    "voz": "abuela"
   }
  ]
