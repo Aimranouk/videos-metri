@@ -1,160 +1,152 @@
 {
- "title": "La fuente del pueblo echa CHOCOLATE… y nadie sabe por qué 🍫",
+ "title": "Una COMETA vuela sola sobre el parque… y NADIE la sujeta 🪁",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "pepe",
-  "carmen"
+  "rosi",
+  "lola",
+  "toni"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Desde el lunes, el agua de la fuente del pueblo sabe a chocolate.",
+   "text": "Tres días lleva una cometa roja volando sobre el parque. Y nadie la sujeta.",
    "at": 0.35,
-   "dur": 3.328
+   "dur": 4.267
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Carmen... yo he bebido. Es chocolate de verdad, con su espumita.",
-   "at": 4.208,
-   "dur": 3.414,
-   "to": "carmen",
+   "text": "Lola... las madres del parque dicen que es un fantasma.",
+   "at": 5.147,
+   "dur": 2.743,
+   "to": "lola",
    "bubble": {
-    "text": "¡CHOCOLATE!",
-    "over": "carmen"
+    "text": "¡FANTASMA!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Eso es un milagro. Llegan las fiestas y el pueblo está bendecido.",
-   "at": 7.802,
-   "dur": 3.729,
+   "text": "¿Fantasma? Eso lleva una cámara. Nos está espiando alguien.",
+   "at": 8.07,
+   "dur": 3.118,
    "bubble": {
-    "text": "¡MILAGRO!",
-    "over": "carmen"
+    "text": "¡ESPÍAS!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "paco"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "¿Milagro? Han encontrado una mina de cacao debajo de la plaza.",
-   "at": 11.711,
-   "dur": 3.193,
+   "text": "Y además nos sigue. Vamos a la fuente, va a la fuente. Vamos al banco, al banco.",
+   "at": 11.368,
+   "dur": 4.073,
    "bubble": {
-    "text": "¡UNA MINA!",
-    "over": "paco"
+    "text": "¡NOS SIGUE!",
+    "over": "toni"
    },
    "react": [
-    "carmen"
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Ni milagro ni mina. Alguien está echando algo. Y yo sé quién.",
-   "at": 15.084,
-   "dur": 3.475
+   "text": "Yo he oído que es el de la tele. Para un programa de bromas.",
+   "at": 15.621,
+   "dur": 2.878
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "La del estanco. Lleva toda la semana comprando cazos a escondidas.",
-   "at": 19.09,
-   "dur": 3.83,
-   "to": "paco",
-   "bubble": {
-    "text": "¡CAZOS!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Cazos, chocolate gratis, y todas las palomas comiendo aquí...",
-   "at": 23.1,
-   "dur": 3.523
-  },
-  {
-   "who": "pepe",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que nos están engordando para la cena de Nochebuena!!",
-   "at": 26.953,
-   "dur": 2.803,
+   "text": "¡¡Que nos van a sacar en la tele sin peinar!!",
+   "at": 18.829,
+   "dur": 2.085,
    "bubble": {
-    "text": "¡NOS ENGORDAN!",
-    "over": "pepe"
+    "text": "¡EN LA TELE!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "carmen"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces llega el fontanero, mira la fuente... y se pone blanco.",
-   "at": 29.936,
-   "dur": 3.52
+   "text": "Toni se pone las gafas de sol. Y sigue el hilo, metro a metro.",
+   "at": 21.094,
+   "dur": 3.328
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "El churrero nuevo enganchó su olla a la tubería del pueblo. Al revés.",
-   "at": 33.636,
-   "dur": 3.717,
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Lola... el hilo no va al edificio. Baja hasta aquí.",
+   "at": 24.952,
+   "dur": 2.345,
+   "to": "lola",
    "bubble": {
-    "text": "¡AL REVÉS!",
-    "over": "carmen"
+    "text": "¡AQUÍ!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "paco"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "O sea, que en la churrería sale agua del grifo... y aquí, chocolate.",
-   "at": 37.533,
-   "dur": 3.507
-  },
-  {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Y tú llevas cinco días bebiendo aquí. Por eso ya no despegas.",
-   "at": 41.57,
-   "dur": 3.465,
-   "to": "paco",
+   "text": "Rosi, cariño. Mírate la pata.",
+   "at": 27.477,
+   "dur": 1.76,
    "bubble": {
-    "text": "¡NO DESPEGA!",
-    "over": "paco"
+    "text": "¡LA PATA!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "rosi",
+    "toni"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Ay. Me lo enganché el jueves en el columpio. Y yo contando lo del fantasma.",
+   "at": 29.416,
+   "dur": 3.977
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Por eso llevas tres días volando sin mover las alas.",
+   "at": 33.923,
+   "dur": 2.909,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡SIN ALAS!",
+    "over": "rosi"
+   },
+   "react": [
+    "lola"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías pensado que era?",
-  "at": 45.415
+  "text": "¿Tú habrías seguido el hilo o creído lo del fantasma?",
+  "at": 37.212
  },
- "duration": 48.32
+ "duration": 41.27
 }
