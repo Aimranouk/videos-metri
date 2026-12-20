@@ -1,153 +1,149 @@
 {
- "title": "Gritos y doce golpes en la torre… cada medianoche",
+ "title": "Solo vende calcetines IZQUIERDOS… y el de enfrente, solo DERECHOS 🧦",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "toni",
-  "pepe"
+  "paco",
+  "mari",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las doce, alguien grita en lo alto de la torre. Y luego, doce golpes.",
+   "text": "Nadie en el mercadillo sabía por qué Nicasio solo vende calcetines izquierdos.",
    "at": 0.35,
-   "dur": 4.501
+   "dur": 4.523
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Toni... es el señor Saturnino. Sube solo. Con una bolsa misteriosa.",
-   "at": 5.381,
-   "dur": 3.592,
-   "to": "toni",
+   "text": "Mari... y el puesto de enfrente vende solo los derechos. Del mismo color.",
+   "at": 5.403,
+   "dur": 3.616,
+   "to": "mari",
    "bubble": {
-    "text": "¡SOLO!",
-    "over": "toni"
+    "text": "¡LOS DERECHOS!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Una bolsa? Ese esconde algo ahí arriba. Fijo.",
-   "at": 9.153,
-   "dur": 2.397,
-   "to": "pepe",
+   "text": "Eso es una guerra. Se pelearon y se repartieron los calcetines.",
+   "at": 9.199,
+   "dur": 3.178,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ESCONDE!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
+    "text": "¡GUERRA!",
+    "over": "rosi"
+   }
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Y tira cosas por la ventana. Pequeñas. Redondas.",
-   "at": 12.08,
-   "dur": 2.813,
-   "to": "lola",
+   "text": "Yo he oído que te obligan a comprar en los dos puestos.",
+   "at": 12.907,
+   "dur": 2.704,
+   "to": "rosi",
    "bubble": {
-    "text": "¡REDONDAS!",
-    "over": "lola"
+    "text": "¡ESTAFA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Cosas redondas y doce golpes... Eso es un ritual. Está invocando algo.",
-   "at": 15.073,
-   "dur": 3.596,
-   "bubble": {
-    "text": "¡RITUAL!",
-    "over": "lola"
-   },
-   "react": [
-    "toni",
-    "pepe"
-   ]
+   "text": "Y nunca se les ve juntos. Ni a la hora del bocadillo.",
+   "at": 15.792,
+   "dur": 2.83,
+   "to": "paco"
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que nos va a echar una maldición a todo el casco antiguo!!",
-   "at": 18.999,
-   "dur": 2.722,
+   "text": "¡¡Que llevan diez años sin hablarse por un calcetín!!",
+   "at": 18.951,
+   "dur": 2.374,
    "bubble": {
-    "text": "¡MALDICIÓN!",
-    "over": "toni"
+    "text": "¡¡DIEZ AÑOS!!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "pepe"
+    "paco",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, Pepe se asoma a la ventana de la torre. Con la gorra calada.",
-   "at": 21.902,
-   "dur": 3.605
+   "text": "Entonces sopla el viento. Y el toldo de Nicasio sale volando.",
+   "at": 21.506,
+   "dur": 3.371
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Chicas... tiene un reloj, una bolsa de uvas y cara de pánico.",
-   "at": 25.687,
-   "dur": 3.317,
+   "text": "Chicas... debajo del puesto hay un túnel. Llega hasta el de enfrente.",
+   "at": 25.056,
+   "dur": 3.283,
+   "to": "mari",
    "bubble": {
-    "text": "¡UVAS!",
-    "over": "pepe"
+    "text": "¡UN TÚNEL!",
+    "over": "mari"
    },
    "react": [
-    "lola",
-    "toni"
+    "mari",
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Es el que da las campanadas en Nochevieja. Y está ensayando.",
-   "at": 29.184,
-   "dur": 3.336,
+   "text": "Es el mismo señor. Se cambia el bigote y cruza por debajo.",
+   "at": 28.519,
+   "dur": 3.321,
    "bubble": {
-    "text": "¡ENSAYO!",
-    "over": "pepe"
-   },
-   "react": [
-    "lola",
-    "toni"
-   ]
+    "text": "¡ES ÉL!",
+    "over": "rosi"
+   }
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Claro. El año pasado se lió con los cuartos. Nadie se comió las uvas a tiempo.",
-   "at": 32.7,
-   "dur": 4.241
+   "text": "¿Y tanto lío para qué? ¡Si son los mismos calcetines!",
+   "at": 32.021,
+   "dur": 2.729,
+   "to": "paco"
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues lo redondo son las uvas que falla. Que siga fallando: yo ceno gratis desde el lunes.",
-   "at": 37.121,
-   "dur": 4.734
+   "text": "Porque cada par lo cobra dos veces. Y nadie se lleva uno solo.",
+   "at": 34.929,
+   "dur": 3.39,
+   "to": "mari"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues yo llevo diez años con dos izquierdos. Nunca crucé la calle.",
+   "at": 38.5,
+   "dur": 3.701
   }
  ],
  "outro": {
-  "text": "¿Tú te comes las doce a tiempo?",
-  "at": 42.235
+  "text": "¿Tú habrías cruzado la calle?",
+  "at": 42.58
  },
- "duration": 45.25
+ "duration": 45.47
 }
