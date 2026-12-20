@@ -1,152 +1,168 @@
 {
- "title": "Una COMETA vuela sola sobre el parque… y NADIE la sujeta 🪁",
+ "title": "Le habla a un CONTENEDOR cada tarde… y le dice «te echo de menos» 📦",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "lola",
-  "toni"
+  "paco",
+  "mari",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres días lleva una cometa roja volando sobre el parque. Y nadie la sujeta.",
+   "text": "Cada tarde, a las siete, Gregorio el del puerto le habla a un contenedor azul.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 4.269
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Lola... las madres del parque dicen que es un fantasma.",
-   "at": 5.147,
-   "dur": 2.743,
-   "to": "lola",
+   "text": "Mari... le dice «te echo de menos». A una caja de hierro.",
+   "at": 5.149,
+   "dur": 2.665,
+   "to": "mari",
    "bubble": {
-    "text": "¡FANTASMA!",
-    "over": "lola"
+    "text": "¡A UNA CAJA!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Fantasma? Eso lleva una cámara. Nos está espiando alguien.",
-   "at": 8.07,
-   "dur": 3.118,
+   "text": "Eso es que dentro hay alguien. Una novia escondida, fijo.",
+   "at": 7.994,
+   "dur": 2.785,
    "bubble": {
-    "text": "¡ESPÍAS!",
-    "over": "lola"
+    "text": "¡UNA NOVIA!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "carmen",
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y además nos sigue. Vamos a la fuente, va a la fuente. Vamos al banco, al banco.",
-   "at": 11.368,
-   "dur": 4.073,
+   "text": "¿Una novia? Una familia entera. Con abuela y todo.",
+   "at": 10.959,
+   "dur": 2.782,
    "bubble": {
-    "text": "¡NOS SIGUE!",
-    "over": "toni"
+    "text": "¡CON ABUELA!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Yo he oído que es el de la tele. Para un programa de bromas.",
-   "at": 15.621,
-   "dur": 2.878
+   "text": "Y he oído que mañana sale ese contenedor en un barco. Lejísimos.",
+   "at": 13.921,
+   "dur": 3.433,
+   "bubble": {
+    "text": "¡SE LA LLEVAN!",
+    "over": "paco"
+   },
+   "react": [
+    "mari",
+    "carmen"
+   ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que nos van a sacar en la tele sin peinar!!",
-   "at": 18.829,
-   "dur": 2.085,
+   "text": "¡¡Que mandan a la abuela a otro continente en una caja!!",
+   "at": 17.684,
+   "dur": 2.618,
    "bubble": {
-    "text": "¡EN LA TELE!",
-    "over": "lola"
+    "text": "¡LA ABUELA!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Toni se pone las gafas de sol. Y sigue el hilo, metro a metro.",
-   "at": 21.094,
-   "dur": 3.328
+   "text": "Carmen se recoloca las gafas. Y se acerca a escuchar.",
+   "at": 20.481,
+   "dur": 3.006
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... el hilo no va al edificio. Baja hasta aquí.",
-   "at": 24.952,
-   "dur": 2.345,
-   "to": "lola",
+   "text": "Mari... no le habla a la caja. Lleva un auricular en la oreja.",
+   "at": 24.018,
+   "dur": 3.308,
+   "to": "mari",
    "bubble": {
-    "text": "¡AQUÍ!",
-    "over": "lola"
+    "text": "¡AURICULAR!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Rosi, cariño. Mírate la pata.",
-   "at": 27.477,
-   "dur": 1.76,
+   "text": "Habla con su mujer. Ese contenedor es el único sitio del puerto con cobertura.",
+   "at": 27.506,
+   "dur": 4.686
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Y por qué le dice que la echa de menos?",
+   "at": 32.372,
+   "dur": 1.805
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Porque ella trabaja en la oficina de enfrente. Y dentro tampoco hay cobertura.",
+   "at": 34.356,
+   "dur": 4.468,
    "bubble": {
-    "text": "¡LA PATA!",
-    "over": "lola"
+    "text": "¡ENFRENTE!",
+    "over": "carmen"
    },
    "react": [
-    "rosi",
-    "toni"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Ay. Me lo enganché el jueves en el columpio. Y yo contando lo del fantasma.",
-   "at": 29.416,
-   "dur": 3.977
-  },
-  {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Por eso llevas tres días volando sin mover las alas.",
-   "at": 33.923,
-   "dur": 2.909,
-   "to": "rosi",
+   "text": "Nosotros casi llamamos a la tele. Y ellos se ven por la ventana.",
+   "at": 39.355,
+   "dur": 3.471,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SIN ALAS!",
-    "over": "rosi"
+    "text": "¡POR LA VENTANA!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú habrías seguido el hilo o creído lo del fantasma?",
-  "at": 37.212
+  "text": "¿Tú también habrías pensado que había alguien dentro?",
+  "at": 43.206
  },
- "duration": 41.27
+ "duration": 47.11
 }
