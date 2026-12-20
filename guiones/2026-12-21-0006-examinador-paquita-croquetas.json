@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Todos SUSPENDEN con el mismo examinador… menos Paquita, de 74 🚗",
+  "group": "Autoescuela La Glorieta · Teórico 🚦",
+  "theme": "menta",
+  "members": [
+    {"name": "Nerea", "color": "#7048e8", "voz": "chica"},
+    {"name": "Iván", "color": "#0b7285", "voz": "chico"},
+    {"name": "Paquita", "color": "#c2255c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Medianoche. En el grupo de la autoescuela alguien ha hecho cuentas."},
+    {"who": "Nerea", "text": "Once suspensos seguidos. Todos con el mismo examinador. Todos."},
+    {"who": "Iván", "text": "Menos Paquita. Teórico aprobado a la primera. Con setenta y cuatro años.", "react": ["Nerea"]},
+    {"who": "Nerea", "text": "La he seguido. Le lleva un táper en cada examen."},
+    {"who": "Iván", "text": "¿Un táper? Eso es soborno con croquetas. Clarísimo."},
+    {"who": "Nerea", "text": "Y hay más. Cada tarde lo recoge en su coche. Ella conduce."},
+    {"who": "Iván", "mode": "shout", "text": "¡¡El examinador se sube al coche de Paquita todos los días!!", "react": ["Nerea"]},
+    {"who": "narrador", "text": "Y entonces Paquita, que estaba en línea, empieza a escribir."},
+    {"who": "Paquita", "text": "Criaturas, es mi hijo. Lo llevo a casa porque no tiene coche."},
+    {"who": "Nerea", "text": "¿Tu hijo es examinador y no tiene coche?"},
+    {"who": "Paquita", "text": "Ha suspendido el carnet cuatro veces. Por eso es tan duro."},
+    {"who": "Paquita", "mode": "deleted", "text": "Y las croquetas son para que me apruebe a mí también el práctico."},
+    {"who": "Iván", "text": "Pues el martes me presento con lentejas. A ver qué pasa."}
+  ],
+  "outro": "¿Cuántas veces suspendiste tú el carnet?"
+}
