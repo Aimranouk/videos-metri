@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La fuente del pueblo echa CHOCOLATE… y nadie sabe por qué 🍫",
+  "mood": "atardecer",
+  "barrio": "fuente-pueblo",
+  "cast": ["paco", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Desde el lunes, el agua de la fuente del pueblo sabe a chocolate."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen... yo he bebido. Es chocolate de verdad, con su espumita.", "bubble": "¡CHOCOLATE!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Eso es un milagro. Llegan las fiestas y el pueblo está bendecido.", "bubble": "¡MILAGRO!", "react": ["pepe", "paco"]},
+    {"who": "paco", "text": "¿Milagro? Han encontrado una mina de cacao debajo de la plaza.", "bubble": "¡UNA MINA!", "react": ["carmen"]},
+    {"who": "pepe", "text": "Ni milagro ni mina. Alguien está echando algo. Y yo sé quién."},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "La del estanco. Lleva toda la semana comprando cazos a escondidas.", "bubble": "¡CAZOS!", "react": ["paco", "carmen"]},
+    {"who": "carmen", "text": "Cazos, chocolate gratis, y todas las palomas comiendo aquí..."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que nos están engordando para la cena de Nochebuena!!", "bubble": "¡NOS ENGORDAN!", "react": ["paco", "carmen"]},
+    {"who": "narrador", "text": "Entonces llega el fontanero, mira la fuente... y se pone blanco."},
+    {"who": "carmen", "text": "El churrero nuevo enganchó su olla a la tubería del pueblo. Al revés.", "bubble": "¡AL REVÉS!", "react": ["pepe", "paco"]},
+    {"who": "pepe", "text": "O sea, que en la churrería sale agua del grifo... y aquí, chocolate."},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Y tú llevas cinco días bebiendo aquí. Por eso ya no despegas.", "bubble": "¡NO DESPEGA!", "react": ["pepe"]}
+  ],
+  "outro": "¿Tú qué habrías pensado que era?"
+}
