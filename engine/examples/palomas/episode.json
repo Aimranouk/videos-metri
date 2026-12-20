@@ -1,147 +1,146 @@
 {
- "title": "El del chiringuito va a PEDIR LA MANO… en pleno diciembre 💍",
+ "title": "Doña Herminia vive SOLA… y tiende camisas de HOMBRE 👔",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "toni",
-  "paco"
+  "lola",
+  "mari",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Diciembre. El chiringuito lleva tres meses cerrado. Y hoy hay una mesa puesta para dos.",
+   "text": "Nadie en el patio sabía lo de doña Herminia... hasta esta noche.",
    "at": 0.35,
-   "dur": 4.544
+   "dur": 3.221
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni... he oído a Julián por teléfono. Va a pedir la mano de Rocío.",
-   "at": 5.424,
-   "dur": 3.721,
-   "to": "toni",
+   "text": "Mari... doña Herminia vive sola. Y mira lo que tiene tendido.",
+   "at": 4.101,
+   "dur": 2.915,
+   "to": "mari",
    "bubble": {
-    "text": "¡LA MANO!",
-    "over": "toni"
+    "text": "¡CAMISAS!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Camisa de hombre. Talla equis equis ele. Y ayer había otra distinta.",
+   "at": 7.196,
+   "dur": 3.281,
+   "bubble": {
+    "text": "¡OTRA!",
+    "over": "mari"
+   },
+   "react": [
+    "lola",
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Yo llevo la cuenta. Siete camisas. Una por cada día de la semana.",
+   "at": 10.657,
+   "dur": 3.584,
+   "bubble": {
+    "text": "¡SIETE!",
+    "over": "rosi"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "lola",
    "mode": "whisper",
-   "text": "Paco, Julián se casa hoy en el chiringuito. Con una tal Rocío.",
-   "at": 9.675,
-   "dur": 3.343,
-   "to": "paco",
+   "text": "Y la del jueves olía a colonia de señor. Lo he comprobado.",
+   "at": 14.771,
+   "dur": 3.189,
+   "to": "rosi",
    "bubble": {
-    "text": "¡BODA!",
-    "over": "paco"
+    "text": "¡COLONIA!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Rocío? ¿La del faro? ¡Pero si está casada con el farero!",
-   "at": 13.198,
-   "dur": 2.839,
-   "bubble": {
-    "text": "¡CASADA!",
-    "over": "paco"
-   },
-   "react": [
-    "carmen",
-    "toni"
-   ]
+   "text": "Siete camisas, siete días... Herminia tiene siete novios.",
+   "at": 18.141,
+   "dur": 2.912
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Y ha comprado velas. Y un mantel de cuadros nuevecito.",
-   "at": 16.218,
-   "dur": 3.058
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Dicen que el farero viene ya por el paseo. Y con mucha prisa.",
-   "at": 19.455,
-   "dur": 3.21,
-   "bubble": {
-    "text": "¡QUE VIENE!",
-    "over": "toni"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que alguien avise a Julián, que el farero lo tira al mar!!",
-   "at": 22.995,
-   "dur": 2.709,
+   "text": "¡¡Siete novios y ninguno ha subido nunca por la escalera!!",
+   "at": 21.382,
+   "dur": 2.934,
    "bubble": {
-    "text": "¡AL MAR!",
-    "over": "paco"
+    "text": "¡SIETE NOVIOS!",
+    "over": "rosi"
    },
    "react": [
-    "carmen",
-    "toni"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces llega Rocío. Ochenta y siete años. En chándal y con muñequeras.",
-   "at": 25.884,
-   "dur": 4.197
+   "text": "Entonces se abre el balcón. Herminia sale con otra camisa... y un cartel.",
+   "at": 24.496,
+   "dur": 3.984
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Ay, madre... Que Rocío es su madre. Y la mano es para un pulso.",
-   "at": 30.261,
-   "dur": 3.341,
+   "text": "Pone: «Fuera, palomas cotillas». Las camisas son espantapalomas.",
+   "at": 28.66,
+   "dur": 3.451,
+   "bubble": {
+    "text": "¡SOMOS NOSOTRAS!",
+    "over": "lola"
+   },
    "react": [
-    "paco",
-    "toni"
+    "rosi",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Cada invierno se juegan quién lleva el chiringuito en verano.",
-   "at": 33.782,
-   "dur": 3.131
+   "text": "Y la colonia es para que no nos posemos. Nos lleva semanas oyendo.",
+   "at": 32.291,
+   "dur": 3.603
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Y las velas? ¿Y el mantel de cuadros?",
-   "at": 37.093,
-   "dur": 1.894
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Para secarse las lágrimas. Ganó Rocío. Noveno invierno seguido.",
-   "at": 39.167,
-   "dur": 3.638
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Pues que sepa que la camisa azul le queda fatal.",
+   "at": 36.424,
+   "dur": 2.494,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú le echarías un pulso a Rocío?",
-  "at": 43.185
+  "text": "¿Qué pondrías tú en el balcón contra los vecinos cotillas?",
+  "at": 39.298
  },
- "duration": 46.37
+ "duration": 43.62
 }
