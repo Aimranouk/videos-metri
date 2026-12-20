@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El Papá Noel de la urba amanece DESINFLADO 🎅",
+  "mood": "atardecer",
+  "barrio": "la-urba",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En la urba, el Papá Noel hinchable del número doce amanece desinflado. Cada día."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... esto es sabotaje. El del catorce perdió el concurso de adornos.", "bubble": "¡SABOTAJE!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Lola, dicen que el del catorce sale de noche con unas tijeras.", "bubble": "¡TIJERAS!", "react": ["lola"]},
+    {"who": "lola", "text": "¿Tijeras? Bueno, bueno... tampoco hay que acusar a nadie, ¿eh?"},
+    {"who": "paco", "text": "Y el del doce ha puesto una cámara. Mañana sale el culpable.", "bubble": "¡CÁMARA!", "react": ["lola"]},
+    {"who": "mari", "text": "Dicen que va a llamar a la policía. Y a la tele local."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Vale, he sido yo!! ¡¡Duermo encima porque está calentito!!", "bubble": "¡HE SIDO YO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Paco y Mari se miraron. Algo no cuadraba."},
+    {"who": "mari", "to": "lola", "text": "Lola, tú pesas cuatro plumas. Tú sola no desinflas eso."},
+    {"who": "lola", "text": "Sola no. Le he hecho un hostal. Anoche dormimos cuarenta palomas."},
+    {"who": "paco", "text": "¿Un hostal? ¿Y cobras algo?"},
+    {"who": "lola", "text": "Una miga por noche. Y tú, Paco, me debes tres."}
+  ],
+  "outro": "¿Tú también dormirías en el hostal de Lola?"
+}
