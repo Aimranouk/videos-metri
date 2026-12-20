@@ -1,49 +1,60 @@
 {
- "title": "Aparece un cartel de SE BUSCA en la calle Mayor… con la cara de LOLA 🪧",
+ "title": "Llega una BOTELLA al faro cada mañana… con una carta de AMOR 🌊",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "lola"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta tarde apareció un cartel en la calle Mayor. Media ciudad se paró a mirarlo.",
+   "text": "Cada mañana, la marea deja una botella en las rocas del faro.",
    "at": 0.35,
-   "dur": 4.395
+   "dur": 3.325
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... pone SE BUSCA. Y la foto es de una paloma rosa con lazo.",
-   "at": 5.275,
-   "dur": 3.218,
-   "to": "rosi",
+   "text": "Paco... dentro hay una carta. Y pone «te espero el domingo».",
+   "at": 4.205,
+   "dur": 2.817,
+   "to": "paco",
    "bubble": {
-    "text": "¡SE BUSCA!",
-    "over": "rosi"
+    "text": "¡TE ESPERO!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Lola, no te asustes. Pero hay un cartel con tu cara.",
-   "at": 9.023,
-   "dur": 2.714,
-   "to": "lola",
+   "text": "Mari, el farero tiene una novia al otro lado del mar.",
+   "at": 7.552,
+   "dur": 2.702,
+   "to": "mari",
    "bubble": {
-    "text": "¡TU CARA!",
-    "over": "lola"
+    "text": "¡UNA NOVIA!",
+    "over": "mari"
    },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y firma con un corazón. Eso es amor del bueno.",
+   "at": 10.433,
+   "dur": 2.566,
+   "to": "lola",
    "react": [
     "lola"
    ]
@@ -51,109 +62,92 @@
   {
    "who": "lola",
    "mode": "normal",
-   "text": "¿Mi cara? Yo no he hecho nada. Bueno... nada grave.",
-   "at": 11.917,
-   "dur": 2.47,
-   "react": [
-    "toni",
-    "rosi"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Dicen que hay recompensa. Y que te busca medio barrio.",
-   "at": 14.567,
-   "dur": 2.96,
-   "to": "lola",
+   "text": "Treinta y dos botellas llevo contadas. Esa mujer no duerme.",
+   "at": 13.18,
+   "dur": 3.363,
    "bubble": {
-    "text": "¡RECOMPENSA!",
+    "text": "¡TREINTA Y DOS!",
     "over": "lola"
    },
    "react": [
-    "lola"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y él cada domingo se pone colonia y se va en la barca.",
+   "at": 16.723,
+   "dur": 2.894,
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que soy inocente y a mí no me mete nadie en una jaula!!",
-   "at": 17.857,
-   "dur": 2.611,
+   "text": "¡¡Que el farero se casa con una sirena y nadie nos ha invitado!!",
+   "at": 19.947,
+   "dur": 2.991,
    "bubble": {
-    "text": "¡INOCENTE!",
-    "over": "lola"
+    "text": "¡UNA SIRENA!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Toni bajó a leer la letra pequeña.",
-   "at": 20.648,
-   "dur": 2.453
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Lo ha puesto la panadería. Buscan a la paloma que les robó un cruasán.",
-   "at": 23.281,
-   "dur": 3.617,
-   "bubble": {
-    "text": "¡UN CRUASÁN!",
-    "over": "toni"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Lola... ¿tú le robaste un cruasán al panadero?",
-   "at": 27.079,
-   "dur": 2.248,
-   "to": "lola",
-   "react": [
-    "toni"
-   ]
+   "text": "El domingo, las tres palomas siguieron la barca hasta la cala de al lado.",
+   "at": 23.118,
+   "dur": 3.662
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Robar, robar... se le cayó y yo lo adopté.",
-   "at": 29.507,
-   "dur": 2.078
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues la recompensa por encontrarte es... otro cruasán.",
-   "at": 31.764,
-   "dur": 2.97,
+   "text": "Es una señora de noventa años... con una paella gigante.",
+   "at": 26.96,
+   "dur": 2.957,
    "bubble": {
-    "text": "¡OTRO!",
-    "over": "toni"
+    "text": "¡NOVENTA AÑOS!",
+    "over": "lola"
    },
    "react": [
-    "lola",
-    "rosi"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Entonces me entrego. Pero que esta vez sea de chocolate.",
-   "at": 34.914,
-   "dur": 2.954
+   "text": "Es su madre. No sabe usar el móvil y le escribe en botellas.",
+   "at": 30.096,
+   "dur": 3.034
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y la de hoy tiene posdata: «Y dile a las palomas que no lean mis cartas».",
+   "at": 33.31,
+   "dur": 3.605,
+   "bubble": {
+    "text": "¡PILLADAS!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Lola se entrega o se escapa con el cruasán?",
-  "at": 38.248
+  "text": "¿Tú habrías abierto la botella?",
+  "at": 37.294
  },
- "duration": 41.92
+ "duration": 40.37
 }
