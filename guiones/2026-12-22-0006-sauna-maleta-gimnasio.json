@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Entra a la SAUNA con una maleta cada día… y nunca suda 🧳",
+  "group": "Gimnasio Titán · Recepción 🏋️",
+  "theme": "menta",
+  "members": [
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Sonia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Maribel (jefa)", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie la ha visto entrenar nunca. Y hoy recepción abre una investigación."},
+    {"who": "Iker", "text": "La señora Pilar ha vuelto a entrar en la sauna. Con la maleta."},
+    {"who": "Sonia", "text": "¿Otra vez? Lleva tres horas ahí dentro y sale peinadísima."},
+    {"who": "Iker", "text": "Y la maleta sale el doble de pesada. Lo he medido.", "react": ["Sonia"]},
+    {"who": "Sonia", "text": "Faltan doce toallas, dos secadores y una silla giratoria."},
+    {"who": "Iker", "mode": "deleted", "text": "Yo creo que vive ahí dentro."},
+    {"who": "Sonia", "mode": "shout", "text": "¡¡Se está llevando el gimnasio a trozos en esa maleta!!", "react": ["Iker"]},
+    {"who": "Iker", "text": "He pegado la oreja a la puerta. Se oyen tijeras. Y cola."},
+    {"who": "Maribel (jefa)", "text": "Chicos, dejadla. Ha montado una peluquería en la sauna."},
+    {"who": "Sonia", "text": "¿¡Y tú cómo lo sabes, Maribel!?", "react": ["Iker"]},
+    {"who": "Maribel (jefa)", "text": "Porque soy su mejor clienta. Mechas y vapor gratis. Lista de espera: tres meses."}
+  ],
+  "outro": "¿Te cortarías el pelo en la sauna del gimnasio?"
+}
