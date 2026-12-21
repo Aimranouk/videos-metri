@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Baja una NARANJA rodando por la cuesta cada noche… y nadie la tira 🍊",
+  "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["carmen", "paco", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las once, una naranja baja rodando por la cuesta. Sola."},
+    {"who": "carmen", "to": "mari", "mode": "whisper", "text": "Mari... anoche bajó otra. Y al final de la cuesta sonó un golpe.", "bubble": "¡OTRA!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "text": "Eso es una señal. En las pelis de espías siempre hay fruta.", "bubble": "¡ESPÍAS!"},
+    {"who": "paco", "to": "mari", "text": "Pues yo duermo ahí abajo. Y cada mañana amanezco con un chichón.", "bubble": "¡UN CHICHÓN!", "react": ["carmen", "mari"]},
+    {"who": "carmen", "to": "paco", "text": "Calla... que son las once. Y hoy no viene una. ¡Vienen seis!", "bubble": "¡SEIS!", "react": ["paco"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que nos ATACA la frutería!!", "bubble": "¡AL ATAQUE!", "react": ["carmen", "paco"]},
+    {"who": "narrador", "text": "Arriba, don Hilario se sopla los dedos. Abajo, doña Pilar apunta en una libreta."},
+    {"who": "carmen", "to": "mari", "text": "¡Están jugando a los bolos! Con naranjas. Y botellas de leche vacías.", "bubble": "¡A LOS BOLOS!", "react": ["mari", "paco"]},
+    {"who": "mari", "to": "carmen", "text": "Espera. En los bolos hay diez. Y ahí abajo solo veo nueve botellas.", "bubble": "¡NUEVE!"},
+    {"who": "carmen", "to": "paco", "text": "Paco... ¿tú dónde has dicho que duermes?", "react": ["paco"]},
+    {"who": "paco", "to": "carmen", "text": "Anda. Y yo pensando que las miguitas me las ponían por cariño.", "bubble": "¡SOY EL DIEZ!", "react": ["carmen", "mari"]}
+  ],
+  "outro": "¿Paco debería cobrar por partida?"
+}
