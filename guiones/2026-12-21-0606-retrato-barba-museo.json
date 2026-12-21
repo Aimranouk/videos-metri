@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Al señor del CUADRO le crece la BARBA… cada noche un poco más 🖼️",
+  "group": "Museo del Pueblo · Vigilantes 🖼️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nico", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Olga", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Evaristo", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "En el museo del pueblo, a un retrato le está creciendo la barba."},
+    {"who": "Nico", "text": "Os lo juro. El lunes, afeitado. Hoy parece un náufrago."},
+    {"who": "Olga", "text": "Nico, es un cuadro. Lleva doscientos años con la misma cara."},
+    {"who": "Evaristo", "text": "¿Y la barba qué tal? ¿Le favorece?"},
+    {"who": "Nico", "text": "Evaristo, no es broma. Anoche tenía migas en el bigote.", "react": ["Olga"]},
+    {"who": "Nico", "mode": "shout", "text": "¡¡Me acaba de SALUDAR con la mano!!", "react": ["Olga", "Evaristo"]},
+    {"who": "Nico", "mode": "deleted", "text": "Le he devuelto el saludo. Por educación. Estoy temblando."},
+    {"who": "narrador", "text": "Olga abre el registro del museo. Y se queda blanca."},
+    {"who": "Olga", "text": "Nico... ese cuadro está en el taller desde octubre. Ahí solo quedó el hueco."},
+    {"who": "Nico", "text": "¿Y entonces quién es el señor del marco?"},
+    {"who": "Evaristo", "text": "Yo, hijo. Es la ventanilla de mi garita. Llevo un mes saludándote."},
+    {"who": "Olga", "text": "Pues no te afeites. Eres lo más visitado del museo."}
+  ],
+  "outro": "¿Tú le habrías devuelto el saludo?"
+}
