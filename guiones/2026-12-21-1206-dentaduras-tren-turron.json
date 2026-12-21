@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Cada viernes aparece una DENTADURA en el mismo tren… y hoy hay 20 🦷",
+  "group": "Estación · Objetos Perdidos 🧳",
+  "theme": "chicle",
+  "members": [
+    {"name": "Maribel", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Cosme", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cada viernes, alguien se deja una dentadura en el mismo tren."},
+    {"who": "Maribel", "text": "La primera semana, una. La segunda, cinco. Y nadie las reclama."},
+    {"who": "Dani", "text": "Eso es una mafia. Un ladrón de dentaduras. Clarísimo.", "react": ["Maribel"]},
+    {"who": "Cosme", "text": "Yo soy el revisor y no he visto nada raro."},
+    {"who": "Maribel", "text": "Pues acaba de llegar la bolsa de hoy. Y pesa."},
+    {"who": "Dani", "mode": "shout", "text": "¡¡Hay VEINTE dentaduras y una está MORDIENDO algo!!", "react": ["Maribel", "Cosme"]},
+    {"who": "narrador", "text": "Maribel se pone los guantes. Y tira."},
+    {"who": "Maribel", "text": "Es turrón. Turrón del duro. Están todas pegadas a un trozo."},
+    {"who": "Dani", "text": "Cosme... ¿tú no repartías turrón casero en el vagón?"},
+    {"who": "Cosme", "mode": "deleted", "text": "Es receta de mi mujer. Lleva un poquito de cemento."},
+    {"who": "Maribel", "text": "¡Cosme! ¿Y por qué no avisaste a nadie?"},
+    {"who": "Cosme", "text": "Porque la número veinte es la mía. ¿Por qué crees que no mando audios?"}
+  ],
+  "outro": "¿Turrón duro o turrón blando?"
+}
