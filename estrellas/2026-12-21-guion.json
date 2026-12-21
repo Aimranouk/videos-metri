@@ -1,0 +1,24 @@
+{
+  "title": "¡El GORDO sale cada año con una DISTINTA!",
+  "slug": "bombo",
+  "voces": { "pili": "chica", "quince": "abuela", "cero": "chico", "trece": "mujer", "gordo": "hombre", "nina": "bicho", "manolo": "abuelo", "conchi": "mujer" },
+  "start": 0.1,
+  "cola": 0.95,
+  "lines": [
+    { "who": "pili", "mode": "shout", "text": "¡¡El Gordo sale cada año con una DISTINTA!!", "gap": 0.12 },
+    { "who": "narrador", "text": "Noche antes del sorteo. Dentro del bombo, las bolas cotillean.", "gap": 0.12 },
+    { "who": "quince", "text": "El año pasado salió con la cuarenta mil. Y al día siguiente… ni un mensaje.", "gap": 0.12 },
+    { "who": "cero", "text": "A mí me dijo que soy un cero a la izquierda.", "gap": 0.12 },
+    { "who": "pili", "text": "¿Y mañana con quién sale?", "gap": 0.45 },
+    { "who": "trece", "mode": "whisper", "text": "Conmigo.", "gap": 0.25 },
+    { "who": "quince", "mode": "shout", "text": "¡¡¿Con la TRECE?!! ¡¡Si es gafe!!", "gap": 0.15 },
+    { "who": "trece", "text": "Lleva veinte años pidiéndomelo. Y mañana… le digo que sí.", "gap": 0.2 },
+    { "who": "narrador", "text": "Nueve de la mañana. El bombo gira.", "gap": 0.5 },
+    { "who": "gordo", "text": "Trece… ¿sales conmigo?", "gap": 0.25 },
+    { "who": "nina", "mode": "shout", "text": "¡¡Trece mil treceee!! ¡¡El Gordooo!!", "gap": 0.3 },
+    { "who": "narrador", "text": "Manolo jugó ese número veinte años seguidos.", "gap": 0.15 },
+    { "who": "manolo", "text": "Y este año lo he cambiado… porque daba mala suerte.", "gap": 0.4 },
+    { "who": "conchi", "text": "Pues yo no lo cambié, Manolo. Y mañana… yo también salgo con otro.", "gap": 0.3 },
+    { "who": "narrador", "text": "¿Tú lo compartirías con él?" }
+  ]
+}

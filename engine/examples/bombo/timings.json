@@ -1,0 +1,113 @@
+{
+ "duration": 40.01,
+ "lines": [
+  {
+   "who": "pili",
+   "mode": "shout",
+   "text": "¡¡El Gordo sale cada año con una DISTINTA!!",
+   "gap": 0.12,
+   "at": 0.1,
+   "dur": 2.261
+  },
+  {
+   "who": "narrador",
+   "text": "Noche antes del sorteo. Dentro del bombo, las bolas cotillean.",
+   "gap": 0.12,
+   "at": 2.481,
+   "dur": 3.528
+  },
+  {
+   "who": "quince",
+   "text": "El año pasado salió con la cuarenta mil. Y al día siguiente… ni un mensaje.",
+   "gap": 0.12,
+   "at": 6.129,
+   "dur": 4.506
+  },
+  {
+   "who": "cero",
+   "text": "A mí me dijo que soy un cero a la izquierda.",
+   "gap": 0.12,
+   "at": 10.756,
+   "dur": 2.188
+  },
+  {
+   "who": "pili",
+   "text": "¿Y mañana con quién sale?",
+   "gap": 0.45,
+   "at": 13.063,
+   "dur": 1.415
+  },
+  {
+   "who": "trece",
+   "mode": "whisper",
+   "text": "Conmigo.",
+   "gap": 0.25,
+   "at": 14.928,
+   "dur": 0.633
+  },
+  {
+   "who": "quince",
+   "mode": "shout",
+   "text": "¡¡¿Con la TRECE?!! ¡¡Si es gafe!!",
+   "gap": 0.15,
+   "at": 15.811,
+   "dur": 1.586
+  },
+  {
+   "who": "trece",
+   "text": "Lleva veinte años pidiéndomelo. Y mañana… le digo que sí.",
+   "gap": 0.2,
+   "at": 17.547,
+   "dur": 3.264
+  },
+  {
+   "who": "narrador",
+   "text": "Nueve de la mañana. El bombo gira.",
+   "gap": 0.5,
+   "at": 21.011,
+   "dur": 1.92
+  },
+  {
+   "who": "gordo",
+   "text": "Trece… ¿sales conmigo?",
+   "gap": 0.25,
+   "at": 23.431,
+   "dur": 1.515
+  },
+  {
+   "who": "nina",
+   "mode": "shout",
+   "text": "¡¡Trece mil treceee!! ¡¡El Gordooo!!",
+   "gap": 0.3,
+   "at": 25.195,
+   "dur": 1.574
+  },
+  {
+   "who": "narrador",
+   "text": "Manolo jugó ese número veinte años seguidos.",
+   "gap": 0.15,
+   "at": 27.07,
+   "dur": 2.602
+  },
+  {
+   "who": "manolo",
+   "text": "Y este año lo he cambiado… porque daba mala suerte.",
+   "gap": 0.4,
+   "at": 29.822,
+   "dur": 3.134
+  },
+  {
+   "who": "conchi",
+   "text": "Pues yo no lo cambié, Manolo. Y mañana… yo también salgo con otro.",
+   "gap": 0.3,
+   "at": 33.355,
+   "dur": 3.582
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú lo compartirías con él?",
+   "at": 37.237,
+   "dur": 1.621
+  }
+ ]
+}

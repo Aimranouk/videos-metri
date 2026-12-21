@@ -151,4 +151,8 @@ export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
     const { CepilloScene } = await import('./cepillo/main');
     return canvas => new CepilloScene(canvas);
   },
+  bombo: async () => {
+    const { BomboScene } = await import('./bombo/main');
+    return canvas => new BomboScene(canvas);
+  },
 };
