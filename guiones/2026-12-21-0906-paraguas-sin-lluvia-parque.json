@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Abre un PARAGUAS en el parque cada noche… y NO llueve ☂️",
+  "mood": "noche",
+  "barrio": "el-parque",
+  "cast": ["carmen", "lola", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, Elvira abre un paraguas en el parque. Y lleva un mes sin llover."},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Lola... caso abierto. Primera pista: siempre a las diez en punto.", "bubble": "¡PISTA UNO!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "text": "¿Y la segunda?"},
+    {"who": "carmen", "to": "lola", "text": "Llega un señor con sombrero. Y se mete debajo sin saludar.", "bubble": "¡UN SEÑOR!", "react": ["lola", "pepe"]},
+    {"who": "lola", "to": "carmen", "text": "Paraguas, sombrero, silencio... Carmen, eso es una contraseña."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que Elvira es ESPÍA y el banco es su oficina!!", "bubble": "¡ESPÍA!", "react": ["carmen", "pepe"]},
+    {"who": "narrador", "text": "Carmen baja a la farola, pone la oreja y vuelve con los ojos llorosos."},
+    {"who": "carmen", "to": "lola", "text": "Es su marido. Se conocieron en ese banco hace cincuenta años, bajo la lluvia.", "bubble": "¡SU MARIDO!", "react": ["lola"]},
+    {"who": "carmen", "to": "lola", "text": "Y este mes vienen cada noche, esperando a que llueva otra vez."},
+    {"who": "lola", "to": "carmen", "text": "Ay, qué bonito. ¿Y ha llovido?"},
+    {"who": "carmen", "to": "pepe", "text": "Anoche cayeron tres gotas. Se dieron un beso y todo.", "bubble": "¡UN BESO!", "react": ["lola"]},
+    {"who": "pepe", "text": "Eh... no era lluvia. Es que me sentó fatal la pizza."}
+  ],
+  "outro": "¿Se lo decimos a Elvira o nos callamos?"
+}
