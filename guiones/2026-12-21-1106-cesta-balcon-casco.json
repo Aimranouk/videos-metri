@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Baja una CESTA vacía por el balcón… y sube LLENA 🧺",
+  "mood": "atardecer",
+  "barrio": "casco-antiguo",
+  "cast": ["paco", "mari", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, Basilio baja una cesta vacía por el balcón. Y sube llena."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... hoy ha subido con lentejas. Calentitas.", "bubble": "¡LENTEJAS!", "react": ["mari"]},
+    {"who": "mari", "to": "toni", "text": "Toni, que a Basilio le cocina una mujer. En secreto.", "bubble": "¡EN SECRETO!", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "text": "Paco, que Basilio tiene novia. Y vive en el segundo.", "bubble": "¡NOVIA!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "¡Pero si en el segundo vive Petra! ¡Y está casada con Evaristo!"},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que Petra le pone los cuernos a Evaristo con LENTEJAS!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "toni"]},
+    {"who": "narrador", "text": "Baja la cesta. Se abre la ventana del segundo. Y asoma... Evaristo."},
+    {"who": "paco", "to": "mari", "text": "¡Está vaciando su plato! No soporta cómo cocina Petra.", "bubble": "¡SU PLATO!", "react": ["mari", "toni"]},
+    {"who": "mari", "to": "toni", "text": "¿Y Basilio se come todo eso?"},
+    {"who": "toni", "to": "mari", "text": "Qué va. Se lo vende al bar de abajo. Es el plato del día.", "bubble": "¡LO VENDE!", "react": ["paco"]},
+    {"who": "paco", "to": "toni", "text": "¿Y Evaristo dónde cena, entonces?"},
+    {"who": "toni", "text": "En el bar. Y siempre repite. Dice que a ver si aprende Petra."}
+  ],
+  "outro": "¿Se lo contamos a Petra o a Evaristo?"
+}
