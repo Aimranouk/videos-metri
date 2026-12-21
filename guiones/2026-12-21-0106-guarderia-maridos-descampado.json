@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Cuatro abuelos, una furgoneta y el DESCAMPADO… a las 6 de la mañana 🚐",
+  "mood": "manana",
+  "barrio": "el-descampado",
+  "cast": ["lola", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Seis de la mañana. Una furgoneta blanca aparca en el descampado. Cuarto día seguido."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Lola... bajan cuatro abuelos. Con gafas de sol. A las seis.", "bubble": "¡GAFAS!", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "text": "Gafas de sol de noche. Eso es que no quieren que les reconozcan."},
+    {"who": "carmen", "mode": "whisper", "text": "Y el conductor les ha dicho: «Hasta la una, aquí no os busca nadie».", "bubble": "¡NADIE!", "react": ["rosi", "lola"]},
+    {"who": "rosi", "text": "Me acerco. Gafas rojas puestas. Modo detective."},
+    {"who": "rosi", "text": "Les ha quitado los móviles. Y le ha dado un sobre a cada uno."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que los abuelos del barrio están metidos en una banda secreta!!", "bubble": "¡UNA BANDA!", "react": ["rosi", "lola"]},
+    {"who": "narrador", "text": "Entonces llega un coche. Bajan cuatro señoras. Y le dan dinero al conductor."},
+    {"who": "lola", "text": "Le pagan ellas. Diez euros por abuelo.", "bubble": "¡¿PAGAN?!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "text": "Es una guardería. De maridos. Los dejan aquí hasta la hora de comer."},
+    {"who": "lola", "text": "Y en los sobres, un bocadillo y un crucigrama. Para que no molesten."},
+    {"who": "carmen", "text": "Oye... ¿y aceptan palomos? Lo digo por Paco."}
+  ],
+  "outro": "¿A quién apuntarías tú a la guardería de maridos?"
+}
