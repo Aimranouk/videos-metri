@@ -1,162 +1,133 @@
 {
- "title": "Un HUEVO gigante cuesta MIL EUROS… y le pone una MANTITA 🥚",
+ "title": "El quiosquero pone «SE TRASPASA»… y debajo, «MI CORAZÓN» 💘",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "rosi",
+  "lola"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En este mercado hay un huevo gigante. Cuesta mil euros. Y no se vende.",
+   "text": "El quiosco de la calle mayor tiene un cartel nuevo. Y el barrio no duerme.",
    "at": 0.35,
-   "dur": 3.605
+   "dur": 3.925
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... la huevera lo arropa cada tarde. Con una mantita.",
-   "at": 4.485,
-   "dur": 2.617,
-   "to": "lola",
+   "text": "Rosi... pone «Se traspasa». Benito se va del barrio.",
+   "at": 4.805,
+   "dur": 2.619,
+   "to": "rosi",
    "bubble": {
-    "text": "¡MANTITA!",
-    "over": "lola"
+    "text": "¡SE VA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¿Benito? Si ese quiosco tiene más años que la farola.",
+   "at": 7.604,
+   "dur": 2.717,
+   "to": "toni"
   },
   {
    "who": "lola",
-   "mode": "normal",
-   "text": "¿Mil euros? Eso es de avestruz. Pero de avestruz con estudios.",
-   "at": 7.283,
-   "dur": 3.023,
-   "to": "mari",
-   "bubble": {
-    "text": "¡MIL EUROS!",
-    "over": "mari"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pues ayer se movió. Yo lo vi. Y casi pongo uno del susto.",
-   "at": 10.486,
-   "dur": 3.124,
-   "to": "lola",
-   "bubble": {
-    "text": "¡SE MOVIÓ!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
    "mode": "whisper",
-   "text": "Y hoy, por debajo de la mantita... ha salido un gruñido.",
-   "at": 14.14,
-   "dur": 2.729,
-   "to": "paco",
+   "text": "Pues debajo, en pequeñito, pone otra cosa. «Mi corazón».",
+   "at": 10.851,
+   "dur": 2.973,
+   "to": "rosi",
    "bubble": {
-    "text": "¡GRRR!",
-    "over": "paco"
+    "text": "¡AMOR!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "paco"
+    "toni",
+    "rosi"
    ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Y la de la mercería ha cerrado hoy. Con una nota: «Me voy con quien yo sé».",
+   "at": 14.004,
+   "dur": 3.847,
+   "to": "lola"
   },
   {
    "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que ahí dentro va a nacer un DINOSAURIO!!",
-   "at": 17.199,
-   "dur": 1.996,
+   "text": "¡¡Que se FUGAN juntos en la moto del butanero!!",
+   "at": 18.181,
+   "dur": 2.265,
    "bubble": {
-    "text": "¡DINOSAURIO!",
+    "text": "¡SE FUGAN!",
     "over": "lola"
    },
    "react": [
-    "mari",
-    "paco"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Una clienta le da dos golpecitos al huevo. Y el huevo dice: «Adelante».",
-   "at": 19.375,
-   "dur": 3.819
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¡No es un huevo! ¡Es la calva de su marido!",
-   "at": 23.374,
-   "dur": 1.975,
-   "to": "lola",
-   "bubble": {
-    "text": "¡LA CALVA!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "paco"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Se echa la siesta entre las cajas. Y el precio es para que nadie lo toque.",
-   "at": 25.529,
-   "dur": 3.592,
-   "to": "paco"
+   "text": "A las ocho, Benito sale con una maleta. Y la mercera le espera con dos cascos.",
+   "at": 20.626,
+   "dur": 4.301
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Ay, qué bonito. O sea, que no lo vendería por nada del mundo.",
-   "at": 29.301,
-   "dur": 3.147,
-   "to": "mari",
-   "react": [
-    "paco"
-   ]
+   "text": "Esperad... que al cartel se le ha caído un trozo. Aquí sigue.",
+   "at": 25.107,
+   "dur": 2.873,
+   "to": "toni"
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Eso era ayer. Hoy ha venido el cuñado... y ha puesto «media docena, dos euros».",
-   "at": 32.628,
-   "dur": 3.623,
-   "to": "lola",
+   "text": "«Se traspasa por jubilación. Gratis. A mi corazón: la paloma de las gafas de sol».",
+   "at": 28.161,
+   "dur": 4.493
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "¿Yo? ¿Un quiosco? Si yo solo venía a robarle las migas del bocadillo.",
+   "at": 32.834,
+   "dur": 3.596
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Bueno. Primera decisión de empresa: el periódico, a dos migas.",
+   "at": 36.61,
+   "dur": 3.219,
    "bubble": {
-    "text": "¡OFERTA!",
-    "over": "lola"
+    "text": "¡JEFE!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "paco"
+    "rosi",
+    "lola"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú a qué precio pondrías a tu pareja?",
-  "at": 36.63
+  "text": "¿Le dejarías tu negocio a quien te roba el bocadillo?",
+  "at": 40.209
  },
- "duration": 40.03
+ "duration": 44.29
 }
