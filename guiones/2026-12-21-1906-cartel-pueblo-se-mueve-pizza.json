@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El CARTEL del pueblo se MUEVE cada noche… y nadie lo toca 🪧",
+  "mood": "manana",
+  "barrio": "pueblo-blanco",
+  "cast": ["pepe", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "El cartel de este pueblo se mueve cada noche. Diez metros. Él solito."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni... ayer estaba en el olivo. Y hoy, pasado el puente.", "bubble": "¡SE MUEVE!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Normal. Con lo que ha subido el alquiler, se muda hasta el pueblo.", "bubble": "¡SE MUDA!"},
+    {"who": "pepe", "to": "toni", "text": "Pues yo he visto huellas. De zapatillas de andar por casa.", "bubble": "¡HUELLAS!", "react": ["toni", "rosi"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que nos están ROBANDO el pueblo a trocitos!!", "bubble": "¡LADRONES!", "react": ["rosi", "pepe"]},
+    {"who": "narrador", "text": "Esa noche vigilan. Y aparece doña Casilda, en bata, con el cartel al hombro."},
+    {"who": "rosi", "to": "toni", "text": "¡Claro! Su casa está fuera del pueblo. ¡Y la pizza solo la llevan dentro!", "bubble": "¡LA PIZZA!", "react": ["toni", "pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "O sea, que ha movido un pueblo entero... por una cuatro quesos."},
+    {"who": "rosi", "to": "pepe", "text": "Y anoche, por fin, le llegó. Calentita.", "bubble": "¡CALENTITA!"},
+    {"who": "toni", "to": "rosi", "text": "Qué bonito. Entonces ya dejará el cartel quieto, ¿no?", "react": ["pepe"]},
+    {"who": "rosi", "to": "toni", "text": "Qué va. Hoy le apetece marisco... y la playa está a noventa kilómetros.", "bubble": "¡MARISCO!", "react": ["toni", "pepe"]}
+  ],
+  "outro": "¿Tú qué moverías por una pizza?"
+}
