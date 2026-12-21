@@ -1,5 +1,5 @@
 {
- "title": "Todos SUSPENDEN con el mismo examinador… menos Paquita, de 74 🚗",
+ "title": "Entra SOLO al cine cada martes… y sale con una señora DISTINTA 🎬",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. En el grupo de la autoescuela alguien ha hecho cuentas.",
+   "text": "Don Matías entra solo al cine cada martes. Y sale con una señora distinta.",
    "at": 0.35,
-   "dur": 3.499
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Once suspensos seguidos. Todos con el mismo examinador. Todos.",
-   "at": 4.579,
-   "dur": 3.346
+   "dur": 4.416
   },
   {
    "who": "Iván",
    "mode": "normal",
-   "text": "Menos Paquita. Teórico aprobado a la primera. Con setenta y cuatro años.",
-   "at": 8.655,
-   "dur": 3.847,
+   "text": "Hoy, una pelirroja. La semana pasada, una rubia.",
+   "at": 5.496,
+   "dur": 2.782
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "¿Y la morena del flequillo? ¡Si iban de la mano!",
+   "at": 9.008,
+   "dur": 2.209,
    "react": [
-    "Nerea"
+    "Iván"
    ]
   },
   {
-   "who": "Nerea",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "La he seguido. Le lleva un táper en cada examen.",
-   "at": 13.232,
-   "dur": 2.504
+   "text": "Dejadle, que solo viene a ver la película.",
+   "at": 11.948,
+   "dur": 2.5
   },
   {
    "who": "Iván",
    "mode": "normal",
-   "text": "¿Un táper? Eso es soborno con croquetas. Clarísimo.",
-   "at": 16.466,
-   "dur": 2.614
+   "text": "Paqui, que está CASADO. Con Angelines.",
+   "at": 15.178,
+   "dur": 2.019
   },
   {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Y hay más. Cada tarde lo recoge en su coche. Ella conduce.",
-   "at": 19.81,
-   "dur": 2.99
-  },
-  {
-   "who": "Iván",
+   "who": "Nuria",
    "mode": "shout",
-   "text": "¡¡El examinador se sube al coche de Paquita todos los días!!",
-   "at": 23.68,
-   "dur": 2.927,
+   "text": "¡¡Cinco martes y cinco NOVIAS!!",
+   "at": 18.077,
+   "dur": 1.678,
    "react": [
-    "Nerea"
+    "Iván",
+    "Paqui"
    ]
+  },
+  {
+   "who": "Paqui",
+   "mode": "deleted",
+   "text": "Cuatro. La del flequillo repitió.",
+   "at": 20.485,
+   "dur": 2.054
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces Paquita, que estaba en línea, empieza a escribir.",
-   "at": 26.787,
-   "dur": 3.221
-  },
-  {
-   "who": "Paquita",
-   "mode": "normal",
-   "text": "Criaturas, es mi hijo. Lo llevo a casa porque no tiene coche.",
-   "at": 30.738,
-   "dur": 3.658
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "¿Tu hijo es examinador y no tiene coche?",
-   "at": 35.126,
-   "dur": 2.206
-  },
-  {
-   "who": "Paquita",
-   "mode": "normal",
-   "text": "Ha suspendido el carnet cuatro veces. Por eso es tan duro.",
-   "at": 38.062,
-   "dur": 3.311
-  },
-  {
-   "who": "Paquita",
-   "mode": "deleted",
-   "text": "Y las croquetas son para que me apruebe a mí también el práctico.",
-   "at": 42.103,
-   "dur": 3.533
+   "text": "Iván revisa la cámara de la salida de emergencia.",
+   "at": 22.719,
+   "dur": 2.893
   },
   {
    "who": "Iván",
    "mode": "normal",
-   "text": "Pues el martes me presento con lentejas. A ver qué pasa.",
-   "at": 46.366,
-   "dur": 3.127
+   "text": "El mismo bolso... ¡Son todas Angelines!",
+   "at": 26.342,
+   "dur": 2.115,
+   "react": [
+    "Nuria"
+   ]
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "¿Se cuela para no pagar seis euros?",
+   "at": 29.187,
+   "dur": 1.936
+  },
+  {
+   "who": "Iván",
+   "mode": "normal",
+   "text": "¿Y quién le abre la puerta?",
+   "at": 31.853,
+   "dur": 1.437
+  },
+  {
+   "who": "Paqui",
+   "mode": "normal",
+   "text": "Yo. Y las pelucas también se las vendo yo. A cuarenta euros.",
+   "at": 34.02,
+   "dur": 3.526
   }
  ],
  "outro": {
-  "text": "¿Cuántas veces suspendiste tú el carnet?",
-  "at": 49.873
+  "text": "¿Quién sale ganando: Angelines o Paqui?",
+  "at": 37.926
  },
- "duration": 53.3,
- "group": "Autoescuela La Glorieta · Teórico 🚦",
+ "duration": 41.43,
+ "group": "Cine Lucero · Taquilla 🍿",
  "theme": "menta",
  "members": [
   {
-   "name": "Nerea",
-   "color": "#7048e8",
-   "voz": "chica"
-  },
-  {
    "name": "Iván",
-   "color": "#0b7285",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Paquita",
-   "color": "#c2255c",
+   "name": "Nuria",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Paqui",
+   "color": "#b5651d",
    "voz": "abuela"
   }
  ]
