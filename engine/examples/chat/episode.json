@@ -1,5 +1,5 @@
 {
- "title": "Prueba el MISMO colchón cada tarde… y hoy ha traído PIJAMA 🛏️",
+ "title": "La abuela compra 40 KILOS de harina cada semana… y no hace pan 🥖",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,104 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un señor prueba el mismo colchón cada tarde. Hoy ha traído pijama.",
+   "text": "Grupo de la familia, 22:14. Llega un ticket del súper que nadie esperaba.",
    "at": 0.35,
-   "dur": 3.755
+   "dur": 4.8
   },
   {
-   "who": "Vero",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Ya está aquí el del bigote. Con antifaz.",
-   "at": 4.835,
-   "dur": 2.047
+   "text": "¿Por qué la abuela ha pedido CUARENTA kilos de harina? Otra vez.",
+   "at": 5.88,
+   "dur": 3.157
   },
   {
-   "who": "Ramón",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "¡Si lleva veinte días «pensándoselo»!",
-   "at": 7.612,
-   "dur": 2.166
+   "text": "Será para magdalenas. Muchas magdalenas.",
+   "at": 9.767,
+   "dur": 2.449
   },
   {
-   "who": "Vero",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Pues hoy trae zapatillas… y despertador.",
-   "at": 10.508,
-   "dur": 2.168,
+   "text": "Óscar, lleva así tres meses. Son quinientos kilos.",
+   "at": 12.947,
+   "dur": 2.816,
    "react": [
-    "Ramón"
+    "Óscar"
    ]
   },
   {
-   "who": "Vero",
-   "mode": "shout",
-   "text": "¡¡Me ha pedido que baje la persiana!!",
-   "at": 13.556,
-   "dur": 1.661,
-   "react": [
-    "Ramón"
-   ]
-  },
-  {
-   "who": "Vero",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Espera… ¡es el dueño de la tienda de enfrente!",
-   "at": 15.947,
-   "dur": 2.338,
-   "react": [
-    "Ramón"
-   ]
+   "text": "El vecino dice que sale del garaje con la cara blanca.",
+   "at": 16.493,
+   "dur": 3.026
   },
   {
-   "who": "Ramón",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "¿Vende colchones y duerme en los nuestros?",
-   "at": 19.016,
-   "dur": 2.475
+   "text": "Y anoche se oían martillazos. Y ella cantando ópera.",
+   "at": 20.248,
+   "dur": 3.072
   },
   {
-   "who": "Doña Elvira (jefa)",
+   "who": "Óscar",
    "mode": "deleted",
-   "text": "Dejadle. Yo duermo en los suyos.",
-   "at": 22.22,
-   "dur": 1.884
+   "text": "¿Y si está tapando un túnel secreto?",
+   "at": 24.05,
+   "dur": 2.149
   },
   {
-   "who": "Ramón",
-   "mode": "normal",
-   "text": "Jefa… lo hemos leído.",
-   "at": 24.834,
-   "dur": 1.419
+   "who": "Nuria",
+   "mode": "shout",
+   "text": "¡¿Está construyendo algo GIGANTE en el garaje?!",
+   "at": 27.079,
+   "dur": 2.428,
+   "react": [
+    "Óscar"
+   ]
   },
   {
-   "who": "Doña Elvira (jefa)",
+   "who": "Abuela Remedios",
    "mode": "normal",
-   "text": "Pues no gritéis, que son las cuatro y me despertáis.",
-   "at": 26.983,
-   "dur": 2.915
+   "text": "Hola, hijos. Es papel maché. Harina y agua.",
+   "at": 30.237,
+   "dur": 2.533
+  },
+  {
+   "who": "Abuela Remedios",
+   "mode": "normal",
+   "text": "Es tu cara, Óscar. Tres metros. Para la carroza de carnaval.",
+   "at": 33.5,
+   "dur": 3.474,
+   "react": [
+    "Óscar",
+    "Nuria"
+   ]
+  },
+  {
+   "who": "Óscar",
+   "mode": "normal",
+   "text": "¿Y por qué MI cara?",
+   "at": 37.704,
+   "dur": 1.323
+  },
+  {
+   "who": "Abuela Remedios",
+   "mode": "normal",
+   "text": "Porque ganaste la votación del barrio, hijo. Categoría: cabezudos.",
+   "at": 39.757,
+   "dur": 3.841
   }
  ],
  "outro": {
-  "text": "¿Tú te echarías la siesta en una tienda?",
-  "at": 30.277
+  "text": "¿Óscar debería ir a ver su cabeza gigante?",
+  "at": 43.978
  },
- "duration": 33.72,
- "group": "Tienda de Colchones · Turnos 🛏️",
- "theme": "menta",
+ "duration": 47.61,
+ "group": "Familia Ortega 🏡",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Vero",
+   "name": "Nuria",
    "color": "#e0457a",
-   "voz": "chica"
+   "voz": "mujer"
   },
   {
-   "name": "Ramón",
+   "name": "Óscar",
    "color": "#2d7be0",
    "voz": "hombre"
   },
   {
-   "name": "Doña Elvira (jefa)",
-   "color": "#8a4fd0",
+   "name": "Abuela Remedios",
+   "color": "#1f8f6a",
    "voz": "abuela"
   }
  ]
