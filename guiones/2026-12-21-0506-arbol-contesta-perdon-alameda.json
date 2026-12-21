@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Le pide PERDÓN a un árbol cada tarde… y el árbol CONTESTA 🌳",
+  "mood": "atardecer",
+  "barrio": "la-alameda",
+  "cast": ["paco", "lola", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, Eusebio le pide perdón a un árbol. Y hoy el árbol ha contestado."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... se arrodilla y le dice: «Vuelve a casa, por favor».", "bubble": "¿VUELVE?", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "¿A un pino? Este hombre se ha enamorado de un pino.", "bubble": "¡DE UN PINO!"},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Pues ayer le trajo lentejas. Y el plato volvió vacío.", "bubble": "¡VACÍO!", "react": ["paco", "lola"]},
+    {"who": "lola", "text": "Y yo he oído al árbol. Le ha dicho: «Les falta sal»."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que el pino está vivo y encima se queja de la comida!!", "bubble": "¡ESTÁ VIVO!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Carmen se limpia las gafas. Y sube hasta la copa."},
+    {"who": "carmen", "text": "Chicos... aquí arriba está Milagros. Su mujer. Con manta, radio y zapatillas.", "bubble": "¡MILAGROS!", "react": ["paco", "lola"]},
+    {"who": "carmen", "text": "Subió el lunes a rescatar al gato. Y vio lo bien que se estaba."},
+    {"who": "lola", "text": "¿Y el gato?"},
+    {"who": "carmen", "text": "El gato bajó el martes. Ahora es él quien ronca con Eusebio."},
+    {"who": "paco", "text": "Un momento. ¡Ese pino es mi casa! Con razón ayer me cobró el alquiler.", "bubble": "¡MI CASA!"}
+  ],
+  "outro": "¿Tú bajarías del árbol o pedirías más lentejas?"
+}
