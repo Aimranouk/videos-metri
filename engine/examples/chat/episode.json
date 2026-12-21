@@ -1,5 +1,5 @@
 {
- "title": "La abuela compra 40 KILOS de harina cada semana… y no hace pan 🥖",
+ "title": "Entra a la SAUNA con una maleta cada día… y nunca suda 🧳",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo de la familia, 22:14. Llega un ticket del súper que nadie esperaba.",
+   "text": "Nadie la ha visto entrenar nunca. Y hoy recepción abre una investigación.",
    "at": 0.35,
-   "dur": 4.8
+   "dur": 4.006
   },
   {
-   "who": "Nuria",
+   "who": "Iker",
    "mode": "normal",
-   "text": "¿Por qué la abuela ha pedido CUARENTA kilos de harina? Otra vez.",
-   "at": 5.88,
-   "dur": 3.157
+   "text": "La señora Pilar ha vuelto a entrar en la sauna. Con la maleta.",
+   "at": 5.086,
+   "dur": 3.191
   },
   {
-   "who": "Óscar",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "Será para magdalenas. Muchas magdalenas.",
-   "at": 9.767,
-   "dur": 2.449
+   "text": "¿Otra vez? Lleva tres horas ahí dentro y sale peinadísima.",
+   "at": 9.007,
+   "dur": 3.107
   },
   {
-   "who": "Nuria",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Óscar, lleva así tres meses. Son quinientos kilos.",
-   "at": 12.947,
-   "dur": 2.816,
+   "text": "Y la maleta sale el doble de pesada. Lo he medido.",
+   "at": 12.844,
+   "dur": 2.653,
    "react": [
-    "Óscar"
+    "Sonia"
    ]
   },
   {
-   "who": "Óscar",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "El vecino dice que sale del garaje con la cara blanca.",
-   "at": 16.493,
-   "dur": 3.026
+   "text": "Faltan doce toallas, dos secadores y una silla giratoria.",
+   "at": 16.227,
+   "dur": 3.197
   },
   {
-   "who": "Nuria",
-   "mode": "normal",
-   "text": "Y anoche se oían martillazos. Y ella cantando ópera.",
-   "at": 20.248,
-   "dur": 3.072
-  },
-  {
-   "who": "Óscar",
+   "who": "Iker",
    "mode": "deleted",
-   "text": "¿Y si está tapando un túnel secreto?",
-   "at": 24.05,
-   "dur": 2.149
+   "text": "Yo creo que vive ahí dentro.",
+   "at": 20.154,
+   "dur": 1.606
   },
   {
-   "who": "Nuria",
+   "who": "Sonia",
    "mode": "shout",
-   "text": "¡¿Está construyendo algo GIGANTE en el garaje?!",
-   "at": 27.079,
-   "dur": 2.428,
+   "text": "¡¡Se está llevando el gimnasio a trozos en esa maleta!!",
+   "at": 22.64,
+   "dur": 2.61,
    "react": [
-    "Óscar"
+    "Iker"
    ]
   },
   {
-   "who": "Abuela Remedios",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Hola, hijos. Es papel maché. Harina y agua.",
-   "at": 30.237,
-   "dur": 2.533
+   "text": "He pegado la oreja a la puerta. Se oyen tijeras. Y cola.",
+   "at": 25.98,
+   "dur": 3.012
   },
   {
-   "who": "Abuela Remedios",
+   "who": "Maribel (jefa)",
    "mode": "normal",
-   "text": "Es tu cara, Óscar. Tres metros. Para la carroza de carnaval.",
-   "at": 33.5,
-   "dur": 3.474,
+   "text": "Chicos, dejadla. Ha montado una peluquería en la sauna.",
+   "at": 29.722,
+   "dur": 2.965
+  },
+  {
+   "who": "Sonia",
+   "mode": "normal",
+   "text": "¿¡Y tú cómo lo sabes, Maribel!?",
+   "at": 33.417,
+   "dur": 1.581,
    "react": [
-    "Óscar",
-    "Nuria"
+    "Iker"
    ]
   },
   {
-   "who": "Óscar",
+   "who": "Maribel (jefa)",
    "mode": "normal",
-   "text": "¿Y por qué MI cara?",
-   "at": 37.704,
-   "dur": 1.323
-  },
-  {
-   "who": "Abuela Remedios",
-   "mode": "normal",
-   "text": "Porque ganaste la votación del barrio, hijo. Categoría: cabezudos.",
-   "at": 39.757,
-   "dur": 3.841
+   "text": "Porque soy su mejor clienta. Mechas y vapor gratis. Lista de espera: tres meses.",
+   "at": 35.728,
+   "dur": 4.587
   }
  ],
  "outro": {
-  "text": "¿Óscar debería ir a ver su cabeza gigante?",
-  "at": 43.978
+  "text": "¿Te cortarías el pelo en la sauna del gimnasio?",
+  "at": 40.695
  },
- "duration": 47.61,
- "group": "Familia Ortega 🏡",
- "theme": "chicle",
+ "duration": 44.52,
+ "group": "Gimnasio Titán · Recepción 🏋️",
+ "theme": "menta",
  "members": [
   {
-   "name": "Nuria",
-   "color": "#e0457a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Óscar",
+   "name": "Iker",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "chico"
   },
   {
-   "name": "Abuela Remedios",
+   "name": "Sonia",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Maribel (jefa)",
    "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "mujer"
   }
  ]
 }
