@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un HUEVO gigante cuesta MIL EUROS… y le pone una MANTITA 🥚",
+  "mood": "atardecer",
+  "barrio": "el-mercado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En este mercado hay un huevo gigante. Cuesta mil euros. Y no se vende."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... la huevera lo arropa cada tarde. Con una mantita.", "bubble": "¡MANTITA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "¿Mil euros? Eso es de avestruz. Pero de avestruz con estudios.", "bubble": "¡MIL EUROS!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Pues ayer se movió. Yo lo vi. Y casi pongo uno del susto.", "bubble": "¡SE MOVIÓ!", "react": ["lola", "mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Y hoy, por debajo de la mantita... ha salido un gruñido.", "bubble": "¡GRRR!", "react": ["lola", "paco"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que ahí dentro va a nacer un DINOSAURIO!!", "bubble": "¡DINOSAURIO!", "react": ["mari", "paco"]},
+    {"who": "narrador", "text": "Una clienta le da dos golpecitos al huevo. Y el huevo dice: «Adelante»."},
+    {"who": "mari", "to": "lola", "text": "¡No es un huevo! ¡Es la calva de su marido!", "bubble": "¡LA CALVA!", "react": ["lola", "paco"]},
+    {"who": "mari", "to": "paco", "text": "Se echa la siesta entre las cajas. Y el precio es para que nadie lo toque."},
+    {"who": "lola", "to": "mari", "text": "Ay, qué bonito. O sea, que no lo vendería por nada del mundo.", "react": ["paco"]},
+    {"who": "mari", "to": "lola", "text": "Eso era ayer. Hoy ha venido el cuñado... y ha puesto «media docena, dos euros».", "bubble": "¡OFERTA!", "react": ["lola", "paco"]}
+  ],
+  "outro": "¿Tú a qué precio pondrías a tu pareja?"
+}
