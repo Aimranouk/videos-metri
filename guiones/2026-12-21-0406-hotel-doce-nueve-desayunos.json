@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Un solo huésped en la 12… y pide NUEVE desayunos 🛎️",
+  "group": "Hostal La Parada · Turnos 🛎️",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "chica"},
+    {"name": "Fidel", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Amparo", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "En la habitación doce duerme un solo hombre. Y pide nueve desayunos."},
+    {"who": "Nuria", "text": "Tercer día igual. Nueve cafés. Nueve tostadas. Y una sin gluten."},
+    {"who": "Fidel", "text": "Ahí hay ocho personas coladas. Y pagando una sola cama."},
+    {"who": "Amparo", "text": "Pues yo limpio esa habitación. Y solo hay un cepillo de dientes.", "react": ["Nuria"]},
+    {"who": "Nuria", "text": "He pegado la oreja a la puerta. Discuten una señora, un niño y un pirata."},
+    {"who": "Fidel", "mode": "shout", "text": "¡¡Acabo de ver OCHO CABEZAS asomando por la maleta!!", "react": ["Nuria", "Amparo"]},
+    {"who": "Fidel", "mode": "deleted", "text": "Me he encerrado en la despensa. Decidle a mi madre que la quiero."},
+    {"who": "narrador", "text": "Amparo coge la fregona. Y llama a la puerta."},
+    {"who": "Amparo", "text": "Falsa alarma. Es ventrílocuo. Son sus ocho muñecos."},
+    {"who": "Nuria", "text": "¿Y quién se come los nueve desayunos?"},
+    {"who": "Amparo", "text": "Él. Dice que, si desayuna solo, los otros ocho le montan un drama."},
+    {"who": "Nuria", "text": "Pues acaban de ponernos una queja por el colchón. La firma el pirata."}
+  ],
+  "outro": "¿Tú le cobrarías una cama o nueve?"
+}
