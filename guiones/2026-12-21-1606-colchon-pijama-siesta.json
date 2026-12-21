@@ -1,0 +1,24 @@
+{
+  "format": "chat",
+  "title": "Prueba el MISMO colchón cada tarde… y hoy ha traído PIJAMA 🛏️",
+  "group": "Tienda de Colchones · Turnos 🛏️",
+  "theme": "menta",
+  "members": [
+    {"name": "Vero", "color": "#e0457a", "voz": "chica"},
+    {"name": "Ramón", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Doña Elvira (jefa)", "color": "#8a4fd0", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Un señor prueba el mismo colchón cada tarde. Hoy ha traído pijama."},
+    {"who": "Vero", "text": "Ya está aquí el del bigote. Con antifaz."},
+    {"who": "Ramón", "text": "¡Si lleva veinte días «pensándoselo»!"},
+    {"who": "Vero", "text": "Pues hoy trae zapatillas… y despertador.", "react": ["Ramón"]},
+    {"who": "Vero", "mode": "shout", "text": "¡¡Me ha pedido que baje la persiana!!", "react": ["Ramón"]},
+    {"who": "Vero", "text": "Espera… ¡es el dueño de la tienda de enfrente!", "react": ["Ramón"]},
+    {"who": "Ramón", "text": "¿Vende colchones y duerme en los nuestros?"},
+    {"who": "Doña Elvira (jefa)", "mode": "deleted", "text": "Dejadle. Yo duermo en los suyos."},
+    {"who": "Ramón", "text": "Jefa… lo hemos leído."},
+    {"who": "Doña Elvira (jefa)", "text": "Pues no gritéis, que son las cuatro y me despertáis."}
+  ],
+  "outro": "¿Tú te echarías la siesta en una tienda?"
+}
