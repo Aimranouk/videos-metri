@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "NIEVA cada noche en un solo TEJADO del pueblo… y en los demás NO ❄️",
+  "mood": "noche",
+  "barrio": "tejados-pueblo",
+  "cast": ["carmen", "toni", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En este pueblo nieva cada noche. Pero solo en un tejado."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni... el de don Ovidio, blanco entero. Y el de al lado, seco.", "bubble": "¡BLANCO!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "Eso es una nube privada. La gente con dinero ya no sabe qué comprarse.", "bubble": "¡UNA NUBE!"},
+    {"who": "carmen", "to": "toni", "text": "Pues la nieve no se derrite. Y por la mañana... ya no está.", "bubble": "¡NO ESTÁ!", "react": ["toni"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que alguien está ROBANDO la nieve de don Ovidio!!", "bubble": "¡LADRONES!", "react": ["carmen", "paco"]},
+    {"who": "narrador", "text": "Se abre la ventana del tejado. Y sale don Ovidio... con un rallador."},
+    {"who": "carmen", "to": "toni", "text": "¡Es queso! Su nieta le prometió venir en cuanto nevara.", "bubble": "¡ES QUESO!", "react": ["toni", "paco"]},
+    {"who": "carmen", "to": "toni", "text": "Y cada noche ralla dos kilos, para mandarle la foto."},
+    {"who": "toni", "to": "paco", "text": "Ay, qué bonito. Pero... ¿y quién se lleva la nieve? ¿Paco?", "react": ["carmen"]},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Yo pensaba que el invierno sabía así.", "bubble": "¡FUI YO!", "react": ["carmen", "toni"]},
+    {"who": "carmen", "to": "paco", "text": "Pues la nieta llega mañana. Ha visto la foto... y trae macarrones."}
+  ],
+  "outro": "¿Tú qué harías para que te visitara tu nieta?"
+}
