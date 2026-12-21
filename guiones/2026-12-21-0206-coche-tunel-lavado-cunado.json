@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Lava el MISMO coche 4 veces al día… y ya está LIMPIO 🧼",
+  "group": "Autolavado La Espuma · Socios 🧽",
+  "theme": "noche",
+  "members": [
+    {"name": "Sole", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Iker", "color": "#1c7ed6", "voz": "chico"},
+    {"name": "Nicolás", "color": "#e8890c", "voz": "hombre"},
+    {"name": "Berto", "color": "#2f9e44", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie lava un coche limpio cuatro veces al día. Nicolás sí."},
+    {"who": "Sole", "text": "Hoy ya van cuatro. Ese coche no tiene ni polvo."},
+    {"who": "Iker", "text": "Está borrando huellas. Lo he visto en mil películas.", "react": ["Sole"]},
+    {"who": "Sole", "text": "Y siempre pide el programa largo. Sale sonriendo."},
+    {"who": "Iker", "text": "Me asomo al túnel. Un momento…"},
+    {"who": "Iker", "mode": "shout", "text": "¡¡HAY UN HOMBRE TEMBLANDO EN EL ASIENTO DE ATRÁS!!", "react": ["Sole"]},
+    {"who": "Nicolás", "text": "Tranquilos. Es Berto, mi cuñado. Lleva una semana en casa."},
+    {"who": "Nicolás", "text": "Habla sin parar. Pero los cepillos le dan pánico y se calla."},
+    {"who": "Sole", "text": "¿Pagas doce euros por seis minutos de silencio?"},
+    {"who": "Nicolás", "text": "Y me parece barato."},
+    {"who": "Berto", "text": "A mí los cepillos me dan igual. Tiemblo para que Nicolás no cante."}
+  ],
+  "outro": "¿A quién meterías tú en el túnel de lavado?"
+}
