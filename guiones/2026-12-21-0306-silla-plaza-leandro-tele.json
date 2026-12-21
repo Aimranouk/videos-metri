@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Saca una SILLA a la plaza cada noche… y se pone a LLORAR 🪑",
+  "mood": "noche",
+  "barrio": "plaza-mayor",
+  "cast": ["pepe", "mari", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las diez, don Leandro saca una silla a la plaza. Y llora."},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Mari... se sienta mirando al balcón de Asunción. Y no dice ni mu.", "bubble": "¡LLORA!", "react": ["mari"]},
+    {"who": "mari", "to": "toni", "text": "Eso es un amor imposible. Cuarenta años esperando a que ella se asome.", "bubble": "¡AMOR!"},
+    {"who": "toni", "to": "mari", "text": "Pues ayer lloró, y luego aplaudió. Eso ya es despecho."},
+    {"who": "pepe", "to": "toni", "text": "Y anoche ella bajó la persiana. Y él gritó: «¡Ahora no, Asunción!».", "bubble": "¡AHORA NO!", "react": ["toni"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que esta noche se declara delante de toda la plaza!!", "bubble": "¡SE DECLARA!", "react": ["pepe", "toni"]},
+    {"who": "narrador", "text": "Toni se baja las gafas de sol. Y vuela hasta el balcón."},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Chicos... no mira a Asunción. Le mira la tele.", "bubble": "¡LA TELE!", "react": ["pepe", "mari"]},
+    {"who": "toni", "to": "mari", "text": "La suya se rompió en octubre. Sigue la telenovela desde aquí. Y ella le pone subtítulos."},
+    {"who": "mari", "to": "pepe", "text": "Un momento. ¿Y Ricardo Alfonso, el que dejó a la novia en el altar?", "bubble": "¿Y RICARDO?"},
+    {"who": "pepe", "to": "mari", "text": "Ese es el de la telenovela, Mari."},
+    {"who": "mari", "to": "pepe", "text": "Ay. Pues llevo dos meses contando que vive en el tercero.", "bubble": "¡AY!", "react": ["pepe", "toni"]}
+  ],
+  "outro": "¿Tú le habrías subido el volumen a don Leandro?"
+}
