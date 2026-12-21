@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El quiosquero pone «SE TRASPASA»… y debajo, «MI CORAZÓN» 💘",
+  "mood": "atardecer",
+  "barrio": "calle-mayor",
+  "cast": ["toni", "rosi", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "El quiosco de la calle mayor tiene un cartel nuevo. Y el barrio no duerme."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... pone «Se traspasa». Benito se va del barrio.", "bubble": "¡SE VA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "¿Benito? Si ese quiosco tiene más años que la farola."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Pues debajo, en pequeñito, pone otra cosa. «Mi corazón».", "bubble": "¡AMOR!", "react": ["toni", "rosi"]},
+    {"who": "rosi", "to": "lola", "text": "Y la de la mercería ha cerrado hoy. Con una nota: «Me voy con quien yo sé»."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que se FUGAN juntos en la moto del butanero!!", "bubble": "¡SE FUGAN!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "A las ocho, Benito sale con una maleta. Y la mercera le espera con dos cascos."},
+    {"who": "lola", "to": "toni", "text": "Esperad... que al cartel se le ha caído un trozo. Aquí sigue."},
+    {"who": "rosi", "text": "«Se traspasa por jubilación. Gratis. A mi corazón: la paloma de las gafas de sol»."},
+    {"who": "toni", "text": "¿Yo? ¿Un quiosco? Si yo solo venía a robarle las migas del bocadillo."},
+    {"who": "toni", "text": "Bueno. Primera decisión de empresa: el periódico, a dos migas.", "bubble": "¡JEFE!", "react": ["rosi", "lola"]}
+  ],
+  "outro": "¿Le dejarías tu negocio a quien te roba el bocadillo?"
+}
