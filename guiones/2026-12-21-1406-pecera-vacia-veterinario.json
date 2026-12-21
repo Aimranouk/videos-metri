@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Lleva una PECERA VACÍA al veterinario… y sale con RECETA 🐟",
+  "group": "Clínica Veterinaria Bigotes 🐾",
+  "theme": "cielo",
+  "members": [
+    {"name": "Marga", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Álvaro", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Dr. Emilio", "color": "#1f8f6a", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Cada lunes, un señor lleva al veterinario una pecera vacía."},
+    {"who": "Marga", "text": "Ya está aquí don Matías. Dice que el pez ha engordado."},
+    {"who": "Álvaro", "text": "¿Qué pez? ¡Si ahí solo hay agua y un castillito!"},
+    {"who": "Marga", "text": "Pues el doctor le ha recetado vitaminas. Y dieta blanda.", "react": ["Álvaro"]},
+    {"who": "Álvaro", "text": "O el pez es invisible, o aquí estáis todos fatal."},
+    {"who": "Marga", "mode": "shout", "text": "¡¡Le está haciendo una RADIOGRAFÍA a la pecera!!", "react": ["Álvaro"]},
+    {"who": "narrador", "text": "El doctor lleva dos minutos escribiendo. Y borrando."},
+    {"who": "Dr. Emilio", "mode": "deleted", "text": "Creo que se me fue por el desagüe en la primera visita."},
+    {"who": "Dr. Emilio", "text": "Le dije que estaba en la fase transparente. Y me creyó."},
+    {"who": "Marga", "text": "Emilio... dice que el pez está en su casa. Que siempre la trajo vacía."},
+    {"who": "Dr. Emilio", "text": "¿Y entonces a qué viene cada lunes?"},
+    {"who": "Marga", "text": "A ver hasta dónde llegas. Hoy se ha traído a todo el bar."}
+  ],
+  "outro": "¿Tú habrías confesado o también le haces la radiografía?"
+}
