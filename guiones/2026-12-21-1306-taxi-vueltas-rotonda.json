@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Un TAXI da 30 vueltas a la rotonda cada mañana… y va VACÍO 🚕",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["rosi", "pepe", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, el taxi de Genaro da treinta vueltas a la rotonda. Vacío."},
+    {"who": "rosi", "to": "pepe", "text": "Se ha perdido. Lleva un mes buscando la salida.", "bubble": "¡PERDIDO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Qué va. Ese huye de alguien. Me juego media barra de pan."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Pues he mirado por la ventanilla... y el taxímetro está en marcha.", "bubble": "¡COBRANDO!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "to": "lola", "text": "¿Cobrando? ¿A quién, si detrás no se ve a nadie?"},
+    {"who": "pepe", "to": "rosi", "text": "Y va hablando solo. Bajito. Y a veces canta."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que Genaro lleva a un FANTASMA y encima le cobra!!", "bubble": "¡FANTASMA!", "react": ["pepe", "lola"]},
+    {"who": "narrador", "text": "Semáforo en rojo. Lola se asoma al asiento de atrás. Y algo bosteza."},
+    {"who": "lola", "to": "pepe", "text": "¡Es su nieto! Tiene diez meses y solo se duerme en las curvas.", "bubble": "¡SU NIETO!", "react": ["rosi", "pepe"]},
+    {"who": "pepe", "to": "lola", "text": "Ay, qué ternura de abuelo. ¿Y el taxímetro?"},
+    {"who": "lola", "to": "pepe", "text": "Se lo pasa a su yerno a fin de mes. Con suplemento de nana.", "bubble": "¡CON FACTURA!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Pues ayer el niño dijo su primera palabra. Ni papá, ni mamá: «Recibo»."}
+  ],
+  "outro": "¿Tú le pagarías la carrera al abuelo?"
+}
