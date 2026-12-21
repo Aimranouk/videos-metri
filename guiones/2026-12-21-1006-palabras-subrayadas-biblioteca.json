@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Subraya UNA palabra en cada libro… y juntas dicen ALGO 📚",
+  "group": "Biblioteca del Barrio · Turnos 📚",
+  "theme": "noche",
+  "members": [
+    {"name": "Benita", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Hugo", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Sonia", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Alguien subraya una palabra en cada libro. Y juntas forman un mensaje."},
+    {"who": "Hugo", "text": "Lunes: «estoy». Martes: «enamorado». Miércoles: «de»."},
+    {"who": "Sonia", "text": "Los devuelve don Eusebio, el viudo.", "react": ["Benita"]},
+    {"who": "Benita", "text": "¡Si siempre se sienta a mi lado!"},
+    {"who": "Hugo", "text": "¡Otro libro! Pone «la»."},
+    {"who": "Sonia", "mode": "shout", "text": "¡¡Benita, que se te está DECLARANDO!!", "react": ["Benita", "Hugo"]},
+    {"who": "Benita", "mode": "deleted", "text": "Pues ya he reservado mesa para dos."},
+    {"who": "narrador", "text": "Viernes. Llega el último libro."},
+    {"who": "Hugo", "text": "«Estoy enamorado de la... calefacción»."},
+    {"who": "Sonia", "text": "¡Benita, tienes el radiador detrás!", "react": ["Benita"]},
+    {"who": "Hugo", "text": "Y hay otra palabra: «subidla»."},
+    {"who": "Benita", "text": "Que la suba él. Yo a la cena voy igual. Y paga Eusebio."}
+  ],
+  "outro": "¿Benita debería ir a esa cena?"
+}
