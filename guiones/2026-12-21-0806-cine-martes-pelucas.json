@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Entra SOLO al cine cada martes… y sale con una señora DISTINTA 🎬",
+  "group": "Cine Lucero · Taquilla 🍿",
+  "theme": "menta",
+  "members": [
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Nuria", "color": "#e0457a", "voz": "chica"},
+    {"name": "Paqui", "color": "#b5651d", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Don Matías entra solo al cine cada martes. Y sale con una señora distinta."},
+    {"who": "Iván", "text": "Hoy, una pelirroja. La semana pasada, una rubia."},
+    {"who": "Nuria", "text": "¿Y la morena del flequillo? ¡Si iban de la mano!", "react": ["Iván"]},
+    {"who": "Paqui", "text": "Dejadle, que solo viene a ver la película."},
+    {"who": "Iván", "text": "Paqui, que está CASADO. Con Angelines."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¡Cinco martes y cinco NOVIAS!!", "react": ["Iván", "Paqui"]},
+    {"who": "Paqui", "mode": "deleted", "text": "Cuatro. La del flequillo repitió."},
+    {"who": "narrador", "text": "Iván revisa la cámara de la salida de emergencia."},
+    {"who": "Iván", "text": "El mismo bolso... ¡Son todas Angelines!", "react": ["Nuria"]},
+    {"who": "Nuria", "text": "¿Se cuela para no pagar seis euros?"},
+    {"who": "Iván", "text": "¿Y quién le abre la puerta?"},
+    {"who": "Paqui", "text": "Yo. Y las pelucas también se las vendo yo. A cuarenta euros."}
+  ],
+  "outro": "¿Quién sale ganando: Angelines o Paqui?"
+}
