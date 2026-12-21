@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La abuela compra 40 KILOS de harina cada semana… y no hace pan 🥖",
+  "group": "Familia Ortega 🏡",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Remedios", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo de la familia, 22:14. Llega un ticket del súper que nadie esperaba."},
+    {"who": "Nuria", "text": "¿Por qué la abuela ha pedido CUARENTA kilos de harina? Otra vez."},
+    {"who": "Óscar", "text": "Será para magdalenas. Muchas magdalenas."},
+    {"who": "Nuria", "text": "Óscar, lleva así tres meses. Son quinientos kilos.", "react": ["Óscar"]},
+    {"who": "Óscar", "text": "El vecino dice que sale del garaje con la cara blanca."},
+    {"who": "Nuria", "text": "Y anoche se oían martillazos. Y ella cantando ópera."},
+    {"who": "Óscar", "mode": "deleted", "text": "¿Y si está tapando un túnel secreto?"},
+    {"who": "Nuria", "mode": "shout", "text": "¡¿Está construyendo algo GIGANTE en el garaje?!", "react": ["Óscar"]},
+    {"who": "Abuela Remedios", "text": "Hola, hijos. Es papel maché. Harina y agua."},
+    {"who": "Abuela Remedios", "text": "Es tu cara, Óscar. Tres metros. Para la carroza de carnaval.", "react": ["Óscar", "Nuria"]},
+    {"who": "Óscar", "text": "¿Y por qué MI cara?"},
+    {"who": "Abuela Remedios", "text": "Porque ganaste la votación del barrio, hijo. Categoría: cabezudos."}
+  ],
+  "outro": "¿Óscar debería ir a ver su cabeza gigante?"
+}
