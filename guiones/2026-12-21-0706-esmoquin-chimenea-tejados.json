@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Le sirve el DESAYUNO a una chimenea… vestido de ESMOQUIN 🤵",
+  "mood": "manana",
+  "barrio": "los-tejados",
+  "cast": ["toni", "rosi", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, Julio sube al tejado en esmoquin. Y le sirve el desayuno a una chimenea."},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Toni... mantel blanco, zumo y cruasán. Y le hace una reverencia.", "bubble": "¡REVERENCIA!", "react": ["toni"]},
+    {"who": "toni", "to": "mari", "text": "Eso es una cita, Mari. Nadie se peina así para un ladrillo.", "bubble": "¡UNA CITA!"},
+    {"who": "mari", "to": "toni", "text": "Pues ayer le dijo: «Como siempre, señora, la mejor mesa».", "bubble": "¡¿SEÑORA?!", "react": ["toni"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que Julio se ha casado en secreto con la chimenea!!", "bubble": "¡CASADO!", "react": ["mari", "rosi"]},
+    {"who": "narrador", "text": "Rosi, que llevaba un rato muy callada, se limpia las migas del pico."},
+    {"who": "rosi", "to": "toni", "text": "Vale, confieso. Su madre vive en el bloque de enfrente. Y mira por la ventana."},
+    {"who": "rosi", "to": "mari", "text": "Le contó que es camarero en la terraza de un hotel de lujo.", "bubble": "¡DE LUJO!", "react": ["mari", "toni"]},
+    {"who": "mari", "to": "rosi", "text": "Ay, pobre mujer. ¿Y se lo ha creído?"},
+    {"who": "rosi", "to": "mari", "text": "Qué va. Lo sabe desde el primer día. Anoche le dejó una reseña en el buzón.", "bubble": "¡LO SABE!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "¿Y qué ponía?"},
+    {"who": "rosi", "text": "«Dos estrellas. El camarero, guapísimo. Pero hay una paloma con gafas que se come los cruasanes»."}
+  ],
+  "outro": "¿Tú se lo dirías a tu madre?"
+}
