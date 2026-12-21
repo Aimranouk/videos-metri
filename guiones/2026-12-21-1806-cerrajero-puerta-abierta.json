@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Llama al CERRAJERO cada noche… y la puerta está ABIERTA 🔑",
+  "group": "Cerrajeros 24 Horas · Turnos 🔧",
+  "theme": "noche",
+  "members": [
+    {"name": "Nando", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Chus", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Goyo (jefe)", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Una señora llama al cerrajero cada noche. Y su puerta está abierta."},
+    {"who": "Nando", "text": "Otra vez doña Amparo. Catorce noches seguidas."},
+    {"who": "Chus", "text": "Esa quiere casarte con su nieta."},
+    {"who": "Nando", "text": "Hoy me ha puesto croquetas… y una silla delante de la cerradura.", "react": ["Chus"]},
+    {"who": "Nando", "text": "Me pide que lo haga más despacio. ¡Y toma apuntes!"},
+    {"who": "Chus", "mode": "shout", "text": "¡¡Nando, que esa señora va a robar un banco!!", "react": ["Nando"]},
+    {"who": "Nando", "text": "Peor. Acabo de ver su furgoneta: «Cerrajería Amparo. A mitad de precio».", "react": ["Chus"]},
+    {"who": "Chus", "text": "¡¿Le has dado el curso entero por unas croquetas?!"},
+    {"who": "Goyo (jefe)", "mode": "deleted", "text": "Pues abre rapidísimo."},
+    {"who": "Nando", "text": "Jefe… ¿y tú cómo lo sabes?"},
+    {"who": "Goyo (jefe)", "text": "Me he dejado las llaves dentro. Y vosotros cobráis el doble."}
+  ],
+  "outro": "¿Tú a quién llamarías: a Nando o a Amparo?"
+}
