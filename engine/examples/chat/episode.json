@@ -1,5 +1,5 @@
 {
- "title": "Lleva SEIS años en Inglés 1… y suspende APOSTA 🥔",
+ "title": "Trae el MISMO coche cada lunes con «un ruido raro»… y no tiene NADA 🚗",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, 22:10. Grupo de profes de la academia. Nadie se lo esperaba.",
+   "text": "Lunes, 9:02. Grupo del taller. Ha vuelto el señor del coche verde.",
    "at": 0.35,
-   "dur": 4.203
+   "dur": 4.031
   },
   {
-   "who": "Rocío",
+   "who": "Tito",
    "mode": "normal",
-   "text": "Fermín ha suspendido Inglés uno. Otra vez. Y van seis años.",
-   "at": 5.283,
-   "dur": 3.333
+   "text": "Ya está aquí. Dice que el coche hace «un ruido raro». Como cada lunes.",
+   "at": 5.111,
+   "dur": 3.497
   },
   {
-   "who": "Damián",
+   "who": "Raquel",
    "mode": "normal",
-   "text": "¿Seis? Si ayer le oí pedir un taxi en inglés perfecto.",
-   "at": 9.345,
-   "dur": 2.923
+   "text": "Le he desmontado el motor tres veces. Ese coche está mejor que el mío.",
+   "at": 9.339,
+   "dur": 3.761
   },
   {
-   "who": "Rocío",
+   "who": "Tito",
    "mode": "normal",
-   "text": "Pues en el examen ha puesto «I am a potato». En todas las preguntas.",
-   "at": 12.998,
-   "dur": 3.443,
+   "text": "Y se sienta en la oficina tres horas. Con un bocadillo y una libreta.",
+   "at": 13.83,
+   "dur": 3.619,
    "react": [
-    "Damián"
+    "Raquel"
    ]
   },
   {
-   "who": "Agustina (directora)",
+   "who": "Raquel",
    "mode": "normal",
-   "text": "Le subo la cuota. A ver si espabila.",
-   "at": 17.171,
-   "dur": 2.066
+   "text": "¿Una libreta? Yo le he visto apuntar cuánto tardamos en cada coche.",
+   "at": 18.179,
+   "dur": 3.425
   },
   {
-   "who": "Damián",
-   "mode": "normal",
-   "text": "Esperad. En la redacción ha dibujado un mapa de la academia. Con una equis.",
-   "at": 19.967,
-   "dur": 3.877
-  },
-  {
-   "who": "Rocío",
+   "who": "Tito",
    "mode": "shout",
-   "text": "¡¿UNA EQUIS?! ¡¿Qué hay enterrado aquí?!",
-   "at": 24.724,
-   "dur": 1.583,
+   "text": "¡¿QUE NOS ESPÍA?! ¡Es de la competencia!",
+   "at": 22.484,
+   "dur": 1.757,
    "react": [
-    "Agustina (directora)",
-    "Damián"
+    "Raquel",
+    "Merche (jefa)"
    ]
   },
   {
-   "who": "Agustina (directora)",
+   "who": "Merche (jefa)",
    "mode": "deleted",
-   "text": "Igual lo del sótano no eran ratones.",
-   "at": 27.037,
-   "dur": 2.069
+   "text": "Pues para ser espía tiene unos ojos muy bonitos.",
+   "at": 24.971,
+   "dur": 2.667
   },
   {
-   "who": "Damián",
+   "who": "Raquel",
    "mode": "normal",
-   "text": "Lo he encontrado. La equis es el radiador de mi aula.",
-   "at": 29.836,
-   "dur": 2.987
+   "text": "Jefa, que lo hemos visto. Se ha dejado la libreta abierta.",
+   "at": 28.367,
+   "dur": 2.915
   },
   {
-   "who": "Damián",
+   "who": "Raquel",
    "mode": "normal",
-   "text": "Fermín vive solo. Y en su casa no hay calefacción.",
-   "at": 33.553,
-   "dur": 2.901
+   "text": "Pone «Taller Gil, 1971». Este taller era suyo. Se lo vendió a tu padre.",
+   "at": 32.013,
+   "dur": 4.743
   },
   {
-   "who": "Agustina (directora)",
+   "who": "Merche (jefa)",
    "mode": "normal",
-   "text": "Ay, pobre hombre. Mañana le pongo un cojín.",
-   "at": 37.184,
-   "dur": 2.383
+   "text": "Ay. Viene a escuchar cómo suena su taller. Mañana le pongo café.",
+   "at": 37.485,
+   "dur": 3.456
   },
   {
-   "who": "Rocío",
+   "who": "Tito",
    "mode": "normal",
-   "text": "Pues yo me apunto a su clase. En la sala de profes hace un frío que pela.",
-   "at": 40.297,
-   "dur": 3.768
+   "text": "Y me ha dejado una nota: «Chaval, aprieta más esa tuerca».",
+   "at": 41.671,
+   "dur": 3.085
+  },
+  {
+   "who": "Tito",
+   "mode": "normal",
+   "text": "Lo peor es que tenía razón. Ahora mi moto ya no hace ruido raro.",
+   "at": 45.487,
+   "dur": 3.548
   }
  ],
  "outro": {
-  "text": "¿Tú le aprobarías o le dejarías junto al radiador?",
-  "at": 44.446
+  "text": "¿Tú le dejarías volver cada lunes?",
+  "at": 49.415
  },
- "duration": 48.32,
- "group": "Academia Babel · Profes 📖",
- "theme": "chicle",
+ "duration": 52.72,
+ "group": "Taller Hermanos Gil · Turnos 🛠️",
+ "theme": "menta",
  "members": [
   {
-   "name": "Rocío",
+   "name": "Tito",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Raquel",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Damián",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Agustina (directora)",
+   "name": "Merche (jefa)",
    "color": "#1f8f6a",
    "voz": "mujer"
   }
