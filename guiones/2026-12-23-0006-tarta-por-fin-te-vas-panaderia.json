@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La tarta dice «POR FIN TE VAS»… y es para el PANADERO 🎂",
+  "group": "Panadería La Espiga · Turnos 🥖",
+  "theme": "menta",
+  "members": [
+    {"name": "Vane", "color": "#e0457a", "voz": "chica"},
+    {"name": "Julián", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Charo", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Don Ernesto", "color": "#d9822b", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, seis y doce de la mañana. Alguien ve un encargo en la panadería."},
+    {"who": "Vane", "text": "¿Habéis visto la tarta del mostrador? Pone «POR FIN TE VAS, ERNESTO»."},
+    {"who": "Julián", "text": "¿Ernesto? ¿El jefe? Si lleva cuarenta años amasando aquí.", "react": ["Vane"]},
+    {"who": "Charo", "text": "La ha encargado Feli, su mujer. La he oído yo por teléfono."},
+    {"who": "Vane", "text": "Pues blanco y en botella: lo echa de casa. En Navidad."},
+    {"who": "Julián", "text": "Y ha pedido las letras de chocolate negro. Negro, como su corazón."},
+    {"who": "Vane", "mode": "deleted", "text": "Yo creo que Ernesto tiene otra en la panadería de enfrente."},
+    {"who": "Charo", "mode": "shout", "text": "¡¡Feli ha comprado DOS billetes… y uno es SOLO DE IDA!!", "react": ["Vane", "Julián"]},
+    {"who": "Don Ernesto", "text": "Buenos días. Sigo en el grupo, aunque no sé poner emojis."},
+    {"who": "Don Ernesto", "text": "El de ida es mío. Me jubilo. Me quedo en la playa para siempre.", "react": ["Vane", "Julián", "Charo"]},
+    {"who": "Don Ernesto", "text": "Y el de vuelta es de Feli. Vuelve el lunes… de jefa. Suerte."}
+  ],
+  "outro": "¿Quién crees que va a mandar más: Ernesto o Feli?"
+}
