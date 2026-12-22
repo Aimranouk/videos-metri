@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La sirena del puerto suena a las 12… y NO entra ningún barco 🚢",
+  "mood": "noche",
+  "barrio": "el-puerto",
+  "cast": ["rosi", "toni", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches seguidas. A las doce en punto. Y el muelle, vacío."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Toni... la sirena ha vuelto a sonar. Y no ha entrado nada.", "bubble": "¡OTRA VEZ!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Eso es Benito, el vigilante. Le manda señales a alguien del mar."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen, el vigilante tiene un amor secreto en un barco.", "bubble": "¡UN AMOR!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "¿Amor? Yo le he visto esconder algo envuelto en papel de plata."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Papel de plata a medianoche... eso es contrabando, Carmen.", "bubble": "¡CONTRABANDO!", "react": ["rosi"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que Benito llama a un barco PIRATA cada noche!!", "bubble": "¡PIRATAS!", "react": ["rosi", "toni"]},
+    {"who": "narrador", "text": "Doce en punto. Benito saca el paquete. Y suena la sirena."},
+    {"who": "narrador", "text": "Pero Benito no está en la caseta. Está sentado en el banco."},
+    {"who": "rosi", "to": "toni", "text": "Es una gaviota. Pisa el botón y Benito suelta el bocadillo del susto.", "bubble": "¡LA GAVIOTA!", "react": ["toni", "carmen"]},
+    {"who": "carmen", "text": "Tres noches robándole la cena. Qué lista la tía."},
+    {"who": "toni", "text": "Pues mañana el botón lo piso yo. Que hoy era de tortilla."}
+  ],
+  "outro": "¿Tú a quién habrías culpado?"
+}
