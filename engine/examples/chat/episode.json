@@ -1,5 +1,5 @@
 {
- "title": "El abuelo lleva 3 días en el TRASTERO… y se oye una SIERRA 🪚",
+ "title": "Tiene 78 años, nos GANA cada domingo… y su bici ZUMBA 🚴",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,126 +10,126 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, nueve y doce. Grupo de la familia. Nadie ha desayunado tranquilo.",
+   "text": "Domingo, ocho y cuarto. Grupo de la peña ciclista. Algo no cuadra.",
    "at": 0.35,
-   "dur": 3.795
+   "dur": 3.819
   },
   {
-   "who": "Begoña",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "¿Por qué el abuelo lleva tres días encerrado en el trastero?",
-   "at": 4.875,
-   "dur": 3.2
+   "text": "¿Nadie va a decir nada de que Fermín, con setenta y ocho, nos gana?",
+   "at": 4.899,
+   "dur": 3.52
   },
   {
-   "who": "Rober",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "He pegado la oreja. Se oye una SIERRA. Toda la noche.",
-   "at": 8.805,
-   "dur": 2.765,
+   "text": "Hoy ha subido el puerto SILBANDO. Yo iba echando el hígado.",
+   "at": 9.149,
+   "dur": 3.2,
    "react": [
-    "Begoña"
+    "Nerea"
    ]
   },
   {
-   "who": "Tía Pili",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Y ha comprado veinte metros de madera. Lo he visto en la ferretería.",
-   "at": 12.3,
-   "dur": 3.845
+   "text": "Y su bici hace un zumbido raro en las cuestas. Lo he oído.",
+   "at": 13.079,
+   "dur": 3.014
   },
   {
-   "who": "Begoña",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "Rober, mira por la rendija. Que eres el más delgado.",
-   "at": 16.875,
-   "dur": 2.832
+   "text": "Andrés, tú que vas detrás. ¿Le has visto algo bajo el sillín?",
+   "at": 16.822,
+   "dur": 3.133
   },
   {
-   "who": "Rober",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Hay planos en la pared. Y pone «LA HUIDA» en rojo.",
-   "at": 20.437,
-   "dur": 2.677,
+   "text": "Una cajita negra. Y un cable que se mete por el cuadro.",
+   "at": 20.686,
+   "dur": 3.151,
    "react": [
-    "Tía Pili"
+    "Paqui"
    ]
   },
   {
-   "who": "Tía Pili",
+   "who": "Nerea",
    "mode": "deleted",
-   "text": "Se está haciendo una barca para irse con la viuda del sexto.",
-   "at": 23.844,
-   "dur": 3.289
+   "text": "Eso es un motor. En las carreras te echan de por vida.",
+   "at": 24.567,
+   "dur": 2.673
   },
   {
-   "who": "Begoña",
+   "who": "Paqui",
    "mode": "shout",
-   "text": "¡¿Cómo que el abuelo se nos FUGA en barca en Nochebuena?!",
-   "at": 28.013,
-   "dur": 2.539,
+   "text": "¡¿Cómo que Fermín lleva un MOTOR escondido en la bici?!",
+   "at": 28.12,
+   "dur": 2.667,
    "react": [
-    "Rober",
-    "Tía Pili"
+    "Andrés",
+    "Nerea"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nueve y treinta y uno. El abuelo Ramiro se ha unido al grupo.",
-   "at": 30.731,
-   "dur": 3.456
+   "text": "Ocho y treinta y dos. Fermín está escribiendo…",
+   "at": 30.967,
+   "dur": 2.708
   },
   {
-   "who": "Abuelo Ramiro",
+   "who": "Fermín (presi)",
    "mode": "normal",
-   "text": "No es una barca. Es una mesa de once metros.",
-   "at": 34.917,
-   "dur": 2.797
+   "text": "La cajita es una radio. Escucho el fútbol subiendo. Eso zumba.",
+   "at": 34.404,
+   "dur": 3.925
   },
   {
-   "who": "Abuelo Ramiro",
+   "who": "Fermín (presi)",
    "mode": "normal",
-   "text": "He invitado a cuarenta del pueblo a cenar en Nochebuena.",
-   "at": 38.444,
-   "dur": 3.312,
+   "text": "Y no gano yo. Perdéis vosotros. En agosto os apreté los frenos.",
+   "at": 39.06,
+   "dur": 3.872,
    "react": [
-    "Begoña"
+    "Andrés"
    ]
   },
   {
-   "who": "Abuelo Ramiro",
+   "who": "Fermín (presi)",
    "mode": "normal",
-   "text": "Y la huida es la mía. Me voy a la playa. Cocináis vosotros.",
-   "at": 42.486,
-   "dur": 3.653
+   "text": "Cinco meses entrenando con freno. Ahora estáis fortísimos. De nada.",
+   "at": 43.662,
+   "dur": 4.199
   }
  ],
  "outro": {
-  "text": "¿Tú te quedarías a cocinar para cuarenta?",
-  "at": 46.519
+  "text": "¿Tú te habrías dado cuenta del freno?",
+  "at": 48.241
  },
- "duration": 50.09,
- "group": "Familia Ortega 🎄",
- "theme": "noche",
+ "duration": 51.57,
+ "group": "Peña Ciclista Los Lentos 🚴",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Begoña",
+   "name": "Paqui",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Rober",
+   "name": "Andrés",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Tía Pili",
+   "name": "Nerea",
    "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "chica"
   },
   {
-   "name": "Abuelo Ramiro",
+   "name": "Fermín (presi)",
    "color": "#c47a12",
    "voz": "abuelo"
   }
