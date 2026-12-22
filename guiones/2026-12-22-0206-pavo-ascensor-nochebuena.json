@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Aparece un PAVO VIVO en el ascensor… con una nota: «Para Nochebuena» 🦃",
+  "group": "Comunidad Portal 12 🏢",
+  "theme": "noche",
+  "members": [
+    {"name": "Charo", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Quique", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Ainhoa", "color": "#d98a1f", "voz": "chica"},
+    {"name": "Tomás (presidente)", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, dos de la mañana. El grupo de vecinos no duerme."},
+    {"who": "Charo", "text": "Hay un PAVO vivo en el ascensor. Con una nota: «Para Nochebuena»."},
+    {"who": "Quique", "text": "¿Para la cena de quién? Yo no he pedido ningún pavo.", "react": ["Ainhoa"]},
+    {"who": "Ainhoa", "text": "Se ha comido el ficus del portal y ha pulsado todos los botones."},
+    {"who": "Charo", "text": "Ahora está en el cuarto B. Viendo la tele. Con mi marido."},
+    {"who": "Quique", "mode": "deleted", "text": "Pues yo tengo una cazuela grande, por si acaso."},
+    {"who": "Ainhoa", "mode": "shout", "text": "¡¡Quique, que el pavo está en el grupo y lo ha leído!!", "react": ["Charo", "Quique"]},
+    {"who": "Tomás (presidente)", "text": "Tranquilos. El pavo es mío. Se llama Nochebuena."},
+    {"who": "Charo", "text": "¿¡Cómo que se llama Nochebuena, Tomás!?", "react": ["Quique"]},
+    {"who": "Tomás (presidente)", "text": "La nota no era para cenárselo. Era para que le hicierais sitio en la mesa."},
+    {"who": "Tomás (presidente)", "text": "Ah, y Quique. Esa cazuela grande ya no la vas a volver a ver."}
+  ],
+  "outro": "¿Tú sentarías al pavo en la mesa de Nochebuena?"
+}
