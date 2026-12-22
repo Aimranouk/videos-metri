@@ -1,5 +1,5 @@
 {
- "title": "Trae el MISMO coche cada lunes con «un ruido raro»… y no tiene NADA 🚗",
+ "title": "El abuelo lleva 3 días en el TRASTERO… y se oye una SIERRA 🪚",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,128 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 9:02. Grupo del taller. Ha vuelto el señor del coche verde.",
+   "text": "Hoy, nueve y doce. Grupo de la familia. Nadie ha desayunado tranquilo.",
    "at": 0.35,
-   "dur": 4.031
+   "dur": 3.795
   },
   {
-   "who": "Tito",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Ya está aquí. Dice que el coche hace «un ruido raro». Como cada lunes.",
-   "at": 5.111,
-   "dur": 3.497
+   "text": "¿Por qué el abuelo lleva tres días encerrado en el trastero?",
+   "at": 4.875,
+   "dur": 3.2
   },
   {
-   "who": "Raquel",
+   "who": "Rober",
    "mode": "normal",
-   "text": "Le he desmontado el motor tres veces. Ese coche está mejor que el mío.",
-   "at": 9.339,
-   "dur": 3.761
-  },
-  {
-   "who": "Tito",
-   "mode": "normal",
-   "text": "Y se sienta en la oficina tres horas. Con un bocadillo y una libreta.",
-   "at": 13.83,
-   "dur": 3.619,
+   "text": "He pegado la oreja. Se oye una SIERRA. Toda la noche.",
+   "at": 8.805,
+   "dur": 2.765,
    "react": [
-    "Raquel"
+    "Begoña"
    ]
   },
   {
-   "who": "Raquel",
+   "who": "Tía Pili",
    "mode": "normal",
-   "text": "¿Una libreta? Yo le he visto apuntar cuánto tardamos en cada coche.",
-   "at": 18.179,
-   "dur": 3.425
+   "text": "Y ha comprado veinte metros de madera. Lo he visto en la ferretería.",
+   "at": 12.3,
+   "dur": 3.845
   },
   {
-   "who": "Tito",
-   "mode": "shout",
-   "text": "¡¿QUE NOS ESPÍA?! ¡Es de la competencia!",
-   "at": 22.484,
-   "dur": 1.757,
+   "who": "Begoña",
+   "mode": "normal",
+   "text": "Rober, mira por la rendija. Que eres el más delgado.",
+   "at": 16.875,
+   "dur": 2.832
+  },
+  {
+   "who": "Rober",
+   "mode": "normal",
+   "text": "Hay planos en la pared. Y pone «LA HUIDA» en rojo.",
+   "at": 20.437,
+   "dur": 2.677,
    "react": [
-    "Raquel",
-    "Merche (jefa)"
+    "Tía Pili"
    ]
   },
   {
-   "who": "Merche (jefa)",
+   "who": "Tía Pili",
    "mode": "deleted",
-   "text": "Pues para ser espía tiene unos ojos muy bonitos.",
-   "at": 24.971,
-   "dur": 2.667
+   "text": "Se está haciendo una barca para irse con la viuda del sexto.",
+   "at": 23.844,
+   "dur": 3.289
   },
   {
-   "who": "Raquel",
-   "mode": "normal",
-   "text": "Jefa, que lo hemos visto. Se ha dejado la libreta abierta.",
-   "at": 28.367,
-   "dur": 2.915
+   "who": "Begoña",
+   "mode": "shout",
+   "text": "¡¿Cómo que el abuelo se nos FUGA en barca en Nochebuena?!",
+   "at": 28.013,
+   "dur": 2.539,
+   "react": [
+    "Rober",
+    "Tía Pili"
+   ]
   },
   {
-   "who": "Raquel",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Pone «Taller Gil, 1971». Este taller era suyo. Se lo vendió a tu padre.",
-   "at": 32.013,
-   "dur": 4.743
-  },
-  {
-   "who": "Merche (jefa)",
-   "mode": "normal",
-   "text": "Ay. Viene a escuchar cómo suena su taller. Mañana le pongo café.",
-   "at": 37.485,
+   "text": "Nueve y treinta y uno. El abuelo Ramiro se ha unido al grupo.",
+   "at": 30.731,
    "dur": 3.456
   },
   {
-   "who": "Tito",
+   "who": "Abuelo Ramiro",
    "mode": "normal",
-   "text": "Y me ha dejado una nota: «Chaval, aprieta más esa tuerca».",
-   "at": 41.671,
-   "dur": 3.085
+   "text": "No es una barca. Es una mesa de once metros.",
+   "at": 34.917,
+   "dur": 2.797
   },
   {
-   "who": "Tito",
+   "who": "Abuelo Ramiro",
    "mode": "normal",
-   "text": "Lo peor es que tenía razón. Ahora mi moto ya no hace ruido raro.",
-   "at": 45.487,
-   "dur": 3.548
+   "text": "He invitado a cuarenta del pueblo a cenar en Nochebuena.",
+   "at": 38.444,
+   "dur": 3.312,
+   "react": [
+    "Begoña"
+   ]
+  },
+  {
+   "who": "Abuelo Ramiro",
+   "mode": "normal",
+   "text": "Y la huida es la mía. Me voy a la playa. Cocináis vosotros.",
+   "at": 42.486,
+   "dur": 3.653
   }
  ],
  "outro": {
-  "text": "¿Tú le dejarías volver cada lunes?",
-  "at": 49.415
+  "text": "¿Tú te quedarías a cocinar para cuarenta?",
+  "at": 46.519
  },
- "duration": 52.72,
- "group": "Taller Hermanos Gil · Turnos 🛠️",
- "theme": "menta",
+ "duration": 50.09,
+ "group": "Familia Ortega 🎄",
+ "theme": "noche",
  "members": [
   {
-   "name": "Tito",
+   "name": "Begoña",
+   "color": "#e0457a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Rober",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Raquel",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Tía Pili",
+   "color": "#1f8f6a",
+   "voz": "abuela"
   },
   {
-   "name": "Merche (jefa)",
-   "color": "#1f8f6a",
-   "voz": "mujer"
+   "name": "Abuelo Ramiro",
+   "color": "#c47a12",
+   "voz": "abuelo"
   }
  ]
 }
