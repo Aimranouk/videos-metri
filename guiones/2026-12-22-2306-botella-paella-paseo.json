@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Tira una BOTELLA al mar cada mañana… y le CONTESTAN 🍾",
+  "mood": "manana",
+  "barrio": "paseo-maritimo",
+  "cast": ["carmen", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme recorrió el paseo marítimo antes del primer café."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni… la señora del sombrero tira una botella al mar cada mañana.", "bubble": "¡UNA BOTELLA!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Y al día siguiente la botella vuelve. Con una respuesta dentro.", "bubble": "¡RESPUESTA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Eso es un marinero. Lleva cuarenta años esperándole.", "bubble": "¡UN MARINERO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "text": "¡Y le escribe desde una isla! Allí tiene otra familia.", "bubble": "¡OTRA FAMILIA!", "react": ["toni", "rosi"]},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Esta mañana he leído la respuesta antes que ella. Agarraos."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Pone: «Mamá, NO pienso comerme tu paella con chorizo»!!", "bubble": "¡¡MAMÁ!!", "react": ["carmen", "rosi"]},
+    {"who": "rosi", "to": "toni", "text": "¿Mamá? ¿El marinero es su hijo?"},
+    {"who": "narrador", "text": "Su hijo vive en el bajo de enfrente. Pesca las botellas con caña."},
+    {"who": "carmen", "to": "rosi", "text": "Un año sin hablarse por una paella. Y se escriben por el mar.", "bubble": "¡A DIEZ METROS!", "react": ["rosi"]},
+    {"who": "toni", "text": "Y hoy ella ha contestado: «Con chorizo. Y te la comes».", "bubble": "¡CON CHORIZO!", "react": ["carmen", "rosi"]}
+  ],
+  "outro": "¿Paella con chorizo: sí o no?"
+}
