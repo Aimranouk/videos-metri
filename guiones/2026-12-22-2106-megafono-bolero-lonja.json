@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La lonja está CERRADA… y a las 3 alguien canta por el MEGÁFONO 🎤",
+  "mood": "noche",
+  "barrio": "la-lonja",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches seguidas. La lonja cerrada… y a las tres, alguien canta por el megáfono."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... ¿lo has oído? Otra vez el bolero. Y dentro no hay nadie.", "bubble": "¡OTRA VEZ!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Es Ruperto, el vigilante. Se duerme con la radio puesta. Caso cerrado."},
+    {"who": "paco", "to": "mari", "text": "Ruperto está de baja desde el lunes, Mari. Lo he comprobado yo."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... dice Paco que en la lonja canta un fantasma.", "bubble": "¡FANTASMA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "¿Un fantasma? Bah. Será un gato. O el viento. Dejadlo estar."},
+    {"who": "paco", "to": "lola", "text": "¿Un gato que canta boleros, Lola? Esta noche lo pillo yo."},
+    {"who": "narrador", "text": "Las tres de la mañana. Paco, escondido detrás de una caja de jureles."},
+    {"who": "paco", "mode": "shout", "text": "¡¡El megáfono se enciende SOLO cuando alguien pisa el botón!!", "bubble": "¡EL BOTÓN!", "react": ["mari", "lola"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... ese botón está justo donde duerme Lola.", "react": ["paco"]},
+    {"who": "lola", "to": "paco", "text": "Vale, era yo. Tres noches cantándote boleros. Y tú, ni caso."},
+    {"who": "paco", "to": "lola", "text": "¿Me los repites? Es que con el megáfono no se entendía nada."}
+  ],
+  "outro": "¿Tú qué harías para que se fijaran en ti?"
+}
