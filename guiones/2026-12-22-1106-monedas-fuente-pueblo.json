@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Echa una MONEDA a la fuente cada tarde… y de noche DESAPARECEN 🪙",
+  "mood": "atardecer",
+  "barrio": "fuente-pueblo",
+  "cast": ["rosi", "pepe", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Treinta monedas en la fuente del pueblo. Al amanecer, ni una. Caso abierto."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... Don Fermín echa una moneda cada tarde. Y pide un deseo.", "bubble": "¡UN DESEO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Mari, he oído el deseo. «Que vuelva». Siempre lo mismo.", "bubble": "¿QUE VUELVA?", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "text": "Eso es por su novia de la mili. Yo lo sé todo.", "bubble": "¡LA NOVIA!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Y de noche alguien se lleva las monedas. Con zapatillas de estar por casa."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que es la novia, que vuelve cada noche a robarle!!", "bubble": "¡LADRONA!", "react": ["rosi", "mari"]},
+    {"who": "narrador", "text": "Medianoche. Una figura en bata se mete en la fuente... Es Don Fermín."},
+    {"who": "mari", "to": "pepe", "text": "¿Él mismo? ¿Se roba sus propias monedas?", "bubble": "¿¡ÉL!?", "react": ["pepe"]},
+    {"who": "rosi", "text": "Claro. Con su pensión no puede pagarse un deseo nuevo cada tarde."},
+    {"who": "pepe", "text": "¿Y entonces qué quiere que vuelva?"},
+    {"who": "mari", "text": "La moneda. Lleva treinta años pidiéndolo... y siempre vuelve."}
+  ],
+  "outro": "¿Tú qué le pedirías a la fuente?"
+}
