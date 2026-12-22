@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Trae el MISMO coche cada lunes con «un ruido raro»… y no tiene NADA 🚗",
+  "group": "Taller Hermanos Gil · Turnos 🛠️",
+  "theme": "menta",
+  "members": [
+    {"name": "Tito", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Raquel", "color": "#e0457a", "voz": "chica"},
+    {"name": "Merche (jefa)", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 9:02. Grupo del taller. Ha vuelto el señor del coche verde."},
+    {"who": "Tito", "text": "Ya está aquí. Dice que el coche hace «un ruido raro». Como cada lunes."},
+    {"who": "Raquel", "text": "Le he desmontado el motor tres veces. Ese coche está mejor que el mío."},
+    {"who": "Tito", "text": "Y se sienta en la oficina tres horas. Con un bocadillo y una libreta.", "react": ["Raquel"]},
+    {"who": "Raquel", "text": "¿Una libreta? Yo le he visto apuntar cuánto tardamos en cada coche."},
+    {"who": "Tito", "mode": "shout", "text": "¡¿QUE NOS ESPÍA?! ¡Es de la competencia!", "react": ["Raquel", "Merche (jefa)"]},
+    {"who": "Merche (jefa)", "mode": "deleted", "text": "Pues para ser espía tiene unos ojos muy bonitos."},
+    {"who": "Raquel", "text": "Jefa, que lo hemos visto. Se ha dejado la libreta abierta."},
+    {"who": "Raquel", "text": "Pone «Taller Gil, 1971». Este taller era suyo. Se lo vendió a tu padre."},
+    {"who": "Merche (jefa)", "text": "Ay. Viene a escuchar cómo suena su taller. Mañana le pongo café."},
+    {"who": "Tito", "text": "Y me ha dejado una nota: «Chaval, aprieta más esa tuerca»."},
+    {"who": "Tito", "text": "Lo peor es que tenía razón. Ahora mi moto ya no hace ruido raro."}
+  ],
+  "outro": "¿Tú le dejarías volver cada lunes?"
+}
