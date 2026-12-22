@@ -1,55 +1,32 @@
 {
- "title": "Compra el MISMO abrigo cada martes… y lo devuelve el lunes 🧥",
+ "title": "La lonja está CERRADA… y a las 3 alguien canta por el MEGÁFONO 🎤",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "toni",
+  "paco",
+  "lola",
   "mari"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el mercadillo de los martes, nadie sabía lo del abrigo marrón… hasta hoy.",
+   "text": "Tres noches seguidas. La lonja cerrada… y a las tres, alguien canta por el megáfono.",
    "at": 0.35,
-   "dur": 3.988
+   "dur": 4.693
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni... el señor del bigote ha comprado el abrigo marrón. Otra vez.",
-   "at": 4.868,
-   "dur": 3.639,
-   "to": "toni",
-   "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Catorce martes seguidos, Carmen. Y cada lunes vuelve a estar en el puesto.",
-   "at": 8.688,
-   "dur": 3.941,
-   "to": "carmen"
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Mari, que dice Carmen que está enamorado de Reme, la del puesto.",
-   "at": 13.159,
-   "dur": 3.211,
+   "text": "Mari... ¿lo has oído? Otra vez el bolero. Y dentro no hay nadie.",
+   "at": 5.573,
+   "dur": 3.055,
    "to": "mari",
    "bubble": {
-    "text": "¡AMOR!",
+    "text": "¡OTRA VEZ!",
     "over": "mari"
    },
    "react": [
@@ -59,73 +36,103 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Qué va. Ese mete algo en los bolsillos. Mensajes secretos.",
-   "at": 16.55,
-   "dur": 2.783,
-   "to": "toni"
+   "text": "Es Ruperto, el vigilante. Se duerme con la radio puesta. Caso cerrado.",
+   "at": 8.808,
+   "dur": 3.636,
+   "to": "paco"
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "O billetes. Reme se ha comprado una freidora de aire nueva.",
-   "at": 19.513,
-   "dur": 3.297,
+   "text": "Ruperto está de baja desde el lunes, Mari. Lo he comprobado yo.",
+   "at": 12.624,
+   "dur": 3.323,
    "to": "mari"
   },
   {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Y hoy ha pagado el abrigo con un billete de CINCUENTA y no quiere la vuelta!!",
-   "at": 23.141,
-   "dur": 3.584,
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Lola... dice Paco que en la lonja canta un fantasma.",
+   "at": 16.477,
+   "dur": 2.373,
+   "to": "lola",
    "bubble": {
-    "text": "¡CINCUENTA!",
-    "over": "toni"
+    "text": "¡FANTASMA!",
+    "over": "lola"
    },
    "react": [
-    "carmen",
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Me lo acaba de contar el de los melones. Es Anselmo, el marido de Reme.",
-   "at": 26.905,
-   "dur": 3.51,
-   "to": "carmen"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "El abrigo es suyo. Ella lo vende cada martes para que se compre uno nuevo.",
-   "at": 30.595,
-   "dur": 3.617,
-   "to": "toni",
-   "react": [
-    "toni",
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Y él lo recompra para no tirarlo? ¡Si tiene veinte años!",
-   "at": 34.392,
-   "dur": 3.228,
+   "text": "¿Un fantasma? Bah. Será un gato. O el viento. Dejadlo estar.",
+   "at": 19.029,
+   "dur": 3.054,
    "to": "mari"
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y con lo que saca, Reme le ha comprado uno nuevo. Marrón. Igualito.",
-   "at": 37.8,
-   "dur": 3.323
+   "text": "¿Un gato que canta boleros, Lola? Esta noche lo pillo yo.",
+   "at": 22.263,
+   "dur": 2.936,
+   "to": "lola"
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Las tres de la mañana. Paco, escondido detrás de una caja de jureles.",
+   "at": 25.379,
+   "dur": 3.88
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡El megáfono se enciende SOLO cuando alguien pisa el botón!!",
+   "at": 29.589,
+   "dur": 2.875,
+   "bubble": {
+    "text": "¡EL BOTÓN!",
+    "over": "paco"
+   },
+   "react": [
+    "mari",
+    "lola"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Paco... ese botón está justo donde duerme Lola.",
+   "at": 32.994,
+   "dur": 2.25,
+   "to": "paco",
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Vale, era yo. Tres noches cantándote boleros. Y tú, ni caso.",
+   "at": 35.424,
+   "dur": 3.175,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Me los repites? Es que con el megáfono no se entendía nada.",
+   "at": 38.78,
+   "dur": 3.024,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú qué prenda no tirarías nunca?",
-  "at": 41.503
+  "text": "¿Tú qué harías para que se fijaran en ti?",
+  "at": 42.183
  },
- "duration": 44.71
+ "duration": 45.56
 }
