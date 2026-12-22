@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Faltan los FINALES de los libros… y Pilar tiene TIJERAS ✂️",
+  "group": "Club de Lectura Las Hojas 📚",
+  "theme": "menta",
+  "members": [
+    {"name": "Rocío", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Adrián", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Pilar", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Club de lectura del barrio. Once de la noche. Alguien manda una foto."},
+    {"who": "Rocío", "text": "A mi libro le falta la última página. Otra vez. Ya van cinco."},
+    {"who": "Adrián", "text": "Al mío también. Y los cinco los había leído antes Pilar."},
+    {"who": "Rocío", "text": "Tres semanas leyendo y no sé quién mató al marqués."},
+    {"who": "Adrián", "mode": "deleted", "text": "Yo creo que Pilar se las come. Como las cabras."},
+    {"who": "Rocío", "text": "La he visto en la biblioteca con unas tijeras. Muy despacito."},
+    {"who": "Adrián", "mode": "shout", "text": "¡¿TIJERAS?! ¡¡Pilar nos está ROBANDO los finales!!", "react": ["Rocío"]},
+    {"who": "Pilar", "text": "Buenas noches. Ya veo que habéis descubierto lo de las páginas."},
+    {"who": "Pilar", "text": "Las arranco por Fermín. Lee el final primero y me lo cuenta cenando.", "react": ["Rocío", "Adrián"]},
+    {"who": "Rocío", "text": "¿Y dónde están las páginas, Pilar? Que necesito saber lo del marqués."},
+    {"who": "Pilar", "text": "En el congelador, con las croquetas. El marqués ya huele a merluza."}
+  ],
+  "outro": "¿Tú también lees el final primero?"
+}
