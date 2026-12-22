@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Al farero le toca el GORDO cada año… y nunca cobra 🎰",
+  "mood": "manana",
+  "barrio": "el-faro",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Veintidós de diciembre, nueve de la mañana. El farero baja gritando como un loco."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el farero ha gritado «¡me ha tocado!». Tres veces.", "bubble": "¡LE TOCÓ!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, al farero le ha tocado el Gordo. Entero. Él solito.", "bubble": "¡EL GORDO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Y dice que vende el faro. Para comprarse un yate con jacuzzi.", "bubble": "¡UN YATE!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "¿Vender el faro? ¡Pero si nosotros vivimos en la barandilla!"},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que nos DESAHUCIAN por culpa de un décimo!!", "bubble": "¡DESAHUCIO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Paco se asoma a la ventana del farero. La radio sigue cantando números."},
+    {"who": "paco", "to": "lola", "text": "Lola... esa radio es un casete. El sorteo es de hace once años.", "bubble": "¡ONCE AÑOS!", "react": ["lola", "mari"]},
+    {"who": "mari", "to": "paco", "text": "¿Y en once años nadie se lo ha dicho?"},
+    {"who": "lola", "to": "mari", "text": "Ni se te ocurra. Cada año invita a churros a todo el puerto.", "bubble": "¡CHURROS!", "react": ["paco"]},
+    {"who": "mari", "to": "lola", "text": "Vale... pero entonces el yate no existe, ¿no?"},
+    {"who": "lola", "to": "mari", "text": "Existen once. De juguete. Y el jacuzzi es la bañera.", "bubble": "¡ONCE YATES!", "react": ["paco", "mari"]}
+  ],
+  "outro": "¿Tú le dirías la verdad al farero?"
+}
