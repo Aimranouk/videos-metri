@@ -1,47 +1,47 @@
 {
- "title": "Un vestido de NOVIA tendido en el balcón… y nadie sabe quién se casa 👰",
+ "title": "Echa una MONEDA a la fuente cada tarde… y de noche DESAPARECEN 🪙",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
+  "rosi",
+  "pepe",
   "mari"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un vestido de novia apareció tendido en el cuarto. Y el barrio enloqueció.",
+   "text": "Treinta monedas en la fuente del pueblo. Al amanecer, ni una. Caso abierto.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.181
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... en el balcón del cuarto hay un vestido de novia. Tendido.",
-   "at": 4.848,
-   "dur": 2.995,
-   "to": "lola",
+   "text": "Pepe... Don Fermín echa una moneda cada tarde. Y pide un deseo.",
+   "at": 5.061,
+   "dur": 3.317,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DE NOVIA!",
-    "over": "lola"
+    "text": "¡UN DESEO!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Mari, la del cuarto se casa. Y no ha invitado a nadie.",
-   "at": 8.373,
-   "dur": 2.825,
+   "text": "Mari, he oído el deseo. «Que vuelva». Siempre lo mismo.",
+   "at": 8.908,
+   "dur": 2.887,
    "to": "mari",
    "bubble": {
-    "text": "¡SE CASA!",
+    "text": "¿QUE VUELVA?",
     "over": "mari"
    },
    "react": [
@@ -51,94 +51,87 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Y el del quinto lleva una semana sin salir de casa. Nervioso.",
-   "at": 11.378,
-   "dur": 3.252,
-   "to": "paco",
+   "text": "Eso es por su novia de la mili. Yo lo sé todo.",
+   "at": 11.975,
+   "dur": 2.228,
+   "to": "rosi",
    "bubble": {
-    "text": "¿EL DEL QUINTO?",
-    "over": "paco"
+    "text": "¡LA NOVIA!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y esta mañana ha subido un ramo de flores. Enorme.",
-   "at": 14.81,
-   "dur": 2.665
+   "text": "Y de noche alguien se lleva las monedas. Con zapatillas de estar por casa.",
+   "at": 14.383,
+   "dur": 4.089
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que la del cuarto se fuga con el del quinto esta noche!!",
-   "at": 17.806,
-   "dur": 2.544,
+   "text": "¡¡Que es la novia, que vuelve cada noche a robarle!!",
+   "at": 18.802,
+   "dur": 2.637,
    "bubble": {
-    "text": "¡FUGA!",
-    "over": "lola"
+    "text": "¡LADRONA!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
+    "rosi",
     "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche se abre el balcón. Sale la del cuarto... con alfileres en la boca.",
-   "at": 20.53,
-   "dur": 4.181
+   "text": "Medianoche. Una figura en bata se mete en la fuente... Es Don Fermín.",
+   "at": 21.618,
+   "dur": 3.599
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¡Es modista! Está arreglando el vestido. Y pone una etiqueta: «Para Lola».",
-   "at": 24.891,
-   "dur": 3.445
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Para Lola? ¿Para nuestra Lola?",
-   "at": 28.516,
-   "dur": 1.531,
-   "to": "lola",
+   "text": "¿Él mismo? ¿Se roba sus propias monedas?",
+   "at": 25.397,
+   "dur": 1.994,
+   "to": "pepe",
    "bubble": {
-    "text": "¿¡LOLA!?",
-    "over": "lola"
+    "text": "¿¡ÉL!?",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Ay, sí. Me caso con el palomo del quinto. Por eso estaba nervioso.",
-   "at": 30.226,
-   "dur": 3.417
+   "text": "Claro. Con su pensión no puede pagarse un deseo nuevo cada tarde.",
+   "at": 27.572,
+   "dur": 3.49
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Y entonces qué quiere que vuelva?",
+   "at": 31.241,
+   "dur": 1.911
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Y por qué no nos lo has contado?",
-   "at": 33.823,
-   "dur": 1.535
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Quería ver cuánto tardabais en enteraros. Una hora. Sois malísimos.",
-   "at": 35.538,
-   "dur": 3.684
+   "text": "La moneda. Lleva treinta años pidiéndolo... y siempre vuelve.",
+   "at": 33.332,
+   "dur": 3.026
   }
  ],
  "outro": {
-  "text": "¿Tú habrías ido a esa boda?",
-  "at": 39.602
+  "text": "¿Tú qué le pedirías a la fuente?",
+  "at": 36.739
  },
- "duration": 42.48
+ "duration": 39.73
 }
