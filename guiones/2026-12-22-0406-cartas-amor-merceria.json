@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Cartas de AMOR para la jefa cada lunes… y SIN remite 💌",
+  "group": "Mercería La Aguja · Equipo 🧵",
+  "theme": "cielo",
+  "members": [
+    {"name": "Lucía", "color": "#e0457a", "voz": "chica"},
+    {"name": "Bernardo", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Doña Pura (jefa)", "color": "#8a4fd8", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, nueve de la mañana. Mercería La Aguja. Ha llegado otra carta."},
+    {"who": "Lucía", "text": "Otra carta de amor para Doña Pura. Sin remite. Ya van seis lunes."},
+    {"who": "Bernardo", "text": "La he olido. Huele a churros. Esto es una pista.", "react": ["Lucía"]},
+    {"who": "Lucía", "text": "Y el sello está pegado con NUESTRO celo. El de cuadritos."},
+    {"who": "Bernardo", "text": "Entonces el enamorado ha estado aquí. Detrás del mostrador."},
+    {"who": "Lucía", "mode": "deleted", "text": "Yo apuesto por el cartero. Siempre compra botones que no necesita."},
+    {"who": "Bernardo", "text": "Lucía, el cartero compra botones porque se le caen. Míralo bien."},
+    {"who": "Doña Pura (jefa)", "text": "Dejad de investigar y montad el escaparate de Navidad."},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡Doña Pura, que la letra de la carta es la SUYA!!", "react": ["Bernardo", "Doña Pura (jefa)"]},
+    {"who": "Doña Pura (jefa)", "text": "Vale. Me las escribo yo. Para que mi Anselmo se ponga celoso."},
+    {"who": "Bernardo", "text": "¿Y funciona?"},
+    {"who": "Doña Pura (jefa)", "text": "Ahora me trae churros cada mañana. Por eso huelen así las cartas."}
+  ],
+  "outro": "¿Tú te escribirías cartas para poner celoso a alguien?"
+}
