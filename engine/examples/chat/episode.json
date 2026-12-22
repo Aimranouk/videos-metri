@@ -1,5 +1,5 @@
 {
- "title": "Cartas de AMOR para la jefa cada lunes… y SIN remite 💌",
+ "title": "Lleva SEIS años en Inglés 1… y suspende APOSTA 🥔",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, nueve de la mañana. Mercería La Aguja. Ha llegado otra carta.",
+   "text": "Jueves, 22:10. Grupo de profes de la academia. Nadie se lo esperaba.",
    "at": 0.35,
-   "dur": 3.541
+   "dur": 4.203
   },
   {
-   "who": "Lucía",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Otra carta de amor para Doña Pura. Sin remite. Ya van seis lunes.",
-   "at": 4.621,
-   "dur": 3.584
+   "text": "Fermín ha suspendido Inglés uno. Otra vez. Y van seis años.",
+   "at": 5.283,
+   "dur": 3.333
   },
   {
-   "who": "Bernardo",
+   "who": "Damián",
    "mode": "normal",
-   "text": "La he olido. Huele a churros. Esto es una pista.",
-   "at": 8.936,
-   "dur": 2.453,
+   "text": "¿Seis? Si ayer le oí pedir un taxi en inglés perfecto.",
+   "at": 9.345,
+   "dur": 2.923
+  },
+  {
+   "who": "Rocío",
+   "mode": "normal",
+   "text": "Pues en el examen ha puesto «I am a potato». En todas las preguntas.",
+   "at": 12.998,
+   "dur": 3.443,
    "react": [
-    "Lucía"
+    "Damián"
    ]
   },
   {
-   "who": "Lucía",
+   "who": "Agustina (directora)",
    "mode": "normal",
-   "text": "Y el sello está pegado con NUESTRO celo. El de cuadritos.",
-   "at": 12.119,
-   "dur": 2.857
+   "text": "Le subo la cuota. A ver si espabila.",
+   "at": 17.171,
+   "dur": 2.066
   },
   {
-   "who": "Bernardo",
+   "who": "Damián",
    "mode": "normal",
-   "text": "Entonces el enamorado ha estado aquí. Detrás del mostrador.",
-   "at": 15.706,
-   "dur": 3.541
+   "text": "Esperad. En la redacción ha dibujado un mapa de la academia. Con una equis.",
+   "at": 19.967,
+   "dur": 3.877
   },
   {
-   "who": "Lucía",
-   "mode": "deleted",
-   "text": "Yo apuesto por el cartero. Siempre compra botones que no necesita.",
-   "at": 19.978,
-   "dur": 3.639
-  },
-  {
-   "who": "Bernardo",
-   "mode": "normal",
-   "text": "Lucía, el cartero compra botones porque se le caen. Míralo bien.",
-   "at": 24.347,
-   "dur": 3.627
-  },
-  {
-   "who": "Doña Pura (jefa)",
-   "mode": "normal",
-   "text": "Dejad de investigar y montad el escaparate de Navidad.",
-   "at": 28.704,
-   "dur": 3.354
-  },
-  {
-   "who": "Lucía",
+   "who": "Rocío",
    "mode": "shout",
-   "text": "¡¡Doña Pura, que la letra de la carta es la SUYA!!",
-   "at": 32.938,
-   "dur": 2.337,
+   "text": "¡¿UNA EQUIS?! ¡¿Qué hay enterrado aquí?!",
+   "at": 24.724,
+   "dur": 1.583,
    "react": [
-    "Bernardo",
-    "Doña Pura (jefa)"
+    "Agustina (directora)",
+    "Damián"
    ]
   },
   {
-   "who": "Doña Pura (jefa)",
-   "mode": "normal",
-   "text": "Vale. Me las escribo yo. Para que mi Anselmo se ponga celoso.",
-   "at": 36.005,
-   "dur": 3.521
+   "who": "Agustina (directora)",
+   "mode": "deleted",
+   "text": "Igual lo del sótano no eran ratones.",
+   "at": 27.037,
+   "dur": 2.069
   },
   {
-   "who": "Bernardo",
+   "who": "Damián",
    "mode": "normal",
-   "text": "¿Y funciona?",
-   "at": 40.256,
-   "dur": 0.896
+   "text": "Lo he encontrado. La equis es el radiador de mi aula.",
+   "at": 29.836,
+   "dur": 2.987
   },
   {
-   "who": "Doña Pura (jefa)",
+   "who": "Damián",
    "mode": "normal",
-   "text": "Ahora me trae churros cada mañana. Por eso huelen así las cartas.",
-   "at": 41.882,
-   "dur": 3.846
+   "text": "Fermín vive solo. Y en su casa no hay calefacción.",
+   "at": 33.553,
+   "dur": 2.901
+  },
+  {
+   "who": "Agustina (directora)",
+   "mode": "normal",
+   "text": "Ay, pobre hombre. Mañana le pongo un cojín.",
+   "at": 37.184,
+   "dur": 2.383
+  },
+  {
+   "who": "Rocío",
+   "mode": "normal",
+   "text": "Pues yo me apunto a su clase. En la sala de profes hace un frío que pela.",
+   "at": 40.297,
+   "dur": 3.768
   }
  ],
  "outro": {
-  "text": "¿Tú te escribirías cartas para poner celoso a alguien?",
-  "at": 46.108
+  "text": "¿Tú le aprobarías o le dejarías junto al radiador?",
+  "at": 44.446
  },
- "duration": 50.21,
- "group": "Mercería La Aguja · Equipo 🧵",
- "theme": "cielo",
+ "duration": 48.32,
+ "group": "Academia Babel · Profes 📖",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Lucía",
+   "name": "Rocío",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Bernardo",
+   "name": "Damián",
    "color": "#2d7be0",
    "voz": "hombre"
   },
   {
-   "name": "Doña Pura (jefa)",
-   "color": "#8a4fd8",
-   "voz": "abuela"
+   "name": "Agustina (directora)",
+   "color": "#1f8f6a",
+   "voz": "mujer"
   }
  ]
 }
