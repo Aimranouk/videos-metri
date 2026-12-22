@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Compra el MISMO abrigo cada martes… y lo devuelve el lunes 🧥",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["carmen", "toni", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En el mercadillo de los martes, nadie sabía lo del abrigo marrón… hasta hoy."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni... el señor del bigote ha comprado el abrigo marrón. Otra vez.", "bubble": "¡OTRA VEZ!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "text": "Catorce martes seguidos, Carmen. Y cada lunes vuelve a estar en el puesto."},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Mari, que dice Carmen que está enamorado de Reme, la del puesto.", "bubble": "¡AMOR!", "react": ["mari"]},
+    {"who": "mari", "to": "toni", "text": "Qué va. Ese mete algo en los bolsillos. Mensajes secretos."},
+    {"who": "carmen", "to": "mari", "text": "O billetes. Reme se ha comprado una freidora de aire nueva."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Y hoy ha pagado el abrigo con un billete de CINCUENTA y no quiere la vuelta!!", "bubble": "¡CINCUENTA!", "react": ["carmen", "mari"]},
+    {"who": "mari", "to": "carmen", "text": "Me lo acaba de contar el de los melones. Es Anselmo, el marido de Reme."},
+    {"who": "mari", "to": "toni", "text": "El abrigo es suyo. Ella lo vende cada martes para que se compre uno nuevo.", "react": ["toni", "carmen"]},
+    {"who": "carmen", "to": "mari", "text": "¿Y él lo recompra para no tirarlo? ¡Si tiene veinte años!"},
+    {"who": "mari", "text": "Y con lo que saca, Reme le ha comprado uno nuevo. Marrón. Igualito."}
+  ],
+  "outro": "¿Tú qué prenda no tirarías nunca?"
+}
