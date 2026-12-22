@@ -1,5 +1,5 @@
 {
- "title": "Viene CALVO a la peluquería cada viernes… y paga por el SECADOR 💈",
+ "title": "La tarta dice «POR FIN TE VAS»… y es para el PANADERO 🎂",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en la peluquería sabía lo del secador tres… hasta hoy.",
+   "text": "Hoy, seis y doce de la mañana. Alguien ve un encargo en la panadería.",
    "at": 0.35,
-   "dur": 3.239
+   "dur": 3.691
   },
   {
-   "who": "Yoli",
+   "who": "Vane",
    "mode": "normal",
-   "text": "¿Otra vez ha venido Don Eusebio? Si no tiene ni un pelo.",
-   "at": 4.319,
-   "dur": 2.868
+   "text": "¿Habéis visto la tarta del mostrador? Pone «POR FIN TE VAS, ERNESTO».",
+   "at": 4.771,
+   "dur": 3.594
   },
   {
-   "who": "Nando",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Cada viernes. Se mete cuarenta minutos bajo el secador tres y paga veinte euros.",
-   "at": 7.917,
-   "dur": 4.335
+   "text": "¿Ernesto? ¿El jefe? Si lleva cuarenta años amasando aquí.",
+   "at": 9.095,
+   "dur": 3.333,
+   "react": [
+    "Vane"
+   ]
   },
   {
-   "who": "Yoli",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Eso es que tiene una cita secreta. Ahí debajo no le oye nadie.",
-   "at": 12.982,
-   "dur": 3.286
+   "text": "La ha encargado Feli, su mujer. La he oído yo por teléfono.",
+   "at": 13.157,
+   "dur": 3.283
   },
   {
-   "who": "Nando",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Qué va. Ese viene a robar wifi. Lo tiene clarísimo.",
-   "at": 16.998,
-   "dur": 2.807
+   "text": "Pues blanco y en botella: lo echa de casa. En Navidad.",
+   "at": 17.17,
+   "dur": 2.793
   },
   {
-   "who": "Yoli",
+   "who": "Julián",
+   "mode": "normal",
+   "text": "Y ha pedido las letras de chocolate negro. Negro, como su corazón.",
+   "at": 20.693,
+   "dur": 3.836
+  },
+  {
+   "who": "Vane",
    "mode": "deleted",
-   "text": "Yo creo que es espía y el secador es una antena.",
-   "at": 20.534,
-   "dur": 2.57
+   "text": "Yo creo que Ernesto tiene otra en la panadería de enfrente.",
+   "at": 25.259,
+   "dur": 3.039
   },
   {
-   "who": "Nando",
-   "mode": "normal",
-   "text": "Esperad, que hoy me he acercado a escuchar. Os lo cuento.",
-   "at": 23.835,
-   "dur": 2.823
-  },
-  {
-   "who": "Nando",
+   "who": "Charo",
    "mode": "shout",
-   "text": "¡¡Está HABLANDO con el secador… y el secador le CONTESTA!!",
-   "at": 27.538,
-   "dur": 2.759,
+   "text": "¡¡Feli ha comprado DOS billetes… y uno es SOLO DE IDA!!",
+   "at": 29.178,
+   "dur": 2.624,
    "react": [
-    "Yoli"
+    "Vane",
+    "Julián"
    ]
   },
   {
-   "who": "Rosario",
+   "who": "Don Ernesto",
    "mode": "normal",
-   "text": "Hola, chicos. El secador no contesta. Contesto yo, desde el almacén.",
-   "at": 31.026,
-   "dur": 4.125
+   "text": "Buenos días. Sigo en el grupo, aunque no sé poner emojis.",
+   "at": 32.532,
+   "dur": 3.379
   },
   {
-   "who": "Rosario",
+   "who": "Don Ernesto",
    "mode": "normal",
-   "text": "Eusebio es mi marido. Por el tubo del secador le cuento los chismes del barrio.",
-   "at": 35.881,
-   "dur": 4.436,
+   "text": "El de ida es mío. Me jubilo. Me quedo en la playa para siempre.",
+   "at": 36.641,
+   "dur": 3.655,
    "react": [
-    "Yoli",
-    "Nando"
+    "Vane",
+    "Julián",
+    "Charo"
    ]
   },
   {
-   "who": "Rosario",
+   "who": "Don Ernesto",
    "mode": "normal",
-   "text": "Y Yoli, lo de tu novio el del gimnasio ya lo sabe toda la calle.",
-   "at": 41.047,
-   "dur": 3.757
+   "text": "Y el de vuelta es de Feli. Vuelve el lunes… de jefa. Suerte.",
+   "at": 41.026,
+   "dur": 3.549
   }
  ],
  "outro": {
-  "text": "¿Dónde se cuentan los chismes en tu barrio?",
-  "at": 45.184
+  "text": "¿Quién crees que va a mandar más: Ernesto o Feli?",
+  "at": 44.955
  },
- "duration": 48.64,
- "group": "Peluquería Rizos · Equipo 💈",
- "theme": "chicle",
+ "duration": 48.82,
+ "group": "Panadería La Espiga · Turnos 🥖",
+ "theme": "menta",
  "members": [
   {
-   "name": "Yoli",
+   "name": "Vane",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Nando",
+   "name": "Julián",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "hombre"
   },
   {
-   "name": "Rosario",
+   "name": "Charo",
+   "color": "#1f8f6a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Don Ernesto",
    "color": "#d9822b",
-   "voz": "abuela"
+   "voz": "abuelo"
   }
  ]
 }
