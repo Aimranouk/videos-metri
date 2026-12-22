@@ -1,5 +1,5 @@
 {
- "title": "Aparece un PAVO VIVO en el ascensor… con una nota: «Para Nochebuena» 🦃",
+ "title": "Cartas de AMOR para la jefa cada lunes… y SIN remite 💌",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, dos de la mañana. El grupo de vecinos no duerme.",
+   "text": "Hoy, nueve de la mañana. Mercería La Aguja. Ha llegado otra carta.",
    "at": 0.35,
-   "dur": 2.773
+   "dur": 3.541
   },
   {
-   "who": "Charo",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Hay un PAVO vivo en el ascensor. Con una nota: «Para Nochebuena».",
-   "at": 3.853,
-   "dur": 3.671
+   "text": "Otra carta de amor para Doña Pura. Sin remite. Ya van seis lunes.",
+   "at": 4.621,
+   "dur": 3.584
   },
   {
-   "who": "Quique",
+   "who": "Bernardo",
    "mode": "normal",
-   "text": "¿Para la cena de quién? Yo no he pedido ningún pavo.",
-   "at": 8.254,
-   "dur": 2.616,
+   "text": "La he olido. Huele a churros. Esto es una pista.",
+   "at": 8.936,
+   "dur": 2.453,
    "react": [
-    "Ainhoa"
+    "Lucía"
    ]
   },
   {
-   "who": "Ainhoa",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Se ha comido el ficus del portal y ha pulsado todos los botones.",
-   "at": 11.6,
-   "dur": 3.286
+   "text": "Y el sello está pegado con NUESTRO celo. El de cuadritos.",
+   "at": 12.119,
+   "dur": 2.857
   },
   {
-   "who": "Charo",
+   "who": "Bernardo",
    "mode": "normal",
-   "text": "Ahora está en el cuarto B. Viendo la tele. Con mi marido.",
-   "at": 15.616,
-   "dur": 3.229
+   "text": "Entonces el enamorado ha estado aquí. Detrás del mostrador.",
+   "at": 15.706,
+   "dur": 3.541
   },
   {
-   "who": "Quique",
+   "who": "Lucía",
    "mode": "deleted",
-   "text": "Pues yo tengo una cazuela grande, por si acaso.",
-   "at": 19.575,
-   "dur": 2.464
+   "text": "Yo apuesto por el cartero. Siempre compra botones que no necesita.",
+   "at": 19.978,
+   "dur": 3.639
   },
   {
-   "who": "Ainhoa",
+   "who": "Bernardo",
+   "mode": "normal",
+   "text": "Lucía, el cartero compra botones porque se le caen. Míralo bien.",
+   "at": 24.347,
+   "dur": 3.627
+  },
+  {
+   "who": "Doña Pura (jefa)",
+   "mode": "normal",
+   "text": "Dejad de investigar y montad el escaparate de Navidad.",
+   "at": 28.704,
+   "dur": 3.354
+  },
+  {
+   "who": "Lucía",
    "mode": "shout",
-   "text": "¡¡Quique, que el pavo está en el grupo y lo ha leído!!",
-   "at": 22.918,
-   "dur": 2.209,
+   "text": "¡¡Doña Pura, que la letra de la carta es la SUYA!!",
+   "at": 32.938,
+   "dur": 2.337,
    "react": [
-    "Charo",
-    "Quique"
+    "Bernardo",
+    "Doña Pura (jefa)"
    ]
   },
   {
-   "who": "Tomás (presidente)",
+   "who": "Doña Pura (jefa)",
    "mode": "normal",
-   "text": "Tranquilos. El pavo es mío. Se llama Nochebuena.",
-   "at": 25.857,
-   "dur": 2.887
+   "text": "Vale. Me las escribo yo. Para que mi Anselmo se ponga celoso.",
+   "at": 36.005,
+   "dur": 3.521
   },
   {
-   "who": "Charo",
+   "who": "Bernardo",
    "mode": "normal",
-   "text": "¿¡Cómo que se llama Nochebuena, Tomás!?",
-   "at": 29.474,
-   "dur": 2.148,
-   "react": [
-    "Quique"
-   ]
+   "text": "¿Y funciona?",
+   "at": 40.256,
+   "dur": 0.896
   },
   {
-   "who": "Tomás (presidente)",
+   "who": "Doña Pura (jefa)",
    "mode": "normal",
-   "text": "La nota no era para cenárselo. Era para que le hicierais sitio en la mesa.",
-   "at": 32.352,
-   "dur": 4.267
-  },
-  {
-   "who": "Tomás (presidente)",
-   "mode": "normal",
-   "text": "Ah, y Quique. Esa cazuela grande ya no la vas a volver a ver.",
-   "at": 37.349,
-   "dur": 3.397
+   "text": "Ahora me trae churros cada mañana. Por eso huelen así las cartas.",
+   "at": 41.882,
+   "dur": 3.846
   }
  ],
  "outro": {
-  "text": "¿Tú sentarías al pavo en la mesa de Nochebuena?",
-  "at": 41.126
+  "text": "¿Tú te escribirías cartas para poner celoso a alguien?",
+  "at": 46.108
  },
- "duration": 44.97,
- "group": "Comunidad Portal 12 🏢",
- "theme": "noche",
+ "duration": 50.21,
+ "group": "Mercería La Aguja · Equipo 🧵",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Charo",
+   "name": "Lucía",
    "color": "#e0457a",
-   "voz": "abuela"
-  },
-  {
-   "name": "Quique",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Ainhoa",
-   "color": "#d98a1f",
    "voz": "chica"
   },
   {
-   "name": "Tomás (presidente)",
-   "color": "#1f8f6a",
-   "voz": "abuelo"
+   "name": "Bernardo",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Doña Pura (jefa)",
+   "color": "#8a4fd8",
+   "voz": "abuela"
   }
  ]
 }
