@@ -1,5 +1,5 @@
 {
- "title": "Sale a las 4 en TRAJE… y se sube al camión de la BASURA 🚛",
+ "title": "El loro de la abuela suspira «Te quiero, FERMÍN»… y el abuelo es Antonio 🦜",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Bloque cuatro. Las cuatro y diez de la madrugada. Alguien escribe en el grupo.",
+   "text": "Grupo de la familia. Domingo, nueve de la mañana. Nadie esperaba este mensaje.",
    "at": 0.35,
-   "dur": 3.947
+   "dur": 4.258
   },
   {
-   "who": "Merche",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "¿Nadie ha visto al del sexto D? Sale cada noche en traje y corbata.",
-   "at": 5.027,
-   "dur": 3.981
+   "text": "¿Habéis oído al loro de la abuela? Ahora dice «Te quiero, Fermín».",
+   "at": 5.338,
+   "dur": 3.328
   },
   {
-   "who": "Iván",
+   "who": "Álvaro",
    "mode": "normal",
-   "text": "Sí. Con maletín. A las cuatro de la mañana. Eso no es normal.",
-   "at": 9.738,
-   "dur": 3.147
+   "text": "¿Fermín? Si el abuelo se llama Antonio. De toda la vida.",
+   "at": 9.396,
+   "dur": 2.739
   },
   {
-   "who": "Sonia",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Ayer lo seguí hasta la esquina. Va directo a los contenedores.",
-   "at": 13.615,
-   "dur": 3.158
+   "text": "Y lo dice cada tarde a las cinco. Con suspiro y todo.",
+   "at": 12.864,
+   "dur": 3.005
   },
   {
-   "who": "Merche",
+   "who": "Álvaro",
    "mode": "deleted",
-   "text": "Yo creo que es espía. O vampiro. O las dos cosas.",
-   "at": 17.503,
-   "dur": 3.009
+   "text": "Yo creo que la abuela tiene un novio en el centro de día.",
+   "at": 16.599,
+   "dur": 2.866
   },
   {
-   "who": "Iván",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Esperad, que lo estoy viendo desde la ventana. Ha frenado un camión.",
-   "at": 21.243,
-   "dur": 3.314
+   "text": "He preguntado al portero. En el edificio no vive ningún Fermín.",
+   "at": 20.195,
+   "dur": 3.52
   },
   {
-   "who": "Iván",
+   "who": "Álvaro",
+   "mode": "normal",
+   "text": "Pues hoy el loro ha dicho algo nuevo. Os lo copio tal cual.",
+   "at": 24.445,
+   "dur": 3.053
+  },
+  {
+   "who": "Álvaro",
    "mode": "shout",
-   "text": "¡¡Se ha subido al CAMIÓN DE LA BASURA con el maletín!!",
-   "at": 25.437,
-   "dur": 2.791,
+   "text": "¡¡«Fermín, ven, que Antonio ha bajado a por el pan»!!",
+   "at": 28.378,
+   "dur": 2.417,
    "react": [
-    "Merche",
-    "Sonia"
+    "Begoña"
    ]
   },
   {
-   "who": "Raúl",
+   "who": "Abuela Pura",
    "mode": "normal",
-   "text": "Buenas noches, vecinos. Soy Raúl, el del sexto D.",
-   "at": 28.958,
-   "dur": 2.993
+   "text": "Hola, hijos. Fermín es el galán de la telenovela de las cinco.",
+   "at": 31.525,
+   "dur": 3.5
   },
   {
-   "who": "Raúl",
+   "who": "Abuela Pura",
    "mode": "normal",
-   "text": "Conduzco el camión de la basura. El traje es por mi madre.",
-   "at": 32.681,
-   "dur": 3.328,
+   "text": "Llevo tres años viéndola. El loro ya se sabe los capítulos.",
+   "at": 35.756,
+   "dur": 3.765,
    "react": [
-    "Merche",
-    "Iván",
-    "Sonia"
+    "Begoña",
+    "Álvaro"
    ]
   },
   {
-   "who": "Raúl",
+   "who": "Abuela Pura",
    "mode": "normal",
-   "text": "Ella cree que soy director de banco. Y el sábado viene a verme.",
-   "at": 36.739,
-   "dur": 3.392
-  },
-  {
-   "who": "Raúl",
-   "mode": "normal",
-   "text": "Merche, ¿me haces de secretaria? Y Sonia, si me sigues, empuja un contenedor.",
-   "at": 40.861,
-   "dur": 4.373
+   "text": "Y vuestro abuelo, desde ayer, va con bigote y camisa abierta. Como Fermín.",
+   "at": 40.251,
+   "dur": 4.35
   }
  ],
  "outro": {
-  "text": "¿Tú le harías de secretaria a Raúl?",
-  "at": 45.614
+  "text": "¿Qué otra frase crees que se ha aprendido el loro?",
+  "at": 44.981
  },
- "duration": 48.87,
- "group": "Vecinos Bloque 4 · Los Almendros 🏢",
- "theme": "noche",
+ "duration": 48.78,
+ "group": "Los Ortega de siempre 🦜",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Merche",
-   "color": "#d9822b",
-   "voz": "abuela"
+   "name": "Begoña",
+   "color": "#c2409c",
+   "voz": "mujer"
   },
   {
-   "name": "Iván",
+   "name": "Álvaro",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Sonia",
-   "color": "#c2409c",
-   "voz": "chica"
-  },
-  {
-   "name": "Raúl",
-   "color": "#1f8f6a",
-   "voz": "hombre"
+   "name": "Abuela Pura",
+   "color": "#d9822b",
+   "voz": "abuela"
   }
  ]
 }
