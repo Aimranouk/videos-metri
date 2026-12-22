@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "«Hoy se lo digo a Lucía: SE ACABÓ»… en mitad del parque 💔",
+  "mood": "manana",
+  "barrio": "parque-infantil",
+  "cast": ["mari", "lola", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme dio la vuelta al parque antes de que parara el columpio."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... el padre del banco verde está hablando por teléfono.", "bubble": "¡PSST!"},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Ha dicho: «Hoy se lo digo a Lucía. Se acabó. Tres años es bastante».", "bubble": "¡SE ACABÓ!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco, el del banco verde deja a Lucía. Después de tres años.", "bubble": "¡LA DEJA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "¿Cómo que la deja? Si cada mañana le trae un zumo de melocotón."},
+    {"who": "lola", "to": "paco", "text": "Y dice que hoy le quita lo que más quiere. Delante de todas las madres.", "bubble": "¡DELANTE!", "react": ["mari"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que la deja HOY, en el arenero, delante de todo el parque!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Diez y cuarto. El padre se levanta. Lucía llega corriendo desde el tobogán."},
+    {"who": "narrador", "text": "Lucía tiene tres años. Y lleva un chupete rosa en la boca."},
+    {"who": "mari", "to": "paco", "text": "Ay, madre... que lo que se acaba es el chupete.", "bubble": "¡EL CHUPETE!", "react": ["paco", "lola"]},
+    {"who": "lola", "text": "Pues Lucía ni ha pestañeado. El que llora en el banco es él."},
+    {"who": "paco", "text": "Y el chupete ha acabado en la papelera. Ahora es mío. No preguntéis."}
+  ],
+  "outro": "¿Tú también habrías pensado lo peor?"
+}
