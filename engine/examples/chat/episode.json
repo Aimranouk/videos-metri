@@ -1,5 +1,5 @@
 {
- "title": "El loro de la abuela suspira «Te quiero, FERMÍN»… y el abuelo es Antonio 🦜",
+ "title": "Viene CALVO a la peluquería cada viernes… y paga por el SECADOR 💈",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,108 +10,108 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo de la familia. Domingo, nueve de la mañana. Nadie esperaba este mensaje.",
+   "text": "Nadie en la peluquería sabía lo del secador tres… hasta hoy.",
    "at": 0.35,
-   "dur": 4.258
+   "dur": 3.239
   },
   {
-   "who": "Begoña",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "¿Habéis oído al loro de la abuela? Ahora dice «Te quiero, Fermín».",
-   "at": 5.338,
-   "dur": 3.328
+   "text": "¿Otra vez ha venido Don Eusebio? Si no tiene ni un pelo.",
+   "at": 4.319,
+   "dur": 2.868
   },
   {
-   "who": "Álvaro",
+   "who": "Nando",
    "mode": "normal",
-   "text": "¿Fermín? Si el abuelo se llama Antonio. De toda la vida.",
-   "at": 9.396,
-   "dur": 2.739
+   "text": "Cada viernes. Se mete cuarenta minutos bajo el secador tres y paga veinte euros.",
+   "at": 7.917,
+   "dur": 4.335
   },
   {
-   "who": "Begoña",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Y lo dice cada tarde a las cinco. Con suspiro y todo.",
-   "at": 12.864,
-   "dur": 3.005
+   "text": "Eso es que tiene una cita secreta. Ahí debajo no le oye nadie.",
+   "at": 12.982,
+   "dur": 3.286
   },
   {
-   "who": "Álvaro",
+   "who": "Nando",
+   "mode": "normal",
+   "text": "Qué va. Ese viene a robar wifi. Lo tiene clarísimo.",
+   "at": 16.998,
+   "dur": 2.807
+  },
+  {
+   "who": "Yoli",
    "mode": "deleted",
-   "text": "Yo creo que la abuela tiene un novio en el centro de día.",
-   "at": 16.599,
-   "dur": 2.866
+   "text": "Yo creo que es espía y el secador es una antena.",
+   "at": 20.534,
+   "dur": 2.57
   },
   {
-   "who": "Begoña",
+   "who": "Nando",
    "mode": "normal",
-   "text": "He preguntado al portero. En el edificio no vive ningún Fermín.",
-   "at": 20.195,
-   "dur": 3.52
+   "text": "Esperad, que hoy me he acercado a escuchar. Os lo cuento.",
+   "at": 23.835,
+   "dur": 2.823
   },
   {
-   "who": "Álvaro",
-   "mode": "normal",
-   "text": "Pues hoy el loro ha dicho algo nuevo. Os lo copio tal cual.",
-   "at": 24.445,
-   "dur": 3.053
-  },
-  {
-   "who": "Álvaro",
+   "who": "Nando",
    "mode": "shout",
-   "text": "¡¡«Fermín, ven, que Antonio ha bajado a por el pan»!!",
-   "at": 28.378,
-   "dur": 2.417,
+   "text": "¡¡Está HABLANDO con el secador… y el secador le CONTESTA!!",
+   "at": 27.538,
+   "dur": 2.759,
    "react": [
-    "Begoña"
+    "Yoli"
    ]
   },
   {
-   "who": "Abuela Pura",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "Hola, hijos. Fermín es el galán de la telenovela de las cinco.",
-   "at": 31.525,
-   "dur": 3.5
+   "text": "Hola, chicos. El secador no contesta. Contesto yo, desde el almacén.",
+   "at": 31.026,
+   "dur": 4.125
   },
   {
-   "who": "Abuela Pura",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "Llevo tres años viéndola. El loro ya se sabe los capítulos.",
-   "at": 35.756,
-   "dur": 3.765,
+   "text": "Eusebio es mi marido. Por el tubo del secador le cuento los chismes del barrio.",
+   "at": 35.881,
+   "dur": 4.436,
    "react": [
-    "Begoña",
-    "Álvaro"
+    "Yoli",
+    "Nando"
    ]
   },
   {
-   "who": "Abuela Pura",
+   "who": "Rosario",
    "mode": "normal",
-   "text": "Y vuestro abuelo, desde ayer, va con bigote y camisa abierta. Como Fermín.",
-   "at": 40.251,
-   "dur": 4.35
+   "text": "Y Yoli, lo de tu novio el del gimnasio ya lo sabe toda la calle.",
+   "at": 41.047,
+   "dur": 3.757
   }
  ],
  "outro": {
-  "text": "¿Qué otra frase crees que se ha aprendido el loro?",
-  "at": 44.981
+  "text": "¿Dónde se cuentan los chismes en tu barrio?",
+  "at": 45.184
  },
- "duration": 48.78,
- "group": "Los Ortega de siempre 🦜",
- "theme": "cielo",
+ "duration": 48.64,
+ "group": "Peluquería Rizos · Equipo 💈",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#c2409c",
-   "voz": "mujer"
+   "name": "Yoli",
+   "color": "#e0457a",
+   "voz": "chica"
   },
   {
-   "name": "Álvaro",
+   "name": "Nando",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Abuela Pura",
+   "name": "Rosario",
    "color": "#d9822b",
    "voz": "abuela"
   }
