@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La calabaza crece medio metro en UNA noche… y RESPIRA 🎃",
+  "group": "Huertos del Río · Parcelas 🥕",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nacho", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Amparo", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Josefa (parcela 3)", "color": "#e0457a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Huerto del barrio, siete y doce de la mañana. Alguien manda una foto."},
+    {"who": "Nacho", "text": "¿Habéis visto la calabaza de Josefa? Ha crecido medio metro en UNA noche."},
+    {"who": "Amparo", "text": "Imposible. Ayer era como un balón. Hoy es como un puf."},
+    {"who": "Nacho", "text": "Y anoche Josefa estaba a las dos, con linterna, cantándole boleros."},
+    {"who": "Amparo", "mode": "deleted", "text": "Yo creo que la riega con algo que no es agua."},
+    {"who": "Amparo", "text": "Acabo de ponerle la mano encima. Está calentita. Y sube y baja."},
+    {"who": "Nacho", "mode": "shout", "text": "¡¿Cómo que SUBE Y BAJA?! ¡¡La calabaza RESPIRA!!", "react": ["Amparo"]},
+    {"who": "Josefa (parcela 3)", "text": "Buenos días. ¿Quién ha estado tocando a mi Canelo?"},
+    {"who": "Josefa (parcela 3)", "text": "Es el disfraz de calabaza del nieto. Canelo duerme dentro, que ahí no le encuentra el veterinario.", "react": ["Nacho", "Amparo"]},
+    {"who": "Nacho", "text": "Pues yo le he echado abono toda la mañana para que creciera más."},
+    {"who": "Josefa (parcela 3)", "text": "Por eso Canelo huele así. Hoy lo bañas tú, majo."}
+  ],
+  "outro": "¿Tú también habrías llamado a un científico?"
+}
