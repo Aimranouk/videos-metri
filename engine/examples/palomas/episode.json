@@ -1,131 +1,131 @@
 {
- "title": "Un AVIÓN de papel cruza de torre a torre… con un NÚMERO ✈️",
+ "title": "Compra el MISMO abrigo cada martes… y lo devuelve el lunes 🧥",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "pepe",
-  "lola",
-  "paco"
+  "carmen",
+  "toni",
+  "mari"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el casco antiguo, cada tarde, un avión de papel cruza de torre a torre.",
+   "text": "En el mercadillo de los martes, nadie sabía lo del abrigo marrón… hasta hoy.",
    "at": 0.35,
-   "dur": 4.032
+   "dur": 3.988
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola... lleva un número escrito. Ayer trescientos. Hoy, cuatrocientos doce.",
-   "at": 4.912,
-   "dur": 4.043,
-   "to": "lola",
+   "text": "Toni... el señor del bigote ha comprado el abrigo marrón. Otra vez.",
+   "at": 4.868,
+   "dur": 3.639,
+   "to": "toni",
    "bubble": {
-    "text": "¡UN NÚMERO!",
-    "over": "lola"
+    "text": "¡OTRA VEZ!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Eso son deudas, Paco. El del torreón le debe dinero a Ginés.",
-   "at": 9.135,
-   "dur": 3.134,
-   "to": "paco"
+   "text": "Catorce martes seguidos, Carmen. Y cada lunes vuelve a estar en el puesto.",
+   "at": 8.688,
+   "dur": 3.941,
+   "to": "carmen"
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Qué va. Son los días que llevan sin hablarse. Por un piso.",
-   "at": 12.448,
-   "dur": 2.874,
-   "to": "lola"
-  },
-  {
-   "who": "pepe",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Pues Ginés contesta con otro avión. Y siempre pone un número más alto.",
-   "at": 15.853,
-   "dur": 3.971,
-   "to": "paco",
+   "text": "Mari, que dice Carmen que está enamorado de Reme, la del puesto.",
+   "at": 13.159,
+   "dur": 3.211,
+   "to": "mari",
    "bubble": {
-    "text": "¡SUBASTA!",
-    "over": "paco"
+    "text": "¡AMOR!",
+    "over": "mari"
    },
    "react": [
-    "paco"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Están subastando algo. El torreón. O a la suegra.",
-   "at": 20.003,
-   "dur": 2.746,
-   "to": "pepe"
+   "text": "Qué va. Ese mete algo en los bolsillos. Mensajes secretos.",
+   "at": 16.55,
+   "dur": 2.783,
+   "to": "toni"
   },
   {
-   "who": "pepe",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "O billetes. Reme se ha comprado una freidora de aire nueva.",
+   "at": 19.513,
+   "dur": 3.297,
+   "to": "mari"
+  },
+  {
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Y hoy el avión pone MIL... y Ginés ha sacado el champán!!",
-   "at": 23.08,
-   "dur": 3.069,
+   "text": "¡¡Y hoy ha pagado el abrigo con un billete de CINCUENTA y no quiere la vuelta!!",
+   "at": 23.141,
+   "dur": 3.584,
    "bubble": {
-    "text": "¡MIL!",
-    "over": "pepe"
+    "text": "¡CINCUENTA!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "paco"
+    "carmen",
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Me lo ha contado la portera. Son dos jubilados con una apuesta.",
-   "at": 26.329,
-   "dur": 3.417,
-   "to": "pepe"
+   "text": "Me lo acaba de contar el de los melones. Es Anselmo, el marido de Reme.",
+   "at": 26.905,
+   "dur": 3.51,
+   "to": "carmen"
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Cuentan las palomas que se les posan en el balcón. Gana el primero que llega a mil.",
-   "at": 29.926,
-   "dur": 4.094,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Mil palomas? Si soy yo. Voy y vuelvo de un balcón a otro. Por las migas.",
-   "at": 34.201,
-   "dur": 3.665,
-   "to": "lola",
+   "text": "El abrigo es suyo. Ella lo vende cada martes para que se compre uno nuevo.",
+   "at": 30.595,
+   "dur": 3.617,
+   "to": "toni",
    "react": [
-    "lola",
-    "pepe"
+    "toni",
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y hoy he ido más a casa de Ginés. Ponía magdalenas.",
-   "at": 38.046,
-   "dur": 2.75
+   "text": "¿Y él lo recompra para no tirarlo? ¡Si tiene veinte años!",
+   "at": 34.392,
+   "dur": 3.228,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y con lo que saca, Reme le ha comprado uno nuevo. Marrón. Igualito.",
+   "at": 37.8,
+   "dur": 3.323
   }
  ],
  "outro": {
-  "text": "¿Tú a qué balcón irías?",
-  "at": 41.175
+  "text": "¿Tú qué prenda no tirarías nunca?",
+  "at": 41.503
  },
- "duration": 43.98
+ "duration": 44.71
 }
