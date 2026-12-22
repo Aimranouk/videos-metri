@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Viene CALVO a la peluquería cada viernes… y paga por el SECADOR 💈",
+  "group": "Peluquería Rizos · Equipo 💈",
+  "theme": "chicle",
+  "members": [
+    {"name": "Yoli", "color": "#e0457a", "voz": "chica"},
+    {"name": "Nando", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Rosario", "color": "#d9822b", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la peluquería sabía lo del secador tres… hasta hoy."},
+    {"who": "Yoli", "text": "¿Otra vez ha venido Don Eusebio? Si no tiene ni un pelo."},
+    {"who": "Nando", "text": "Cada viernes. Se mete cuarenta minutos bajo el secador tres y paga veinte euros."},
+    {"who": "Yoli", "text": "Eso es que tiene una cita secreta. Ahí debajo no le oye nadie."},
+    {"who": "Nando", "text": "Qué va. Ese viene a robar wifi. Lo tiene clarísimo."},
+    {"who": "Yoli", "mode": "deleted", "text": "Yo creo que es espía y el secador es una antena."},
+    {"who": "Nando", "text": "Esperad, que hoy me he acercado a escuchar. Os lo cuento."},
+    {"who": "Nando", "mode": "shout", "text": "¡¡Está HABLANDO con el secador… y el secador le CONTESTA!!", "react": ["Yoli"]},
+    {"who": "Rosario", "text": "Hola, chicos. El secador no contesta. Contesto yo, desde el almacén."},
+    {"who": "Rosario", "text": "Eusebio es mi marido. Por el tubo del secador le cuento los chismes del barrio.", "react": ["Yoli", "Nando"]},
+    {"who": "Rosario", "text": "Y Yoli, lo de tu novio el del gimnasio ya lo sabe toda la calle."}
+  ],
+  "outro": "¿Dónde se cuentan los chismes en tu barrio?"
+}
