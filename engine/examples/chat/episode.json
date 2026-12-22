@@ -1,5 +1,5 @@
 {
- "title": "Entra a la SAUNA con una maleta cada día… y nunca suda 🧳",
+ "title": "Aparece un PAVO VIVO en el ascensor… con una nota: «Para Nochebuena» 🦃",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie la ha visto entrenar nunca. Y hoy recepción abre una investigación.",
+   "text": "Hoy, dos de la mañana. El grupo de vecinos no duerme.",
    "at": 0.35,
-   "dur": 4.006
+   "dur": 2.773
   },
   {
-   "who": "Iker",
+   "who": "Charo",
    "mode": "normal",
-   "text": "La señora Pilar ha vuelto a entrar en la sauna. Con la maleta.",
-   "at": 5.086,
-   "dur": 3.191
+   "text": "Hay un PAVO vivo en el ascensor. Con una nota: «Para Nochebuena».",
+   "at": 3.853,
+   "dur": 3.671
   },
   {
-   "who": "Sonia",
+   "who": "Quique",
    "mode": "normal",
-   "text": "¿Otra vez? Lleva tres horas ahí dentro y sale peinadísima.",
-   "at": 9.007,
-   "dur": 3.107
-  },
-  {
-   "who": "Iker",
-   "mode": "normal",
-   "text": "Y la maleta sale el doble de pesada. Lo he medido.",
-   "at": 12.844,
-   "dur": 2.653,
+   "text": "¿Para la cena de quién? Yo no he pedido ningún pavo.",
+   "at": 8.254,
+   "dur": 2.616,
    "react": [
-    "Sonia"
+    "Ainhoa"
    ]
   },
   {
-   "who": "Sonia",
+   "who": "Ainhoa",
    "mode": "normal",
-   "text": "Faltan doce toallas, dos secadores y una silla giratoria.",
-   "at": 16.227,
-   "dur": 3.197
+   "text": "Se ha comido el ficus del portal y ha pulsado todos los botones.",
+   "at": 11.6,
+   "dur": 3.286
   },
   {
-   "who": "Iker",
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Ahora está en el cuarto B. Viendo la tele. Con mi marido.",
+   "at": 15.616,
+   "dur": 3.229
+  },
+  {
+   "who": "Quique",
    "mode": "deleted",
-   "text": "Yo creo que vive ahí dentro.",
-   "at": 20.154,
-   "dur": 1.606
+   "text": "Pues yo tengo una cazuela grande, por si acaso.",
+   "at": 19.575,
+   "dur": 2.464
   },
   {
-   "who": "Sonia",
+   "who": "Ainhoa",
    "mode": "shout",
-   "text": "¡¡Se está llevando el gimnasio a trozos en esa maleta!!",
-   "at": 22.64,
-   "dur": 2.61,
+   "text": "¡¡Quique, que el pavo está en el grupo y lo ha leído!!",
+   "at": 22.918,
+   "dur": 2.209,
    "react": [
-    "Iker"
+    "Charo",
+    "Quique"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Tomás (presidente)",
    "mode": "normal",
-   "text": "He pegado la oreja a la puerta. Se oyen tijeras. Y cola.",
-   "at": 25.98,
-   "dur": 3.012
+   "text": "Tranquilos. El pavo es mío. Se llama Nochebuena.",
+   "at": 25.857,
+   "dur": 2.887
   },
   {
-   "who": "Maribel (jefa)",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Chicos, dejadla. Ha montado una peluquería en la sauna.",
-   "at": 29.722,
-   "dur": 2.965
-  },
-  {
-   "who": "Sonia",
-   "mode": "normal",
-   "text": "¿¡Y tú cómo lo sabes, Maribel!?",
-   "at": 33.417,
-   "dur": 1.581,
+   "text": "¿¡Cómo que se llama Nochebuena, Tomás!?",
+   "at": 29.474,
+   "dur": 2.148,
    "react": [
-    "Iker"
+    "Quique"
    ]
   },
   {
-   "who": "Maribel (jefa)",
+   "who": "Tomás (presidente)",
    "mode": "normal",
-   "text": "Porque soy su mejor clienta. Mechas y vapor gratis. Lista de espera: tres meses.",
-   "at": 35.728,
-   "dur": 4.587
+   "text": "La nota no era para cenárselo. Era para que le hicierais sitio en la mesa.",
+   "at": 32.352,
+   "dur": 4.267
+  },
+  {
+   "who": "Tomás (presidente)",
+   "mode": "normal",
+   "text": "Ah, y Quique. Esa cazuela grande ya no la vas a volver a ver.",
+   "at": 37.349,
+   "dur": 3.397
   }
  ],
  "outro": {
-  "text": "¿Te cortarías el pelo en la sauna del gimnasio?",
-  "at": 40.695
+  "text": "¿Tú sentarías al pavo en la mesa de Nochebuena?",
+  "at": 41.126
  },
- "duration": 44.52,
- "group": "Gimnasio Titán · Recepción 🏋️",
- "theme": "menta",
+ "duration": 44.97,
+ "group": "Comunidad Portal 12 🏢",
+ "theme": "noche",
  "members": [
   {
-   "name": "Iker",
+   "name": "Charo",
+   "color": "#e0457a",
+   "voz": "abuela"
+  },
+  {
+   "name": "Quique",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Sonia",
-   "color": "#e0457a",
+   "name": "Ainhoa",
+   "color": "#d98a1f",
    "voz": "chica"
   },
   {
-   "name": "Maribel (jefa)",
+   "name": "Tomás (presidente)",
    "color": "#1f8f6a",
-   "voz": "mujer"
+   "voz": "abuelo"
   }
  ]
 }
