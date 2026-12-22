@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Sale a las 4 en TRAJE… y se sube al camión de la BASURA 🚛",
+  "group": "Vecinos Bloque 4 · Los Almendros 🏢",
+  "theme": "noche",
+  "members": [
+    {"name": "Merche", "color": "#d9822b", "voz": "abuela"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Sonia", "color": "#c2409c", "voz": "chica"},
+    {"name": "Raúl", "color": "#1f8f6a", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Bloque cuatro. Las cuatro y diez de la madrugada. Alguien escribe en el grupo."},
+    {"who": "Merche", "text": "¿Nadie ha visto al del sexto D? Sale cada noche en traje y corbata."},
+    {"who": "Iván", "text": "Sí. Con maletín. A las cuatro de la mañana. Eso no es normal."},
+    {"who": "Sonia", "text": "Ayer lo seguí hasta la esquina. Va directo a los contenedores."},
+    {"who": "Merche", "mode": "deleted", "text": "Yo creo que es espía. O vampiro. O las dos cosas."},
+    {"who": "Iván", "text": "Esperad, que lo estoy viendo desde la ventana. Ha frenado un camión."},
+    {"who": "Iván", "mode": "shout", "text": "¡¡Se ha subido al CAMIÓN DE LA BASURA con el maletín!!", "react": ["Merche", "Sonia"]},
+    {"who": "Raúl", "text": "Buenas noches, vecinos. Soy Raúl, el del sexto D."},
+    {"who": "Raúl", "text": "Conduzco el camión de la basura. El traje es por mi madre.", "react": ["Merche", "Iván", "Sonia"]},
+    {"who": "Raúl", "text": "Ella cree que soy director de banco. Y el sábado viene a verme."},
+    {"who": "Raúl", "text": "Merche, ¿me haces de secretaria? Y Sonia, si me sigues, empuja un contenedor."}
+  ],
+  "outro": "¿Tú le harías de secretaria a Raúl?"
+}
