@@ -1,133 +1,166 @@
 {
- "title": "El quiosquero pone «SE TRASPASA»… y debajo, «MI CORAZÓN» 💘",
+ "title": "Al farero le toca el GORDO cada año… y nunca cobra 🎰",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "lola"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El quiosco de la calle mayor tiene un cartel nuevo. Y el barrio no duerme.",
+   "text": "Veintidós de diciembre, nueve de la mañana. El farero baja gritando como un loco.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 4.523
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi... pone «Se traspasa». Benito se va del barrio.",
-   "at": 4.805,
-   "dur": 2.619,
-   "to": "rosi",
+   "text": "Lola... el farero ha gritado «¡me ha tocado!». Tres veces.",
+   "at": 5.403,
+   "dur": 2.771,
+   "to": "lola",
    "bubble": {
-    "text": "¡SE VA!",
-    "over": "rosi"
+    "text": "¡LE TOCÓ!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Benito? Si ese quiosco tiene más años que la farola.",
-   "at": 7.604,
-   "dur": 2.717,
-   "to": "toni"
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Pues debajo, en pequeñito, pone otra cosa. «Mi corazón».",
-   "at": 10.851,
-   "dur": 2.973,
-   "to": "rosi",
+   "text": "Mari, al farero le ha tocado el Gordo. Entero. Él solito.",
+   "at": 8.704,
+   "dur": 2.899,
+   "to": "mari",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "rosi"
+    "text": "¡EL GORDO!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y la de la mercería ha cerrado hoy. Con una nota: «Me voy con quien yo sé».",
-   "at": 14.004,
-   "dur": 3.847,
-   "to": "lola"
+   "text": "Y dice que vende el faro. Para comprarse un yate con jacuzzi.",
+   "at": 11.782,
+   "dur": 3.213,
+   "to": "paco",
+   "bubble": {
+    "text": "¡UN YATE!",
+    "over": "paco"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Vender el faro? ¡Pero si nosotros vivimos en la barandilla!",
+   "at": 15.176,
+   "dur": 3.042,
+   "to": "mari"
   },
   {
    "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que se FUGAN juntos en la moto del butanero!!",
-   "at": 18.181,
-   "dur": 2.265,
+   "text": "¡¡Que nos DESAHUCIAN por culpa de un décimo!!",
+   "at": 18.548,
+   "dur": 2.017,
    "bubble": {
-    "text": "¡SE FUGAN!",
+    "text": "¡DESAHUCIO!",
     "over": "lola"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las ocho, Benito sale con una maleta. Y la mercera le espera con dos cascos.",
-   "at": 20.626,
-   "dur": 4.301
+   "text": "Paco se asoma a la ventana del farero. La radio sigue cantando números.",
+   "at": 20.745,
+   "dur": 3.989
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Lola... esa radio es un casete. El sorteo es de hace once años.",
+   "at": 24.914,
+   "dur": 3.436,
+   "to": "lola",
+   "bubble": {
+    "text": "¡ONCE AÑOS!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Y en once años nadie se lo ha dicho?",
+   "at": 28.53,
+   "dur": 1.945,
+   "to": "paco"
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Esperad... que al cartel se le ha caído un trozo. Aquí sigue.",
-   "at": 25.107,
-   "dur": 2.873,
-   "to": "toni"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "«Se traspasa por jubilación. Gratis. A mi corazón: la paloma de las gafas de sol».",
-   "at": 28.161,
-   "dur": 4.493
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿Yo? ¿Un quiosco? Si yo solo venía a robarle las migas del bocadillo.",
-   "at": 32.834,
-   "dur": 3.596
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Bueno. Primera decisión de empresa: el periódico, a dos migas.",
-   "at": 36.61,
-   "dur": 3.219,
+   "text": "Ni se te ocurra. Cada año invita a churros a todo el puerto.",
+   "at": 30.655,
+   "dur": 3.109,
+   "to": "mari",
    "bubble": {
-    "text": "¡JEFE!",
-    "over": "toni"
+    "text": "¡CHURROS!",
+    "over": "mari"
    },
    "react": [
-    "rosi",
-    "lola"
+    "paco"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Vale... pero entonces el yate no existe, ¿no?",
+   "at": 33.945,
+   "dur": 2.106,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Existen once. De juguete. Y el jacuzzi es la bañera.",
+   "at": 36.231,
+   "dur": 2.788,
+   "to": "mari",
+   "bubble": {
+    "text": "¡ONCE YATES!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Le dejarías tu negocio a quien te roba el bocadillo?",
-  "at": 40.209
+  "text": "¿Tú le dirías la verdad al farero?",
+  "at": 39.398
  },
- "duration": 44.29
+ "duration": 42.6
 }
