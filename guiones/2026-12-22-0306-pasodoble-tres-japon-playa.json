@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Suena un PASODOBLE cada noche a las 3… en un piso de playa VACÍO 💃",
+  "mood": "noche",
+  "barrio": "apartamentos-playa",
+  "cast": ["pepe", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Diciembre. Los apartamentos de la playa, vacíos. Todos... menos uno."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen... en el quinto C se enciende la luz cada noche. A las tres.", "bubble": "¡A LAS TRES!", "react": ["carmen"]},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni, la viuda del quinto C no duerme. Y se oye música.", "bubble": "¡MÚSICA!", "react": ["toni"]},
+    {"who": "toni", "to": "pepe", "text": "Un pasodoble. Y ella diciendo «un, dos, tres... más pegadito».", "bubble": "¡PEGADITO!", "react": ["pepe", "carmen"]},
+    {"who": "pepe", "to": "toni", "text": "¿Más pegadito? ¿A quién? ¡Si vive sola desde el ochenta!"},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que la viuda tiene un NOVIO que viene de madrugada!!", "bubble": "¡UN NOVIO!", "react": ["pepe", "toni"]},
+    {"who": "narrador", "text": "Toni se pone las gafas de sol. De noche. Y se acerca al cristal a investigar."},
+    {"who": "toni", "to": "carmen", "text": "Ni novio ni nada. Está bailando delante del ordenador. Con doscientos.", "bubble": "¡DOSCIENTOS!", "react": ["carmen", "pepe"]},
+    {"who": "pepe", "to": "toni", "text": "¿Doscientos novios? ¿A las tres de la mañana?"},
+    {"who": "toni", "to": "pepe", "text": "Alumnos. Da clases de pasodoble a Japón. Allí son las once.", "bubble": "¡JAPÓN!", "react": ["pepe", "carmen"]},
+    {"who": "carmen", "to": "toni", "text": "Ay, qué maravilla. Mañana me apunto yo también."},
+    {"who": "toni", "to": "carmen", "text": "Imposible, hay lista de espera. Yo voy martes y jueves. Me llaman «Toni-san».", "bubble": "¡TONI-SAN!", "react": ["pepe", "carmen"]}
+  ],
+  "outro": "¿Tú te apuntarías a las clases de la viuda?"
+}
