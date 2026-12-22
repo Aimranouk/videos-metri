@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El abuelo lleva 3 días en el TRASTERO… y se oye una SIERRA 🪚",
+  "group": "Familia Ortega 🎄",
+  "theme": "noche",
+  "members": [
+    {"name": "Begoña", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Rober", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tía Pili", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Abuelo Ramiro", "color": "#c47a12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, nueve y doce. Grupo de la familia. Nadie ha desayunado tranquilo."},
+    {"who": "Begoña", "text": "¿Por qué el abuelo lleva tres días encerrado en el trastero?"},
+    {"who": "Rober", "text": "He pegado la oreja. Se oye una SIERRA. Toda la noche.", "react": ["Begoña"]},
+    {"who": "Tía Pili", "text": "Y ha comprado veinte metros de madera. Lo he visto en la ferretería."},
+    {"who": "Begoña", "text": "Rober, mira por la rendija. Que eres el más delgado."},
+    {"who": "Rober", "text": "Hay planos en la pared. Y pone «LA HUIDA» en rojo.", "react": ["Tía Pili"]},
+    {"who": "Tía Pili", "mode": "deleted", "text": "Se está haciendo una barca para irse con la viuda del sexto."},
+    {"who": "Begoña", "mode": "shout", "text": "¡¿Cómo que el abuelo se nos FUGA en barca en Nochebuena?!", "react": ["Rober", "Tía Pili"]},
+    {"who": "narrador", "text": "Nueve y treinta y uno. El abuelo Ramiro se ha unido al grupo."},
+    {"who": "Abuelo Ramiro", "text": "No es una barca. Es una mesa de once metros."},
+    {"who": "Abuelo Ramiro", "text": "He invitado a cuarenta del pueblo a cenar en Nochebuena.", "react": ["Begoña"]},
+    {"who": "Abuelo Ramiro", "text": "Y la huida es la mía. Me voy a la playa. Cocináis vosotros."}
+  ],
+  "outro": "¿Tú te quedarías a cocinar para cuarenta?"
+}
