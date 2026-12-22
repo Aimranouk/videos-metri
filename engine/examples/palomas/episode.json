@@ -1,166 +1,167 @@
 {
- "title": "Al farero le toca el GORDO cada año… y nunca cobra 🎰",
+ "title": "Suena un PASODOBLE cada noche a las 3… en un piso de playa VACÍO 💃",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "pepe",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Veintidós de diciembre, nueve de la mañana. El farero baja gritando como un loco.",
+   "text": "Diciembre. Los apartamentos de la playa, vacíos. Todos... menos uno.",
    "at": 0.35,
-   "dur": 4.523
+   "dur": 3.627
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Lola... el farero ha gritado «¡me ha tocado!». Tres veces.",
-   "at": 5.403,
-   "dur": 2.771,
-   "to": "lola",
+   "text": "Carmen... en el quinto C se enciende la luz cada noche. A las tres.",
+   "at": 4.507,
+   "dur": 3.436,
+   "to": "carmen",
    "bubble": {
-    "text": "¡LE TOCÓ!",
-    "over": "lola"
+    "text": "¡A LAS TRES!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari, al farero le ha tocado el Gordo. Entero. Él solito.",
-   "at": 8.704,
-   "dur": 2.899,
-   "to": "mari",
+   "text": "Toni, la viuda del quinto C no duerme. Y se oye música.",
+   "at": 8.473,
+   "dur": 3.362,
+   "to": "toni",
    "bubble": {
-    "text": "¡EL GORDO!",
-    "over": "mari"
+    "text": "¡MÚSICA!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y dice que vende el faro. Para comprarse un yate con jacuzzi.",
-   "at": 11.782,
-   "dur": 3.213,
-   "to": "paco",
+   "text": "Un pasodoble. Y ella diciendo «un, dos, tres... más pegadito».",
+   "at": 12.015,
+   "dur": 3.169,
+   "to": "pepe",
    "bubble": {
-    "text": "¡UN YATE!",
-    "over": "paco"
+    "text": "¡PEGADITO!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "pepe",
+    "carmen"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Vender el faro? ¡Pero si nosotros vivimos en la barandilla!",
-   "at": 15.176,
-   "dur": 3.042,
-   "to": "mari"
+   "text": "¿Más pegadito? ¿A quién? ¡Si vive sola desde el ochenta!",
+   "at": 15.364,
+   "dur": 2.89,
+   "to": "toni"
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que nos DESAHUCIAN por culpa de un décimo!!",
-   "at": 18.548,
-   "dur": 2.017,
+   "text": "¡¡Que la viuda tiene un NOVIO que viene de madrugada!!",
+   "at": 18.584,
+   "dur": 2.632,
    "bubble": {
-    "text": "¡DESAHUCIO!",
-    "over": "lola"
+    "text": "¡UN NOVIO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "pepe",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Paco se asoma a la ventana del farero. La radio sigue cantando números.",
-   "at": 20.745,
-   "dur": 3.989
+   "text": "Toni se pone las gafas de sol. De noche. Y se acerca al cristal a investigar.",
+   "at": 21.397,
+   "dur": 4.326
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Lola... esa radio es un casete. El sorteo es de hace once años.",
-   "at": 24.914,
-   "dur": 3.436,
-   "to": "lola",
+   "text": "Ni novio ni nada. Está bailando delante del ordenador. Con doscientos.",
+   "at": 25.903,
+   "dur": 3.726,
+   "to": "carmen",
    "bubble": {
-    "text": "¡ONCE AÑOS!",
-    "over": "lola"
+    "text": "¡DOSCIENTOS!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "mari"
+    "carmen",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Y en once años nadie se lo ha dicho?",
-   "at": 28.53,
-   "dur": 1.945,
-   "to": "paco"
+   "text": "¿Doscientos novios? ¿A las tres de la mañana?",
+   "at": 29.809,
+   "dur": 2.298,
+   "to": "toni"
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Ni se te ocurra. Cada año invita a churros a todo el puerto.",
-   "at": 30.655,
-   "dur": 3.109,
-   "to": "mari",
+   "text": "Alumnos. Da clases de pasodoble a Japón. Allí son las once.",
+   "at": 32.287,
+   "dur": 3.144,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CHURROS!",
-    "over": "mari"
+    "text": "¡JAPÓN!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Vale... pero entonces el yate no existe, ¿no?",
-   "at": 33.945,
-   "dur": 2.106,
-   "to": "lola"
+   "text": "Ay, qué maravilla. Mañana me apunto yo también.",
+   "at": 35.611,
+   "dur": 2.614,
+   "to": "toni"
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Existen once. De juguete. Y el jacuzzi es la bañera.",
-   "at": 36.231,
-   "dur": 2.788,
-   "to": "mari",
+   "text": "Imposible, hay lista de espera. Yo voy martes y jueves. Me llaman «Toni-san».",
+   "at": 38.405,
+   "dur": 4.107,
+   "to": "carmen",
    "bubble": {
-    "text": "¡ONCE YATES!",
-    "over": "mari"
+    "text": "¡TONI-SAN!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "pepe",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú le dirías la verdad al farero?",
-  "at": 39.398
+  "text": "¿Tú te apuntarías a las clases de la viuda?",
+  "at": 42.892
  },
- "duration": 42.6
+ "duration": 46.42
 }
