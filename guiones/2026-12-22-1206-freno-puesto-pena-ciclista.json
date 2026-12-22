@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Tiene 78 años, nos GANA cada domingo… y su bici ZUMBA 🚴",
+  "group": "Peña Ciclista Los Lentos 🚴",
+  "theme": "cielo",
+  "members": [
+    {"name": "Paqui", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Andrés", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Nerea", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Fermín (presi)", "color": "#c47a12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, ocho y cuarto. Grupo de la peña ciclista. Algo no cuadra."},
+    {"who": "Paqui", "text": "¿Nadie va a decir nada de que Fermín, con setenta y ocho, nos gana?"},
+    {"who": "Andrés", "text": "Hoy ha subido el puerto SILBANDO. Yo iba echando el hígado.", "react": ["Nerea"]},
+    {"who": "Nerea", "text": "Y su bici hace un zumbido raro en las cuestas. Lo he oído."},
+    {"who": "Paqui", "text": "Andrés, tú que vas detrás. ¿Le has visto algo bajo el sillín?"},
+    {"who": "Andrés", "text": "Una cajita negra. Y un cable que se mete por el cuadro.", "react": ["Paqui"]},
+    {"who": "Nerea", "mode": "deleted", "text": "Eso es un motor. En las carreras te echan de por vida."},
+    {"who": "Paqui", "mode": "shout", "text": "¡¿Cómo que Fermín lleva un MOTOR escondido en la bici?!", "react": ["Andrés", "Nerea"]},
+    {"who": "narrador", "text": "Ocho y treinta y dos. Fermín está escribiendo…"},
+    {"who": "Fermín (presi)", "text": "La cajita es una radio. Escucho el fútbol subiendo. Eso zumba."},
+    {"who": "Fermín (presi)", "text": "Y no gano yo. Perdéis vosotros. En agosto os apreté los frenos.", "react": ["Andrés"]},
+    {"who": "Fermín (presi)", "text": "Cinco meses entrenando con freno. Ahora estáis fortísimos. De nada."}
+  ],
+  "outro": "¿Tú te habrías dado cuenta del freno?"
+}
