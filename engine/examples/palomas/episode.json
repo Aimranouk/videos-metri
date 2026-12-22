@@ -1,144 +1,135 @@
 {
- "title": "Cada noche aparece un ENANO de jardín más en el chalet 9 🧌",
+ "title": "El del chiringuito sale cada mañana en pedalò… con una NEVERA 🧊",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
+  "rosi",
   "paco",
-  "lola",
-  "mari"
+  "carmen"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la urbanización alguien cuenta enanos de jardín. Y las cuentas no salen.",
+   "text": "Nadie en la playa sabía qué hacía el del chiringuito cada mañana de invierno.",
    "at": 0.35,
-   "dur": 4.056
+   "dur": 4.117
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Paco... el del chiringuito sale en pedalò. A las siete. Con una nevera.",
+   "at": 4.997,
+   "dur": 3.618,
+   "to": "paco",
+   "bubble": {
+    "text": "¡UNA NEVERA!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
   },
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Lola... en el chalet nueve ayer había siete enanos. Hoy hay ocho.",
-   "at": 4.936,
-   "dur": 3.172,
-   "to": "lola",
+   "text": "Carmen, y vuelve sin la nevera. Ya van doce mañanas.",
+   "at": 9.145,
+   "dur": 2.915,
+   "to": "carmen",
    "bubble": {
-    "text": "¡OCHO!",
-    "over": "lola"
+    "text": "¡DOCE!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, y todos miran fijamente a la casa del vecino del diez.",
-   "at": 8.638,
-   "dur": 3.195,
-   "to": "mari",
-   "bubble": {
-    "text": "¡LE MIRAN!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y el del diez se ha comprado unos prismáticos. Y una escalera.",
-   "at": 12.012,
-   "dur": 2.976,
+   "text": "Y pesaba muchísimo. El pedalò iba medio hundido.",
+   "at": 12.24,
+   "dur": 3.012,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "mari"
+    "text": "¡PESA!",
+    "over": "rosi"
    }
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Esta mañana el enano nuevo llevaba su misma gorra. Clavadita.",
-   "at": 15.169,
-   "dur": 3.373,
-   "react": [
-    "lola",
-    "mari"
-   ]
+   "text": "¿Doce neveras al fondo del mar? ¿Y qué lleva dentro?",
+   "at": 15.432,
+   "dur": 2.618
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que hay una GUERRA de enanos entre el nueve y el diez!!",
-   "at": 18.872,
-   "dur": 2.459,
+   "text": "¡¡Que está escondiendo un TESORO en la bahía!!",
+   "at": 18.381,
+   "dur": 2.041,
    "bubble": {
-    "text": "¡GUERRA!",
-    "over": "lola"
+    "text": "¡TESORO!",
+    "over": "paco"
    },
    "react": [
-    "paco",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al atardecer, el del diez salta la valla blanca. Con un enano en brazos.",
-   "at": 21.511,
+   "text": "Carmen le sigue volando, gafas puestas, hasta la playa de enfrente.",
+   "at": 20.602,
    "dur": 3.691
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¡Es él! Los trae él. Su tía Fefa le regala uno cada semana.",
-   "at": 25.382,
-   "dur": 3.069,
-   "bubble": {
-    "text": "¡ES ÉL!",
-    "over": "mari"
-   }
+   "text": "Ni tesoro ni nada. Llena la nevera de arena. Y se la trae.",
+   "at": 24.472,
+   "dur": 3.159
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¿Que roba arena? ¿Para qué quiere arena ese hombre?",
+   "at": 27.811,
+   "dur": 2.471,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Cada invierno el mar se lleva su playa. Y en verano no le caben las hamacas.",
+   "at": 30.462,
+   "dur": 4.338
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Y como no le caben, los suelta en el jardín de al lado.",
-   "at": 28.631,
-   "dur": 2.755,
-   "react": [
-    "lola"
-   ]
+   "text": "¿Y los de la playa de enfrente no dicen nada?",
+   "at": 34.981,
+   "dur": 2.297,
+   "to": "carmen"
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y la del nueve no se ha dado cuenta?",
-   "at": 31.565,
-   "dur": 1.926
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Uy, que sí. Los vende por internet. Ya se ha pagado la piscina.",
-   "at": 33.671,
-   "dur": 2.917,
-   "bubble": {
-    "text": "¡NEGOCIO!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
+   "text": "Qué van a decir. Su chiringuitero hace lo mismo. Se cruzan a las ocho y se saludan.",
+   "at": 37.458,
+   "dur": 4.704
   }
  ],
  "outro": {
-  "text": "¿Tú qué harías con los enanos de la tía Fefa?",
-  "at": 36.968
+  "text": "¿Tú le chivarías o le ayudarías con la nevera?",
+  "at": 42.542
  },
- "duration": 40.47
+ "duration": 46.33
 }
