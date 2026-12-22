@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Cada noche aparece un ENANO de jardín más en el chalet 9 🧌",
+  "mood": "atardecer",
+  "barrio": "la-urba",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En la urbanización alguien cuenta enanos de jardín. Y las cuentas no salen."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... en el chalet nueve ayer había siete enanos. Hoy hay ocho.", "bubble": "¡OCHO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, y todos miran fijamente a la casa del vecino del diez.", "bubble": "¡LE MIRAN!", "react": ["mari"]},
+    {"who": "mari", "text": "Y el del diez se ha comprado unos prismáticos. Y una escalera.", "bubble": "¡ESPÍA!"},
+    {"who": "paco", "text": "Esta mañana el enano nuevo llevaba su misma gorra. Clavadita.", "react": ["lola", "mari"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que hay una GUERRA de enanos entre el nueve y el diez!!", "bubble": "¡GUERRA!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Al atardecer, el del diez salta la valla blanca. Con un enano en brazos."},
+    {"who": "mari", "text": "¡Es él! Los trae él. Su tía Fefa le regala uno cada semana.", "bubble": "¡ES ÉL!"},
+    {"who": "paco", "text": "Y como no le caben, los suelta en el jardín de al lado.", "react": ["lola"]},
+    {"who": "lola", "text": "¿Y la del nueve no se ha dado cuenta?"},
+    {"who": "mari", "text": "Uy, que sí. Los vende por internet. Ya se ha pagado la piscina.", "bubble": "¡NEGOCIO!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú qué harías con los enanos de la tía Fefa?"
+}
