@@ -1,147 +1,131 @@
 {
- "title": "La sirena del puerto suena a las 12… y NO entra ningún barco 🚢",
+ "title": "Un AVIÓN de papel cruza de torre a torre… con un NÚMERO ✈️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "rosi",
-  "toni",
-  "carmen"
+  "pepe",
+  "lola",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres noches seguidas. A las doce en punto. Y el muelle, vacío.",
+   "text": "En el casco antiguo, cada tarde, un avión de papel cruza de torre a torre.",
    "at": 0.35,
-   "dur": 3.327
+   "dur": 4.032
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Toni... la sirena ha vuelto a sonar. Y no ha entrado nada.",
-   "at": 4.207,
-   "dur": 2.742,
-   "to": "toni",
+   "text": "Lola... lleva un número escrito. Ayer trescientos. Hoy, cuatrocientos doce.",
+   "at": 4.912,
+   "dur": 4.043,
+   "to": "lola",
    "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "toni"
+    "text": "¡UN NÚMERO!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Eso es Benito, el vigilante. Le manda señales a alguien del mar.",
-   "at": 7.129,
-   "dur": 3.613,
-   "to": "rosi"
+   "text": "Eso son deudas, Paco. El del torreón le debe dinero a Ginés.",
+   "at": 9.135,
+   "dur": 3.134,
+   "to": "paco"
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Carmen, el vigilante tiene un amor secreto en un barco.",
-   "at": 11.271,
-   "dur": 2.993,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡UN AMOR!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Amor? Yo le he visto esconder algo envuelto en papel de plata.",
-   "at": 14.445,
-   "dur": 3.295,
-   "to": "rosi"
+   "text": "Qué va. Son los días que llevan sin hablarse. Por un piso.",
+   "at": 12.448,
+   "dur": 2.874,
+   "to": "lola"
   },
   {
-   "who": "toni",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Papel de plata a medianoche... eso es contrabando, Carmen.",
-   "at": 18.27,
-   "dur": 2.976,
-   "to": "carmen",
+   "text": "Pues Ginés contesta con otro avión. Y siempre pone un número más alto.",
+   "at": 15.853,
+   "dur": 3.971,
+   "to": "paco",
    "bubble": {
-    "text": "¡CONTRABANDO!",
-    "over": "carmen"
+    "text": "¡SUBASTA!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Están subastando algo. El torreón. O a la suegra.",
+   "at": 20.003,
+   "dur": 2.746,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que Benito llama a un barco PIRATA cada noche!!",
-   "at": 21.576,
-   "dur": 2.654,
+   "text": "¡¡Y hoy el avión pone MIL... y Ginés ha sacado el champán!!",
+   "at": 23.08,
+   "dur": 3.069,
    "bubble": {
-    "text": "¡PIRATAS!",
-    "over": "carmen"
+    "text": "¡MIL!",
+    "over": "pepe"
    },
    "react": [
-    "rosi",
-    "toni"
+    "lola",
+    "paco"
    ]
   },
   {
-   "who": "narrador",
+   "who": "lola",
    "mode": "normal",
-   "text": "Doce en punto. Benito saca el paquete. Y suena la sirena.",
-   "at": 24.409,
-   "dur": 3.029
+   "text": "Me lo ha contado la portera. Son dos jubilados con una apuesta.",
+   "at": 26.329,
+   "dur": 3.417,
+   "to": "pepe"
   },
   {
-   "who": "narrador",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pero Benito no está en la caseta. Está sentado en el banco.",
-   "at": 27.619,
-   "dur": 3.243
+   "text": "Cuentan las palomas que se les posan en el balcón. Gana el primero que llega a mil.",
+   "at": 29.926,
+   "dur": 4.094,
+   "to": "paco"
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Es una gaviota. Pisa el botón y Benito suelta el bocadillo del susto.",
-   "at": 31.041,
-   "dur": 3.725,
-   "to": "toni",
-   "bubble": {
-    "text": "¡LA GAVIOTA!",
-    "over": "toni"
-   },
+   "text": "¿Mil palomas? Si soy yo. Voy y vuelvo de un balcón a otro. Por las migas.",
+   "at": 34.201,
+   "dur": 3.665,
+   "to": "lola",
    "react": [
-    "toni",
-    "carmen"
+    "lola",
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Tres noches robándole la cena. Qué lista la tía.",
-   "at": 34.947,
-   "dur": 2.785
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues mañana el botón lo piso yo. Que hoy era de tortilla.",
-   "at": 37.912,
-   "dur": 2.941
+   "text": "Y hoy he ido más a casa de Ginés. Ponía magdalenas.",
+   "at": 38.046,
+   "dur": 2.75
   }
  ],
  "outro": {
-  "text": "¿Tú a quién habrías culpado?",
-  "at": 41.233
+  "text": "¿Tú a qué balcón irías?",
+  "at": 41.175
  },
- "duration": 44.03
+ "duration": 43.98
 }
