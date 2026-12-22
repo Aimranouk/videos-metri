@@ -1,5 +1,5 @@
 {
- "title": "Tiene 78 años, nos GANA cada domingo… y su bici ZUMBA 🚴",
+ "title": "Sale a las 4 en TRAJE… y se sube al camión de la BASURA 🚛",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,128 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, ocho y cuarto. Grupo de la peña ciclista. Algo no cuadra.",
+   "text": "Bloque cuatro. Las cuatro y diez de la madrugada. Alguien escribe en el grupo.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 3.947
   },
   {
-   "who": "Paqui",
+   "who": "Merche",
    "mode": "normal",
-   "text": "¿Nadie va a decir nada de que Fermín, con setenta y ocho, nos gana?",
-   "at": 4.899,
-   "dur": 3.52
+   "text": "¿Nadie ha visto al del sexto D? Sale cada noche en traje y corbata.",
+   "at": 5.027,
+   "dur": 3.981
   },
   {
-   "who": "Andrés",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Hoy ha subido el puerto SILBANDO. Yo iba echando el hígado.",
-   "at": 9.149,
-   "dur": 3.2,
-   "react": [
-    "Nerea"
-   ]
+   "text": "Sí. Con maletín. A las cuatro de la mañana. Eso no es normal.",
+   "at": 9.738,
+   "dur": 3.147
   },
   {
-   "who": "Nerea",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "Y su bici hace un zumbido raro en las cuestas. Lo he oído.",
-   "at": 13.079,
-   "dur": 3.014
+   "text": "Ayer lo seguí hasta la esquina. Va directo a los contenedores.",
+   "at": 13.615,
+   "dur": 3.158
   },
   {
-   "who": "Paqui",
-   "mode": "normal",
-   "text": "Andrés, tú que vas detrás. ¿Le has visto algo bajo el sillín?",
-   "at": 16.822,
-   "dur": 3.133
-  },
-  {
-   "who": "Andrés",
-   "mode": "normal",
-   "text": "Una cajita negra. Y un cable que se mete por el cuadro.",
-   "at": 20.686,
-   "dur": 3.151,
-   "react": [
-    "Paqui"
-   ]
-  },
-  {
-   "who": "Nerea",
+   "who": "Merche",
    "mode": "deleted",
-   "text": "Eso es un motor. En las carreras te echan de por vida.",
-   "at": 24.567,
-   "dur": 2.673
+   "text": "Yo creo que es espía. O vampiro. O las dos cosas.",
+   "at": 17.503,
+   "dur": 3.009
   },
   {
-   "who": "Paqui",
+   "who": "Iván",
+   "mode": "normal",
+   "text": "Esperad, que lo estoy viendo desde la ventana. Ha frenado un camión.",
+   "at": 21.243,
+   "dur": 3.314
+  },
+  {
+   "who": "Iván",
    "mode": "shout",
-   "text": "¡¿Cómo que Fermín lleva un MOTOR escondido en la bici?!",
-   "at": 28.12,
-   "dur": 2.667,
+   "text": "¡¡Se ha subido al CAMIÓN DE LA BASURA con el maletín!!",
+   "at": 25.437,
+   "dur": 2.791,
    "react": [
-    "Andrés",
-    "Nerea"
+    "Merche",
+    "Sonia"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Ocho y treinta y dos. Fermín está escribiendo…",
-   "at": 30.967,
-   "dur": 2.708
+   "text": "Buenas noches, vecinos. Soy Raúl, el del sexto D.",
+   "at": 28.958,
+   "dur": 2.993
   },
   {
-   "who": "Fermín (presi)",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "La cajita es una radio. Escucho el fútbol subiendo. Eso zumba.",
-   "at": 34.404,
-   "dur": 3.925
-  },
-  {
-   "who": "Fermín (presi)",
-   "mode": "normal",
-   "text": "Y no gano yo. Perdéis vosotros. En agosto os apreté los frenos.",
-   "at": 39.06,
-   "dur": 3.872,
+   "text": "Conduzco el camión de la basura. El traje es por mi madre.",
+   "at": 32.681,
+   "dur": 3.328,
    "react": [
-    "Andrés"
+    "Merche",
+    "Iván",
+    "Sonia"
    ]
   },
   {
-   "who": "Fermín (presi)",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Cinco meses entrenando con freno. Ahora estáis fortísimos. De nada.",
-   "at": 43.662,
-   "dur": 4.199
+   "text": "Ella cree que soy director de banco. Y el sábado viene a verme.",
+   "at": 36.739,
+   "dur": 3.392
+  },
+  {
+   "who": "Raúl",
+   "mode": "normal",
+   "text": "Merche, ¿me haces de secretaria? Y Sonia, si me sigues, empuja un contenedor.",
+   "at": 40.861,
+   "dur": 4.373
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías dado cuenta del freno?",
-  "at": 48.241
+  "text": "¿Tú le harías de secretaria a Raúl?",
+  "at": 45.614
  },
- "duration": 51.57,
- "group": "Peña Ciclista Los Lentos 🚴",
- "theme": "cielo",
+ "duration": 48.87,
+ "group": "Vecinos Bloque 4 · Los Almendros 🏢",
+ "theme": "noche",
  "members": [
   {
-   "name": "Paqui",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Merche",
+   "color": "#d9822b",
+   "voz": "abuela"
   },
   {
-   "name": "Andrés",
+   "name": "Iván",
    "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "chico"
   },
   {
-   "name": "Nerea",
-   "color": "#1f8f6a",
+   "name": "Sonia",
+   "color": "#c2409c",
    "voz": "chica"
   },
   {
-   "name": "Fermín (presi)",
-   "color": "#c47a12",
-   "voz": "abuelo"
+   "name": "Raúl",
+   "color": "#1f8f6a",
+   "voz": "hombre"
   }
  ]
 }
