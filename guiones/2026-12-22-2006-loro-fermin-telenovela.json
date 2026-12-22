@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El loro de la abuela suspira «Te quiero, FERMÍN»… y el abuelo es Antonio 🦜",
+  "group": "Los Ortega de siempre 🦜",
+  "theme": "cielo",
+  "members": [
+    {"name": "Begoña", "color": "#c2409c", "voz": "mujer"},
+    {"name": "Álvaro", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Abuela Pura", "color": "#d9822b", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo de la familia. Domingo, nueve de la mañana. Nadie esperaba este mensaje."},
+    {"who": "Begoña", "text": "¿Habéis oído al loro de la abuela? Ahora dice «Te quiero, Fermín»."},
+    {"who": "Álvaro", "text": "¿Fermín? Si el abuelo se llama Antonio. De toda la vida."},
+    {"who": "Begoña", "text": "Y lo dice cada tarde a las cinco. Con suspiro y todo."},
+    {"who": "Álvaro", "mode": "deleted", "text": "Yo creo que la abuela tiene un novio en el centro de día."},
+    {"who": "Begoña", "text": "He preguntado al portero. En el edificio no vive ningún Fermín."},
+    {"who": "Álvaro", "text": "Pues hoy el loro ha dicho algo nuevo. Os lo copio tal cual."},
+    {"who": "Álvaro", "mode": "shout", "text": "¡¡«Fermín, ven, que Antonio ha bajado a por el pan»!!", "react": ["Begoña"]},
+    {"who": "Abuela Pura", "text": "Hola, hijos. Fermín es el galán de la telenovela de las cinco."},
+    {"who": "Abuela Pura", "text": "Llevo tres años viéndola. El loro ya se sabe los capítulos.", "react": ["Begoña", "Álvaro"]},
+    {"who": "Abuela Pura", "text": "Y vuestro abuelo, desde ayer, va con bigote y camisa abierta. Como Fermín."}
+  ],
+  "outro": "¿Qué otra frase crees que se ha aprendido el loro?"
+}
