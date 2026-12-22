@@ -1,138 +1,156 @@
 {
- "title": "La lonja está CERRADA… y a las 3 alguien canta por el MEGÁFONO 🎤",
+ "title": "Tira una BOTELLA al mar cada mañana… y le CONTESTAN 🍾",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres noches seguidas. La lonja cerrada… y a las tres, alguien canta por el megáfono.",
+   "text": "Este chisme recorrió el paseo marítimo antes del primer café.",
    "at": 0.35,
-   "dur": 4.693
+   "dur": 3.477
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari... ¿lo has oído? Otra vez el bolero. Y dentro no hay nadie.",
-   "at": 5.573,
-   "dur": 3.055,
-   "to": "mari",
+   "text": "Toni… la señora del sombrero tira una botella al mar cada mañana.",
+   "at": 4.357,
+   "dur": 3.788,
+   "to": "toni",
    "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "mari"
+    "text": "¡UNA BOTELLA!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es Ruperto, el vigilante. Se duerme con la radio puesta. Caso cerrado.",
-   "at": 8.808,
-   "dur": 3.636,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Ruperto está de baja desde el lunes, Mari. Lo he comprobado yo.",
-   "at": 12.624,
-   "dur": 3.323,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Lola... dice Paco que en la lonja canta un fantasma.",
-   "at": 16.477,
-   "dur": 2.373,
-   "to": "lola",
+   "text": "Y al día siguiente la botella vuelve. Con una respuesta dentro.",
+   "at": 8.326,
+   "dur": 3.142,
+   "to": "rosi",
    "bubble": {
-    "text": "¡FANTASMA!",
-    "over": "lola"
+    "text": "¡RESPUESTA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Un fantasma? Bah. Será un gato. O el viento. Dejadlo estar.",
-   "at": 19.029,
-   "dur": 3.054,
-   "to": "mari"
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Eso es un marinero. Lleva cuarenta años esperándole.",
+   "at": 11.998,
+   "dur": 3.019,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡UN MARINERO!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Un gato que canta boleros, Lola? Esta noche lo pillo yo.",
-   "at": 22.263,
-   "dur": 2.936,
-   "to": "lola"
+   "text": "¡Y le escribe desde una isla! Allí tiene otra familia.",
+   "at": 15.197,
+   "dur": 3.019,
+   "to": "toni",
+   "bubble": {
+    "text": "¡OTRA FAMILIA!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "rosi"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Esta mañana he leído la respuesta antes que ella. Agarraos.",
+   "at": 18.746,
+   "dur": 3.132,
+   "to": "rosi"
+  },
+  {
+   "who": "toni",
+   "mode": "shout",
+   "text": "¡¡Pone: «Mamá, NO pienso comerme tu paella con chorizo»!!",
+   "at": 22.208,
+   "dur": 2.813,
+   "bubble": {
+    "text": "¡¡MAMÁ!!",
+    "over": "toni"
+   },
+   "react": [
+    "carmen",
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¿Mamá? ¿El marinero es su hijo?",
+   "at": 25.201,
+   "dur": 1.504,
+   "to": "toni"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres de la mañana. Paco, escondido detrás de una caja de jureles.",
-   "at": 25.379,
-   "dur": 3.88
+   "text": "Su hijo vive en el bajo de enfrente. Pesca las botellas con caña.",
+   "at": 26.885,
+   "dur": 3.454
   },
   {
-   "who": "paco",
-   "mode": "shout",
-   "text": "¡¡El megáfono se enciende SOLO cuando alguien pisa el botón!!",
-   "at": 29.589,
-   "dur": 2.875,
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Un año sin hablarse por una paella. Y se escriben por el mar.",
+   "at": 30.518,
+   "dur": 3.49,
+   "to": "rosi",
    "bubble": {
-    "text": "¡EL BOTÓN!",
-    "over": "paco"
+    "text": "¡A DIEZ METROS!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Paco... ese botón está justo donde duerme Lola.",
-   "at": 32.994,
-   "dur": 2.25,
-   "to": "paco",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y hoy ella ha contestado: «Con chorizo. Y te la comes».",
+   "at": 34.189,
+   "dur": 2.734,
+   "bubble": {
+    "text": "¡CON CHORIZO!",
+    "over": "toni"
+   },
    "react": [
-    "paco"
+    "carmen",
+    "rosi"
    ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Vale, era yo. Tres noches cantándote boleros. Y tú, ni caso.",
-   "at": 35.424,
-   "dur": 3.175,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Me los repites? Es que con el megáfono no se entendía nada.",
-   "at": 38.78,
-   "dur": 3.024,
-   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Tú qué harías para que se fijaran en ti?",
-  "at": 42.183
+  "text": "¿Paella con chorizo: sí o no?",
+  "at": 37.303
  },
- "duration": 45.56
+ "duration": 40.25
 }
