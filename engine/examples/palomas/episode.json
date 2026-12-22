@@ -1,32 +1,62 @@
 {
- "title": "El del chiringuito sale cada mañana en pedalò… con una NEVERA 🧊",
+ "title": "Un vestido de NOVIA tendido en el balcón… y nadie sabe quién se casa 👰",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "rosi",
   "paco",
-  "carmen"
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en la playa sabía qué hacía el del chiringuito cada mañana de invierno.",
+   "text": "Un vestido de novia apareció tendido en el cuarto. Y el barrio enloqueció.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 3.968
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Paco... el del chiringuito sale en pedalò. A las siete. Con una nevera.",
-   "at": 4.997,
-   "dur": 3.618,
+   "text": "Lola... en el balcón del cuarto hay un vestido de novia. Tendido.",
+   "at": 4.848,
+   "dur": 2.995,
+   "to": "lola",
+   "bubble": {
+    "text": "¡DE NOVIA!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, la del cuarto se casa. Y no ha invitado a nadie.",
+   "at": 8.373,
+   "dur": 2.825,
+   "to": "mari",
+   "bubble": {
+    "text": "¡SE CASA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Y el del quinto lleva una semana sin salir de casa. Nervioso.",
+   "at": 11.378,
+   "dur": 3.252,
    "to": "paco",
    "bubble": {
-    "text": "¡UNA NEVERA!",
+    "text": "¿EL DEL QUINTO?",
     "over": "paco"
    },
    "react": [
@@ -35,101 +65,80 @@
   },
   {
    "who": "paco",
-   "mode": "whisper",
-   "text": "Carmen, y vuelve sin la nevera. Ya van doce mañanas.",
-   "at": 9.145,
-   "dur": 2.915,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡DOCE!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
    "mode": "normal",
-   "text": "Y pesaba muchísimo. El pedalò iba medio hundido.",
-   "at": 12.24,
-   "dur": 3.012,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡PESA!",
-    "over": "rosi"
-   }
+   "text": "Y esta mañana ha subido un ramo de flores. Enorme.",
+   "at": 14.81,
+   "dur": 2.665
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Doce neveras al fondo del mar? ¿Y qué lleva dentro?",
-   "at": 15.432,
-   "dur": 2.618
-  },
-  {
-   "who": "paco",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡Que está escondiendo un TESORO en la bahía!!",
-   "at": 18.381,
-   "dur": 2.041,
+   "text": "¡¡Que la del cuarto se fuga con el del quinto esta noche!!",
+   "at": 17.806,
+   "dur": 2.544,
    "bubble": {
-    "text": "¡TESORO!",
-    "over": "paco"
+    "text": "¡FUGA!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "carmen"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Carmen le sigue volando, gafas puestas, hasta la playa de enfrente.",
-   "at": 20.602,
-   "dur": 3.691
+   "text": "A medianoche se abre el balcón. Sale la del cuarto... con alfileres en la boca.",
+   "at": 20.53,
+   "dur": 4.181
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Ni tesoro ni nada. Llena la nevera de arena. Y se la trae.",
-   "at": 24.472,
-   "dur": 3.159
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Que roba arena? ¿Para qué quiere arena ese hombre?",
-   "at": 27.811,
-   "dur": 2.471,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Cada invierno el mar se lleva su playa. Y en verano no le caben las hamacas.",
-   "at": 30.462,
-   "dur": 4.338
+   "text": "¡Es modista! Está arreglando el vestido. Y pone una etiqueta: «Para Lola».",
+   "at": 24.891,
+   "dur": 3.445
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "¿Y los de la playa de enfrente no dicen nada?",
-   "at": 34.981,
-   "dur": 2.297,
-   "to": "carmen"
+   "text": "¿Para Lola? ¿Para nuestra Lola?",
+   "at": 28.516,
+   "dur": 1.531,
+   "to": "lola",
+   "bubble": {
+    "text": "¿¡LOLA!?",
+    "over": "lola"
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Qué van a decir. Su chiringuitero hace lo mismo. Se cruzan a las ocho y se saludan.",
-   "at": 37.458,
-   "dur": 4.704
+   "text": "Ay, sí. Me caso con el palomo del quinto. Por eso estaba nervioso.",
+   "at": 30.226,
+   "dur": 3.417
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿Y por qué no nos lo has contado?",
+   "at": 33.823,
+   "dur": 1.535
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Quería ver cuánto tardabais en enteraros. Una hora. Sois malísimos.",
+   "at": 35.538,
+   "dur": 3.684
   }
  ],
  "outro": {
-  "text": "¿Tú le chivarías o le ayudarías con la nevera?",
-  "at": 42.542
+  "text": "¿Tú habrías ido a esa boda?",
+  "at": 39.602
  },
- "duration": 46.33
+ "duration": 42.48
 }
