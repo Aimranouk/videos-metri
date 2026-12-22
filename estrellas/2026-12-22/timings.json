@@ -1,0 +1,107 @@
+{
+ "duration": 40.09,
+ "lines": [
+  {
+   "who": "tina",
+   "mode": "shout",
+   "text": "¡¡La batuta tiene un lío con el primer violín!!",
+   "gap": 0.12,
+   "at": 0.1,
+   "dur": 2.209
+  },
+  {
+   "who": "narrador",
+   "text": "Concierto de Navidad. En el foso, los instrumentos cotillean.",
+   "gap": 0.12,
+   "at": 2.429,
+   "dur": 3.301
+  },
+  {
+   "who": "tuba",
+   "text": "Veinte años señalándola solo a ella. A los demás, ni nos mira.",
+   "gap": 0.12,
+   "at": 5.85,
+   "dur": 3.735
+  },
+  {
+   "who": "rufo",
+   "text": "Y cuando ella toca… se le pone la punta temblando.",
+   "gap": 0.12,
+   "at": 9.704,
+   "dur": 2.795
+  },
+  {
+   "who": "tina",
+   "mode": "shout",
+   "text": "¡¿Temblando?! ¡Eso es amor!",
+   "gap": 0.12,
+   "at": 12.619,
+   "dur": 1.301
+  },
+  {
+   "who": "valeria",
+   "mode": "shout",
+   "text": "¡¡Mentira!! ¡Yo solo tengo ojos para mi arco!",
+   "gap": 0.2,
+   "at": 14.04,
+   "dur": 2.304
+  },
+  {
+   "who": "narrador",
+   "text": "Se apagan las luces. La batuta la señala… otra vez.",
+   "gap": 0.35,
+   "at": 16.544,
+   "dur": 3.001
+  },
+  {
+   "who": "batuta",
+   "mode": "whisper",
+   "text": "Valeria… desafinas.",
+   "gap": 0.3,
+   "at": 19.895,
+   "dur": 1.156
+  },
+  {
+   "who": "valeria",
+   "text": "¿Qué?",
+   "gap": 0.15,
+   "at": 21.351,
+   "dur": 0.415
+  },
+  {
+   "who": "batuta",
+   "text": "Veinte años señalándote para que afines. ¡Y tiemblo de los nervios!",
+   "gap": 0.3,
+   "at": 21.916,
+   "dur": 3.491
+  },
+  {
+   "who": "tina",
+   "mode": "whisper",
+   "text": "Entonces… ¿no tienes a nadie?",
+   "gap": 0.3,
+   "at": 25.706,
+   "dur": 1.633
+  },
+  {
+   "who": "batuta",
+   "text": "A ti nunca te señalo, Tina. Porque tu única nota… siempre es perfecta.",
+   "gap": 0.5,
+   "at": 27.639,
+   "dur": 3.812
+  },
+  {
+   "who": "narrador",
+   "text": "Y el triángulo, que tenía una sola nota en todo el concierto… la dio tres veces.",
+   "gap": 0.6,
+   "at": 31.952,
+   "dur": 4.202
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú lo habías visto venir?",
+   "at": 36.753,
+   "dur": 1.536
+  }
+ ]
+}

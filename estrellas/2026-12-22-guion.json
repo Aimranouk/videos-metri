@@ -1,0 +1,23 @@
+{
+  "title": "¡La BATUTA tiene un lío con el PRIMER VIOLÍN!",
+  "slug": "foso",
+  "voces": { "tina": "chica", "tuba": "abuela", "rufo": "hombre", "valeria": "mujer", "batuta": "chico" },
+  "start": 0.1,
+  "cola": 1.6,
+  "lines": [
+    { "who": "tina", "mode": "shout", "text": "¡¡La batuta tiene un lío con el primer violín!!", "gap": 0.12 },
+    { "who": "narrador", "text": "Concierto de Navidad. En el foso, los instrumentos cotillean.", "gap": 0.12 },
+    { "who": "tuba", "text": "Veinte años señalándola solo a ella. A los demás, ni nos mira.", "gap": 0.12 },
+    { "who": "rufo", "text": "Y cuando ella toca… se le pone la punta temblando.", "gap": 0.12 },
+    { "who": "tina", "mode": "shout", "text": "¡¿Temblando?! ¡Eso es amor!", "gap": 0.12 },
+    { "who": "valeria", "mode": "shout", "text": "¡¡Mentira!! ¡Yo solo tengo ojos para mi arco!", "gap": 0.2 },
+    { "who": "narrador", "text": "Se apagan las luces. La batuta la señala… otra vez.", "gap": 0.35 },
+    { "who": "batuta", "mode": "whisper", "text": "Valeria… desafinas.", "gap": 0.3 },
+    { "who": "valeria", "text": "¿Qué?", "gap": 0.15 },
+    { "who": "batuta", "text": "Veinte años señalándote para que afines. ¡Y tiemblo de los nervios!", "gap": 0.3 },
+    { "who": "tina", "mode": "whisper", "text": "Entonces… ¿no tienes a nadie?", "gap": 0.3 },
+    { "who": "batuta", "text": "A ti nunca te señalo, Tina. Porque tu única nota… siempre es perfecta.", "gap": 0.5 },
+    { "who": "narrador", "text": "Y el triángulo, que tenía una sola nota en todo el concierto… la dio tres veces.", "gap": 0.6 },
+    { "who": "narrador", "text": "¿Tú lo habías visto venir?" }
+  ]
+}

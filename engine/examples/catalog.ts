@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  foso: async () => {
+    const { FosoScene } = await import('./foso/main');
+    return canvas => new FosoScene(canvas);
+  },
   pliegues: async () => {
     const { PlieguesScene } = await import('./pliegues/main');
     return canvas => new PlieguesScene(canvas);
