@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un AVIÓN de papel cruza de torre a torre… con un NÚMERO ✈️",
+  "mood": "atardecer",
+  "barrio": "las-torres",
+  "cast": ["pepe", "lola", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En el casco antiguo, cada tarde, un avión de papel cruza de torre a torre."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola... lleva un número escrito. Ayer trescientos. Hoy, cuatrocientos doce.", "bubble": "¡UN NÚMERO!", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Eso son deudas, Paco. El del torreón le debe dinero a Ginés."},
+    {"who": "paco", "to": "lola", "text": "Qué va. Son los días que llevan sin hablarse. Por un piso."},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Pues Ginés contesta con otro avión. Y siempre pone un número más alto.", "bubble": "¡SUBASTA!", "react": ["paco"]},
+    {"who": "lola", "to": "pepe", "text": "Están subastando algo. El torreón. O a la suegra."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Y hoy el avión pone MIL... y Ginés ha sacado el champán!!", "bubble": "¡MIL!", "react": ["lola", "paco"]},
+    {"who": "lola", "to": "pepe", "text": "Me lo ha contado la portera. Son dos jubilados con una apuesta."},
+    {"who": "lola", "to": "paco", "text": "Cuentan las palomas que se les posan en el balcón. Gana el primero que llega a mil."},
+    {"who": "paco", "to": "lola", "text": "¿Mil palomas? Si soy yo. Voy y vuelvo de un balcón a otro. Por las migas.", "react": ["lola", "pepe"]},
+    {"who": "paco", "text": "Y hoy he ido más a casa de Ginés. Ponía magdalenas."}
+  ],
+  "outro": "¿Tú a qué balcón irías?"
+}
