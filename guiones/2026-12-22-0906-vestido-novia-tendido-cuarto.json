@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Un vestido de NOVIA tendido en el balcón… y nadie sabe quién se casa 👰",
+  "mood": "noche",
+  "barrio": "el-cuarto",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Un vestido de novia apareció tendido en el cuarto. Y el barrio enloqueció."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... en el balcón del cuarto hay un vestido de novia. Tendido.", "bubble": "¡DE NOVIA!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, la del cuarto se casa. Y no ha invitado a nadie.", "bubble": "¡SE CASA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Y el del quinto lleva una semana sin salir de casa. Nervioso.", "bubble": "¿EL DEL QUINTO?", "react": ["paco"]},
+    {"who": "paco", "text": "Y esta mañana ha subido un ramo de flores. Enorme."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que la del cuarto se fuga con el del quinto esta noche!!", "bubble": "¡FUGA!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "A medianoche se abre el balcón. Sale la del cuarto... con alfileres en la boca."},
+    {"who": "mari", "text": "¡Es modista! Está arreglando el vestido. Y pone una etiqueta: «Para Lola»."},
+    {"who": "paco", "to": "lola", "text": "¿Para Lola? ¿Para nuestra Lola?", "bubble": "¿¡LOLA!?", "react": ["mari"]},
+    {"who": "lola", "text": "Ay, sí. Me caso con el palomo del quinto. Por eso estaba nervioso."},
+    {"who": "mari", "text": "¿Y por qué no nos lo has contado?"},
+    {"who": "lola", "text": "Quería ver cuánto tardabais en enteraros. Una hora. Sois malísimos."}
+  ],
+  "outro": "¿Tú habrías ido a esa boda?"
+}
