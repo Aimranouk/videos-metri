@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Lleva SEIS años en Inglés 1… y suspende APOSTA 🥔",
+  "group": "Academia Babel · Profes 📖",
+  "theme": "chicle",
+  "members": [
+    {"name": "Rocío", "color": "#e0457a", "voz": "chica"},
+    {"name": "Damián", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Agustina (directora)", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, 22:10. Grupo de profes de la academia. Nadie se lo esperaba."},
+    {"who": "Rocío", "text": "Fermín ha suspendido Inglés uno. Otra vez. Y van seis años."},
+    {"who": "Damián", "text": "¿Seis? Si ayer le oí pedir un taxi en inglés perfecto."},
+    {"who": "Rocío", "text": "Pues en el examen ha puesto «I am a potato». En todas las preguntas.", "react": ["Damián"]},
+    {"who": "Agustina (directora)", "text": "Le subo la cuota. A ver si espabila."},
+    {"who": "Damián", "text": "Esperad. En la redacción ha dibujado un mapa de la academia. Con una equis."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¿UNA EQUIS?! ¡¿Qué hay enterrado aquí?!", "react": ["Agustina (directora)", "Damián"]},
+    {"who": "Agustina (directora)", "mode": "deleted", "text": "Igual lo del sótano no eran ratones."},
+    {"who": "Damián", "text": "Lo he encontrado. La equis es el radiador de mi aula."},
+    {"who": "Damián", "text": "Fermín vive solo. Y en su casa no hay calefacción."},
+    {"who": "Agustina (directora)", "text": "Ay, pobre hombre. Mañana le pongo un cojín."},
+    {"who": "Rocío", "text": "Pues yo me apunto a su clase. En la sala de profes hace un frío que pela."}
+  ],
+  "outro": "¿Tú le aprobarías o le dejarías junto al radiador?"
+}
