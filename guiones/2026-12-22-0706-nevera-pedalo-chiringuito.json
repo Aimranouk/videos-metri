@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El del chiringuito sale cada mañana en pedalò… con una NEVERA 🧊",
+  "mood": "manana",
+  "barrio": "el-chiringuito",
+  "cast": ["rosi", "paco", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la playa sabía qué hacía el del chiringuito cada mañana de invierno."},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Paco... el del chiringuito sale en pedalò. A las siete. Con una nevera.", "bubble": "¡UNA NEVERA!", "react": ["paco"]},
+    {"who": "paco", "to": "carmen", "mode": "whisper", "text": "Carmen, y vuelve sin la nevera. Ya van doce mañanas.", "bubble": "¡DOCE!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Y pesaba muchísimo. El pedalò iba medio hundido.", "bubble": "¡PESA!"},
+    {"who": "rosi", "text": "¿Doce neveras al fondo del mar? ¿Y qué lleva dentro?"},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que está escondiendo un TESORO en la bahía!!", "bubble": "¡TESORO!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "Carmen le sigue volando, gafas puestas, hasta la playa de enfrente."},
+    {"who": "carmen", "text": "Ni tesoro ni nada. Llena la nevera de arena. Y se la trae."},
+    {"who": "rosi", "to": "carmen", "text": "¿Que roba arena? ¿Para qué quiere arena ese hombre?"},
+    {"who": "carmen", "text": "Cada invierno el mar se lleva su playa. Y en verano no le caben las hamacas."},
+    {"who": "paco", "to": "carmen", "text": "¿Y los de la playa de enfrente no dicen nada?"},
+    {"who": "carmen", "text": "Qué van a decir. Su chiringuitero hace lo mismo. Se cruzan a las ocho y se saludan."}
+  ],
+  "outro": "¿Tú le chivarías o le ayudarías con la nevera?"
+}
