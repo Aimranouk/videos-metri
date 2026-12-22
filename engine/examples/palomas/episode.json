@@ -1,137 +1,147 @@
 {
- "title": "Echa una MONEDA a la fuente cada tarde… y de noche DESAPARECEN 🪙",
+ "title": "La sirena del puerto suena a las 12… y NO entra ningún barco 🚢",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
   "rosi",
-  "pepe",
-  "mari"
+  "toni",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Treinta monedas en la fuente del pueblo. Al amanecer, ni una. Caso abierto.",
+   "text": "Tres noches seguidas. A las doce en punto. Y el muelle, vacío.",
    "at": 0.35,
-   "dur": 4.181
+   "dur": 3.327
   },
   {
    "who": "rosi",
    "mode": "whisper",
-   "text": "Pepe... Don Fermín echa una moneda cada tarde. Y pide un deseo.",
-   "at": 5.061,
-   "dur": 3.317,
-   "to": "pepe",
+   "text": "Toni... la sirena ha vuelto a sonar. Y no ha entrado nada.",
+   "at": 4.207,
+   "dur": 2.742,
+   "to": "toni",
    "bubble": {
-    "text": "¡UN DESEO!",
-    "over": "pepe"
+    "text": "¡OTRA VEZ!",
+    "over": "toni"
    },
    "react": [
-    "pepe"
+    "toni"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Mari, he oído el deseo. «Que vuelva». Siempre lo mismo.",
-   "at": 8.908,
-   "dur": 2.887,
-   "to": "mari",
-   "bubble": {
-    "text": "¿QUE VUELVA?",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Eso es por su novia de la mili. Yo lo sé todo.",
-   "at": 11.975,
-   "dur": 2.228,
-   "to": "rosi",
+   "text": "Eso es Benito, el vigilante. Le manda señales a alguien del mar.",
+   "at": 7.129,
+   "dur": 3.613,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Carmen, el vigilante tiene un amor secreto en un barco.",
+   "at": 11.271,
+   "dur": 2.993,
+   "to": "carmen",
    "bubble": {
-    "text": "¡LA NOVIA!",
-    "over": "rosi"
+    "text": "¡UN AMOR!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Amor? Yo le he visto esconder algo envuelto en papel de plata.",
+   "at": 14.445,
+   "dur": 3.295,
+   "to": "rosi"
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Papel de plata a medianoche... eso es contrabando, Carmen.",
+   "at": 18.27,
+   "dur": 2.976,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡CONTRABANDO!",
+    "over": "carmen"
    },
    "react": [
     "rosi"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y de noche alguien se lleva las monedas. Con zapatillas de estar por casa.",
-   "at": 14.383,
-   "dur": 4.089
-  },
-  {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que es la novia, que vuelve cada noche a robarle!!",
-   "at": 18.802,
-   "dur": 2.637,
+   "text": "¡¡Que Benito llama a un barco PIRATA cada noche!!",
+   "at": 21.576,
+   "dur": 2.654,
    "bubble": {
-    "text": "¡LADRONA!",
-    "over": "pepe"
+    "text": "¡PIRATAS!",
+    "over": "carmen"
    },
    "react": [
     "rosi",
-    "mari"
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. Una figura en bata se mete en la fuente... Es Don Fermín.",
-   "at": 21.618,
-   "dur": 3.599
+   "text": "Doce en punto. Benito saca el paquete. Y suena la sirena.",
+   "at": 24.409,
+   "dur": 3.029
   },
   {
-   "who": "mari",
+   "who": "narrador",
    "mode": "normal",
-   "text": "¿Él mismo? ¿Se roba sus propias monedas?",
-   "at": 25.397,
-   "dur": 1.994,
-   "to": "pepe",
-   "bubble": {
-    "text": "¿¡ÉL!?",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
+   "text": "Pero Benito no está en la caseta. Está sentado en el banco.",
+   "at": 27.619,
+   "dur": 3.243
   },
   {
    "who": "rosi",
    "mode": "normal",
-   "text": "Claro. Con su pensión no puede pagarse un deseo nuevo cada tarde.",
-   "at": 27.572,
-   "dur": 3.49
+   "text": "Es una gaviota. Pisa el botón y Benito suelta el bocadillo del susto.",
+   "at": 31.041,
+   "dur": 3.725,
+   "to": "toni",
+   "bubble": {
+    "text": "¡LA GAVIOTA!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "carmen"
+   ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y entonces qué quiere que vuelva?",
-   "at": 31.241,
-   "dur": 1.911
+   "text": "Tres noches robándole la cena. Qué lista la tía.",
+   "at": 34.947,
+   "dur": 2.785
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "La moneda. Lleva treinta años pidiéndolo... y siempre vuelve.",
-   "at": 33.332,
-   "dur": 3.026
+   "text": "Pues mañana el botón lo piso yo. Que hoy era de tortilla.",
+   "at": 37.912,
+   "dur": 2.941
   }
  ],
  "outro": {
-  "text": "¿Tú qué le pedirías a la fuente?",
-  "at": 36.739
+  "text": "¿Tú a quién habrías culpado?",
+  "at": 41.233
  },
- "duration": 39.73
+ "duration": 44.03
 }
