@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El perro del vecino vuelve cada día con ABRIGO nuevo… y un TESTAMENTO 🐶",
+  "group": "Perretes del Parque Norte 🐾",
+  "theme": "cielo",
+  "members": [
+    {"name": "Asun", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Jaime", "color": "#7c3aed", "voz": "hombre"},
+    {"name": "Leire", "color": "#0891b2", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Siete y media de la mañana. El grupo de los perros del parque echa humo."},
+    {"who": "Asun", "text": "¿Habéis visto a Toby? Cada día trae un abrigo de cuadros NUEVO."},
+    {"who": "Leire", "text": "Y vuelve peinado. Con raya al lado. Y oliendo a colonia de señor."},
+    {"who": "Jaime", "text": "Su dueño es Ramiro. Que no tiene ni para pienso.", "react": ["Leire"]},
+    {"who": "Asun", "text": "Lo he seguido. Se cuela solito en el portal del catorce."},
+    {"who": "Jaime", "text": "¿El catorce? Ahí vive la viuda del notario."},
+    {"who": "Leire", "mode": "deleted", "text": "Igual la viuda y Ramiro están liados y el perro hace de cartero."},
+    {"who": "Asun", "text": "La portera me ha contado algo. Agarraos."},
+    {"who": "Asun", "mode": "shout", "text": "¡¡La viuda ha puesto a Toby en el TESTAMENTO!! ¡¡Le deja el PISO!!", "react": ["Jaime", "Leire"]},
+    {"who": "Asun", "text": "Dice que es su difunto marido reencarnado. Que tiene la misma mirada."},
+    {"who": "Jaime", "text": "Ramiro dice que desde entonces Toby ya no le ladra."},
+    {"who": "Jaime", "text": "Ahora le gruñe si no le habla de usted."}
+  ],
+  "outro": "¿Tu perro también tiene una doble vida?"
+}
