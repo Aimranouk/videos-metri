@@ -1,47 +1,62 @@
 {
- "title": "Un señor APLAUDE a los coches de la rotonda… y saca TARJETA ROJA 🟥",
+ "title": "La Herminia ESPÍA al alcalde con un telescopio… cada noche 🔭",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "mari",
-  "lola",
-  "paco"
+  "paco",
+  "toni",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada tarde, a las siete, un señor se sienta en la rotonda. Y aplaude a los coches.",
+   "text": "En este pueblo hay un telescopio… y nadie mira a las estrellas.",
    "at": 0.35,
-   "dur": 4.544
+   "dur": 3.243
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Lola... el señor del traje lleva una semana aplaudiendo. Él solo.",
-   "at": 5.424,
-   "dur": 3.041,
-   "to": "lola",
+   "text": "Toni… la Herminia sube al tejado cada noche con un telescopio.",
+   "at": 4.123,
+   "dur": 3.332,
+   "to": "toni",
    "bubble": {
-    "text": "¿APLAUDE?",
-    "over": "lola"
+    "text": "¡TELESCOPIO!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Ese ha perdido la cabeza. Lo ha dejado la mujer, seguro.",
-   "at": 8.645,
-   "dur": 2.844,
+   "text": "Pues apunta derechito a la casa del alcalde. Lo he visto yo.",
+   "at": 7.634,
+   "dur": 3.247,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡AL ALCALDE!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Dicen que el alcalde esconde algo en el desván. Algo que brilla.",
+   "at": 11.411,
+   "dur": 3.483,
    "to": "paco",
    "bubble": {
-    "text": "¡LO DEJÓ!",
+    "text": "¡BRILLA!",
     "over": "paco"
    },
    "react": [
@@ -51,94 +66,105 @@
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Que no. Ha hecho una apuesta. Mil aplausos o se afeita el bigote.",
-   "at": 11.67,
-   "dur": 3.322,
+   "text": "¿Que brilla? Eso es oro. Se ha quedado el dinero de las fiestas.",
+   "at": 15.074,
+   "dur": 3.099,
+   "to": "carmen",
    "bubble": {
-    "text": "¡APUESTA!",
-    "over": "paco"
+    "text": "¡EL DINERO!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen",
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues yo digo que vende coches. Y aplaude a los que le compraron.",
-   "at": 15.171,
-   "dur": 3.024
+   "text": "Que no, que es una nave. El alcalde es de otro planeta.",
+   "at": 18.353,
+   "dur": 2.77,
+   "bubble": {
+    "text": "¡MARCIANO!",
+    "over": "toni"
+   },
+   "react": [
+    "carmen",
+    "paco"
+   ]
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿A todos? ¿También al camión de la basura?",
-   "at": 18.376,
-   "dur": 1.94
+   "who": "carmen",
+   "mode": "shout",
+   "text": "¡¡Y la Herminia lo apunta todo en una libreta cada noche!!",
+   "at": 21.453,
+   "dur": 2.818,
+   "bubble": {
+    "text": "¡LO APUNTA!",
+    "over": "carmen"
+   },
+   "react": [
+    "toni",
+    "paco"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces pasa una moto por el carril que no es. Y el señor se levanta.",
-   "at": 20.496,
-   "dur": 3.947
-  },
-  {
-   "who": "paco",
-   "mode": "shout",
-   "text": "¡¡Le está pitando con un SILBATO!! ¡¡Y le saca TARJETA ROJA!!",
-   "at": 24.772,
-   "dur": 3.107,
-   "bubble": {
-    "text": "¡¡ROJA!!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Es Don Evaristo. Diseñó esta rotonda hace treinta años.",
-   "at": 28.409,
-   "dur": 2.889,
-   "to": "lola",
-   "bubble": {
-    "text": "¡EL CREADOR!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "paco"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Aplaude a los que la toman bien. Y a los que no, los expulsa.",
-   "at": 31.479,
-   "dur": 2.78
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Y cuántos aplausos lleva esta semana?",
-   "at": 34.439,
-   "dur": 2.098
+   "text": "Esa noche, las tres palomas se posaron encima del telescopio.",
+   "at": 24.451,
+   "dur": 3.499
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Tres. Y uno fue para mí, por aterrizar en la fuente sin salpicar.",
-   "at": 36.717,
-   "dur": 3.281
+   "text": "Lo que brilla es la tele del alcalde. Fútbol, todas las noches.",
+   "at": 28.13,
+   "dur": 3.363,
+   "to": "toni",
+   "bubble": {
+    "text": "¡FÚTBOL!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y la libreta son las porras del bar. Apuesta mirando el partido.",
+   "at": 31.673,
+   "dur": 3.258,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡LAS PORRAS!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Lleva cuarenta porras ganadas. En el bar ya no la dejan entrar con gafas.",
+   "at": 35.111,
+   "dur": 4.11,
+   "bubble": {
+    "text": "¡VETADA!",
+    "over": "carmen"
+   },
+   "react": [
+    "paco",
+    "toni"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú te llevarías aplauso o tarjeta roja?",
-  "at": 40.378
+  "text": "¿Tú qué pensabas que miraba la Herminia?",
+  "at": 39.601
  },
- "duration": 44.07
+ "duration": 42.85
 }
