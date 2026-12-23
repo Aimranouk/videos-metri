@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El dibujo de Hugo: «Mi papá ROBA CASAS»… y es verdad 🏠",
+  "group": "Papis y mamis 1ºA 🖍️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Vanesa", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Jorge", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Loli", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Sergio", "color": "#d9822b", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, nueve de la noche. Alguien escribe en el grupo de padres de primero A."},
+    {"who": "Vanesa", "text": "¿Habéis visto el dibujo de Hugo en el pasillo? Pone «Mi papá roba casas»."},
+    {"who": "Jorge", "text": "Será cosa de niños. ¿No?"},
+    {"who": "Loli", "text": "Pues su padre sale cada noche con un saco. Lo veo desde el balcón.", "react": ["Vanesa"]},
+    {"who": "Vanesa", "text": "Y ayer metió en el coche una caja que tintineaba."},
+    {"who": "Jorge", "text": "Yo le vi pagar en el bazar con monedas de un euro. Un montón."},
+    {"who": "Loli", "mode": "deleted", "text": "Yo creo que entra en los chalés de la urbanización."},
+    {"who": "Vanesa", "mode": "shout", "text": "¡¡Y a mí me faltan TRES CASAS del belén!!", "react": ["Jorge", "Loli"]},
+    {"who": "Sergio", "text": "Buenas. Soy el padre de Hugo. Lo estoy leyendo todo."},
+    {"who": "Sergio", "text": "Monto el belén del barrio. Las casitas me las vendió tu hijo, Vanesa. A euro cada una.", "react": ["Vanesa", "Jorge"]},
+    {"who": "Vanesa", "text": "¿Y el niño Jesús?"},
+    {"who": "Sergio", "text": "Ese no. Dice que lo subasta mañana en el recreo."}
+  ],
+  "outro": "¿Le compras las casitas al niño o se lo cuentas a su madre?"
+}
