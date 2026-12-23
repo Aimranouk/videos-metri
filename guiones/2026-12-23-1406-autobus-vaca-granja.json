@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El autobús del cole llega TARDE cada día… y vuelven oliendo a GRANJA 🐄",
+  "group": "Padres 3ºA · Ruta del bus 🚌",
+  "theme": "chicle",
+  "members": [
+    {"name": "Vanesa", "color": "#d94f8a", "voz": "mujer"},
+    {"name": "Gorka", "color": "#2f6fd6", "voz": "hombre"},
+    {"name": "Sole", "color": "#1f9a6b", "voz": "chica"},
+    {"name": "Don Celso", "color": "#b8641e", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, nueve y veinte. El autobús del cole llega tarde. Otra vez."},
+    {"who": "Vanesa", "text": "¿Alguien sabe por qué el autobús llega veinte minutos tarde cada día?"},
+    {"who": "Gorka", "text": "Mi Iker dice que Don Celso se mete por un camino de tierra."},
+    {"who": "Sole", "text": "Y vuelven todos oliendo a granja. Y contentísimos."},
+    {"who": "Vanesa", "text": "Eso es que los pone a trabajar en el campo. A escondidas."},
+    {"who": "Gorka", "mode": "deleted", "text": "Yo creo que es una secta de niños granjeros."},
+    {"who": "Sole", "mode": "shout", "text": "¡¡Mi hija ha vuelto con estiércol en la mochila!! ¡¡Y un diploma!!", "react": ["Vanesa"]},
+    {"who": "narrador", "text": "Entonces, por primera vez, Don Celso escribe en el grupo."},
+    {"who": "Don Celso", "text": "Buenos días. Paramos dos minutos en la granja de mi hermano."},
+    {"who": "Don Celso", "text": "Los niños adoptaron una vaca. Se llama Lunes. Le dan los buenos días."},
+    {"who": "Don Celso", "text": "El diploma es de la vaca. Asistencia perfecta. No ha faltado ni un día."},
+    {"who": "Vanesa", "text": "Pues ya tiene más asistencia que mi hijo. Y mejores modales."}
+  ],
+  "outro": "¿Tú qué pensabas que hacía Don Celso?"
+}
