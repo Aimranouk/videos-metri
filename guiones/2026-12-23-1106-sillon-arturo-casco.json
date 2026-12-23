@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La vecina REGALA a Arturo por internet… y lo baja en una CAJA 📦",
+  "mood": "manana",
+  "barrio": "casco-antiguo",
+  "cast": ["carmen", "pepe", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Casco antiguo, ocho de la mañana. Por un balcón abierto se oyó algo terrible."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... la Visi ha dicho que el jueves deja a Arturo en la calle.", "bubble": "¡LO DEJA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "mode": "whisper", "text": "Rosi, dice Carmen que la Visi echa al marido. Después de cuarenta años.", "bubble": "¡LO ECHA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "Pues yo he oído que lo vende. Por internet. Con fotos y todo.", "bubble": "¡LO VENDE!", "react": ["carmen", "pepe"]},
+    {"who": "carmen", "text": "Y pone: «Arturo, buen estado, poco uso. Se regala si lo recogen».", "bubble": "¡POCO USO!", "react": ["rosi"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que lo ha metido en una CAJA!! ¡¡Lo está bajando por el balcón!!", "bubble": "¡EN UNA CAJA!", "react": ["carmen", "rosi"]},
+    {"who": "narrador", "text": "La caja llega al suelo. Dentro hay un sillón de orejas. Marrón. Viejísimo."},
+    {"who": "rosi", "to": "carmen", "text": "Es el sillón. Lo llama Arturo porque huele igual que su marido.", "bubble": "¡UN SILLÓN!"},
+    {"who": "carmen", "text": "¿Y el Arturo de verdad? ¿Dónde está?"},
+    {"who": "narrador", "text": "Entonces la caja estornuda."},
+    {"who": "pepe", "text": "Está dentro. Abrazado al sillón. Dice que si se va el sillón, se va él.", "bubble": "¡ESTÁ DENTRO!", "react": ["carmen", "rosi"]},
+    {"who": "rosi", "text": "Y la Visi ya ha cambiado el anuncio: «Lote de dos. Se regala todo».", "bubble": "¡LOTE DE DOS!"}
+  ],
+  "outro": "¿Tú te quedarías con el lote?"
+}
