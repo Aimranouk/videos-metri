@@ -1,5 +1,5 @@
 {
- "title": "La báscula del gimnasio: TODAS +5 kilos… en una noche ⚖️",
+ "title": "El burro del Belén DESAPARECE cada noche… y vuelve oliendo a CHURROS 🫏",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,123 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, siete de la mañana. La báscula del gimnasio dice algo imposible.",
+   "text": "Nadie en el pueblo sabía adónde iba el burro del Belén. Hasta hoy.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 3.451
   },
   {
-   "who": "Reme",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Chicas, la báscula nueva dice que he engordado cinco kilos. En una noche.",
-   "at": 5.155,
-   "dur": 4.206
+   "text": "Chicos, el burro ha vuelto a escaparse. La cuadra estaba cerrada con llave.",
+   "at": 4.531,
+   "dur": 3.968
   },
   {
-   "who": "Nuria",
+   "who": "Quique",
    "mode": "normal",
-   "text": "¡A mí también! Y anoche cené una sopa de sobre.",
-   "at": 10.09,
-   "dur": 2.405
+   "text": "Y vuelve a las seis de la mañana. Oliendo a churros.",
+   "at": 9.229,
+   "dur": 2.565
   },
   {
-   "who": "Álex",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Yo cinco y medio. Y llevo tres semanas sin probar el pan.",
-   "at": 13.225,
-   "dur": 3.207
-  },
-  {
-   "who": "Nuria",
-   "mode": "normal",
-   "text": "Esto es cosa del monitor. Para vendernos su batido de proteínas.",
-   "at": 17.162,
-   "dur": 3.371
-  },
-  {
-   "who": "Reme",
-   "mode": "normal",
-   "text": "Ayer lo vi descargar cuarenta cajas de batidos. Cuarenta.",
-   "at": 21.263,
-   "dur": 3.309,
+   "text": "Anoche lo vi cruzar la plaza. Solo. Como si supiera el camino.",
+   "at": 12.524,
+   "dur": 3.371,
    "react": [
-    "Nuria"
+    "Quique"
    ]
   },
   {
-   "who": "Álex",
-   "mode": "shout",
-   "text": "¡¡Y el bote cuesta SESENTA EUROS!! ¡¡Nos está estafando!!",
-   "at": 25.452,
-   "dur": 2.739
+   "who": "Quique",
+   "mode": "normal",
+   "text": "Alguien lo saca a escondidas. Para hacer repartos por el pueblo.",
+   "at": 16.625,
+   "dur": 3.413
   },
   {
-   "who": "Reme",
+   "who": "Lourdes",
+   "mode": "shout",
+   "text": "¡¡Nuestro burro está TRABAJANDO EN NEGRO!! ¡¡En plena Navidad!!",
+   "at": 20.918,
+   "dur": 2.925
+  },
+  {
+   "who": "Doña Amparo",
    "mode": "deleted",
-   "text": "Yo ya le he comprado tres.",
-   "at": 28.921,
-   "dur": 1.769
+   "text": "Pues a mí me trajo una docena el lunes. Calentitos.",
+   "at": 24.574,
+   "dur": 3.009
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Álex se agacha y mira la báscula por debajo.",
-   "at": 30.87,
-   "dur": 3.093
+   "text": "Esa noche, Quique lo sigue con la linterna del móvil.",
+   "at": 27.762,
+   "dur": 2.603
   },
   {
-   "who": "Álex",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Chicas... aquí debajo hay algo pegado. Con cinta americana.",
-   "at": 34.693,
-   "dur": 3.068
-  },
-  {
-   "who": "Nuria",
-   "mode": "normal",
-   "text": "Es un táper. Enorme. Lleno de lentejas.",
-   "at": 38.491,
-   "dur": 2.133,
+   "text": "Se ha metido en la residencia. Por la puerta de atrás. Y le abren.",
+   "at": 31.095,
+   "dur": 3.255,
    "react": [
-    "Álex"
+    "Lourdes"
    ]
   },
   {
-   "who": "Reme",
+   "who": "Doña Amparo",
    "mode": "normal",
-   "text": "Ay, eso es mío. Lo escondo ahí para que no me lo robe mi yerno.",
-   "at": 41.355,
-   "dur": 3.735
+   "text": "Claro, hija. Va a ver a Benito. Era su dueño antes del Belén.",
+   "at": 35.08,
+   "dur": 3.673
   },
   {
-   "who": "Reme",
+   "who": "Doña Amparo",
    "mode": "normal",
-   "text": "Cinco kilos, sí. Son para toda la semana.",
-   "at": 45.82,
-   "dur": 2.455
+   "text": "Benito le compra churros y le cuenta todos los chismes del pueblo.",
+   "at": 39.484,
+   "dur": 3.714
+  },
+  {
+   "who": "Doña Amparo",
+   "mode": "normal",
+   "text": "Por eso ese burro sabe más que nosotras tres juntas.",
+   "at": 43.928,
+   "dur": 2.989
   }
  ],
  "outro": {
-  "text": "¿Tú habrías denunciado al monitor o a la Reme?",
-  "at": 48.655
+  "text": "¿Tú habrías dejado al burro ir a la residencia?",
+  "at": 47.297
  },
- "duration": 52.33,
- "group": "Pilates martes y jueves 🧘",
- "theme": "menta",
+ "duration": 51.14,
+ "group": "Belén Viviente · Organización ⭐",
+ "theme": "noche",
  "members": [
   {
-   "name": "Reme",
-   "color": "#c2410c",
-   "voz": "abuela"
-  },
-  {
-   "name": "Nuria",
-   "color": "#7c3aed",
+   "name": "Lourdes",
+   "color": "#be185d",
    "voz": "mujer"
   },
   {
-   "name": "Álex",
-   "color": "#0369a1",
+   "name": "Quique",
+   "color": "#2563eb",
    "voz": "chico"
+  },
+  {
+   "name": "Doña Amparo",
+   "color": "#b45309",
+   "voz": "abuela"
   }
  ]
 }
