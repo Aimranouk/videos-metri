@@ -1,0 +1,94 @@
+{
+ "title": "¡La toalla de la primera fila lleva TRES VERANOS sin dueño!",
+ "slug": "orilla",
+ "voces": {
+  "pepa": "mujer",
+  "tito": "chico",
+  "concha": "mujer",
+  "ramon": "hombre"
+ },
+ "start": 0.1,
+ "cola": 1.4,
+ "lines": [
+  {
+   "who": "pepa",
+   "mode": "shout",
+   "text": "¡¡Esa toalla lleva tres veranos en primera fila… y nadie ha visto a su dueño!!",
+   "gap": 0.12
+  },
+  {
+   "who": "narrador",
+   "text": "Siete de la mañana. Aquí se reserva a muerte.",
+   "gap": 0.12
+  },
+  {
+   "who": "tito",
+   "text": "Yo he oído que es de un millonario que nunca baja del yate.",
+   "gap": 0.12
+  },
+  {
+   "who": "concha",
+   "text": "¡Qué va! Es de un turista que se volvió a su país.",
+   "gap": 0.12
+  },
+  {
+   "who": "pepa",
+   "mode": "whisper",
+   "text": "Pues anoche la vi moverse. Sola. Hacia el agua.",
+   "gap": 0.15
+  },
+  {
+   "who": "tito",
+   "mode": "shout",
+   "text": "¡¿Sola?! ¡Es una toalla fantasma!",
+   "gap": 0.3
+  },
+  {
+   "who": "narrador",
+   "text": "Sube la marea. Y la toalla… se levanta.",
+   "gap": 0.35
+  },
+  {
+   "who": "ramon",
+   "text": "¡Buenos días! Perdón, es que madrugo mucho.",
+   "gap": 0.15
+  },
+  {
+   "who": "concha",
+   "mode": "shout",
+   "text": "¡¿Un cangrejo?! ¿Tú reservas la primera fila?",
+   "gap": 0.15
+  },
+  {
+   "who": "ramon",
+   "text": "Tres veranos guardando sitio… al lado de la sombrilla más bonita de la playa.",
+   "gap": 0.3
+  },
+  {
+   "who": "concha",
+   "mode": "whisper",
+   "text": "¿Yo?",
+   "gap": 0.3
+  },
+  {
+   "who": "narrador",
+   "text": "Concha se puso más roja que sus rayas.",
+   "gap": 0.25
+  },
+  {
+   "who": "pepa",
+   "text": "Ya. ¿Y la toalla de quién es?",
+   "gap": 0.2
+  },
+  {
+   "who": "ramon",
+   "mode": "whisper",
+   "text": "Ah… esa se la robé a un turista.",
+   "gap": 0.5
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú también reservas con toalla?"
+  }
+ ]
+}

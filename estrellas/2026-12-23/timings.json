@@ -1,0 +1,115 @@
+{
+ "duration": 40.16,
+ "lines": [
+  {
+   "who": "pepa",
+   "mode": "shout",
+   "text": "¡¡Esa toalla lleva tres veranos en primera fila… y nadie ha visto a su dueño!!",
+   "gap": 0.12,
+   "at": 0.1,
+   "dur": 3.968
+  },
+  {
+   "who": "narrador",
+   "text": "Siete de la mañana. Aquí se reserva a muerte.",
+   "gap": 0.12,
+   "at": 4.188,
+   "dur": 2.496
+  },
+  {
+   "who": "tito",
+   "text": "Yo he oído que es de un millonario que nunca baja del yate.",
+   "gap": 0.12,
+   "at": 6.804,
+   "dur": 2.91
+  },
+  {
+   "who": "concha",
+   "text": "¡Qué va! Es de un turista que se volvió a su país.",
+   "gap": 0.12,
+   "at": 9.834,
+   "dur": 2.517
+  },
+  {
+   "who": "pepa",
+   "mode": "whisper",
+   "text": "Pues anoche la vi moverse. Sola. Hacia el agua.",
+   "gap": 0.15,
+   "at": 12.471,
+   "dur": 2.475
+  },
+  {
+   "who": "tito",
+   "mode": "shout",
+   "text": "¡¿Sola?! ¡Es una toalla fantasma!",
+   "gap": 0.3,
+   "at": 15.096,
+   "dur": 1.653
+  },
+  {
+   "who": "narrador",
+   "text": "Sube la marea. Y la toalla… se levanta.",
+   "gap": 0.35,
+   "at": 17.049,
+   "dur": 2.129
+  },
+  {
+   "who": "ramon",
+   "text": "¡Buenos días! Perdón, es que madrugo mucho.",
+   "gap": 0.15,
+   "at": 19.527,
+   "dur": 2.406
+  },
+  {
+   "who": "concha",
+   "mode": "shout",
+   "text": "¡¿Un cangrejo?! ¿Tú reservas la primera fila?",
+   "gap": 0.15,
+   "at": 22.084,
+   "dur": 2.239
+  },
+  {
+   "who": "ramon",
+   "text": "Tres veranos guardando sitio… al lado de la sombrilla más bonita de la playa.",
+   "gap": 0.3,
+   "at": 24.473,
+   "dur": 4.501
+  },
+  {
+   "who": "concha",
+   "mode": "whisper",
+   "text": "¿Yo?",
+   "gap": 0.3,
+   "at": 29.274,
+   "dur": 0.418
+  },
+  {
+   "who": "narrador",
+   "text": "Concha se puso más roja que sus rayas.",
+   "gap": 0.25,
+   "at": 29.993,
+   "dur": 2.368
+  },
+  {
+   "who": "pepa",
+   "text": "Ya. ¿Y la toalla de quién es?",
+   "gap": 0.2,
+   "at": 32.611,
+   "dur": 1.515
+  },
+  {
+   "who": "ramon",
+   "mode": "whisper",
+   "text": "Ah… esa se la robé a un turista.",
+   "gap": 0.5,
+   "at": 34.325,
+   "dur": 1.834
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú también reservas con toalla?",
+   "at": 36.66,
+   "dur": 1.899
+  }
+ ]
+}
