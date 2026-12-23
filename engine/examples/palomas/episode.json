@@ -1,145 +1,161 @@
 {
- "title": "Mide el banco del parque cada noche… y un día DESAPARECE 🪑",
+ "title": "La vecina REGALA a Arturo por internet… y lo baja en una CAJA 📦",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "mari",
-  "paco",
-  "lola"
+  "carmen",
+  "pepe",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Caso abierto en el parque. Sospechoso: el señor Ramiro. Arma: un metro.",
+   "text": "Casco antiguo, ocho de la mañana. Por un balcón abierto se oyó algo terrible.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 4.331
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Paco... Ramiro lleva siete noches midiendo este banco. A oscuras.",
-   "at": 4.933,
-   "dur": 3.068,
-   "to": "paco",
+   "text": "Pepe... la Visi ha dicho que el jueves deja a Arturo en la calle.",
+   "at": 5.211,
+   "dur": 3.212,
+   "to": "pepe",
    "bubble": {
-    "text": "¡LO MIDE!",
-    "over": "paco"
+    "text": "¡LO DEJA!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Lola, Mari dice que Ramiro se fabrica un ataúd a medida.",
-   "at": 8.531,
-   "dur": 3.07,
-   "to": "lola",
+   "text": "Rosi, dice Carmen que la Visi echa al marido. Después de cuarenta años.",
+   "at": 8.952,
+   "dur": 4.166,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UN ATAÚD!",
-    "over": "lola"
+    "text": "¡LO ECHA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¡Qué ataúd ni qué ataúd! Ese vende el banco por internet.",
-   "at": 11.781,
-   "dur": 2.991
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y luego la farola. Y luego el parque entero. Y a nosotras.",
-   "at": 14.952,
-   "dur": 3.024,
+   "text": "Pues yo he oído que lo vende. Por internet. Con fotos y todo.",
+   "at": 13.299,
+   "dur": 3.083,
+   "to": "carmen",
    "bubble": {
-    "text": "¡NOS VENDE!",
-    "over": "paco"
+    "text": "¡LO VENDE!",
+    "over": "carmen"
    },
    "react": [
-    "mari",
-    "lola"
+    "carmen",
+    "pepe"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Y pone: «Arturo, buen estado, poco uso. Se regala si lo recogen».",
+   "at": 16.562,
+   "dur": 3.892,
+   "bubble": {
+    "text": "¡POCO USO!",
+    "over": "carmen"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Que lo ha metido en una CAJA!! ¡¡Lo está bajando por el balcón!!",
+   "at": 20.784,
+   "dur": 3.128,
+   "bubble": {
+    "text": "¡EN UNA CAJA!",
+    "over": "pepe"
+   },
+   "react": [
+    "carmen",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, bajo la farola, solo quedan cuatro agujeros.",
-   "at": 18.155,
-   "dur": 3.541
+   "text": "La caja llega al suelo. Dentro hay un sillón de orejas. Marrón. Viejísimo.",
+   "at": 24.092,
+   "dur": 3.87
   },
   {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Se lo ha llevado!! ¡¡Nuestro banco ya no está!!",
-   "at": 22.027,
-   "dur": 1.917,
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Es el sillón. Lo llama Arturo porque huele igual que su marido.",
+   "at": 28.142,
+   "dur": 3.232,
+   "to": "carmen",
    "bubble": {
-    "text": "¡ROBADO!",
-    "over": "mari"
+    "text": "¡UN SILLÓN!",
+    "over": "carmen"
+   }
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Y el Arturo de verdad? ¿Dónde está?",
+   "at": 31.554,
+   "dur": 1.949
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces la caja estornuda.",
+   "at": 33.684,
+   "dur": 1.787
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Está dentro. Abrazado al sillón. Dice que si se va el sillón, se va él.",
+   "at": 35.651,
+   "dur": 3.965,
+   "bubble": {
+    "text": "¡ESTÁ DENTRO!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "carmen",
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Seguí las migas hasta su casa. Y lo tiene en el jardín.",
-   "at": 24.124,
-   "dur": 2.788,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Y qué hace con él? ¿Lo vende? ¿Lo quema?",
-   "at": 27.091,
-   "dur": 1.829
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Le ha puesto una placa: «Aquí le pedí matrimonio a mi Encarna».",
-   "at": 29.451,
-   "dur": 3.044,
+   "text": "Y la Visi ya ha cambiado el anuncio: «Lote de dos. Se regala todo».",
+   "at": 39.795,
+   "dur": 3.314,
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Ay, qué bonito... ¿Y nosotras dónde nos sentamos ahora?",
-   "at": 32.674,
-   "dur": 2.77
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "En su jardín. Que Encarna echa pipas. Mañana nos mudamos.",
-   "at": 35.625,
-   "dur": 3.172
+    "text": "¡LOTE DE DOS!",
+    "over": "rosi"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú te llevarías el banco donde te declaraste?",
-  "at": 39.177
+  "text": "¿Tú te quedarías con el lote?",
+  "at": 43.489
  },
- "duration": 42.98
+ "duration": 46.29
 }
