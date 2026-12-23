@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Sube la cuesta MARCHA ATRÁS cada noche a las tres 🚗",
+  "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las tres en punto, un coche sube la cuesta. Marcha atrás."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... el Ramón otra vez. Pitando marcha atrás como un camión.", "bubble": "¡OTRA VEZ!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Eso es que huye de alguien. Y no quiere darle la espalda.", "bubble": "¡HUYE!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Yo he oído que así le quita kilómetros al coche para venderlo."},
+    {"who": "lola", "text": "Esta noche le sigo. Soy paloma, nadie sospecha de una paloma."},
+    {"who": "narrador", "text": "Lola sigue al coche toda la cuesta, de cable en cable."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... ha vuelto Lola. Trae cara de haber visto un fantasma."},
+    {"who": "lola", "mode": "shout", "text": "¡¡El coche NO tiene marcha para adelante!! ¡¡Solo para atrás!!", "bubble": "¡SOLO ATRÁS!", "react": ["mari", "paco"]},
+    {"who": "paco", "to": "lola", "text": "¿Y por qué no lo arregla?"},
+    {"who": "lola", "text": "Dice que el arreglo le cuesta más que el coche."},
+    {"who": "mari", "to": "lola", "text": "¿Y por qué a las tres de la mañana?"},
+    {"who": "lola", "text": "Porque de día el coche lo empuja su suegra. Y a las tres, duerme."}
+  ],
+  "outro": "¿Tú le habrías seguido cuesta arriba?"
+}
