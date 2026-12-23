@@ -1,158 +1,142 @@
 {
- "title": "Alguien construye una CASA en el descampado… solo de NOCHE 🧱",
+ "title": "La estatua de la plaza tiene BUFANDA… y cada noche crece 🧣",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "rosi",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el descampado alguien construye una casa. Solo de noche. Y nadie sabe quién.",
+   "text": "Cada noche, la bufanda de la estatua de la plaza crece. Y nadie ve quién teje.",
    "at": 0.35,
-   "dur": 4.373
+   "dur": 4.157
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola, lo he visto. Ladrillos, cemento y una linterna.",
-   "at": 5.253,
-   "dur": 2.691,
-   "to": "lola",
+   "text": "Carmen... la bufanda de la estatua ya le llega a los pies.",
+   "at": 5.037,
+   "dur": 2.773,
+   "to": "carmen",
    "bubble": {
-    "text": "¡DE NOCHE!",
-    "over": "lola"
+    "text": "¡OTRA VUELTA!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Mari, dice Paco que alguien se hace un chalet a escondidas.",
-   "at": 8.474,
-   "dur": 2.898,
-   "to": "mari",
-   "bubble": {
-    "text": "¡UN CHALET!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues a mí me han dicho que es para esconderse de la suegra.",
-   "at": 11.552,
-   "dur": 2.76,
-   "to": "paco",
+   "text": "Pepe, eso es una viuda enamorada. Teje de noche para que no la vean.",
+   "at": 7.99,
+   "dur": 4.043,
+   "to": "pepe",
    "bubble": {
-    "text": "¡LA SUEGRA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pistas: ventanas diminutas, agujeros redondos y un cartel de «se alquila».",
-   "at": 14.492,
-   "dur": 3.813,
-   "bubble": {
-    "text": "PISTAS",
-    "over": "paco"
+    "text": "¡AMOR!",
+    "over": "pepe"
    }
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Agujeros redondos... eso es para meter dinero. Es un banco secreto.",
-   "at": 18.835,
-   "dur": 3.489,
-   "to": "mari",
-   "bubble": {
-    "text": "¡UN BANCO!",
-    "over": "mari"
-   },
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Enamorada de una estatua? Si ese señor lleva doscientos años quieto.",
+   "at": 12.213,
+   "dur": 3.829,
+   "to": "carmen"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pues mejor. Ni ronca, ni deja los calcetines tirados.",
+   "at": 16.222,
+   "dur": 2.873,
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Que no!! ¡¡Que anoche colgó una foto NUESTRA en la puerta!!",
-   "at": 22.654,
-   "dur": 2.423,
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Y me han dicho que la lana la paga el ayuntamiento. Con nuestras migas.",
+   "at": 19.625,
+   "dur": 3.681,
+   "to": "rosi",
    "bubble": {
-    "text": "¡NUESTRA FOTO!",
-    "over": "mari"
+    "text": "¡ESCÁNDALO!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres se acercan. En la puerta hay un letrero recién pintado.",
-   "at": 25.257,
+   "text": "Medianoche. Rosi se acerca volando a leer la bufanda de cerca.",
+   "at": 23.486,
    "dur": 3.477
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "«Palomar de lujo. Tres habitaciones. Vistas al cable.»",
-   "at": 28.915,
-   "dur": 2.894,
+   "who": "rosi",
+   "mode": "shout",
+   "text": "¡¡La bufanda lleva un nombre bordado... y pone PEPE!!",
+   "at": 27.294,
+   "dur": 2.708,
    "bubble": {
-    "text": "¡PARA NOSOTRAS!",
-    "over": "paco"
+    "text": "¡¡PEPE!!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "mari"
+    "carmen",
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¡Qué detalle! ¿Y cuánto piden?",
-   "at": 31.989,
-   "dur": 1.415,
-   "to": "mari"
+   "text": "Pepe... ¿tú tienes algo con la viuda?",
+   "at": 30.182,
+   "dur": 1.949,
+   "to": "pepe"
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Cien migas al mes. Y de fianza, dos cruasanes.",
-   "at": 33.583,
-   "dur": 2.444
+   "text": "No es viuda. Es Doña Amparo, la del tercero. Y la bufanda es para mí.",
+   "at": 32.311,
+   "dur": 3.809
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Alquiler? En este barrio ni las palomas llegamos a fin de mes.",
-   "at": 36.207,
-   "dur": 3.046
+   "text": "Cada invierno duermo en el cuello de la estatua. Y me pelaba de frío.",
+   "at": 36.3,
+   "dur": 3.689
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Ella teje y yo le llevo plumas para el relleno. Las vuestras.",
+   "at": 40.169,
+   "dur": 3.413,
+   "react": [
+    "rosi",
+    "carmen"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú pagarías el alquiler del palomar?",
-  "at": 39.633
+  "text": "¿Tú le tejerías una bufanda a una paloma?",
+  "at": 43.962
  },
- "duration": 42.92
+ "duration": 47.63
 }
