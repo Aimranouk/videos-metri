@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La vecina baja una CESTA con dinero cada mañana… ¿a quién paga? 🧺",
+  "mood": "manana",
+  "barrio": "calle-mayor",
+  "cast": ["toni", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "En la calle Mayor, una vecina paga a alguien en secreto. Cada mañana."},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Mari... la del cuarto baja una cesta a las ocho. Llena de monedas.", "bubble": "¡MONEDAS!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pepe, la del cuarto le paga a alguien. Todos los días, sin falta.", "bubble": "¡A ALGUIEN!", "react": ["pepe"]},
+    {"who": "pepe", "mode": "normal", "text": "Eso es un chantaje. Alguien sabe algo gordísimo de esa mujer.", "bubble": "¡CHANTAJE!", "react": ["toni", "mari"]},
+    {"who": "toni", "mode": "normal", "text": "Pues mañana vigilamos desde el cable. Sin pestañear."},
+    {"who": "narrador", "text": "Ocho en punto. Baja la cesta. Y alguien con plumas se lleva las monedas."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Es CARMEN!! ¡¡La lila del quinto le está cobrando a la vecina!!", "bubble": "¡CARMEN!", "react": ["toni", "pepe"]},
+    {"who": "toni", "to": "pepe", "mode": "whisper", "text": "Me lo ha confesado. Es para no mancharle la ropa del tendedero.", "bubble": "¡SOBORNO!", "react": ["pepe", "mari"]},
+    {"who": "mari", "mode": "normal", "text": "¿Le cobra por no mancharla? ¿Y nosotros manchando gratis todo este tiempo?"},
+    {"who": "pepe", "mode": "normal", "text": "Yo ya he empezado. Me pongo encima de las sábanas y espero."},
+    {"who": "pepe", "mode": "normal", "text": "La del sexto ya me paga dos euros. Y me ha pedido factura."}
+  ],
+  "outro": "¿Tú pagarías a las palomas del barrio?"
+}
