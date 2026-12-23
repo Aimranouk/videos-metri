@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Alguien construye una CASA en el descampado… solo de NOCHE 🧱",
+  "mood": "atardecer",
+  "barrio": "el-descampado",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En el descampado alguien construye una casa. Solo de noche. Y nadie sabe quién."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, lo he visto. Ladrillos, cemento y una linterna.", "bubble": "¡DE NOCHE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari, dice Paco que alguien se hace un chalet a escondidas.", "bubble": "¡UN CHALET!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Pues a mí me han dicho que es para esconderse de la suegra.", "bubble": "¡LA SUEGRA!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "Pistas: ventanas diminutas, agujeros redondos y un cartel de «se alquila».", "bubble": "PISTAS"},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Agujeros redondos... eso es para meter dinero. Es un banco secreto.", "bubble": "¡UN BANCO!", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que no!! ¡¡Que anoche colgó una foto NUESTRA en la puerta!!", "bubble": "¡NUESTRA FOTO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Las tres se acercan. En la puerta hay un letrero recién pintado."},
+    {"who": "paco", "text": "«Palomar de lujo. Tres habitaciones. Vistas al cable.»", "bubble": "¡PARA NOSOTRAS!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "mari", "text": "¡Qué detalle! ¿Y cuánto piden?"},
+    {"who": "mari", "text": "Cien migas al mes. Y de fianza, dos cruasanes."},
+    {"who": "paco", "text": "¿Alquiler? En este barrio ni las palomas llegamos a fin de mes."}
+  ],
+  "outro": "¿Tú pagarías el alquiler del palomar?"
+}
