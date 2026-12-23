@@ -1,5 +1,5 @@
 {
- "title": "«Mañana se LLEVAN a Don Rufino»… y el presidente lo SABÍA 🕺",
+ "title": "El autobús del cole llega TARDE cada día… y vuelven oliendo a GRANJA 🐄",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, ocho y cuarto. El presidente de la comunidad manda un solo mensaje.",
+   "text": "Lunes, nueve y veinte. El autobús del cole llega tarde. Otra vez.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 3.707
   },
   {
-   "who": "Tomás",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Vecinos, mañana a las diez se llevan a Don Rufino. Ya está firmado.",
-   "at": 5.133,
-   "dur": 3.876
+   "text": "¿Alguien sabe por qué el autobús llega veinte minutos tarde cada día?",
+   "at": 4.787,
+   "dur": 3.797
   },
   {
-   "who": "Maribel",
+   "who": "Gorka",
    "mode": "normal",
-   "text": "¿Cómo que se lo llevan? ¡Si lleva cuarenta años en la portería!",
-   "at": 9.739,
-   "dur": 3.281,
-   "react": [
-    "Iratxe"
-   ]
+   "text": "Mi Iker dice que Don Celso se mete por un camino de tierra.",
+   "at": 9.314,
+   "dur": 3.349
   },
   {
-   "who": "Iratxe",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Ayer lo vi sacando cajas del cuarto de contadores. Llorando.",
-   "at": 13.75,
-   "dur": 3.079
+   "text": "Y vuelven todos oliendo a granja. Y contentísimos.",
+   "at": 13.393,
+   "dur": 2.678
   },
   {
-   "who": "Maribel",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Eso es la residencia. Se lo llevan los hijos, seguro.",
-   "at": 17.56,
-   "dur": 2.88
+   "text": "Eso es que los pone a trabajar en el campo. A escondidas.",
+   "at": 16.801,
+   "dur": 2.855
   },
   {
-   "who": "Tomás",
+   "who": "Gorka",
    "mode": "deleted",
-   "text": "Bueno, los hijos no. Me lo llevo yo, en realidad.",
-   "at": 21.17,
-   "dur": 2.746
+   "text": "Yo creo que es una secta de niños granjeros.",
+   "at": 20.386,
+   "dur": 2.475
   },
   {
-   "who": "Iratxe",
+   "who": "Sole",
    "mode": "shout",
-   "text": "¡¡TOMÁS, LO HEMOS LEÍDO!! ¡¿ADÓNDE TE LLEVAS A DON RUFINO?!",
-   "at": 24.795,
-   "dur": 2.707
+   "text": "¡¡Mi hija ha vuelto con estiércol en la mochila!! ¡¡Y un diploma!!",
+   "at": 23.74,
+   "dur": 2.807,
+   "react": [
+    "Vanesa"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, por primera vez en su vida, escribe Don Rufino.",
-   "at": 27.682,
-   "dur": 3.2
+   "text": "Entonces, por primera vez, Don Celso escribe en el grupo.",
+   "at": 26.728,
+   "dur": 3.072
   },
   {
-   "who": "Don Rufino",
+   "who": "Don Celso",
    "mode": "normal",
-   "text": "Tranquilas. Nos vamos a la tele. A un concurso de baile.",
-   "at": 31.612,
-   "dur": 3.424,
-   "react": [
-    "Maribel",
-    "Iratxe"
-   ]
+   "text": "Buenos días. Paramos dos minutos en la granja de mi hermano.",
+   "at": 30.53,
+   "dur": 3.613
   },
   {
-   "who": "Don Rufino",
+   "who": "Don Celso",
    "mode": "normal",
-   "text": "Llevamos tres meses ensayando sevillanas en el cuarto de contadores.",
-   "at": 35.766,
-   "dur": 4.275
+   "text": "Los niños adoptaron una vaca. Se llama Lunes. Le dan los buenos días.",
+   "at": 34.873,
+   "dur": 4.252
   },
   {
-   "who": "Don Rufino",
+   "who": "Don Celso",
    "mode": "normal",
-   "text": "Tomás es mi pareja. Las cajas son los trajes. Y lloraba de emoción.",
-   "at": 40.771,
-   "dur": 4.085
+   "text": "El diploma es de la vaca. Asistencia perfecta. No ha faltado ni un día.",
+   "at": 39.856,
+   "dur": 4.276
   },
   {
-   "who": "Don Rufino",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "Así que mañana, ni portero ni presidente. La escalera la barréis vosotras.",
-   "at": 45.586,
-   "dur": 4.548
+   "text": "Pues ya tiene más asistencia que mi hijo. Y mejores modales.",
+   "at": 44.862,
+   "dur": 3.371
   }
  ],
  "outro": {
-  "text": "¿Votarías por Don Rufino y Tomás?",
-  "at": 50.514
+  "text": "¿Tú qué pensabas que hacía Don Celso?",
+  "at": 48.613
  },
- "duration": 53.82,
- "group": "Comunidad Las Dalias 🌼",
- "theme": "cielo",
+ "duration": 51.82,
+ "group": "Padres 3ºA · Ruta del bus 🚌",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Tomás",
-   "color": "#0e7490",
-   "voz": "hombre"
-  },
-  {
-   "name": "Maribel",
-   "color": "#c2410c",
+   "name": "Vanesa",
+   "color": "#d94f8a",
    "voz": "mujer"
   },
   {
-   "name": "Iratxe",
-   "color": "#7c3aed",
+   "name": "Gorka",
+   "color": "#2f6fd6",
+   "voz": "hombre"
+  },
+  {
+   "name": "Sole",
+   "color": "#1f9a6b",
    "voz": "chica"
   },
   {
-   "name": "Don Rufino",
-   "color": "#15803d",
+   "name": "Don Celso",
+   "color": "#b8641e",
    "voz": "abuelo"
   }
  ]
