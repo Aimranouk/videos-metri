@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El burro del Belén DESAPARECE cada noche… y vuelve oliendo a CHURROS 🫏",
+  "group": "Belén Viviente · Organización ⭐",
+  "theme": "noche",
+  "members": [
+    {"name": "Lourdes", "color": "#be185d", "voz": "mujer"},
+    {"name": "Quique", "color": "#2563eb", "voz": "chico"},
+    {"name": "Doña Amparo", "color": "#b45309", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el pueblo sabía adónde iba el burro del Belén. Hasta hoy."},
+    {"who": "Lourdes", "text": "Chicos, el burro ha vuelto a escaparse. La cuadra estaba cerrada con llave."},
+    {"who": "Quique", "text": "Y vuelve a las seis de la mañana. Oliendo a churros."},
+    {"who": "Lourdes", "text": "Anoche lo vi cruzar la plaza. Solo. Como si supiera el camino.", "react": ["Quique"]},
+    {"who": "Quique", "text": "Alguien lo saca a escondidas. Para hacer repartos por el pueblo."},
+    {"who": "Lourdes", "mode": "shout", "text": "¡¡Nuestro burro está TRABAJANDO EN NEGRO!! ¡¡En plena Navidad!!"},
+    {"who": "Doña Amparo", "mode": "deleted", "text": "Pues a mí me trajo una docena el lunes. Calentitos."},
+    {"who": "narrador", "text": "Esa noche, Quique lo sigue con la linterna del móvil."},
+    {"who": "Quique", "text": "Se ha metido en la residencia. Por la puerta de atrás. Y le abren.", "react": ["Lourdes"]},
+    {"who": "Doña Amparo", "text": "Claro, hija. Va a ver a Benito. Era su dueño antes del Belén."},
+    {"who": "Doña Amparo", "text": "Benito le compra churros y le cuenta todos los chismes del pueblo."},
+    {"who": "Doña Amparo", "text": "Por eso ese burro sabe más que nosotras tres juntas."}
+  ],
+  "outro": "¿Tú habrías dejado al burro ir a la residencia?"
+}
