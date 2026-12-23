@@ -1,145 +1,132 @@
 {
- "title": "Pinta su casa de AZUL en el pueblo blanco… y nadie sabe por qué 🎨",
+ "title": "Sube la cuesta MARCHA ATRÁS cada noche a las tres 🚗",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "pepe",
-  "rosi",
-  "carmen"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el pueblo blanco hay cien casas blancas. Desde ayer, noventa y nueve.",
+   "text": "Cada noche, a las tres en punto, un coche sube la cuesta. Marcha atrás.",
    "at": 0.35,
-   "dur": 4.181
+   "dur": 3.968
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... la Pura ha pintado su casa de azul. Azul piscina.",
-   "at": 5.061,
-   "dur": 3.209,
-   "to": "rosi",
+   "text": "Mari... el Ramón otra vez. Pitando marcha atrás como un camión.",
+   "at": 4.848,
+   "dur": 3.114,
+   "to": "mari",
    "bubble": {
-    "text": "¡AZUL!",
-    "over": "rosi"
+    "text": "¡OTRA VEZ!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "En este pueblo eso es peor que divorciarse. El alcalde la multa.",
-   "at": 8.45,
-   "dur": 3.548,
-   "to": "carmen"
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Multar no. Dicen que la echan del pueblo. Con maletas y todo.",
-   "at": 12.178,
-   "dur": 3.431,
-   "to": "pepe",
+   "text": "Eso es que huye de alguien. Y no quiere darle la espalda.",
+   "at": 8.142,
+   "dur": 2.587,
+   "to": "paco",
    "bubble": {
-    "text": "¡LA ECHAN!",
-    "over": "pepe"
+    "text": "¡HUYE!",
+    "over": "paco"
    },
    "react": [
-    "pepe"
+    "paco"
    ]
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Yo he oído que es por un novio marinero. Para que la vea desde el mar.",
-   "at": 15.789,
-   "dur": 3.583
+   "text": "Yo he oído que así le quita kilómetros al coche para venderlo.",
+   "at": 10.909,
+   "dur": 3.173,
+   "to": "lola"
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Qué mar? Si aquí lo más húmedo es la fuente.",
-   "at": 19.552,
-   "dur": 2.111
-  },
-  {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Pues la Pura le ha dicho a la panadera que es contra nosotras.",
-   "at": 22.192,
-   "dur": 3.437,
-   "to": "pepe"
-  },
-  {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡¿Contra NOSOTRAS?!! ¡¡Si somos las palomas más limpias del pueblo!!",
-   "at": 25.959,
-   "dur": 3.485,
-   "bubble": {
-    "text": "¡TRAICIÓN!",
-    "over": "pepe"
-   },
-   "react": [
-    "rosi",
-    "carmen"
-   ]
+   "text": "Esta noche le sigo. Soy paloma, nadie sospecha de una paloma.",
+   "at": 14.262,
+   "dur": 3.344
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces Rosi ve el bote de pintura detrás de la valla.",
-   "at": 29.624,
-   "dur": 3.277
+   "text": "Lola sigue al coche toda la cuesta, de cable en cable.",
+   "at": 17.786,
+   "dur": 2.944
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Aquí pone: «Pintura antipalomas. Recomendada por Carmen».",
-   "at": 33.081,
-   "dur": 3.074,
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Paco... ha vuelto Lola. Trae cara de haber visto un fantasma.",
+   "at": 21.26,
+   "dur": 2.879,
+   "to": "paco"
+  },
+  {
+   "who": "lola",
+   "mode": "shout",
+   "text": "¡¡El coche NO tiene marcha para adelante!! ¡¡Solo para atrás!!",
+   "at": 24.468,
+   "dur": 2.874,
    "bubble": {
-    "text": "¡CARMEN!",
-    "over": "rosi"
+    "text": "¡SOLO ATRÁS!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Yo solo dije que el azul nos espanta. No sabía que me escuchaba.",
-   "at": 36.336,
-   "dur": 3.808
+   "text": "¿Y por qué no lo arregla?",
+   "at": 27.523,
+   "dur": 1.317,
+   "to": "lola"
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Y es verdad?",
-   "at": 40.323,
-   "dur": 0.97,
-   "to": "carmen"
+   "text": "Dice que el arreglo le cuesta más que el coche.",
+   "at": 29.02,
+   "dur": 2.368
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Qué va. Pero desde que es azul, su tejado es solo mío.",
-   "at": 41.474,
-   "dur": 2.912
+   "text": "¿Y por qué a las tres de la mañana?",
+   "at": 31.568,
+   "dur": 1.634,
+   "to": "lola"
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Porque de día el coche lo empuja su suegra. Y a las tres, duerme.",
+   "at": 33.383,
+   "dur": 3.288
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías pintado la casa?",
-  "at": 44.766
+  "text": "¿Tú le habrías seguido cuesta arriba?",
+  "at": 37.051
  },
- "duration": 47.77
+ "duration": 40.19
 }
