@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La báscula del gimnasio: TODAS +5 kilos… en una noche ⚖️",
+  "group": "Pilates martes y jueves 🧘",
+  "theme": "menta",
+  "members": [
+    {"name": "Reme", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Nuria", "color": "#7c3aed", "voz": "mujer"},
+    {"name": "Álex", "color": "#0369a1", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, siete de la mañana. La báscula del gimnasio dice algo imposible."},
+    {"who": "Reme", "text": "Chicas, la báscula nueva dice que he engordado cinco kilos. En una noche."},
+    {"who": "Nuria", "text": "¡A mí también! Y anoche cené una sopa de sobre."},
+    {"who": "Álex", "text": "Yo cinco y medio. Y llevo tres semanas sin probar el pan."},
+    {"who": "Nuria", "text": "Esto es cosa del monitor. Para vendernos su batido de proteínas."},
+    {"who": "Reme", "text": "Ayer lo vi descargar cuarenta cajas de batidos. Cuarenta.", "react": ["Nuria"]},
+    {"who": "Álex", "mode": "shout", "text": "¡¡Y el bote cuesta SESENTA EUROS!! ¡¡Nos está estafando!!"},
+    {"who": "Reme", "mode": "deleted", "text": "Yo ya le he comprado tres."},
+    {"who": "narrador", "text": "Entonces Álex se agacha y mira la báscula por debajo."},
+    {"who": "Álex", "text": "Chicas... aquí debajo hay algo pegado. Con cinta americana."},
+    {"who": "Nuria", "text": "Es un táper. Enorme. Lleno de lentejas.", "react": ["Álex"]},
+    {"who": "Reme", "text": "Ay, eso es mío. Lo escondo ahí para que no me lo robe mi yerno."},
+    {"who": "Reme", "text": "Cinco kilos, sí. Son para toda la semana."}
+  ],
+  "outro": "¿Tú habrías denunciado al monitor o a la Reme?"
+}
