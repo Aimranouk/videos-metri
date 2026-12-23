@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Su amigo invisible le regala una foto… DURMIENDO en la oficina 📸",
+  "group": "Oficina 3ª planta · Amigo invisible 🎁",
+  "theme": "chicle",
+  "members": [
+    {"name": "Begoña", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Yoli", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Andrés", "color": "#d9822b", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la tercera planta sabía quién hacía las fotos… hasta hoy."},
+    {"who": "Begoña", "text": "Mi amigo invisible me ha regalado una foto enmarcada. De mí. Durmiendo en mi mesa."},
+    {"who": "Óscar", "text": "Jajaja. ¿Y quién te la ha hecho?"},
+    {"who": "Yoli", "text": "Óscar, mira tu regalo. Creo que es lo mismo.", "react": ["Óscar"]},
+    {"who": "Óscar", "text": "Soy yo. Roncando en la reunión del lunes. Con babas."},
+    {"who": "Yoli", "text": "Y a mí me sale dormida en el baño. Sentada. Con el móvil en la mano."},
+    {"who": "Begoña", "mode": "deleted", "text": "Esto es cosa del de seguridad, que se aburre."},
+    {"who": "Óscar", "mode": "shout", "text": "¡¡Hay un CALENDARIO en recepción con TODOS durmiendo!!", "react": ["Begoña", "Yoli"]},
+    {"who": "Andrés", "text": "Buenas. Lo he hecho yo. Se titula «Productividad dos mil veintisiete».", "react": ["Begoña", "Óscar", "Yoli"]},
+    {"who": "Andrés", "text": "Ya he vendido cuarenta. El director quiere doscientos para los clientes."},
+    {"who": "Begoña", "text": "¿Y yo qué mes soy?"},
+    {"who": "Andrés", "text": "Agosto. Con la boca abierta. Es el que más se vende."}
+  ],
+  "outro": "¿Tú en qué mes saldrías del calendario?"
+}
