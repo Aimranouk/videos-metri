@@ -1,32 +1,32 @@
 {
- "title": "Sube la cuesta MARCHA ATRÁS cada noche a las tres 🚗",
+ "title": "La vecina baja una CESTA con dinero cada mañana… ¿a quién paga? 🧺",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
+  "toni",
   "mari",
-  "paco"
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las tres en punto, un coche sube la cuesta. Marcha atrás.",
+   "text": "En la calle Mayor, una vecina paga a alguien en secreto. Cada mañana.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 3.707
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari... el Ramón otra vez. Pitando marcha atrás como un camión.",
-   "at": 4.848,
-   "dur": 3.114,
+   "text": "Mari... la del cuarto baja una cesta a las ocho. Llena de monedas.",
+   "at": 4.587,
+   "dur": 3.142,
    "to": "mari",
    "bubble": {
-    "text": "¡OTRA VEZ!",
+    "text": "¡MONEDAS!",
     "over": "mari"
    },
    "react": [
@@ -35,98 +35,104 @@
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "Eso es que huye de alguien. Y no quiere darle la espalda.",
-   "at": 8.142,
-   "dur": 2.587,
-   "to": "paco",
+   "mode": "whisper",
+   "text": "Pepe, la del cuarto le paga a alguien. Todos los días, sin falta.",
+   "at": 8.259,
+   "dur": 3.187,
+   "to": "pepe",
    "bubble": {
-    "text": "¡HUYE!",
-    "over": "paco"
+    "text": "¡A ALGUIEN!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Yo he oído que así le quita kilómetros al coche para venderlo.",
-   "at": 10.909,
-   "dur": 3.173,
-   "to": "lola"
+   "text": "Eso es un chantaje. Alguien sabe algo gordísimo de esa mujer.",
+   "at": 11.626,
+   "dur": 3.781,
+   "bubble": {
+    "text": "¡CHANTAJE!",
+    "over": "pepe"
+   },
+   "react": [
+    "toni",
+    "mari"
+   ]
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Esta noche le sigo. Soy paloma, nadie sospecha de una paloma.",
-   "at": 14.262,
-   "dur": 3.344
+   "text": "Pues mañana vigilamos desde el cable. Sin pestañear.",
+   "at": 15.587,
+   "dur": 2.859
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lola sigue al coche toda la cuesta, de cable en cable.",
-   "at": 17.786,
-   "dur": 2.944
+   "text": "Ocho en punto. Baja la cesta. Y alguien con plumas se lleva las monedas.",
+   "at": 18.626,
+   "dur": 3.947
   },
   {
    "who": "mari",
-   "mode": "whisper",
-   "text": "Paco... ha vuelto Lola. Trae cara de haber visto un fantasma.",
-   "at": 21.26,
-   "dur": 2.879,
-   "to": "paco"
-  },
-  {
-   "who": "lola",
    "mode": "shout",
-   "text": "¡¡El coche NO tiene marcha para adelante!! ¡¡Solo para atrás!!",
-   "at": 24.468,
-   "dur": 2.874,
+   "text": "¡¡Es CARMEN!! ¡¡La lila del quinto le está cobrando a la vecina!!",
+   "at": 22.902,
+   "dur": 2.57,
    "bubble": {
-    "text": "¡SOLO ATRÁS!",
-    "over": "lola"
+    "text": "¡CARMEN!",
+    "over": "mari"
    },
    "react": [
-    "mari",
-    "paco"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Y por qué no lo arregla?",
-   "at": 27.523,
-   "dur": 1.317,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Dice que el arreglo le cuesta más que el coche.",
-   "at": 29.02,
-   "dur": 2.368
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Me lo ha confesado. Es para no mancharle la ropa del tendedero.",
+   "at": 26.002,
+   "dur": 3.295,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡SOBORNO!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe",
+    "mari"
+   ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Y por qué a las tres de la mañana?",
-   "at": 31.568,
-   "dur": 1.634,
-   "to": "lola"
+   "text": "¿Le cobra por no mancharla? ¿Y nosotros manchando gratis todo este tiempo?",
+   "at": 29.477,
+   "dur": 3.791
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Porque de día el coche lo empuja su suegra. Y a las tres, duerme.",
-   "at": 33.383,
-   "dur": 3.288
+   "text": "Yo ya he empezado. Me pongo encima de las sábanas y espero.",
+   "at": 33.448,
+   "dur": 3.287
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "La del sexto ya me paga dos euros. Y me ha pedido factura.",
+   "at": 36.915,
+   "dur": 3.339
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías seguido cuesta arriba?",
-  "at": 37.051
+  "text": "¿Tú pagarías a las palomas del barrio?",
+  "at": 40.634
  },
- "duration": 40.19
+ "duration": 44.01
 }
