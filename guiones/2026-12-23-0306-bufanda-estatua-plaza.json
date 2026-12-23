@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La estatua de la plaza tiene BUFANDA… y cada noche crece 🧣",
+  "mood": "noche",
+  "barrio": "plaza-mayor",
+  "cast": ["rosi", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, la bufanda de la estatua de la plaza crece. Y nadie ve quién teje."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen... la bufanda de la estatua ya le llega a los pies.", "bubble": "¡OTRA VUELTA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "Pepe, eso es una viuda enamorada. Teje de noche para que no la vean.", "bubble": "¡AMOR!"},
+    {"who": "pepe", "to": "carmen", "text": "¿Enamorada de una estatua? Si ese señor lleva doscientos años quieto."},
+    {"who": "rosi", "text": "Pues mejor. Ni ronca, ni deja los calcetines tirados.", "react": ["pepe"]},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Y me han dicho que la lana la paga el ayuntamiento. Con nuestras migas.", "bubble": "¡ESCÁNDALO!", "react": ["rosi"]},
+    {"who": "narrador", "text": "Medianoche. Rosi se acerca volando a leer la bufanda de cerca."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡La bufanda lleva un nombre bordado... y pone PEPE!!", "bubble": "¡¡PEPE!!", "react": ["carmen", "pepe"]},
+    {"who": "carmen", "to": "pepe", "text": "Pepe... ¿tú tienes algo con la viuda?"},
+    {"who": "pepe", "text": "No es viuda. Es Doña Amparo, la del tercero. Y la bufanda es para mí."},
+    {"who": "pepe", "text": "Cada invierno duermo en el cuello de la estatua. Y me pelaba de frío."},
+    {"who": "pepe", "text": "Ella teje y yo le llevo plumas para el relleno. Las vuestras.", "react": ["rosi", "carmen"]}
+  ],
+  "outro": "¿Tú le tejerías una bufanda a una paloma?"
+}
