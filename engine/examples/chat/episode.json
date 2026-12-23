@@ -1,5 +1,5 @@
 {
- "title": "La monitora de zumba NUNCA se quita las gafas de sol 🕶️",
+ "title": "Primo y abuelo traen NOVIA a Nochebuena… y es la MISMA 🎄",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, ocho y cinco. La monitora de zumba no ha venido. Y el grupo arde.",
+   "text": "Nochebuena, doce y cinco. En el grupo de la familia, alguien suelta una bomba.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 4.224
   },
   {
-   "who": "Yoli",
+   "who": "Dani",
    "mode": "normal",
-   "text": "¿Nadie ve raro que Vero lleve tres meses con gafas de sol en clase?",
-   "at": 5.133,
-   "dur": 3.566
+   "text": "Mañana llevo novia a la cena. Se llama Nieves. Poned un plato más.",
+   "at": 5.304,
+   "dur": 3.663
   },
   {
-   "who": "Paloma",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Y no habla. Grita «¡arriba esos brazos!» y se va corriendo.",
-   "at": 9.43,
-   "dur": 3.006
-  },
-  {
-   "who": "Yoli",
-   "mode": "normal",
-   "text": "Pues ayer la seguí. Entró en el bingo con una peluca rubia.",
-   "at": 13.165,
-   "dur": 2.992,
+   "text": "¿Novia? Si en treinta y ocho años no has traído ni un amigo.",
+   "at": 9.697,
+   "dur": 3.006,
    "react": [
-    "Paloma"
+    "Abuelo Benito"
    ]
   },
   {
-   "who": "Paloma",
+   "who": "Dani",
    "mode": "normal",
-   "text": "¿Al bingo? ¿Y qué hacía allí con gafas?",
-   "at": 16.887,
-   "dur": 2.048
+   "text": "Es cirujana. Y paracaidista. Y toca el arpa los domingos.",
+   "at": 13.433,
+   "dur": 3.084
   },
   {
-   "who": "Yoli",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "Cantar los números. Y bailando cada vez que salía el quince.",
-   "at": 19.665,
-   "dur": 3.07
+   "text": "Eso no es una novia, Dani. Eso es un currículum.",
+   "at": 17.247,
+   "dur": 2.581
   },
   {
-   "who": "Fermín",
+   "who": "Abuelo Benito",
    "mode": "normal",
-   "text": "Dejad a la chica en paz, que trabaja mucho.",
-   "at": 23.465,
-   "dur": 2.582
+   "text": "Dejad al chaval. Yo también llevo a alguien. Se llama Nieves.",
+   "at": 20.558,
+   "dur": 3.421
   },
   {
-   "who": "Paloma",
-   "mode": "deleted",
-   "text": "Fermín, siempre defendiéndola tú. Ya sabemos por qué.",
-   "at": 26.777,
-   "dur": 2.965
-  },
-  {
-   "who": "Paloma",
+   "who": "Tía Concha",
    "mode": "normal",
-   "text": "He visto su ficha en recepción. Agarraos.",
-   "at": 30.473,
-   "dur": 2.197
+   "text": "Papá, no me líes. ¿Cómo que tú también traes a una Nieves?",
+   "at": 24.709,
+   "dur": 3.093
   },
   {
-   "who": "Yoli",
+   "who": "Abuelo Benito",
+   "mode": "normal",
+   "text": "Para que dejéis de buscarme novia en el bingo. Me ha cobrado sesenta euros.",
+   "at": 28.532,
+   "dur": 4.402
+  },
+  {
+   "who": "Dani",
    "mode": "shout",
-   "text": "¡¿Cómo que Vero tiene setenta y cuatro años?!",
-   "at": 33.55,
-   "dur": 2.124,
+   "text": "¡¡¿Sesenta?!! ¡¡A mí me ha cobrado CIEN, abuelo!!",
+   "at": 33.814,
+   "dur": 2.035,
    "react": [
-    "Paloma"
+    "Tía Concha"
    ]
   },
   {
-   "who": "Fermín",
-   "mode": "normal",
-   "text": "Setenta y cinco el martes. Es mi mujer. Las gafas son por las arrugas.",
-   "at": 36.405,
-   "dur": 4.274
+   "who": "Tía Concha",
+   "mode": "deleted",
+   "text": "Habéis alquilado a la misma novia. Esto solo pasa en mi familia.",
+   "at": 36.579,
+   "dur": 3.52
   },
   {
-   "who": "Fermín",
+   "who": "Abuelo Benito",
    "mode": "normal",
-   "text": "Y hoy no viene porque tiene zumba. De alumna. En el gimnasio de enfrente.",
-   "at": 41.409,
-   "dur": 4.294
+   "text": "Me escribe Nieves. Que si vamos los dos, cobra doble.",
+   "at": 40.829,
+   "dur": 3.215
   },
   {
-   "who": "Fermín",
+   "who": "Abuelo Benito",
    "mode": "normal",
-   "text": "Dice que la monitora de allí es muy floja.",
-   "at": 46.433,
-   "dur": 2.582
+   "text": "Que en Nochebuena es festivo.",
+   "at": 44.774,
+   "dur": 1.774
   }
  ],
  "outro": {
-  "text": "¿Tú habrías descubierto a Vero antes?",
-  "at": 49.395
+  "text": "¿Tú le pondrías el plato a Nieves?",
+  "at": 46.928
  },
- "duration": 52.7,
- "group": "Zumba de las 8 · Gimnasio Brío 💃",
- "theme": "chicle",
+ "duration": 50.09,
+ "group": "Familia Ortega 🎄",
+ "theme": "menta",
  "members": [
   {
-   "name": "Yoli",
-   "color": "#d63384",
-   "voz": "chica"
+   "name": "Dani",
+   "color": "#2d7be0",
+   "voz": "chico"
   },
   {
-   "name": "Paloma",
-   "color": "#e07b1f",
+   "name": "Tía Concha",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Fermín",
-   "color": "#2d7be0",
+   "name": "Abuelo Benito",
+   "color": "#c27a12",
    "voz": "abuelo"
   }
  ]
