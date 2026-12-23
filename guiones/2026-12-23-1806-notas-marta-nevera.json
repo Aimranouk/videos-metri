@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Notas de «MARTA» en la nevera… y en el piso no vive ninguna Marta 📝",
+  "group": "Piso Calle Olmo 🏠",
+  "theme": "noche",
+  "members": [
+    {"name": "Irene", "color": "#db2777", "voz": "chica"},
+    {"name": "Nacho", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Rubén", "color": "#16a34a", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Tres de la mañana. En el grupo del piso compartido, alguien no puede dormir."},
+    {"who": "Irene", "text": "¿Quién es MARTA? Hay una nota en la nevera firmada por Marta."},
+    {"who": "Nacho", "text": "¿Qué pone?"},
+    {"who": "Irene", "text": "«Gracias por el yogur. Mañana, el de fresa. Un beso, Marta.»"},
+    {"who": "Nacho", "text": "Aquí vivimos tres. Y ninguno se llama Marta.", "react": ["Irene"]},
+    {"who": "Rubén", "text": "Yo llevo tres días sin yogures. Pensaba que erais vosotros."},
+    {"who": "Irene", "mode": "deleted", "text": "¿Y si el casero le alquila la nevera a alguien por horas?"},
+    {"who": "Nacho", "text": "He dejado el móvil grabando en la cocina. Mañana lo sabremos."},
+    {"who": "narrador", "text": "A la mañana siguiente, Nacho sube el vídeo al grupo."},
+    {"who": "Nacho", "mode": "shout", "text": "¡¡Es RUBÉN!! ¡¡En calzoncillos, DORMIDO, comiéndose el yogur de fresa!!", "react": ["Irene"]},
+    {"who": "Nacho", "text": "Y luego escribe la nota. Con letra redondita. Y firma con un corazón."},
+    {"who": "Rubén", "text": "Pues ya que estamos, comprad de fresa. Que Marta tiene hambre."}
+  ],
+  "outro": "¿Y en tu casa, quién es la Marta?"
+}
