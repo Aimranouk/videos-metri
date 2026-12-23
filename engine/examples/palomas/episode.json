@@ -1,142 +1,137 @@
 {
- "title": "La estatua de la plaza tiene BUFANDA… y cada noche crece 🧣",
+ "title": "La Pili cambia de BANCO tras 40 años… y se ríe sola 📱",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
-  "carmen",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, la bufanda de la estatua de la plaza crece. Y nadie ve quién teje.",
+   "text": "Doña Pili lleva cuarenta años en el mismo banco de la alameda. Hasta ayer.",
    "at": 0.35,
-   "dur": 4.157
+   "dur": 3.925
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... la bufanda de la estatua ya le llega a los pies.",
-   "at": 5.037,
-   "dur": 2.773,
-   "to": "carmen",
+   "text": "Lola... la Pili se ha cambiado al banco de enfrente.",
+   "at": 4.805,
+   "dur": 2.586,
+   "to": "lola",
    "bubble": {
-    "text": "¡OTRA VUELTA!",
-    "over": "carmen"
+    "text": "¡SE HA IDO!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pepe, eso es una viuda enamorada. Teje de noche para que no la vean.",
-   "at": 7.99,
-   "dur": 4.043,
-   "to": "pepe",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, dice Paco que la Pili se ha peleado con las del banco.",
+   "at": 7.922,
+   "dur": 3.118,
+   "to": "mari",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Enamorada de una estatua? Si ese señor lleva doscientos años quieto.",
-   "at": 12.213,
-   "dur": 3.829,
-   "to": "carmen"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pues mejor. Ni ronca, ni deja los calcetines tirados.",
-   "at": 16.222,
-   "dur": 2.873,
+    "text": "¡PELEA!",
+    "over": "mari"
+   },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Y me han dicho que la lana la paga el ayuntamiento. Con nuestras migas.",
-   "at": 19.625,
-   "dur": 3.681,
-   "to": "rosi",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues a mí me han dicho que se ha echado novio.",
+   "at": 11.22,
+   "dur": 2.169,
+   "to": "paco",
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "text": "¡NOVIO!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Es verdad. Hoy lleva pintalabios, peineta y el abrigo de las bodas.",
+   "at": 13.569,
+   "dur": 3.448
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y se ríe sola mirando el móvil. Toda la mañana.",
+   "at": 17.197,
+   "dur": 2.402
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Que no está sola!! ¡¡Le habla un señor desde DENTRO del móvil!!",
+   "at": 19.929,
+   "dur": 2.721,
+   "bubble": {
+    "text": "¡UN SEÑOR!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. Rosi se acerca volando a leer la bufanda de cerca.",
-   "at": 23.486,
-   "dur": 3.477
+   "text": "Las tres se posan detrás del banco. En la pantalla, cuatrocientas caritas.",
+   "at": 22.83,
+   "dur": 4.003
   },
   {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡La bufanda lleva un nombre bordado... y pone PEPE!!",
-   "at": 27.294,
-   "dur": 2.708,
-   "bubble": {
-    "text": "¡¡PEPE!!",
-    "over": "rosi"
-   },
-   "react": [
-    "carmen",
-    "pepe"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pepe... ¿tú tienes algo con la viuda?",
-   "at": 30.182,
-   "dur": 1.949,
-   "to": "pepe"
+   "text": "Es un directo. «Croquetas con la Pili, desde la alameda».",
+   "at": 27.013,
+   "dur": 2.79
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "No es viuda. Es Doña Amparo, la del tercero. Y la bufanda es para mí.",
-   "at": 32.311,
-   "dur": 3.809
+   "text": "¿Y por qué en el banco de enfrente?",
+   "at": 29.983,
+   "dur": 1.706,
+   "to": "mari"
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Cada invierno duermo en el cuello de la estatua. Y me pelaba de frío.",
-   "at": 36.3,
-   "dur": 3.689
+   "text": "Porque ahí llega el wifi del ayuntamiento. Y en el suyo, no.",
+   "at": 31.869,
+   "dur": 2.894
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Ella teje y yo le llevo plumas para el relleno. Las vuestras.",
-   "at": 40.169,
-   "dur": 3.413,
-   "react": [
-    "rosi",
-    "carmen"
-   ]
+   "text": "Tiene más seguidores que el cura. Y el cura le da me gusta.",
+   "at": 34.943,
+   "dur": 3.022
   }
  ],
  "outro": {
-  "text": "¿Tú le tejerías una bufanda a una paloma?",
-  "at": 43.962
+  "text": "¿Tú te cambiarías de banco por el wifi?",
+  "at": 38.345
  },
- "duration": 47.63
+ "duration": 41.76
 }
