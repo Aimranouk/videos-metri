@@ -1,5 +1,5 @@
 {
- "title": "El dibujo de Hugo: «Mi papá ROBA CASAS»… y es verdad 🏠",
+ "title": "Su amigo invisible le regala una foto… DURMIENDO en la oficina 📸",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,124 +10,125 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, nueve de la noche. Alguien escribe en el grupo de padres de primero A.",
+   "text": "Nadie en la tercera planta sabía quién hacía las fotos… hasta hoy.",
    "at": 0.35,
-   "dur": 4.011
+   "dur": 3.438
   },
   {
-   "who": "Vanesa",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "¿Habéis visto el dibujo de Hugo en el pasillo? Pone «Mi papá roba casas».",
-   "at": 5.091,
-   "dur": 3.84
+   "text": "Mi amigo invisible me ha regalado una foto enmarcada. De mí. Durmiendo en mi mesa.",
+   "at": 4.518,
+   "dur": 4.331
   },
   {
-   "who": "Jorge",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Será cosa de niños. ¿No?",
-   "at": 9.661,
-   "dur": 1.479
+   "text": "Jajaja. ¿Y quién te la ha hecho?",
+   "at": 9.579,
+   "dur": 1.587
   },
   {
-   "who": "Loli",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Pues su padre sale cada noche con un saco. Lo veo desde el balcón.",
-   "at": 11.87,
-   "dur": 4.062,
+   "text": "Óscar, mira tu regalo. Creo que es lo mismo.",
+   "at": 11.896,
+   "dur": 2.364,
    "react": [
-    "Vanesa"
+    "Óscar"
    ]
   },
   {
-   "who": "Vanesa",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Y ayer metió en el coche una caja que tintineaba.",
-   "at": 16.662,
-   "dur": 2.773
+   "text": "Soy yo. Roncando en la reunión del lunes. Con babas.",
+   "at": 14.99,
+   "dur": 2.738
   },
   {
-   "who": "Jorge",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Yo le vi pagar en el bazar con monedas de un euro. Un montón.",
-   "at": 20.166,
-   "dur": 3.268
+   "text": "Y a mí me sale dormida en el baño. Sentada. Con el móvil en la mano.",
+   "at": 18.458,
+   "dur": 3.443
   },
   {
-   "who": "Loli",
+   "who": "Begoña",
    "mode": "deleted",
-   "text": "Yo creo que entra en los chalés de la urbanización.",
-   "at": 24.164,
-   "dur": 2.885
+   "text": "Esto es cosa del de seguridad, que se aburre.",
+   "at": 22.63,
+   "dur": 2.24
   },
   {
-   "who": "Vanesa",
+   "who": "Óscar",
    "mode": "shout",
-   "text": "¡¡Y a mí me faltan TRES CASAS del belén!!",
-   "at": 27.929,
-   "dur": 2.153,
+   "text": "¡¡Hay un CALENDARIO en recepción con TODOS durmiendo!!",
+   "at": 25.75,
+   "dur": 2.615,
    "react": [
-    "Jorge",
-    "Loli"
+    "Begoña",
+    "Yoli"
    ]
   },
   {
-   "who": "Sergio",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "Buenas. Soy el padre de Hugo. Lo estoy leyendo todo.",
-   "at": 30.812,
-   "dur": 2.793
-  },
-  {
-   "who": "Sergio",
-   "mode": "normal",
-   "text": "Monto el belén del barrio. Las casitas me las vendió tu hijo, Vanesa. A euro cada una.",
-   "at": 34.335,
-   "dur": 4.843,
+   "text": "Buenas. Lo he hecho yo. Se titula «Productividad dos mil veintisiete».",
+   "at": 29.095,
+   "dur": 3.989,
    "react": [
-    "Vanesa",
-    "Jorge"
+    "Begoña",
+    "Óscar",
+    "Yoli"
    ]
   },
   {
-   "who": "Vanesa",
+   "who": "Andrés",
    "mode": "normal",
-   "text": "¿Y el niño Jesús?",
-   "at": 39.908,
-   "dur": 1.104
+   "text": "Ya he vendido cuarenta. El director quiere doscientos para los clientes.",
+   "at": 33.815,
+   "dur": 4.028
   },
   {
-   "who": "Sergio",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Ese no. Dice que lo subasta mañana en el recreo.",
-   "at": 41.742,
-   "dur": 2.783
+   "text": "¿Y yo qué mes soy?",
+   "at": 38.572,
+   "dur": 1.085
+  },
+  {
+   "who": "Andrés",
+   "mode": "normal",
+   "text": "Agosto. Con la boca abierta. Es el que más se vende.",
+   "at": 40.388,
+   "dur": 2.923
   }
  ],
  "outro": {
-  "text": "¿Le compras las casitas al niño o se lo cuentas a su madre?",
-  "at": 44.905
+  "text": "¿Tú en qué mes saldrías del calendario?",
+  "at": 43.69
  },
- "duration": 49.48,
- "group": "Papis y mamis 1ºA 🖍️",
- "theme": "cielo",
+ "duration": 47.02,
+ "group": "Oficina 3ª planta · Amigo invisible 🎁",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Vanesa",
+   "name": "Begoña",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Jorge",
+   "name": "Óscar",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Loli",
+   "name": "Yoli",
    "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "chica"
   },
   {
-   "name": "Sergio",
+   "name": "Andrés",
    "color": "#d9822b",
    "voz": "hombre"
   }
