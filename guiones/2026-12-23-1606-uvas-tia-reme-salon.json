@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La tía compra 300 kilos de UVAS… y el tío no sale de casa 🍇",
+  "group": "Familia Peñalver 🍇",
+  "theme": "menta",
+  "members": [
+    {"name": "Charo", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Dani", "color": "#6d28d9", "voz": "chico"},
+    {"name": "Abuela Pura", "color": "#0e7490", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Veintitrés de diciembre. Alguien sube una foto al grupo de la familia."},
+    {"who": "Dani", "text": "¿Por qué tiene la tía Reme el salón LLENO de uvas?"},
+    {"who": "Charo", "text": "Ha comprado trescientos kilos. Dice que este año va en serio."},
+    {"who": "Dani", "text": "¿En serio el qué? ¿Va a montar una bodega en el salón?"},
+    {"who": "Charo", "text": "Y el tío Paco lleva una semana sin salir. Solo se le oye masticar."},
+    {"who": "Dani", "mode": "deleted", "text": "Yo creo que lo está cebando para Nochevieja."},
+    {"who": "Charo", "mode": "shout", "text": "¡¡Acaban de llamar del ayuntamiento!! ¡¡Preguntan por la tía Reme!!", "react": ["Dani"]},
+    {"who": "narrador", "text": "Entonces escribe la abuela Pura. Que nunca escribe."},
+    {"who": "Abuela Pura", "text": "Os lo explico. Vuestra tía se ha apuntado al concurso de uvas del pueblo."},
+    {"who": "Abuela Pura", "text": "Lleva una semana entrenando. El tío Paco hace de campanadas."},
+    {"who": "Abuela Pura", "text": "Y el ayuntamiento llamaba para avisar del premio: trescientos kilos de uvas."},
+    {"who": "Dani", "text": "O sea, que si gana… el salón no lo volvemos a ver."}
+  ],
+  "outro": "¿Tú qué pensabas que hacía la tía Reme?"
+}
