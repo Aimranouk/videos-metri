@@ -1,0 +1,23 @@
+{
+  "format": "palomas",
+  "title": "Pinta su casa de AZUL en el pueblo blanco… y nadie sabe por qué 🎨",
+  "mood": "atardecer",
+  "barrio": "pueblo-blanco",
+  "cast": ["pepe", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En el pueblo blanco hay cien casas blancas. Desde ayer, noventa y nueve."},
+    {"who": "pepe", "to": "rosi", "mode": "whisper", "text": "Rosi... la Pura ha pintado su casa de azul. Azul piscina.", "bubble": "¡AZUL!", "react": ["rosi"]},
+    {"who": "rosi", "to": "carmen", "text": "En este pueblo eso es peor que divorciarse. El alcalde la multa."},
+    {"who": "carmen", "to": "pepe", "text": "Multar no. Dicen que la echan del pueblo. Con maletas y todo.", "bubble": "¡LA ECHAN!", "react": ["pepe"]},
+    {"who": "pepe", "text": "Yo he oído que es por un novio marinero. Para que la vea desde el mar."},
+    {"who": "rosi", "text": "¿Qué mar? Si aquí lo más húmedo es la fuente."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pues la Pura le ha dicho a la panadera que es contra nosotras."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡¿Contra NOSOTRAS?!! ¡¡Si somos las palomas más limpias del pueblo!!", "bubble": "¡TRAICIÓN!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "Y entonces Rosi ve el bote de pintura detrás de la valla."},
+    {"who": "rosi", "text": "Aquí pone: «Pintura antipalomas. Recomendada por Carmen».", "bubble": "¡CARMEN!", "react": ["pepe"]},
+    {"who": "carmen", "text": "Yo solo dije que el azul nos espanta. No sabía que me escuchaba."},
+    {"who": "pepe", "to": "carmen", "text": "¿Y es verdad?"},
+    {"who": "carmen", "text": "Qué va. Pero desde que es azul, su tejado es solo mío."}
+  ],
+  "outro": "¿Tú le habrías pintado la casa?"
+}
