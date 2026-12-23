@@ -1,5 +1,5 @@
 {
- "title": "El autobús del cole llega TARDE cada día… y vuelven oliendo a GRANJA 🐄",
+ "title": "La tía compra 300 kilos de UVAS… y el tío no sale de casa 🍇",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, nueve y veinte. El autobús del cole llega tarde. Otra vez.",
+   "text": "Veintitrés de diciembre. Alguien sube una foto al grupo de la familia.",
    "at": 0.35,
-   "dur": 3.707
+   "dur": 3.669
   },
   {
-   "who": "Vanesa",
+   "who": "Dani",
    "mode": "normal",
-   "text": "¿Alguien sabe por qué el autobús llega veinte minutos tarde cada día?",
-   "at": 4.787,
-   "dur": 3.797
+   "text": "¿Por qué tiene la tía Reme el salón LLENO de uvas?",
+   "at": 4.749,
+   "dur": 2.483
   },
   {
-   "who": "Gorka",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Mi Iker dice que Don Celso se mete por un camino de tierra.",
-   "at": 9.314,
+   "text": "Ha comprado trescientos kilos. Dice que este año va en serio.",
+   "at": 7.963,
    "dur": 3.349
   },
   {
-   "who": "Sole",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Y vuelven todos oliendo a granja. Y contentísimos.",
-   "at": 13.393,
-   "dur": 2.678
+   "text": "¿En serio el qué? ¿Va a montar una bodega en el salón?",
+   "at": 12.042,
+   "dur": 2.635
   },
   {
-   "who": "Vanesa",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Eso es que los pone a trabajar en el campo. A escondidas.",
-   "at": 16.801,
-   "dur": 2.855
+   "text": "Y el tío Paco lleva una semana sin salir. Solo se le oye masticar.",
+   "at": 15.407,
+   "dur": 3.754
   },
   {
-   "who": "Gorka",
+   "who": "Dani",
    "mode": "deleted",
-   "text": "Yo creo que es una secta de niños granjeros.",
-   "at": 20.386,
-   "dur": 2.475
+   "text": "Yo creo que lo está cebando para Nochevieja.",
+   "at": 19.891,
+   "dur": 2.317
   },
   {
-   "who": "Sole",
+   "who": "Charo",
    "mode": "shout",
-   "text": "¡¡Mi hija ha vuelto con estiércol en la mochila!! ¡¡Y un diploma!!",
-   "at": 23.74,
-   "dur": 2.807,
+   "text": "¡¡Acaban de llamar del ayuntamiento!! ¡¡Preguntan por la tía Reme!!",
+   "at": 23.088,
+   "dur": 3.221,
    "react": [
-    "Vanesa"
+    "Dani"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces, por primera vez, Don Celso escribe en el grupo.",
-   "at": 26.728,
-   "dur": 3.072
+   "text": "Entonces escribe la abuela Pura. Que nunca escribe.",
+   "at": 26.49,
+   "dur": 2.901
   },
   {
-   "who": "Don Celso",
+   "who": "Abuela Pura",
    "mode": "normal",
-   "text": "Buenos días. Paramos dos minutos en la granja de mi hermano.",
-   "at": 30.53,
-   "dur": 3.613
+   "text": "Os lo explico. Vuestra tía se ha apuntado al concurso de uvas del pueblo.",
+   "at": 30.121,
+   "dur": 4.247
   },
   {
-   "who": "Don Celso",
+   "who": "Abuela Pura",
    "mode": "normal",
-   "text": "Los niños adoptaron una vaca. Se llama Lunes. Le dan los buenos días.",
-   "at": 34.873,
-   "dur": 4.252
+   "text": "Lleva una semana entrenando. El tío Paco hace de campanadas.",
+   "at": 35.098,
+   "dur": 3.627
   },
   {
-   "who": "Don Celso",
+   "who": "Abuela Pura",
    "mode": "normal",
-   "text": "El diploma es de la vaca. Asistencia perfecta. No ha faltado ni un día.",
-   "at": 39.856,
-   "dur": 4.276
+   "text": "Y el ayuntamiento llamaba para avisar del premio: trescientos kilos de uvas.",
+   "at": 39.455,
+   "dur": 4.154
   },
   {
-   "who": "Vanesa",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Pues ya tiene más asistencia que mi hijo. Y mejores modales.",
-   "at": 44.862,
-   "dur": 3.371
+   "text": "O sea, que si gana… el salón no lo volvemos a ver.",
+   "at": 44.339,
+   "dur": 2.711
   }
  ],
  "outro": {
-  "text": "¿Tú qué pensabas que hacía Don Celso?",
-  "at": 48.613
+  "text": "¿Tú qué pensabas que hacía la tía Reme?",
+  "at": 47.43
  },
- "duration": 51.82,
- "group": "Padres 3ºA · Ruta del bus 🚌",
- "theme": "chicle",
+ "duration": 50.66,
+ "group": "Familia Peñalver 🍇",
+ "theme": "menta",
  "members": [
   {
-   "name": "Vanesa",
-   "color": "#d94f8a",
+   "name": "Charo",
+   "color": "#c2410c",
    "voz": "mujer"
   },
   {
-   "name": "Gorka",
-   "color": "#2f6fd6",
-   "voz": "hombre"
+   "name": "Dani",
+   "color": "#6d28d9",
+   "voz": "chico"
   },
   {
-   "name": "Sole",
-   "color": "#1f9a6b",
-   "voz": "chica"
-  },
-  {
-   "name": "Don Celso",
-   "color": "#b8641e",
-   "voz": "abuelo"
+   "name": "Abuela Pura",
+   "color": "#0e7490",
+   "voz": "abuela"
   }
  ]
 }
