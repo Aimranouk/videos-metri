@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La monitora de zumba NUNCA se quita las gafas de sol 🕶️",
+  "group": "Zumba de las 8 · Gimnasio Brío 💃",
+  "theme": "chicle",
+  "members": [
+    {"name": "Yoli", "color": "#d63384", "voz": "chica"},
+    {"name": "Paloma", "color": "#e07b1f", "voz": "mujer"},
+    {"name": "Fermín", "color": "#2d7be0", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, ocho y cinco. La monitora de zumba no ha venido. Y el grupo arde."},
+    {"who": "Yoli", "text": "¿Nadie ve raro que Vero lleve tres meses con gafas de sol en clase?"},
+    {"who": "Paloma", "text": "Y no habla. Grita «¡arriba esos brazos!» y se va corriendo."},
+    {"who": "Yoli", "text": "Pues ayer la seguí. Entró en el bingo con una peluca rubia.", "react": ["Paloma"]},
+    {"who": "Paloma", "text": "¿Al bingo? ¿Y qué hacía allí con gafas?"},
+    {"who": "Yoli", "text": "Cantar los números. Y bailando cada vez que salía el quince."},
+    {"who": "Fermín", "text": "Dejad a la chica en paz, que trabaja mucho."},
+    {"who": "Paloma", "mode": "deleted", "text": "Fermín, siempre defendiéndola tú. Ya sabemos por qué."},
+    {"who": "Paloma", "text": "He visto su ficha en recepción. Agarraos."},
+    {"who": "Yoli", "mode": "shout", "text": "¡¿Cómo que Vero tiene setenta y cuatro años?!", "react": ["Paloma"]},
+    {"who": "Fermín", "text": "Setenta y cinco el martes. Es mi mujer. Las gafas son por las arrugas."},
+    {"who": "Fermín", "text": "Y hoy no viene porque tiene zumba. De alumna. En el gimnasio de enfrente."},
+    {"who": "Fermín", "text": "Dice que la monitora de allí es muy floja."}
+  ],
+  "outro": "¿Tú habrías descubierto a Vero antes?"
+}
