@@ -1,32 +1,47 @@
 {
- "title": "Le toca el GORDO… y lo busca debajo de las TEJAS 🎟️",
+ "title": "Mide el banco del parque cada noche… y un día DESAPARECE 🪑",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "rosi",
-  "lola",
-  "toni"
+  "mari",
+  "paco",
+  "lola"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El día después de la lotería, Don Anselmo subió al tejado. Y empezó a gritar.",
+   "text": "Caso abierto en el parque. Sospechoso: el señor Ramiro. Arma: un metro.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.053
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Lola... Don Anselmo lleva una hora en el tejado, dando saltos.",
-   "at": 5.125,
-   "dur": 3.093,
+   "text": "Paco... Ramiro lleva siete noches midiendo este banco. A oscuras.",
+   "at": 4.933,
+   "dur": 3.068,
+   "to": "paco",
+   "bubble": {
+    "text": "¡LO MIDE!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Lola, Mari dice que Ramiro se fabrica un ataúd a medida.",
+   "at": 8.531,
+   "dur": 3.07,
    "to": "lola",
    "bubble": {
-    "text": "¡SALTOS!",
+    "text": "¡UN ATAÚD!",
     "over": "lola"
    },
    "react": [
@@ -35,115 +50,96 @@
   },
   {
    "who": "lola",
-   "mode": "whisper",
-   "text": "Toni, dice Rosi que a Don Anselmo le ha tocado el gordo.",
-   "at": 8.748,
-   "dur": 2.826,
-   "to": "toni",
+   "mode": "normal",
+   "text": "¡Qué ataúd ni qué ataúd! Ese vende el banco por internet.",
+   "at": 11.781,
+   "dur": 2.991
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y luego la farola. Y luego el parque entero. Y a nosotras.",
+   "at": 14.952,
+   "dur": 3.024,
    "bubble": {
-    "text": "¡EL GORDO!",
-    "over": "toni"
+    "text": "¡NOS VENDE!",
+    "over": "paco"
    },
    "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿El gordo? ¿Seguro? A lo mejor... solo hace gimnasia.",
-   "at": 11.754,
-   "dur": 2.552,
-   "to": "lola"
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y dice que se compra el edificio entero. Para echarnos a todos.",
-   "at": 14.485,
-   "dur": 3.367,
-   "bubble": {
-    "text": "¡NOS ECHA!",
-    "over": "rosi"
-   },
-   "react": [
-    "lola",
-    "toni"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y con lo que le sobre, pone pinchos en todos los tejados.",
-   "at": 18.032,
-   "dur": 2.865,
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "shout",
-   "text": "¡¡Que no está saltando!! ¡¡Está levantando las TEJAS una por una!!",
-   "at": 21.227,
-   "dur": 3.186,
-   "bubble": {
-    "text": "¡LAS TEJAS!",
-    "over": "rosi"
-   },
-   "react": [
-    "lola",
-    "toni"
+    "mari",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Don Anselmo se sienta en la chimenea. Con un número apuntado en la mano.",
-   "at": 24.593,
-   "dur": 3.819
+   "text": "A la mañana siguiente, bajo la farola, solo quedan cuatro agujeros.",
+   "at": 18.155,
+   "dur": 3.541
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Busca un décimo. El premiado. Dice que se le voló en agosto.",
-   "at": 28.592,
-   "dur": 3.172
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Chicas... el décimo lo tengo yo. En mi nido. De colchón.",
-   "at": 32.294,
-   "dur": 2.769,
-   "to": "rosi",
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Se lo ha llevado!! ¡¡Nuestro banco ya no está!!",
+   "at": 22.027,
+   "dur": 1.917,
    "bubble": {
-    "text": "¡LO TIENE!",
-    "over": "rosi"
+    "text": "¡ROBADO!",
+    "over": "mari"
    },
    "react": [
-    "rosi",
+    "paco",
     "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "¡Toni! ¡Que son cuatrocientos mil euros!",
-   "at": 35.243,
-   "dur": 1.99
+   "text": "Seguí las migas hasta su casa. Y lo tiene en el jardín.",
+   "at": 24.124,
+   "dur": 2.788,
+   "to": "lola"
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y yo llevo cuatro meses durmiendo como un millonario. No lo devuelvo.",
-   "at": 37.412,
-   "dur": 3.662
+   "text": "¿Y qué hace con él? ¿Lo vende? ¿Lo quema?",
+   "at": 27.091,
+   "dur": 1.829
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Le ha puesto una placa: «Aquí le pedí matrimonio a mi Encarna».",
+   "at": 29.451,
+   "dur": 3.044,
+   "bubble": {
+    "text": "¡AMOR!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Ay, qué bonito... ¿Y nosotras dónde nos sentamos ahora?",
+   "at": 32.674,
+   "dur": 2.77
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "En su jardín. Que Encarna echa pipas. Mañana nos mudamos.",
+   "at": 35.625,
+   "dur": 3.172
   }
  ],
  "outro": {
-  "text": "¿Tú le devolverías el décimo?",
-  "at": 41.455
+  "text": "¿Tú te llevarías el banco donde te declaraste?",
+  "at": 39.177
  },
- "duration": 44.36
+ "duration": 42.98
 }
