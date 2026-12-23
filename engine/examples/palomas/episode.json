@@ -1,161 +1,144 @@
 {
- "title": "La vecina REGALA a Arturo por internet… y lo baja en una CAJA 📦",
+ "title": "Un señor APLAUDE a los coches de la rotonda… y saca TARJETA ROJA 🟥",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "rosi"
+  "mari",
+  "lola",
+  "paco"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Casco antiguo, ocho de la mañana. Por un balcón abierto se oyó algo terrible.",
+   "text": "Cada tarde, a las siete, un señor se sienta en la rotonda. Y aplaude a los coches.",
    "at": 0.35,
-   "dur": 4.331
+   "dur": 4.544
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Pepe... la Visi ha dicho que el jueves deja a Arturo en la calle.",
-   "at": 5.211,
-   "dur": 3.212,
-   "to": "pepe",
+   "text": "Lola... el señor del traje lleva una semana aplaudiendo. Él solo.",
+   "at": 5.424,
+   "dur": 3.041,
+   "to": "lola",
    "bubble": {
-    "text": "¡LO DEJA!",
-    "over": "pepe"
+    "text": "¿APLAUDE?",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Rosi, dice Carmen que la Visi echa al marido. Después de cuarenta años.",
-   "at": 8.952,
-   "dur": 4.166,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡LO ECHA!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues yo he oído que lo vende. Por internet. Con fotos y todo.",
-   "at": 13.299,
-   "dur": 3.083,
-   "to": "carmen",
+   "text": "Ese ha perdido la cabeza. Lo ha dejado la mujer, seguro.",
+   "at": 8.645,
+   "dur": 2.844,
+   "to": "paco",
    "bubble": {
-    "text": "¡LO VENDE!",
-    "over": "carmen"
+    "text": "¡LO DEJÓ!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y pone: «Arturo, buen estado, poco uso. Se regala si lo recogen».",
-   "at": 16.562,
-   "dur": 3.892,
+   "text": "Que no. Ha hecho una apuesta. Mil aplausos o se afeita el bigote.",
+   "at": 11.67,
+   "dur": 3.322,
    "bubble": {
-    "text": "¡POCO USO!",
-    "over": "carmen"
+    "text": "¡APUESTA!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues yo digo que vende coches. Y aplaude a los que le compraron.",
+   "at": 15.171,
+   "dur": 3.024
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿A todos? ¿También al camión de la basura?",
+   "at": 18.376,
+   "dur": 1.94
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces pasa una moto por el carril que no es. Y el señor se levanta.",
+   "at": 20.496,
+   "dur": 3.947
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que lo ha metido en una CAJA!! ¡¡Lo está bajando por el balcón!!",
-   "at": 20.784,
-   "dur": 3.128,
+   "text": "¡¡Le está pitando con un SILBATO!! ¡¡Y le saca TARJETA ROJA!!",
+   "at": 24.772,
+   "dur": 3.107,
    "bubble": {
-    "text": "¡EN UNA CAJA!",
-    "over": "pepe"
+    "text": "¡¡ROJA!!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "La caja llega al suelo. Dentro hay un sillón de orejas. Marrón. Viejísimo.",
-   "at": 24.092,
-   "dur": 3.87
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Es el sillón. Lo llama Arturo porque huele igual que su marido.",
-   "at": 28.142,
-   "dur": 3.232,
-   "to": "carmen",
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Es Don Evaristo. Diseñó esta rotonda hace treinta años.",
+   "at": 28.409,
+   "dur": 2.889,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN SILLÓN!",
-    "over": "carmen"
-   }
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Y el Arturo de verdad? ¿Dónde está?",
-   "at": 31.554,
-   "dur": 1.949
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Entonces la caja estornuda.",
-   "at": 33.684,
-   "dur": 1.787
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Está dentro. Abrazado al sillón. Dice que si se va el sillón, se va él.",
-   "at": 35.651,
-   "dur": 3.965,
-   "bubble": {
-    "text": "¡ESTÁ DENTRO!",
-    "over": "pepe"
+    "text": "¡EL CREADOR!",
+    "over": "lola"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "lola",
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y la Visi ya ha cambiado el anuncio: «Lote de dos. Se regala todo».",
-   "at": 39.795,
-   "dur": 3.314,
-   "bubble": {
-    "text": "¡LOTE DE DOS!",
-    "over": "rosi"
-   }
+   "text": "Aplaude a los que la toman bien. Y a los que no, los expulsa.",
+   "at": 31.479,
+   "dur": 2.78
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "¿Y cuántos aplausos lleva esta semana?",
+   "at": 34.439,
+   "dur": 2.098
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Tres. Y uno fue para mí, por aterrizar en la fuente sin salpicar.",
+   "at": 36.717,
+   "dur": 3.281
   }
  ],
  "outro": {
-  "text": "¿Tú te quedarías con el lote?",
-  "at": 43.489
+  "text": "¿Tú te llevarías aplauso o tarjeta roja?",
+  "at": 40.378
  },
- "duration": 46.29
+ "duration": 44.07
 }
