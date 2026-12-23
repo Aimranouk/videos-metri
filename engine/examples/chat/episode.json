@@ -1,5 +1,5 @@
 {
- "title": "La tarta dice «POR FIN TE VAS»… y es para el PANADERO 🎂",
+ "title": "Canta el solo como un ÁNGEL… y lleva un BULTO en el jersey 🎶",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, seis y doce de la mañana. Alguien ve un encargo en la panadería.",
+   "text": "Ensayo general del concierto de Navidad. Alguien escribe en el grupo del coro.",
    "at": 0.35,
-   "dur": 3.691
+   "dur": 4.117
   },
   {
-   "who": "Vane",
+   "who": "Inma",
    "mode": "normal",
-   "text": "¿Habéis visto la tarta del mostrador? Pone «POR FIN TE VAS, ERNESTO».",
-   "at": 4.771,
-   "dur": 3.594
+   "text": "¿Habéis oído a Gregorio? Hoy ha cantado el solo como un ángel.",
+   "at": 5.197,
+   "dur": 3.174
   },
   {
-   "who": "Julián",
+   "who": "Rafa",
    "mode": "normal",
-   "text": "¿Ernesto? ¿El jefe? Si lleva cuarenta años amasando aquí.",
-   "at": 9.095,
-   "dur": 3.333,
+   "text": "¿Gregorio? Si en octubre desafinaba hasta en el cumpleaños feliz.",
+   "at": 9.101,
+   "dur": 3.44,
    "react": [
-    "Vane"
+    "Inma"
    ]
   },
   {
-   "who": "Charo",
+   "who": "Doña Celia",
    "mode": "normal",
-   "text": "La ha encargado Feli, su mujer. La he oído yo por teléfono.",
-   "at": 13.157,
+   "text": "Y lleva un bulto raro debajo del jersey. Lo he visto yo.",
+   "at": 13.271,
    "dur": 3.283
   },
   {
-   "who": "Vane",
+   "who": "Inma",
    "mode": "normal",
-   "text": "Pues blanco y en botella: lo echa de casa. En Navidad.",
-   "at": 17.17,
-   "dur": 2.793
+   "text": "Eso es un altavoz. Gregorio nos está haciendo playback.",
+   "at": 17.284,
+   "dur": 2.994
   },
   {
-   "who": "Julián",
+   "who": "Rafa",
    "mode": "normal",
-   "text": "Y ha pedido las letras de chocolate negro. Negro, como su corazón.",
-   "at": 20.693,
-   "dur": 3.836
+   "text": "Qué vergüenza. Con lo que ensayamos los demás.",
+   "at": 21.008,
+   "dur": 2.442
   },
   {
-   "who": "Vane",
+   "who": "Inma",
    "mode": "deleted",
-   "text": "Yo creo que Ernesto tiene otra en la panadería de enfrente.",
-   "at": 25.259,
-   "dur": 3.039
+   "text": "Yo creo que la voz es de su sobrino, el del conservatorio.",
+   "at": 24.18,
+   "dur": 3.007
   },
   {
-   "who": "Charo",
+   "who": "Doña Celia",
    "mode": "shout",
-   "text": "¡¡Feli ha comprado DOS billetes… y uno es SOLO DE IDA!!",
-   "at": 29.178,
+   "text": "¡¡Le he tocado el bulto… y VIBRA y dice CAMBIO!!",
+   "at": 28.068,
    "dur": 2.624,
    "react": [
-    "Vane",
-    "Julián"
+    "Inma",
+    "Rafa"
    ]
   },
   {
-   "who": "Don Ernesto",
+   "who": "Gregorio",
    "mode": "normal",
-   "text": "Buenos días. Sigo en el grupo, aunque no sé poner emojis.",
-   "at": 32.532,
-   "dur": 3.379
+   "text": "Buenas. Leo despacio, pero leo.",
+   "at": 31.422,
+   "dur": 1.96
   },
   {
-   "who": "Don Ernesto",
+   "who": "Gregorio",
    "mode": "normal",
-   "text": "El de ida es mío. Me jubilo. Me quedo en la playa para siempre.",
-   "at": 36.641,
-   "dur": 3.655,
+   "text": "Es un walkie. Y el que canta detrás del telón… es Rafa.",
+   "at": 34.112,
+   "dur": 3.354,
    "react": [
-    "Vane",
-    "Julián",
-    "Charo"
+    "Inma",
+    "Doña Celia"
    ]
   },
   {
-   "who": "Don Ernesto",
+   "who": "Rafa",
    "mode": "normal",
-   "text": "Y el de vuelta es de Feli. Vuelve el lunes… de jefa. Suerte.",
-   "at": 41.026,
-   "dur": 3.549
+   "text": "Diez euros por ensayo. Y en el concierto, veinte. Que hay bis.",
+   "at": 38.196,
+   "dur": 3.213
   }
  ],
  "outro": {
-  "text": "¿Quién crees que va a mandar más: Ernesto o Feli?",
-  "at": 44.955
+  "text": "¿Tú habrías delatado a Rafa o te apuntas al negocio?",
+  "at": 41.789
  },
- "duration": 48.82,
- "group": "Panadería La Espiga · Turnos 🥖",
- "theme": "menta",
+ "duration": 45.91,
+ "group": "Coral Voces del Valle 🎶",
+ "theme": "noche",
  "members": [
   {
-   "name": "Vane",
+   "name": "Inma",
    "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Julián",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Charo",
-   "color": "#1f8f6a",
    "voz": "mujer"
   },
   {
-   "name": "Don Ernesto",
+   "name": "Rafa",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Doña Celia",
+   "color": "#1f8f6a",
+   "voz": "abuela"
+  },
+  {
+   "name": "Gregorio",
    "color": "#d9822b",
    "voz": "abuelo"
   }
