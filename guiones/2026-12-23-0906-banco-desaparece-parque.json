@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Mide el banco del parque cada noche… y un día DESAPARECE 🪑",
+  "mood": "noche",
+  "barrio": "el-parque",
+  "cast": ["mari", "paco", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Caso abierto en el parque. Sospechoso: el señor Ramiro. Arma: un metro."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco... Ramiro lleva siete noches midiendo este banco. A oscuras.", "bubble": "¡LO MIDE!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, Mari dice que Ramiro se fabrica un ataúd a medida.", "bubble": "¡UN ATAÚD!", "react": ["lola"]},
+    {"who": "lola", "text": "¡Qué ataúd ni qué ataúd! Ese vende el banco por internet."},
+    {"who": "paco", "text": "Y luego la farola. Y luego el parque entero. Y a nosotras.", "bubble": "¡NOS VENDE!", "react": ["mari", "lola"]},
+    {"who": "narrador", "text": "A la mañana siguiente, bajo la farola, solo quedan cuatro agujeros."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Se lo ha llevado!! ¡¡Nuestro banco ya no está!!", "bubble": "¡ROBADO!", "react": ["paco", "lola"]},
+    {"who": "mari", "to": "lola", "text": "Seguí las migas hasta su casa. Y lo tiene en el jardín."},
+    {"who": "lola", "text": "¿Y qué hace con él? ¿Lo vende? ¿Lo quema?"},
+    {"who": "mari", "mode": "whisper", "text": "Le ha puesto una placa: «Aquí le pedí matrimonio a mi Encarna».", "bubble": "¡AMOR!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "Ay, qué bonito... ¿Y nosotras dónde nos sentamos ahora?"},
+    {"who": "lola", "text": "En su jardín. Que Encarna echa pipas. Mañana nos mudamos."}
+  ],
+  "outro": "¿Tú te llevarías el banco donde te declaraste?"
+}
