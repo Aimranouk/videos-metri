@@ -1,32 +1,32 @@
 {
- "title": "La Pili cambia de BANCO tras 40 años… y se ríe sola 📱",
+ "title": "Le toca el GORDO… y lo busca debajo de las TEJAS 🎟️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
+  "rosi",
   "lola",
-  "mari"
+  "toni"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Doña Pili lleva cuarenta años en el mismo banco de la alameda. Hasta ayer.",
+   "text": "El día después de la lotería, Don Anselmo subió al tejado. Y empezó a gritar.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 4.245
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... la Pili se ha cambiado al banco de enfrente.",
-   "at": 4.805,
-   "dur": 2.586,
+   "text": "Lola... Don Anselmo lleva una hora en el tejado, dando saltos.",
+   "at": 5.125,
+   "dur": 3.093,
    "to": "lola",
    "bubble": {
-    "text": "¡SE HA IDO!",
+    "text": "¡SALTOS!",
     "over": "lola"
    },
    "react": [
@@ -36,102 +36,114 @@
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Mari, dice Paco que la Pili se ha peleado con las del banco.",
-   "at": 7.922,
-   "dur": 3.118,
-   "to": "mari",
+   "text": "Toni, dice Rosi que a Don Anselmo le ha tocado el gordo.",
+   "at": 8.748,
+   "dur": 2.826,
+   "to": "toni",
    "bubble": {
-    "text": "¡PELEA!",
-    "over": "mari"
+    "text": "¡EL GORDO!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues a mí me han dicho que se ha echado novio.",
-   "at": 11.22,
-   "dur": 2.169,
-   "to": "paco",
-   "bubble": {
-    "text": "¡NOVIO!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
+   "text": "¿El gordo? ¿Seguro? A lo mejor... solo hace gimnasia.",
+   "at": 11.754,
+   "dur": 2.552,
+   "to": "lola"
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Es verdad. Hoy lleva pintalabios, peineta y el abrigo de las bodas.",
-   "at": 13.569,
-   "dur": 3.448
+   "text": "Y dice que se compra el edificio entero. Para echarnos a todos.",
+   "at": 14.485,
+   "dur": 3.367,
+   "bubble": {
+    "text": "¡NOS ECHA!",
+    "over": "rosi"
+   },
+   "react": [
+    "lola",
+    "toni"
+   ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Y se ríe sola mirando el móvil. Toda la mañana.",
-   "at": 17.197,
-   "dur": 2.402
+   "text": "Y con lo que le sobre, pone pinchos en todos los tejados.",
+   "at": 18.032,
+   "dur": 2.865,
+   "react": [
+    "rosi"
+   ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que no está sola!! ¡¡Le habla un señor desde DENTRO del móvil!!",
-   "at": 19.929,
-   "dur": 2.721,
+   "text": "¡¡Que no está saltando!! ¡¡Está levantando las TEJAS una por una!!",
+   "at": 21.227,
+   "dur": 3.186,
    "bubble": {
-    "text": "¡UN SEÑOR!",
-    "over": "mari"
+    "text": "¡LAS TEJAS!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "lola",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres se posan detrás del banco. En la pantalla, cuatrocientas caritas.",
-   "at": 22.83,
-   "dur": 4.003
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Es un directo. «Croquetas con la Pili, desde la alameda».",
-   "at": 27.013,
-   "dur": 2.79
+   "text": "Don Anselmo se sienta en la chimenea. Con un número apuntado en la mano.",
+   "at": 24.593,
+   "dur": 3.819
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "¿Y por qué en el banco de enfrente?",
-   "at": 29.983,
-   "dur": 1.706,
-   "to": "mari"
+   "text": "Busca un décimo. El premiado. Dice que se le voló en agosto.",
+   "at": 28.592,
+   "dur": 3.172
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Porque ahí llega el wifi del ayuntamiento. Y en el suyo, no.",
-   "at": 31.869,
-   "dur": 2.894
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Chicas... el décimo lo tengo yo. En mi nido. De colchón.",
+   "at": 32.294,
+   "dur": 2.769,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡LO TIENE!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi",
+    "lola"
+   ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Tiene más seguidores que el cura. Y el cura le da me gusta.",
-   "at": 34.943,
-   "dur": 3.022
+   "text": "¡Toni! ¡Que son cuatrocientos mil euros!",
+   "at": 35.243,
+   "dur": 1.99
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y yo llevo cuatro meses durmiendo como un millonario. No lo devuelvo.",
+   "at": 37.412,
+   "dur": 3.662
   }
  ],
  "outro": {
-  "text": "¿Tú te cambiarías de banco por el wifi?",
-  "at": 38.345
+  "text": "¿Tú le devolverías el décimo?",
+  "at": 41.455
  },
- "duration": 41.76
+ "duration": 44.36
 }
