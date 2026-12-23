@@ -1,171 +1,145 @@
 {
- "title": "La frutera dice que sus LECHUGAS cantan… y las vende más caras 🥬",
+ "title": "Pinta su casa de AZUL en el pueblo blanco… y nadie sabe por qué 🎨",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "paco"
+  "pepe",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el mercado nadie se atrevía a decirlo en voz alta… hasta hoy.",
+   "text": "En el pueblo blanco hay cien casas blancas. Desde ayer, noventa y nueve.",
    "at": 0.35,
-   "dur": 3.538
+   "dur": 4.181
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Paco… la Asun, la frutera, habla con las lechugas cada mañana.",
-   "at": 4.418,
-   "dur": 3.213,
-   "to": "paco",
+   "text": "Rosi... la Pura ha pintado su casa de azul. Azul piscina.",
+   "at": 5.061,
+   "dur": 3.209,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LECHUGAS!",
-    "over": "paco"
+    "text": "¡AZUL!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Que no habla. Que les canta. Coplas, y con los ojos cerrados.",
-   "at": 7.811,
-   "dur": 3.086,
-   "to": "lola",
-   "bubble": {
-    "text": "¡COPLAS!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
+   "text": "En este pueblo eso es peor que divorciarse. El alcalde la multa.",
+   "at": 8.45,
+   "dur": 3.548,
+   "to": "carmen"
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y no os habéis enterado? Dice que las lechugas le contestan.",
-   "at": 11.078,
-   "dur": 3.295,
-   "to": "mari",
+   "text": "Multar no. Dicen que la echan del pueblo. Con maletas y todo.",
+   "at": 12.178,
+   "dur": 3.431,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CONTESTAN!",
-    "over": "mari"
+    "text": "¡LA ECHAN!",
+    "over": "pepe"
    },
    "react": [
-    "mari",
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Yo he oído que es por un novio marinero. Para que la vea desde el mar.",
+   "at": 15.789,
+   "dur": 3.583
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¿Qué mar? Si aquí lo más húmedo es la fuente.",
+   "at": 19.552,
+   "dur": 2.111
+  },
+  {
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mi prima dice que una le ha pedido matrimonio. Una romana.",
-   "at": 14.903,
-   "dur": 2.879,
-   "to": "paco",
-   "bubble": {
-    "text": "¡BODA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
+   "text": "Pues la Pura le ha dicho a la panadera que es contra nosotras.",
+   "at": 22.192,
+   "dur": 3.437,
+   "to": "pepe"
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Y la Asun ha dicho que SÍ delante de toda la cola!!",
-   "at": 18.112,
-   "dur": 3.089,
+   "text": "¡¡¿Contra NOSOTRAS?!! ¡¡Si somos las palomas más limpias del pueblo!!",
+   "at": 25.959,
+   "dur": 3.485,
    "bubble": {
-    "text": "¡HA DICHO SÍ!",
-    "over": "paco"
+    "text": "¡TRAICIÓN!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "rosi",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Lola bajó la cabeza y se escondió detrás de un melón.",
-   "at": 21.38,
-   "dur": 3.562
+   "text": "Y entonces Rosi ve el bote de pintura detrás de la valla.",
+   "at": 29.624,
+   "dur": 3.277
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Chicas… la que canta desde el toldo soy yo. Por las migas de pan.",
-   "at": 25.473,
-   "dur": 3.242,
-   "to": "mari",
-   "bubble": {
-    "text": "¡ERA LOLA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari",
-    "paco"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Y lo de la boda, desgraciada?",
-   "at": 28.895,
-   "dur": 1.524,
-   "to": "lola",
+   "text": "Aquí pone: «Pintura antipalomas. Recomendada por Carmen».",
+   "at": 33.081,
+   "dur": 3.074,
    "bubble": {
-    "text": "¿Y LA BODA?",
-    "over": "lola"
+    "text": "¡CARMEN!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Se me escapó un «¿te casas conmigo?». Estaba ensayando para Paco.",
-   "at": 30.599,
-   "dur": 3.47,
-   "bubble": {
-    "text": "¡PARA PACO!",
-    "over": "lola"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
+   "text": "Yo solo dije que el azul nos espanta. No sabía que me escuchaba.",
+   "at": 36.336,
+   "dur": 3.808
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues que sepas que la Asun ya cobra un euro más por lechuga cantora.",
-   "at": 34.249,
-   "dur": 3.683,
-   "bubble": {
-    "text": "¡UN EURO MÁS!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
+   "text": "¿Y es verdad?",
+   "at": 40.323,
+   "dur": 0.97,
+   "to": "carmen"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Qué va. Pero desde que es azul, su tejado es solo mío.",
+   "at": 41.474,
+   "dur": 2.912
   }
  ],
  "outro": {
-  "text": "¿Pagarías un euro más por una lechuga que canta?",
-  "at": 38.312
+  "text": "¿Tú le habrías pintado la casa?",
+  "at": 44.766
  },
- "duration": 42.16
+ "duration": 47.77
 }
