@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Primo y abuelo traen NOVIA a Nochebuena… y es la MISMA 🎄",
+  "group": "Familia Ortega 🎄",
+  "theme": "menta",
+  "members": [
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tía Concha", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Abuelo Benito", "color": "#c27a12", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nochebuena, doce y cinco. En el grupo de la familia, alguien suelta una bomba."},
+    {"who": "Dani", "text": "Mañana llevo novia a la cena. Se llama Nieves. Poned un plato más."},
+    {"who": "Tía Concha", "text": "¿Novia? Si en treinta y ocho años no has traído ni un amigo.", "react": ["Abuelo Benito"]},
+    {"who": "Dani", "text": "Es cirujana. Y paracaidista. Y toca el arpa los domingos."},
+    {"who": "Tía Concha", "text": "Eso no es una novia, Dani. Eso es un currículum."},
+    {"who": "Abuelo Benito", "text": "Dejad al chaval. Yo también llevo a alguien. Se llama Nieves."},
+    {"who": "Tía Concha", "text": "Papá, no me líes. ¿Cómo que tú también traes a una Nieves?"},
+    {"who": "Abuelo Benito", "text": "Para que dejéis de buscarme novia en el bingo. Me ha cobrado sesenta euros."},
+    {"who": "Dani", "mode": "shout", "text": "¡¡¿Sesenta?!! ¡¡A mí me ha cobrado CIEN, abuelo!!", "react": ["Tía Concha"]},
+    {"who": "Tía Concha", "mode": "deleted", "text": "Habéis alquilado a la misma novia. Esto solo pasa en mi familia."},
+    {"who": "Abuelo Benito", "text": "Me escribe Nieves. Que si vamos los dos, cobra doble."},
+    {"who": "Abuelo Benito", "text": "Que en Nochebuena es festivo."}
+  ],
+  "outro": "¿Tú le pondrías el plato a Nieves?"
+}
