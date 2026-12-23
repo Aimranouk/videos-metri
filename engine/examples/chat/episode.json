@@ -1,5 +1,5 @@
 {
- "title": "Notas de «MARTA» en la nevera… y en el piso no vive ninguna Marta 📝",
+ "title": "El perro del vecino vuelve cada día con ABRIGO nuevo… y un TESTAMENTO 🐶",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres de la mañana. En el grupo del piso compartido, alguien no puede dormir.",
+   "text": "Siete y media de la mañana. El grupo de los perros del parque echa humo.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 3.753
   },
   {
-   "who": "Irene",
+   "who": "Asun",
    "mode": "normal",
-   "text": "¿Quién es MARTA? Hay una nota en la nevera firmada por Marta.",
-   "at": 5.155,
-   "dur": 3.056
+   "text": "¿Habéis visto a Toby? Cada día trae un abrigo de cuadros NUEVO.",
+   "at": 4.833,
+   "dur": 3.614
   },
   {
-   "who": "Nacho",
+   "who": "Leire",
    "mode": "normal",
-   "text": "¿Qué pone?",
-   "at": 8.941,
-   "dur": 0.74
+   "text": "Y vuelve peinado. Con raya al lado. Y oliendo a colonia de señor.",
+   "at": 9.176,
+   "dur": 3.511
   },
   {
-   "who": "Irene",
+   "who": "Jaime",
    "mode": "normal",
-   "text": "«Gracias por el yogur. Mañana, el de fresa. Un beso, Marta.»",
-   "at": 10.411,
-   "dur": 3.064
-  },
-  {
-   "who": "Nacho",
-   "mode": "normal",
-   "text": "Aquí vivimos tres. Y ninguno se llama Marta.",
-   "at": 14.205,
-   "dur": 2.645,
+   "text": "Su dueño es Ramiro. Que no tiene ni para pienso.",
+   "at": 13.417,
+   "dur": 2.816,
    "react": [
-    "Irene"
+    "Leire"
    ]
   },
   {
-   "who": "Rubén",
+   "who": "Asun",
    "mode": "normal",
-   "text": "Yo llevo tres días sin yogures. Pensaba que erais vosotros.",
-   "at": 17.58,
-   "dur": 3.359
+   "text": "Lo he seguido. Se cuela solito en el portal del catorce.",
+   "at": 16.963,
+   "dur": 3.191
   },
   {
-   "who": "Irene",
+   "who": "Jaime",
+   "mode": "normal",
+   "text": "¿El catorce? Ahí vive la viuda del notario.",
+   "at": 20.884,
+   "dur": 2.389
+  },
+  {
+   "who": "Leire",
    "mode": "deleted",
-   "text": "¿Y si el casero le alquila la nevera a alguien por horas?",
-   "at": 21.669,
-   "dur": 2.755
+   "text": "Igual la viuda y Ramiro están liados y el perro hace de cartero.",
+   "at": 24.003,
+   "dur": 3.258
   },
   {
-   "who": "Nacho",
+   "who": "Asun",
    "mode": "normal",
-   "text": "He dejado el móvil grabando en la cocina. Mañana lo sabremos.",
-   "at": 25.154,
-   "dur": 3.477
+   "text": "La portera me ha contado algo. Agarraos.",
+   "at": 27.991,
+   "dur": 2.394
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "A la mañana siguiente, Nacho sube el vídeo al grupo.",
-   "at": 28.811,
-   "dur": 2.773
-  },
-  {
-   "who": "Nacho",
+   "who": "Asun",
    "mode": "shout",
-   "text": "¡¡Es RUBÉN!! ¡¡En calzoncillos, DORMIDO, comiéndose el yogur de fresa!!",
-   "at": 32.465,
-   "dur": 3.52,
+   "text": "¡¡La viuda ha puesto a Toby en el TESTAMENTO!! ¡¡Le deja el PISO!!",
+   "at": 31.265,
+   "dur": 3.138,
    "react": [
-    "Irene"
+    "Jaime",
+    "Leire"
    ]
   },
   {
-   "who": "Nacho",
+   "who": "Asun",
    "mode": "normal",
-   "text": "Y luego escribe la nota. Con letra redondita. Y firma con un corazón.",
-   "at": 36.715,
-   "dur": 4.06
+   "text": "Dice que es su difunto marido reencarnado. Que tiene la misma mirada.",
+   "at": 35.132,
+   "dur": 4.163
   },
   {
-   "who": "Rubén",
+   "who": "Jaime",
    "mode": "normal",
-   "text": "Pues ya que estamos, comprad de fresa. Que Marta tiene hambre.",
-   "at": 41.505,
-   "dur": 3.208
+   "text": "Ramiro dice que desde entonces Toby ya no le ladra.",
+   "at": 40.025,
+   "dur": 2.965
+  },
+  {
+   "who": "Jaime",
+   "mode": "normal",
+   "text": "Ahora le gruñe si no le habla de usted.",
+   "at": 43.721,
+   "dur": 2.068
   }
  ],
  "outro": {
-  "text": "¿Y en tu casa, quién es la Marta?",
-  "at": 45.093
+  "text": "¿Tu perro también tiene una doble vida?",
+  "at": 46.169
  },
- "duration": 48.08,
- "group": "Piso Calle Olmo 🏠",
- "theme": "noche",
+ "duration": 49.52,
+ "group": "Perretes del Parque Norte 🐾",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Irene",
-   "color": "#db2777",
-   "voz": "chica"
+   "name": "Asun",
+   "color": "#c2410c",
+   "voz": "abuela"
   },
   {
-   "name": "Nacho",
-   "color": "#2563eb",
+   "name": "Jaime",
+   "color": "#7c3aed",
    "voz": "hombre"
   },
   {
-   "name": "Rubén",
-   "color": "#16a34a",
-   "voz": "chico"
+   "name": "Leire",
+   "color": "#0891b2",
+   "voz": "chica"
   }
  ]
 }
