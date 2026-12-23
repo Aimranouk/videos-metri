@@ -1,5 +1,5 @@
 {
- "title": "La tía compra 300 kilos de UVAS… y el tío no sale de casa 🍇",
+ "title": "Notas de «MARTA» en la nevera… y en el piso no vive ninguna Marta 📝",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Veintitrés de diciembre. Alguien sube una foto al grupo de la familia.",
+   "text": "Tres de la mañana. En el grupo del piso compartido, alguien no puede dormir.",
    "at": 0.35,
-   "dur": 3.669
+   "dur": 4.075
   },
   {
-   "who": "Dani",
+   "who": "Irene",
    "mode": "normal",
-   "text": "¿Por qué tiene la tía Reme el salón LLENO de uvas?",
-   "at": 4.749,
-   "dur": 2.483
+   "text": "¿Quién es MARTA? Hay una nota en la nevera firmada por Marta.",
+   "at": 5.155,
+   "dur": 3.056
   },
   {
-   "who": "Charo",
+   "who": "Nacho",
    "mode": "normal",
-   "text": "Ha comprado trescientos kilos. Dice que este año va en serio.",
-   "at": 7.963,
-   "dur": 3.349
+   "text": "¿Qué pone?",
+   "at": 8.941,
+   "dur": 0.74
   },
   {
-   "who": "Dani",
+   "who": "Irene",
    "mode": "normal",
-   "text": "¿En serio el qué? ¿Va a montar una bodega en el salón?",
-   "at": 12.042,
-   "dur": 2.635
+   "text": "«Gracias por el yogur. Mañana, el de fresa. Un beso, Marta.»",
+   "at": 10.411,
+   "dur": 3.064
   },
   {
-   "who": "Charo",
+   "who": "Nacho",
    "mode": "normal",
-   "text": "Y el tío Paco lleva una semana sin salir. Solo se le oye masticar.",
-   "at": 15.407,
-   "dur": 3.754
-  },
-  {
-   "who": "Dani",
-   "mode": "deleted",
-   "text": "Yo creo que lo está cebando para Nochevieja.",
-   "at": 19.891,
-   "dur": 2.317
-  },
-  {
-   "who": "Charo",
-   "mode": "shout",
-   "text": "¡¡Acaban de llamar del ayuntamiento!! ¡¡Preguntan por la tía Reme!!",
-   "at": 23.088,
-   "dur": 3.221,
+   "text": "Aquí vivimos tres. Y ninguno se llama Marta.",
+   "at": 14.205,
+   "dur": 2.645,
    "react": [
-    "Dani"
+    "Irene"
    ]
+  },
+  {
+   "who": "Rubén",
+   "mode": "normal",
+   "text": "Yo llevo tres días sin yogures. Pensaba que erais vosotros.",
+   "at": 17.58,
+   "dur": 3.359
+  },
+  {
+   "who": "Irene",
+   "mode": "deleted",
+   "text": "¿Y si el casero le alquila la nevera a alguien por horas?",
+   "at": 21.669,
+   "dur": 2.755
+  },
+  {
+   "who": "Nacho",
+   "mode": "normal",
+   "text": "He dejado el móvil grabando en la cocina. Mañana lo sabremos.",
+   "at": 25.154,
+   "dur": 3.477
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces escribe la abuela Pura. Que nunca escribe.",
-   "at": 26.49,
-   "dur": 2.901
+   "text": "A la mañana siguiente, Nacho sube el vídeo al grupo.",
+   "at": 28.811,
+   "dur": 2.773
   },
   {
-   "who": "Abuela Pura",
-   "mode": "normal",
-   "text": "Os lo explico. Vuestra tía se ha apuntado al concurso de uvas del pueblo.",
-   "at": 30.121,
-   "dur": 4.247
+   "who": "Nacho",
+   "mode": "shout",
+   "text": "¡¡Es RUBÉN!! ¡¡En calzoncillos, DORMIDO, comiéndose el yogur de fresa!!",
+   "at": 32.465,
+   "dur": 3.52,
+   "react": [
+    "Irene"
+   ]
   },
   {
-   "who": "Abuela Pura",
+   "who": "Nacho",
    "mode": "normal",
-   "text": "Lleva una semana entrenando. El tío Paco hace de campanadas.",
-   "at": 35.098,
-   "dur": 3.627
+   "text": "Y luego escribe la nota. Con letra redondita. Y firma con un corazón.",
+   "at": 36.715,
+   "dur": 4.06
   },
   {
-   "who": "Abuela Pura",
+   "who": "Rubén",
    "mode": "normal",
-   "text": "Y el ayuntamiento llamaba para avisar del premio: trescientos kilos de uvas.",
-   "at": 39.455,
-   "dur": 4.154
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "O sea, que si gana… el salón no lo volvemos a ver.",
-   "at": 44.339,
-   "dur": 2.711
+   "text": "Pues ya que estamos, comprad de fresa. Que Marta tiene hambre.",
+   "at": 41.505,
+   "dur": 3.208
   }
  ],
  "outro": {
-  "text": "¿Tú qué pensabas que hacía la tía Reme?",
-  "at": 47.43
+  "text": "¿Y en tu casa, quién es la Marta?",
+  "at": 45.093
  },
- "duration": 50.66,
- "group": "Familia Peñalver 🍇",
- "theme": "menta",
+ "duration": 48.08,
+ "group": "Piso Calle Olmo 🏠",
+ "theme": "noche",
  "members": [
   {
-   "name": "Charo",
-   "color": "#c2410c",
-   "voz": "mujer"
+   "name": "Irene",
+   "color": "#db2777",
+   "voz": "chica"
   },
   {
-   "name": "Dani",
-   "color": "#6d28d9",
+   "name": "Nacho",
+   "color": "#2563eb",
+   "voz": "hombre"
+  },
+  {
+   "name": "Rubén",
+   "color": "#16a34a",
    "voz": "chico"
-  },
-  {
-   "name": "Abuela Pura",
-   "color": "#0e7490",
-   "voz": "abuela"
   }
  ]
 }
