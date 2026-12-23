@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Le toca el GORDO… y lo busca debajo de las TEJAS 🎟️",
+  "mood": "atardecer",
+  "barrio": "los-tejados",
+  "cast": ["rosi", "lola", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "El día después de la lotería, Don Anselmo subió al tejado. Y empezó a gritar."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Lola... Don Anselmo lleva una hora en el tejado, dando saltos.", "bubble": "¡SALTOS!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni, dice Rosi que a Don Anselmo le ha tocado el gordo.", "bubble": "¡EL GORDO!", "react": ["toni"]},
+    {"who": "toni", "to": "lola", "text": "¿El gordo? ¿Seguro? A lo mejor... solo hace gimnasia."},
+    {"who": "rosi", "text": "Y dice que se compra el edificio entero. Para echarnos a todos.", "bubble": "¡NOS ECHA!", "react": ["lola", "toni"]},
+    {"who": "lola", "text": "Y con lo que le sobre, pone pinchos en todos los tejados.", "react": ["rosi"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que no está saltando!! ¡¡Está levantando las TEJAS una por una!!", "bubble": "¡LAS TEJAS!", "react": ["lola", "toni"]},
+    {"who": "narrador", "text": "Don Anselmo se sienta en la chimenea. Con un número apuntado en la mano."},
+    {"who": "lola", "text": "Busca un décimo. El premiado. Dice que se le voló en agosto."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Chicas... el décimo lo tengo yo. En mi nido. De colchón.", "bubble": "¡LO TIENE!", "react": ["rosi", "lola"]},
+    {"who": "rosi", "text": "¡Toni! ¡Que son cuatrocientos mil euros!"},
+    {"who": "toni", "text": "Y yo llevo cuatro meses durmiendo como un millonario. No lo devuelvo."}
+  ],
+  "outro": "¿Tú le devolverías el décimo?"
+}
