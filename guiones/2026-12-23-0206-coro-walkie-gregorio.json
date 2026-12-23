@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Canta el solo como un ÁNGEL… y lleva un BULTO en el jersey 🎶",
+  "group": "Coral Voces del Valle 🎶",
+  "theme": "noche",
+  "members": [
+    {"name": "Inma", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Rafa", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Celia", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Gregorio", "color": "#d9822b", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Ensayo general del concierto de Navidad. Alguien escribe en el grupo del coro."},
+    {"who": "Inma", "text": "¿Habéis oído a Gregorio? Hoy ha cantado el solo como un ángel."},
+    {"who": "Rafa", "text": "¿Gregorio? Si en octubre desafinaba hasta en el cumpleaños feliz.", "react": ["Inma"]},
+    {"who": "Doña Celia", "text": "Y lleva un bulto raro debajo del jersey. Lo he visto yo."},
+    {"who": "Inma", "text": "Eso es un altavoz. Gregorio nos está haciendo playback."},
+    {"who": "Rafa", "text": "Qué vergüenza. Con lo que ensayamos los demás."},
+    {"who": "Inma", "mode": "deleted", "text": "Yo creo que la voz es de su sobrino, el del conservatorio."},
+    {"who": "Doña Celia", "mode": "shout", "text": "¡¡Le he tocado el bulto… y VIBRA y dice CAMBIO!!", "react": ["Inma", "Rafa"]},
+    {"who": "Gregorio", "text": "Buenas. Leo despacio, pero leo."},
+    {"who": "Gregorio", "text": "Es un walkie. Y el que canta detrás del telón… es Rafa.", "react": ["Inma", "Doña Celia"]},
+    {"who": "Rafa", "text": "Diez euros por ensayo. Y en el concierto, veinte. Que hay bis."}
+  ],
+  "outro": "¿Tú habrías delatado a Rafa o te apuntas al negocio?"
+}
