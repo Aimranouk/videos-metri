@@ -1,156 +1,158 @@
 {
- "title": "Tira una BOTELLA al mar cada mañana… y le CONTESTAN 🍾",
+ "title": "Alguien construye una CASA en el descampado… solo de NOCHE 🧱",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
-  "toni",
-  "rosi"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme recorrió el paseo marítimo antes del primer café.",
+   "text": "En el descampado alguien construye una casa. Solo de noche. Y nadie sabe quién.",
    "at": 0.35,
-   "dur": 3.477
+   "dur": 4.373
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Toni… la señora del sombrero tira una botella al mar cada mañana.",
-   "at": 4.357,
-   "dur": 3.788,
-   "to": "toni",
+   "text": "Lola, lo he visto. Ladrillos, cemento y una linterna.",
+   "at": 5.253,
+   "dur": 2.691,
+   "to": "lola",
    "bubble": {
-    "text": "¡UNA BOTELLA!",
-    "over": "toni"
+    "text": "¡DE NOCHE!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, dice Paco que alguien se hace un chalet a escondidas.",
+   "at": 8.474,
+   "dur": 2.898,
+   "to": "mari",
+   "bubble": {
+    "text": "¡UN CHALET!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
    "mode": "normal",
-   "text": "Y al día siguiente la botella vuelve. Con una respuesta dentro.",
-   "at": 8.326,
-   "dur": 3.142,
-   "to": "rosi",
+   "text": "Pues a mí me han dicho que es para esconderse de la suegra.",
+   "at": 11.552,
+   "dur": 2.76,
+   "to": "paco",
    "bubble": {
-    "text": "¡RESPUESTA!",
-    "over": "rosi"
+    "text": "¡LA SUEGRA!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Eso es un marinero. Lleva cuarenta años esperándole.",
-   "at": 11.998,
-   "dur": 3.019,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡UN MARINERO!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "¡Y le escribe desde una isla! Allí tiene otra familia.",
-   "at": 15.197,
-   "dur": 3.019,
-   "to": "toni",
+   "text": "Pistas: ventanas diminutas, agujeros redondos y un cartel de «se alquila».",
+   "at": 14.492,
+   "dur": 3.813,
    "bubble": {
-    "text": "¡OTRA FAMILIA!",
-    "over": "toni"
+    "text": "PISTAS",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Agujeros redondos... eso es para meter dinero. Es un banco secreto.",
+   "at": 18.835,
+   "dur": 3.489,
+   "to": "mari",
+   "bubble": {
+    "text": "¡UN BANCO!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Esta mañana he leído la respuesta antes que ella. Agarraos.",
-   "at": 18.746,
-   "dur": 3.132,
-   "to": "rosi"
-  },
-  {
-   "who": "toni",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Pone: «Mamá, NO pienso comerme tu paella con chorizo»!!",
-   "at": 22.208,
-   "dur": 2.813,
+   "text": "¡¡Que no!! ¡¡Que anoche colgó una foto NUESTRA en la puerta!!",
+   "at": 22.654,
+   "dur": 2.423,
    "bubble": {
-    "text": "¡¡MAMÁ!!",
-    "over": "toni"
+    "text": "¡NUESTRA FOTO!",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "paco",
+    "lola"
    ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Mamá? ¿El marinero es su hijo?",
-   "at": 25.201,
-   "dur": 1.504,
-   "to": "toni"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Su hijo vive en el bajo de enfrente. Pesca las botellas con caña.",
-   "at": 26.885,
-   "dur": 3.454
+   "text": "Las tres se acercan. En la puerta hay un letrero recién pintado.",
+   "at": 25.257,
+   "dur": 3.477
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Un año sin hablarse por una paella. Y se escriben por el mar.",
-   "at": 30.518,
-   "dur": 3.49,
-   "to": "rosi",
+   "text": "«Palomar de lujo. Tres habitaciones. Vistas al cable.»",
+   "at": 28.915,
+   "dur": 2.894,
    "bubble": {
-    "text": "¡A DIEZ METROS!",
-    "over": "rosi"
+    "text": "¡PARA NOSOTRAS!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y hoy ella ha contestado: «Con chorizo. Y te la comes».",
-   "at": 34.189,
-   "dur": 2.734,
-   "bubble": {
-    "text": "¡CON CHORIZO!",
-    "over": "toni"
-   },
-   "react": [
-    "carmen",
-    "rosi"
-   ]
+   "text": "¡Qué detalle! ¿Y cuánto piden?",
+   "at": 31.989,
+   "dur": 1.415,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Cien migas al mes. Y de fianza, dos cruasanes.",
+   "at": 33.583,
+   "dur": 2.444
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¿Alquiler? En este barrio ni las palomas llegamos a fin de mes.",
+   "at": 36.207,
+   "dur": 3.046
   }
  ],
  "outro": {
-  "text": "¿Paella con chorizo: sí o no?",
-  "at": 37.303
+  "text": "¿Tú pagarías el alquiler del palomar?",
+  "at": 39.633
  },
- "duration": 40.25
+ "duration": 42.92
 }
