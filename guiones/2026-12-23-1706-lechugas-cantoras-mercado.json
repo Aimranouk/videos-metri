@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La frutera dice que sus LECHUGAS cantan… y las vende más caras 🥬",
+  "mood": "manana",
+  "barrio": "el-mercado",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En el mercado nadie se atrevía a decirlo en voz alta… hasta hoy."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco… la Asun, la frutera, habla con las lechugas cada mañana.", "bubble": "¡LECHUGAS!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Que no habla. Que les canta. Coplas, y con los ojos cerrados.", "bubble": "¡COPLAS!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "¿Y no os habéis enterado? Dice que las lechugas le contestan.", "bubble": "¡CONTESTAN!", "react": ["mari", "paco"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Mi prima dice que una le ha pedido matrimonio. Una romana.", "bubble": "¡BODA!", "react": ["paco"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Y la Asun ha dicho que SÍ delante de toda la cola!!", "bubble": "¡HA DICHO SÍ!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Entonces Lola bajó la cabeza y se escondió detrás de un melón."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Chicas… la que canta desde el toldo soy yo. Por las migas de pan.", "bubble": "¡ERA LOLA!", "react": ["mari", "paco"]},
+    {"who": "mari", "to": "lola", "text": "¿Y lo de la boda, desgraciada?", "bubble": "¿Y LA BODA?", "react": ["paco"]},
+    {"who": "lola", "text": "Se me escapó un «¿te casas conmigo?». Estaba ensayando para Paco.", "bubble": "¡PARA PACO!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Pues que sepas que la Asun ya cobra un euro más por lechuga cantora.", "bubble": "¡UN EURO MÁS!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿Pagarías un euro más por una lechuga que canta?"
+}
