@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Un señor APLAUDE a los coches de la rotonda… y saca TARJETA ROJA 🟥",
+  "mood": "atardecer",
+  "barrio": "la-rotonda",
+  "cast": ["mari", "lola", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde, a las siete, un señor se sienta en la rotonda. Y aplaude a los coches."},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Lola... el señor del traje lleva una semana aplaudiendo. Él solo.", "bubble": "¿APLAUDE?", "react": ["lola"]},
+    {"who": "lola", "to": "paco", "text": "Ese ha perdido la cabeza. Lo ha dejado la mujer, seguro.", "bubble": "¡LO DEJÓ!", "react": ["paco"]},
+    {"who": "paco", "text": "Que no. Ha hecho una apuesta. Mil aplausos o se afeita el bigote.", "bubble": "¡APUESTA!", "react": ["mari"]},
+    {"who": "mari", "text": "Pues yo digo que vende coches. Y aplaude a los que le compraron."},
+    {"who": "lola", "text": "¿A todos? ¿También al camión de la basura?"},
+    {"who": "narrador", "text": "Entonces pasa una moto por el carril que no es. Y el señor se levanta."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Le está pitando con un SILBATO!! ¡¡Y le saca TARJETA ROJA!!", "bubble": "¡¡ROJA!!", "react": ["lola", "mari"]},
+    {"who": "mari", "to": "lola", "mode": "whisper", "text": "Es Don Evaristo. Diseñó esta rotonda hace treinta años.", "bubble": "¡EL CREADOR!", "react": ["lola", "paco"]},
+    {"who": "mari", "text": "Aplaude a los que la toman bien. Y a los que no, los expulsa."},
+    {"who": "lola", "text": "¿Y cuántos aplausos lleva esta semana?"},
+    {"who": "paco", "text": "Tres. Y uno fue para mí, por aterrizar en la fuente sin salpicar."}
+  ],
+  "outro": "¿Tú te llevarías aplauso o tarjeta roja?"
+}
