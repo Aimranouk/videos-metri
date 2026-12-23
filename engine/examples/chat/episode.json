@@ -1,5 +1,5 @@
 {
- "title": "Su amigo invisible le regala una foto… DURMIENDO en la oficina 📸",
+ "title": "La báscula del gimnasio: TODAS +5 kilos… en una noche ⚖️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,127 +10,123 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en la tercera planta sabía quién hacía las fotos… hasta hoy.",
+   "text": "Martes, siete de la mañana. La báscula del gimnasio dice algo imposible.",
    "at": 0.35,
-   "dur": 3.438
+   "dur": 4.075
   },
   {
-   "who": "Begoña",
+   "who": "Reme",
    "mode": "normal",
-   "text": "Mi amigo invisible me ha regalado una foto enmarcada. De mí. Durmiendo en mi mesa.",
-   "at": 4.518,
-   "dur": 4.331
+   "text": "Chicas, la báscula nueva dice que he engordado cinco kilos. En una noche.",
+   "at": 5.155,
+   "dur": 4.206
   },
   {
-   "who": "Óscar",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Jajaja. ¿Y quién te la ha hecho?",
-   "at": 9.579,
-   "dur": 1.587
+   "text": "¡A mí también! Y anoche cené una sopa de sobre.",
+   "at": 10.09,
+   "dur": 2.405
   },
   {
-   "who": "Yoli",
+   "who": "Álex",
    "mode": "normal",
-   "text": "Óscar, mira tu regalo. Creo que es lo mismo.",
-   "at": 11.896,
-   "dur": 2.364,
+   "text": "Yo cinco y medio. Y llevo tres semanas sin probar el pan.",
+   "at": 13.225,
+   "dur": 3.207
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "Esto es cosa del monitor. Para vendernos su batido de proteínas.",
+   "at": 17.162,
+   "dur": 3.371
+  },
+  {
+   "who": "Reme",
+   "mode": "normal",
+   "text": "Ayer lo vi descargar cuarenta cajas de batidos. Cuarenta.",
+   "at": 21.263,
+   "dur": 3.309,
    "react": [
-    "Óscar"
+    "Nuria"
    ]
   },
   {
-   "who": "Óscar",
-   "mode": "normal",
-   "text": "Soy yo. Roncando en la reunión del lunes. Con babas.",
-   "at": 14.99,
-   "dur": 2.738
-  },
-  {
-   "who": "Yoli",
-   "mode": "normal",
-   "text": "Y a mí me sale dormida en el baño. Sentada. Con el móvil en la mano.",
-   "at": 18.458,
-   "dur": 3.443
-  },
-  {
-   "who": "Begoña",
-   "mode": "deleted",
-   "text": "Esto es cosa del de seguridad, que se aburre.",
-   "at": 22.63,
-   "dur": 2.24
-  },
-  {
-   "who": "Óscar",
+   "who": "Álex",
    "mode": "shout",
-   "text": "¡¡Hay un CALENDARIO en recepción con TODOS durmiendo!!",
-   "at": 25.75,
-   "dur": 2.615,
+   "text": "¡¡Y el bote cuesta SESENTA EUROS!! ¡¡Nos está estafando!!",
+   "at": 25.452,
+   "dur": 2.739
+  },
+  {
+   "who": "Reme",
+   "mode": "deleted",
+   "text": "Yo ya le he comprado tres.",
+   "at": 28.921,
+   "dur": 1.769
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces Álex se agacha y mira la báscula por debajo.",
+   "at": 30.87,
+   "dur": 3.093
+  },
+  {
+   "who": "Álex",
+   "mode": "normal",
+   "text": "Chicas... aquí debajo hay algo pegado. Con cinta americana.",
+   "at": 34.693,
+   "dur": 3.068
+  },
+  {
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "Es un táper. Enorme. Lleno de lentejas.",
+   "at": 38.491,
+   "dur": 2.133,
    "react": [
-    "Begoña",
-    "Yoli"
+    "Álex"
    ]
   },
   {
-   "who": "Andrés",
+   "who": "Reme",
    "mode": "normal",
-   "text": "Buenas. Lo he hecho yo. Se titula «Productividad dos mil veintisiete».",
-   "at": 29.095,
-   "dur": 3.989,
-   "react": [
-    "Begoña",
-    "Óscar",
-    "Yoli"
-   ]
+   "text": "Ay, eso es mío. Lo escondo ahí para que no me lo robe mi yerno.",
+   "at": 41.355,
+   "dur": 3.735
   },
   {
-   "who": "Andrés",
+   "who": "Reme",
    "mode": "normal",
-   "text": "Ya he vendido cuarenta. El director quiere doscientos para los clientes.",
-   "at": 33.815,
-   "dur": 4.028
-  },
-  {
-   "who": "Begoña",
-   "mode": "normal",
-   "text": "¿Y yo qué mes soy?",
-   "at": 38.572,
-   "dur": 1.085
-  },
-  {
-   "who": "Andrés",
-   "mode": "normal",
-   "text": "Agosto. Con la boca abierta. Es el que más se vende.",
-   "at": 40.388,
-   "dur": 2.923
+   "text": "Cinco kilos, sí. Son para toda la semana.",
+   "at": 45.82,
+   "dur": 2.455
   }
  ],
  "outro": {
-  "text": "¿Tú en qué mes saldrías del calendario?",
-  "at": 43.69
+  "text": "¿Tú habrías denunciado al monitor o a la Reme?",
+  "at": 48.655
  },
- "duration": 47.02,
- "group": "Oficina 3ª planta · Amigo invisible 🎁",
- "theme": "chicle",
+ "duration": 52.33,
+ "group": "Pilates martes y jueves 🧘",
+ "theme": "menta",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#e0457a",
+   "name": "Reme",
+   "color": "#c2410c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Nuria",
+   "color": "#7c3aed",
    "voz": "mujer"
   },
   {
-   "name": "Óscar",
-   "color": "#2d7be0",
+   "name": "Álex",
+   "color": "#0369a1",
    "voz": "chico"
-  },
-  {
-   "name": "Yoli",
-   "color": "#1f8f6a",
-   "voz": "chica"
-  },
-  {
-   "name": "Andrés",
-   "color": "#d9822b",
-   "voz": "hombre"
   }
  ]
 }
