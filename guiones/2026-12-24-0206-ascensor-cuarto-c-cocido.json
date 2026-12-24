@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El ascensor para en el 4ºC cada noche… y ahí NO VIVE NADIE 🛗",
+  "group": "Escalera B 🏢",
+  "theme": "noche",
+  "members": [
+    {"name": "Maripaz", "color": "#d81b60", "voz": "abuela"},
+    {"name": "Kike", "color": "#1e88e5", "voz": "chico"},
+    {"name": "Sonia", "color": "#2e7d32", "voz": "mujer"},
+    {"name": "Don Lorenzo", "color": "#8e24aa", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 00:12. El ascensor se para solo en el cuarto. Y ahí no vive nadie."},
+    {"who": "Maripaz", "text": "¿Quién sube al cuarto C cada noche? ¡Ese piso está vacío desde marzo!"},
+    {"who": "Kike", "text": "Yo lo oigo. A las doce, clac, la puerta. Y luego risas."},
+    {"who": "Sonia", "text": "Y huele a cocido. A medianoche, Maripaz. A COCIDO.", "react": ["Maripaz"]},
+    {"who": "Kike", "text": "He pegado un pelo en la puerta, como en las pelis. Mañana lo sabemos."},
+    {"who": "narrador", "text": "A la mañana siguiente…"},
+    {"who": "Kike", "mode": "shout", "text": "¡¡El pelo está roto y hay un felpudo nuevo que pone BIENVENIDOS!!", "react": ["Sonia", "Maripaz"]},
+    {"who": "Sonia", "text": "Okupas con felpudo. Lo que nos faltaba."},
+    {"who": "Don Lorenzo", "text": "Tranquilos. Soy yo. Mi mujer cree que estoy en la junta."},
+    {"who": "Maripaz", "mode": "deleted", "text": "Lorenzo, que te dije que pusieras el felpudo por dentro."},
+    {"who": "Sonia", "text": "¿Maripaz? ¿Tú también vas?"},
+    {"who": "Maripaz", "text": "Yo llevo el pan. Y los jueves, la Encarna trae tortilla."}
+  ],
+  "outro": "¿Tú denunciarías a Don Lorenzo o te apuntarías al cocido?"
+}
