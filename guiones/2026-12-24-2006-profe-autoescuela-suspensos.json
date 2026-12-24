@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El profe de autoescuela NUNCA conduce… ya sabemos por qué 🚦",
+  "group": "Autoescuela Turno Tarde 🚗",
+  "theme": "chicle",
+  "members": [
+    {"name": "Noelia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Sergio", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Mamen", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Valentín", "color": "#d9822b", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la autoescuela sabía lo de Valentín… hasta esta tarde."},
+    {"who": "Noelia", "text": "¿Os habéis fijado? Valentín nunca conduce. Ni un metro. Jamás."},
+    {"who": "Sergio", "text": "Dice que es para que practiquemos nosotros, ¿no?"},
+    {"who": "Mamen", "text": "Mi cuñada lo vio en el autobús. Con la carpeta del examen.", "react": ["Noelia"]},
+    {"who": "Noelia", "text": "¡Y en Tráfico le saludan todos por su nombre! Hasta el vigilante."},
+    {"who": "Sergio", "mode": "deleted", "text": "Igual es examinador secreto y nos espía a todos."},
+    {"who": "Mamen", "mode": "shout", "text": "¡¿Que Valentín lleva ONCE suspensos del carnet?!", "react": ["Sergio", "Noelia"]},
+    {"who": "Valentín", "text": "Doce. El de esta mañana también cuenta."},
+    {"who": "Valentín", "text": "Y no fue culpa mía. El examinador me ponía nervioso."},
+    {"who": "Noelia", "text": "Valentín… el examinador era tu alumno del año pasado.", "react": ["Mamen"]}
+  ],
+  "outro": "¿Tú aprobarías a Valentín?"
+}
