@@ -1,5 +1,5 @@
 {
- "title": "El míster ADIVINA cada gol… y tiene 4 cámaras en casa ⚽",
+ "title": "Ezequiel, 80 años: «Esta noche MATILDE duerme conmigo» 🎃",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, once de la noche. El grupo de padres del alevín echa humo.",
+   "text": "Ezequiel tiene ochenta años. Y acaba de escribir esto en el grupo del huerto.",
    "at": 0.35,
-   "dur": 3.605
+   "dur": 4.117
   },
   {
-   "who": "Merche",
+   "who": "Ezequiel",
    "mode": "normal",
-   "text": "¿Nadie ha visto que el míster nuevo da la charla con los ojos cerrados?",
-   "at": 4.685,
-   "dur": 3.602
+   "text": "Esta noche Matilde duerme conmigo. Llevo cuarenta años esperándolo.",
+   "at": 5.197,
+   "dur": 4.444
   },
   {
-   "who": "Toño",
+   "who": "Concha",
    "mode": "normal",
-   "text": "Y ganamos siempre. Seis partidos, seis goleadas.",
-   "at": 9.017,
-   "dur": 2.773
-  },
-  {
-   "who": "Merche",
-   "mode": "normal",
-   "text": "Hoy ha dicho: el siete marca en el minuto doce. Y marcó en el doce.",
-   "at": 12.521,
-   "dur": 3.477,
+   "text": "¿Matilde? ¿Qué Matilde? Ezequiel es viudo desde el noventa y dos.",
+   "at": 10.372,
+   "dur": 3.659,
    "react": [
-    "Toño"
+    "Lourdes"
    ]
   },
   {
-   "who": "Abuela Fina",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Eso es de vidente. Mi prima Asun lo hacía con la lotería.",
-   "at": 16.728,
-   "dur": 3.353
+   "text": "Ayer lo vi con una manta y un termo. Iba silbando.",
+   "at": 14.761,
+   "dur": 2.773
   },
   {
-   "who": "Toño",
+   "who": "Dani",
+   "mode": "normal",
+   "text": "A lo mejor es la del quiosco. Le guarda el periódico todos los días.",
+   "at": 18.264,
+   "dur": 3.639
+  },
+  {
+   "who": "Concha",
    "mode": "deleted",
-   "text": "Pues le pido los números del Gordo y nos jubilamos todos.",
-   "at": 20.81,
-   "dur": 3.301
+   "text": "La del quiosco tiene novio. Uno con moto y treinta años menos.",
+   "at": 22.633,
+   "dur": 3.806
   },
   {
-   "who": "Abuela Fina",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Le he llevado croquetas a casa. Tiene una pantalla enorme y cuatro cámaras.",
-   "at": 24.842,
-   "dur": 4.415
+   "text": "Dice que la va a presentar mañana. Delante de todo el pueblo.",
+   "at": 27.169,
+   "dur": 3.258
   },
   {
-   "who": "Toño",
+   "who": "Dani",
    "mode": "shout",
-   "text": "¡¿Que nos ESPÍA a los NIÑOS?!",
-   "at": 30.137,
-   "dur": 1.6,
+   "text": "¡¿Que Ezequiel se CASA mañana?!",
+   "at": 31.307,
+   "dur": 1.526,
    "react": [
-    "Merche"
+    "Concha",
+    "Lourdes"
    ]
   },
   {
-   "who": "Abuela Fina",
+   "who": "Ezequiel",
    "mode": "normal",
-   "text": "Qué va. Graba a los equipos rivales. Todos los sábados, desde un coche.",
-   "at": 32.467,
-   "dur": 4.059
+   "text": "Qué casar. Matilde es mi calabaza. Ciento doce kilos. Mañana es el concurso.",
+   "at": 33.563,
+   "dur": 4.777
   },
   {
-   "who": "Abuela Fina",
+   "who": "Ezequiel",
    "mode": "normal",
-   "text": "Y el que conduce el coche es tu marido, Merche.",
-   "at": 37.256,
-   "dur": 2.675,
+   "text": "Duermo en el huerto para que nadie me la toque. Sobre todo tú, Lourdes.",
+   "at": 39.071,
+   "dur": 3.886,
    "react": [
-    "Merche",
-    "Toño"
+    "Lourdes"
    ]
   },
   {
-   "who": "Toño",
+   "who": "Concha",
    "mode": "normal",
-   "text": "Por eso los sábados sale a por pan y vuelve a las tres.",
-   "at": 40.661,
-   "dur": 2.944
-  },
-  {
-   "who": "Merche",
-   "mode": "normal",
-   "text": "Pues el sábado que viene, el pan lo compra el míster.",
-   "at": 44.335,
-   "dur": 2.773
+   "text": "Cuarenta años casada y mi marido no me ha cuidado así ni una noche.",
+   "at": 43.687,
+   "dur": 3.981
   }
  ],
  "outro": {
-  "text": "¿Tú qué harías: castigar al marido o fichar al míster?",
-  "at": 47.488
+  "text": "¿Tú también dormirías con tu calabaza la noche antes del concurso?",
+  "at": 48.047
  },
- "duration": 51.5,
- "group": "Padres Alevín B ⚽",
- "theme": "noche",
+ "duration": 52.83,
+ "group": "Huerto Urbano La Acequia 🥕",
+ "theme": "menta",
  "members": [
   {
-   "name": "Merche",
-   "color": "#e07a2d",
+   "name": "Concha",
+   "color": "#c2368f",
+   "voz": "abuela"
+  },
+  {
+   "name": "Dani",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Lourdes",
+   "color": "#1f8f6a",
    "voz": "mujer"
   },
   {
-   "name": "Toño",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Abuela Fina",
-   "color": "#c2368f",
-   "voz": "abuela"
+   "name": "Ezequiel",
+   "color": "#e07a2d",
+   "voz": "abuelo"
   }
  ]
 }
