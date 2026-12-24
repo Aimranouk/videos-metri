@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "«Esta noche me llevo al RUBIO»… dice la de los globos 🎈",
+  "mood": "noche",
+  "barrio": "el-mercadillo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Una frase en el mercadillo. Y a medianoche, media ciudad haciendo maletas."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... Asun, la de los globos, ha dicho: esta noche me llevo al Rubio.", "bubble": "¡AL RUBIO!", "react": ["lola"]},
+    {"who": "lola", "text": "¿El Rubio? ¿El marido de la churrera? ¿Ese Rubio?"},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... Asun se lleva esta noche al marido de la churrera.", "bubble": "¡SE LO LLEVA!", "react": ["mari"]},
+    {"who": "mari", "text": "Por eso él le compra un globo cada martes. Y no tiene niños."},
+    {"who": "paco", "text": "Y dicen que se van con la caja del mercadillo. Lejos."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que la de los globos se fuga con el churrero y la caja!!", "bubble": "¡SE FUGAN!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Medianoche. Asun recoge el puesto. Y se lleva a cuestas un león dorado gigante. De globo."},
+    {"who": "lola", "text": "El Rubio. El globo que nadie le compra desde hace tres años."},
+    {"who": "mari", "text": "Dice que le da pena dejarlo solo. Que duerme con él en el sofá."},
+    {"who": "paco", "text": "Pues la churrera ya le ha hecho las maletas al suyo. Por si acaso."}
+  ],
+  "outro": "¿Tú también habrías pensado mal de Asun?"
+}
