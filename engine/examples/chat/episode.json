@@ -1,5 +1,5 @@
 {
- "title": "El guía nos PIERDE cada domingo… siempre en el mismo BAR 🥾",
+ "title": "La que guarda el DÉCIMO de la peña deja el trabajo… HOY 🍀",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, 9:02. En el grupo de senderismo alguien suelta una bomba.",
+   "text": "Veinticuatro de diciembre, ocho y cuarto. En el grupo de la lotería del taller cae una bomba.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 4.949
   },
   {
-   "who": "Pili",
+   "who": "Sagrario",
    "mode": "normal",
-   "text": "Chicos, Félix nos pierde A PROPÓSITO. Ya van tres domingos.",
-   "at": 5.347,
-   "dur": 3.589
+   "text": "¿Sabéis que Paqui ha dejado el taller? Sin avisar a nadie.",
+   "at": 6.029,
+   "dur": 2.923
   },
   {
-   "who": "Nerea",
+   "who": "Iker",
    "mode": "normal",
-   "text": "¿A propósito? Si Félix es un sol...",
-   "at": 9.666,
-   "dur": 1.938
-  },
-  {
-   "who": "Pili",
-   "mode": "normal",
-   "text": "Siempre acabamos en el mismo bar. El de la carretera vieja.",
-   "at": 12.334,
-   "dur": 3.356,
+   "text": "¿Paqui? ¿La que guarda el décimo de la peña?",
+   "at": 9.682,
+   "dur": 2.127,
    "react": [
-    "Nerea"
+    "Sagrario"
    ]
   },
   {
-   "who": "Gonzalo",
+   "who": "Sagrario",
    "mode": "normal",
-   "text": "Y la camarera le pone la caña sin pedirla. Lo he visto.",
-   "at": 16.419,
-   "dur": 3.006
+   "text": "Esa. Y esta mañana la han visto comprándose un abrigo de pieles.",
+   "at": 12.539,
+   "dur": 3.327
+  },
+  {
+   "who": "Iker",
+   "mode": "normal",
+   "text": "Mi madre dice que ha vendido el piso. Y que se va a una isla.",
+   "at": 16.596,
+   "dur": 3.148
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las diez, el chisme ya tenía romance, bar y boda en mayo.",
-   "at": 19.605,
-   "dur": 3.243
+   "text": "A las nueve, el chisme ya tenía yate, isla y novio caribeño.",
+   "at": 19.924,
+   "dur": 3.456
   },
   {
-   "who": "Nerea",
+   "who": "Sagrario",
    "mode": "shout",
-   "text": "¡¡Félix y la camarera se fugan en el autobús de la excursión!!",
-   "at": 23.728,
-   "dur": 2.935,
+   "text": "¡¡Nos ha tocado el Gordo y se ha largado con el décimo!!",
+   "at": 24.26,
+   "dur": 2.731,
    "react": [
-    "Gonzalo",
-    "Pili"
+    "Iker"
    ]
   },
   {
-   "who": "Félix",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "Os leo. La camarera es mi hija. Y yo no me pierdo.",
-   "at": 27.393,
-   "dur": 3.095
+   "text": "Os leo. No ha tocado nada. Respirad.",
+   "at": 27.72,
+   "dur": 2.059
   },
   {
-   "who": "Félix",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Alguien gira las flechas del camino cada sábado. Lo he grabado.",
-   "at": 31.218,
-   "dur": 3.699
+   "text": "¿Entonces por qué te has ido del taller, Paqui?",
+   "at": 30.509,
+   "dur": 2.447
   },
   {
-   "who": "Félix",
+   "who": "Paqui",
    "mode": "normal",
-   "text": "Una señora con riñonera rosa. Pidiendo croquetas antes de que abran.",
-   "at": 35.647,
-   "dur": 4.373
+   "text": "Porque el décimo es del Niño. Sale el seis de enero.",
+   "at": 33.686,
+   "dur": 3.031
   },
   {
-   "who": "Pili",
+   "who": "Paqui",
+   "mode": "normal",
+   "text": "Y va a tocar. Lo sé. Así que he dimitido antes, para ir ganando tiempo.",
+   "at": 37.447,
+   "dur": 4.166,
+   "react": [
+    "Iker",
+    "Sagrario"
+   ]
+  },
+  {
+   "who": "Sagrario",
    "mode": "deleted",
-   "text": "Es que allí las croquetas son de jamón del bueno.",
-   "at": 40.75,
-   "dur": 2.726
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Pili, la riñonera rosa sale en tu foto de perfil.",
-   "at": 44.205,
-   "dur": 2.638
+   "text": "Pues yo acabo de dimitir también. Por si acaso.",
+   "at": 42.344,
+   "dur": 2.517
   }
  ],
  "outro": {
-  "text": "¿Tú también girarías las flechas por esas croquetas?",
-  "at": 47.223
+  "text": "¿Tú también dimitirías antes del sorteo?",
+  "at": 45.241
  },
- "duration": 51.2,
- "group": "Senderistas del Domingo 🥾",
- "theme": "menta",
+ "duration": 48.87,
+ "group": "Lotería del Taller 🍀",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Pili",
-   "color": "#d84315",
+   "name": "Sagrario",
+   "color": "#c2185b",
+   "voz": "mujer"
+  },
+  {
+   "name": "Iker",
+   "color": "#00838f",
+   "voz": "chico"
+  },
+  {
+   "name": "Paqui",
+   "color": "#ef6c00",
    "voz": "abuela"
-  },
-  {
-   "name": "Nerea",
-   "color": "#1565c0",
-   "voz": "chica"
-  },
-  {
-   "name": "Gonzalo",
-   "color": "#6a1b9a",
-   "voz": "hombre"
-  },
-  {
-   "name": "Félix",
-   "color": "#2e7d32",
-   "voz": "abuelo"
   }
  ]
 }
