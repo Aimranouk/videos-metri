@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La suegra va a ver un PISO cada sábado… enfrente de su NUERA 🏠",
+  "group": "Los Cuñis 🍷",
+  "theme": "chicle",
+  "members": [
+    {"name": "Vanesa", "color": "#e0457a", "voz": "chica"},
+    {"name": "Yolanda", "color": "#7a4fd6", "voz": "mujer"},
+    {"name": "Raúl", "color": "#1f8f6a", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Sábado, diez y doce de la mañana. En el grupo de los cuñados salta la alarma."},
+    {"who": "Vanesa", "text": "Chicos, la suegra ha ido OTRA VEZ a ver un piso. Ya van seis sábados."},
+    {"who": "Yolanda", "text": "¿Seis? Si no se levanta de la butaca ni para ir al médico."},
+    {"who": "Vanesa", "text": "Pues hoy iba con tacones. Y con la carpeta de las escrituras.", "react": ["Yolanda"]},
+    {"who": "Raúl", "text": "Yo sé cuál es. El bajo de enfrente de tu casa, Vanesa. Con ventana a tu salón."},
+    {"who": "Yolanda", "mode": "shout", "text": "¡¿Se muda ENFRENTE para VIGILARNOS?!", "react": ["Vanesa"]},
+    {"who": "Vanesa", "mode": "deleted", "text": "Pues yo me voy a Portugal. Con el niño y sin marido."},
+    {"who": "Raúl", "text": "Esperad, que me acaba de llamar. No es por vosotras."},
+    {"who": "Raúl", "text": "El piso es para ella sola. Deja al suegro. A los setenta y ocho.", "react": ["Vanesa", "Yolanda"]},
+    {"who": "Yolanda", "text": "¿Y el suegro? ¿Dónde va el pobre?"},
+    {"who": "Raúl", "text": "Dice que el lunes os lo trae. A vuestras casas. Por turnos."},
+    {"who": "Vanesa", "text": "Retiro lo de Portugal. Me mudo con la suegra."}
+  ],
+  "outro": "¿Tú qué preferirías: vivir con la suegra o con el suegro?"
+}
