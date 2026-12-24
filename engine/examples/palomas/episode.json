@@ -1,138 +1,145 @@
 {
- "title": "La vecina baja una CESTA con dinero cada mañana… ¿a quién paga? 🧺",
+ "title": "Tienda de campaña en la playa en NOCHEBUENA… y solo entran MARIDOS ⛺",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "mari",
-  "pepe"
+  "lola",
+  "paco",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la calle Mayor, una vecina paga a alguien en secreto. Cada mañana.",
+   "text": "Nochebuena en la playa. Hay una tienda de campaña en la arena… y no para de entrar gente.",
    "at": 0.35,
-   "dur": 3.707
+   "dur": 4.629
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari... la del cuarto baja una cesta a las ocho. Llena de monedas.",
-   "at": 4.587,
-   "dur": 3.142,
-   "to": "mari",
+   "text": "Paco… el marido del quinto se ha metido en la tienda. Con una copa.",
+   "at": 5.509,
+   "dur": 3.42,
+   "to": "paco",
    "bubble": {
-    "text": "¡MONEDAS!",
-    "over": "mari"
+    "text": "¡EN LA TIENDA!",
+    "over": "paco"
    },
    "react": [
-    "mari"
+    "paco"
    ]
   },
   {
-   "who": "mari",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Normal. Con la suegra en casa, yo también me bajaba a la playa.",
+   "at": 9.11,
+   "dur": 3.214
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Ya, pero detrás ha entrado el del octavo. Y el del tercero, con un jamón.",
+   "at": 12.504,
+   "dur": 3.715
+  },
+  {
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe, la del cuarto le paga a alguien. Todos los días, sin falta.",
-   "at": 8.259,
-   "dur": 3.187,
-   "to": "pepe",
+   "text": "Carmen, en esa tienda hay una fiesta secreta. Solo de maridos.",
+   "at": 16.749,
+   "dur": 3.282,
+   "to": "carmen",
    "bubble": {
-    "text": "¡A ALGUIEN!",
-    "over": "pepe"
+    "text": "¡FIESTA SECRETA!",
+    "over": "carmen"
    },
    "react": [
-    "pepe"
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Eso es un chantaje. Alguien sabe algo gordísimo de esa mujer.",
-   "at": 11.626,
-   "dur": 3.781,
+   "text": "¿Secreta? Eso es una secta. Seguro que adoran a una gaviota.",
+   "at": 20.21,
+   "dur": 3.466,
    "bubble": {
-    "text": "¡CHANTAJE!",
-    "over": "pepe"
+    "text": "¡UNA SECTA!",
+    "over": "carmen"
    },
    "react": [
-    "toni",
-    "mari"
+    "lola",
+    "paco"
    ]
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Pues mañana vigilamos desde el cable. Sin pestañear.",
-   "at": 15.587,
-   "dur": 2.859
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ocho en punto. Baja la cesta. Y alguien con plumas se lleva las monedas.",
-   "at": 18.626,
-   "dur": 3.947
+   "text": "Medianoche. Se abre la cremallera.",
+   "at": 23.857,
+   "dur": 1.98
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Es CARMEN!! ¡¡La lila del quinto le está cobrando a la vecina!!",
-   "at": 22.902,
-   "dur": 2.57,
+   "text": "¡¡Salen los once en pijama… y le cantan villancicos al mar!!",
+   "at": 26.166,
+   "dur": 3.194,
    "bubble": {
-    "text": "¡CARMEN!",
-    "over": "mari"
+    "text": "¡ONCE!",
+    "over": "carmen"
    },
    "react": [
-    "toni",
-    "pepe"
+    "lola",
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Me lo ha confesado. Es para no mancharle la ropa del tendedero.",
-   "at": 26.002,
-   "dur": 3.295,
-   "to": "pepe",
+   "text": "Me lo ha contado la del quinto. La tienda la han montado ellas.",
+   "at": 29.89,
+   "dur": 3.092,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SOBORNO!",
-    "over": "pepe"
+    "text": "¡ELLAS!",
+    "over": "carmen"
    },
    "react": [
-    "pepe",
-    "mari"
+    "carmen",
+    "paco"
    ]
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Le cobra por no mancharla? ¿Y nosotros manchando gratis todo este tiempo?",
-   "at": 29.477,
-   "dur": 3.791
+   "text": "¿Las mujeres? ¿Y para qué quieren a los maridos en la arena?",
+   "at": 33.162,
+   "dur": 2.751
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Yo ya he empezado. Me pongo encima de las sábanas y espero.",
-   "at": 33.448,
-   "dur": 3.287
+   "text": "Para cenar tranquilas. Les dijeron que dentro había jamón gratis.",
+   "at": 36.093,
+   "dur": 3.408
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "La del sexto ya me paga dos euros. Y me ha pedido factura.",
-   "at": 36.915,
-   "dur": 3.339
+   "text": "Pues ya te he reservado una tienda, Paco. Para Nochevieja.",
+   "at": 39.681,
+   "dur": 3.212
   }
  ],
  "outro": {
-  "text": "¿Tú pagarías a las palomas del barrio?",
-  "at": 40.634
+  "text": "¿Tú meterías a alguien en la tienda?",
+  "at": 43.273
  },
- "duration": 44.01
+ "duration": 46.48
 }
