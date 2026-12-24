@@ -1,5 +1,5 @@
 {
- "title": "La suegra va a ver un PISO cada sábado… enfrente de su NUERA 🏠",
+ "title": "El míster ADIVINA cada gol… y tiene 4 cámaras en casa ⚽",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sábado, diez y doce de la mañana. En el grupo de los cuñados salta la alarma.",
+   "text": "Domingo, once de la noche. El grupo de padres del alevín echa humo.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 3.605
   },
   {
-   "who": "Vanesa",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Chicos, la suegra ha ido OTRA VEZ a ver un piso. Ya van seis sábados.",
-   "at": 5.325,
-   "dur": 4.001
+   "text": "¿Nadie ha visto que el míster nuevo da la charla con los ojos cerrados?",
+   "at": 4.685,
+   "dur": 3.602
   },
   {
-   "who": "Yolanda",
+   "who": "Toño",
    "mode": "normal",
-   "text": "¿Seis? Si no se levanta de la butaca ni para ir al médico.",
-   "at": 10.056,
-   "dur": 2.878
+   "text": "Y ganamos siempre. Seis partidos, seis goleadas.",
+   "at": 9.017,
+   "dur": 2.773
   },
   {
-   "who": "Vanesa",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Pues hoy iba con tacones. Y con la carpeta de las escrituras.",
-   "at": 13.664,
-   "dur": 3.185,
+   "text": "Hoy ha dicho: el siete marca en el minuto doce. Y marcó en el doce.",
+   "at": 12.521,
+   "dur": 3.477,
    "react": [
-    "Yolanda"
+    "Toño"
    ]
   },
   {
-   "who": "Raúl",
+   "who": "Abuela Fina",
    "mode": "normal",
-   "text": "Yo sé cuál es. El bajo de enfrente de tu casa, Vanesa. Con ventana a tu salón.",
-   "at": 17.579,
-   "dur": 4.373
+   "text": "Eso es de vidente. Mi prima Asun lo hacía con la lotería.",
+   "at": 16.728,
+   "dur": 3.353
   },
   {
-   "who": "Yolanda",
-   "mode": "shout",
-   "text": "¡¿Se muda ENFRENTE para VIGILARNOS?!",
-   "at": 22.832,
-   "dur": 1.813,
-   "react": [
-    "Vanesa"
-   ]
-  },
-  {
-   "who": "Vanesa",
+   "who": "Toño",
    "mode": "deleted",
-   "text": "Pues yo me voy a Portugal. Con el niño y sin marido.",
-   "at": 25.376,
-   "dur": 2.665
+   "text": "Pues le pido los números del Gordo y nos jubilamos todos.",
+   "at": 20.81,
+   "dur": 3.301
   },
   {
-   "who": "Raúl",
+   "who": "Abuela Fina",
    "mode": "normal",
-   "text": "Esperad, que me acaba de llamar. No es por vosotras.",
-   "at": 28.77,
-   "dur": 2.854
+   "text": "Le he llevado croquetas a casa. Tiene una pantalla enorme y cuatro cámaras.",
+   "at": 24.842,
+   "dur": 4.415
   },
   {
-   "who": "Raúl",
-   "mode": "normal",
-   "text": "El piso es para ella sola. Deja al suegro. A los setenta y ocho.",
-   "at": 32.354,
-   "dur": 3.577,
+   "who": "Toño",
+   "mode": "shout",
+   "text": "¡¿Que nos ESPÍA a los NIÑOS?!",
+   "at": 30.137,
+   "dur": 1.6,
    "react": [
-    "Vanesa",
-    "Yolanda"
+    "Merche"
    ]
   },
   {
-   "who": "Yolanda",
+   "who": "Abuela Fina",
    "mode": "normal",
-   "text": "¿Y el suegro? ¿Dónde va el pobre?",
-   "at": 36.66,
-   "dur": 1.643
+   "text": "Qué va. Graba a los equipos rivales. Todos los sábados, desde un coche.",
+   "at": 32.467,
+   "dur": 4.059
   },
   {
-   "who": "Raúl",
+   "who": "Abuela Fina",
    "mode": "normal",
-   "text": "Dice que el lunes os lo trae. A vuestras casas. Por turnos.",
-   "at": 39.033,
-   "dur": 3.276
+   "text": "Y el que conduce el coche es tu marido, Merche.",
+   "at": 37.256,
+   "dur": 2.675,
+   "react": [
+    "Merche",
+    "Toño"
+   ]
   },
   {
-   "who": "Vanesa",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Retiro lo de Portugal. Me mudo con la suegra.",
-   "at": 43.039,
-   "dur": 2.398
+   "text": "Por eso los sábados sale a por pan y vuelve a las tres.",
+   "at": 40.661,
+   "dur": 2.944
+  },
+  {
+   "who": "Merche",
+   "mode": "normal",
+   "text": "Pues el sábado que viene, el pan lo compra el míster.",
+   "at": 44.335,
+   "dur": 2.773
   }
  ],
  "outro": {
-  "text": "¿Tú qué preferirías: vivir con la suegra o con el suegro?",
-  "at": 45.817
+  "text": "¿Tú qué harías: castigar al marido o fichar al míster?",
+  "at": 47.488
  },
- "duration": 50.05,
- "group": "Los Cuñis 🍷",
- "theme": "chicle",
+ "duration": 51.5,
+ "group": "Padres Alevín B ⚽",
+ "theme": "noche",
  "members": [
   {
-   "name": "Vanesa",
-   "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Yolanda",
-   "color": "#7a4fd6",
+   "name": "Merche",
+   "color": "#e07a2d",
    "voz": "mujer"
   },
   {
-   "name": "Raúl",
-   "color": "#1f8f6a",
+   "name": "Toño",
+   "color": "#2d7be0",
    "voz": "hombre"
+  },
+  {
+   "name": "Abuela Fina",
+   "color": "#c2368f",
+   "voz": "abuela"
   }
  ]
 }
