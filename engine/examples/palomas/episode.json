@@ -1,160 +1,149 @@
 {
- "title": "Lleva TRES semanas hablando con la fuente… y hoy lo suelta ⛲",
+ "title": "Empuja un columpio VACÍO cada tarde… y de noche SE MUEVE 🌙",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "rosi",
-  "pepe",
-  "mari"
+  "paco",
+  "toni",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un hombre lleva tres semanas hablando solo en la fuente del pueblo. Hoy, las palomas investigan.",
+   "text": "Las madres del parque lo vieron todas: el abuelo empuja un columpio vacío.",
    "at": 0.35,
-   "dur": 5.158
+   "dur": 4.112
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pepe, apunta. Don Celestino. Cada tarde a las siete, hablando con la fuente.",
-   "at": 5.688,
-   "dur": 4.388,
-   "to": "pepe",
+   "text": "Toni, el abuelo Fulgencio. Cada tarde. Empujando un columpio sin nadie.",
+   "at": 4.642,
+   "dur": 3.884,
+   "to": "toni",
    "bubble": {
-    "text": "CASO ABIERTO",
-    "over": "pepe"
+    "text": "¡SIN NADIE!",
+    "over": "toni"
    },
    "react": [
-    "pepe"
+    "toni"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Ensaya algo. Se toca la boina y suspira: ya no puedo más.",
-   "at": 10.256,
-   "dur": 3.433,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡NO PUEDE MÁS!",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "mari",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Rosi... ayer le vi comprar flores. Y una colonia carísima.",
-   "at": 14.219,
-   "dur": 2.857,
-   "to": "rosi",
+   "text": "Carmen... y le habla. Le dice: más alto, campeón.",
+   "at": 9.056,
+   "dur": 2.467,
+   "to": "carmen",
    "bubble": {
-    "text": "¡COLONIA!",
-    "over": "rosi"
+    "text": "¿CAMPEÓN?",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Flores, colonia y discurso ensayado. Eso es una declaración de amor.",
-   "at": 17.256,
-   "dur": 3.964,
+   "text": "Eso es un nieto invisible. O peor. Un nieto fantasma.",
+   "at": 11.703,
+   "dur": 3.192,
+   "to": "paco",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "rosi"
+    "text": "¡FANTASMA!",
+    "over": "paco"
    },
    "react": [
-    "mari",
-    "pepe"
+    "paco",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En un cuarto de hora, medio pueblo sabía que Celestino se declaraba en las fiestas.",
-   "at": 21.4,
-   "dur": 4.288
+   "text": "En una hora, las madres del parque no dejaban a los niños acercarse al columpio.",
+   "at": 15.075,
+   "dur": 4.475
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Se va a declarar a la Purita del estanco delante de todo el pueblo!!",
-   "at": 26.018,
-   "dur": 3.376,
+   "text": "¡¡Y por la noche el columpio se mueve SOLO!!",
+   "at": 19.88,
+   "dur": 2.02,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "pepe"
+    "text": "¡SE MUEVE!",
+    "over": "toni"
    },
    "react": [
-    "rosi",
-    "mari"
+    "paco",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa tarde, Celestino llegó a la fuente con las flores. Miró hacia arriba. Y habló.",
-   "at": 29.574,
-   "dur": 4.32
+   "text": "Esa noche, las tres palomas fueron a vigilar. Y allí estaba Fulgencio. Sentado en el columpio.",
+   "at": 22.08,
+   "dur": 5.227
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Palomas, os lo pido por favor. En la boina nueva, no. Os he traído flores.",
-   "at": 34.074,
-   "dur": 4.053
+   "text": "Vale, lo confieso. De crío nunca tuve columpio. Por la tarde lo pruebo. Y de noche, me toca a mí.",
+   "at": 27.486,
+   "dur": 5.099
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿A nosotras? ¿Tres semanas ensayando para nosotras?",
-   "at": 38.308,
-   "dur": 2.469,
+   "text": "¿Ochenta y dos años y entrenando en el columpio?",
+   "at": 32.765,
+   "dur": 2.592,
    "bubble": {
-    "text": "¿A NOSOTRAS?",
-    "over": "mari"
+    "text": "¡82 AÑOS!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "pepe"
+    "toni"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Caso cerrado. La colonia era para la boina. Por nuestra culpa.",
-   "at": 40.957,
-   "dur": 3.383,
+   "text": "Pues el campeón era él. Venga, Fulgencio, más alto.",
+   "at": 35.537,
+   "dur": 3.189,
    "bubble": {
-    "text": "CASO CERRADO",
-    "over": "rosi"
+    "text": "¡MÁS ALTO!",
+    "over": "carmen"
    }
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues que se compre un paraguas. Las flores, me las quedo.",
-   "at": 44.52,
-   "dur": 2.932,
+   "text": "Mañana, el tobogán. Y que no se entere su mujer.",
+   "at": 38.906,
+   "dur": 2.722,
    "bubble": {
-    "text": "¡PARAGUAS!",
-    "over": "pepe"
+    "text": "¡TOBOGÁN!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "paco",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú le harías caso a Don Celestino?",
-  "at": 47.832
+  "text": "¿Tú también te subirías al columpio de noche?",
+  "at": 42.008
  },
- "duration": 51.1
+ "duration": 45.7
 }
