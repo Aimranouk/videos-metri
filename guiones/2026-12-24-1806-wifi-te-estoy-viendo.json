@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La wifi nueva se llama «TE ESTOY VIENDO»… y cambia de nombre 📶",
+  "group": "Vecinos Calle Almendro 14 🌳",
+  "theme": "cielo",
+  "members": [
+    {"name": "Begoña", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Javi", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Puri", "color": "#7a4fd6", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, once y media de la noche. Aparece una wifi nueva en todo el edificio."},
+    {"who": "Begoña", "text": "¿Habéis visto la red nueva? Se llama: TE ESTOY VIENDO."},
+    {"who": "Javi", "text": "Yo la pillo con cuatro rayas. Hasta en el ascensor."},
+    {"who": "Puri", "text": "Es el nuevo del quinto. Tiene prismáticos. Lo he visto en el balcón."},
+    {"who": "Javi", "text": "Acaba de cambiar de nombre. Ahora pone: BEGOÑA, ESA BATA.", "react": ["Begoña"]},
+    {"who": "Begoña", "mode": "shout", "text": "¡¿Cómo sabe el COLOR de mi BATA?!", "react": ["Puri", "Javi"]},
+    {"who": "Puri", "text": "He subido al quinto con un bizcocho. Los prismáticos son para los pájaros."},
+    {"who": "Puri", "mode": "deleted", "text": "Y es viudo. Y guapísimo. Me quedo a cenar."},
+    {"who": "Javi", "text": "Otra vez. Ahora pone: BEGOÑA, PERDÓNAME. LO DEL MANDO FUE SIN QUERER."},
+    {"who": "Begoña", "text": "Es Ramón. Mi marido. Lleva tres días sin hablarme. Desde el sofá.", "react": ["Javi"]},
+    {"who": "Javi", "text": "Y ahora pone: Y BAJA TÚ LA BASURA."},
+    {"who": "Begoña", "text": "La wifi ya tiene contraseña. Y Ramón duerme en el ascensor."}
+  ],
+  "outro": "¿Tú perdonarías a Ramón?"
+}
