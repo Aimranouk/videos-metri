@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Alguien MUERDE los tuppers de la oficina… y acaba LLORANDO 🌶️",
+  "group": "Oficina 2ª planta 📎",
+  "theme": "cielo",
+  "members": [
+    {"name": "Rocío", "color": "#e64a19", "voz": "chica"},
+    {"name": "Álvaro", "color": "#1565c0", "voz": "chico"},
+    {"name": "Puri", "color": "#00897b", "voz": "mujer"},
+    {"name": "Don Anselmo", "color": "#6d4c41", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 9:02. En la oficina alguien muerde los tuppers ajenos. Cada día."},
+    {"who": "Rocío", "text": "¿Quién se ha comido MEDIA tortilla de mi tupper? ¡Y lo ha vuelto a tapar!"},
+    {"who": "Álvaro", "text": "A mí me falta una albóndiga. Una sola. Eso es un profesional."},
+    {"who": "Puri", "text": "Y en mi flan hay un mordisco. Con la forma de los dientes.", "react": ["Rocío"]},
+    {"who": "Rocío", "text": "Plan: mañana todos traemos guindilla. El que llore, es el culpable."},
+    {"who": "narrador", "text": "Al día siguiente, a la hora del café…"},
+    {"who": "Álvaro", "mode": "shout", "text": "¡¡Se oye a alguien LLORANDO en el despacho del jefe!!", "react": ["Rocío", "Puri"]},
+    {"who": "Puri", "text": "Don Anselmo, abra. Le vemos la lengua fuera por la cristalera."},
+    {"who": "Don Anselmo", "text": "No robaba, probaba. El que mejor cocine organiza la cena de empresa."},
+    {"who": "Rocío", "mode": "deleted", "text": "Pues yo le eché el bote entero de guindilla. Por si acaso."},
+    {"who": "Álvaro", "text": "Rocío, que lo hemos leído todos."},
+    {"who": "Don Anselmo", "text": "Enhorabuena, Rocío. Organizas tú la cena. Menú: todo menos guindilla."}
+  ],
+  "outro": "¿Qué habrías puesto tú en el tupper para pillar al ladrón?"
+}
