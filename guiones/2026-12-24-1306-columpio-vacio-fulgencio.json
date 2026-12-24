@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Empuja un columpio VACÍO cada tarde… y de noche SE MUEVE 🌙",
+  "mood": "noche",
+  "barrio": "parque-infantil",
+  "cast": ["paco", "toni", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Las madres del parque lo vieron todas: el abuelo empuja un columpio vacío."},
+    {"who": "paco", "to": "toni", "text": "Toni, el abuelo Fulgencio. Cada tarde. Empujando un columpio sin nadie.", "bubble": "¡SIN NADIE!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... y le habla. Le dice: más alto, campeón.", "bubble": "¿CAMPEÓN?", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Eso es un nieto invisible. O peor. Un nieto fantasma.", "bubble": "¡FANTASMA!", "react": ["paco", "toni"]},
+    {"who": "narrador", "text": "En una hora, las madres del parque no dejaban a los niños acercarse al columpio."},
+    {"who": "toni", "mode": "shout", "text": "¡¡Y por la noche el columpio se mueve SOLO!!", "bubble": "¡SE MUEVE!", "react": ["paco", "carmen"]},
+    {"who": "narrador", "text": "Esa noche, las tres palomas fueron a vigilar. Y allí estaba Fulgencio. Sentado en el columpio."},
+    {"who": "narrador", "text": "Vale, lo confieso. De crío nunca tuve columpio. Por la tarde lo pruebo. Y de noche, me toca a mí."},
+    {"who": "paco", "text": "¿Ochenta y dos años y entrenando en el columpio?", "bubble": "¡82 AÑOS!", "react": ["toni"]},
+    {"who": "carmen", "text": "Pues el campeón era él. Venga, Fulgencio, más alto.", "bubble": "¡MÁS ALTO!"},
+    {"who": "toni", "text": "Mañana, el tobogán. Y que no se entere su mujer.", "bubble": "¡TOBOGÁN!", "react": ["paco", "carmen"]}
+  ],
+  "outro": "¿Tú también te subirías al columpio de noche?"
+}
