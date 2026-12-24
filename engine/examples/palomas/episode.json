@@ -1,129 +1,129 @@
 {
- "title": "La de la lonja SUBASTA a Manolo… su marido, al peso 🐟",
+ "title": "Deja LANGOSTINOS en la barandilla cada Nochebuena… ¿para quién? 🦐",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "carmen"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la lonja se subasta de todo. Pero lo de esta mañana no tiene nombre.",
+   "text": "Cada Nochebuena, a las once, alguien deja langostinos en la barandilla del paseo.",
    "at": 0.35,
-   "dur": 3.84
+   "dur": 4.425
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... la Reme, la subastadora, ha dicho: mañana subasto a Manolo.",
-   "at": 4.72,
-   "dur": 3.358,
-   "to": "rosi",
+   "text": "Mari... este año lo he pillado. Es don Eusebio, el del quinto.",
+   "at": 5.305,
+   "dur": 2.995,
+   "to": "mari",
    "bubble": {
-    "text": "¡A MANOLO!",
-    "over": "rosi"
+    "text": "¡EUSEBIO!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Manolo? ¿Su marido? ¿El que no se levanta del sofá?",
-   "at": 8.258,
-   "dur": 2.691,
-   "to": "toni"
+   "text": "¿Eusebio? ¿El que no saluda ni al cartero?",
+   "at": 8.479,
+   "dur": 1.909,
+   "to": "lola"
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Lleva un mes diciendo que está harta. Que no pesca ni un resfriado.",
-   "at": 11.13,
-   "dur": 3.634
+   "text": "Lo he seguido. Deja el plato, mira al mar y se esconde detrás de la farola.",
+   "at": 10.568,
+   "dur": 3.769
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Y anoche lo subió a la báscula del pescado. Ochenta y dos kilos.",
-   "at": 15.294,
-   "dur": 3.431,
-   "to": "carmen",
+   "text": "Y habla solo. Dice: esta noche vuelves conmigo, bonita.",
+   "at": 14.867,
+   "dur": 3.022,
+   "to": "paco",
    "bubble": {
-    "text": "¡82 KILOS!",
-    "over": "carmen"
+    "text": "¡BONITA!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que la Reme subasta a su marido al peso!!",
-   "at": 19.054,
-   "dur": 2.263,
+   "text": "¡¡Que Eusebio tiene una novia en el mar!!",
+   "at": 18.218,
+   "dur": 1.758,
    "bubble": {
-    "text": "¡AL PESO!",
-    "over": "carmen"
+    "text": "¡UNA SIRENA!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "lola",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Siete de la mañana. Suena la campana. En la mesa, un pez espada enorme.",
-   "at": 21.497,
-   "dur": 3.819
+   "text": "Once y cuarto. Baja una gaviota enorme. Eusebio salta como un gato.",
+   "at": 20.156,
+   "dur": 3.691
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Manolo es el pez espada. Lo pescó él. Su primera captura en veinte años.",
-   "at": 25.495,
-   "dur": 4.06
+   "text": "¡La ha cazado! Y la gaviota lleva algo peludo en el pico.",
+   "at": 24.027,
+   "dur": 2.873
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y Manolo ha pujado por su propio pez. Y lo ha ganado.",
-   "at": 29.736,
-   "dur": 2.714
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Cuatrocientos euros. Pagados con la tarjeta de la Reme.",
-   "at": 32.629,
-   "dur": 3.085,
+   "text": "Su peluquín. Se lo robó en este paseo hace quince años.",
+   "at": 27.079,
+   "dur": 2.873,
    "bubble": {
-    "text": "¡CON SU TARJETA!",
-    "over": "carmen"
+    "text": "¡EL PELUQUÍN!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Ahora sí que lo subasta. Y yo pujo por el sofá.",
-   "at": 35.894,
-   "dur": 2.467
+   "text": "Quince Nochebuenas de langostinos para recuperar el pelo.",
+   "at": 30.133,
+   "dur": 2.708
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y ahora saluda a todo el mundo. Para que le veamos el flequillo.",
+   "at": 33.02,
+   "dur": 3.261
   }
  ],
  "outro": {
-  "text": "¿Tú cuánto pagarías por Manolo?",
-  "at": 38.741
+  "text": "¿Tú cuántos langostinos darías por tu peluquín?",
+  "at": 36.662
  },
- "duration": 41.82
+ "duration": 40.46
 }
