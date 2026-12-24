@@ -1,145 +1,151 @@
 {
- "title": "Tienda de campaña en la playa en NOCHEBUENA… y solo entran MARIDOS ⛺",
+ "title": "El farero hace SEÑALES a un barco cada noche… y el barco CONTESTA 🚢",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "paco",
-  "carmen"
+  "toni",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nochebuena en la playa. Hay una tienda de campaña en la arena… y no para de entrar gente.",
+   "text": "Este chisme salió del faro a las ocho. Al puerto llegó irreconocible.",
    "at": 0.35,
-   "dur": 4.629
+   "dur": 3.904
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco… el marido del quinto se ha metido en la tienda. Con una copa.",
-   "at": 5.509,
+   "text": "Rosi, el farero ha puesto bombilla nueva. Y ya no gira.",
+   "at": 4.784,
+   "dur": 2.828,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡NO GIRA!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Pepe... dicen que el farero se ha quedado quieto. Por amor.",
+   "at": 8.142,
+   "dur": 2.788,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡POR AMOR!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Amor? Si cada noche le hace tres destellos a un barco.",
+   "at": 11.11,
+   "dur": 3.015,
+   "to": "toni",
+   "bubble": {
+    "text": "¡SEÑALES!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Y el barco le contesta con la bocina. Dos pitidos. Eso es un sí.",
+   "at": 14.305,
+   "dur": 3.485,
+   "bubble": {
+    "text": "¡UN SÍ!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni",
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡El farero se fuga en ese barco y deja el faro a las gaviotas!!",
+   "at": 18.12,
    "dur": 3.42,
-   "to": "paco",
    "bubble": {
-    "text": "¡EN LA TIENDA!",
-    "over": "paco"
+    "text": "¡SE FUGA!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Normal. Con la suegra en casa, yo también me bajaba a la playa.",
-   "at": 9.11,
-   "dur": 3.214
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Ya, pero detrás ha entrado el del octavo. Y el del tercero, con un jamón.",
-   "at": 12.504,
-   "dur": 3.715
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Carmen, en esa tienda hay una fiesta secreta. Solo de maridos.",
-   "at": 16.749,
-   "dur": 3.282,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡FIESTA SECRETA!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Secreta? Eso es una secta. Seguro que adoran a una gaviota.",
-   "at": 20.21,
-   "dur": 3.466,
-   "bubble": {
-    "text": "¡UNA SECTA!",
-    "over": "carmen"
-   },
-   "react": [
-    "lola",
-    "paco"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. Se abre la cremallera.",
-   "at": 23.857,
-   "dur": 1.98
+   "text": "Al mediodía, el farero bajó al muelle. Y el capitán le estaba esperando.",
+   "at": 21.72,
+   "dur": 3.819
   },
   {
-   "who": "carmen",
-   "mode": "shout",
-   "text": "¡¡Salen los once en pijama… y le cantan villancicos al mar!!",
-   "at": 26.166,
-   "dur": 3.194,
+   "who": "toni",
+   "mode": "normal",
+   "text": "No era amor. El capitán pita porque la bombilla nueva no le deja dormir.",
+   "at": 25.719,
+   "dur": 3.794,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ONCE!",
-    "over": "carmen"
+    "text": "¡NI AMOR!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "paco"
+    "rosi",
+    "pepe"
    ]
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Me lo ha contado la del quinto. La tienda la han montado ellas.",
-   "at": 29.89,
-   "dur": 3.092,
-   "to": "carmen",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¿Y los tres destellos de cada noche?",
+   "at": 29.693,
+   "dur": 1.984,
+   "to": "pepe"
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Era el farero pidiendo perdón. Tres veces, que es muy educado.",
+   "at": 31.857,
+   "dur": 3.487
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Yo solo digo que desde la bombilla nueva me pongo moreno de noche.",
+   "at": 35.524,
+   "dur": 3.513,
    "bubble": {
-    "text": "¡ELLAS!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen",
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Las mujeres? ¿Y para qué quieren a los maridos en la arena?",
-   "at": 33.162,
-   "dur": 2.751
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Para cenar tranquilas. Les dijeron que dentro había jamón gratis.",
-   "at": 36.093,
-   "dur": 3.408
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pues ya te he reservado una tienda, Paco. Para Nochevieja.",
-   "at": 39.681,
-   "dur": 3.212
+    "text": "¡MORENO!",
+    "over": "toni"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú meterías a alguien en la tienda?",
-  "at": 43.273
+  "text": "¿Qué crees que le dijo el capitán al farero?",
+  "at": 39.417
  },
- "duration": 46.48
+ "duration": 43.05
 }
