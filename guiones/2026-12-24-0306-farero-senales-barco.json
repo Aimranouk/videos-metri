@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El farero hace SEÑALES a un barco cada noche… y el barco CONTESTA 🚢",
+  "mood": "manana",
+  "barrio": "el-faro",
+  "cast": ["toni", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme salió del faro a las ocho. Al puerto llegó irreconocible."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi, el farero ha puesto bombilla nueva. Y ya no gira.", "bubble": "¡NO GIRA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... dicen que el farero se ha quedado quieto. Por amor.", "bubble": "¡POR AMOR!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "text": "¿Amor? Si cada noche le hace tres destellos a un barco.", "bubble": "¡SEÑALES!", "react": ["toni"]},
+    {"who": "rosi", "text": "Y el barco le contesta con la bocina. Dos pitidos. Eso es un sí.", "bubble": "¡UN SÍ!", "react": ["toni", "pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡El farero se fuga en ese barco y deja el faro a las gaviotas!!", "bubble": "¡SE FUGA!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Al mediodía, el farero bajó al muelle. Y el capitán le estaba esperando."},
+    {"who": "toni", "to": "rosi", "text": "No era amor. El capitán pita porque la bombilla nueva no le deja dormir.", "bubble": "¡NI AMOR!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "to": "pepe", "text": "¿Y los tres destellos de cada noche?"},
+    {"who": "pepe", "text": "Era el farero pidiendo perdón. Tres veces, que es muy educado."},
+    {"who": "toni", "text": "Yo solo digo que desde la bombilla nueva me pongo moreno de noche.", "bubble": "¡MORENO!"}
+  ],
+  "outro": "¿Qué crees que le dijo el capitán al farero?"
+}
