@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Tiende la MISMA camisa de hombre cada mañana… y vive SOLA 👔",
+  "mood": "manana",
+  "barrio": "el-cuarto",
+  "cast": ["lola", "paco", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el edificio entendía la camisa del cuarto. Hasta esta mañana."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... la del cuarto tiende una camisa de hombre. Y vive sola.", "bubble": "¡VIVE SOLA!", "react": ["paco"]},
+    {"who": "paco", "to": "toni", "text": "Será de un novio secreto. De los que se van antes de que amanezca.", "bubble": "¿NOVIO?"},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Qué novio. Es la misma camisa. Todos los días. Y ya está seca.", "bubble": "¡LA MISMA!", "react": ["lola"]},
+    {"who": "lola", "text": "Lo he investigado. Por la noche la mete en casa... y le da las buenas noches."},
+    {"who": "paco", "to": "lola", "text": "¿Le habla a una camisa? ¿Y la camisa qué le dice?", "bubble": "¿LE HABLA?"},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que tiene nombre!! ¡¡Se llama Anselmo y le plancha el cuello!!", "bubble": "¡¡ANSELMO!!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Entonces la del tercero se asoma. Y lo cuenta todo."},
+    {"who": "lola", "to": "paco", "text": "Anselmo no es un novio, Paco. Es un espantapalomas.", "bubble": "¡ESPANTA... QUÉ!", "react": ["paco", "toni"]},
+    {"who": "paco", "text": "¿Para espantar a quién? Si aquí solo venimos nosotras."},
+    {"who": "toni", "to": "paco", "text": "Por eso, Paco. Por eso."},
+    {"who": "lola", "mode": "whisper", "text": "Pues desde que llegó Anselmo, yo duermo en su bolsillo. Calentita.", "react": ["paco", "toni"]}
+  ],
+  "outro": "¿Tú también le darías las buenas noches a Anselmo?"
+}
