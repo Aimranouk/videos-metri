@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Deja LANGOSTINOS en la barandilla cada Nochebuena… ¿para quién? 🦐",
+  "mood": "noche",
+  "barrio": "paseo-maritimo",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada Nochebuena, a las once, alguien deja langostinos en la barandilla del paseo."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... este año lo he pillado. Es don Eusebio, el del quinto.", "bubble": "¡EUSEBIO!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "¿Eusebio? ¿El que no saluda ni al cartero?"},
+    {"who": "paco", "text": "Lo he seguido. Deja el plato, mira al mar y se esconde detrás de la farola."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Y habla solo. Dice: esta noche vuelves conmigo, bonita.", "bubble": "¡BONITA!", "react": ["paco"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que Eusebio tiene una novia en el mar!!", "bubble": "¡UNA SIRENA!", "react": ["lola", "paco"]},
+    {"who": "narrador", "text": "Once y cuarto. Baja una gaviota enorme. Eusebio salta como un gato."},
+    {"who": "paco", "text": "¡La ha cazado! Y la gaviota lleva algo peludo en el pico."},
+    {"who": "lola", "text": "Su peluquín. Se lo robó en este paseo hace quince años.", "bubble": "¡EL PELUQUÍN!", "react": ["mari"]},
+    {"who": "mari", "text": "Quince Nochebuenas de langostinos para recuperar el pelo."},
+    {"who": "paco", "text": "Y ahora saluda a todo el mundo. Para que le veamos el flequillo."}
+  ],
+  "outro": "¿Tú cuántos langostinos darías por tu peluquín?"
+}
