@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El del chiringuito ENTIERRA una caja en la arena… de noche ⛱️",
+  "mood": "noche",
+  "barrio": "el-chiringuito",
+  "cast": ["rosi", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Rosi lleva tres noches sin dormir. Esta noche, en el chiringuito, por fin lo suelta."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe... he visto al del chiringuito enterrar algo en la arena.", "bubble": "¡ENTERRAR!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "text": "¿En diciembre? Si tiene el chiringuito cerrado desde septiembre."},
+    {"who": "carmen", "text": "Será la caja del verano. Y no la ha declarado.", "bubble": "¡HACIENDA!"},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Era una caja larga, Carmen. Larga como un señor.", "react": ["carmen", "pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Ha enterrado al socio!! ¡¡Por eso este verano no vino!!", "bubble": "¡¡EL SOCIO!!", "react": ["rosi", "carmen"]},
+    {"who": "narrador", "text": "Medianoche. Vuelve el chiringuitero con una pala. Y cava."},
+    {"who": "carmen", "text": "Saca la caja... y dentro hay una sombrilla. Y un flotador de pato.", "bubble": "¿UN PATO?"},
+    {"who": "pepe", "text": "Me lo ha dicho él. Así no paga trastero en invierno."},
+    {"who": "rosi", "to": "pepe", "text": "¿Y el socio?"},
+    {"who": "carmen", "text": "En una playa de Canarias. Con la caja del verano.", "bubble": "¡FUGADO!"},
+    {"who": "rosi", "mode": "whisper", "text": "Pues ya que confesamos... yo también enterré algo ahí. Las gafas de Toni.", "react": ["pepe", "carmen"]}
+  ],
+  "outro": "¿Qué habrías pensado tú que había en la caja?"
+}
