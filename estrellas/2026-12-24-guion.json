@@ -1,0 +1,29 @@
+{
+ "title": "¡El polvorón lleva 7 Navidades en la bandeja y nadie se lo come!",
+ "slug": "bandeja",
+ "voces": {
+  "peli": "chica",
+  "duro": "abuelo",
+  "yema": "abuela",
+  "polvo": "hombre",
+  "cunado": "chico"
+ },
+ "start": 0.1,
+ "cola": 1.4,
+ "lines": [
+  {"who": "peli", "mode": "shout", "text": "¡¡Ese polvorón lleva SIETE Navidades en la bandeja… y nadie se lo come!!", "gap": 0.12},
+  {"who": "narrador", "text": "Nochebuena. En la bandeja de los dulces, nadie duerme.", "gap": 0.12},
+  {"who": "duro", "text": "Siete. Yo lo vi en la de dos mil diecinueve. Con el mismo papelito.", "gap": 0.12},
+  {"who": "yema", "mode": "whisper", "text": "Dicen que caducó antes de que existieran los patinetes.", "gap": 0.12},
+  {"who": "peli", "text": "¡Y cada año la abuela lo ofrece y todos dicen: uy, no, que me ahogo!", "gap": 0.12},
+  {"who": "duro", "mode": "shout", "text": "¡Ese tiene un pacto con la abuela, os lo digo yo!", "gap": 0.3},
+  {"who": "polvo", "text": "Callaos. ¿Queréis saber por qué no me come nadie?", "gap": 0.2},
+  {"who": "polvo", "mode": "whisper", "text": "Porque no se puede.", "gap": 0.35},
+  {"who": "narrador", "text": "Y se quitó el papelito.", "gap": 0.3},
+  {"who": "yema", "mode": "shout", "text": "¡¡Es de escayola!!", "gap": 0.15},
+  {"who": "polvo", "text": "Soy del belén de la abuela. Hacía de piedra en el río. Me ascendieron.", "gap": 0.35},
+  {"who": "cunado", "text": "¡Bah! Pues este año me lo como yo.", "gap": 0.25},
+  {"who": "narrador", "text": "Crac. El cuñado cenó sopa.", "gap": 0.3},
+  {"who": "narrador", "text": "¿Tú te comes el polvorón o lo dejas?"}
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "duration": 39.6,
+ "lines": [
+  {
+   "who": "peli",
+   "mode": "shout",
+   "text": "¡¡Ese polvorón lleva SIETE Navidades en la bandeja… y nadie se lo come!!",
+   "gap": 0.12,
+   "at": 0.1,
+   "dur": 3.583
+  },
+  {
+   "who": "narrador",
+   "text": "Nochebuena. En la bandeja de los dulces, nadie duerme.",
+   "gap": 0.12,
+   "at": 3.803,
+   "dur": 2.944
+  },
+  {
+   "who": "duro",
+   "text": "Siete. Yo lo vi en la de dos mil diecinueve. Con el mismo papelito.",
+   "gap": 0.12,
+   "at": 6.867,
+   "dur": 3.634
+  },
+  {
+   "who": "yema",
+   "mode": "whisper",
+   "text": "Dicen que caducó antes de que existieran los patinetes.",
+   "gap": 0.12,
+   "at": 10.62,
+   "dur": 3.282
+  },
+  {
+   "who": "peli",
+   "text": "¡Y cada año la abuela lo ofrece y todos dicen: uy, no, que me ahogo!",
+   "gap": 0.12,
+   "at": 14.022,
+   "dur": 3.296
+  },
+  {
+   "who": "duro",
+   "mode": "shout",
+   "text": "¡Ese tiene un pacto con la abuela, os lo digo yo!",
+   "gap": 0.3,
+   "at": 17.438,
+   "dur": 2.755
+  },
+  {
+   "who": "polvo",
+   "text": "Callaos. ¿Queréis saber por qué no me come nadie?",
+   "gap": 0.2,
+   "at": 20.493,
+   "dur": 2.601
+  },
+  {
+   "who": "polvo",
+   "mode": "whisper",
+   "text": "Porque no se puede.",
+   "gap": 0.35,
+   "at": 23.293,
+   "dur": 1.19
+  },
+  {
+   "who": "narrador",
+   "text": "Y se quitó el papelito.",
+   "gap": 0.3,
+   "at": 24.834,
+   "dur": 1.387
+  },
+  {
+   "who": "yema",
+   "mode": "shout",
+   "text": "¡¡Es de escayola!!",
+   "gap": 0.15,
+   "at": 26.52,
+   "dur": 1.087
+  },
+  {
+   "who": "polvo",
+   "text": "Soy del belén de la abuela. Hacía de piedra en el río. Me ascendieron.",
+   "gap": 0.35,
+   "at": 27.758,
+   "dur": 3.712
+  },
+  {
+   "who": "cunado",
+   "text": "¡Bah! Pues este año me lo como yo.",
+   "gap": 0.25,
+   "at": 31.82,
+   "dur": 1.776
+  },
+  {
+   "who": "narrador",
+   "text": "Crac. El cuñado cenó sopa.",
+   "gap": 0.3,
+   "at": 33.846,
+   "dur": 1.681
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú te comes el polvorón o lo dejas?",
+   "at": 35.826,
+   "dur": 2.176
+  }
+ ]
+}
