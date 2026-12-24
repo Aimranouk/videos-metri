@@ -1,5 +1,5 @@
 {
- "title": "Primo y abuelo traen NOVIA a Nochebuena… y es la MISMA 🎄",
+ "title": "Alguien MUERDE los tuppers de la oficina… y acaba LLORANDO 🌶️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nochebuena, doce y cinco. En el grupo de la familia, alguien suelta una bomba.",
+   "text": "Hoy, 9:02. En la oficina alguien muerde los tuppers ajenos. Cada día.",
    "at": 0.35,
-   "dur": 4.224
+   "dur": 4.373
   },
   {
-   "who": "Dani",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Mañana llevo novia a la cena. Se llama Nieves. Poned un plato más.",
-   "at": 5.304,
-   "dur": 3.663
+   "text": "¿Quién se ha comido MEDIA tortilla de mi tupper? ¡Y lo ha vuelto a tapar!",
+   "at": 5.453,
+   "dur": 3.54
   },
   {
-   "who": "Tía Concha",
+   "who": "Álvaro",
    "mode": "normal",
-   "text": "¿Novia? Si en treinta y ocho años no has traído ni un amigo.",
-   "at": 9.697,
-   "dur": 3.006,
+   "text": "A mí me falta una albóndiga. Una sola. Eso es un profesional.",
+   "at": 9.723,
+   "dur": 3.356
+  },
+  {
+   "who": "Puri",
+   "mode": "normal",
+   "text": "Y en mi flan hay un mordisco. Con la forma de los dientes.",
+   "at": 13.81,
+   "dur": 3.029,
    "react": [
-    "Abuelo Benito"
+    "Rocío"
    ]
   },
   {
-   "who": "Dani",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Es cirujana. Y paracaidista. Y toca el arpa los domingos.",
-   "at": 13.433,
-   "dur": 3.084
+   "text": "Plan: mañana todos traemos guindilla. El que llore, es el culpable.",
+   "at": 17.568,
+   "dur": 3.572
   },
   {
-   "who": "Tía Concha",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Eso no es una novia, Dani. Eso es un currículum.",
-   "at": 17.247,
-   "dur": 2.581
+   "text": "Al día siguiente, a la hora del café…",
+   "at": 21.32,
+   "dur": 2.027
   },
   {
-   "who": "Abuelo Benito",
-   "mode": "normal",
-   "text": "Dejad al chaval. Yo también llevo a alguien. Se llama Nieves.",
-   "at": 20.558,
-   "dur": 3.421
-  },
-  {
-   "who": "Tía Concha",
-   "mode": "normal",
-   "text": "Papá, no me líes. ¿Cómo que tú también traes a una Nieves?",
-   "at": 24.709,
-   "dur": 3.093
-  },
-  {
-   "who": "Abuelo Benito",
-   "mode": "normal",
-   "text": "Para que dejéis de buscarme novia en el bingo. Me ha cobrado sesenta euros.",
-   "at": 28.532,
-   "dur": 4.402
-  },
-  {
-   "who": "Dani",
+   "who": "Álvaro",
    "mode": "shout",
-   "text": "¡¡¿Sesenta?!! ¡¡A mí me ha cobrado CIEN, abuelo!!",
-   "at": 33.814,
-   "dur": 2.035,
+   "text": "¡¡Se oye a alguien LLORANDO en el despacho del jefe!!",
+   "at": 24.227,
+   "dur": 2.442,
    "react": [
-    "Tía Concha"
+    "Rocío",
+    "Puri"
    ]
   },
   {
-   "who": "Tía Concha",
+   "who": "Puri",
+   "mode": "normal",
+   "text": "Don Anselmo, abra. Le vemos la lengua fuera por la cristalera.",
+   "at": 27.399,
+   "dur": 3.307
+  },
+  {
+   "who": "Don Anselmo",
+   "mode": "normal",
+   "text": "No robaba, probaba. El que mejor cocine organiza la cena de empresa.",
+   "at": 31.436,
+   "dur": 4.053
+  },
+  {
+   "who": "Rocío",
    "mode": "deleted",
-   "text": "Habéis alquilado a la misma novia. Esto solo pasa en mi familia.",
-   "at": 36.579,
-   "dur": 3.52
+   "text": "Pues yo le eché el bote entero de guindilla. Por si acaso.",
+   "at": 36.219,
+   "dur": 2.844
   },
   {
-   "who": "Abuelo Benito",
+   "who": "Álvaro",
    "mode": "normal",
-   "text": "Me escribe Nieves. Que si vamos los dos, cobra doble.",
-   "at": 40.829,
-   "dur": 3.215
+   "text": "Rocío, que lo hemos leído todos.",
+   "at": 39.793,
+   "dur": 1.769
   },
   {
-   "who": "Abuelo Benito",
+   "who": "Don Anselmo",
    "mode": "normal",
-   "text": "Que en Nochebuena es festivo.",
-   "at": 44.774,
-   "dur": 1.774
+   "text": "Enhorabuena, Rocío. Organizas tú la cena. Menú: todo menos guindilla.",
+   "at": 42.291,
+   "dur": 3.922
   }
  ],
  "outro": {
-  "text": "¿Tú le pondrías el plato a Nieves?",
-  "at": 46.928
+  "text": "¿Qué habrías puesto tú en el tupper para pillar al ladrón?",
+  "at": 46.594
  },
- "duration": 50.09,
- "group": "Familia Ortega 🎄",
- "theme": "menta",
+ "duration": 50.78,
+ "group": "Oficina 2ª planta 📎",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Dani",
-   "color": "#2d7be0",
+   "name": "Rocío",
+   "color": "#e64a19",
+   "voz": "chica"
+  },
+  {
+   "name": "Álvaro",
+   "color": "#1565c0",
    "voz": "chico"
   },
   {
-   "name": "Tía Concha",
-   "color": "#e0457a",
+   "name": "Puri",
+   "color": "#00897b",
    "voz": "mujer"
   },
   {
-   "name": "Abuelo Benito",
-   "color": "#c27a12",
-   "voz": "abuelo"
+   "name": "Don Anselmo",
+   "color": "#6d4c41",
+   "voz": "hombre"
   }
  ]
 }
