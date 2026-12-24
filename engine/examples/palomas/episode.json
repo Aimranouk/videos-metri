@@ -1,121 +1,121 @@
 {
- "title": "Un contenedor del puerto RONCA… y lleva así una semana 📦",
+ "title": "El reloj de la torre se ATRASA… y alguien lo frena 🕰️",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "rosi"
+  "paco",
+  "pepe",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el puerto hay un contenedor que ronca. Y lleva así una semana.",
+   "text": "El reloj de la torre va retrasado. Y en el barrio ya nadie duerme tranquilo.",
    "at": 0.35,
-   "dur": 3.52
+   "dur": 3.87
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari... el contenedor azul del muelle tres. Ronca. Lo he oído yo.",
-   "at": 4.4,
-   "dur": 3.269,
-   "to": "mari",
+   "text": "Pepe... el reloj de la torre se atrasa diez minutos. Cada día.",
+   "at": 4.75,
+   "dur": 3.193,
+   "to": "pepe",
    "bubble": {
-    "text": "¡RONCA!",
-    "over": "mari"
+    "text": "¡SE ATRASA!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Eso es un polizón. Ha llegado de lejos y no tiene dónde dormir.",
-   "at": 7.849,
-   "dur": 3.235
+   "text": "Eso es cosa de Eusebio, el relojero. Sube todas las tardes con un maletín.",
+   "at": 8.123,
+   "dur": 4.308
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Rosi... en el contenedor azul vive un polizón gigante. Ronca como un barco.",
-   "at": 11.614,
-   "dur": 3.836,
-   "to": "rosi",
+   "text": "Carmen... Eusebio atrasa el reloj a propósito. Para ganar tiempo.",
+   "at": 12.961,
+   "dur": 3.596,
+   "to": "carmen",
    "bubble": {
-    "text": "¡POLIZÓN!",
-    "over": "rosi"
+    "text": "¡A PROPÓSITO!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Gigante? Entonces ahí dentro hay un animal. De circo, como mínimo.",
-   "at": 15.63,
-   "dur": 3.569
+   "text": "¿Tiempo para qué? Si está jubilado y no tiene ni perro.",
+   "at": 16.737,
+   "dur": 2.888
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "A las seis de la mañana se abre la puerta. Hoy lo pillamos.",
-   "at": 19.379,
-   "dur": 2.813
+   "text": "Dicen que en esos diez minutos alguien entra en el banco de la plaza.",
+   "at": 19.805,
+   "dur": 3.717
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que en el muelle tres hay un OSO escondido!!",
-   "at": 22.521,
-   "dur": 2.319,
+   "text": "¡¡Que Eusebio está atracando el banco con el reloj!!",
+   "at": 23.852,
+   "dur": 2.758,
    "bubble": {
-    "text": "¡UN OSO!",
-    "over": "rosi"
+    "text": "¡UN ATRACO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "paco",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Seis en punto. Se abre la puerta. Y sale Basilio, el gruista. En pijama.",
-   "at": 25.02,
-   "dur": 3.968
+   "text": "Esa tarde lo siguen a la torre. Abre el maletín. Dentro: un destornillador y un bocadillo.",
+   "at": 26.791,
+   "dur": 4.843
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Basilio? Si tiene un chalé con jardín y todo.",
-   "at": 29.168,
-   "dur": 2.301
+   "text": "Pues lo arregla y se vuelve a atrasar. Alguien lo frena desde fuera.",
+   "at": 31.813,
+   "dur": 3.541
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Tenía. Su mujer lo ha echado por roncar. Esto es lo único insonorizado.",
-   "at": 31.649,
-   "dur": 3.662
+   "text": "Vale, vale. Soy yo. Me echo la siesta encima del minutero.",
+   "at": 35.535,
+   "dur": 3.211
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y yo gritando que era un oso... Bueno, roncar, ronca igual.",
-   "at": 35.492,
-   "dur": 3.1
+   "text": "Y no pienso bajarme. Desde ahí se ve todo el barrio. Vuestros nidos también.",
+   "at": 38.926,
+   "dur": 4.082
   }
  ],
  "outro": {
-  "text": "¿A quién mandarías tú a dormir al contenedor?",
-  "at": 38.972
+  "text": "¿Qué chismes crees que ha visto Carmen desde el reloj?",
+  "at": 43.388
  },
- "duration": 42.54
+ "duration": 47.3
 }
