@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El míster ADIVINA cada gol… y tiene 4 cámaras en casa ⚽",
+  "group": "Padres Alevín B ⚽",
+  "theme": "noche",
+  "members": [
+    {"name": "Merche", "color": "#e07a2d", "voz": "mujer"},
+    {"name": "Toño", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Abuela Fina", "color": "#c2368f", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, once de la noche. El grupo de padres del alevín echa humo."},
+    {"who": "Merche", "text": "¿Nadie ha visto que el míster nuevo da la charla con los ojos cerrados?"},
+    {"who": "Toño", "text": "Y ganamos siempre. Seis partidos, seis goleadas."},
+    {"who": "Merche", "text": "Hoy ha dicho: el siete marca en el minuto doce. Y marcó en el doce.", "react": ["Toño"]},
+    {"who": "Abuela Fina", "text": "Eso es de vidente. Mi prima Asun lo hacía con la lotería."},
+    {"who": "Toño", "mode": "deleted", "text": "Pues le pido los números del Gordo y nos jubilamos todos."},
+    {"who": "Abuela Fina", "text": "Le he llevado croquetas a casa. Tiene una pantalla enorme y cuatro cámaras."},
+    {"who": "Toño", "mode": "shout", "text": "¡¿Que nos ESPÍA a los NIÑOS?!", "react": ["Merche"]},
+    {"who": "Abuela Fina", "text": "Qué va. Graba a los equipos rivales. Todos los sábados, desde un coche."},
+    {"who": "Abuela Fina", "text": "Y el que conduce el coche es tu marido, Merche.", "react": ["Merche", "Toño"]},
+    {"who": "Toño", "text": "Por eso los sábados sale a por pan y vuelve a las tres."},
+    {"who": "Merche", "text": "Pues el sábado que viene, el pan lo compra el míster."}
+  ],
+  "outro": "¿Tú qué harías: castigar al marido o fichar al míster?"
+}
