@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Corta el césped A GATAS cada tarde… y desde el cielo pone ALGO 🌱",
+  "mood": "atardecer",
+  "barrio": "la-urba",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En la urba, un vecino corta el césped cada tarde. Con tijeras de uñas."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... el del chalet catorce otra vez. A gatas. Tris, tris.", "bubble": "¡A GATAS!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Eso es que ha perdido el anillo de boda. Y la mujer no lo sabe.", "bubble": "¡EL ANILLO!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Qué va. Es una promesa. Si le toca la lotería, brizna a brizna."},
+    {"who": "lola", "text": "Pues yo digo que entrena para el concurso de jardines. Hay jamón de premio.", "bubble": "¡JAMÓN!"},
+    {"who": "mari", "text": "Se acabó el debate. Subo hasta las nubes y lo miro desde arriba."},
+    {"who": "narrador", "text": "Mari sube, sube… y desde el cielo, el césped tiene letras."},
+    {"who": "mari", "mode": "shout", "text": "¡¡Pone PROHIBIDO PALOMAS!! ¡¡En letras de diez metros!!", "bubble": "¡PROHIBIDO!", "react": ["lola", "paco"]},
+    {"who": "paco", "to": "lola", "text": "¿Y por qué con tijeras? Con la máquina acabaría en diez minutos."},
+    {"who": "lola", "to": "paco", "text": "Porque la máquina nos espanta. Quería que lo leyéramos tranquilas."},
+    {"who": "paco", "text": "Qué detalle. Pues le voy a dejar respuesta. Justo encima de la O."}
+  ],
+  "outro": "¿Qué le contestarías tú en el césped?"
+}
