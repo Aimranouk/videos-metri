@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La de la lonja SUBASTA a Manolo… su marido, al peso 🐟",
+  "mood": "manana",
+  "barrio": "la-lonja",
+  "cast": ["toni", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En la lonja se subasta de todo. Pero lo de esta mañana no tiene nombre."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... la Reme, la subastadora, ha dicho: mañana subasto a Manolo.", "bubble": "¡A MANOLO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "¿Manolo? ¿Su marido? ¿El que no se levanta del sofá?"},
+    {"who": "carmen", "text": "Lleva un mes diciendo que está harta. Que no pesca ni un resfriado."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Y anoche lo subió a la báscula del pescado. Ochenta y dos kilos.", "bubble": "¡82 KILOS!", "react": ["carmen"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que la Reme subasta a su marido al peso!!", "bubble": "¡AL PESO!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Siete de la mañana. Suena la campana. En la mesa, un pez espada enorme."},
+    {"who": "rosi", "text": "Manolo es el pez espada. Lo pescó él. Su primera captura en veinte años."},
+    {"who": "toni", "text": "Y Manolo ha pujado por su propio pez. Y lo ha ganado."},
+    {"who": "carmen", "text": "Cuatrocientos euros. Pagados con la tarjeta de la Reme.", "bubble": "¡CON SU TARJETA!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Ahora sí que lo subasta. Y yo pujo por el sofá."}
+  ],
+  "outro": "¿Tú cuánto pagarías por Manolo?"
+}
