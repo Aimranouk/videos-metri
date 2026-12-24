@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "«Me he FUGADO con Benito»… escribe la abuela del viaje ❄️",
+  "group": "Viaje a la Nieve · Jubilados ❄️",
+  "theme": "menta",
+  "members": [
+    {"name": "Purita", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Ramón", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Lourdes", "color": "#1f8f6a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Viaje a la nieve, día tres. Siete de la mañana. Llega un mensaje."},
+    {"who": "Purita", "text": "Me he escapado con Benito. No me esperéis para desayunar."},
+    {"who": "Ramón", "text": "¿Benito? ¿El viudo de la habitación doce?"},
+    {"who": "Lourdes", "text": "Soy la guía. Anoche bailaron cinco pasodobles seguidos. Yo lo vi venir."},
+    {"who": "Ramón", "text": "Y Benito se ha dejado la dentadura en el lavabo. Se fue con prisa."},
+    {"who": "Lourdes", "mode": "shout", "text": "¡¡QUE LA PURITA SE HA FUGADO A LOS OCHENTA!!", "react": ["Ramón"]},
+    {"who": "narrador", "text": "Ocho y cuarto. Purita manda una foto desde lo alto de la pista negra."},
+    {"who": "Purita", "text": "Benito es el perro del hotel. Me ha subido aquí en trineo."},
+    {"who": "Purita", "text": "Y ahora no sé bajar. Mandad a alguien, que se me congela la permanente."},
+    {"who": "Ramón", "text": "Ya sube Benito. El viudo. En pijama y sin dientes."},
+    {"who": "Lourdes", "mode": "deleted", "text": "Pues ya puestos, que se fugue con los dos."},
+    {"who": "Purita", "text": "Ha llegado. Y el perro se ha vuelto solo. Esto ya sí es una fuga."}
+  ],
+  "outro": "¿Con qué Benito te fugarías tú?"
+}
