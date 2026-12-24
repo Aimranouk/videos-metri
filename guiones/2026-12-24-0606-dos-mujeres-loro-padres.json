@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El papá de Lucía tiene DOS MUJERES en casa… y una CANTA 🦜",
+  "group": "Padres 2ºB · Cole Los Almendros 🎒",
+  "theme": "chicle",
+  "members": [
+    {"name": "Amparo", "color": "#c2185b", "voz": "abuela"},
+    {"name": "Vane", "color": "#7b1fa2", "voz": "chica"},
+    {"name": "Jorge", "color": "#2e7d32", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 8:15. El grupo de padres de segundo B está a punto de arder."},
+    {"who": "Amparo", "text": "Mi nieta dice que el papá de Lucía tiene DOS mujeres. En casa."},
+    {"who": "Vane", "text": "¿Dos? Si siempre viene solo a la puerta del cole..."},
+    {"who": "Amparo", "text": "Una le hace la cena. Y la otra le canta boleros por la noche.", "react": ["Vane"]},
+    {"who": "Vane", "text": "Esto ya lo sabe media peluquería. La otra media, a las diez."},
+    {"who": "narrador", "text": "A las diez y cuarto, el chisme ya tenía tres mujeres y un yate."},
+    {"who": "Amparo", "mode": "shout", "text": "¡¡Dicen que se casa con LAS DOS el sábado!!", "react": ["Vane"]},
+    {"who": "Jorge", "text": "Buenos días. Soy el papá de Lucía. Os leo desde el principio."},
+    {"who": "Jorge", "text": "La que cocina es mi madre. La que canta boleros es el loro."},
+    {"who": "Vane", "mode": "deleted", "text": "Amparo, tu nieta no se entera de nada. Como tú."},
+    {"who": "Amparo", "text": "Vane, que lo hemos leído todos. Y mi nieta también."},
+    {"who": "Jorge", "text": "Ojo, que el loro repite todo lo que oye. Y Lucía, también."}
+  ],
+  "outro": "¿Qué es lo más gordo que ha salido en tu grupo de padres?"
+}
