@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Tienda de campaña en la playa en NOCHEBUENA… y solo entran MARIDOS ⛺",
+  "mood": "noche",
+  "barrio": "apartamentos-playa",
+  "cast": ["lola", "paco", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Nochebuena en la playa. Hay una tienda de campaña en la arena… y no para de entrar gente."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco… el marido del quinto se ha metido en la tienda. Con una copa.", "bubble": "¡EN LA TIENDA!", "react": ["paco"]},
+    {"who": "paco", "mode": "normal", "text": "Normal. Con la suegra en casa, yo también me bajaba a la playa."},
+    {"who": "lola", "mode": "normal", "text": "Ya, pero detrás ha entrado el del octavo. Y el del tercero, con un jamón."},
+    {"who": "paco", "to": "carmen", "mode": "whisper", "text": "Carmen, en esa tienda hay una fiesta secreta. Solo de maridos.", "bubble": "¡FIESTA SECRETA!", "react": ["carmen"]},
+    {"who": "carmen", "mode": "normal", "text": "¿Secreta? Eso es una secta. Seguro que adoran a una gaviota.", "bubble": "¡UNA SECTA!", "react": ["lola", "paco"]},
+    {"who": "narrador", "text": "Medianoche. Se abre la cremallera."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Salen los once en pijama… y le cantan villancicos al mar!!", "bubble": "¡ONCE!", "react": ["lola", "paco"]},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Me lo ha contado la del quinto. La tienda la han montado ellas.", "bubble": "¡ELLAS!", "react": ["carmen", "paco"]},
+    {"who": "paco", "mode": "normal", "text": "¿Las mujeres? ¿Y para qué quieren a los maridos en la arena?"},
+    {"who": "lola", "mode": "normal", "text": "Para cenar tranquilas. Les dijeron que dentro había jamón gratis."},
+    {"who": "carmen", "mode": "normal", "text": "Pues ya te he reservado una tienda, Paco. Para Nochevieja."}
+  ],
+  "outro": "¿Tú meterías a alguien en la tienda?"
+}
