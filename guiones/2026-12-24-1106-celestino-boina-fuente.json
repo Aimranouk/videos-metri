@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Lleva TRES semanas hablando con la fuente… y hoy lo suelta ⛲",
+  "mood": "atardecer",
+  "barrio": "fuente-pueblo",
+  "cast": ["rosi", "pepe", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Un hombre lleva tres semanas hablando solo en la fuente del pueblo. Hoy, las palomas investigan."},
+    {"who": "rosi", "to": "pepe", "text": "Pepe, apunta. Don Celestino. Cada tarde a las siete, hablando con la fuente.", "bubble": "CASO ABIERTO", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Ensaya algo. Se toca la boina y suspira: ya no puedo más.", "bubble": "¡NO PUEDE MÁS!"},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi... ayer le vi comprar flores. Y una colonia carísima.", "bubble": "¡COLONIA!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Flores, colonia y discurso ensayado. Eso es una declaración de amor.", "bubble": "¡AMOR!", "react": ["mari", "pepe"]},
+    {"who": "narrador", "text": "En un cuarto de hora, medio pueblo sabía que Celestino se declaraba en las fiestas."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Se va a declarar a la Purita del estanco delante de todo el pueblo!!", "bubble": "¡ESCÁNDALO!", "react": ["rosi", "mari"]},
+    {"who": "narrador", "text": "Esa tarde, Celestino llegó a la fuente con las flores. Miró hacia arriba. Y habló."},
+    {"who": "narrador", "text": "Palomas, os lo pido por favor. En la boina nueva, no. Os he traído flores."},
+    {"who": "mari", "text": "¿A nosotras? ¿Tres semanas ensayando para nosotras?", "bubble": "¿A NOSOTRAS?", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "text": "Caso cerrado. La colonia era para la boina. Por nuestra culpa.", "bubble": "CASO CERRADO"},
+    {"who": "pepe", "text": "Pues que se compre un paraguas. Las flores, me las quedo.", "bubble": "¡PARAGUAS!", "react": ["mari"]}
+  ],
+  "outro": "¿Tú le harías caso a Don Celestino?"
+}
