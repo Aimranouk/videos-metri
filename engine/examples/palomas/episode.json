@@ -1,149 +1,121 @@
 {
- "title": "Empuja un columpio VACÍO cada tarde… y de noche SE MUEVE 🌙",
+ "title": "Un contenedor del puerto RONCA… y lleva así una semana 📦",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "toni",
-  "carmen"
+  "lola",
+  "mari",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las madres del parque lo vieron todas: el abuelo empuja un columpio vacío.",
+   "text": "En el puerto hay un contenedor que ronca. Y lleva así una semana.",
    "at": 0.35,
-   "dur": 4.112
+   "dur": 3.52
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Toni, el abuelo Fulgencio. Cada tarde. Empujando un columpio sin nadie.",
-   "at": 4.642,
-   "dur": 3.884,
-   "to": "toni",
-   "bubble": {
-    "text": "¡SIN NADIE!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen... y le habla. Le dice: más alto, campeón.",
-   "at": 9.056,
-   "dur": 2.467,
-   "to": "carmen",
+   "text": "Mari... el contenedor azul del muelle tres. Ronca. Lo he oído yo.",
+   "at": 4.4,
+   "dur": 3.269,
+   "to": "mari",
    "bubble": {
-    "text": "¿CAMPEÓN?",
-    "over": "carmen"
+    "text": "¡RONCA!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Eso es un nieto invisible. O peor. Un nieto fantasma.",
-   "at": 11.703,
-   "dur": 3.192,
-   "to": "paco",
+   "text": "Eso es un polizón. Ha llegado de lejos y no tiene dónde dormir.",
+   "at": 7.849,
+   "dur": 3.235
+  },
+  {
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Rosi... en el contenedor azul vive un polizón gigante. Ronca como un barco.",
+   "at": 11.614,
+   "dur": 3.836,
+   "to": "rosi",
    "bubble": {
-    "text": "¡FANTASMA!",
-    "over": "paco"
+    "text": "¡POLIZÓN!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "toni"
+    "rosi"
    ]
   },
   {
-   "who": "narrador",
+   "who": "rosi",
    "mode": "normal",
-   "text": "En una hora, las madres del parque no dejaban a los niños acercarse al columpio.",
-   "at": 15.075,
-   "dur": 4.475
+   "text": "¿Gigante? Entonces ahí dentro hay un animal. De circo, como mínimo.",
+   "at": 15.63,
+   "dur": 3.569
   },
   {
-   "who": "toni",
+   "who": "lola",
+   "mode": "normal",
+   "text": "A las seis de la mañana se abre la puerta. Hoy lo pillamos.",
+   "at": 19.379,
+   "dur": 2.813
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Y por la noche el columpio se mueve SOLO!!",
-   "at": 19.88,
-   "dur": 2.02,
+   "text": "¡¡Que en el muelle tres hay un OSO escondido!!",
+   "at": 22.521,
+   "dur": 2.319,
    "bubble": {
-    "text": "¡SE MUEVE!",
-    "over": "toni"
+    "text": "¡UN OSO!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, las tres palomas fueron a vigilar. Y allí estaba Fulgencio. Sentado en el columpio.",
-   "at": 22.08,
-   "dur": 5.227
+   "text": "Seis en punto. Se abre la puerta. Y sale Basilio, el gruista. En pijama.",
+   "at": 25.02,
+   "dur": 3.968
   },
   {
-   "who": "narrador",
+   "who": "lola",
    "mode": "normal",
-   "text": "Vale, lo confieso. De crío nunca tuve columpio. Por la tarde lo pruebo. Y de noche, me toca a mí.",
-   "at": 27.486,
-   "dur": 5.099
+   "text": "¿Basilio? Si tiene un chalé con jardín y todo.",
+   "at": 29.168,
+   "dur": 2.301
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Ochenta y dos años y entrenando en el columpio?",
-   "at": 32.765,
-   "dur": 2.592,
-   "bubble": {
-    "text": "¡82 AÑOS!",
-    "over": "paco"
-   },
-   "react": [
-    "toni"
-   ]
+   "text": "Tenía. Su mujer lo ha echado por roncar. Esto es lo único insonorizado.",
+   "at": 31.649,
+   "dur": 3.662
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pues el campeón era él. Venga, Fulgencio, más alto.",
-   "at": 35.537,
-   "dur": 3.189,
-   "bubble": {
-    "text": "¡MÁS ALTO!",
-    "over": "carmen"
-   }
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Mañana, el tobogán. Y que no se entere su mujer.",
-   "at": 38.906,
-   "dur": 2.722,
-   "bubble": {
-    "text": "¡TOBOGÁN!",
-    "over": "toni"
-   },
-   "react": [
-    "paco",
-    "carmen"
-   ]
+   "text": "Y yo gritando que era un oso... Bueno, roncar, ronca igual.",
+   "at": 35.492,
+   "dur": 3.1
   }
  ],
  "outro": {
-  "text": "¿Tú también te subirías al columpio de noche?",
-  "at": 42.008
+  "text": "¿A quién mandarías tú a dormir al contenedor?",
+  "at": 38.972
  },
- "duration": 45.7
+ "duration": 42.54
 }
