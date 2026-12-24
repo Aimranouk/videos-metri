@@ -1,5 +1,5 @@
 {
- "title": "El papá de Lucía tiene DOS MUJERES en casa… y una CANTA 🦜",
+ "title": "El guía nos PIERDE cada domingo… siempre en el mismo BAR 🥾",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 8:15. El grupo de padres de segundo B está a punto de arder.",
+   "text": "Domingo, 9:02. En el grupo de senderismo alguien suelta una bomba.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.267
   },
   {
-   "who": "Amparo",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Mi nieta dice que el papá de Lucía tiene DOS mujeres. En casa.",
-   "at": 5.048,
-   "dur": 3.825
+   "text": "Chicos, Félix nos pierde A PROPÓSITO. Ya van tres domingos.",
+   "at": 5.347,
+   "dur": 3.589
   },
   {
-   "who": "Vane",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "¿Dos? Si siempre viene solo a la puerta del cole...",
-   "at": 9.603,
-   "dur": 2.31
+   "text": "¿A propósito? Si Félix es un sol...",
+   "at": 9.666,
+   "dur": 1.938
   },
   {
-   "who": "Amparo",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Una le hace la cena. Y la otra le canta boleros por la noche.",
-   "at": 12.643,
-   "dur": 3.512,
+   "text": "Siempre acabamos en el mismo bar. El de la carretera vieja.",
+   "at": 12.334,
+   "dur": 3.356,
    "react": [
-    "Vane"
+    "Nerea"
    ]
   },
   {
-   "who": "Vane",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Esto ya lo sabe media peluquería. La otra media, a las diez.",
-   "at": 16.885,
-   "dur": 3.207
+   "text": "Y la camarera le pone la caña sin pedirla. Lo he visto.",
+   "at": 16.419,
+   "dur": 3.006
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las diez y cuarto, el chisme ya tenía tres mujeres y un yate.",
-   "at": 20.272,
-   "dur": 3.648
+   "text": "A las diez, el chisme ya tenía romance, bar y boda en mayo.",
+   "at": 19.605,
+   "dur": 3.243
   },
   {
-   "who": "Amparo",
+   "who": "Nerea",
    "mode": "shout",
-   "text": "¡¡Dicen que se casa con LAS DOS el sábado!!",
-   "at": 24.8,
-   "dur": 2.903,
+   "text": "¡¡Félix y la camarera se fugan en el autobús de la excursión!!",
+   "at": 23.728,
+   "dur": 2.935,
    "react": [
-    "Vane"
+    "Gonzalo",
+    "Pili"
    ]
   },
   {
-   "who": "Jorge",
+   "who": "Félix",
    "mode": "normal",
-   "text": "Buenos días. Soy el papá de Lucía. Os leo desde el principio.",
-   "at": 28.433,
-   "dur": 3.52
+   "text": "Os leo. La camarera es mi hija. Y yo no me pierdo.",
+   "at": 27.393,
+   "dur": 3.095
   },
   {
-   "who": "Jorge",
+   "who": "Félix",
    "mode": "normal",
-   "text": "La que cocina es mi madre. La que canta boleros es el loro.",
-   "at": 32.683,
-   "dur": 3.452
+   "text": "Alguien gira las flechas del camino cada sábado. Lo he grabado.",
+   "at": 31.218,
+   "dur": 3.699
   },
   {
-   "who": "Vane",
+   "who": "Félix",
+   "mode": "normal",
+   "text": "Una señora con riñonera rosa. Pidiendo croquetas antes de que abran.",
+   "at": 35.647,
+   "dur": 4.373
+  },
+  {
+   "who": "Pili",
    "mode": "deleted",
-   "text": "Amparo, tu nieta no se entera de nada. Como tú.",
-   "at": 36.865,
-   "dur": 2.438
+   "text": "Es que allí las croquetas son de jamón del bueno.",
+   "at": 40.75,
+   "dur": 2.726
   },
   {
-   "who": "Amparo",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Vane, que lo hemos leído todos. Y mi nieta también.",
-   "at": 40.033,
-   "dur": 2.796
-  },
-  {
-   "who": "Jorge",
-   "mode": "normal",
-   "text": "Ojo, que el loro repite todo lo que oye. Y Lucía, también.",
-   "at": 43.559,
-   "dur": 3.361
+   "text": "Pili, la riñonera rosa sale en tu foto de perfil.",
+   "at": 44.205,
+   "dur": 2.638
   }
  ],
  "outro": {
-  "text": "¿Qué es lo más gordo que ha salido en tu grupo de padres?",
-  "at": 47.301
+  "text": "¿Tú también girarías las flechas por esas croquetas?",
+  "at": 47.223
  },
- "duration": 51.44,
- "group": "Padres 2ºB · Cole Los Almendros 🎒",
- "theme": "chicle",
+ "duration": 51.2,
+ "group": "Senderistas del Domingo 🥾",
+ "theme": "menta",
  "members": [
   {
-   "name": "Amparo",
-   "color": "#c2185b",
+   "name": "Pili",
+   "color": "#d84315",
    "voz": "abuela"
   },
   {
-   "name": "Vane",
-   "color": "#7b1fa2",
+   "name": "Nerea",
+   "color": "#1565c0",
    "voz": "chica"
   },
   {
-   "name": "Jorge",
-   "color": "#2e7d32",
+   "name": "Gonzalo",
+   "color": "#6a1b9a",
    "voz": "hombre"
+  },
+  {
+   "name": "Félix",
+   "color": "#2e7d32",
+   "voz": "abuelo"
   }
  ]
 }
