@@ -1,5 +1,5 @@
 {
- "title": "La que guarda el DÉCIMO de la peña deja el trabajo… HOY 🍀",
+ "title": "La suegra va a ver un PISO cada sábado… enfrente de su NUERA 🏠",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Veinticuatro de diciembre, ocho y cuarto. En el grupo de la lotería del taller cae una bomba.",
+   "text": "Sábado, diez y doce de la mañana. En el grupo de los cuñados salta la alarma.",
    "at": 0.35,
-   "dur": 4.949
+   "dur": 4.245
   },
   {
-   "who": "Sagrario",
+   "who": "Vanesa",
    "mode": "normal",
-   "text": "¿Sabéis que Paqui ha dejado el taller? Sin avisar a nadie.",
-   "at": 6.029,
-   "dur": 2.923
+   "text": "Chicos, la suegra ha ido OTRA VEZ a ver un piso. Ya van seis sábados.",
+   "at": 5.325,
+   "dur": 4.001
   },
   {
-   "who": "Iker",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "¿Paqui? ¿La que guarda el décimo de la peña?",
-   "at": 9.682,
-   "dur": 2.127,
+   "text": "¿Seis? Si no se levanta de la butaca ni para ir al médico.",
+   "at": 10.056,
+   "dur": 2.878
+  },
+  {
+   "who": "Vanesa",
+   "mode": "normal",
+   "text": "Pues hoy iba con tacones. Y con la carpeta de las escrituras.",
+   "at": 13.664,
+   "dur": 3.185,
    "react": [
-    "Sagrario"
+    "Yolanda"
    ]
   },
   {
-   "who": "Sagrario",
+   "who": "Raúl",
    "mode": "normal",
-   "text": "Esa. Y esta mañana la han visto comprándose un abrigo de pieles.",
-   "at": 12.539,
-   "dur": 3.327
+   "text": "Yo sé cuál es. El bajo de enfrente de tu casa, Vanesa. Con ventana a tu salón.",
+   "at": 17.579,
+   "dur": 4.373
   },
   {
-   "who": "Iker",
-   "mode": "normal",
-   "text": "Mi madre dice que ha vendido el piso. Y que se va a una isla.",
-   "at": 16.596,
-   "dur": 3.148
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "A las nueve, el chisme ya tenía yate, isla y novio caribeño.",
-   "at": 19.924,
-   "dur": 3.456
-  },
-  {
-   "who": "Sagrario",
+   "who": "Yolanda",
    "mode": "shout",
-   "text": "¡¡Nos ha tocado el Gordo y se ha largado con el décimo!!",
-   "at": 24.26,
-   "dur": 2.731,
+   "text": "¡¿Se muda ENFRENTE para VIGILARNOS?!",
+   "at": 22.832,
+   "dur": 1.813,
    "react": [
-    "Iker"
+    "Vanesa"
    ]
   },
   {
-   "who": "Paqui",
-   "mode": "normal",
-   "text": "Os leo. No ha tocado nada. Respirad.",
-   "at": 27.72,
-   "dur": 2.059
-  },
-  {
-   "who": "Iker",
-   "mode": "normal",
-   "text": "¿Entonces por qué te has ido del taller, Paqui?",
-   "at": 30.509,
-   "dur": 2.447
-  },
-  {
-   "who": "Paqui",
-   "mode": "normal",
-   "text": "Porque el décimo es del Niño. Sale el seis de enero.",
-   "at": 33.686,
-   "dur": 3.031
-  },
-  {
-   "who": "Paqui",
-   "mode": "normal",
-   "text": "Y va a tocar. Lo sé. Así que he dimitido antes, para ir ganando tiempo.",
-   "at": 37.447,
-   "dur": 4.166,
-   "react": [
-    "Iker",
-    "Sagrario"
-   ]
-  },
-  {
-   "who": "Sagrario",
+   "who": "Vanesa",
    "mode": "deleted",
-   "text": "Pues yo acabo de dimitir también. Por si acaso.",
-   "at": 42.344,
-   "dur": 2.517
+   "text": "Pues yo me voy a Portugal. Con el niño y sin marido.",
+   "at": 25.376,
+   "dur": 2.665
+  },
+  {
+   "who": "Raúl",
+   "mode": "normal",
+   "text": "Esperad, que me acaba de llamar. No es por vosotras.",
+   "at": 28.77,
+   "dur": 2.854
+  },
+  {
+   "who": "Raúl",
+   "mode": "normal",
+   "text": "El piso es para ella sola. Deja al suegro. A los setenta y ocho.",
+   "at": 32.354,
+   "dur": 3.577,
+   "react": [
+    "Vanesa",
+    "Yolanda"
+   ]
+  },
+  {
+   "who": "Yolanda",
+   "mode": "normal",
+   "text": "¿Y el suegro? ¿Dónde va el pobre?",
+   "at": 36.66,
+   "dur": 1.643
+  },
+  {
+   "who": "Raúl",
+   "mode": "normal",
+   "text": "Dice que el lunes os lo trae. A vuestras casas. Por turnos.",
+   "at": 39.033,
+   "dur": 3.276
+  },
+  {
+   "who": "Vanesa",
+   "mode": "normal",
+   "text": "Retiro lo de Portugal. Me mudo con la suegra.",
+   "at": 43.039,
+   "dur": 2.398
   }
  ],
  "outro": {
-  "text": "¿Tú también dimitirías antes del sorteo?",
-  "at": 45.241
+  "text": "¿Tú qué preferirías: vivir con la suegra o con el suegro?",
+  "at": 45.817
  },
- "duration": 48.87,
- "group": "Lotería del Taller 🍀",
- "theme": "cielo",
+ "duration": 50.05,
+ "group": "Los Cuñis 🍷",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Sagrario",
-   "color": "#c2185b",
+   "name": "Vanesa",
+   "color": "#e0457a",
+   "voz": "chica"
+  },
+  {
+   "name": "Yolanda",
+   "color": "#7a4fd6",
    "voz": "mujer"
   },
   {
-   "name": "Iker",
-   "color": "#00838f",
-   "voz": "chico"
-  },
-  {
-   "name": "Paqui",
-   "color": "#ef6c00",
-   "voz": "abuela"
+   "name": "Raúl",
+   "color": "#1f8f6a",
+   "voz": "hombre"
   }
  ]
 }
