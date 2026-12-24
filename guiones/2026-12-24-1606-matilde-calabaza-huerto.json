@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Ezequiel, 80 años: «Esta noche MATILDE duerme conmigo» 🎃",
+  "group": "Huerto Urbano La Acequia 🥕",
+  "theme": "menta",
+  "members": [
+    {"name": "Concha", "color": "#c2368f", "voz": "abuela"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Lourdes", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Ezequiel", "color": "#e07a2d", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Ezequiel tiene ochenta años. Y acaba de escribir esto en el grupo del huerto."},
+    {"who": "Ezequiel", "text": "Esta noche Matilde duerme conmigo. Llevo cuarenta años esperándolo."},
+    {"who": "Concha", "text": "¿Matilde? ¿Qué Matilde? Ezequiel es viudo desde el noventa y dos.", "react": ["Lourdes"]},
+    {"who": "Lourdes", "text": "Ayer lo vi con una manta y un termo. Iba silbando."},
+    {"who": "Dani", "text": "A lo mejor es la del quiosco. Le guarda el periódico todos los días."},
+    {"who": "Concha", "mode": "deleted", "text": "La del quiosco tiene novio. Uno con moto y treinta años menos."},
+    {"who": "Lourdes", "text": "Dice que la va a presentar mañana. Delante de todo el pueblo."},
+    {"who": "Dani", "mode": "shout", "text": "¡¿Que Ezequiel se CASA mañana?!", "react": ["Concha", "Lourdes"]},
+    {"who": "Ezequiel", "text": "Qué casar. Matilde es mi calabaza. Ciento doce kilos. Mañana es el concurso."},
+    {"who": "Ezequiel", "text": "Duermo en el huerto para que nadie me la toque. Sobre todo tú, Lourdes.", "react": ["Lourdes"]},
+    {"who": "Concha", "text": "Cuarenta años casada y mi marido no me ha cuidado así ni una noche."}
+  ],
+  "outro": "¿Tú también dormirías con tu calabaza la noche antes del concurso?"
+}
