@@ -1,5 +1,5 @@
 {
- "title": "Alguien MUERDE los tuppers de la oficina… y acaba LLORANDO 🌶️",
+ "title": "El papá de Lucía tiene DOS MUJERES en casa… y una CANTA 🦜",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 9:02. En la oficina alguien muerde los tuppers ajenos. Cada día.",
+   "text": "Hoy, 8:15. El grupo de padres de segundo B está a punto de arder.",
    "at": 0.35,
-   "dur": 4.373
+   "dur": 3.968
   },
   {
-   "who": "Rocío",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "¿Quién se ha comido MEDIA tortilla de mi tupper? ¡Y lo ha vuelto a tapar!",
-   "at": 5.453,
-   "dur": 3.54
+   "text": "Mi nieta dice que el papá de Lucía tiene DOS mujeres. En casa.",
+   "at": 5.048,
+   "dur": 3.825
   },
   {
-   "who": "Álvaro",
+   "who": "Vane",
    "mode": "normal",
-   "text": "A mí me falta una albóndiga. Una sola. Eso es un profesional.",
-   "at": 9.723,
-   "dur": 3.356
+   "text": "¿Dos? Si siempre viene solo a la puerta del cole...",
+   "at": 9.603,
+   "dur": 2.31
   },
   {
-   "who": "Puri",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Y en mi flan hay un mordisco. Con la forma de los dientes.",
-   "at": 13.81,
-   "dur": 3.029,
+   "text": "Una le hace la cena. Y la otra le canta boleros por la noche.",
+   "at": 12.643,
+   "dur": 3.512,
    "react": [
-    "Rocío"
+    "Vane"
    ]
   },
   {
-   "who": "Rocío",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Plan: mañana todos traemos guindilla. El que llore, es el culpable.",
-   "at": 17.568,
-   "dur": 3.572
+   "text": "Esto ya lo sabe media peluquería. La otra media, a las diez.",
+   "at": 16.885,
+   "dur": 3.207
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al día siguiente, a la hora del café…",
-   "at": 21.32,
-   "dur": 2.027
+   "text": "A las diez y cuarto, el chisme ya tenía tres mujeres y un yate.",
+   "at": 20.272,
+   "dur": 3.648
   },
   {
-   "who": "Álvaro",
+   "who": "Amparo",
    "mode": "shout",
-   "text": "¡¡Se oye a alguien LLORANDO en el despacho del jefe!!",
-   "at": 24.227,
-   "dur": 2.442,
+   "text": "¡¡Dicen que se casa con LAS DOS el sábado!!",
+   "at": 24.8,
+   "dur": 2.903,
    "react": [
-    "Rocío",
-    "Puri"
+    "Vane"
    ]
   },
   {
-   "who": "Puri",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "Don Anselmo, abra. Le vemos la lengua fuera por la cristalera.",
-   "at": 27.399,
-   "dur": 3.307
+   "text": "Buenos días. Soy el papá de Lucía. Os leo desde el principio.",
+   "at": 28.433,
+   "dur": 3.52
   },
   {
-   "who": "Don Anselmo",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "No robaba, probaba. El que mejor cocine organiza la cena de empresa.",
-   "at": 31.436,
-   "dur": 4.053
+   "text": "La que cocina es mi madre. La que canta boleros es el loro.",
+   "at": 32.683,
+   "dur": 3.452
   },
   {
-   "who": "Rocío",
+   "who": "Vane",
    "mode": "deleted",
-   "text": "Pues yo le eché el bote entero de guindilla. Por si acaso.",
-   "at": 36.219,
-   "dur": 2.844
+   "text": "Amparo, tu nieta no se entera de nada. Como tú.",
+   "at": 36.865,
+   "dur": 2.438
   },
   {
-   "who": "Álvaro",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Rocío, que lo hemos leído todos.",
-   "at": 39.793,
-   "dur": 1.769
+   "text": "Vane, que lo hemos leído todos. Y mi nieta también.",
+   "at": 40.033,
+   "dur": 2.796
   },
   {
-   "who": "Don Anselmo",
+   "who": "Jorge",
    "mode": "normal",
-   "text": "Enhorabuena, Rocío. Organizas tú la cena. Menú: todo menos guindilla.",
-   "at": 42.291,
-   "dur": 3.922
+   "text": "Ojo, que el loro repite todo lo que oye. Y Lucía, también.",
+   "at": 43.559,
+   "dur": 3.361
   }
  ],
  "outro": {
-  "text": "¿Qué habrías puesto tú en el tupper para pillar al ladrón?",
-  "at": 46.594
+  "text": "¿Qué es lo más gordo que ha salido en tu grupo de padres?",
+  "at": 47.301
  },
- "duration": 50.78,
- "group": "Oficina 2ª planta 📎",
- "theme": "cielo",
+ "duration": 51.44,
+ "group": "Padres 2ºB · Cole Los Almendros 🎒",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Rocío",
-   "color": "#e64a19",
+   "name": "Amparo",
+   "color": "#c2185b",
+   "voz": "abuela"
+  },
+  {
+   "name": "Vane",
+   "color": "#7b1fa2",
    "voz": "chica"
   },
   {
-   "name": "Álvaro",
-   "color": "#1565c0",
-   "voz": "chico"
-  },
-  {
-   "name": "Puri",
-   "color": "#00897b",
-   "voz": "mujer"
-  },
-  {
-   "name": "Don Anselmo",
-   "color": "#6d4c41",
+   "name": "Jorge",
+   "color": "#2e7d32",
    "voz": "hombre"
   }
  ]
