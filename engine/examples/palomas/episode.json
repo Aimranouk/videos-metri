@@ -1,151 +1,128 @@
 {
- "title": "El farero hace SEÑALES a un barco cada noche… y el barco CONTESTA 🚢",
+ "title": "Corta el césped A GATAS cada tarde… y desde el cielo pone ALGO 🌱",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "pepe"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme salió del faro a las ocho. Al puerto llegó irreconocible.",
+   "text": "En la urba, un vecino corta el césped cada tarde. Con tijeras de uñas.",
    "at": 0.35,
-   "dur": 3.904
+   "dur": 3.968
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi, el farero ha puesto bombilla nueva. Y ya no gira.",
-   "at": 4.784,
-   "dur": 2.828,
-   "to": "rosi",
+   "text": "Mari... el del chalet catorce otra vez. A gatas. Tris, tris.",
+   "at": 4.848,
+   "dur": 3.036,
+   "to": "mari",
    "bubble": {
-    "text": "¡NO GIRA!",
-    "over": "rosi"
+    "text": "¡A GATAS!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Pepe... dicen que el farero se ha quedado quieto. Por amor.",
-   "at": 8.142,
-   "dur": 2.788,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡POR AMOR!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Amor? Si cada noche le hace tres destellos a un barco.",
-   "at": 11.11,
-   "dur": 3.015,
-   "to": "toni",
+   "text": "Eso es que ha perdido el anillo de boda. Y la mujer no lo sabe.",
+   "at": 8.064,
+   "dur": 2.911,
+   "to": "paco",
    "bubble": {
-    "text": "¡SEÑALES!",
-    "over": "toni"
+    "text": "¡EL ANILLO!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y el barco le contesta con la bocina. Dos pitidos. Eso es un sí.",
-   "at": 14.305,
-   "dur": 3.485,
-   "bubble": {
-    "text": "¡UN SÍ!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni",
-    "pepe"
-   ]
+   "text": "Qué va. Es una promesa. Si le toca la lotería, brizna a brizna.",
+   "at": 11.154,
+   "dur": 3.435,
+   "to": "lola"
   },
   {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡El farero se fuga en ese barco y deja el faro a las gaviotas!!",
-   "at": 18.12,
-   "dur": 3.42,
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues yo digo que entrena para el concurso de jardines. Hay jamón de premio.",
+   "at": 14.769,
+   "dur": 3.742,
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "pepe"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
+    "text": "¡JAMÓN!",
+    "over": "lola"
+   }
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Se acabó el debate. Subo hasta las nubes y lo miro desde arriba.",
+   "at": 18.692,
+   "dur": 3.124
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Al mediodía, el farero bajó al muelle. Y el capitán le estaba esperando.",
-   "at": 21.72,
-   "dur": 3.819
+   "text": "Mari sube, sube… y desde el cielo, el césped tiene letras.",
+   "at": 21.996,
+   "dur": 3.115
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "No era amor. El capitán pita porque la bombilla nueva no le deja dormir.",
-   "at": 25.719,
-   "dur": 3.794,
-   "to": "rosi",
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Pone PROHIBIDO PALOMAS!! ¡¡En letras de diez metros!!",
+   "at": 25.44,
+   "dur": 2.339,
    "bubble": {
-    "text": "¡NI AMOR!",
-    "over": "rosi"
+    "text": "¡PROHIBIDO!",
+    "over": "mari"
    },
    "react": [
-    "rosi",
-    "pepe"
+    "lola",
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Y los tres destellos de cada noche?",
-   "at": 29.693,
-   "dur": 1.984,
-   "to": "pepe"
+   "text": "¿Y por qué con tijeras? Con la máquina acabaría en diez minutos.",
+   "at": 27.96,
+   "dur": 3.285,
+   "to": "lola"
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Era el farero pidiendo perdón. Tres veces, que es muy educado.",
-   "at": 31.857,
-   "dur": 3.487
+   "text": "Porque la máquina nos espanta. Quería que lo leyéramos tranquilas.",
+   "at": 31.424,
+   "dur": 3.264,
+   "to": "paco"
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Yo solo digo que desde la bombilla nueva me pongo moreno de noche.",
-   "at": 35.524,
-   "dur": 3.513,
-   "bubble": {
-    "text": "¡MORENO!",
-    "over": "toni"
-   }
+   "text": "Qué detalle. Pues le voy a dejar respuesta. Justo encima de la O.",
+   "at": 34.868,
+   "dur": 3.12
   }
  ],
  "outro": {
-  "text": "¿Qué crees que le dijo el capitán al farero?",
-  "at": 39.417
+  "text": "¿Qué le contestarías tú en el césped?",
+  "at": 38.368
  },
- "duration": 43.05
+ "duration": 41.57
 }
