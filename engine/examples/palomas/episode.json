@@ -1,121 +1,129 @@
 {
- "title": "«Esta noche me llevo al RUBIO»… dice la de los globos 🎈",
+ "title": "La de la lonja SUBASTA a Manolo… su marido, al peso 🐟",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "rosi",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Una frase en el mercadillo. Y a medianoche, media ciudad haciendo maletas.",
+   "text": "En la lonja se subasta de todo. Pero lo de esta mañana no tiene nombre.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 3.84
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... Asun, la de los globos, ha dicho: esta noche me llevo al Rubio.",
-   "at": 4.976,
-   "dur": 3.411,
-   "to": "lola",
+   "text": "Rosi... la Reme, la subastadora, ha dicho: mañana subasto a Manolo.",
+   "at": 4.72,
+   "dur": 3.358,
+   "to": "rosi",
    "bubble": {
-    "text": "¡AL RUBIO!",
-    "over": "lola"
+    "text": "¡A MANOLO!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿El Rubio? ¿El marido de la churrera? ¿Ese Rubio?",
-   "at": 8.567,
-   "dur": 2.395
+   "text": "¿Manolo? ¿Su marido? ¿El que no se levanta del sofá?",
+   "at": 8.258,
+   "dur": 2.691,
+   "to": "toni"
   },
   {
-   "who": "lola",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Lleva un mes diciendo que está harta. Que no pesca ni un resfriado.",
+   "at": 11.13,
+   "dur": 3.634
+  },
+  {
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari... Asun se lleva esta noche al marido de la churrera.",
-   "at": 11.491,
-   "dur": 2.622,
-   "to": "mari",
+   "text": "Y anoche lo subió a la báscula del pescado. Ochenta y dos kilos.",
+   "at": 15.294,
+   "dur": 3.431,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SE LO LLEVA!",
-    "over": "mari"
+    "text": "¡82 KILOS!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Por eso él le compra un globo cada martes. Y no tiene niños.",
-   "at": 14.293,
-   "dur": 2.855
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y dicen que se van con la caja del mercadillo. Lejos.",
-   "at": 17.328,
-   "dur": 2.895
-  },
-  {
-   "who": "mari",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que la de los globos se fuga con el churrero y la caja!!",
-   "at": 20.553,
-   "dur": 2.444,
+   "text": "¡¡Que la Reme subasta a su marido al peso!!",
+   "at": 19.054,
+   "dur": 2.263,
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "mari"
+    "text": "¡AL PESO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. Asun recoge el puesto. Y se lleva a cuestas un león dorado gigante. De globo.",
-   "at": 23.177,
-   "dur": 5.031
+   "text": "Siete de la mañana. Suena la campana. En la mesa, un pez espada enorme.",
+   "at": 21.497,
+   "dur": 3.819
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "El Rubio. El globo que nadie le compra desde hace tres años.",
-   "at": 28.388,
-   "dur": 3.067
+   "text": "Manolo es el pez espada. Lo pescó él. Su primera captura en veinte años.",
+   "at": 25.495,
+   "dur": 4.06
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Dice que le da pena dejarlo solo. Que duerme con él en el sofá.",
-   "at": 31.635,
-   "dur": 3.142
+   "text": "Y Manolo ha pujado por su propio pez. Y lo ha ganado.",
+   "at": 29.736,
+   "dur": 2.714
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues la churrera ya le ha hecho las maletas al suyo. Por si acaso.",
-   "at": 34.957,
-   "dur": 3.381
+   "text": "Cuatrocientos euros. Pagados con la tarjeta de la Reme.",
+   "at": 32.629,
+   "dur": 3.085,
+   "bubble": {
+    "text": "¡CON SU TARJETA!",
+    "over": "carmen"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Ahora sí que lo subasta. Y yo pujo por el sofá.",
+   "at": 35.894,
+   "dur": 2.467
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado mal de Asun?",
-  "at": 38.718
+  "text": "¿Tú cuánto pagarías por Manolo?",
+  "at": 38.741
  },
- "duration": 42.09
+ "duration": 41.82
 }
