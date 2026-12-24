@@ -1,5 +1,5 @@
 {
- "title": "Ezequiel, 80 años: «Esta noche MATILDE duerme conmigo» 🎃",
+ "title": "La wifi nueva se llama «TE ESTOY VIENDO»… y cambia de nombre 📶",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ezequiel tiene ochenta años. Y acaba de escribir esto en el grupo del huerto.",
+   "text": "Martes, once y media de la noche. Aparece una wifi nueva en todo el edificio.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 4.306
   },
   {
-   "who": "Ezequiel",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Esta noche Matilde duerme conmigo. Llevo cuarenta años esperándolo.",
-   "at": 5.197,
-   "dur": 4.444
+   "text": "¿Habéis visto la red nueva? Se llama: TE ESTOY VIENDO.",
+   "at": 5.386,
+   "dur": 2.703
   },
   {
-   "who": "Concha",
+   "who": "Javi",
    "mode": "normal",
-   "text": "¿Matilde? ¿Qué Matilde? Ezequiel es viudo desde el noventa y dos.",
-   "at": 10.372,
-   "dur": 3.659,
+   "text": "Yo la pillo con cuatro rayas. Hasta en el ascensor.",
+   "at": 8.819,
+   "dur": 2.668
+  },
+  {
+   "who": "Puri",
+   "mode": "normal",
+   "text": "Es el nuevo del quinto. Tiene prismáticos. Lo he visto en el balcón.",
+   "at": 12.218,
+   "dur": 3.765
+  },
+  {
+   "who": "Javi",
+   "mode": "normal",
+   "text": "Acaba de cambiar de nombre. Ahora pone: BEGOÑA, ESA BATA.",
+   "at": 16.713,
+   "dur": 3.058,
    "react": [
-    "Lourdes"
+    "Begoña"
    ]
   },
   {
-   "who": "Lourdes",
-   "mode": "normal",
-   "text": "Ayer lo vi con una manta y un termo. Iba silbando.",
-   "at": 14.761,
-   "dur": 2.773
-  },
-  {
-   "who": "Dani",
-   "mode": "normal",
-   "text": "A lo mejor es la del quiosco. Le guarda el periódico todos los días.",
-   "at": 18.264,
-   "dur": 3.639
-  },
-  {
-   "who": "Concha",
-   "mode": "deleted",
-   "text": "La del quiosco tiene novio. Uno con moto y treinta años menos.",
-   "at": 22.633,
-   "dur": 3.806
-  },
-  {
-   "who": "Lourdes",
-   "mode": "normal",
-   "text": "Dice que la va a presentar mañana. Delante de todo el pueblo.",
-   "at": 27.169,
-   "dur": 3.258
-  },
-  {
-   "who": "Dani",
+   "who": "Begoña",
    "mode": "shout",
-   "text": "¡¿Que Ezequiel se CASA mañana?!",
-   "at": 31.307,
-   "dur": 1.526,
+   "text": "¡¿Cómo sabe el COLOR de mi BATA?!",
+   "at": 20.651,
+   "dur": 1.618,
    "react": [
-    "Concha",
-    "Lourdes"
+    "Puri",
+    "Javi"
    ]
   },
   {
-   "who": "Ezequiel",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Qué casar. Matilde es mi calabaza. Ciento doce kilos. Mañana es el concurso.",
-   "at": 33.563,
-   "dur": 4.777
+   "text": "He subido al quinto con un bizcocho. Los prismáticos son para los pájaros.",
+   "at": 22.999,
+   "dur": 4.417
   },
   {
-   "who": "Ezequiel",
+   "who": "Puri",
+   "mode": "deleted",
+   "text": "Y es viudo. Y guapísimo. Me quedo a cenar.",
+   "at": 28.146,
+   "dur": 2.492
+  },
+  {
+   "who": "Javi",
    "mode": "normal",
-   "text": "Duermo en el huerto para que nadie me la toque. Sobre todo tú, Lourdes.",
-   "at": 39.071,
-   "dur": 3.886,
+   "text": "Otra vez. Ahora pone: BEGOÑA, PERDÓNAME. LO DEL MANDO FUE SIN QUERER.",
+   "at": 31.368,
+   "dur": 3.588
+  },
+  {
+   "who": "Begoña",
+   "mode": "normal",
+   "text": "Es Ramón. Mi marido. Lleva tres días sin hablarme. Desde el sofá.",
+   "at": 35.685,
+   "dur": 3.328,
    "react": [
-    "Lourdes"
+    "Javi"
    ]
   },
   {
-   "who": "Concha",
+   "who": "Javi",
    "mode": "normal",
-   "text": "Cuarenta años casada y mi marido no me ha cuidado así ni una noche.",
-   "at": 43.687,
-   "dur": 3.981
+   "text": "Y ahora pone: Y BAJA TÚ LA BASURA.",
+   "at": 39.743,
+   "dur": 1.891
+  },
+  {
+   "who": "Begoña",
+   "mode": "normal",
+   "text": "La wifi ya tiene contraseña. Y Ramón duerme en el ascensor.",
+   "at": 42.365,
+   "dur": 3.456
   }
  ],
  "outro": {
-  "text": "¿Tú también dormirías con tu calabaza la noche antes del concurso?",
-  "at": 48.047
+  "text": "¿Tú perdonarías a Ramón?",
+  "at": 46.201
  },
- "duration": 52.83,
- "group": "Huerto Urbano La Acequia 🥕",
- "theme": "menta",
+ "duration": 49.0,
+ "group": "Vecinos Calle Almendro 14 🌳",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Concha",
-   "color": "#c2368f",
-   "voz": "abuela"
+   "name": "Begoña",
+   "color": "#d6336c",
+   "voz": "mujer"
   },
   {
-   "name": "Dani",
+   "name": "Javi",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Lourdes",
-   "color": "#1f8f6a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Ezequiel",
-   "color": "#e07a2d",
-   "voz": "abuelo"
+   "name": "Puri",
+   "color": "#7a4fd6",
+   "voz": "abuela"
   }
  ]
 }
