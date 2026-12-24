@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El reloj de la torre se ATRASA… y alguien lo frena 🕰️",
+  "mood": "atardecer",
+  "barrio": "las-torres",
+  "cast": ["paco", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "El reloj de la torre va retrasado. Y en el barrio ya nadie duerme tranquilo."},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Pepe... el reloj de la torre se atrasa diez minutos. Cada día.", "bubble": "¡SE ATRASA!", "react": ["pepe"]},
+    {"who": "pepe", "text": "Eso es cosa de Eusebio, el relojero. Sube todas las tardes con un maletín."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen... Eusebio atrasa el reloj a propósito. Para ganar tiempo.", "bubble": "¡A PROPÓSITO!", "react": ["carmen"]},
+    {"who": "carmen", "text": "¿Tiempo para qué? Si está jubilado y no tiene ni perro."},
+    {"who": "paco", "text": "Dicen que en esos diez minutos alguien entra en el banco de la plaza."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que Eusebio está atracando el banco con el reloj!!", "bubble": "¡UN ATRACO!", "react": ["paco", "carmen"]},
+    {"who": "narrador", "text": "Esa tarde lo siguen a la torre. Abre el maletín. Dentro: un destornillador y un bocadillo."},
+    {"who": "paco", "text": "Pues lo arregla y se vuelve a atrasar. Alguien lo frena desde fuera."},
+    {"who": "carmen", "text": "Vale, vale. Soy yo. Me echo la siesta encima del minutero."},
+    {"who": "carmen", "text": "Y no pienso bajarme. Desde ahí se ve todo el barrio. Vuestros nidos también."}
+  ],
+  "outro": "¿Qué chismes crees que ha visto Carmen desde el reloj?"
+}
