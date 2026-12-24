@@ -1,128 +1,143 @@
 {
- "title": "Corta el césped A GATAS cada tarde… y desde el cielo pone ALGO 🌱",
+ "title": "El del chiringuito ENTIERRA una caja en la arena… de noche ⛱️",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "paco"
+  "rosi",
+  "pepe",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la urba, un vecino corta el césped cada tarde. Con tijeras de uñas.",
+   "text": "Rosi lleva tres noches sin dormir. Esta noche, en el chiringuito, por fin lo suelta.",
    "at": 0.35,
-   "dur": 3.968
+   "dur": 4.672
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari... el del chalet catorce otra vez. A gatas. Tris, tris.",
-   "at": 4.848,
-   "dur": 3.036,
-   "to": "mari",
+   "text": "Pepe... he visto al del chiringuito enterrar algo en la arena.",
+   "at": 5.552,
+   "dur": 2.741,
+   "to": "pepe",
    "bubble": {
-    "text": "¡A GATAS!",
-    "over": "mari"
+    "text": "¡ENTERRAR!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Eso es que ha perdido el anillo de boda. Y la mujer no lo sabe.",
-   "at": 8.064,
-   "dur": 2.911,
-   "to": "paco",
-   "bubble": {
-    "text": "¡EL ANILLO!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
+   "text": "¿En diciembre? Si tiene el chiringuito cerrado desde septiembre.",
+   "at": 8.473,
+   "dur": 3.354,
+   "to": "carmen"
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Qué va. Es una promesa. Si le toca la lotería, brizna a brizna.",
-   "at": 11.154,
-   "dur": 3.435,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Pues yo digo que entrena para el concurso de jardines. Hay jamón de premio.",
-   "at": 14.769,
-   "dur": 3.742,
+   "text": "Será la caja del verano. Y no la ha declarado.",
+   "at": 12.007,
+   "dur": 2.557,
    "bubble": {
-    "text": "¡JAMÓN!",
-    "over": "lola"
+    "text": "¡HACIENDA!",
+    "over": "carmen"
    }
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Se acabó el debate. Subo hasta las nubes y lo miro desde arriba.",
-   "at": 18.692,
-   "dur": 3.124
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Era una caja larga, Carmen. Larga como un señor.",
+   "at": 15.094,
+   "dur": 2.935,
+   "to": "carmen",
+   "react": [
+    "carmen",
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Ha enterrado al socio!! ¡¡Por eso este verano no vino!!",
+   "at": 18.359,
+   "dur": 2.781,
+   "bubble": {
+    "text": "¡¡EL SOCIO!!",
+    "over": "pepe"
+   },
+   "react": [
+    "rosi",
+    "carmen"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Mari sube, sube… y desde el cielo, el césped tiene letras.",
-   "at": 21.996,
-   "dur": 3.115
+   "text": "Medianoche. Vuelve el chiringuitero con una pala. Y cava.",
+   "at": 21.32,
+   "dur": 3.093
   },
   {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Pone PROHIBIDO PALOMAS!! ¡¡En letras de diez metros!!",
-   "at": 25.44,
-   "dur": 2.339,
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Saca la caja... y dentro hay una sombrilla. Y un flotador de pato.",
+   "at": 24.594,
+   "dur": 3.618,
    "bubble": {
-    "text": "¡PROHIBIDO!",
-    "over": "mari"
-   },
+    "text": "¿UN PATO?",
+    "over": "carmen"
+   }
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Me lo ha dicho él. Así no paga trastero en invierno.",
+   "at": 28.391,
+   "dur": 2.887
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¿Y el socio?",
+   "at": 31.458,
+   "dur": 0.852,
+   "to": "pepe"
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "En una playa de Canarias. Con la caja del verano.",
+   "at": 32.49,
+   "dur": 2.647,
+   "bubble": {
+    "text": "¡FUGADO!",
+    "over": "carmen"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Pues ya que confesamos... yo también enterré algo ahí. Las gafas de Toni.",
+   "at": 35.666,
+   "dur": 3.697,
    "react": [
-    "lola",
-    "paco"
+    "pepe",
+    "carmen"
    ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Y por qué con tijeras? Con la máquina acabaría en diez minutos.",
-   "at": 27.96,
-   "dur": 3.285,
-   "to": "lola"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Porque la máquina nos espanta. Quería que lo leyéramos tranquilas.",
-   "at": 31.424,
-   "dur": 3.264,
-   "to": "paco"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Qué detalle. Pues le voy a dejar respuesta. Justo encima de la O.",
-   "at": 34.868,
-   "dur": 3.12
   }
  ],
  "outro": {
-  "text": "¿Qué le contestarías tú en el césped?",
-  "at": 38.368
+  "text": "¿Qué habrías pensado tú que había en la caja?",
+  "at": 39.743
  },
- "duration": 41.57
+ "duration": 43.25
 }
