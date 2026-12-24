@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Notas de amor en un libro de la BIBLIOTECA… firmadas «R.» 📚",
+  "group": "Club de Lectura de los Martes 📚",
+  "theme": "noche",
+  "members": [
+    {"name": "Consuelo", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Iván", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Begoña", "color": "#8b5cf6", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, 22:14. En el club de lectura, alguien encuentra una nota."},
+    {"who": "Iván", "text": "El libro de este mes tiene algo escrito a boli: «Te espero en la página doscientos. R.»"},
+    {"who": "Begoña", "text": "¿Y qué hay en la página doscientos?", "react": ["Consuelo"]},
+    {"who": "Iván", "text": "Otra nota: «Mañana, en el banco del río. Que nadie del club lo sepa.»"},
+    {"who": "Begoña", "text": "R… Rafael, el de la panadería. Siempre se lleva las novelas de amor."},
+    {"who": "Consuelo", "mode": "deleted", "text": "Yo siempre he dicho que Rafael lee demasiado."},
+    {"who": "Begoña", "mode": "shout", "text": "¡¡HAY UN ROMANCE SECRETO EN ESTE CLUB!!", "react": ["Iván", "Consuelo"]},
+    {"who": "Iván", "text": "Esperad. El sello de la biblioteca es de mil novecientos setenta y ocho."},
+    {"who": "Consuelo", "text": "Ay. Ese libro lo saqué yo. De soltera."},
+    {"who": "Begoña", "text": "¿¡Consuelo!? ¿Y quién era R?"},
+    {"who": "Consuelo", "text": "Ramiro. Fue al banco del río y nos casamos."},
+    {"who": "Consuelo", "text": "Pero devolvedlo ya, que la multa sigue a mi nombre.", "react": ["Iván"]}
+  ],
+  "outro": "¿Tú escribirías notas en un libro de la biblioteca?"
+}
