@@ -1,121 +1,121 @@
 {
- "title": "El reloj de la torre se ATRASA… y alguien lo frena 🕰️",
+ "title": "«Esta noche me llevo al RUBIO»… dice la de los globos 🎈",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
   "paco",
-  "pepe",
-  "carmen"
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "las-torres",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El reloj de la torre va retrasado. Y en el barrio ya nadie duerme tranquilo.",
+   "text": "Una frase en el mercadillo. Y a medianoche, media ciudad haciendo maletas.",
    "at": 0.35,
-   "dur": 3.87
+   "dur": 4.096
   },
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Pepe... el reloj de la torre se atrasa diez minutos. Cada día.",
-   "at": 4.75,
-   "dur": 3.193,
-   "to": "pepe",
+   "text": "Lola... Asun, la de los globos, ha dicho: esta noche me llevo al Rubio.",
+   "at": 4.976,
+   "dur": 3.411,
+   "to": "lola",
    "bubble": {
-    "text": "¡SE ATRASA!",
-    "over": "pepe"
+    "text": "¡AL RUBIO!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Eso es cosa de Eusebio, el relojero. Sube todas las tardes con un maletín.",
-   "at": 8.123,
-   "dur": 4.308
+   "text": "¿El Rubio? ¿El marido de la churrera? ¿Ese Rubio?",
+   "at": 8.567,
+   "dur": 2.395
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Carmen... Eusebio atrasa el reloj a propósito. Para ganar tiempo.",
-   "at": 12.961,
-   "dur": 3.596,
-   "to": "carmen",
+   "text": "Mari... Asun se lleva esta noche al marido de la churrera.",
+   "at": 11.491,
+   "dur": 2.622,
+   "to": "mari",
    "bubble": {
-    "text": "¡A PROPÓSITO!",
-    "over": "carmen"
+    "text": "¡SE LO LLEVA!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Tiempo para qué? Si está jubilado y no tiene ni perro.",
-   "at": 16.737,
-   "dur": 2.888
+   "text": "Por eso él le compra un globo cada martes. Y no tiene niños.",
+   "at": 14.293,
+   "dur": 2.855
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Dicen que en esos diez minutos alguien entra en el banco de la plaza.",
-   "at": 19.805,
-   "dur": 3.717
+   "text": "Y dicen que se van con la caja del mercadillo. Lejos.",
+   "at": 17.328,
+   "dur": 2.895
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que Eusebio está atracando el banco con el reloj!!",
-   "at": 23.852,
-   "dur": 2.758,
+   "text": "¡¡Que la de los globos se fuga con el churrero y la caja!!",
+   "at": 20.553,
+   "dur": 2.444,
    "bubble": {
-    "text": "¡UN ATRACO!",
-    "over": "pepe"
+    "text": "¡SE FUGAN!",
+    "over": "mari"
    },
    "react": [
     "paco",
-    "carmen"
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa tarde lo siguen a la torre. Abre el maletín. Dentro: un destornillador y un bocadillo.",
-   "at": 26.791,
-   "dur": 4.843
+   "text": "Medianoche. Asun recoge el puesto. Y se lleva a cuestas un león dorado gigante. De globo.",
+   "at": 23.177,
+   "dur": 5.031
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "El Rubio. El globo que nadie le compra desde hace tres años.",
+   "at": 28.388,
+   "dur": 3.067
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Dice que le da pena dejarlo solo. Que duerme con él en el sofá.",
+   "at": 31.635,
+   "dur": 3.142
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Pues lo arregla y se vuelve a atrasar. Alguien lo frena desde fuera.",
-   "at": 31.813,
-   "dur": 3.541
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Vale, vale. Soy yo. Me echo la siesta encima del minutero.",
-   "at": 35.535,
-   "dur": 3.211
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Y no pienso bajarme. Desde ahí se ve todo el barrio. Vuestros nidos también.",
-   "at": 38.926,
-   "dur": 4.082
+   "text": "Pues la churrera ya le ha hecho las maletas al suyo. Por si acaso.",
+   "at": 34.957,
+   "dur": 3.381
   }
  ],
  "outro": {
-  "text": "¿Qué chismes crees que ha visto Carmen desde el reloj?",
-  "at": 43.388
+  "text": "¿Tú también habrías pensado mal de Asun?",
+  "at": 38.718
  },
- "duration": 47.3
+ "duration": 42.09
 }
