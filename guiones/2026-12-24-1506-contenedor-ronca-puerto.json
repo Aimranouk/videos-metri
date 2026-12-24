@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un contenedor del puerto RONCA… y lleva así una semana 📦",
+  "mood": "manana",
+  "barrio": "el-puerto",
+  "cast": ["lola", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En el puerto hay un contenedor que ronca. Y lleva así una semana."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... el contenedor azul del muelle tres. Ronca. Lo he oído yo.", "bubble": "¡RONCA!", "react": ["mari"]},
+    {"who": "mari", "text": "Eso es un polizón. Ha llegado de lejos y no tiene dónde dormir."},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi... en el contenedor azul vive un polizón gigante. Ronca como un barco.", "bubble": "¡POLIZÓN!", "react": ["rosi"]},
+    {"who": "rosi", "text": "¿Gigante? Entonces ahí dentro hay un animal. De circo, como mínimo."},
+    {"who": "lola", "text": "A las seis de la mañana se abre la puerta. Hoy lo pillamos."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que en el muelle tres hay un OSO escondido!!", "bubble": "¡UN OSO!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Seis en punto. Se abre la puerta. Y sale Basilio, el gruista. En pijama."},
+    {"who": "lola", "text": "¿Basilio? Si tiene un chalé con jardín y todo."},
+    {"who": "mari", "text": "Tenía. Su mujer lo ha echado por roncar. Esto es lo único insonorizado."},
+    {"who": "rosi", "text": "Y yo gritando que era un oso... Bueno, roncar, ronca igual."}
+  ],
+  "outro": "¿A quién mandarías tú a dormir al contenedor?"
+}
