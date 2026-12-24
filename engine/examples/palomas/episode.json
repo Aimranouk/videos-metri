@@ -1,152 +1,160 @@
 {
- "title": "Tiende la MISMA camisa de hombre cada mañana… y vive SOLA 👔",
+ "title": "Lleva TRES semanas hablando con la fuente… y hoy lo suelta ⛲",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "paco",
-  "toni"
+  "rosi",
+  "pepe",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el edificio entendía la camisa del cuarto. Hasta esta mañana.",
+   "text": "Un hombre lleva tres semanas hablando solo en la fuente del pueblo. Hoy, las palomas investigan.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 5.158
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Paco... la del cuarto tiende una camisa de hombre. Y vive sola.",
-   "at": 4.805,
-   "dur": 2.964,
-   "to": "paco",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Pepe, apunta. Don Celestino. Cada tarde a las siete, hablando con la fuente.",
+   "at": 5.688,
+   "dur": 4.388,
+   "to": "pepe",
    "bubble": {
-    "text": "¡VIVE SOLA!",
-    "over": "paco"
+    "text": "CASO ABIERTO",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Será de un novio secreto. De los que se van antes de que amanezca.",
-   "at": 7.95,
-   "dur": 3.387,
-   "to": "toni",
+   "text": "Ensaya algo. Se toca la boina y suspira: ya no puedo más.",
+   "at": 10.256,
+   "dur": 3.433,
+   "to": "rosi",
    "bubble": {
-    "text": "¿NOVIO?",
-    "over": "toni"
+    "text": "¡NO PUEDE MÁS!",
+    "over": "rosi"
    }
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Qué novio. Es la misma camisa. Todos los días. Y ya está seca.",
-   "at": 11.866,
-   "dur": 3.299,
-   "to": "lola",
+   "text": "Rosi... ayer le vi comprar flores. Y una colonia carísima.",
+   "at": 14.219,
+   "dur": 2.857,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LA MISMA!",
-    "over": "lola"
+    "text": "¡COLONIA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Lo he investigado. Por la noche la mete en casa... y le da las buenas noches.",
-   "at": 15.345,
-   "dur": 3.639
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿Le habla a una camisa? ¿Y la camisa qué le dice?",
-   "at": 19.165,
-   "dur": 2.447,
-   "to": "lola",
+   "text": "Flores, colonia y discurso ensayado. Eso es una declaración de amor.",
+   "at": 17.256,
+   "dur": 3.964,
    "bubble": {
-    "text": "¿LE HABLA?",
-    "over": "lola"
-   }
-  },
-  {
-   "who": "toni",
-   "mode": "shout",
-   "text": "¡¡Que tiene nombre!! ¡¡Se llama Anselmo y le plancha el cuello!!",
-   "at": 21.942,
-   "dur": 2.668,
-   "bubble": {
-    "text": "¡¡ANSELMO!!",
-    "over": "toni"
+    "text": "¡AMOR!",
+    "over": "rosi"
    },
    "react": [
-    "paco",
-    "lola"
+    "mari",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la del tercero se asoma. Y lo cuenta todo.",
-   "at": 24.79,
-   "dur": 2.795
+   "text": "En un cuarto de hora, medio pueblo sabía que Celestino se declaraba en las fiestas.",
+   "at": 21.4,
+   "dur": 4.288
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Anselmo no es un novio, Paco. Es un espantapalomas.",
-   "at": 27.764,
-   "dur": 2.618,
-   "to": "paco",
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Se va a declarar a la Purita del estanco delante de todo el pueblo!!",
+   "at": 26.018,
+   "dur": 3.376,
    "bubble": {
-    "text": "¡ESPANTA... QUÉ!",
-    "over": "paco"
+    "text": "¡ESCÁNDALO!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "toni"
+    "rosi",
+    "mari"
    ]
   },
   {
-   "who": "paco",
+   "who": "narrador",
    "mode": "normal",
-   "text": "¿Para espantar a quién? Si aquí solo venimos nosotras.",
-   "at": 30.563,
-   "dur": 2.776
+   "text": "Esa tarde, Celestino llegó a la fuente con las flores. Miró hacia arriba. Y habló.",
+   "at": 29.574,
+   "dur": 4.32
   },
   {
-   "who": "toni",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Por eso, Paco. Por eso.",
-   "at": 33.519,
-   "dur": 1.419,
-   "to": "paco"
+   "text": "Palomas, os lo pido por favor. En la boina nueva, no. Os he traído flores.",
+   "at": 34.074,
+   "dur": 4.053
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Pues desde que llegó Anselmo, yo duermo en su bolsillo. Calentita.",
-   "at": 35.468,
-   "dur": 3.333,
+   "who": "mari",
+   "mode": "normal",
+   "text": "¿A nosotras? ¿Tres semanas ensayando para nosotras?",
+   "at": 38.308,
+   "dur": 2.469,
+   "bubble": {
+    "text": "¿A NOSOTRAS?",
+    "over": "mari"
+   },
    "react": [
-    "paco",
-    "toni"
+    "rosi",
+    "pepe"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Caso cerrado. La colonia era para la boina. Por nuestra culpa.",
+   "at": 40.957,
+   "dur": 3.383,
+   "bubble": {
+    "text": "CASO CERRADO",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Pues que se compre un paraguas. Las flores, me las quedo.",
+   "at": 44.52,
+   "dur": 2.932,
+   "bubble": {
+    "text": "¡PARAGUAS!",
+    "over": "pepe"
+   },
+   "react": [
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú también le darías las buenas noches a Anselmo?",
-  "at": 39.18
+  "text": "¿Tú le harías caso a Don Celestino?",
+  "at": 47.832
  },
- "duration": 43.09
+ "duration": 51.1
 }
