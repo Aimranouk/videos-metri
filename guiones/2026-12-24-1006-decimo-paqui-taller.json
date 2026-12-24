@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La que guarda el DÉCIMO de la peña deja el trabajo… HOY 🍀",
+  "group": "Lotería del Taller 🍀",
+  "theme": "cielo",
+  "members": [
+    {"name": "Sagrario", "color": "#c2185b", "voz": "mujer"},
+    {"name": "Iker", "color": "#00838f", "voz": "chico"},
+    {"name": "Paqui", "color": "#ef6c00", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Veinticuatro de diciembre, ocho y cuarto. En el grupo de la lotería del taller cae una bomba."},
+    {"who": "Sagrario", "text": "¿Sabéis que Paqui ha dejado el taller? Sin avisar a nadie."},
+    {"who": "Iker", "text": "¿Paqui? ¿La que guarda el décimo de la peña?", "react": ["Sagrario"]},
+    {"who": "Sagrario", "text": "Esa. Y esta mañana la han visto comprándose un abrigo de pieles."},
+    {"who": "Iker", "text": "Mi madre dice que ha vendido el piso. Y que se va a una isla."},
+    {"who": "narrador", "text": "A las nueve, el chisme ya tenía yate, isla y novio caribeño."},
+    {"who": "Sagrario", "mode": "shout", "text": "¡¡Nos ha tocado el Gordo y se ha largado con el décimo!!", "react": ["Iker"]},
+    {"who": "Paqui", "text": "Os leo. No ha tocado nada. Respirad."},
+    {"who": "Iker", "text": "¿Entonces por qué te has ido del taller, Paqui?"},
+    {"who": "Paqui", "text": "Porque el décimo es del Niño. Sale el seis de enero."},
+    {"who": "Paqui", "text": "Y va a tocar. Lo sé. Así que he dimitido antes, para ir ganando tiempo.", "react": ["Iker", "Sagrario"]},
+    {"who": "Sagrario", "mode": "deleted", "text": "Pues yo acabo de dimitir también. Por si acaso."}
+  ],
+  "outro": "¿Tú también dimitirías antes del sorteo?"
+}
