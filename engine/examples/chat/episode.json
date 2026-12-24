@@ -1,5 +1,5 @@
 {
- "title": "El profe de autoescuela NUNCA conduce… ya sabemos por qué 🚦",
+ "title": "Notas de amor en un libro de la BIBLIOTECA… firmadas «R.» 📚",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,111 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en la autoescuela sabía lo de Valentín… hasta esta tarde.",
+   "text": "Martes, 22:14. En el club de lectura, alguien encuentra una nota.",
    "at": 0.35,
-   "dur": 3.328
+   "dur": 4.267
   },
   {
-   "who": "Noelia",
+   "who": "Iván",
    "mode": "normal",
-   "text": "¿Os habéis fijado? Valentín nunca conduce. Ni un metro. Jamás.",
-   "at": 4.408,
-   "dur": 3.292
+   "text": "El libro de este mes tiene algo escrito a boli: «Te espero en la página doscientos. R.»",
+   "at": 5.347,
+   "dur": 4.359
   },
   {
-   "who": "Sergio",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Dice que es para que practiquemos nosotros, ¿no?",
-   "at": 8.43,
-   "dur": 2.488
-  },
-  {
-   "who": "Mamen",
-   "mode": "normal",
-   "text": "Mi cuñada lo vio en el autobús. Con la carpeta del examen.",
-   "at": 11.648,
-   "dur": 3.156,
+   "text": "¿Y qué hay en la página doscientos?",
+   "at": 10.436,
+   "dur": 1.93,
    "react": [
-    "Noelia"
+    "Consuelo"
    ]
   },
   {
-   "who": "Noelia",
+   "who": "Iván",
    "mode": "normal",
-   "text": "¡Y en Tráfico le saludan todos por su nombre! Hasta el vigilante.",
-   "at": 15.534,
-   "dur": 3.197
+   "text": "Otra nota: «Mañana, en el banco del río. Que nadie del club lo sepa.»",
+   "at": 13.096,
+   "dur": 3.539
   },
   {
-   "who": "Sergio",
+   "who": "Begoña",
+   "mode": "normal",
+   "text": "R… Rafael, el de la panadería. Siempre se lleva las novelas de amor.",
+   "at": 17.365,
+   "dur": 3.902
+  },
+  {
+   "who": "Consuelo",
    "mode": "deleted",
-   "text": "Igual es examinador secreto y nos espía a todos.",
-   "at": 19.461,
-   "dur": 2.805
+   "text": "Yo siempre he dicho que Rafael lee demasiado.",
+   "at": 21.997,
+   "dur": 2.797
   },
   {
-   "who": "Mamen",
+   "who": "Begoña",
    "mode": "shout",
-   "text": "¡¿Que Valentín lleva ONCE suspensos del carnet?!",
-   "at": 23.147,
-   "dur": 2.52,
+   "text": "¡¡HAY UN ROMANCE SECRETO EN ESTE CLUB!!",
+   "at": 25.674,
+   "dur": 2.005,
    "react": [
-    "Sergio",
-    "Noelia"
+    "Iván",
+    "Consuelo"
    ]
   },
   {
-   "who": "Valentín",
+   "who": "Iván",
    "mode": "normal",
-   "text": "Doce. El de esta mañana también cuenta.",
-   "at": 26.397,
-   "dur": 2.304
+   "text": "Esperad. El sello de la biblioteca es de mil novecientos setenta y ocho.",
+   "at": 28.409,
+   "dur": 3.725
   },
   {
-   "who": "Valentín",
+   "who": "Consuelo",
    "mode": "normal",
-   "text": "Y no fue culpa mía. El examinador me ponía nervioso.",
-   "at": 29.431,
-   "dur": 3.285
+   "text": "Ay. Ese libro lo saqué yo. De soltera.",
+   "at": 32.864,
+   "dur": 2.267
   },
   {
-   "who": "Noelia",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Valentín… el examinador era tu alumno del año pasado.",
-   "at": 33.446,
-   "dur": 2.936,
+   "text": "¿¡Consuelo!? ¿Y quién era R?",
+   "at": 35.861,
+   "dur": 1.451
+  },
+  {
+   "who": "Consuelo",
+   "mode": "normal",
+   "text": "Ramiro. Fue al banco del río y nos casamos.",
+   "at": 38.042,
+   "dur": 2.586
+  },
+  {
+   "who": "Consuelo",
+   "mode": "normal",
+   "text": "Pero devolvedlo ya, que la multa sigue a mi nombre.",
+   "at": 41.358,
+   "dur": 2.797,
    "react": [
-    "Mamen"
+    "Iván"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú aprobarías a Valentín?",
-  "at": 36.763
+  "text": "¿Tú escribirías notas en un libro de la biblioteca?",
+  "at": 44.535
  },
- "duration": 39.56,
- "group": "Autoescuela Turno Tarde 🚗",
- "theme": "chicle",
+ "duration": 48.49,
+ "group": "Club de Lectura de los Martes 📚",
+ "theme": "noche",
  "members": [
   {
-   "name": "Noelia",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Consuelo",
+   "color": "#c2410c",
+   "voz": "abuela"
   },
   {
-   "name": "Sergio",
+   "name": "Iván",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Mamen",
-   "color": "#1f8f6a",
+   "name": "Begoña",
+   "color": "#8b5cf6",
    "voz": "mujer"
-  },
-  {
-   "name": "Valentín",
-   "color": "#d9822b",
-   "voz": "hombre"
   }
  ]
 }
