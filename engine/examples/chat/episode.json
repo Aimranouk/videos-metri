@@ -1,5 +1,5 @@
 {
- "title": "Notas de amor en un libro de la BIBLIOTECA… firmadas «R.» 📚",
+ "title": "«Me he FUGADO con Benito»… escribe la abuela del viaje ❄️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, 22:14. En el club de lectura, alguien encuentra una nota.",
+   "text": "Viaje a la nieve, día tres. Siete de la mañana. Llega un mensaje.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 3.456
   },
   {
-   "who": "Iván",
+   "who": "Purita",
    "mode": "normal",
-   "text": "El libro de este mes tiene algo escrito a boli: «Te espero en la página doscientos. R.»",
-   "at": 5.347,
-   "dur": 4.359
+   "text": "Me he escapado con Benito. No me esperéis para desayunar.",
+   "at": 4.536,
+   "dur": 3.417
   },
   {
-   "who": "Begoña",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "¿Y qué hay en la página doscientos?",
-   "at": 10.436,
-   "dur": 1.93,
-   "react": [
-    "Consuelo"
-   ]
+   "text": "¿Benito? ¿El viudo de la habitación doce?",
+   "at": 8.683,
+   "dur": 2.328
   },
   {
-   "who": "Iván",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Otra nota: «Mañana, en el banco del río. Que nadie del club lo sepa.»",
-   "at": 13.096,
-   "dur": 3.539
+   "text": "Soy la guía. Anoche bailaron cinco pasodobles seguidos. Yo lo vi venir.",
+   "at": 11.741,
+   "dur": 3.84
   },
   {
-   "who": "Begoña",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "R… Rafael, el de la panadería. Siempre se lleva las novelas de amor.",
-   "at": 17.365,
-   "dur": 3.902
+   "text": "Y Benito se ha dejado la dentadura en el lavabo. Se fue con prisa.",
+   "at": 16.311,
+   "dur": 3.848
   },
   {
-   "who": "Consuelo",
-   "mode": "deleted",
-   "text": "Yo siempre he dicho que Rafael lee demasiado.",
-   "at": 21.997,
-   "dur": 2.797
-  },
-  {
-   "who": "Begoña",
+   "who": "Lourdes",
    "mode": "shout",
-   "text": "¡¡HAY UN ROMANCE SECRETO EN ESTE CLUB!!",
-   "at": 25.674,
-   "dur": 2.005,
+   "text": "¡¡QUE LA PURITA SE HA FUGADO A LOS OCHENTA!!",
+   "at": 21.039,
+   "dur": 2.131,
    "react": [
-    "Iván",
-    "Consuelo"
+    "Ramón"
    ]
   },
   {
-   "who": "Iván",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Esperad. El sello de la biblioteca es de mil novecientos setenta y ocho.",
-   "at": 28.409,
-   "dur": 3.725
+   "text": "Ocho y cuarto. Purita manda una foto desde lo alto de la pista negra.",
+   "at": 23.349,
+   "dur": 3.819
   },
   {
-   "who": "Consuelo",
+   "who": "Purita",
    "mode": "normal",
-   "text": "Ay. Ese libro lo saqué yo. De soltera.",
-   "at": 32.864,
-   "dur": 2.267
+   "text": "Benito es el perro del hotel. Me ha subido aquí en trineo.",
+   "at": 27.898,
+   "dur": 3.266
   },
   {
-   "who": "Begoña",
+   "who": "Purita",
    "mode": "normal",
-   "text": "¿¡Consuelo!? ¿Y quién era R?",
-   "at": 35.861,
-   "dur": 1.451
+   "text": "Y ahora no sé bajar. Mandad a alguien, que se me congela la permanente.",
+   "at": 31.894,
+   "dur": 4.102
   },
   {
-   "who": "Consuelo",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Ramiro. Fue al banco del río y nos casamos.",
-   "at": 38.042,
-   "dur": 2.586
+   "text": "Ya sube Benito. El viudo. En pijama y sin dientes.",
+   "at": 36.725,
+   "dur": 3.078
   },
   {
-   "who": "Consuelo",
+   "who": "Lourdes",
+   "mode": "deleted",
+   "text": "Pues ya puestos, que se fugue con los dos.",
+   "at": 40.533,
+   "dur": 2.208
+  },
+  {
+   "who": "Purita",
    "mode": "normal",
-   "text": "Pero devolvedlo ya, que la multa sigue a mi nombre.",
-   "at": 41.358,
-   "dur": 2.797,
-   "react": [
-    "Iván"
-   ]
+   "text": "Ha llegado. Y el perro se ha vuelto solo. Esto ya sí es una fuga.",
+   "at": 43.471,
+   "dur": 3.65
   }
  ],
  "outro": {
-  "text": "¿Tú escribirías notas en un libro de la biblioteca?",
-  "at": 44.535
+  "text": "¿Con qué Benito te fugarías tú?",
+  "at": 47.502
  },
- "duration": 48.49,
- "group": "Club de Lectura de los Martes 📚",
- "theme": "noche",
+ "duration": 50.56,
+ "group": "Viaje a la Nieve · Jubilados ❄️",
+ "theme": "menta",
  "members": [
   {
-   "name": "Consuelo",
-   "color": "#c2410c",
+   "name": "Purita",
+   "color": "#e0457a",
    "voz": "abuela"
   },
   {
-   "name": "Iván",
+   "name": "Ramón",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "abuelo"
   },
   {
-   "name": "Begoña",
-   "color": "#8b5cf6",
+   "name": "Lourdes",
+   "color": "#1f8f6a",
    "voz": "mujer"
   }
  ]
