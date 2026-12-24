@@ -1,5 +1,5 @@
 {
- "title": "La wifi nueva se llama «TE ESTOY VIENDO»… y cambia de nombre 📶",
+ "title": "El profe de autoescuela NUNCA conduce… ya sabemos por qué 🚦",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,111 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, once y media de la noche. Aparece una wifi nueva en todo el edificio.",
+   "text": "Nadie en la autoescuela sabía lo de Valentín… hasta esta tarde.",
    "at": 0.35,
-   "dur": 4.306
+   "dur": 3.328
   },
   {
-   "who": "Begoña",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "¿Habéis visto la red nueva? Se llama: TE ESTOY VIENDO.",
-   "at": 5.386,
-   "dur": 2.703
+   "text": "¿Os habéis fijado? Valentín nunca conduce. Ni un metro. Jamás.",
+   "at": 4.408,
+   "dur": 3.292
   },
   {
-   "who": "Javi",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "Yo la pillo con cuatro rayas. Hasta en el ascensor.",
-   "at": 8.819,
-   "dur": 2.668
+   "text": "Dice que es para que practiquemos nosotros, ¿no?",
+   "at": 8.43,
+   "dur": 2.488
   },
   {
-   "who": "Puri",
+   "who": "Mamen",
    "mode": "normal",
-   "text": "Es el nuevo del quinto. Tiene prismáticos. Lo he visto en el balcón.",
-   "at": 12.218,
-   "dur": 3.765
-  },
-  {
-   "who": "Javi",
-   "mode": "normal",
-   "text": "Acaba de cambiar de nombre. Ahora pone: BEGOÑA, ESA BATA.",
-   "at": 16.713,
-   "dur": 3.058,
+   "text": "Mi cuñada lo vio en el autobús. Con la carpeta del examen.",
+   "at": 11.648,
+   "dur": 3.156,
    "react": [
-    "Begoña"
+    "Noelia"
    ]
   },
   {
-   "who": "Begoña",
-   "mode": "shout",
-   "text": "¡¿Cómo sabe el COLOR de mi BATA?!",
-   "at": 20.651,
-   "dur": 1.618,
-   "react": [
-    "Puri",
-    "Javi"
-   ]
-  },
-  {
-   "who": "Puri",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "He subido al quinto con un bizcocho. Los prismáticos son para los pájaros.",
-   "at": 22.999,
-   "dur": 4.417
+   "text": "¡Y en Tráfico le saludan todos por su nombre! Hasta el vigilante.",
+   "at": 15.534,
+   "dur": 3.197
   },
   {
-   "who": "Puri",
+   "who": "Sergio",
    "mode": "deleted",
-   "text": "Y es viudo. Y guapísimo. Me quedo a cenar.",
-   "at": 28.146,
-   "dur": 2.492
+   "text": "Igual es examinador secreto y nos espía a todos.",
+   "at": 19.461,
+   "dur": 2.805
   },
   {
-   "who": "Javi",
-   "mode": "normal",
-   "text": "Otra vez. Ahora pone: BEGOÑA, PERDÓNAME. LO DEL MANDO FUE SIN QUERER.",
-   "at": 31.368,
-   "dur": 3.588
-  },
-  {
-   "who": "Begoña",
-   "mode": "normal",
-   "text": "Es Ramón. Mi marido. Lleva tres días sin hablarme. Desde el sofá.",
-   "at": 35.685,
-   "dur": 3.328,
+   "who": "Mamen",
+   "mode": "shout",
+   "text": "¡¿Que Valentín lleva ONCE suspensos del carnet?!",
+   "at": 23.147,
+   "dur": 2.52,
    "react": [
-    "Javi"
+    "Sergio",
+    "Noelia"
    ]
   },
   {
-   "who": "Javi",
+   "who": "Valentín",
    "mode": "normal",
-   "text": "Y ahora pone: Y BAJA TÚ LA BASURA.",
-   "at": 39.743,
-   "dur": 1.891
+   "text": "Doce. El de esta mañana también cuenta.",
+   "at": 26.397,
+   "dur": 2.304
   },
   {
-   "who": "Begoña",
+   "who": "Valentín",
    "mode": "normal",
-   "text": "La wifi ya tiene contraseña. Y Ramón duerme en el ascensor.",
-   "at": 42.365,
-   "dur": 3.456
+   "text": "Y no fue culpa mía. El examinador me ponía nervioso.",
+   "at": 29.431,
+   "dur": 3.285
+  },
+  {
+   "who": "Noelia",
+   "mode": "normal",
+   "text": "Valentín… el examinador era tu alumno del año pasado.",
+   "at": 33.446,
+   "dur": 2.936,
+   "react": [
+    "Mamen"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú perdonarías a Ramón?",
-  "at": 46.201
+  "text": "¿Tú aprobarías a Valentín?",
+  "at": 36.763
  },
- "duration": 49.0,
- "group": "Vecinos Calle Almendro 14 🌳",
- "theme": "cielo",
+ "duration": 39.56,
+ "group": "Autoescuela Turno Tarde 🚗",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#d6336c",
-   "voz": "mujer"
+   "name": "Noelia",
+   "color": "#e0457a",
+   "voz": "chica"
   },
   {
-   "name": "Javi",
+   "name": "Sergio",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Puri",
-   "color": "#7a4fd6",
-   "voz": "abuela"
+   "name": "Mamen",
+   "color": "#1f8f6a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Valentín",
+   "color": "#d9822b",
+   "voz": "hombre"
   }
  ]
 }
