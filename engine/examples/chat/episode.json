@@ -1,5 +1,5 @@
 {
- "title": "«Me he FUGADO con Benito»… escribe la abuela del viaje ❄️",
+ "title": "Un cartel en el 6ºB cuenta los días… y hoy pone CERO ⏳",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Viaje a la nieve, día tres. Siete de la mañana. Llega un mensaje.",
+   "text": "Bloque cuatro. Un cartel en el sexto B tiene al edificio sin dormir.",
    "at": 0.35,
-   "dur": 3.456
+   "dur": 3.797
   },
   {
-   "who": "Purita",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Me he escapado con Benito. No me esperéis para desayunar.",
-   "at": 4.536,
-   "dur": 3.417
+   "text": "¿Habéis visto la ventana del sexto B? Hoy pone: faltan tres días.",
+   "at": 4.877,
+   "dur": 3.975
   },
   {
-   "who": "Ramón",
+   "who": "Quique",
    "mode": "normal",
-   "text": "¿Benito? ¿El viudo de la habitación doce?",
-   "at": 8.683,
-   "dur": 2.328
+   "text": "Ayer ponía cuatro. Eso es una cuenta atrás, señora Amparo.",
+   "at": 9.582,
+   "dur": 3.265
   },
   {
-   "who": "Lourdes",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Soy la guía. Anoche bailaron cinco pasodobles seguidos. Yo lo vi venir.",
-   "at": 11.741,
-   "dur": 3.84
+   "text": "Será una mudanza. O una boda. O que se va del país.",
+   "at": 13.577,
+   "dur": 2.816
   },
   {
-   "who": "Ramón",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Y Benito se ha dejado la dentadura en el lavabo. Se fue con prisa.",
-   "at": 16.311,
-   "dur": 3.848
-  },
-  {
-   "who": "Lourdes",
-   "mode": "shout",
-   "text": "¡¡QUE LA PURITA SE HA FUGADO A LOS OCHENTA!!",
-   "at": 21.039,
-   "dur": 2.131,
-   "react": [
-    "Ramón"
-   ]
+   "text": "Yo oigo un taladro cada noche. Ahí se prepara algo gordo.",
+   "at": 17.123,
+   "dur": 3.504
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ocho y cuarto. Purita manda una foto desde lo alto de la pista negra.",
-   "at": 23.349,
-   "dur": 3.819
+   "text": "Tres días después. Seis de la mañana. Todos miran la ventana.",
+   "at": 20.807,
+   "dur": 3.221
   },
   {
-   "who": "Purita",
+   "who": "Quique",
+   "mode": "shout",
+   "text": "¡¡HOY EL CARTEL PONE FALTAN CERO DÍAS!!",
+   "at": 24.908,
+   "dur": 2.045,
+   "react": [
+    "Amparo",
+    "Fermín"
+   ]
+  },
+  {
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Benito es el perro del hotel. Me ha subido aquí en trineo.",
-   "at": 27.898,
-   "dur": 3.266
+   "text": "Hola. Soy la del sexto B. Me acaba de meter el presidente.",
+   "at": 27.683,
+   "dur": 3.044
   },
   {
-   "who": "Purita",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Y ahora no sé bajar. Mandad a alguien, que se me congela la permanente.",
-   "at": 31.894,
-   "dur": 4.102
+   "text": "El cartel es para el del quinto B. Le presté mi taladro en septiembre.",
+   "at": 31.458,
+   "dur": 3.572
   },
   {
-   "who": "Ramón",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Ya sube Benito. El viudo. En pijama y sin dientes.",
-   "at": 36.725,
-   "dur": 3.078
+   "text": "Me juró que me lo devolvía en Navidad. Feliz Navidad, Fermín.",
+   "at": 35.76,
+   "dur": 3.193
   },
   {
-   "who": "Lourdes",
+   "who": "Fermín",
    "mode": "deleted",
-   "text": "Pues ya puestos, que se fugue con los dos.",
-   "at": 40.533,
-   "dur": 2.208
+   "text": "Uy. Ese taladro lo vendí en octubre.",
+   "at": 39.683,
+   "dur": 1.899
   },
   {
-   "who": "Purita",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Ha llegado. Y el perro se ha vuelto solo. Esto ya sí es una fuga.",
-   "at": 43.471,
-   "dur": 3.65
+   "text": "Fermín, si lo vendiste… ¿qué taladro suena cada noche en tu casa?",
+   "at": 42.312,
+   "dur": 3.61
   }
  ],
  "outro": {
-  "text": "¿Con qué Benito te fugarías tú?",
-  "at": 47.502
+  "text": "¿Tú devuelves lo que te prestan?",
+  "at": 46.301
  },
- "duration": 50.56,
- "group": "Viaje a la Nieve · Jubilados ❄️",
- "theme": "menta",
+ "duration": 49.38,
+ "group": "Vecinos Bloque 4 🏢",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Purita",
+   "name": "Amparo",
    "color": "#e0457a",
    "voz": "abuela"
   },
   {
-   "name": "Ramón",
+   "name": "Quique",
    "color": "#2d7be0",
-   "voz": "abuelo"
+   "voz": "chico"
   },
   {
-   "name": "Lourdes",
+   "name": "Fermín",
+   "color": "#c7741a",
+   "voz": "hombre"
+  },
+  {
+   "name": "Lucía",
    "color": "#1f8f6a",
-   "voz": "mujer"
+   "voz": "chica"
   }
  ]
 }
