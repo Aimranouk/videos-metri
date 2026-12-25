@@ -1,32 +1,47 @@
 {
- "title": "Don Eusebio trae MIGAS para dos… y no son para nosotras 🍞",
+ "title": "Cada mañana aparece un ENANITO en la fuente… hoy hay DOCE 🧙",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "mari",
-  "pepe",
-  "toni"
+  "toni",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cuarenta años dándonos migas en el mismo banco. Y anoche, todo cambió.",
+   "text": "Lo de la rotonda empezó con un enanito de jardín. Hoy ya van doce.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 3.52
   },
   {
-   "who": "mari",
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Rosi, mira la fuente. Otro enanito. Y este lleva gorro rojo.",
+   "at": 4.4,
+   "dur": 3.194,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡OTRO!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pepe, Don Eusebio ha traído dos bocadillos. Y uno lleva lazo.",
-   "at": 4.626,
-   "dur": 3.084,
+   "text": "Pepe, eso es una señal. Alguien le está mandando un mensaje al barrio.",
+   "at": 7.774,
+   "dur": 3.726,
    "to": "pepe",
    "bubble": {
-    "text": "¡DOS!",
+    "text": "¡UNA SEÑAL!",
     "over": "pepe"
    },
    "react": [
@@ -36,127 +51,114 @@
   {
    "who": "pepe",
    "mode": "whisper",
-   "text": "Toni... que Don Eusebio tiene novia. Y cenan aquí, en nuestro banco.",
-   "at": 8.24,
-   "dur": 3.6,
+   "text": "Dicen que es la del quinto. Que se los roba a su exmarido.",
+   "at": 12.03,
+   "dur": 3.149,
    "to": "toni",
    "bubble": {
-    "text": "¡NOVIA!",
+    "text": "¡SU EX!",
     "over": "toni"
    },
    "react": [
-    "toni"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "toni",
-   "mode": "whisper",
-   "text": "Mari, dicen que la novia es de otro barrio. Y que llega volando.",
-   "at": 12.37,
-   "dur": 3.116,
-   "to": "mari",
-   "bubble": {
-    "text": "¡FORASTERA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
    "mode": "normal",
-   "text": "Esto lo investigo yo. Esta noche me escondo en la papelera.",
-   "at": 15.666,
-   "dur": 2.893,
+   "text": "Uno cada noche. Le está vaciando el jardín enanito a enanito.",
+   "at": 15.359,
+   "dur": 3.322,
+   "to": "pepe",
    "bubble": {
-    "text": "¡OPERACIÓN!",
-    "over": "mari"
+    "text": "¡VENGANZA!",
+    "over": "pepe"
    },
    "react": [
-    "pepe",
-    "toni"
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Once en punto. La farola parpadea. Cruje una bolsa de papel.",
-   "at": 18.739,
-   "dur": 3.368
+   "text": "A las siete en punto, una señora en bata cruza la rotonda con una carretilla.",
+   "at": 18.862,
+   "dur": 4.157
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Ya ha llegado. Le está dando de comer en la boca. ¡En la boca!",
-   "at": 22.637,
-   "dur": 3.122,
-   "to": "mari",
-   "bubble": {
-    "text": "¡EN LA BOCA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡NO ES UNA SEÑORA!! ¡¡ES OTRA PALOMA... CON GAFAS DE SOL!!",
-   "at": 26.089,
-   "dur": 2.538,
+   "text": "¡¡TRAE SEIS DE GOLPE Y UNO TIENE BIGOTE!!",
+   "at": 23.349,
+   "dur": 2.116,
    "bubble": {
-    "text": "¡TRAICIÓN!",
-    "over": "mari"
+    "text": "¡SEIS!",
+    "over": "rosi"
    },
    "react": [
-    "pepe",
-    "toni"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Toni... ¿y tú dónde tienes tus gafas de sol?",
-   "at": 28.807,
-   "dur": 2.454,
-   "to": "toni",
-   "bubble": {
-    "text": "¿Y TUS GAFAS?",
-    "over": "toni"
-   },
-   "react": [
-    "mari"
+    "toni",
+    "pepe"
    ]
   },
   {
    "who": "toni",
    "mode": "normal",
-   "text": "Vale, era yo. Con gafas no me reconoce y me pone jamón.",
-   "at": 31.442,
-   "dur": 3.039,
+   "text": "Es al revés. El ex se los deja en la puerta cada noche.",
+   "at": 25.645,
+   "dur": 2.872,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ERA YO!",
-    "over": "toni"
+    "text": "¡AL REVÉS!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
+    "rosi",
     "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues mañana las gafas las llevo yo. Y el del lazo, también.",
-   "at": 34.661,
-   "dur": 3.067,
-   "to": "toni"
+   "text": "Para reconquistarla. Y ella, uno a uno, a la fuente.",
+   "at": 28.697,
+   "dur": 2.889,
+   "to": "toni",
+   "bubble": {
+    "text": "¡ROMANCE!",
+    "over": "toni"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Hoy el número trece traía un cartel: «Vuelve, Maruja».",
+   "at": 31.766,
+   "dur": 2.858
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Y ella le ha plantado al lado uno con una maleta.",
+   "at": 34.804,
+   "dur": 2.624,
+   "to": "toni",
+   "bubble": {
+    "text": "¡ZASCA!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "pepe"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías disfrazado por un bocadillo?",
-  "at": 38.108
+  "text": "¿Tú le perdonarías por doce enanitos?",
+  "at": 37.808
  },
- "duration": 42.12
+ "duration": 41.18
 }
