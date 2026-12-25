@@ -1,5 +1,5 @@
 {
- "title": "El PORTERO viene con traje y sube al ático… cada tarde 🤵",
+ "title": "«Después del estreno, Encarni se VA»… y el director lo BORRA 🎭",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en Las Acacias se lo esperaba del portero. Ni el ascensor.",
+   "text": "Hoy, 16:06. El director del grupo de teatro escribe un mensaje. Y lo borra.",
    "at": 0.35,
-   "dur": 3.581
+   "dur": 4.821
   },
   {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "Valentín, el portero, lleva una semana viniendo con traje. Y huele a colonia.",
-   "at": 4.661,
-   "dur": 4.046
+   "who": "Don Hilario",
+   "mode": "deleted",
+   "text": "Después del estreno, Encarni se va. No pienso decírselo yo.",
+   "at": 5.901,
+   "dur": 3.611
   },
   {
-   "who": "Don Benito",
+   "who": "Marisol",
    "mode": "normal",
-   "text": "Y silba. Cuarenta años de portero y nunca le he oído silbar.",
-   "at": 9.436,
-   "dur": 3.574
-  },
-  {
-   "who": "Charo",
-   "mode": "normal",
-   "text": "Eso es una novia. Y casada, seguro. Por eso tanto secreto.",
-   "at": 13.74,
-   "dur": 3.328
-  },
-  {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "Es alguien del edificio. Sube a los áticos todas las tardes.",
-   "at": 17.798,
-   "dur": 3.142
-  },
-  {
-   "who": "Don Benito",
-   "mode": "normal",
-   "text": "Al mío no sube. Y el otro ático… es el de Charo.",
-   "at": 21.67,
-   "dur": 2.935,
+   "text": "Lo he leído, Hilario. ¿La echas? ¿A Encarni?",
+   "at": 10.243,
+   "dur": 2.301,
    "react": [
-    "Lucía"
+    "Kike"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Kike",
    "mode": "normal",
-   "text": "A las siete, Lucía se esconde en la escalera con el móvil.",
-   "at": 24.785,
-   "dur": 2.965
+   "text": "Normal. En el ensayo se olvidó el texto e improvisó veinte minutos.",
+   "at": 13.274,
+   "dur": 3.56
   },
   {
-   "who": "Lucía",
+   "who": "Marisol",
+   "mode": "normal",
+   "text": "Dicen que habéis fichado a una actriz de la capital. Con pestañas postizas.",
+   "at": 17.563,
+   "dur": 3.968
+  },
+  {
+   "who": "Kike",
+   "mode": "normal",
+   "text": "Y que el estreno es esta noche y ella aún no lo sabe.",
+   "at": 22.261,
+   "dur": 2.76
+  },
+  {
+   "who": "Marisol",
    "mode": "shout",
-   "text": "¡¡VALENTÍN SALE DEL ÁTICO B EN BATA Y ZAPATILLAS!!",
-   "at": 28.631,
-   "dur": 2.587,
+   "text": "¡¿Y se va a enterar EN MITAD DEL ESCENARIO?!",
+   "at": 25.901,
+   "dur": 2.091,
    "react": [
-    "Don Benito"
+    "Don Hilario"
    ]
   },
   {
-   "who": "Charo",
+   "who": "Don Hilario",
    "mode": "normal",
-   "text": "Bueno, ya que estamos. Nos casamos el sábado en el juzgado.",
-   "at": 31.947,
-   "dur": 3.2
+   "text": "Que no, criaturas. La apunté a escondidas a un casting de una serie.",
+   "at": 28.722,
+   "dur": 4.037
   },
   {
-   "who": "Don Benito",
+   "who": "Don Hilario",
    "mode": "normal",
-   "text": "¿Y lo de «casada, seguro», Charo?",
-   "at": 35.877,
-   "dur": 1.904
+   "text": "La han cogido. Se va a la tele. Por eso no quería decírselo yo.",
+   "at": 33.489,
+   "dur": 3.691
   },
   {
-   "who": "Charo",
+   "who": "Kike",
    "mode": "normal",
-   "text": "Casada, sí. Con él. Quería ver cuánto tardabais.",
-   "at": 38.511,
-   "dur": 2.624
+   "text": "Pues ya se ha enterado. Está en el balcón recitando a gritos.",
+   "at": 37.909,
+   "dur": 3.219
   },
   {
-   "who": "Charo",
+   "who": "Marisol",
    "mode": "normal",
-   "text": "Y como presidenta, decido que el portero libra todas las tardes.",
-   "at": 41.865,
-   "dur": 3.499
+   "text": "Lo que le pasa siempre: tiene mucho arte. Pero el texto no se lo sabe.",
+   "at": 41.859,
+   "dur": 3.648
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pillado a Charo antes?",
-  "at": 45.744
+  "text": "¿Tú se lo habrías dicho antes del estreno?",
+  "at": 45.887
  },
- "duration": 48.82,
- "group": "Vecinos Las Acacias 🌿",
- "theme": "noche",
+ "duration": 49.26,
+ "group": "Teatro Aficionado Los Sauces 🎭",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lucía",
-   "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Don Benito",
-   "color": "#2d7be0",
+   "name": "Don Hilario",
+   "color": "#7a4fd1",
    "voz": "abuelo"
   },
   {
-   "name": "Charo",
-   "color": "#c98a12",
+   "name": "Marisol",
+   "color": "#e0457a",
    "voz": "mujer"
+  },
+  {
+   "name": "Kike",
+   "color": "#2d7be0",
+   "voz": "chico"
   }
  ]
 }
