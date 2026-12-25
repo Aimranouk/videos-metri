@@ -1,134 +1,162 @@
 {
- "title": "El del ático HABLA con la antena cada mañana… y le contestan 📡",
+ "title": "Don Eusebio trae MIGAS para dos… y no son para nosotras 🍞",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "rosi"
+  "mari",
+  "pepe",
+  "toni"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme empezó en un tejado y llegó a todo el barrio antes del desayuno.",
+   "text": "Cuarenta años dándonos migas en el mismo banco. Y anoche, todo cambió.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 4.096
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Lola... el del ático sube cada mañana y le habla a la antena.",
-   "at": 4.997,
-   "dur": 2.962,
-   "to": "lola",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pepe, Don Eusebio ha traído dos bocadillos. Y uno lleva lazo.",
+   "at": 4.626,
+   "dur": 3.084,
+   "to": "pepe",
    "bubble": {
-    "text": "¿A LA ANTENA?",
-    "over": "lola"
+    "text": "¡DOS!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Rosi, el del ático habla con extraterrestres. Lo ha visto Paco.",
-   "at": 8.489,
-   "dur": 3.315,
-   "to": "rosi",
+   "text": "Toni... que Don Eusebio tiene novia. Y cenan aquí, en nuestro banco.",
+   "at": 8.24,
+   "dur": 3.6,
+   "to": "toni",
    "bubble": {
-    "text": "¡OVNIS!",
-    "over": "rosi"
+    "text": "¡NOVIA!",
+    "over": "toni"
    },
    "react": [
-    "rosi"
+    "toni"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y le contestan. Hoy se ha puesto a llorar y les ha dicho «perdóname».",
-   "at": 11.984,
-   "dur": 3.305,
-   "to": "paco",
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Mari, dicen que la novia es de otro barrio. Y que llega volando.",
+   "at": 12.37,
+   "dur": 3.116,
+   "to": "mari",
    "bubble": {
-    "text": "¡LLORANDO!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Le han abducido a la mujer. Desde Nochebuena nadie la ve salir.",
-   "at": 15.469,
-   "dur": 3.325
-  },
-  {
-   "who": "lola",
-   "mode": "shout",
-   "text": "¡¡Se la han llevado a otro planeta y él suplica que se la devuelvan!!",
-   "at": 19.124,
-   "dur": 3.166,
-   "bubble": {
-    "text": "¡ABDUCIDA!",
-    "over": "lola"
+    "text": "¡FORASTERA!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "rosi"
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Esto lo investigo yo. Esta noche me escondo en la papelera.",
+   "at": 15.666,
+   "dur": 2.893,
+   "bubble": {
+    "text": "¡OPERACIÓN!",
+    "over": "mari"
+   },
+   "react": [
+    "pepe",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la ventana del ático se abre. Sale la mujer, en bata, con el móvil.",
-   "at": 22.47,
-   "dur": 4.256
+   "text": "Once en punto. La farola parpadea. Cruje una bolsa de papel.",
+   "at": 18.739,
+   "dur": 3.368
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Es ella. Le está hablando por teléfono... a él. Que está aquí arriba.",
-   "at": 26.905,
-   "dur": 3.39
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Se pelearon por quién se sentaba al lado de la suegra en la cena.",
-   "at": 30.475,
-   "dur": 3.413
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Ella solo le habla si la llama. Y en el piso no hay cobertura.",
-   "at": 34.068,
-   "dur": 3.018
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "O sea, que hacen las paces por teléfono... a tres metros de la cama.",
-   "at": 37.266,
-   "dur": 3.577,
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Ya ha llegado. Le está dando de comer en la boca. ¡En la boca!",
+   "at": 22.637,
+   "dur": 3.122,
+   "to": "mari",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "rosi"
+    "text": "¡EN LA BOCA!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "lola"
+    "mari"
    ]
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡NO ES UNA SEÑORA!! ¡¡ES OTRA PALOMA... CON GAFAS DE SOL!!",
+   "at": 26.089,
+   "dur": 2.538,
+   "bubble": {
+    "text": "¡TRAICIÓN!",
+    "over": "mari"
+   },
+   "react": [
+    "pepe",
+    "toni"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Toni... ¿y tú dónde tienes tus gafas de sol?",
+   "at": 28.807,
+   "dur": 2.454,
+   "to": "toni",
+   "bubble": {
+    "text": "¿Y TUS GAFAS?",
+    "over": "toni"
+   },
+   "react": [
+    "mari"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Vale, era yo. Con gafas no me reconoce y me pone jamón.",
+   "at": 31.442,
+   "dur": 3.039,
+   "bubble": {
+    "text": "¡ERA YO!",
+    "over": "toni"
+   },
+   "react": [
+    "mari",
+    "pepe"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues mañana las gafas las llevo yo. Y el del lazo, también.",
+   "at": 34.661,
+   "dur": 3.067,
+   "to": "toni"
   }
  ],
  "outro": {
-  "text": "¿Tú subirías al tejado para hacer las paces?",
-  "at": 41.223
+  "text": "¿Tú también te habrías disfrazado por un bocadillo?",
+  "at": 38.108
  },
- "duration": 44.94
+ "duration": 42.12
 }
