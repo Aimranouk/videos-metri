@@ -1,5 +1,5 @@
 {
- "title": "La abuela vuelve con un TATUAJE… y no pone el nombre del abuelo 💉",
+ "title": "El novio graba «Mi reina, LULÚ»… y la novia se llama Almudena 💍",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 20:06. La abuela Visi ha vuelto del centro de día con un tatuaje.",
+   "text": "Hoy, 22:06. Grupo de invitados de una boda. Faltan dos días.",
    "at": 0.35,
-   "dur": 4.352
+   "dur": 4.096
   },
   {
-   "who": "Nuria",
+   "who": "Tía Maruja",
    "mode": "normal",
-   "text": "Me ha enseñado el brazo. Un corazón enorme. Y dentro pone TOMÁS.",
-   "at": 5.432,
-   "dur": 3.669
+   "text": "Acabo de ver al novio en la joyería. Comprando OTRA joya.",
+   "at": 5.176,
+   "dur": 3.417
   },
   {
-   "who": "Dani",
+   "who": "Iker",
    "mode": "normal",
-   "text": "¿Tomás? Pero si el abuelo se llama Cosme.",
-   "at": 9.831,
-   "dur": 2.188,
+   "text": "Tía, será el regalo para Almu. Es lo normal.",
+   "at": 9.323,
+   "dur": 2.365
+  },
+  {
+   "who": "Tía Maruja",
+   "mode": "normal",
+   "text": "Que no. Ha dicho: «Para la que duerme conmigo cada noche».",
+   "at": 12.418,
+   "dur": 3.096,
    "react": [
-    "Nuria"
+    "Rocío"
    ]
   },
   {
-   "who": "Nuria",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Dice la vecina que Tomás fue su primer novio del pueblo.",
-   "at": 12.75,
-   "dur": 3.132
+   "text": "Pero si Almu vive con su madre hasta la boda...",
+   "at": 16.244,
+   "dur": 2.368
   },
   {
-   "who": "Dani",
+   "who": "Tía Maruja",
    "mode": "normal",
-   "text": "Qué va. Tomás es el monitor de zumba del centro de día. Tiene treinta años.",
-   "at": 16.611,
-   "dur": 3.937
+   "text": "Y la ha mandado grabar. Pone: «Mi reina, Lulú».",
+   "at": 19.341,
+   "dur": 2.532
   },
   {
-   "who": "Nuria",
+   "who": "Rocío",
    "mode": "shout",
-   "text": "¡¡SE HA TATUADO AL DE ZUMBA!!",
-   "at": 21.428,
-   "dur": 1.323,
+   "text": "¡¡¿LULÚ?!! ¡¡A DOS DÍAS DE LA BODA!!",
+   "at": 22.753,
+   "dur": 1.43,
    "react": [
-    "Dani"
+    "Iker"
    ]
   },
   {
-   "who": "Nuria",
+   "who": "Tía Maruja",
    "mode": "deleted",
-   "text": "Le he dicho al de zumba que no vuelva a pisar el centro.",
-   "at": 23.481,
-   "dur": 2.773
+   "text": "Ya he llamado a la madre de Almu. Lo sabe todo.",
+   "at": 24.913,
+   "dur": 2.704
   },
   {
-   "who": "narrador",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Y entonces, por primera vez en su vida, escribe el abuelo.",
-   "at": 26.434,
-   "dur": 3.051
+   "text": "Quietas. Me acaba de escribir el novio.",
+   "at": 28.347,
+   "dur": 1.928
   },
   {
-   "who": "Abuelo Cosme",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Me llamo Tomás Cosme. Tomás. Llevo sesenta años diciéndolo.",
-   "at": 30.215,
-   "dur": 3.697
-  },
-  {
-   "who": "Abuelo Cosme",
-   "mode": "normal",
-   "text": "Vuestra abuela es la única que se ha enterado.",
-   "at": 34.641,
-   "dur": 2.718,
+   "text": "Lulú es su perrita. La joya es la chapa del collar. Lleva los anillos al altar.",
+   "at": 31.005,
+   "dur": 4.217,
    "react": [
-    "Nuria",
-    "Dani"
+    "Rocío",
+    "Tía Maruja"
    ]
   },
   {
-   "who": "Dani",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Abuelo... ¿y tú qué te vas a tatuar?",
-   "at": 38.089,
-   "dur": 1.651
+   "text": "Tía Maruja... ¿qué le has dicho tú a la madre de Almu?",
+   "at": 35.952,
+   "dur": 2.391
   },
   {
-   "who": "Abuelo Cosme",
+   "who": "Tía Maruja",
    "mode": "normal",
-   "text": "Nada. Me voy a apuntar a zumba. A vigilar.",
-   "at": 40.47,
-   "dur": 2.516
+   "text": "Nada grave. Que ya va para casa del novio... con el cura.",
+   "at": 39.072,
+   "dur": 3.177
   }
  ],
  "outro": {
-  "text": "¿Tú sabes el nombre completo de tus abuelos?",
-  "at": 43.366
+  "text": "¿Tú habrías avisado a la novia?",
+  "at": 42.63
  },
- "duration": 47.06,
- "group": "Familia Ortega 🏡",
- "theme": "noche",
+ "duration": 45.69,
+ "group": "Boda Almu y Sergio 💒",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Nuria",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Tía Maruja",
+   "color": "#c2410c",
+   "voz": "abuela"
   },
   {
-   "name": "Dani",
+   "name": "Iker",
    "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Abuelo Cosme",
-   "color": "#1f8f6a",
-   "voz": "abuelo"
+   "name": "Rocío",
+   "color": "#9333ea",
+   "voz": "chica"
   }
  ]
 }
