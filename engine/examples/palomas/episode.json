@@ -1,163 +1,163 @@
 {
- "title": "Al barrendero le ha tocado el GORDO… y sube con una MALETA 🎟️",
+ "title": "Un camión de mudanzas se lleva al MARIDO… sentado en el sofá 🛋️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
-  "rosi",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en la cuesta sabía lo de Fidel el barrendero... hasta esta noche.",
+   "text": "A las seis paró un camión de mudanzas en la calle Mayor... y nadie se iba.",
    "at": 0.35,
-   "dur": 3.669
+   "dur": 3.755
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi, tengo que confesarte algo. Le he visto un décimo a Fidel.",
-   "at": 4.549,
-   "dur": 3.663,
-   "to": "rosi",
+   "text": "Lola... están sacando los muebles de Doña Fermina, la del segundo.",
+   "at": 4.635,
+   "dur": 3.44,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN DÉCIMO!",
-    "over": "rosi"
+    "text": "¡LOS MUEBLES!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Toni, a Fidel le ha tocado la lotería. ¡Está forrado!",
-   "at": 8.392,
-   "dur": 2.819,
-   "to": "toni",
+   "text": "Mari, Fermina se va de casa. ¡Deja al marido a los ochenta!",
+   "at": 8.254,
+   "dur": 3.172,
+   "to": "mari",
    "bubble": {
-    "text": "¡FORRADO!",
-    "over": "toni"
+    "text": "¡LO DEJA!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Me han dicho que es el Gordo. Y que no se lo cuenta a nadie.",
-   "at": 11.742,
-   "dur": 3.022,
-   "to": "carmen",
+   "text": "Me han dicho que se fuga con el conductor del camión.",
+   "at": 11.956,
+   "dur": 2.529,
+   "to": "paco",
    "bubble": {
-    "text": "¡EL GORDO!",
-    "over": "carmen"
+    "text": "¡SE FUGA!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Por eso barre con guantes nuevos. ¡Y va silbando!",
-   "at": 14.943,
-   "dur": 2.804,
-   "to": "toni",
+   "text": "Algo hay: le ha dado una tortilla envuelta en papel de plata.",
+   "at": 14.665,
+   "dur": 3.171,
+   "to": "mari",
    "bubble": {
-    "text": "¡SILBA!",
-    "over": "toni"
+    "text": "¡TORTILLA!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A medianoche, Fidel sube la cuesta arrastrando una maleta enorme.",
-   "at": 17.927,
-   "dur": 3.499
+   "text": "Entonces sacan el sofá... con Don Ramiro sentado encima, viendo la tele.",
+   "at": 18.016,
+   "dur": 4.031
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡SE VA DEL PUEBLO SIN DESPEDIRSE DE NADIE!!",
-   "at": 21.756,
-   "dur": 2.09,
+   "text": "¡¡SE LLEVAN AL MARIDO CON EL SOFÁ PUESTO!!",
+   "at": 22.377,
+   "dur": 1.971,
    "bubble": {
-    "text": "¡SE VA!",
-    "over": "rosi"
+    "text": "¡CON SOFÁ!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "carmen"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Espera... está dejando algo en cada puerta.",
-   "at": 24.025,
-   "dur": 2.34,
-   "to": "rosi",
+   "text": "Esperad... el camión no arranca. Están cruzando la calle con todo.",
+   "at": 24.528,
+   "dur": 3.284,
+   "to": "lola",
    "bubble": {
-    "text": "¡EN CADA PUERTA!",
-    "over": "rosi"
+    "text": "¡CRUZAN!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Turrones. Uno por casa. Le tocaron veinte euros, y se los gastó todos.",
-   "at": 26.546,
-   "dur": 4.024
+   "text": "Se mudan al edificio de enfrente. Al balcón justo debajo de nuestro cable.",
+   "at": 27.992,
+   "dur": 4.053
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Y otra confesión: lo del Gordo... me lo inventé yo.",
-   "at": 30.749,
-   "dur": 2.751,
-   "to": "rosi",
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Y Fermina acaba de colgar un cartel: prohibido palomas.",
+   "at": 32.575,
+   "dur": 3.01,
+   "to": "lola",
    "bubble": {
-    "text": "¡ME LO INVENTÉ!",
-    "over": "rosi"
+    "text": "¡PROHIBIDO!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "toni"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues yo ya me he comido el turrón de la puerta del cura.",
-   "at": 33.68,
-   "dur": 2.703,
+   "text": "Pues yo ya le he contado a medio barrio que se fugaba.",
+   "at": 35.765,
+   "dur": 2.717,
    "bubble": {
-    "text": "¡EL DEL CURA!",
-    "over": "toni"
+    "text": "¡MEDIO BARRIO!",
+    "over": "mari"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "paco",
+    "lola"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú en qué te gastarías veinte euros de lotería?",
-  "at": 36.763
+  "text": "¿Tú también habrías dicho que se fugaba?",
+  "at": 38.862
  },
- "duration": 40.67
+ "duration": 42.43
 }
