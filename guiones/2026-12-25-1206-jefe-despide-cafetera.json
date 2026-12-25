@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El jefe: «Mañana DESPIDO a uno»… y entra con una CAJA ☕",
+  "group": "Oficina Planta 2 📎",
+  "theme": "chicle",
+  "members": [
+    {"name": "Don Ricardo", "color": "#7a4fd6", "voz": "hombre"},
+    {"name": "Marga", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Jonás", "color": "#1f8f6a", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, once de la noche. El jefe escribe en el grupo. Nadie respira."},
+    {"who": "Don Ricardo", "text": "Mañana a las nueve despido a uno. Ya lo tengo decidido."},
+    {"who": "Marga", "text": "¿Cómo que a uno? ¿A quién? ¿Esto es por lo del viernes?"},
+    {"who": "Jonás", "text": "Yo he llegado tarde tres veces esta semana. Soy yo, fijo."},
+    {"who": "Marga", "text": "Que no. Es la de contabilidad. Lleva semanas cuchicheando con él."},
+    {"who": "narrador", "text": "A las nueve en punto, Don Ricardo entra con una caja enorme."},
+    {"who": "Jonás", "mode": "shout", "text": "¡¡TRAE UNA CAJA PARA METER LAS COSAS DE ALGUIEN!!", "react": ["Marga"]},
+    {"who": "Don Ricardo", "text": "Tranquilos. Despido a la cafetera. Treinta años sin un café decente."},
+    {"who": "Marga", "text": "¿Y la caja? ¿Y los cuchicheos con contabilidad?"},
+    {"who": "Don Ricardo", "text": "La cafetera nueva. Con espuma. La ha elegido ella."},
+    {"who": "Jonás", "mode": "deleted", "text": "Pues yo a las ocho he mandado mi dimisión por correo."},
+    {"who": "Don Ricardo", "text": "Leída y aceptada, Jonás. El primer café es para ti. De despedida."}
+  ],
+  "outro": "¿Tú también habrías dimitido antes de tiempo?"
+}
