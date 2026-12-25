@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Bajan el PIANO de Doña Amparo por el balcón… y SONRÍE 🎹",
+  "mood": "atardecer",
+  "barrio": "casco-antiguo",
+  "cast": ["lola", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "En el casco antiguo no se mueve un mueble sin que lo sepamos. Hoy, un piano."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen… están bajando el piano de Doña Amparo por el balcón.", "bubble": "¡EL PIANO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Paco, Doña Amparo vende el piano. Esa está arruinada.", "bubble": "¡ARRUINADA!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Arruinada no. Se va del barrio. Y no se lo ha dicho a nadie.", "bubble": "¡SE VA!", "react": ["lola", "carmen"]},
+    {"who": "lola", "text": "Cincuenta años tocando a las siete. ¿Y ahora quién nos despierta?"},
+    {"who": "carmen", "text": "Pues ella sonríe. Hasta ha sacado el abanico. Esa se fuga con alguien.", "bubble": "¡SE FUGA!", "react": ["lola"]},
+    {"who": "narrador", "text": "Entonces la cuerda cruje. El piano se balancea sobre la calle."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que se cae el piano encima del camión!!", "bubble": "¡CUIDADO!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Y el piano aterriza en el camión… sin sonar ni una sola nota."},
+    {"who": "lola", "to": "carmen", "text": "Ni una nota, Carmen. Ese piano no tiene cuerdas por dentro.", "bubble": "¡VACÍO!", "react": ["carmen", "paco"]},
+    {"who": "carmen", "text": "Doña Amparo nunca ha tocado. Pone un disco y mueve los dedos."},
+    {"who": "paco", "text": "Cincuenta años aplaudiéndola… y la pianista era un tocadiscos."}
+  ],
+  "outro": "¿Tú habrías guardado el secreto cincuenta años?"
+}
