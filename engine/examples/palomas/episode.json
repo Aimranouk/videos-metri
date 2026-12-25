@@ -1,139 +1,167 @@
 {
- "title": "La ESTATUA de la plaza le guiña a la florista… cada mañana 🗿",
+ "title": "La del balcón le tira CLAVELES al del trombón… cada tarde 🎺",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "toni"
+  "carmen",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la plaza mayor hay una estatua que no se mueve. Casi nunca.",
+   "text": "Este chisme recorrió la alameda antes de que se pusiera el sol.",
    "at": 0.35,
-   "dur": 3.371
+   "dur": 3.358
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola… la estatua de la fuente le ha guiñado un ojo a la florista.",
-   "at": 4.251,
-   "dur": 3.195,
-   "to": "lola",
+   "text": "Mari… el del trombón de la banda ensaya aquí cada tarde.",
+   "at": 4.238,
+   "dur": 3.144,
+   "to": "mari",
    "bubble": {
-    "text": "¡GUIÑO!",
-    "over": "lola"
+    "text": "¡EL TROMBÓN!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Toni, que la estatua está loquita por la florista.",
-   "at": 7.975,
-   "dur": 2.498,
-   "to": "toni",
-   "bubble": {
-    "text": "¡AMOR!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Me han dicho que esta noche se fugan juntos en la furgoneta de las flores.",
-   "at": 10.653,
-   "dur": 3.79,
-   "to": "paco",
+   "text": "Y la del balcón de enfrente le tira un clavel cada vez que toca.",
+   "at": 7.562,
+   "dur": 3.171,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "paco"
+    "text": "¡UN CLAVEL!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Eso es amor. Y ella está casada con el sacristán.",
+   "at": 11.263,
+   "dur": 2.885,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡CASADA!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Hoy le ha tirado tres claveles. Y una maceta entera.",
+   "at": 14.328,
+   "dur": 2.954,
+   "to": "mari",
+   "bubble": {
+    "text": "¡UNA MACETA!",
+    "over": "mari"
+   },
+   "react": [
+    "mari",
+    "pepe"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Eso ya no es amor. Eso es boda en primavera.",
+   "at": 17.463,
+   "dur": 2.248,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡BODA!",
+    "over": "carmen"
    }
   },
   {
-   "who": "paco",
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces, el sacristán sale al balcón con algo enorme en las manos.",
+   "at": 19.891,
+   "dur": 3.626
+  },
+  {
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡La estatua de la plaza se escapa con la florista!!",
-   "at": 14.773,
-   "dur": 2.487,
+   "text": "¡¡El sacristán le tira el macetero más grande del pueblo!!",
+   "at": 23.847,
+   "dur": 3.03,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "paco"
+    "text": "¡EL MACETERO!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "toni"
+    "mari",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Justo entonces, la florista cruza la plaza con un bocadillo.",
-   "at": 17.441,
-   "dur": 3.349
+   "text": "Y el trombón suelta un ruido de pato atascado.",
+   "at": 27.057,
+   "dur": 2.581
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mira, mira… se lo deja a la estatua en el pie.",
-   "at": 21.32,
-   "dur": 2.295,
-   "to": "toni",
+   "text": "Pepe… no le tiran flores por amor. Le apuntan al trombón.",
+   "at": 30.168,
+   "dur": 3.269,
+   "to": "pepe",
    "bubble": {
-    "text": "¡BOCATA!",
-    "over": "toni"
+    "text": "¡AL TROMBÓN!",
+    "over": "pepe"
    },
    "react": [
-    "toni"
+    "pepe",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y la estatua ha dicho: «Gracias, cari. ¿Hoy de qué es?»",
-   "at": 23.795,
-   "dur": 2.551,
+   "text": "Llevan tres meses sin siesta. Y hoy, por fin, han acertado.",
+   "at": 33.617,
+   "dur": 3.135,
    "bubble": {
-    "text": "¡CARI!",
-    "over": "toni"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¡Que no es su amante! ¡Que es su marido desde hace cuarenta años!",
-   "at": 26.527,
-   "dur": 3.214,
-   "bubble": {
-    "text": "¡CASADOS!",
-    "over": "paco"
+    "text": "¡DIANA!",
+    "over": "mari"
    }
   },
   {
-   "who": "narrador",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Él trabaja de estatua. Ella dice que en casa tampoco se mueve.",
-   "at": 29.92,
-   "dur": 3.52
+   "text": "Ahora el trombón echa geranios… y él dice que es jazz.",
+   "at": 36.932,
+   "dur": 2.958,
+   "bubble": {
+    "text": "¡JAZZ!",
+    "over": "pepe"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú qué harías con un marido estatua?",
-  "at": 33.82
+  "text": "¿Tú qué le habrías tirado al del trombón?",
+  "at": 40.27
  },
- "duration": 36.98
+ "duration": 43.47
 }
