@@ -1,0 +1,22 @@
+{
+  "title": "¡Mi tornillo me ENGAÑA con una ARANDELA!",
+  "start": 0.15,
+  "cola": 2.2,
+  "voces": {"tuerca": "mujer", "tornillo": "hombre", "llave": "abuela", "pinza": "chica"},
+  "lines": [
+    {"who": "tuerca", "mode": "shout", "text": "¡¡Mi tornillo me está engañando con una arandela!!", "gap": 0.15},
+    {"who": "llave", "text": "Tranquila, cariño. Aquí venimos a ajustar, no a apretar.", "gap": 0.12},
+    {"who": "tornillo", "text": "¡Es que tú me aprietas demasiado, Tuerca!", "gap": 0.1},
+    {"who": "tuerca", "mode": "shout", "text": "¡¿Yo?! ¡Si hace un mes que no me das ni una vuelta!", "gap": 0.15},
+    {"who": "pinza", "mode": "whisper", "text": "Yo los vi anoche en el cajón trece. Ella le rodeaba el cuello.", "gap": 0.12},
+    {"who": "tuerca", "mode": "shout", "text": "¡¡A ti se te ha ido la pinza!!", "gap": 0.08},
+    {"who": "pinza", "text": "¡A mí no, guapa! ¡A ti, la rosca!", "gap": 0.2},
+    {"who": "llave", "text": "Tornillo... ¿quién es ella?", "gap": 0.15},
+    {"who": "tornillo", "mode": "shout", "text": "¡No es mi amante! ¡Va entre los dos para que no te rayes!", "gap": 0.2},
+    {"who": "tuerca", "text": "¿Lo hacías... por mí?", "pausa": 0.25, "gap": 0.3},
+    {"who": "narrador", "text": "Esa tarde, el ferretero los metió en la misma bolsa.", "gap": 0.15},
+    {"who": "tuerca", "mode": "shout", "text": "¡¿Un trío?!", "gap": 0.1},
+    {"who": "mari", "text": "Tranqui, cari. Yo solo voy en medio.", "gap": 0.35},
+    {"who": "narrador", "text": "¿Tú perdonarías al tornillo?"}
+  ]
+}
