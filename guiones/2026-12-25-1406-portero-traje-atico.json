@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El PORTERO viene con traje y sube al ático… cada tarde 🤵",
+  "group": "Vecinos Las Acacias 🌿",
+  "theme": "noche",
+  "members": [
+    {"name": "Lucía", "color": "#e0457a", "voz": "chica"},
+    {"name": "Don Benito", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Charo", "color": "#c98a12", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en Las Acacias se lo esperaba del portero. Ni el ascensor."},
+    {"who": "Lucía", "text": "Valentín, el portero, lleva una semana viniendo con traje. Y huele a colonia."},
+    {"who": "Don Benito", "text": "Y silba. Cuarenta años de portero y nunca le he oído silbar."},
+    {"who": "Charo", "text": "Eso es una novia. Y casada, seguro. Por eso tanto secreto."},
+    {"who": "Lucía", "text": "Es alguien del edificio. Sube a los áticos todas las tardes."},
+    {"who": "Don Benito", "text": "Al mío no sube. Y el otro ático… es el de Charo.", "react": ["Lucía"]},
+    {"who": "narrador", "text": "A las siete, Lucía se esconde en la escalera con el móvil."},
+    {"who": "Lucía", "mode": "shout", "text": "¡¡VALENTÍN SALE DEL ÁTICO B EN BATA Y ZAPATILLAS!!", "react": ["Don Benito"]},
+    {"who": "Charo", "text": "Bueno, ya que estamos. Nos casamos el sábado en el juzgado."},
+    {"who": "Don Benito", "text": "¿Y lo de «casada, seguro», Charo?"},
+    {"who": "Charo", "text": "Casada, sí. Con él. Quería ver cuánto tardabais."},
+    {"who": "Charo", "text": "Y como presidenta, decido que el portero libra todas las tardes."}
+  ],
+  "outro": "¿Tú habrías pillado a Charo antes?"
+}
