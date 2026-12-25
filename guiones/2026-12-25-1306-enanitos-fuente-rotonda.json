@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Cada mañana aparece un ENANITO en la fuente… hoy hay DOCE 🧙",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["toni", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Lo de la rotonda empezó con un enanito de jardín. Hoy ya van doce."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi, mira la fuente. Otro enanito. Y este lleva gorro rojo.", "bubble": "¡OTRO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "text": "Pepe, eso es una señal. Alguien le está mandando un mensaje al barrio.", "bubble": "¡UNA SEÑAL!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Dicen que es la del quinto. Que se los roba a su exmarido.", "bubble": "¡SU EX!", "react": ["toni", "rosi"]},
+    {"who": "toni", "to": "pepe", "text": "Uno cada noche. Le está vaciando el jardín enanito a enanito.", "bubble": "¡VENGANZA!", "react": ["rosi"]},
+    {"who": "narrador", "text": "A las siete en punto, una señora en bata cruza la rotonda con una carretilla."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡TRAE SEIS DE GOLPE Y UNO TIENE BIGOTE!!", "bubble": "¡SEIS!", "react": ["toni", "pepe"]},
+    {"who": "toni", "to": "rosi", "text": "Es al revés. El ex se los deja en la puerta cada noche.", "bubble": "¡AL REVÉS!", "react": ["rosi", "pepe"]},
+    {"who": "pepe", "to": "toni", "text": "Para reconquistarla. Y ella, uno a uno, a la fuente.", "bubble": "¡ROMANCE!", "react": ["rosi"]},
+    {"who": "narrador", "text": "Hoy el número trece traía un cartel: «Vuelve, Maruja»."},
+    {"who": "rosi", "to": "toni", "text": "Y ella le ha plantado al lado uno con una maleta.", "bubble": "¡ZASCA!", "react": ["toni", "pepe"]}
+  ],
+  "outro": "¿Tú le perdonarías por doce enanitos?"
+}
