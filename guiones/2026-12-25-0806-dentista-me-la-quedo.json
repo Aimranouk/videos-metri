@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "«Esta noche me la quedo»… dice el DENTISTA al salir 🦷",
+  "group": "Clínica Dental · Personal 🦷",
+  "theme": "menta",
+  "members": [
+    {"name": "Vane", "color": "#e0457a", "voz": "chica"},
+    {"name": "Marisa", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Toño", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nueve de la noche. En el grupo de la clínica dental, alguien suelta la bomba."},
+    {"who": "Vane", "text": "Chicas, el doctor acaba de salir con una bolsa y diciendo «esta noche me la quedo»."},
+    {"who": "Marisa", "text": "¿Que se la queda? ¿A la de la cita de las ocho?"},
+    {"who": "Toño", "text": "La de las ocho es la viuda del estanco. Tres empastes este mes."},
+    {"who": "Vane", "text": "¡Y siempre pide al doctor! Nunca a ti, Marisa. Nunca."},
+    {"who": "Marisa", "text": "Tres empastes en un mes no es caries. Eso es amor."},
+    {"who": "narrador", "text": "Media hora después, Vane manda una foto desde la ventana de enfrente."},
+    {"who": "Vane", "mode": "shout", "text": "¡¡LA VIUDA ESTÁ EN SU CASA… Y LLEVA PUESTA SU BATA!!", "react": ["Marisa", "Toño"]},
+    {"who": "Toño", "text": "Tranquilas. Lo de la bolsa era una dentadura nueva. La he hecho yo."},
+    {"who": "Toño", "text": "Es para su madre. La viuda del estanco es su madre. Por eso no paga."},
+    {"who": "Vane", "mode": "deleted", "text": "Pues yo ya se lo había contado a medio barrio."},
+    {"who": "Vane", "text": "Y ayer le cobré los tres empastes. Mañana me despiden."}
+  ],
+  "outro": "¿Tú también habrías pensado mal del dentista?"
+}
