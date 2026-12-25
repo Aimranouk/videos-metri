@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La prima confiesa: los CANELONES de la abuela los hace ella 🎄",
+  "group": "Familia Cañete · Comida de Navidad 🍗",
+  "theme": "chicle",
+  "members": [
+    {"name": "Celia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Tío Arsenio", "color": "#c7741a", "voz": "hombre"},
+    {"name": "Bruno", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Abuela Tere", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Día de Navidad, cuatro de la mañana. La prima Celia escribe en el grupo familiar."},
+    {"who": "Celia", "text": "Tengo que confesar algo antes de la comida. No puedo más."},
+    {"who": "Tío Arsenio", "text": "Hija, me estás asustando. ¿Qué has hecho?"},
+    {"who": "Celia", "text": "Los canelones de la abuela… llevo diez años haciéndolos yo."},
+    {"who": "Bruno", "text": "¡Pero si la abuela gana el concurso del pueblo todos los años!"},
+    {"who": "Tío Arsenio", "mode": "shout", "text": "¡¡MI MADRE LLEVA DIEZ AÑOS GANANDO CON CANELONES DE MI SOBRINA!!", "react": ["Bruno", "Celia"]},
+    {"who": "narrador", "text": "Entonces escribe alguien que nunca, jamás, escribe en el grupo."},
+    {"who": "Abuela Tere", "text": "Celia, cariño. Tus canelones los tiro a la basura."},
+    {"who": "Abuela Tere", "text": "Los del concurso los hace tu tío Arsenio. Desde hace diez años."},
+    {"who": "Tío Arsenio", "mode": "deleted", "text": "Mamá, me juraste que eso no lo contabas nunca."},
+    {"who": "Bruno", "text": "Pues yo solo quería confesar que me he comido el turrón de todos."}
+  ],
+  "outro": "¿Qué secreto de cocina esconde tu familia?"
+}
