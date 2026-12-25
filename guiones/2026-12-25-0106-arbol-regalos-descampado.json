@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un árbol de Navidad en el descampado… y cada noche falta un REGALO 🎁",
+  "mood": "atardecer",
+  "barrio": "el-descampado",
+  "cast": ["rosi", "pepe", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie sabe quién plantó un árbol de Navidad en el descampado."},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe… ayer tenía siete regalos debajo. Hoy, seis.", "bubble": "¡FALTA UNO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "rosi", "text": "Eso es un ladrón. Esta noche hacemos guardia en la valla.", "bubble": "GUARDIA"},
+    {"who": "narrador", "text": "Medianoche. En el descampado no respira ni una paloma."},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari, hay huellas en la tierra… huellas de paloma.", "bubble": "¡PATITAS!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "text": "Uy, qué raro. Yo a esas horas estaba durmiendo, eh.", "bubble": "YO NO"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Hay una paloma del barrio robando los regalos del árbol!!", "bubble": "¡LADRONA!", "react": ["rosi", "mari"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe… a Mari le cuelga un lazo rojo de la cola.", "bubble": "¡EL LAZO!", "react": ["pepe"]},
+    {"who": "mari", "text": "¡Vale, fui yo! Pero es que el árbol lo puse yo.", "bubble": "¡MI ÁRBOL!", "react": ["rosi", "pepe"]},
+    {"who": "mari", "text": "Son mis regalos. Me abro uno cada noche para que me duren."},
+    {"who": "narrador", "text": "Quedan cinco. Y todos, según Mari, son calcetines."}
+  ],
+  "outro": "¿Tú también abres los regalos antes de tiempo?"
+}
