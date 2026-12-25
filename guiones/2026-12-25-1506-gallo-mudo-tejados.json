@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El GALLO del pueblo lleva tres días sin cantar… ¿quién ha sido? 🐓",
+  "mood": "noche",
+  "barrio": "tejados-pueblo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Tres días sin cantar el gallo de Don Cosme. Medio pueblo llega tarde a trabajar."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, lo del gallo no es normal. Aquí hay alguien detrás.", "bubble": "¡SOSPECHOSO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Mari, dicen que se lo han cambiado por uno de plástico.", "bubble": "¡DE PLÁSTICO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Yo apuesto por la vecina nueva. Llegó con tapones para los oídos.", "bubble": "¡LA NUEVA!", "react": ["paco", "lola"]},
+    {"who": "lola", "to": "paco", "text": "Tapones, antifaz y cara de odiar los amaneceres. Blanco y en botella.", "bubble": "¡CULPABLE!", "react": ["mari"]},
+    {"who": "narrador", "text": "Esa noche montan guardia en el tejado. Bueno, casi todas."},
+    {"who": "paco", "to": "lola", "text": "Yo me retiro ya, que estoy muy cansado. Pero muy cansado.", "bubble": "¡QUÉ RARO!", "react": ["mari", "lola"]},
+    {"who": "narrador", "text": "A las tres y cuarto, algo se mueve junto al gallinero."},
+    {"who": "lola", "mode": "shout", "text": "¡¡ES PACO, Y LE ESTÁ DANDO CLASES DE ARRULLO AL GALLO!!", "bubble": "¡PACO!", "react": ["mari", "paco"]},
+    {"who": "paco", "to": "lola", "text": "Es que a las seis no me dejaba dormir. Así canta bajito.", "bubble": "¡BAJITO!", "react": ["mari"]},
+    {"who": "narrador", "text": "Esta mañana, por fin, el gallo ha vuelto a cantar."},
+    {"who": "mari", "to": "paco", "text": "Ha hecho currucucú. Y Don Cosme ha llamado al veterinario.", "bubble": "¡CURRUCUCÚ!", "react": ["lola", "paco"]}
+  ],
+  "outro": "¿A quién habrías culpado tú del gallo?"
+}
