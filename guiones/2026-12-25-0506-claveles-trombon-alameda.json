@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La del balcón le tira CLAVELES al del trombón… cada tarde 🎺",
+  "mood": "atardecer",
+  "barrio": "la-alameda",
+  "cast": ["carmen", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme recorrió la alameda antes de que se pusiera el sol."},
+    {"who": "carmen", "to": "mari", "mode": "whisper", "text": "Mari… el del trombón de la banda ensaya aquí cada tarde.", "bubble": "¡EL TROMBÓN!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "text": "Y la del balcón de enfrente le tira un clavel cada vez que toca.", "bubble": "¡UN CLAVEL!", "react": ["pepe"]},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Eso es amor. Y ella está casada con el sacristán.", "bubble": "¡CASADA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "mari", "text": "Hoy le ha tirado tres claveles. Y una maceta entera.", "bubble": "¡UNA MACETA!", "react": ["mari", "pepe"]},
+    {"who": "mari", "to": "carmen", "text": "Eso ya no es amor. Eso es boda en primavera.", "bubble": "¡BODA!"},
+    {"who": "narrador", "text": "Entonces, el sacristán sale al balcón con algo enorme en las manos."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡El sacristán le tira el macetero más grande del pueblo!!", "bubble": "¡EL MACETERO!", "react": ["mari", "carmen"]},
+    {"who": "narrador", "text": "Y el trombón suelta un ruido de pato atascado."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe… no le tiran flores por amor. Le apuntan al trombón.", "bubble": "¡AL TROMBÓN!", "react": ["pepe", "mari"]},
+    {"who": "mari", "text": "Llevan tres meses sin siesta. Y hoy, por fin, han acertado.", "bubble": "¡DIANA!"},
+    {"who": "pepe", "text": "Ahora el trombón echa geranios… y él dice que es jazz.", "bubble": "¡JAZZ!"}
+  ],
+  "outro": "¿Tú qué le habrías tirado al del trombón?"
+}
