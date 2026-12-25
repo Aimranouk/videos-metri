@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El novio graba «Mi reina, LULÚ»… y la novia se llama Almudena 💍",
+  "group": "Boda Almu y Sergio 💒",
+  "theme": "chicle",
+  "members": [
+    {"name": "Tía Maruja", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Rocío", "color": "#9333ea", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 22:06. Grupo de invitados de una boda. Faltan dos días."},
+    {"who": "Tía Maruja", "text": "Acabo de ver al novio en la joyería. Comprando OTRA joya."},
+    {"who": "Iker", "text": "Tía, será el regalo para Almu. Es lo normal."},
+    {"who": "Tía Maruja", "text": "Que no. Ha dicho: «Para la que duerme conmigo cada noche».", "react": ["Rocío"]},
+    {"who": "Rocío", "text": "Pero si Almu vive con su madre hasta la boda..."},
+    {"who": "Tía Maruja", "text": "Y la ha mandado grabar. Pone: «Mi reina, Lulú»."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¡¿LULÚ?!! ¡¡A DOS DÍAS DE LA BODA!!", "react": ["Iker"]},
+    {"who": "Tía Maruja", "mode": "deleted", "text": "Ya he llamado a la madre de Almu. Lo sabe todo."},
+    {"who": "Iker", "text": "Quietas. Me acaba de escribir el novio."},
+    {"who": "Iker", "text": "Lulú es su perrita. La joya es la chapa del collar. Lleva los anillos al altar.", "react": ["Rocío", "Tía Maruja"]},
+    {"who": "Rocío", "text": "Tía Maruja... ¿qué le has dicho tú a la madre de Almu?"},
+    {"who": "Tía Maruja", "text": "Nada grave. Que ya va para casa del novio... con el cura."}
+  ],
+  "outro": "¿Tú habrías avisado a la novia?"
+}
