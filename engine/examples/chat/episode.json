@@ -1,5 +1,5 @@
 {
- "title": "«Después del estreno, Encarni se VA»… y el director lo BORRA 🎭",
+ "title": "La abuela vuelve con un TATUAJE… y no pone el nombre del abuelo 💉",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 16:06. El director del grupo de teatro escribe un mensaje. Y lo borra.",
+   "text": "Hoy, 20:06. La abuela Visi ha vuelto del centro de día con un tatuaje.",
    "at": 0.35,
-   "dur": 4.821
+   "dur": 4.352
   },
   {
-   "who": "Don Hilario",
-   "mode": "deleted",
-   "text": "Después del estreno, Encarni se va. No pienso decírselo yo.",
-   "at": 5.901,
-   "dur": 3.611
-  },
-  {
-   "who": "Marisol",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Lo he leído, Hilario. ¿La echas? ¿A Encarni?",
-   "at": 10.243,
-   "dur": 2.301,
+   "text": "Me ha enseñado el brazo. Un corazón enorme. Y dentro pone TOMÁS.",
+   "at": 5.432,
+   "dur": 3.669
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "¿Tomás? Pero si el abuelo se llama Cosme.",
+   "at": 9.831,
+   "dur": 2.188,
    "react": [
-    "Kike"
+    "Nuria"
    ]
   },
   {
-   "who": "Kike",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Normal. En el ensayo se olvidó el texto e improvisó veinte minutos.",
-   "at": 13.274,
-   "dur": 3.56
+   "text": "Dice la vecina que Tomás fue su primer novio del pueblo.",
+   "at": 12.75,
+   "dur": 3.132
   },
   {
-   "who": "Marisol",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Dicen que habéis fichado a una actriz de la capital. Con pestañas postizas.",
-   "at": 17.563,
-   "dur": 3.968
+   "text": "Qué va. Tomás es el monitor de zumba del centro de día. Tiene treinta años.",
+   "at": 16.611,
+   "dur": 3.937
   },
   {
-   "who": "Kike",
-   "mode": "normal",
-   "text": "Y que el estreno es esta noche y ella aún no lo sabe.",
-   "at": 22.261,
-   "dur": 2.76
-  },
-  {
-   "who": "Marisol",
+   "who": "Nuria",
    "mode": "shout",
-   "text": "¡¿Y se va a enterar EN MITAD DEL ESCENARIO?!",
-   "at": 25.901,
-   "dur": 2.091,
+   "text": "¡¡SE HA TATUADO AL DE ZUMBA!!",
+   "at": 21.428,
+   "dur": 1.323,
    "react": [
-    "Don Hilario"
+    "Dani"
    ]
   },
   {
-   "who": "Don Hilario",
-   "mode": "normal",
-   "text": "Que no, criaturas. La apunté a escondidas a un casting de una serie.",
-   "at": 28.722,
-   "dur": 4.037
+   "who": "Nuria",
+   "mode": "deleted",
+   "text": "Le he dicho al de zumba que no vuelva a pisar el centro.",
+   "at": 23.481,
+   "dur": 2.773
   },
   {
-   "who": "Don Hilario",
+   "who": "narrador",
    "mode": "normal",
-   "text": "La han cogido. Se va a la tele. Por eso no quería decírselo yo.",
-   "at": 33.489,
-   "dur": 3.691
+   "text": "Y entonces, por primera vez en su vida, escribe el abuelo.",
+   "at": 26.434,
+   "dur": 3.051
   },
   {
-   "who": "Kike",
+   "who": "Abuelo Cosme",
    "mode": "normal",
-   "text": "Pues ya se ha enterado. Está en el balcón recitando a gritos.",
-   "at": 37.909,
-   "dur": 3.219
+   "text": "Me llamo Tomás Cosme. Tomás. Llevo sesenta años diciéndolo.",
+   "at": 30.215,
+   "dur": 3.697
   },
   {
-   "who": "Marisol",
+   "who": "Abuelo Cosme",
    "mode": "normal",
-   "text": "Lo que le pasa siempre: tiene mucho arte. Pero el texto no se lo sabe.",
-   "at": 41.859,
-   "dur": 3.648
+   "text": "Vuestra abuela es la única que se ha enterado.",
+   "at": 34.641,
+   "dur": 2.718,
+   "react": [
+    "Nuria",
+    "Dani"
+   ]
+  },
+  {
+   "who": "Dani",
+   "mode": "normal",
+   "text": "Abuelo... ¿y tú qué te vas a tatuar?",
+   "at": 38.089,
+   "dur": 1.651
+  },
+  {
+   "who": "Abuelo Cosme",
+   "mode": "normal",
+   "text": "Nada. Me voy a apuntar a zumba. A vigilar.",
+   "at": 40.47,
+   "dur": 2.516
   }
  ],
  "outro": {
-  "text": "¿Tú se lo habrías dicho antes del estreno?",
-  "at": 45.887
+  "text": "¿Tú sabes el nombre completo de tus abuelos?",
+  "at": 43.366
  },
- "duration": 49.26,
- "group": "Teatro Aficionado Los Sauces 🎭",
- "theme": "menta",
+ "duration": 47.06,
+ "group": "Familia Ortega 🏡",
+ "theme": "noche",
  "members": [
   {
-   "name": "Don Hilario",
-   "color": "#7a4fd1",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Marisol",
+   "name": "Nuria",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Kike",
+   "name": "Dani",
    "color": "#2d7be0",
    "voz": "chico"
+  },
+  {
+   "name": "Abuelo Cosme",
+   "color": "#1f8f6a",
+   "voz": "abuelo"
   }
  ]
 }
