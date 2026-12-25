@@ -1,164 +1,178 @@
 {
- "title": "Un ANILLO escondido en un melón… y se lo lleva otra 💍",
+ "title": "Don Anselmo cava un AGUJERO cada mañana… y nadie sabe por qué 🕳️",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "carmen",
-  "rosi",
-  "toni"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Ayer, en la frutería del mercado, alguien vio brillar un anillo de diamantes.",
+   "text": "Don Anselmo lleva siete días cavando antes del amanecer. Y nadie sabe por qué.",
    "at": 0.35,
-   "dur": 4.008
+   "dur": 4.476
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi, la frutera esconde un anillo debajo de los melones.",
-   "at": 4.888,
-   "dur": 3.23,
-   "to": "rosi",
+   "text": "Lola, el del huerto de la valla tiene un agujero enorme.",
+   "at": 5.356,
+   "dur": 2.852,
+   "to": "lola",
    "bubble": {
-    "text": "¡UN ANILLO!",
-    "over": "rosi"
+    "text": "¡UN AGUJERO!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Toni, dicen que la frutera se casa. Y nadie sabe con quién.",
-   "at": 8.298,
-   "dur": 3.398,
-   "to": "toni",
+   "text": "Mari, Don Anselmo busca un tesoro. Su abuelo era pirata, dicen.",
+   "at": 8.388,
+   "dur": 3.596,
+   "to": "mari",
    "bubble": {
-    "text": "¡SE CASA!",
-    "over": "toni"
+    "text": "¡UN TESORO!",
+    "over": "mari"
    },
    "react": [
-    "toni"
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Yo la he visto mirar mucho al carnicero. Pero mucho, mucho.",
-   "at": 12.226,
-   "dur": 3.169,
-   "to": "carmen",
+   "text": "Qué tesoro ni qué tesoro. Eso es un túnel, Paco.",
+   "at": 12.513,
+   "dur": 2.422,
+   "to": "paco",
    "bubble": {
-    "text": "¡EL CARNICERO!",
-    "over": "carmen"
+    "text": "¡UN TÚNEL!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "rosi"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y él lleva una semana regalándole chuletas. Eso es amor, Toni.",
-   "at": 15.575,
-   "dur": 3.864,
-   "to": "toni",
+   "text": "Y va derechito hacia la casa de la viuda Herminia.",
+   "at": 15.115,
+   "dur": 2.589,
+   "to": "mari",
    "bubble": {
-    "text": "¡CHULETAS!",
-    "over": "toni"
+    "text": "¡LA VIUDA!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta tarde, el carnicero cruza el mercado con traje y un ramo de flores.",
-   "at": 19.619,
-   "dur": 4.073
+   "text": "Esta mañana, Don Anselmo sale del agujero con un cubo y una sonrisa.",
+   "at": 17.885,
+   "dur": 3.902
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡SE VA A ARRODILLAR DELANTE DE TODO EL MERCADO!!",
-   "at": 24.022,
-   "dur": 2.315,
+   "text": "¡¡LO HA TERMINADO Y SE VA A ESCAPAR CON LA VIUDA!!",
+   "at": 22.117,
+   "dur": 2.247,
    "bubble": {
-    "text": "¡DE RODILLAS!",
-    "over": "rosi"
+    "text": "¡SE ESCAPA!",
+    "over": "lola"
    },
    "react": [
-    "carmen",
-    "toni"
+    "paco",
+    "mari"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Espera... está abriendo todos los melones. Y está llorando.",
-   "at": 26.517,
-   "dur": 2.991,
-   "to": "rosi",
+   "text": "Espera... lo está llenando de agua. Y le echa pétalos.",
+   "at": 24.544,
+   "dur": 2.508,
+   "to": "lola",
    "bubble": {
-    "text": "¡LLORANDO!",
-    "over": "rosi"
+    "text": "¡PÉTALOS!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El anillo lo había escondido él. Dentro de un melón. Para sorprenderla.",
-   "at": 29.689,
-   "dur": 3.627
+   "text": "No era un túnel. Era una piscina. Para palomas.",
+   "at": 27.232,
+   "dur": 2.506
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y la frutera vendió ese melón esta mañana. A doña Paca.",
-   "at": 33.495,
-   "dur": 3.4,
-   "to": "toni",
+   "text": "Dice que está muy solo, y que así vendremos a verle.",
+   "at": 29.918,
+   "dur": 2.747,
+   "to": "lola",
    "bubble": {
-    "text": "¡DOÑA PACA!",
-    "over": "toni"
+    "text": "¡PARA NOSOTRAS!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "toni"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Doña Paca tiene noventa años. Y ya ha dicho que sí.",
-   "at": 37.075,
-   "dur": 2.922,
-   "to": "carmen",
+   "text": "Con una condición: quien se bañe, le cuenta un chisme.",
+   "at": 32.845,
+   "dur": 2.689,
+   "to": "paco",
    "bubble": {
-    "text": "¡HA DICHO SÍ!",
-    "over": "carmen"
+    "text": "¡UN CHISME!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "carmen"
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues yo me apunto. Y le cuento lo del túnel.",
+   "at": 35.714,
+   "dur": 2.041,
+   "bubble": {
+    "text": "¡ME APUNTO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú le devolverías el anillo al carnicero?",
-  "at": 40.377
+  "text": "¿Tú te bañarías a cambio de un chisme?",
+  "at": 38.135
  },
- "duration": 44.0
+ "duration": 41.49
 }
