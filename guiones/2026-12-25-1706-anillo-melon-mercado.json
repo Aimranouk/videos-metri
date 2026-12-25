@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un ANILLO escondido en un melón… y se lo lleva otra 💍",
+  "mood": "atardecer",
+  "barrio": "el-mercado",
+  "cast": ["carmen", "rosi", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Ayer, en la frutería del mercado, alguien vio brillar un anillo de diamantes."},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Rosi, la frutera esconde un anillo debajo de los melones.", "bubble": "¡UN ANILLO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "Toni, dicen que la frutera se casa. Y nadie sabe con quién.", "bubble": "¡SE CASA!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Yo la he visto mirar mucho al carnicero. Pero mucho, mucho.", "bubble": "¡EL CARNICERO!", "react": ["carmen", "rosi"]},
+    {"who": "carmen", "to": "toni", "text": "Y él lleva una semana regalándole chuletas. Eso es amor, Toni.", "bubble": "¡CHULETAS!", "react": ["rosi"]},
+    {"who": "narrador", "text": "Esta tarde, el carnicero cruza el mercado con traje y un ramo de flores."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡SE VA A ARRODILLAR DELANTE DE TODO EL MERCADO!!", "bubble": "¡DE RODILLAS!", "react": ["carmen", "toni"]},
+    {"who": "toni", "to": "rosi", "text": "Espera... está abriendo todos los melones. Y está llorando.", "bubble": "¡LLORANDO!", "react": ["carmen"]},
+    {"who": "narrador", "text": "El anillo lo había escondido él. Dentro de un melón. Para sorprenderla."},
+    {"who": "carmen", "to": "toni", "text": "Y la frutera vendió ese melón esta mañana. A doña Paca.", "bubble": "¡DOÑA PACA!", "react": ["rosi", "toni"]},
+    {"who": "rosi", "to": "carmen", "text": "Doña Paca tiene noventa años. Y ya ha dicho que sí.", "bubble": "¡HA DICHO SÍ!", "react": ["toni", "carmen"]}
+  ],
+  "outro": "¿Tú le devolverías el anillo al carnicero?"
+}
