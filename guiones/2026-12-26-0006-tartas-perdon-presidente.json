@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "30 TARTAS en el felpudo del 2ºD… y todas dicen «Perdóname» 🥧",
+  "group": "Escalera B · Calle Olmo 🫒",
+  "theme": "menta",
+  "members": [
+    {"name": "Conchi", "color": "#d9480f", "voz": "abuela"},
+    {"name": "Javi", "color": "#1971c2", "voz": "hombre"},
+    {"name": "Nerea", "color": "#ae3ec9", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Medianoche. Alguien lleva un mes dejando tartas en el mismo felpudo."},
+    {"who": "Conchi", "text": "Otra vez. Una tarta de manzana en la puerta del segundo D."},
+    {"who": "Nerea", "text": "¿Con nota otra vez?"},
+    {"who": "Conchi", "text": "«Perdóname. No volverá a pasar». Y ya van treinta tartas.", "react": ["Javi"]},
+    {"who": "Javi", "text": "Treinta perdones... eso no es una tontería. Algo gordo ha hecho."},
+    {"who": "Nerea", "text": "He comparado la letra con los carteles del portal. Es la misma."},
+    {"who": "Javi", "text": "¿La de los carteles? ¡Esos los escribe el presidente!"},
+    {"who": "Conchi", "mode": "shout", "text": "¡¡UN MES PIDIENDO PERDÓN Y ES EL PRESIDENTE!!", "react": ["Nerea", "Javi"]},
+    {"who": "Conchi", "mode": "deleted", "text": "Yo sabía que la derrama del ascensor olía raro."},
+    {"who": "Nerea", "text": "Acabo de hablar con él. Las tartas no son para el segundo D."},
+    {"who": "Nerea", "text": "Son para ti, Conchi. Te rompió la maceta y se equivoca de puerta.", "react": ["Conchi"]},
+    {"who": "Conchi", "text": "Pues que no lo sepa. Que rompa otra... pero que acierte la puerta."}
+  ],
+  "outro": "¿Tú le perdonarías la maceta por treinta tartas?"
+}
