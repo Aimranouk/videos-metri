@@ -1,5 +1,5 @@
 {
- "title": "La prima confiesa: los CANELONES de la abuela los hace ella 🎄",
+ "title": "La cinta 3 del gimnasio corre un MARATÓN cada noche… ¿quién? 🏃",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Día de Navidad, cuatro de la mañana. La prima Celia escribe en el grupo familiar.",
+   "text": "Gimnasio del barrio. Cada mañana, la cinta tres amanece con un maratón hecho.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 4.416
   },
   {
-   "who": "Celia",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "Tengo que confesar algo antes de la comida. No puedo más.",
-   "at": 5.347,
-   "dur": 3.028
+   "text": "Otra vez. La cinta tres marca cuarenta y dos kilómetros. Y abrimos a las siete.",
+   "at": 5.496,
+   "dur": 4.279
   },
   {
-   "who": "Tío Arsenio",
+   "who": "Gerardo",
    "mode": "normal",
-   "text": "Hija, me estás asustando. ¿Qué has hecho?",
-   "at": 9.105,
-   "dur": 2.219
+   "text": "Un maratón entero de madrugada. Aquí entrena un profesional escondido.",
+   "at": 10.505,
+   "dur": 3.995
   },
   {
-   "who": "Celia",
+   "who": "Doña Pilar",
    "mode": "normal",
-   "text": "Los canelones de la abuela… llevo diez años haciéndolos yo.",
-   "at": 12.053,
-   "dur": 3.057
+   "text": "O un fantasma. Este local antes era una funeraria, que lo sepáis.",
+   "at": 15.23,
+   "dur": 3.932
   },
   {
-   "who": "Bruno",
+   "who": "Yoli",
    "mode": "normal",
-   "text": "¡Pero si la abuela gana el concurso del pueblo todos los años!",
-   "at": 15.841,
-   "dur": 3.285
-  },
-  {
-   "who": "Tío Arsenio",
-   "mode": "shout",
-   "text": "¡¡MI MADRE LLEVA DIEZ AÑOS GANANDO CON CANELONES DE MI SOBRINA!!",
-   "at": 20.005,
-   "dur": 3.52,
-   "react": [
-    "Bruno",
-    "Celia"
-   ]
+   "text": "He echado harina en el suelo. Mañana tendremos las huellas.",
+   "at": 19.892,
+   "dur": 3.049
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces escribe alguien que nunca, jamás, escribe en el grupo.",
-   "at": 23.705,
-   "dur": 3.477
+   "text": "A la mañana siguiente, Yoli manda una foto al grupo.",
+   "at": 23.121,
+   "dur": 2.795
   },
   {
-   "who": "Abuela Tere",
+   "who": "Yoli",
+   "mode": "shout",
+   "text": "¡¡HAY HUELLAS EN LA CINTA… Y SON DE CUATRO PATAS!!",
+   "at": 26.795,
+   "dur": 2.245,
+   "react": [
+    "Gerardo",
+    "Doña Pilar"
+   ]
+  },
+  {
+   "who": "Gerardo",
    "mode": "normal",
-   "text": "Celia, cariño. Tus canelones los tiro a la basura.",
-   "at": 27.913,
-   "dur": 3.028
+   "text": "Cuatro patas y cuarenta y dos kilómetros. Es un lobo, seguro.",
+   "at": 29.771,
+   "dur": 3.712
   },
   {
-   "who": "Abuela Tere",
+   "who": "Doña Pilar",
    "mode": "normal",
-   "text": "Los del concurso los hace tu tío Arsenio. Desde hace diez años.",
-   "at": 31.671,
-   "dur": 3.838
+   "text": "No es un lobo. Es mi Canelo. Tengo llave desde que limpiaba aquí.",
+   "at": 34.213,
+   "dur": 3.789
   },
   {
-   "who": "Tío Arsenio",
+   "who": "Doña Pilar",
+   "mode": "normal",
+   "text": "El veterinario dijo que adelgazara. Yo le pongo la cinta y me siento.",
+   "at": 38.731,
+   "dur": 4.149
+  },
+  {
+   "who": "Doña Pilar",
    "mode": "deleted",
-   "text": "Mamá, me juraste que eso no lo contabas nunca.",
-   "at": 36.239,
-   "dur": 2.603
+   "text": "Y de paso me ducho aquí, que en casa sale fría.",
+   "at": 43.61,
+   "dur": 2.84
   },
   {
-   "who": "Bruno",
+   "who": "Gerardo",
    "mode": "normal",
-   "text": "Pues yo solo quería confesar que me he comido el turrón de todos.",
-   "at": 39.572,
-   "dur": 3.197
+   "text": "O sea, que llevo un mes perdiendo el reto del gimnasio contra un perro.",
+   "at": 47.18,
+   "dur": 3.647
   }
  ],
  "outro": {
-  "text": "¿Qué secreto de cocina esconde tu familia?",
-  "at": 43.149
+  "text": "¿Quién crees que debería ganar el reto, Gerardo o Canelo?",
+  "at": 51.208
  },
- "duration": 46.72,
- "group": "Familia Cañete · Comida de Navidad 🍗",
- "theme": "chicle",
+ "duration": 55.44,
+ "group": "Gimnasio del Barrio · Turno 7:00 💪",
+ "theme": "noche",
  "members": [
   {
-   "name": "Celia",
+   "name": "Yoli",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Tío Arsenio",
-   "color": "#c7741a",
+   "name": "Gerardo",
+   "color": "#2d7be0",
    "voz": "hombre"
   },
   {
-   "name": "Bruno",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Abuela Tere",
+   "name": "Doña Pilar",
    "color": "#1f8f6a",
    "voz": "abuela"
   }
