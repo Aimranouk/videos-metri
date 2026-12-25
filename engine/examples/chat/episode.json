@@ -1,5 +1,5 @@
 {
- "title": "Un cartel en el 6ºB cuenta los días… y hoy pone CERO ⏳",
+ "title": "La prima confiesa: los CANELONES de la abuela los hace ella 🎄",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Bloque cuatro. Un cartel en el sexto B tiene al edificio sin dormir.",
+   "text": "Día de Navidad, cuatro de la mañana. La prima Celia escribe en el grupo familiar.",
    "at": 0.35,
-   "dur": 3.797
+   "dur": 4.267
   },
   {
-   "who": "Amparo",
+   "who": "Celia",
    "mode": "normal",
-   "text": "¿Habéis visto la ventana del sexto B? Hoy pone: faltan tres días.",
-   "at": 4.877,
-   "dur": 3.975
+   "text": "Tengo que confesar algo antes de la comida. No puedo más.",
+   "at": 5.347,
+   "dur": 3.028
   },
   {
-   "who": "Quique",
+   "who": "Tío Arsenio",
    "mode": "normal",
-   "text": "Ayer ponía cuatro. Eso es una cuenta atrás, señora Amparo.",
-   "at": 9.582,
-   "dur": 3.265
+   "text": "Hija, me estás asustando. ¿Qué has hecho?",
+   "at": 9.105,
+   "dur": 2.219
   },
   {
-   "who": "Fermín",
+   "who": "Celia",
    "mode": "normal",
-   "text": "Será una mudanza. O una boda. O que se va del país.",
-   "at": 13.577,
-   "dur": 2.816
+   "text": "Los canelones de la abuela… llevo diez años haciéndolos yo.",
+   "at": 12.053,
+   "dur": 3.057
   },
   {
-   "who": "Amparo",
+   "who": "Bruno",
    "mode": "normal",
-   "text": "Yo oigo un taladro cada noche. Ahí se prepara algo gordo.",
-   "at": 17.123,
-   "dur": 3.504
+   "text": "¡Pero si la abuela gana el concurso del pueblo todos los años!",
+   "at": 15.841,
+   "dur": 3.285
+  },
+  {
+   "who": "Tío Arsenio",
+   "mode": "shout",
+   "text": "¡¡MI MADRE LLEVA DIEZ AÑOS GANANDO CON CANELONES DE MI SOBRINA!!",
+   "at": 20.005,
+   "dur": 3.52,
+   "react": [
+    "Bruno",
+    "Celia"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres días después. Seis de la mañana. Todos miran la ventana.",
-   "at": 20.807,
-   "dur": 3.221
+   "text": "Entonces escribe alguien que nunca, jamás, escribe en el grupo.",
+   "at": 23.705,
+   "dur": 3.477
   },
   {
-   "who": "Quique",
-   "mode": "shout",
-   "text": "¡¡HOY EL CARTEL PONE FALTAN CERO DÍAS!!",
-   "at": 24.908,
-   "dur": 2.045,
-   "react": [
-    "Amparo",
-    "Fermín"
-   ]
-  },
-  {
-   "who": "Lucía",
+   "who": "Abuela Tere",
    "mode": "normal",
-   "text": "Hola. Soy la del sexto B. Me acaba de meter el presidente.",
-   "at": 27.683,
-   "dur": 3.044
+   "text": "Celia, cariño. Tus canelones los tiro a la basura.",
+   "at": 27.913,
+   "dur": 3.028
   },
   {
-   "who": "Lucía",
+   "who": "Abuela Tere",
    "mode": "normal",
-   "text": "El cartel es para el del quinto B. Le presté mi taladro en septiembre.",
-   "at": 31.458,
-   "dur": 3.572
+   "text": "Los del concurso los hace tu tío Arsenio. Desde hace diez años.",
+   "at": 31.671,
+   "dur": 3.838
   },
   {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "Me juró que me lo devolvía en Navidad. Feliz Navidad, Fermín.",
-   "at": 35.76,
-   "dur": 3.193
-  },
-  {
-   "who": "Fermín",
+   "who": "Tío Arsenio",
    "mode": "deleted",
-   "text": "Uy. Ese taladro lo vendí en octubre.",
-   "at": 39.683,
-   "dur": 1.899
+   "text": "Mamá, me juraste que eso no lo contabas nunca.",
+   "at": 36.239,
+   "dur": 2.603
   },
   {
-   "who": "Amparo",
+   "who": "Bruno",
    "mode": "normal",
-   "text": "Fermín, si lo vendiste… ¿qué taladro suena cada noche en tu casa?",
-   "at": 42.312,
-   "dur": 3.61
+   "text": "Pues yo solo quería confesar que me he comido el turrón de todos.",
+   "at": 39.572,
+   "dur": 3.197
   }
  ],
  "outro": {
-  "text": "¿Tú devuelves lo que te prestan?",
-  "at": 46.301
+  "text": "¿Qué secreto de cocina esconde tu familia?",
+  "at": 43.149
  },
- "duration": 49.38,
- "group": "Vecinos Bloque 4 🏢",
- "theme": "cielo",
+ "duration": 46.72,
+ "group": "Familia Cañete · Comida de Navidad 🍗",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Amparo",
+   "name": "Celia",
    "color": "#e0457a",
-   "voz": "abuela"
+   "voz": "chica"
   },
   {
-   "name": "Quique",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Fermín",
+   "name": "Tío Arsenio",
    "color": "#c7741a",
    "voz": "hombre"
   },
   {
-   "name": "Lucía",
+   "name": "Bruno",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Abuela Tere",
    "color": "#1f8f6a",
-   "voz": "chica"
+   "voz": "abuela"
   }
  ]
 }
