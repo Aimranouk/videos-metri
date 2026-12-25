@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La abuela vuelve con un TATUAJE… y no pone el nombre del abuelo 💉",
+  "group": "Familia Ortega 🏡",
+  "theme": "noche",
+  "members": [
+    {"name": "Nuria", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Dani", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Abuelo Cosme", "color": "#1f8f6a", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 20:06. La abuela Visi ha vuelto del centro de día con un tatuaje."},
+    {"who": "Nuria", "text": "Me ha enseñado el brazo. Un corazón enorme. Y dentro pone TOMÁS."},
+    {"who": "Dani", "text": "¿Tomás? Pero si el abuelo se llama Cosme.", "react": ["Nuria"]},
+    {"who": "Nuria", "text": "Dice la vecina que Tomás fue su primer novio del pueblo."},
+    {"who": "Dani", "text": "Qué va. Tomás es el monitor de zumba del centro de día. Tiene treinta años."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¡SE HA TATUADO AL DE ZUMBA!!", "react": ["Dani"]},
+    {"who": "Nuria", "mode": "deleted", "text": "Le he dicho al de zumba que no vuelva a pisar el centro."},
+    {"who": "narrador", "text": "Y entonces, por primera vez en su vida, escribe el abuelo."},
+    {"who": "Abuelo Cosme", "text": "Me llamo Tomás Cosme. Tomás. Llevo sesenta años diciéndolo."},
+    {"who": "Abuelo Cosme", "text": "Vuestra abuela es la única que se ha enterado.", "react": ["Nuria", "Dani"]},
+    {"who": "Dani", "text": "Abuelo... ¿y tú qué te vas a tatuar?"},
+    {"who": "Abuelo Cosme", "text": "Nada. Me voy a apuntar a zumba. A vigilar."}
+  ],
+  "outro": "¿Tú sabes el nombre completo de tus abuelos?"
+}
