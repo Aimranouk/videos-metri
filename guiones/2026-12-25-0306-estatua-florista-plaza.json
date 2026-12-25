@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "La ESTATUA de la plaza le guiña a la florista… cada mañana 🗿",
+  "mood": "manana",
+  "barrio": "plaza-mayor",
+  "cast": ["paco", "lola", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En la plaza mayor hay una estatua que no se mueve. Casi nunca."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola… la estatua de la fuente le ha guiñado un ojo a la florista.", "bubble": "¡GUIÑO!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni, que la estatua está loquita por la florista.", "bubble": "¡AMOR!", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "text": "Me han dicho que esta noche se fugan juntos en la furgoneta de las flores.", "bubble": "¡SE FUGAN!"},
+    {"who": "paco", "mode": "shout", "text": "¡¡La estatua de la plaza se escapa con la florista!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "toni"]},
+    {"who": "narrador", "text": "Justo entonces, la florista cruza la plaza con un bocadillo."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Mira, mira… se lo deja a la estatua en el pie.", "bubble": "¡BOCATA!", "react": ["toni"]},
+    {"who": "toni", "text": "Y la estatua ha dicho: «Gracias, cari. ¿Hoy de qué es?»", "bubble": "¡CARI!", "react": ["paco", "lola"]},
+    {"who": "paco", "text": "¡Que no es su amante! ¡Que es su marido desde hace cuarenta años!", "bubble": "¡CASADOS!"},
+    {"who": "narrador", "text": "Él trabaja de estatua. Ella dice que en casa tampoco se mueve."}
+  ],
+  "outro": "¿Tú qué harías con un marido estatua?"
+}
