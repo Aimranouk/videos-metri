@@ -1,5 +1,5 @@
 {
- "title": "El jefe: «Mañana DESPIDO a uno»… y entra con una CAJA ☕",
+ "title": "El PORTERO viene con traje y sube al ático… cada tarde 🤵",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, once de la noche. El jefe escribe en el grupo. Nadie respira.",
+   "text": "Nadie en Las Acacias se lo esperaba del portero. Ni el ascensor.",
    "at": 0.35,
-   "dur": 3.819
-  },
-  {
-   "who": "Don Ricardo",
-   "mode": "normal",
-   "text": "Mañana a las nueve despido a uno. Ya lo tengo decidido.",
-   "at": 4.899,
-   "dur": 3.186
-  },
-  {
-   "who": "Marga",
-   "mode": "normal",
-   "text": "¿Cómo que a uno? ¿A quién? ¿Esto es por lo del viernes?",
-   "at": 8.815,
-   "dur": 2.645
-  },
-  {
-   "who": "Jonás",
-   "mode": "normal",
-   "text": "Yo he llegado tarde tres veces esta semana. Soy yo, fijo.",
-   "at": 12.19,
-   "dur": 3.321
-  },
-  {
-   "who": "Marga",
-   "mode": "normal",
-   "text": "Que no. Es la de contabilidad. Lleva semanas cuchicheando con él.",
-   "at": 16.241,
    "dur": 3.581
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "Valentín, el portero, lleva una semana viniendo con traje. Y huele a colonia.",
+   "at": 4.661,
+   "dur": 4.046
+  },
+  {
+   "who": "Don Benito",
+   "mode": "normal",
+   "text": "Y silba. Cuarenta años de portero y nunca le he oído silbar.",
+   "at": 9.436,
+   "dur": 3.574
+  },
+  {
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Eso es una novia. Y casada, seguro. Por eso tanto secreto.",
+   "at": 13.74,
+   "dur": 3.328
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "Es alguien del edificio. Sube a los áticos todas las tardes.",
+   "at": 17.798,
+   "dur": 3.142
+  },
+  {
+   "who": "Don Benito",
+   "mode": "normal",
+   "text": "Al mío no sube. Y el otro ático… es el de Charo.",
+   "at": 21.67,
+   "dur": 2.935,
+   "react": [
+    "Lucía"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las nueve en punto, Don Ricardo entra con una caja enorme.",
-   "at": 20.002,
-   "dur": 3.282
+   "text": "A las siete, Lucía se esconde en la escalera con el móvil.",
+   "at": 24.785,
+   "dur": 2.965
   },
   {
-   "who": "Jonás",
+   "who": "Lucía",
    "mode": "shout",
-   "text": "¡¡TRAE UNA CAJA PARA METER LAS COSAS DE ALGUIEN!!",
-   "at": 24.164,
-   "dur": 2.339,
+   "text": "¡¡VALENTÍN SALE DEL ÁTICO B EN BATA Y ZAPATILLAS!!",
+   "at": 28.631,
+   "dur": 2.587,
    "react": [
-    "Marga"
+    "Don Benito"
    ]
   },
   {
-   "who": "Don Ricardo",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Tranquilos. Despido a la cafetera. Treinta años sin un café decente.",
-   "at": 27.233,
-   "dur": 3.876
+   "text": "Bueno, ya que estamos. Nos casamos el sábado en el juzgado.",
+   "at": 31.947,
+   "dur": 3.2
   },
   {
-   "who": "Marga",
+   "who": "Don Benito",
    "mode": "normal",
-   "text": "¿Y la caja? ¿Y los cuchicheos con contabilidad?",
-   "at": 31.839,
-   "dur": 2.501
+   "text": "¿Y lo de «casada, seguro», Charo?",
+   "at": 35.877,
+   "dur": 1.904
   },
   {
-   "who": "Don Ricardo",
+   "who": "Charo",
    "mode": "normal",
-   "text": "La cafetera nueva. Con espuma. La ha elegido ella.",
-   "at": 35.07,
-   "dur": 2.816
+   "text": "Casada, sí. Con él. Quería ver cuánto tardabais.",
+   "at": 38.511,
+   "dur": 2.624
   },
   {
-   "who": "Jonás",
-   "mode": "deleted",
-   "text": "Pues yo a las ocho he mandado mi dimisión por correo.",
-   "at": 38.616,
-   "dur": 2.889
-  },
-  {
-   "who": "Don Ricardo",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Leída y aceptada, Jonás. El primer café es para ti. De despedida.",
-   "at": 42.235,
-   "dur": 3.904
+   "text": "Y como presidenta, decido que el portero libra todas las tardes.",
+   "at": 41.865,
+   "dur": 3.499
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías dimitido antes de tiempo?",
-  "at": 46.519
+  "text": "¿Tú habrías pillado a Charo antes?",
+  "at": 45.744
  },
- "duration": 50.24,
- "group": "Oficina Planta 2 📎",
- "theme": "chicle",
+ "duration": 48.82,
+ "group": "Vecinos Las Acacias 🌿",
+ "theme": "noche",
  "members": [
   {
-   "name": "Don Ricardo",
-   "color": "#7a4fd6",
-   "voz": "hombre"
-  },
-  {
-   "name": "Marga",
+   "name": "Lucía",
    "color": "#e0457a",
-   "voz": "mujer"
+   "voz": "chica"
   },
   {
-   "name": "Jonás",
-   "color": "#1f8f6a",
-   "voz": "chico"
+   "name": "Don Benito",
+   "color": "#2d7be0",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Charo",
+   "color": "#c98a12",
+   "voz": "mujer"
   }
  ]
 }
