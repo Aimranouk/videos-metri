@@ -1,5 +1,5 @@
 {
- "title": "El novio graba «Mi reina, LULÚ»… y la novia se llama Almudena 💍",
+ "title": "30 TARTAS en el felpudo del 2ºD… y todas dicen «Perdóname» 🥧",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,119 +10,119 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 22:06. Grupo de invitados de una boda. Faltan dos días.",
+   "text": "Medianoche. Alguien lleva un mes dejando tartas en el mismo felpudo.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 3.731
   },
   {
-   "who": "Tía Maruja",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Acabo de ver al novio en la joyería. Comprando OTRA joya.",
-   "at": 5.176,
-   "dur": 3.417
+   "text": "Otra vez. Una tarta de manzana en la puerta del segundo D.",
+   "at": 4.811,
+   "dur": 3.415
   },
   {
-   "who": "Iker",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Tía, será el regalo para Almu. Es lo normal.",
-   "at": 9.323,
-   "dur": 2.365
+   "text": "¿Con nota otra vez?",
+   "at": 8.956,
+   "dur": 1.106
   },
   {
-   "who": "Tía Maruja",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Que no. Ha dicho: «Para la que duerme conmigo cada noche».",
-   "at": 12.418,
-   "dur": 3.096,
+   "text": "«Perdóname. No volverá a pasar». Y ya van treinta tartas.",
+   "at": 10.792,
+   "dur": 3.204,
    "react": [
-    "Rocío"
+    "Javi"
    ]
   },
   {
-   "who": "Rocío",
+   "who": "Javi",
    "mode": "normal",
-   "text": "Pero si Almu vive con su madre hasta la boda...",
-   "at": 16.244,
-   "dur": 2.368
+   "text": "Treinta perdones... eso no es una tontería. Algo gordo ha hecho.",
+   "at": 14.726,
+   "dur": 3.541
   },
   {
-   "who": "Tía Maruja",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Y la ha mandado grabar. Pone: «Mi reina, Lulú».",
-   "at": 19.341,
-   "dur": 2.532
+   "text": "He comparado la letra con los carteles del portal. Es la misma.",
+   "at": 18.998,
+   "dur": 3.195
   },
   {
-   "who": "Rocío",
+   "who": "Javi",
+   "mode": "normal",
+   "text": "¿La de los carteles? ¡Esos los escribe el presidente!",
+   "at": 22.922,
+   "dur": 2.852
+  },
+  {
+   "who": "Conchi",
    "mode": "shout",
-   "text": "¡¡¿LULÚ?!! ¡¡A DOS DÍAS DE LA BODA!!",
-   "at": 22.753,
-   "dur": 1.43,
+   "text": "¡¡UN MES PIDIENDO PERDÓN Y ES EL PRESIDENTE!!",
+   "at": 26.654,
+   "dur": 2.512,
    "react": [
-    "Iker"
+    "Nerea",
+    "Javi"
    ]
   },
   {
-   "who": "Tía Maruja",
+   "who": "Conchi",
    "mode": "deleted",
-   "text": "Ya he llamado a la madre de Almu. Lo sabe todo.",
-   "at": 24.913,
-   "dur": 2.704
+   "text": "Yo sabía que la derrama del ascensor olía raro.",
+   "at": 29.896,
+   "dur": 2.871
   },
   {
-   "who": "Iker",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Quietas. Me acaba de escribir el novio.",
-   "at": 28.347,
-   "dur": 1.928
+   "text": "Acabo de hablar con él. Las tartas no son para el segundo D.",
+   "at": 33.497,
+   "dur": 3.144
   },
   {
-   "who": "Iker",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Lulú es su perrita. La joya es la chapa del collar. Lleva los anillos al altar.",
-   "at": 31.005,
-   "dur": 4.217,
+   "text": "Son para ti, Conchi. Te rompió la maceta y se equivoca de puerta.",
+   "at": 37.371,
+   "dur": 3.316,
    "react": [
-    "Rocío",
-    "Tía Maruja"
+    "Conchi"
    ]
   },
   {
-   "who": "Rocío",
+   "who": "Conchi",
    "mode": "normal",
-   "text": "Tía Maruja... ¿qué le has dicho tú a la madre de Almu?",
-   "at": 35.952,
-   "dur": 2.391
-  },
-  {
-   "who": "Tía Maruja",
-   "mode": "normal",
-   "text": "Nada grave. Que ya va para casa del novio... con el cura.",
-   "at": 39.072,
-   "dur": 3.177
+   "text": "Pues que no lo sepa. Que rompa otra... pero que acierte la puerta.",
+   "at": 41.417,
+   "dur": 3.684
   }
  ],
  "outro": {
-  "text": "¿Tú habrías avisado a la novia?",
-  "at": 42.63
+  "text": "¿Tú le perdonarías la maceta por treinta tartas?",
+  "at": 45.481
  },
- "duration": 45.69,
- "group": "Boda Almu y Sergio 💒",
- "theme": "chicle",
+ "duration": 49.43,
+ "group": "Escalera B · Calle Olmo 🫒",
+ "theme": "menta",
  "members": [
   {
-   "name": "Tía Maruja",
-   "color": "#c2410c",
+   "name": "Conchi",
+   "color": "#d9480f",
    "voz": "abuela"
   },
   {
-   "name": "Iker",
-   "color": "#2d7be0",
-   "voz": "chico"
+   "name": "Javi",
+   "color": "#1971c2",
+   "voz": "hombre"
   },
   {
-   "name": "Rocío",
-   "color": "#9333ea",
+   "name": "Nerea",
+   "color": "#ae3ec9",
    "voz": "chica"
   }
  ]
