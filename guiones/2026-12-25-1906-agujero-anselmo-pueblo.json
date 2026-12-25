@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Don Anselmo cava un AGUJERO cada mañana… y nadie sabe por qué 🕳️",
+  "mood": "manana",
+  "barrio": "pueblo-blanco",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Don Anselmo lleva siete días cavando antes del amanecer. Y nadie sabe por qué."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, el del huerto de la valla tiene un agujero enorme.", "bubble": "¡UN AGUJERO!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Mari, Don Anselmo busca un tesoro. Su abuelo era pirata, dicen.", "bubble": "¡UN TESORO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Qué tesoro ni qué tesoro. Eso es un túnel, Paco.", "bubble": "¡UN TÚNEL!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "Y va derechito hacia la casa de la viuda Herminia.", "bubble": "¡LA VIUDA!", "react": ["lola"]},
+    {"who": "narrador", "text": "Esta mañana, Don Anselmo sale del agujero con un cubo y una sonrisa."},
+    {"who": "lola", "mode": "shout", "text": "¡¡LO HA TERMINADO Y SE VA A ESCAPAR CON LA VIUDA!!", "bubble": "¡SE ESCAPA!", "react": ["paco", "mari"]},
+    {"who": "mari", "to": "lola", "text": "Espera... lo está llenando de agua. Y le echa pétalos.", "bubble": "¡PÉTALOS!", "react": ["paco"]},
+    {"who": "narrador", "text": "No era un túnel. Era una piscina. Para palomas."},
+    {"who": "paco", "to": "lola", "text": "Dice que está muy solo, y que así vendremos a verle.", "bubble": "¡PARA NOSOTRAS!", "react": ["lola", "mari"]},
+    {"who": "lola", "to": "paco", "text": "Con una condición: quien se bañe, le cuenta un chisme.", "bubble": "¡UN CHISME!", "react": ["mari"]},
+    {"who": "mari", "text": "Pues yo me apunto. Y le cuento lo del túnel.", "bubble": "¡ME APUNTO!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú te bañarías a cambio de un chisme?"
+}
