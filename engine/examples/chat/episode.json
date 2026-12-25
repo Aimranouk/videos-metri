@@ -1,5 +1,5 @@
 {
- "title": "«Esta noche me la quedo»… dice el DENTISTA al salir 🦷",
+ "title": "El jefe: «Mañana DESPIDO a uno»… y entra con una CAJA ☕",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nueve de la noche. En el grupo de la clínica dental, alguien suelta la bomba.",
+   "text": "Domingo, once de la noche. El jefe escribe en el grupo. Nadie respira.",
    "at": 0.35,
-   "dur": 4.053
+   "dur": 3.819
   },
   {
-   "who": "Vane",
+   "who": "Don Ricardo",
    "mode": "normal",
-   "text": "Chicas, el doctor acaba de salir con una bolsa y diciendo «esta noche me la quedo».",
-   "at": 5.133,
-   "dur": 4.184
+   "text": "Mañana a las nueve despido a uno. Ya lo tengo decidido.",
+   "at": 4.899,
+   "dur": 3.186
   },
   {
-   "who": "Marisa",
+   "who": "Marga",
    "mode": "normal",
-   "text": "¿Que se la queda? ¿A la de la cita de las ocho?",
-   "at": 10.047,
-   "dur": 2.155
+   "text": "¿Cómo que a uno? ¿A quién? ¿Esto es por lo del viernes?",
+   "at": 8.815,
+   "dur": 2.645
   },
   {
-   "who": "Toño",
+   "who": "Jonás",
    "mode": "normal",
-   "text": "La de las ocho es la viuda del estanco. Tres empastes este mes.",
-   "at": 12.932,
-   "dur": 3.462
+   "text": "Yo he llegado tarde tres veces esta semana. Soy yo, fijo.",
+   "at": 12.19,
+   "dur": 3.321
   },
   {
-   "who": "Vane",
+   "who": "Marga",
    "mode": "normal",
-   "text": "¡Y siempre pide al doctor! Nunca a ti, Marisa. Nunca.",
-   "at": 17.124,
-   "dur": 2.697
-  },
-  {
-   "who": "Marisa",
-   "mode": "normal",
-   "text": "Tres empastes en un mes no es caries. Eso es amor.",
-   "at": 20.551,
-   "dur": 2.923
+   "text": "Que no. Es la de contabilidad. Lleva semanas cuchicheando con él.",
+   "at": 16.241,
+   "dur": 3.581
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Media hora después, Vane manda una foto desde la ventana de enfrente.",
-   "at": 23.654,
-   "dur": 3.691
+   "text": "A las nueve en punto, Don Ricardo entra con una caja enorme.",
+   "at": 20.002,
+   "dur": 3.282
   },
   {
-   "who": "Vane",
+   "who": "Jonás",
    "mode": "shout",
-   "text": "¡¡LA VIUDA ESTÁ EN SU CASA… Y LLEVA PUESTA SU BATA!!",
-   "at": 28.224,
-   "dur": 2.505,
+   "text": "¡¡TRAE UNA CAJA PARA METER LAS COSAS DE ALGUIEN!!",
+   "at": 24.164,
+   "dur": 2.339,
    "react": [
-    "Marisa",
-    "Toño"
+    "Marga"
    ]
   },
   {
-   "who": "Toño",
+   "who": "Don Ricardo",
    "mode": "normal",
-   "text": "Tranquilas. Lo de la bolsa era una dentadura nueva. La he hecho yo.",
-   "at": 31.459,
-   "dur": 3.336
+   "text": "Tranquilos. Despido a la cafetera. Treinta años sin un café decente.",
+   "at": 27.233,
+   "dur": 3.876
   },
   {
-   "who": "Toño",
+   "who": "Marga",
    "mode": "normal",
-   "text": "Es para su madre. La viuda del estanco es su madre. Por eso no paga.",
-   "at": 35.525,
-   "dur": 3.638
+   "text": "¿Y la caja? ¿Y los cuchicheos con contabilidad?",
+   "at": 31.839,
+   "dur": 2.501
   },
   {
-   "who": "Vane",
+   "who": "Don Ricardo",
+   "mode": "normal",
+   "text": "La cafetera nueva. Con espuma. La ha elegido ella.",
+   "at": 35.07,
+   "dur": 2.816
+  },
+  {
+   "who": "Jonás",
    "mode": "deleted",
-   "text": "Pues yo ya se lo había contado a medio barrio.",
-   "at": 39.892,
-   "dur": 2.334
+   "text": "Pues yo a las ocho he mandado mi dimisión por correo.",
+   "at": 38.616,
+   "dur": 2.889
   },
   {
-   "who": "Vane",
+   "who": "Don Ricardo",
    "mode": "normal",
-   "text": "Y ayer le cobré los tres empastes. Mañana me despiden.",
-   "at": 42.957,
-   "dur": 2.9
+   "text": "Leída y aceptada, Jonás. El primer café es para ti. De despedida.",
+   "at": 42.235,
+   "dur": 3.904
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías pensado mal del dentista?",
-  "at": 46.237
+  "text": "¿Tú también habrías dimitido antes de tiempo?",
+  "at": 46.519
  },
- "duration": 49.84,
- "group": "Clínica Dental · Personal 🦷",
- "theme": "menta",
+ "duration": 50.24,
+ "group": "Oficina Planta 2 📎",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Vane",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Don Ricardo",
+   "color": "#7a4fd6",
+   "voz": "hombre"
   },
   {
-   "name": "Marisa",
-   "color": "#1f8f6a",
+   "name": "Marga",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Toño",
-   "color": "#2d7be0",
+   "name": "Jonás",
+   "color": "#1f8f6a",
    "voz": "chico"
   }
  ]
