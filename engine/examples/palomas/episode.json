@@ -1,171 +1,164 @@
 {
- "title": "El GALLO del pueblo lleva tres días sin cantar… ¿quién ha sido? 🐓",
+ "title": "Un ANILLO escondido en un melón… y se lo lleva otra 💍",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "carmen",
+  "rosi",
+  "toni"
  ],
  "set": "cable",
- "barrio": "tejados-pueblo",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres días sin cantar el gallo de Don Cosme. Medio pueblo llega tarde a trabajar.",
+   "text": "Ayer, en la frutería del mercado, alguien vio brillar un anillo de diamantes.",
    "at": 0.35,
-   "dur": 4.523
+   "dur": 4.008
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Lola, lo del gallo no es normal. Aquí hay alguien detrás.",
-   "at": 5.403,
-   "dur": 2.944,
-   "to": "lola",
+   "text": "Rosi, la frutera esconde un anillo debajo de los melones.",
+   "at": 4.888,
+   "dur": 3.23,
+   "to": "rosi",
    "bubble": {
-    "text": "¡SOSPECHOSO!",
-    "over": "lola"
+    "text": "¡UN ANILLO!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Mari, dicen que se lo han cambiado por uno de plástico.",
-   "at": 8.527,
-   "dur": 2.843,
-   "to": "mari",
+   "text": "Toni, dicen que la frutera se casa. Y nadie sabe con quién.",
+   "at": 8.298,
+   "dur": 3.398,
+   "to": "toni",
    "bubble": {
-    "text": "¡DE PLÁSTICO!",
-    "over": "mari"
+    "text": "¡SE CASA!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Yo apuesto por la vecina nueva. Llegó con tapones para los oídos.",
-   "at": 11.9,
-   "dur": 3.315,
-   "to": "paco",
+   "text": "Yo la he visto mirar mucho al carnicero. Pero mucho, mucho.",
+   "at": 12.226,
+   "dur": 3.169,
+   "to": "carmen",
    "bubble": {
-    "text": "¡LA NUEVA!",
-    "over": "paco"
+    "text": "¡EL CARNICERO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "carmen",
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Tapones, antifaz y cara de odiar los amaneceres. Blanco y en botella.",
-   "at": 15.395,
-   "dur": 3.845,
-   "to": "paco",
+   "text": "Y él lleva una semana regalándole chuletas. Eso es amor, Toni.",
+   "at": 15.575,
+   "dur": 3.864,
+   "to": "toni",
    "bubble": {
-    "text": "¡CULPABLE!",
-    "over": "paco"
+    "text": "¡CHULETAS!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche montan guardia en el tejado. Bueno, casi todas.",
-   "at": 19.42,
-   "dur": 3.499
+   "text": "Esta tarde, el carnicero cruza el mercado con traje y un ramo de flores.",
+   "at": 19.619,
+   "dur": 4.073
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Yo me retiro ya, que estoy muy cansado. Pero muy cansado.",
-   "at": 23.099,
-   "dur": 3.021,
-   "to": "lola",
-   "bubble": {
-    "text": "¡QUÉ RARO!",
-    "over": "lola"
-   },
-   "react": [
-    "mari",
-    "lola"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "A las tres y cuarto, algo se mueve junto al gallinero.",
-   "at": 26.3,
-   "dur": 2.944
-  },
-  {
-   "who": "lola",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡ES PACO, Y LE ESTÁ DANDO CLASES DE ARRULLO AL GALLO!!",
-   "at": 29.574,
-   "dur": 2.42,
+   "text": "¡¡SE VA A ARRODILLAR DELANTE DE TODO EL MERCADO!!",
+   "at": 24.022,
+   "dur": 2.315,
    "bubble": {
-    "text": "¡PACO!",
-    "over": "lola"
+    "text": "¡DE RODILLAS!",
+    "over": "rosi"
    },
    "react": [
-    "mari",
-    "paco"
+    "carmen",
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es que a las seis no me dejaba dormir. Así canta bajito.",
-   "at": 32.174,
-   "dur": 2.963,
-   "to": "lola",
+   "text": "Espera... está abriendo todos los melones. Y está llorando.",
+   "at": 26.517,
+   "dur": 2.991,
+   "to": "rosi",
    "bubble": {
-    "text": "¡BAJITO!",
-    "over": "lola"
+    "text": "¡LLORANDO!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, por fin, el gallo ha vuelto a cantar.",
-   "at": 35.317,
-   "dur": 2.667
+   "text": "El anillo lo había escondido él. Dentro de un melón. Para sorprenderla.",
+   "at": 29.689,
+   "dur": 3.627
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Ha hecho currucucú. Y Don Cosme ha llamado al veterinario.",
-   "at": 38.164,
-   "dur": 2.866,
-   "to": "paco",
+   "text": "Y la frutera vendió ese melón esta mañana. A doña Paca.",
+   "at": 33.495,
+   "dur": 3.4,
+   "to": "toni",
    "bubble": {
-    "text": "¡CURRUCUCÚ!",
-    "over": "paco"
+    "text": "¡DOÑA PACA!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "paco"
+    "rosi",
+    "toni"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Doña Paca tiene noventa años. Y ya ha dicho que sí.",
+   "at": 37.075,
+   "dur": 2.922,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡HA DICHO SÍ!",
+    "over": "carmen"
+   },
+   "react": [
+    "toni",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿A quién habrías culpado tú del gallo?",
-  "at": 41.41
+  "text": "¿Tú le devolverías el anillo al carnicero?",
+  "at": 40.377
  },
- "duration": 44.59
+ "duration": 44.0
 }
