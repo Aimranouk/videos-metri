@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del ático HABLA con la antena cada mañana… y le contestan 📡",
+  "mood": "manana",
+  "barrio": "los-tejados",
+  "cast": ["paco", "lola", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Este chisme empezó en un tejado y llegó a todo el barrio antes del desayuno."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el del ático sube cada mañana y le habla a la antena.", "bubble": "¿A LA ANTENA?", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi, el del ático habla con extraterrestres. Lo ha visto Paco.", "bubble": "¡OVNIS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "text": "Y le contestan. Hoy se ha puesto a llorar y les ha dicho «perdóname».", "bubble": "¡LLORANDO!"},
+    {"who": "paco", "text": "Le han abducido a la mujer. Desde Nochebuena nadie la ve salir."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Se la han llevado a otro planeta y él suplica que se la devuelvan!!", "bubble": "¡ABDUCIDA!", "react": ["paco", "rosi"]},
+    {"who": "narrador", "text": "Entonces la ventana del ático se abre. Sale la mujer, en bata, con el móvil."},
+    {"who": "rosi", "text": "Es ella. Le está hablando por teléfono... a él. Que está aquí arriba."},
+    {"who": "paco", "text": "Se pelearon por quién se sentaba al lado de la suegra en la cena."},
+    {"who": "lola", "text": "Ella solo le habla si la llama. Y en el piso no hay cobertura."},
+    {"who": "rosi", "text": "O sea, que hacen las paces por teléfono... a tres metros de la cama.", "bubble": "¡AMOR!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú subirías al tejado para hacer las paces?"
+}
