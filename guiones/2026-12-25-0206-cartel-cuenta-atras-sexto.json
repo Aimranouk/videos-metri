@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Un cartel en el 6ºB cuenta los días… y hoy pone CERO ⏳",
+  "group": "Vecinos Bloque 4 🏢",
+  "theme": "cielo",
+  "members": [
+    {"name": "Amparo", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Quique", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Fermín", "color": "#c7741a", "voz": "hombre"},
+    {"name": "Lucía", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Bloque cuatro. Un cartel en el sexto B tiene al edificio sin dormir."},
+    {"who": "Amparo", "text": "¿Habéis visto la ventana del sexto B? Hoy pone: faltan tres días."},
+    {"who": "Quique", "text": "Ayer ponía cuatro. Eso es una cuenta atrás, señora Amparo."},
+    {"who": "Fermín", "text": "Será una mudanza. O una boda. O que se va del país."},
+    {"who": "Amparo", "text": "Yo oigo un taladro cada noche. Ahí se prepara algo gordo."},
+    {"who": "narrador", "text": "Tres días después. Seis de la mañana. Todos miran la ventana."},
+    {"who": "Quique", "mode": "shout", "text": "¡¡HOY EL CARTEL PONE FALTAN CERO DÍAS!!", "react": ["Amparo", "Fermín"]},
+    {"who": "Lucía", "text": "Hola. Soy la del sexto B. Me acaba de meter el presidente."},
+    {"who": "Lucía", "text": "El cartel es para el del quinto B. Le presté mi taladro en septiembre."},
+    {"who": "Lucía", "text": "Me juró que me lo devolvía en Navidad. Feliz Navidad, Fermín."},
+    {"who": "Fermín", "mode": "deleted", "text": "Uy. Ese taladro lo vendí en octubre."},
+    {"who": "Amparo", "text": "Fermín, si lo vendiste… ¿qué taladro suena cada noche en tu casa?"}
+  ],
+  "outro": "¿Tú devuelves lo que te prestan?"
+}
