@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El del 5º sube 40 KILOS de polvorones… y vive solo 🍪",
+  "group": "Comunidad Bloque Tres 🏢",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nerea", "color": "#d6336c", "voz": "mujer"},
+    {"name": "Óscar", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Jacinta", "color": "#c77d14", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el bloque sabía lo del quinto… hasta este mensaje."},
+    {"who": "Nerea", "text": "El del quinto lleva tres días subiendo cajas de polvorones. CUARENTA kilos."},
+    {"who": "Óscar", "text": "¿Cuarenta? Si vive solo. Y dice que no le gusta el dulce."},
+    {"who": "Nerea", "text": "Eso es que los revende. Tiene un negocio montado en el salón."},
+    {"who": "Óscar", "text": "O se está preparando para algo. Ha tapado la mirilla con cinta."},
+    {"who": "narrador", "text": "Esa noche, Nerea pega la oreja a la puerta del quinto."},
+    {"who": "Nerea", "mode": "shout", "text": "¡¡DENTRO TOSE ALGUIEN SIN PARAR… Y CUENTA EN VOZ ALTA!!", "react": ["Óscar", "Doña Jacinta"]},
+    {"who": "Doña Jacinta", "text": "Es él, hija. Entrena para el concurso de polvorones del pueblo."},
+    {"who": "Doña Jacinta", "text": "Polvorón seco, sin agua. Quiere comerse treinta en un minuto."},
+    {"who": "Óscar", "text": "¿Y usted cómo sabe eso, Doña Jacinta?"},
+    {"who": "Doña Jacinta", "mode": "deleted", "text": "Porque soy la campeona de los últimos once años."},
+    {"who": "Doña Jacinta", "text": "Que tosa lo que quiera. Yo entreno con mantecados. Y sin dientes."}
+  ],
+  "outro": "¿Cuántos polvorones te comerías tú en un minuto?"
+}
