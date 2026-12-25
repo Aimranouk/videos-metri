@@ -1,164 +1,171 @@
 {
- "title": "Cada mañana aparece un ENANITO en la fuente… hoy hay DOCE 🧙",
+ "title": "El GALLO del pueblo lleva tres días sin cantar… ¿quién ha sido? 🐓",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lo de la rotonda empezó con un enanito de jardín. Hoy ya van doce.",
+   "text": "Tres días sin cantar el gallo de Don Cosme. Medio pueblo llega tarde a trabajar.",
    "at": 0.35,
-   "dur": 3.52
+   "dur": 4.523
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Rosi, mira la fuente. Otro enanito. Y este lleva gorro rojo.",
-   "at": 4.4,
-   "dur": 3.194,
-   "to": "rosi",
+   "text": "Lola, lo del gallo no es normal. Aquí hay alguien detrás.",
+   "at": 5.403,
+   "dur": 2.944,
+   "to": "lola",
    "bubble": {
-    "text": "¡OTRO!",
-    "over": "rosi"
+    "text": "¡SOSPECHOSO!",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pepe, eso es una señal. Alguien le está mandando un mensaje al barrio.",
-   "at": 7.774,
-   "dur": 3.726,
-   "to": "pepe",
+   "text": "Mari, dicen que se lo han cambiado por uno de plástico.",
+   "at": 8.527,
+   "dur": 2.843,
+   "to": "mari",
    "bubble": {
-    "text": "¡UNA SEÑAL!",
-    "over": "pepe"
+    "text": "¡DE PLÁSTICO!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Dicen que es la del quinto. Que se los roba a su exmarido.",
-   "at": 12.03,
-   "dur": 3.149,
-   "to": "toni",
+   "text": "Yo apuesto por la vecina nueva. Llegó con tapones para los oídos.",
+   "at": 11.9,
+   "dur": 3.315,
+   "to": "paco",
    "bubble": {
-    "text": "¡SU EX!",
-    "over": "toni"
+    "text": "¡LA NUEVA!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Uno cada noche. Le está vaciando el jardín enanito a enanito.",
-   "at": 15.359,
-   "dur": 3.322,
-   "to": "pepe",
+   "text": "Tapones, antifaz y cara de odiar los amaneceres. Blanco y en botella.",
+   "at": 15.395,
+   "dur": 3.845,
+   "to": "paco",
    "bubble": {
-    "text": "¡VENGANZA!",
-    "over": "pepe"
+    "text": "¡CULPABLE!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las siete en punto, una señora en bata cruza la rotonda con una carretilla.",
-   "at": 18.862,
-   "dur": 4.157
+   "text": "Esa noche montan guardia en el tejado. Bueno, casi todas.",
+   "at": 19.42,
+   "dur": 3.499
   },
   {
-   "who": "rosi",
+   "who": "paco",
+   "mode": "normal",
+   "text": "Yo me retiro ya, que estoy muy cansado. Pero muy cansado.",
+   "at": 23.099,
+   "dur": 3.021,
+   "to": "lola",
+   "bubble": {
+    "text": "¡QUÉ RARO!",
+    "over": "lola"
+   },
+   "react": [
+    "mari",
+    "lola"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "A las tres y cuarto, algo se mueve junto al gallinero.",
+   "at": 26.3,
+   "dur": 2.944
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡TRAE SEIS DE GOLPE Y UNO TIENE BIGOTE!!",
-   "at": 23.349,
-   "dur": 2.116,
+   "text": "¡¡ES PACO, Y LE ESTÁ DANDO CLASES DE ARRULLO AL GALLO!!",
+   "at": 29.574,
+   "dur": 2.42,
    "bubble": {
-    "text": "¡SEIS!",
-    "over": "rosi"
+    "text": "¡PACO!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "pepe"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Es al revés. El ex se los deja en la puerta cada noche.",
-   "at": 25.645,
-   "dur": 2.872,
-   "to": "rosi",
+   "text": "Es que a las seis no me dejaba dormir. Así canta bajito.",
+   "at": 32.174,
+   "dur": 2.963,
+   "to": "lola",
    "bubble": {
-    "text": "¡AL REVÉS!",
-    "over": "rosi"
+    "text": "¡BAJITO!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Para reconquistarla. Y ella, uno a uno, a la fuente.",
-   "at": 28.697,
-   "dur": 2.889,
-   "to": "toni",
-   "bubble": {
-    "text": "¡ROMANCE!",
-    "over": "toni"
-   },
-   "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy el número trece traía un cartel: «Vuelve, Maruja».",
-   "at": 31.766,
-   "dur": 2.858
+   "text": "Esta mañana, por fin, el gallo ha vuelto a cantar.",
+   "at": 35.317,
+   "dur": 2.667
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y ella le ha plantado al lado uno con una maleta.",
-   "at": 34.804,
-   "dur": 2.624,
-   "to": "toni",
+   "text": "Ha hecho currucucú. Y Don Cosme ha llamado al veterinario.",
+   "at": 38.164,
+   "dur": 2.866,
+   "to": "paco",
    "bubble": {
-    "text": "¡ZASCA!",
-    "over": "toni"
+    "text": "¡CURRUCUCÚ!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "pepe"
+    "lola",
+    "paco"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú le perdonarías por doce enanitos?",
-  "at": 37.808
+  "text": "¿A quién habrías culpado tú del gallo?",
+  "at": 41.41
  },
- "duration": 41.18
+ "duration": 44.59
 }
