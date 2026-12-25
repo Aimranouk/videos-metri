@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Al barrendero le ha tocado el GORDO… y sube con una MALETA 🎟️",
+  "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["carmen", "rosi", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la cuesta sabía lo de Fidel el barrendero... hasta esta noche."},
+    {"who": "carmen", "to": "rosi", "mode": "whisper", "text": "Rosi, tengo que confesarte algo. Le he visto un décimo a Fidel.", "bubble": "¡UN DÉCIMO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "Toni, a Fidel le ha tocado la lotería. ¡Está forrado!", "bubble": "¡FORRADO!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Me han dicho que es el Gordo. Y que no se lo cuenta a nadie.", "bubble": "¡EL GORDO!", "react": ["carmen", "rosi"]},
+    {"who": "carmen", "to": "toni", "text": "Por eso barre con guantes nuevos. ¡Y va silbando!", "bubble": "¡SILBA!", "react": ["rosi"]},
+    {"who": "narrador", "text": "A medianoche, Fidel sube la cuesta arrastrando una maleta enorme."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡SE VA DEL PUEBLO SIN DESPEDIRSE DE NADIE!!", "bubble": "¡SE VA!", "react": ["toni", "carmen"]},
+    {"who": "toni", "to": "rosi", "text": "Espera... está dejando algo en cada puerta.", "bubble": "¡EN CADA PUERTA!", "react": ["carmen"]},
+    {"who": "narrador", "text": "Turrones. Uno por casa. Le tocaron veinte euros, y se los gastó todos."},
+    {"who": "carmen", "to": "rosi", "text": "Y otra confesión: lo del Gordo... me lo inventé yo.", "bubble": "¡ME LO INVENTÉ!", "react": ["rosi", "toni"]},
+    {"who": "toni", "text": "Pues yo ya me he comido el turrón de la puerta del cura.", "bubble": "¡EL DEL CURA!", "react": ["carmen", "rosi"]}
+  ],
+  "outro": "¿Tú en qué te gastarías veinte euros de lotería?"
+}
