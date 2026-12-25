@@ -1,5 +1,5 @@
 {
- "title": "La cinta 3 del gimnasio corre un MARATÓN cada noche… ¿quién? 🏃",
+ "title": "«Esta noche me la quedo»… dice el DENTISTA al salir 🦷",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Gimnasio del barrio. Cada mañana, la cinta tres amanece con un maratón hecho.",
+   "text": "Nueve de la noche. En el grupo de la clínica dental, alguien suelta la bomba.",
    "at": 0.35,
-   "dur": 4.416
+   "dur": 4.053
   },
   {
-   "who": "Yoli",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Otra vez. La cinta tres marca cuarenta y dos kilómetros. Y abrimos a las siete.",
-   "at": 5.496,
-   "dur": 4.279
+   "text": "Chicas, el doctor acaba de salir con una bolsa y diciendo «esta noche me la quedo».",
+   "at": 5.133,
+   "dur": 4.184
   },
   {
-   "who": "Gerardo",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "Un maratón entero de madrugada. Aquí entrena un profesional escondido.",
-   "at": 10.505,
-   "dur": 3.995
+   "text": "¿Que se la queda? ¿A la de la cita de las ocho?",
+   "at": 10.047,
+   "dur": 2.155
   },
   {
-   "who": "Doña Pilar",
+   "who": "Toño",
    "mode": "normal",
-   "text": "O un fantasma. Este local antes era una funeraria, que lo sepáis.",
-   "at": 15.23,
-   "dur": 3.932
+   "text": "La de las ocho es la viuda del estanco. Tres empastes este mes.",
+   "at": 12.932,
+   "dur": 3.462
   },
   {
-   "who": "Yoli",
+   "who": "Vane",
    "mode": "normal",
-   "text": "He echado harina en el suelo. Mañana tendremos las huellas.",
-   "at": 19.892,
-   "dur": 3.049
+   "text": "¡Y siempre pide al doctor! Nunca a ti, Marisa. Nunca.",
+   "at": 17.124,
+   "dur": 2.697
+  },
+  {
+   "who": "Marisa",
+   "mode": "normal",
+   "text": "Tres empastes en un mes no es caries. Eso es amor.",
+   "at": 20.551,
+   "dur": 2.923
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A la mañana siguiente, Yoli manda una foto al grupo.",
-   "at": 23.121,
-   "dur": 2.795
+   "text": "Media hora después, Vane manda una foto desde la ventana de enfrente.",
+   "at": 23.654,
+   "dur": 3.691
   },
   {
-   "who": "Yoli",
+   "who": "Vane",
    "mode": "shout",
-   "text": "¡¡HAY HUELLAS EN LA CINTA… Y SON DE CUATRO PATAS!!",
-   "at": 26.795,
-   "dur": 2.245,
+   "text": "¡¡LA VIUDA ESTÁ EN SU CASA… Y LLEVA PUESTA SU BATA!!",
+   "at": 28.224,
+   "dur": 2.505,
    "react": [
-    "Gerardo",
-    "Doña Pilar"
+    "Marisa",
+    "Toño"
    ]
   },
   {
-   "who": "Gerardo",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Cuatro patas y cuarenta y dos kilómetros. Es un lobo, seguro.",
-   "at": 29.771,
-   "dur": 3.712
+   "text": "Tranquilas. Lo de la bolsa era una dentadura nueva. La he hecho yo.",
+   "at": 31.459,
+   "dur": 3.336
   },
   {
-   "who": "Doña Pilar",
+   "who": "Toño",
    "mode": "normal",
-   "text": "No es un lobo. Es mi Canelo. Tengo llave desde que limpiaba aquí.",
-   "at": 34.213,
-   "dur": 3.789
+   "text": "Es para su madre. La viuda del estanco es su madre. Por eso no paga.",
+   "at": 35.525,
+   "dur": 3.638
   },
   {
-   "who": "Doña Pilar",
-   "mode": "normal",
-   "text": "El veterinario dijo que adelgazara. Yo le pongo la cinta y me siento.",
-   "at": 38.731,
-   "dur": 4.149
-  },
-  {
-   "who": "Doña Pilar",
+   "who": "Vane",
    "mode": "deleted",
-   "text": "Y de paso me ducho aquí, que en casa sale fría.",
-   "at": 43.61,
-   "dur": 2.84
+   "text": "Pues yo ya se lo había contado a medio barrio.",
+   "at": 39.892,
+   "dur": 2.334
   },
   {
-   "who": "Gerardo",
+   "who": "Vane",
    "mode": "normal",
-   "text": "O sea, que llevo un mes perdiendo el reto del gimnasio contra un perro.",
-   "at": 47.18,
-   "dur": 3.647
+   "text": "Y ayer le cobré los tres empastes. Mañana me despiden.",
+   "at": 42.957,
+   "dur": 2.9
   }
  ],
  "outro": {
-  "text": "¿Quién crees que debería ganar el reto, Gerardo o Canelo?",
-  "at": 51.208
+  "text": "¿Tú también habrías pensado mal del dentista?",
+  "at": 46.237
  },
- "duration": 55.44,
- "group": "Gimnasio del Barrio · Turno 7:00 💪",
- "theme": "noche",
+ "duration": 49.84,
+ "group": "Clínica Dental · Personal 🦷",
+ "theme": "menta",
  "members": [
   {
-   "name": "Yoli",
+   "name": "Vane",
    "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Gerardo",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "name": "Marisa",
+   "color": "#1f8f6a",
+   "voz": "mujer"
   },
   {
-   "name": "Doña Pilar",
-   "color": "#1f8f6a",
-   "voz": "abuela"
+   "name": "Toño",
+   "color": "#2d7be0",
+   "voz": "chico"
   }
  ]
 }
