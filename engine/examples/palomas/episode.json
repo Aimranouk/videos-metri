@@ -1,167 +1,134 @@
 {
- "title": "La del balcón le tira CLAVELES al del trombón… cada tarde 🎺",
+ "title": "El del ático HABLA con la antena cada mañana… y le contestan 📡",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "carmen",
-  "mari",
-  "pepe"
+  "paco",
+  "lola",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Este chisme recorrió la alameda antes de que se pusiera el sol.",
+   "text": "Este chisme empezó en un tejado y llegó a todo el barrio antes del desayuno.",
    "at": 0.35,
-   "dur": 3.358
+   "dur": 4.117
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari… el del trombón de la banda ensaya aquí cada tarde.",
-   "at": 4.238,
-   "dur": 3.144,
-   "to": "mari",
+   "text": "Lola... el del ático sube cada mañana y le habla a la antena.",
+   "at": 4.997,
+   "dur": 2.962,
+   "to": "lola",
    "bubble": {
-    "text": "¡EL TROMBÓN!",
-    "over": "mari"
+    "text": "¿A LA ANTENA?",
+    "over": "lola"
    },
    "react": [
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Y la del balcón de enfrente le tira un clavel cada vez que toca.",
-   "at": 7.562,
-   "dur": 3.171,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡UN CLAVEL!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Eso es amor. Y ella está casada con el sacristán.",
-   "at": 11.263,
-   "dur": 2.885,
-   "to": "carmen",
+   "text": "Rosi, el del ático habla con extraterrestres. Lo ha visto Paco.",
+   "at": 8.489,
+   "dur": 3.315,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CASADA!",
-    "over": "carmen"
+    "text": "¡OVNIS!",
+    "over": "rosi"
    },
    "react": [
-    "carmen"
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Hoy le ha tirado tres claveles. Y una maceta entera.",
-   "at": 14.328,
-   "dur": 2.954,
-   "to": "mari",
+   "text": "Y le contestan. Hoy se ha puesto a llorar y les ha dicho «perdóname».",
+   "at": 11.984,
+   "dur": 3.305,
+   "to": "paco",
    "bubble": {
-    "text": "¡UNA MACETA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari",
-    "pepe"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Eso ya no es amor. Eso es boda en primavera.",
-   "at": 17.463,
-   "dur": 2.248,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡BODA!",
-    "over": "carmen"
+    "text": "¡LLORANDO!",
+    "over": "paco"
    }
   },
   {
-   "who": "narrador",
+   "who": "paco",
    "mode": "normal",
-   "text": "Entonces, el sacristán sale al balcón con algo enorme en las manos.",
-   "at": 19.891,
-   "dur": 3.626
+   "text": "Le han abducido a la mujer. Desde Nochebuena nadie la ve salir.",
+   "at": 15.469,
+   "dur": 3.325
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡El sacristán le tira el macetero más grande del pueblo!!",
-   "at": 23.847,
-   "dur": 3.03,
+   "text": "¡¡Se la han llevado a otro planeta y él suplica que se la devuelvan!!",
+   "at": 19.124,
+   "dur": 3.166,
    "bubble": {
-    "text": "¡EL MACETERO!",
-    "over": "pepe"
+    "text": "¡ABDUCIDA!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "carmen"
+    "paco",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y el trombón suelta un ruido de pato atascado.",
-   "at": 27.057,
-   "dur": 2.581
+   "text": "Entonces la ventana del ático se abre. Sale la mujer, en bata, con el móvil.",
+   "at": 22.47,
+   "dur": 4.256
   },
   {
-   "who": "carmen",
-   "mode": "whisper",
-   "text": "Pepe… no le tiran flores por amor. Le apuntan al trombón.",
-   "at": 30.168,
-   "dur": 3.269,
-   "to": "pepe",
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Es ella. Le está hablando por teléfono... a él. Que está aquí arriba.",
+   "at": 26.905,
+   "dur": 3.39
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Se pelearon por quién se sentaba al lado de la suegra en la cena.",
+   "at": 30.475,
+   "dur": 3.413
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Ella solo le habla si la llama. Y en el piso no hay cobertura.",
+   "at": 34.068,
+   "dur": 3.018
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "O sea, que hacen las paces por teléfono... a tres metros de la cama.",
+   "at": 37.266,
+   "dur": 3.577,
    "bubble": {
-    "text": "¡AL TROMBÓN!",
-    "over": "pepe"
+    "text": "¡AMOR!",
+    "over": "rosi"
    },
    "react": [
-    "pepe",
-    "mari"
+    "paco",
+    "lola"
    ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Llevan tres meses sin siesta. Y hoy, por fin, han acertado.",
-   "at": 33.617,
-   "dur": 3.135,
-   "bubble": {
-    "text": "¡DIANA!",
-    "over": "mari"
-   }
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Ahora el trombón echa geranios… y él dice que es jazz.",
-   "at": 36.932,
-   "dur": 2.958,
-   "bubble": {
-    "text": "¡JAZZ!",
-    "over": "pepe"
-   }
   }
  ],
  "outro": {
-  "text": "¿Tú qué le habrías tirado al del trombón?",
-  "at": 40.27
+  "text": "¿Tú subirías al tejado para hacer las paces?",
+  "at": 41.223
  },
- "duration": 43.47
+ "duration": 44.94
 }
