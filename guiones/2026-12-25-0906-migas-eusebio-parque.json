@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Don Eusebio trae MIGAS para dos… y no son para nosotras 🍞",
+  "mood": "noche",
+  "barrio": "el-parque",
+  "cast": ["mari", "pepe", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Cuarenta años dándonos migas en el mismo banco. Y anoche, todo cambió."},
+    {"who": "mari", "to": "pepe", "mode": "normal", "text": "Pepe, Don Eusebio ha traído dos bocadillos. Y uno lleva lazo.", "bubble": "¡DOS!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Toni... que Don Eusebio tiene novia. Y cenan aquí, en nuestro banco.", "bubble": "¡NOVIA!", "react": ["toni"]},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Mari, dicen que la novia es de otro barrio. Y que llega volando.", "bubble": "¡FORASTERA!", "react": ["mari"]},
+    {"who": "mari", "mode": "normal", "text": "Esto lo investigo yo. Esta noche me escondo en la papelera.", "bubble": "¡OPERACIÓN!", "react": ["pepe", "toni"]},
+    {"who": "narrador", "text": "Once en punto. La farola parpadea. Cruje una bolsa de papel."},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Ya ha llegado. Le está dando de comer en la boca. ¡En la boca!", "bubble": "¡EN LA BOCA!", "react": ["mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡NO ES UNA SEÑORA!! ¡¡ES OTRA PALOMA... CON GAFAS DE SOL!!", "bubble": "¡TRAICIÓN!", "react": ["pepe", "toni"]},
+    {"who": "pepe", "to": "toni", "mode": "normal", "text": "Toni... ¿y tú dónde tienes tus gafas de sol?", "bubble": "¿Y TUS GAFAS?", "react": ["mari"]},
+    {"who": "toni", "mode": "normal", "text": "Vale, era yo. Con gafas no me reconoce y me pone jamón.", "bubble": "¡ERA YO!", "react": ["mari", "pepe"]},
+    {"who": "mari", "to": "toni", "mode": "normal", "text": "Pues mañana las gafas las llevo yo. Y el del lazo, también."}
+  ],
+  "outro": "¿Tú también te habrías disfrazado por un bocadillo?"
+}
