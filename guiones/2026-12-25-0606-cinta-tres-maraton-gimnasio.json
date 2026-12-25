@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La cinta 3 del gimnasio corre un MARATÓN cada noche… ¿quién? 🏃",
+  "group": "Gimnasio del Barrio · Turno 7:00 💪",
+  "theme": "noche",
+  "members": [
+    {"name": "Yoli", "color": "#e0457a", "voz": "chica"},
+    {"name": "Gerardo", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Doña Pilar", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Gimnasio del barrio. Cada mañana, la cinta tres amanece con un maratón hecho."},
+    {"who": "Yoli", "text": "Otra vez. La cinta tres marca cuarenta y dos kilómetros. Y abrimos a las siete."},
+    {"who": "Gerardo", "text": "Un maratón entero de madrugada. Aquí entrena un profesional escondido."},
+    {"who": "Doña Pilar", "text": "O un fantasma. Este local antes era una funeraria, que lo sepáis."},
+    {"who": "Yoli", "text": "He echado harina en el suelo. Mañana tendremos las huellas."},
+    {"who": "narrador", "text": "A la mañana siguiente, Yoli manda una foto al grupo."},
+    {"who": "Yoli", "mode": "shout", "text": "¡¡HAY HUELLAS EN LA CINTA… Y SON DE CUATRO PATAS!!", "react": ["Gerardo", "Doña Pilar"]},
+    {"who": "Gerardo", "text": "Cuatro patas y cuarenta y dos kilómetros. Es un lobo, seguro."},
+    {"who": "Doña Pilar", "text": "No es un lobo. Es mi Canelo. Tengo llave desde que limpiaba aquí."},
+    {"who": "Doña Pilar", "text": "El veterinario dijo que adelgazara. Yo le pongo la cinta y me siento."},
+    {"who": "Doña Pilar", "mode": "deleted", "text": "Y de paso me ducho aquí, que en casa sale fría."},
+    {"who": "Gerardo", "text": "O sea, que llevo un mes perdiendo el reto del gimnasio contra un perro."}
+  ],
+  "outro": "¿Quién crees que debería ganar el reto, Gerardo o Canelo?"
+}
