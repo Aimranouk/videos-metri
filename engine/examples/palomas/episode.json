@@ -1,147 +1,139 @@
 {
- "title": "Un árbol de Navidad en el descampado… y cada noche falta un REGALO 🎁",
+ "title": "La ESTATUA de la plaza le guiña a la florista… cada mañana 🗿",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
-  "pepe",
-  "mari"
+  "paco",
+  "lola",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie sabe quién plantó un árbol de Navidad en el descampado.",
+   "text": "En la plaza mayor hay una estatua que no se mueve. Casi nunca.",
    "at": 0.35,
-   "dur": 3.238
+   "dur": 3.371
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe… ayer tenía siete regalos debajo. Hoy, seis.",
-   "at": 4.118,
-   "dur": 2.846,
-   "to": "pepe",
+   "text": "Lola… la estatua de la fuente le ha guiñado un ojo a la florista.",
+   "at": 4.251,
+   "dur": 3.195,
+   "to": "lola",
    "bubble": {
-    "text": "¡FALTA UNO!",
-    "over": "pepe"
+    "text": "¡GUIÑO!",
+    "over": "lola"
    },
    "react": [
-    "pepe"
+    "lola"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Eso es un ladrón. Esta noche hacemos guardia en la valla.",
-   "at": 7.144,
-   "dur": 3.105,
-   "to": "rosi",
-   "bubble": {
-    "text": "GUARDIA",
-    "over": "rosi"
-   }
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Medianoche. En el descampado no respira ni una paloma.",
-   "at": 10.429,
-   "dur": 2.944
-  },
-  {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari, hay huellas en la tierra… huellas de paloma.",
-   "at": 13.903,
-   "dur": 2.492,
-   "to": "mari",
+   "text": "Toni, que la estatua está loquita por la florista.",
+   "at": 7.975,
+   "dur": 2.498,
+   "to": "toni",
    "bubble": {
-    "text": "¡PATITAS!",
-    "over": "mari"
+    "text": "¡AMOR!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Uy, qué raro. Yo a esas horas estaba durmiendo, eh.",
-   "at": 16.575,
-   "dur": 2.495,
-   "to": "rosi",
+   "text": "Me han dicho que esta noche se fugan juntos en la furgoneta de las flores.",
+   "at": 10.653,
+   "dur": 3.79,
+   "to": "paco",
    "bubble": {
-    "text": "YO NO",
-    "over": "rosi"
+    "text": "¡SE FUGAN!",
+    "over": "paco"
    }
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Hay una paloma del barrio robando los regalos del árbol!!",
-   "at": 19.4,
-   "dur": 2.929,
+   "text": "¡¡La estatua de la plaza se escapa con la florista!!",
+   "at": 14.773,
+   "dur": 2.487,
    "bubble": {
-    "text": "¡LADRONA!",
-    "over": "pepe"
+    "text": "¡ESCÁNDALO!",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "mari"
+    "lola",
+    "toni"
    ]
-  },
-  {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Pepe… a Mari le cuelga un lazo rojo de la cola.",
-   "at": 22.859,
-   "dur": 2.593,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡EL LAZO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¡Vale, fui yo! Pero es que el árbol lo puse yo.",
-   "at": 25.632,
-   "dur": 2.164,
-   "bubble": {
-    "text": "¡MI ÁRBOL!",
-    "over": "mari"
-   },
-   "react": [
-    "rosi",
-    "pepe"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Son mis regalos. Me abro uno cada noche para que me duren.",
-   "at": 27.976,
-   "dur": 2.827
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Quedan cinco. Y todos, según Mari, son calcetines.",
-   "at": 30.983,
-   "dur": 2.944
+   "text": "Justo entonces, la florista cruza la plaza con un bocadillo.",
+   "at": 17.441,
+   "dur": 3.349
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mira, mira… se lo deja a la estatua en el pie.",
+   "at": 21.32,
+   "dur": 2.295,
+   "to": "toni",
+   "bubble": {
+    "text": "¡BOCATA!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y la estatua ha dicho: «Gracias, cari. ¿Hoy de qué es?»",
+   "at": 23.795,
+   "dur": 2.551,
+   "bubble": {
+    "text": "¡CARI!",
+    "over": "toni"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "¡Que no es su amante! ¡Que es su marido desde hace cuarenta años!",
+   "at": 26.527,
+   "dur": 3.214,
+   "bubble": {
+    "text": "¡CASADOS!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Él trabaja de estatua. Ella dice que en casa tampoco se mueve.",
+   "at": 29.92,
+   "dur": 3.52
   }
  ],
  "outro": {
-  "text": "¿Tú también abres los regalos antes de tiempo?",
-  "at": 34.307
+  "text": "¿Tú qué harías con un marido estatua?",
+  "at": 33.82
  },
- "duration": 38.09
+ "duration": 36.98
 }
