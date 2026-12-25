@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un camión de mudanzas se lleva al MARIDO… sentado en el sofá 🛋️",
+  "mood": "atardecer",
+  "barrio": "calle-mayor",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "A las seis paró un camión de mudanzas en la calle Mayor... y nadie se iba."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... están sacando los muebles de Doña Fermina, la del segundo.", "bubble": "¡LOS MUEBLES!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Mari, Fermina se va de casa. ¡Deja al marido a los ochenta!", "bubble": "¡LO DEJA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Me han dicho que se fuga con el conductor del camión.", "bubble": "¡SE FUGA!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "Algo hay: le ha dado una tortilla envuelta en papel de plata.", "bubble": "¡TORTILLA!", "react": ["lola"]},
+    {"who": "narrador", "text": "Entonces sacan el sofá... con Don Ramiro sentado encima, viendo la tele."},
+    {"who": "lola", "mode": "shout", "text": "¡¡SE LLEVAN AL MARIDO CON EL SOFÁ PUESTO!!", "bubble": "¡CON SOFÁ!", "react": ["paco", "mari"]},
+    {"who": "mari", "to": "lola", "text": "Esperad... el camión no arranca. Están cruzando la calle con todo.", "bubble": "¡CRUZAN!", "react": ["paco"]},
+    {"who": "narrador", "text": "Se mudan al edificio de enfrente. Al balcón justo debajo de nuestro cable."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Y Fermina acaba de colgar un cartel: prohibido palomas.", "bubble": "¡PROHIBIDO!", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "Pues yo ya le he contado a medio barrio que se fugaba.", "bubble": "¡MEDIO BARRIO!", "react": ["paco", "lola"]}
+  ],
+  "outro": "¿Tú también habrías dicho que se fugaba?"
+}
