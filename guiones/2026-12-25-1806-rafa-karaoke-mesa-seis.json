@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Rafa canta cada viernes a la MESA 6… y hoy lleva FLORES 🎤",
+  "group": "Karaoke Los Viernes · Bar Rincón 🎤",
+  "theme": "cielo",
+  "members": [
+    {"name": "Vero", "color": "#e0457a", "voz": "chica"},
+    {"name": "Santi", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Doña Remedios", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 18:06. En el grupo del karaoke alguien ha visto algo muy raro."},
+    {"who": "Vero", "text": "Rafa lleva tres viernes cantando el mismo bolero. Mirando a la mesa seis."},
+    {"who": "Santi", "text": "¿La mesa seis? Ahí se sienta siempre una señora sola. Con su vermú.", "react": ["Vero"]},
+    {"who": "Vero", "text": "Y cuando termina, ella aplaude y le da un sobre. Todos los viernes."},
+    {"who": "Santi", "text": "¿Un sobre? Eso es amor. O un chantaje. O las dos cosas."},
+    {"who": "Vero", "text": "Hoy ha llegado con traje y un ramo de rosas enorme."},
+    {"who": "Santi", "mode": "shout", "text": "¡¿Se le va a declarar DELANTE DE TODO EL BAR?!", "react": ["Vero"]},
+    {"who": "Doña Remedios", "text": "Niños, la de la mesa seis soy yo. Y Rafa es mi hijo."},
+    {"who": "Vero", "mode": "deleted", "text": "Pues su hijo canta fatal, Remedios."},
+    {"who": "Doña Remedios", "text": "Lo sé. En el sobre van diez euros para que no vuelva a casa antes de las doce."},
+    {"who": "Doña Remedios", "text": "Las flores son porque hoy le he subido a veinte. Viene mi novio a cenar."}
+  ],
+  "outro": "¿Tú cuánto pagarías por un viernes sin tu hijo en casa?"
+}
