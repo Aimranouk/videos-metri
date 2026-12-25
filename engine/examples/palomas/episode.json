@@ -1,106 +1,67 @@
 {
- "title": "Deja LANGOSTINOS en la barandilla cada Nochebuena… ¿para quién? 🦐",
+ "title": "Un árbol de Navidad en el descampado… y cada noche falta un REGALO 🎁",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "paco"
+  "rosi",
+  "pepe",
+  "mari"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada Nochebuena, a las once, alguien deja langostinos en la barandilla del paseo.",
+   "text": "Nadie sabe quién plantó un árbol de Navidad en el descampado.",
    "at": 0.35,
-   "dur": 4.425
+   "dur": 3.238
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari... este año lo he pillado. Es don Eusebio, el del quinto.",
-   "at": 5.305,
-   "dur": 2.995,
-   "to": "mari",
+   "text": "Pepe… ayer tenía siete regalos debajo. Hoy, seis.",
+   "at": 4.118,
+   "dur": 2.846,
+   "to": "pepe",
    "bubble": {
-    "text": "¡EUSEBIO!",
-    "over": "mari"
+    "text": "¡FALTA UNO!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Eusebio? ¿El que no saluda ni al cartero?",
-   "at": 8.479,
-   "dur": 1.909,
-   "to": "lola"
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Lo he seguido. Deja el plato, mira al mar y se esconde detrás de la farola.",
-   "at": 10.568,
-   "dur": 3.769
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Y habla solo. Dice: esta noche vuelves conmigo, bonita.",
-   "at": 14.867,
-   "dur": 3.022,
-   "to": "paco",
+   "text": "Eso es un ladrón. Esta noche hacemos guardia en la valla.",
+   "at": 7.144,
+   "dur": 3.105,
+   "to": "rosi",
    "bubble": {
-    "text": "¡BONITA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "shout",
-   "text": "¡¡Que Eusebio tiene una novia en el mar!!",
-   "at": 18.218,
-   "dur": 1.758,
-   "bubble": {
-    "text": "¡UNA SIRENA!",
-    "over": "mari"
-   },
-   "react": [
-    "lola",
-    "paco"
-   ]
+    "text": "GUARDIA",
+    "over": "rosi"
+   }
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Once y cuarto. Baja una gaviota enorme. Eusebio salta como un gato.",
-   "at": 20.156,
-   "dur": 3.691
+   "text": "Medianoche. En el descampado no respira ni una paloma.",
+   "at": 10.429,
+   "dur": 2.944
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¡La ha cazado! Y la gaviota lleva algo peludo en el pico.",
-   "at": 24.027,
-   "dur": 2.873
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Su peluquín. Se lo robó en este paseo hace quince años.",
-   "at": 27.079,
-   "dur": 2.873,
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Mari, hay huellas en la tierra… huellas de paloma.",
+   "at": 13.903,
+   "dur": 2.492,
+   "to": "mari",
    "bubble": {
-    "text": "¡EL PELUQUÍN!",
-    "over": "lola"
+    "text": "¡PATITAS!",
+    "over": "mari"
    },
    "react": [
     "mari"
@@ -109,21 +70,78 @@
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Quince Nochebuenas de langostinos para recuperar el pelo.",
-   "at": 30.133,
-   "dur": 2.708
+   "text": "Uy, qué raro. Yo a esas horas estaba durmiendo, eh.",
+   "at": 16.575,
+   "dur": 2.495,
+   "to": "rosi",
+   "bubble": {
+    "text": "YO NO",
+    "over": "rosi"
+   }
   },
   {
-   "who": "paco",
+   "who": "pepe",
+   "mode": "shout",
+   "text": "¡¡Hay una paloma del barrio robando los regalos del árbol!!",
+   "at": 19.4,
+   "dur": 2.929,
+   "bubble": {
+    "text": "¡LADRONA!",
+    "over": "pepe"
+   },
+   "react": [
+    "rosi",
+    "mari"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Pepe… a Mari le cuelga un lazo rojo de la cola.",
+   "at": 22.859,
+   "dur": 2.593,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡EL LAZO!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe"
+   ]
+  },
+  {
+   "who": "mari",
    "mode": "normal",
-   "text": "Y ahora saluda a todo el mundo. Para que le veamos el flequillo.",
-   "at": 33.02,
-   "dur": 3.261
+   "text": "¡Vale, fui yo! Pero es que el árbol lo puse yo.",
+   "at": 25.632,
+   "dur": 2.164,
+   "bubble": {
+    "text": "¡MI ÁRBOL!",
+    "over": "mari"
+   },
+   "react": [
+    "rosi",
+    "pepe"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Son mis regalos. Me abro uno cada noche para que me duren.",
+   "at": 27.976,
+   "dur": 2.827
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Quedan cinco. Y todos, según Mari, son calcetines.",
+   "at": 30.983,
+   "dur": 2.944
   }
  ],
  "outro": {
-  "text": "¿Tú cuántos langostinos darías por tu peluquín?",
-  "at": 36.662
+  "text": "¿Tú también abres los regalos antes de tiempo?",
+  "at": 34.307
  },
- "duration": 40.46
+ "duration": 38.09
 }
