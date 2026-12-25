@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "«Después del estreno, Encarni se VA»… y el director lo BORRA 🎭",
+  "group": "Teatro Aficionado Los Sauces 🎭",
+  "theme": "menta",
+  "members": [
+    {"name": "Don Hilario", "color": "#7a4fd1", "voz": "abuelo"},
+    {"name": "Marisol", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Kike", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 16:06. El director del grupo de teatro escribe un mensaje. Y lo borra."},
+    {"who": "Don Hilario", "mode": "deleted", "text": "Después del estreno, Encarni se va. No pienso decírselo yo."},
+    {"who": "Marisol", "text": "Lo he leído, Hilario. ¿La echas? ¿A Encarni?", "react": ["Kike"]},
+    {"who": "Kike", "text": "Normal. En el ensayo se olvidó el texto e improvisó veinte minutos."},
+    {"who": "Marisol", "text": "Dicen que habéis fichado a una actriz de la capital. Con pestañas postizas."},
+    {"who": "Kike", "text": "Y que el estreno es esta noche y ella aún no lo sabe."},
+    {"who": "Marisol", "mode": "shout", "text": "¡¿Y se va a enterar EN MITAD DEL ESCENARIO?!", "react": ["Don Hilario"]},
+    {"who": "Don Hilario", "text": "Que no, criaturas. La apunté a escondidas a un casting de una serie."},
+    {"who": "Don Hilario", "text": "La han cogido. Se va a la tele. Por eso no quería decírselo yo."},
+    {"who": "Kike", "text": "Pues ya se ha enterado. Está en el balcón recitando a gritos."},
+    {"who": "Marisol", "text": "Lo que le pasa siempre: tiene mucho arte. Pero el texto no se lo sabe."}
+  ],
+  "outro": "¿Tú se lo habrías dicho antes del estreno?"
+}
