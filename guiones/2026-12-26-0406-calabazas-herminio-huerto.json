@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Le dejan CALABAZAS a Herminio cada noche… «al más guapo» 🎃",
+  "group": "Huerto Urbano Los Almendros 🥕",
+  "theme": "noche",
+  "members": [
+    {"name": "Puri", "color": "#d9480f", "voz": "abuela"},
+    {"name": "Jaime", "color": "#1971c2", "voz": "chico"},
+    {"name": "Sole", "color": "#9c36b5", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, nueve de la noche. En el grupo del huerto, alguien abre una votación."},
+    {"who": "Puri", "text": "Votación urgente: ¿quién le deja CALABAZAS a Herminio cada noche?"},
+    {"who": "Jaime", "text": "¿Calabazas? Si Herminio no planta ni perejil."},
+    {"who": "Puri", "text": "Pues tiene siete. Gigantes. Con una nota: «Para el más guapo».", "react": ["Jaime"]},
+    {"who": "Sole", "text": "Yo voto a la viuda de la parcela doce. Le mira mucho los tomates."},
+    {"who": "Jaime", "text": "Yo voto a Sole. Cada vez que pasa Herminio, se peina."},
+    {"who": "Sole", "mode": "deleted", "text": "Bueno, guapo es. Eso no lo niego."},
+    {"who": "Puri", "text": "Callad, que lo tengo delante. Está cogiendo una... y le quita una pegatina."},
+    {"who": "Jaime", "mode": "shout", "text": "¡¡Son del SÚPER!! ¡Las compra ÉL!", "react": ["Puri", "Sole"]},
+    {"who": "Sole", "text": "El sábado es el concurso de la calabaza más grande del barrio."},
+    {"who": "Puri", "text": "Y la nota se la escribe él solito. Para darse ánimos."},
+    {"who": "Sole", "text": "Pues tramposo será. Pero la nota tenía razón: guapo es."}
+  ],
+  "outro": "¿Le darías el premio a Herminio?"
+}
