@@ -1,5 +1,5 @@
 {
- "title": "El hámster de la clase vuelve del finde… de OTRO COLOR 🐹",
+ "title": "El loro de Felisa grita el FINAL de cada libro… antes de leerlo 🦜",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,110 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, ocho y dos. El hámster de la clase vuelve del finde.",
+   "text": "Miércoles, once y doce. El club de lectura tiene un problema con plumas.",
    "at": 0.35,
-   "dur": 3.349
+   "dur": 4.176
   },
   {
-   "who": "Puri",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "¿Soy yo o Bolita ha vuelto MÁS GORDO de casa de Javi?",
-   "at": 4.429,
-   "dur": 3.655
+   "text": "Otra vez. El loro de Felisa me ha gritado quién era el asesino.",
+   "at": 5.256,
+   "dur": 3.371
   },
   {
-   "who": "Javi",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Habrá comido bien. En mi casa se come muy bien.",
-   "at": 8.814,
-   "dur": 2.67
+   "text": "A mí ayer: «¡El mayordomo era su padre!». Iba por la página diez.",
+   "at": 9.357,
+   "dur": 3.272
   },
   {
-   "who": "Puri",
+   "who": "Felisa",
    "mode": "normal",
-   "text": "Javi, Bolita era marrón. Este es BLANCO.",
-   "at": 12.214,
-   "dur": 2.176,
+   "text": "Yo no le cuento nada. Lo juro por mis gafas de cerca.",
+   "at": 13.359,
+   "dur": 3.244
+  },
+  {
+   "who": "Quique",
+   "mode": "normal",
+   "text": "Pues esto es una investigación. Pista uno: solo destripa los libros de Begoña.",
+   "at": 17.332,
+   "dur": 4.343,
    "react": [
-    "Seño Lucía"
+    "Felisa"
    ]
   },
   {
-   "who": "Javi",
+   "who": "Begoña",
    "mode": "deleted",
-   "text": "Vale, se escapó el sábado y compré otro igual.",
-   "at": 15.12,
-   "dur": 2.62
+   "text": "Vale. Leo el final primero y se lo comento por el balcón.",
+   "at": 22.405,
+   "dur": 2.982
   },
   {
-   "who": "Puri",
+   "who": "Felisa",
    "mode": "normal",
-   "text": "¡Lo he leído! Pues yo también lo cambié en octubre. Se comió un cable.",
-   "at": 18.47,
-   "dur": 3.435
+   "text": "Begoña, hija, que se lee aunque lo borres.",
+   "at": 26.118,
+   "dur": 2.441
   },
   {
-   "who": "Javi",
+   "who": "Quique",
    "mode": "shout",
-   "text": "¡¿CÓMO QUE TÚ TAMBIÉN?!",
-   "at": 22.785,
-   "dur": 1.338,
+   "text": "¡¿LE CUENTAS LOS FINALES AL LORO?!",
+   "at": 29.438,
+   "dur": 1.739,
    "react": [
-    "Puri"
+    "Begoña",
+    "Felisa"
    ]
   },
   {
-   "who": "Seño Lucía",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Tranquilos. Llevamos SIETE Bolitas desde septiembre.",
-   "at": 24.853,
-   "dur": 2.779
+   "text": "¡Algo tendré que comentar! Vosotros vais lentísimos.",
+   "at": 31.908,
+   "dur": 2.901
   },
   {
-   "who": "Puri",
+   "who": "Felisa",
    "mode": "normal",
-   "text": "¿Siete? ¿Y los niños no se han dado cuenta?",
-   "at": 28.362,
-   "dur": 2.24
+   "text": "Tranquilos, que no ha sido ella. El loro ya va por el libro del mes que viene.",
+   "at": 35.539,
+   "dur": 4.226
   },
   {
-   "who": "Seño Lucía",
+   "who": "Felisa",
    "mode": "normal",
-   "text": "Los niños sí. Hacen una porra cada lunes.",
-   "at": 31.332,
-   "dur": 2.185
-  },
-  {
-   "who": "Seño Lucía",
-   "mode": "normal",
-   "text": "Y esta semana gana mi sobrino: apostó por ti, Javi.",
-   "at": 34.247,
-   "dur": 2.873
+   "text": "Lo está leyendo él solo. Y dice que el final es malísimo.",
+   "at": 40.495,
+   "dur": 3.456
   }
  ],
  "outro": {
-  "text": "¿Cuántos hámsters crees que lleva tu cole?",
-  "at": 37.499
+  "text": "¿Tú también lees el final primero?",
+  "at": 44.331
  },
- "duration": 40.98,
- "group": "Padres 3ºA 🎒",
- "theme": "cielo",
+ "duration": 47.56,
+ "group": "Club de Lectura Los Tilos 📚",
+ "theme": "noche",
  "members": [
   {
-   "name": "Puri",
-   "color": "#d9468f",
+   "name": "Felisa",
+   "color": "#8e44c9",
+   "voz": "abuela"
+  },
+  {
+   "name": "Quique",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Begoña",
+   "color": "#e0457a",
    "voz": "mujer"
-  },
-  {
-   "name": "Javi",
-   "color": "#e07b1f",
-   "voz": "hombre"
-  },
-  {
-   "name": "Seño Lucía",
-   "color": "#1f8f6a",
-   "voz": "chica"
   }
  ]
 }
