@@ -1,152 +1,152 @@
 {
- "title": "El subastador se encierra cada noche en la CÁMARA… y habla 🐟",
+ "title": "El socorrista espía el MISMO banco cada mañana… con prismáticos 🔭",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "mari",
-  "toni",
-  "rosi"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-lonja",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en la lonja sabía lo de Ginés, el subastador... hasta esta noche.",
+   "text": "Tres palomas. Un paseo marítimo. Y una investigación que acabó fatal.",
    "at": 0.35,
-   "dur": 3.648
+   "dur": 4.056
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Paco... Chema, el socorrista, mira el mismo banco cada mañana. Con prismáticos.",
+   "at": 4.936,
+   "dur": 3.911,
+   "to": "paco",
+   "bubble": {
+    "text": "¡PRISMÁTICOS!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Mari, en ese banco se sienta doña Visi. Todos los días a las nueve.",
+   "at": 9.377,
+   "dur": 3.718,
+   "to": "mari",
+   "bubble": {
+    "text": "¡DOÑA VISI!",
+    "over": "mari"
+   },
+   "react": [
+    "mari"
+   ]
   },
   {
    "who": "mari",
-   "mode": "whisper",
-   "text": "Toni... Ginés se encierra cada noche en la cámara frigorífica. Solo.",
-   "at": 4.528,
-   "dur": 3.142,
-   "to": "toni",
-   "bubble": {
-    "text": "¡ENCERRADO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Rosi, y desde dentro se le oye hablar. Bajito, muy romántico.",
-   "at": 8.2,
-   "dur": 3.217,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡ROMÁNTICO!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
    "mode": "normal",
-   "text": "¿Romántico con quién? Ahí dentro solo hay merluzas.",
-   "at": 11.597,
-   "dur": 2.669,
-   "to": "mari",
+   "text": "Y apunta cosas en una libreta. Pista número uno.",
+   "at": 13.275,
+   "dur": 2.535,
+   "to": "lola",
    "bubble": {
-    "text": "¡MERLUZAS!",
-    "over": "mari"
+    "text": "¡LA LIBRETA!",
+    "over": "lola"
    }
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pues anoche dijo: «Esta va para ti, princesa del puerto».",
-   "at": 14.447,
-   "dur": 2.917
+   "text": "Pista número dos: ayer escribió «hoy son más» y sonrió.",
+   "at": 15.99,
+   "dur": 2.763
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Princesa del puerto... Ahí dentro hay una mujer escondida.",
-   "at": 17.894,
-   "dur": 2.913,
-   "to": "rosi",
+   "text": "Más guapa, más morena... Ese hombre está coladito por doña Visi.",
+   "at": 19.283,
+   "dur": 3.422,
+   "to": "lola",
    "bubble": {
-    "text": "¡ESCONDIDA!",
-    "over": "rosi"
+    "text": "¡COLADITO!",
+    "over": "lola"
    },
    "react": [
-    "rosi",
+    "lola",
     "mari"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡QUE GINÉS TIENE UNA NOVIA SECRETA VIVIENDO ENTRE EL HIELO!!",
-   "at": 21.137,
-   "dur": 2.858,
+   "text": "¡¡QUE EL SOCORRISTA LE VA A PEDIR MATRIMONIO A DOÑA VISI!!",
+   "at": 23.035,
+   "dur": 2.679,
    "bubble": {
-    "text": "¡NOVIA SECRETA!",
-    "over": "rosi"
+    "text": "¡MATRIMONIO!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "mari"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces se abre la puerta. Ginés sale con unos cascos y un micrófono.",
-   "at": 24.175,
-   "dur": 4.075
+   "text": "Entonces una ráfaga de viento abre la libreta encima del banco.",
+   "at": 25.894,
+   "dur": 3.627
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "No pone Visi. Pone «Censo municipal de palomas». ¡Nos está contando a nosotras!",
+   "at": 29.701,
+   "dur": 4.151,
+   "to": "mari",
+   "bubble": {
+    "text": "¡CENSO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Ginés es la voz de «Dedicatorias del mar», la radio de madrugada.",
-   "at": 28.429,
-   "dur": 3.188,
-   "to": "toni",
-   "bubble": {
-    "text": "¡LA RADIO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
+   "text": "Y al lado de cada una, un mote. A ver... «Las tres cotillas del banco».",
+   "at": 34.032,
+   "dur": 3.295
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Graba en la cámara porque es lo único sin eco del puerto.",
-   "at": 31.797,
-   "dur": 2.97
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Qué vergüenza... La princesa del puerto soy yo. Le escribo cada noche.",
-   "at": 34.947,
-   "dur": 3.692,
+   "text": "Pues que me apunte dos veces, que yo como por dos.",
+   "at": 37.507,
+   "dur": 2.599,
    "bubble": {
-    "text": "¡¿QUÉ?!",
-    "over": "rosi"
+    "text": "¡POR DOS!",
+    "over": "paco"
    },
    "react": [
-    "toni",
+    "lola",
     "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú le mandarías una dedicatoria a Ginés?",
-  "at": 39.019
+  "text": "¿Tú qué mote le pondrías a Paco en la libreta?",
+  "at": 40.486
  },
- "duration": 42.67
+ "duration": 44.12
 }
