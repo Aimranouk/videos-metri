@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El GPS de papá tiene un favorito: «MI AMOR»… y no es casa 🚗",
+  "group": "Hermanos Benítez (sin papás) 🤫",
+  "theme": "menta",
+  "members": [
+    {"name": "Nerea", "color": "#d9480f", "voz": "chica"},
+    {"name": "Álvaro", "color": "#5f3dc4", "voz": "chico"},
+    {"name": "Tía Puri", "color": "#c2255c", "voz": "abuela"},
+    {"name": "Charo", "color": "#1971c2", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, once de la noche. El grupo secreto de los hermanos Benítez explota."},
+    {"who": "Nerea", "text": "Emergencia. He cogido el coche de papá y el GPS tiene un favorito."},
+    {"who": "Álvaro", "text": "¿Y qué? Será el taller o la casa del pueblo."},
+    {"who": "Nerea", "text": "Se llama «Mi amor». Y no es nuestra casa.", "react": ["Álvaro"]},
+    {"who": "Álvaro", "text": "Lo he mirado. Va todos los jueves a las seis en punto."},
+    {"who": "Nerea", "text": "Esta tarde le he seguido. Es una nave en el polígono."},
+    {"who": "Álvaro", "mode": "shout", "text": "¡¿Una nave?! ¡¿Papá tiene otra vida en un polígono?!", "react": ["Tía Puri"]},
+    {"who": "Tía Puri", "mode": "deleted", "text": "Yo siempre dije que vuestro padre era muy raro con las llaves."},
+    {"who": "Nerea", "text": "He mirado por la ventana. Está arreglando un coche viejo. Rojo."},
+    {"who": "Álvaro", "text": "Espera... ¿el de las fotos de la boda de papá y mamá?"},
+    {"who": "Charo", "text": "Sí, hijos. Lo sé todo. La tía Puri me metió ayer en el grupo."},
+    {"who": "Charo", "text": "Y decidle a vuestro padre que lo quiero con radio."}
+  ],
+  "outro": "¿Tú habrías seguido a tu padre hasta la nave?"
+}
