@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Cada noche falta un CALCETÍN del tendedero… siempre el IZQUIERDO 🧦",
+  "mood": "noche",
+  "barrio": "el-cuarto",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En el cuarto B, cada noche desaparece un calcetín del tendedero. Siempre el izquierdo."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco, a la del cuarto B le roban calcetines. Van doce noches.", "bubble": "¡LADRÓN!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Es el del quinto. Lo he visto mirando el tendedero con prismáticos.", "bubble": "¡EL DEL QUINTO!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "¿El del quinto? Si ese hombre no sale ni a por el pan.", "bubble": "¿ÉL?"},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Por eso. Se pasa el día en casa... coleccionando.", "bubble": "¡COLECCIONA!", "react": ["paco", "mari"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡TIENE UN CALCETÍN DE CADA VECINO DEL BLOQUE!! ¡¡HASTA DEL CURA!!", "bubble": "¡DEL CURA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Esa noche vigilan el tendedero. A las tres en punto, algo se mueve."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... la sombra tiene plumas. Y una flor en la cabeza.", "bubble": "¡PLUMAS!", "react": ["paco"]},
+    {"who": "narrador", "text": "Mari vuela al canalón. Allí hay un nido enorme, hecho de calcetines izquierdos."},
+    {"who": "paco", "to": "mari", "text": "¡Mari! ¿Y por qué solo el izquierdo?", "bubble": "¿POR QUÉ?"},
+    {"who": "mari", "text": "Porque el derecho pica. El del cura, en cambio, es una gloria."}
+  ],
+  "outro": "¿Quién crees que te roba a ti los calcetines?"
+}
