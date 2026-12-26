@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Dos hermanas 30 años sin hablarse… hasta que una ESTORNUDÓ 🤧",
+  "mood": "atardecer",
+  "barrio": "fuente-pueblo",
+  "cast": ["lola", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Treinta años sin hablarse. Hoy las hermanas Pardo se han sentado juntas en la fuente."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... la Remedios y la Amparo. En el mismo banco.", "bubble": "¡JUNTAS!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "text": "Eso es que viene una herencia. O que se ha muerto alguien.", "bubble": "¿HERENCIA?", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "text": "Qué va. Se pelearon por un novio en las fiestas del ochenta y cinco.", "bubble": "¡UN NOVIO!", "react": ["lola", "rosi"]},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Y el novio sigue en el pueblo... casado con una de ellas.", "bubble": "¡CASADO!", "react": ["rosi"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡QUE ES EL MARIDO DE LA AMPARO!! ¡¡SE LO QUITÓ A SU HERMANA!!", "bubble": "¡SE LO QUITÓ!", "react": ["lola", "pepe"]},
+    {"who": "narrador", "text": "Entonces Remedios estornuda. Y Amparo, sin pensar, le dice: Jesús."},
+    {"who": "narrador", "text": "Remedios se levanta, levanta los brazos y grita: ¡He ganado!"},
+    {"who": "lola", "to": "pepe", "mode": "whisper", "text": "Pepe... no se pelearon nunca. Apostaron a ver quién callaba más.", "bubble": "¡UNA APUESTA!", "react": ["pepe", "rosi"]},
+    {"who": "pepe", "to": "lola", "text": "¿Treinta años calladas? ¿Y qué se jugaban?", "bubble": "¿QUÉ?"},
+    {"who": "lola", "text": "Fregar la cazuela de las fiestas del ochenta y cinco. Sigue en remojo."}
+  ],
+  "outro": "¿Tú cuánto aguantarías sin hablarle a tu hermana?"
+}
