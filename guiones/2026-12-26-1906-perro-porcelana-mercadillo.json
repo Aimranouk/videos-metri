@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Cada martes alguien compra el MISMO perro de porcelana 🐶",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["lola", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Cada martes, en el mercadillo, se vende el mismo perro de porcelana. Y nadie sabe a quién."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... Sagrario pone el perro en su puesto. Y a las nueve, vendido.", "bubble": "¡OTRA VEZ!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Paco, siempre lo compra un señor con bufanda. Cincuenta euros, sin regatear.", "bubble": "¡50 EUROS!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Cincuenta euros por un perro de porcelana... Eso es una contraseña.", "bubble": "¡CONTRASEÑA!", "react": ["lola"]},
+    {"who": "lola", "text": "Hoy le he seguido. Se ha metido en el callejón de los churros."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡QUE EL PERRO VA LLENO DE ORO Y SAGRARIO ES CONTRABANDISTA!!", "bubble": "¡ORO!", "react": ["lola", "paco"]},
+    {"who": "narrador", "text": "Entonces el comprador se quita la bufanda. Es Julián, el marido de Sagrario."},
+    {"who": "paco", "to": "carmen", "text": "Ella lo vende porque odia el perro. Él lo compra porque lo adora."},
+    {"who": "lola", "text": "Llevan un año así. Los cincuenta euros dan vueltas por la casa."},
+    {"who": "paco", "text": "Qué bonito. Al menos el perro siempre vuelve a casa."},
+    {"who": "carmen", "text": "Este martes no. Julián llegó tarde... y lo compré yo.", "bubble": "¡¿QUÉ?!", "react": ["lola", "paco"]}
+  ],
+  "outro": "¿Tú le devolverías el perro a Julián?"
+}
