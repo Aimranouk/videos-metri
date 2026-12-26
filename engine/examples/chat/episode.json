@@ -1,5 +1,5 @@
 {
- "title": "El presidente de la peña se compra un TÁNDEM… ¿quién va detrás? 🚲",
+ "title": "Alguien les paga la PISTA de pádel… y nadie sabe quién 🎾",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,107 +10,124 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, ocho de la mañana. Ramiro llega a la salida con una bici para dos.",
+   "text": "Hoy, 21:14. Alguien pregunta lo que nadie se atrevía a preguntar.",
    "at": 0.35,
-   "dur": 4.181
+   "dur": 4.288
   },
   {
-   "who": "Maruja",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "¿Habéis visto el tándem de Ramiro? Rojo, con dos sillines y dos timbres.",
-   "at": 5.261,
-   "dur": 3.797
+   "text": "Chicos, ¿quién paga la pista? Llevamos dos meses sin soltar un euro.",
+   "at": 5.368,
+   "dur": 3.648
   },
   {
-   "who": "Sole",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Y el de atrás lleva cojín. Eso es para alguien muy especial.",
-   "at": 9.789,
-   "dur": 3.246
-  },
-  {
-   "who": "Iñaki",
-   "mode": "normal",
-   "text": "Mi cuñada dice que lo vio el jueves por el pantano. Iba acompañado.",
-   "at": 13.765,
-   "dur": 3.731,
+   "text": "¡Yo creía que eras tú! Te vi cuchicheando con el de recepción.",
+   "at": 9.746,
+   "dur": 3.238,
    "react": [
-    "Maruja"
+    "Toñi"
    ]
   },
   {
-   "who": "Maruja",
-   "mode": "deleted",
-   "text": "Seguro que es la de la farmacia. Siempre le pone tiritas de colores.",
-   "at": 18.226,
-   "dur": 3.669
-  },
-  {
-   "who": "Sole",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Maruja, que se ha leído. Y la de la farmacia está en el grupo.",
-   "at": 22.625,
-   "dur": 3.029
+   "text": "Le he preguntado. Dice que paga «un admirador secreto del grupo».",
+   "at": 13.714,
+   "dur": 3.581
   },
   {
-   "who": "Iñaki",
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Pues dicen que la de detrás no pedalea. Solo saluda.",
-   "at": 26.384,
-   "dur": 2.965
+   "text": "¿Admirador? Si llevamos tres años perdiendo todos los partidos.",
+   "at": 18.025,
+   "dur": 3.498
   },
   {
-   "who": "Sole",
+   "who": "Pili",
+   "mode": "normal",
+   "text": "Pues el martes había un señor con gafas oscuras mirándonos desde el bar.",
+   "at": 22.253,
+   "dur": 3.711
+  },
+  {
+   "who": "Gonzalo",
    "mode": "shout",
-   "text": "¡¿RAMIRO TIENE NOVIA Y NO NOS LO HA DICHO?!",
-   "at": 30.229,
-   "dur": 2.001,
+   "text": "¡¡Que nos está fichando un ojeador profesional!!",
+   "at": 26.844,
+   "dur": 2.601,
    "react": [
-    "Maruja",
-    "Iñaki"
+    "Pili",
+    "Toñi"
    ]
   },
   {
-   "who": "Ramiro",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Novia no. Exmujer. Es Pili. Salimos juntos cada jueves.",
-   "at": 32.96,
-   "dur": 3.412
+   "text": "No era un ojeador. Era yo, que me había dejado la gorra.",
+   "at": 30.175,
+   "dur": 3.201
   },
   {
-   "who": "Ramiro",
+   "who": "Fermín",
+   "mode": "deleted",
+   "text": "Vale, lo confieso. La pista la pago yo para que no me echéis.",
+   "at": 34.105,
+   "dur": 3.885
+  },
+  {
+   "who": "Toñi",
    "mode": "normal",
-   "text": "Desde el divorcio nos llevamos de maravilla. De espaldas, sin mirarnos, es perfecto.",
-   "at": 37.102,
-   "dur": 4.87
+   "text": "¡Fermín! Que lo hemos leído todos.",
+   "at": 38.72,
+   "dur": 1.766,
+   "react": [
+    "Toñi"
+   ]
+  },
+  {
+   "who": "Fermín",
+   "mode": "normal",
+   "text": "Es que fallo todas las bolas. Si pago, no me cambiáis por otro.",
+   "at": 41.216,
+   "dur": 3.731
+  },
+  {
+   "who": "Gonzalo",
+   "mode": "normal",
+   "text": "Fermín, nunca te cambiaríamos… pero tú sigue pagando, por si acaso.",
+   "at": 45.677,
+   "dur": 3.751
   }
  ],
  "outro": {
-  "text": "¿Tú montarías en tándem con tu ex?",
-  "at": 42.352
+  "text": "¿Tú habrías echado a Fermín del grupo?",
+  "at": 49.808
  },
- "duration": 45.61,
- "group": "Peña Ciclista Los Pedales 🚴",
- "theme": "chicle",
+ "duration": 53.23,
+ "group": "Pádel Martes 21h 🎾",
+ "theme": "menta",
  "members": [
   {
-   "name": "Maruja",
-   "color": "#e0457a",
+   "name": "Toñi",
+   "color": "#d9480f",
    "voz": "mujer"
   },
   {
-   "name": "Iñaki",
-   "color": "#2d7be0",
+   "name": "Gonzalo",
+   "color": "#1c7ed6",
    "voz": "hombre"
   },
   {
-   "name": "Sole",
-   "color": "#1f8f6a",
+   "name": "Pili",
+   "color": "#ae3ec9",
    "voz": "chica"
   },
   {
-   "name": "Ramiro",
-   "color": "#d9822b",
+   "name": "Fermín",
+   "color": "#2b8a3e",
    "voz": "abuelo"
   }
  ]
