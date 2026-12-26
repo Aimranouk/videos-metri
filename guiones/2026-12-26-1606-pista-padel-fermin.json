@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Alguien les paga la PISTA de pádel… y nadie sabe quién 🎾",
+  "group": "Pádel Martes 21h 🎾",
+  "theme": "menta",
+  "members": [
+    {"name": "Toñi", "color": "#d9480f", "voz": "mujer"},
+    {"name": "Gonzalo", "color": "#1c7ed6", "voz": "hombre"},
+    {"name": "Pili", "color": "#ae3ec9", "voz": "chica"},
+    {"name": "Fermín", "color": "#2b8a3e", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 21:14. Alguien pregunta lo que nadie se atrevía a preguntar."},
+    {"who": "Toñi", "text": "Chicos, ¿quién paga la pista? Llevamos dos meses sin soltar un euro."},
+    {"who": "Pili", "text": "¡Yo creía que eras tú! Te vi cuchicheando con el de recepción.", "react": ["Toñi"]},
+    {"who": "Gonzalo", "text": "Le he preguntado. Dice que paga «un admirador secreto del grupo»."},
+    {"who": "Toñi", "text": "¿Admirador? Si llevamos tres años perdiendo todos los partidos."},
+    {"who": "Pili", "text": "Pues el martes había un señor con gafas oscuras mirándonos desde el bar."},
+    {"who": "Gonzalo", "mode": "shout", "text": "¡¡Que nos está fichando un ojeador profesional!!", "react": ["Pili", "Toñi"]},
+    {"who": "Fermín", "text": "No era un ojeador. Era yo, que me había dejado la gorra."},
+    {"who": "Fermín", "mode": "deleted", "text": "Vale, lo confieso. La pista la pago yo para que no me echéis."},
+    {"who": "Toñi", "text": "¡Fermín! Que lo hemos leído todos.", "react": ["Toñi"]},
+    {"who": "Fermín", "text": "Es que fallo todas las bolas. Si pago, no me cambiáis por otro."},
+    {"who": "Gonzalo", "text": "Fermín, nunca te cambiaríamos… pero tú sigue pagando, por si acaso."}
+  ],
+  "outro": "¿Tú habrías echado a Fermín del grupo?"
+}
