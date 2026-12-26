@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "«SE VENDE» en el chiringuito… y Curro LLORA 🏖️",
+  "mood": "manana",
+  "barrio": "el-chiringuito",
+  "cast": ["paco", "pepe", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "En pleno diciembre, alguien ha colgado un cartel en el chiringuito: SE VENDE."},
+    {"who": "toni", "to": "paco", "mode": "whisper", "text": "Paco, Curro vende el chiringuito. Y está dentro llorando.", "bubble": "¡SE VENDE!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "text": "Pepe, Curro está arruinado. Este verano no vendió ni una caña.", "bubble": "¡ARRUINADO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Arruinado no. Se lo jugó al mus. Y lo perdió.", "bubble": "¡AL MUS!", "react": ["toni", "paco"]},
+    {"who": "toni", "to": "paco", "text": "¿Al mus? ¿Contra quién? Si Curro no pierde nunca.", "bubble": "¿CONTRA QUIÉN?"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡CONTRA SU SUEGRA!! ¡¡Y ELLA YA HA PEDIDO LA LLAVE!!", "bubble": "¡LA SUEGRA!", "react": ["toni", "paco"]},
+    {"who": "narrador", "text": "Los tres se asoman por el toldo. Curro abraza algo y le habla bajito."},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Es la nevera de los helados. La vende a ella, no al chiringuito."},
+    {"who": "narrador", "text": "Treinta años juntos. Mañana le traen una nueva y la vieja se va."},
+    {"who": "toni", "to": "pepe", "text": "Qué drama. ¿Y quién se va a llevar una nevera tan vieja?"},
+    {"who": "pepe", "text": "La suegra. Dice que para el mus de los jueves, que da suerte."}
+  ],
+  "outro": "¿Tú también llorarías por una nevera?"
+}
