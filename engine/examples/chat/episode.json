@@ -1,5 +1,5 @@
 {
- "title": "La maleta del monitor de aquagym… TINTINEA 🧳",
+ "title": "Le dejan CALABAZAS a Herminio cada noche… «al más guapo» 🎃",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, siete y media de la mañana. Alguien escribe en el grupo de aquagym.",
+   "text": "Hoy, nueve de la noche. En el grupo del huerto, alguien abre una votación.",
    "at": 0.35,
    "dur": 3.776
   },
   {
-   "who": "Remedios",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Chicos, una cosa. ¿Os habéis fijado en la maleta del monitor?",
+   "text": "Votación urgente: ¿quién le deja CALABAZAS a Herminio cada noche?",
    "at": 4.856,
-   "dur": 3.528
+   "dur": 3.974
   },
   {
-   "who": "Dani",
+   "who": "Jaime",
    "mode": "normal",
-   "text": "¿La de Marcial? Será para la toalla, Remedios.",
-   "at": 9.114,
-   "dur": 2.317
+   "text": "¿Calabazas? Si Herminio no planta ni perejil.",
+   "at": 9.56,
+   "dur": 2.379
   },
   {
-   "who": "Remedios",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Una toalla no tintinea. Y esa maleta pesa más que él.",
-   "at": 12.161,
-   "dur": 3.388,
+   "text": "Pues tiene siete. Gigantes. Con una nota: «Para el más guapo».",
+   "at": 12.67,
+   "dur": 3.404,
    "react": [
-    "Dani"
+    "Jaime"
    ]
   },
   {
-   "who": "Lourdes",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Esto lo investigo yo. Mañana le sigo hasta el coche.",
-   "at": 16.28,
-   "dur": 2.859
+   "text": "Yo voto a la viuda de la parcela doce. Le mira mucho los tomates.",
+   "at": 16.804,
+   "dur": 3.477
   },
   {
-   "who": "Lourdes",
+   "who": "Jaime",
    "mode": "normal",
-   "text": "Informe: ha abierto el maletero. Hay otra maleta. Y otra más.",
-   "at": 19.868,
-   "dur": 3.261
+   "text": "Yo voto a Sole. Cada vez que pasa Herminio, se peina.",
+   "at": 21.011,
+   "dur": 2.888
   },
   {
-   "who": "Remedios",
+   "who": "Sole",
    "mode": "deleted",
-   "text": "Yo creo que tiene una doble vida en otro gimnasio.",
-   "at": 23.859,
-   "dur": 3.024
+   "text": "Bueno, guapo es. Eso no lo niego.",
+   "at": 24.63,
+   "dur": 1.893
   },
   {
-   "who": "Dani",
+   "who": "Puri",
    "mode": "normal",
-   "text": "La acaba de abrir. Está llena de cosas de colores.",
-   "at": 27.612,
-   "dur": 2.58
+   "text": "Callad, que lo tengo delante. Está cogiendo una... y le quita una pegatina.",
+   "at": 27.253,
+   "dur": 4.273
   },
   {
-   "who": "Lourdes",
+   "who": "Jaime",
    "mode": "shout",
-   "text": "¡¡Son NUESTROS GORROS de piscina!! ¡Hay cientos!",
-   "at": 31.072,
-   "dur": 2.325,
+   "text": "¡¡Son del SÚPER!! ¡Las compra ÉL!",
+   "at": 32.406,
+   "dur": 2.123,
    "react": [
-    "Remedios",
-    "Dani"
+    "Puri",
+    "Sole"
    ]
   },
   {
-   "who": "Dani",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Y en la tienda del gimnasio pone: gorros, ocho euros.",
-   "at": 34.128,
-   "dur": 2.763
+   "text": "El sábado es el concurso de la calabaza más grande del barrio.",
+   "at": 35.258,
+   "dur": 3.392
   },
   {
-   "who": "Remedios",
+   "who": "Puri",
    "mode": "normal",
-   "text": "O sea, que los que perdemos... nos los vuelve a vender.",
-   "at": 37.621,
-   "dur": 2.806
+   "text": "Y la nota se la escribe él solito. Para darse ánimos.",
+   "at": 39.38,
+   "dur": 3.076
   },
   {
-   "who": "Lourdes",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Pues yo le he comprado el mío tres veces. Y encima le di propina.",
-   "at": 41.157,
-   "dur": 3.432
+   "text": "Pues tramposo será. Pero la nota tenía razón: guapo es.",
+   "at": 43.187,
+   "dur": 3.156
   }
  ],
  "outro": {
-  "text": "¿Cuántas veces te habrían vendido tu gorro a ti?",
-  "at": 44.969
+  "text": "¿Le darías el premio a Herminio?",
+  "at": 46.723
  },
- "duration": 48.77,
- "group": "Aquagym Martes y Jueves 🏊",
- "theme": "cielo",
+ "duration": 49.67,
+ "group": "Huerto Urbano Los Almendros 🥕",
+ "theme": "noche",
  "members": [
   {
-   "name": "Remedios",
-   "color": "#c2255c",
+   "name": "Puri",
+   "color": "#d9480f",
    "voz": "abuela"
   },
   {
-   "name": "Dani",
-   "color": "#2b8a3e",
+   "name": "Jaime",
+   "color": "#1971c2",
    "voz": "chico"
   },
   {
-   "name": "Lourdes",
-   "color": "#5f3dc4",
+   "name": "Sole",
+   "color": "#9c36b5",
    "voz": "mujer"
   }
  ]
