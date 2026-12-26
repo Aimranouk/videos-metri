@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El socorrista espía el MISMO banco cada mañana… con prismáticos 🔭",
+  "mood": "manana",
+  "barrio": "paseo-maritimo",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Tres palomas. Un paseo marítimo. Y una investigación que acabó fatal."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... Chema, el socorrista, mira el mismo banco cada mañana. Con prismáticos.", "bubble": "¡PRISMÁTICOS!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari, en ese banco se sienta doña Visi. Todos los días a las nueve.", "bubble": "¡DOÑA VISI!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Y apunta cosas en una libreta. Pista número uno.", "bubble": "¡LA LIBRETA!"},
+    {"who": "lola", "text": "Pista número dos: ayer escribió «hoy son más» y sonrió."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Más guapa, más morena... Ese hombre está coladito por doña Visi.", "bubble": "¡COLADITO!", "react": ["lola", "mari"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡QUE EL SOCORRISTA LE VA A PEDIR MATRIMONIO A DOÑA VISI!!", "bubble": "¡MATRIMONIO!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Entonces una ráfaga de viento abre la libreta encima del banco."},
+    {"who": "lola", "to": "mari", "text": "No pone Visi. Pone «Censo municipal de palomas». ¡Nos está contando a nosotras!", "bubble": "¡CENSO!", "react": ["paco", "mari"]},
+    {"who": "mari", "text": "Y al lado de cada una, un mote. A ver... «Las tres cotillas del banco»."},
+    {"who": "paco", "text": "Pues que me apunte dos veces, que yo como por dos.", "bubble": "¡POR DOS!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿Tú qué mote le pondrías a Paco en la libreta?"
+}
