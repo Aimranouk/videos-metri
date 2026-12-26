@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El subastador se encierra cada noche en la CÁMARA… y habla 🐟",
+  "mood": "noche",
+  "barrio": "la-lonja",
+  "cast": ["mari", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en la lonja sabía lo de Ginés, el subastador... hasta esta noche."},
+    {"who": "mari", "to": "toni", "mode": "whisper", "text": "Toni... Ginés se encierra cada noche en la cámara frigorífica. Solo.", "bubble": "¡ENCERRADO!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi, y desde dentro se le oye hablar. Bajito, muy romántico.", "bubble": "¡ROMÁNTICO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "mari", "text": "¿Romántico con quién? Ahí dentro solo hay merluzas.", "bubble": "¡MERLUZAS!"},
+    {"who": "mari", "text": "Pues anoche dijo: «Esta va para ti, princesa del puerto»."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Princesa del puerto... Ahí dentro hay una mujer escondida.", "bubble": "¡ESCONDIDA!", "react": ["rosi", "mari"]},
+    {"who": "rosi", "mode": "shout", "text": "¡¡QUE GINÉS TIENE UNA NOVIA SECRETA VIVIENDO ENTRE EL HIELO!!", "bubble": "¡NOVIA SECRETA!", "react": ["toni", "mari"]},
+    {"who": "narrador", "text": "Entonces se abre la puerta. Ginés sale con unos cascos y un micrófono."},
+    {"who": "mari", "to": "toni", "text": "Ginés es la voz de «Dedicatorias del mar», la radio de madrugada.", "bubble": "¡LA RADIO!", "react": ["toni", "rosi"]},
+    {"who": "toni", "text": "Graba en la cámara porque es lo único sin eco del puerto."},
+    {"who": "rosi", "text": "Qué vergüenza... La princesa del puerto soy yo. Le escribo cada noche.", "bubble": "¡¿QUÉ?!", "react": ["toni", "mari"]}
+  ],
+  "outro": "¿Tú le mandarías una dedicatoria a Ginés?"
+}
