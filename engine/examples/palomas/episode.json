@@ -1,141 +1,167 @@
 {
- "title": "Una madre del parque lleva 7 días SIN QUITARSE EL CASCO 🪖",
+ "title": "El gruista le canta BOLEROS a un contenedor cada noche 🎶",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "carmen",
-  "paco",
-  "mari"
+  "toni",
+  "lola",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Siete días lleva la madre de Hugo en el parque con casco de moto.",
+   "text": "En el puerto ya nadie habla de otra cosa: el contenedor rojo.",
    "at": 0.35,
-   "dur": 3.452
+   "dur": 3.431
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco, la madre de Hugo no se quita el casco ni en el columpio.",
-   "at": 4.332,
-   "dur": 3.49,
-   "to": "paco",
+   "text": "Lola... Braulio, el gruista, le canta boleros a un contenedor. Cada noche.",
+   "at": 4.311,
+   "dur": 3.795,
+   "to": "lola",
    "bubble": {
-    "text": "¡EL CASCO!",
-    "over": "paco"
+    "text": "¡BOLEROS!",
+    "over": "lola"
    },
    "react": [
-    "paco"
+    "lola"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Mari, eso es que se ha rapado. Para cambiar de vida.",
-   "at": 8.003,
-   "dur": 2.599,
-   "to": "mari",
-   "bubble": {
-    "text": "¡RAPADA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rapada no. Dicen que se esconde de alguien. De un ex.",
-   "at": 11.132,
-   "dur": 2.424,
-   "to": "carmen",
+   "text": "Rosi, dice Toni que Braulio tiene a alguien escondido ahí dentro.",
+   "at": 8.636,
+   "dur": 3.318,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UN EX!",
-    "over": "carmen"
+    "text": "¡ESCONDIDO!",
+    "over": "rosi"
    },
    "react": [
-    "carmen"
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿Un ex? Si viene en patinete y con gafas de sol.",
-   "at": 13.736,
-   "dur": 2.724,
-   "to": "paco"
+   "text": "Pues yo le vi meter un ramo por la rendija.",
+   "at": 12.134,
+   "dur": 2.358,
+   "to": "toni",
+   "bubble": {
+    "text": "¡UN RAMO!",
+    "over": "toni"
+   },
+   "react": [
+    "toni",
+    "lola"
+   ]
   },
   {
-   "who": "paco",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Y anoche, os lo juro, el contenedor le contestó cantando.",
+   "at": 14.672,
+   "dur": 3.15,
+   "bubble": {
+    "text": "¡CANTA!",
+    "over": "toni"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡QUE ES ESPÍA!! ¡¡Y HUGO NI SIQUIERA ES SU HIJO!!",
-   "at": 16.79,
-   "dur": 2.036,
+   "text": "¡¡Que Braulio tiene un romance con una del barco de Noruega!!",
+   "at": 18.152,
+   "dur": 2.76,
    "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "paco"
+    "text": "¡ROMANCE!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "carmen"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces sopla el viento, y el casco sale rodando por el arenero.",
-   "at": 19.006,
-   "dur": 3.581
+   "text": "Esta mañana, Braulio abrió por fin el contenedor.",
+   "at": 21.092,
+   "dur": 2.789
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "La madre de Hugo lleva el pelo cortado... con forma de dinosaurio.",
-   "at": 22.767,
-   "dur": 3.392
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Se lo ha cortado Hugo. Con las tijeras de plástico del cole.",
-   "at": 26.339,
-   "dur": 2.894,
-   "to": "carmen",
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Dentro había cuarenta canarios de una pajarería que cerró.",
+   "at": 24.411,
+   "dur": 3.022,
+   "to": "lola",
    "bubble": {
-    "text": "¡HUGO!",
-    "over": "carmen"
+    "text": "¡CANARIOS!",
+    "over": "lola"
    },
    "react": [
-    "carmen",
-    "paco"
+    "lola",
+    "toni"
    ]
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pobre mujer. ¿Y por qué no se va a la peluquería?",
-   "at": 29.414,
-   "dur": 2.483,
-   "to": "paco"
+   "text": "Los cuida él solo. Y les canta para que no se pongan tristes.",
+   "at": 27.613,
+   "dur": 3.311,
+   "bubble": {
+    "text": "¡AY!",
+    "over": "toni"
+   },
+   "react": [
+    "lola"
+   ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Porque ahora Hugo tiene lista de espera. La del tercero va mañana.",
-   "at": 32.077,
-   "dur": 3.532,
-   "to": "carmen"
+   "text": "¿Y el ramo? Era alpiste, ¿verdad?",
+   "at": 31.104,
+   "dur": 1.81,
+   "to": "toni",
+   "bubble": {
+    "text": "¡ALPISTE!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Vale, pero yo ya he dicho en la lonja que se casa el sábado.",
+   "at": 33.094,
+   "dur": 2.896,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡UPS!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni",
+    "rosi"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú dejarías que tu hijo te cortara el pelo?",
-  "at": 35.989
+  "text": "¿Qué creías tú que había dentro del contenedor?",
+  "at": 36.37
  },
- "duration": 39.64
+ "duration": 40.07
 }
