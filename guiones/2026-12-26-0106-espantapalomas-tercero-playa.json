@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un señor en el balcón del 3ºA… lleva TRES DÍAS sin moverse 🧍",
+  "mood": "manana",
+  "barrio": "apartamentos-playa",
+  "cast": ["toni", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Hay un señor en el balcón del tercero A. Lleva tres días sin moverse."},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "Mari, es el marido de Doña Reme. Lo ha dejado castigado fuera.", "bubble": "¡CASTIGADO!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "text": "Qué va. Es un novio nuevo, Pepe. Mira qué camisa de flores.", "bubble": "¡NOVIO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Ni marido ni novio. Es un espía. Vigila los apartamentos vacíos.", "bubble": "¡ESPÍA!", "react": ["toni", "mari"]},
+    {"who": "toni", "to": "pepe", "text": "Pues anoche le dejé una miga en el hombro y ni se inmutó."},
+    {"who": "narrador", "text": "Esta mañana sopla el levante... y al señor se le vuela la cabeza."},
+    {"who": "mari", "mode": "shout", "text": "¡¡SE LE HA CAÍDO LA CABEZA AL DEL TERCERO A!!", "bubble": "¡LA CABEZA!", "react": ["toni", "pepe"]},
+    {"who": "pepe", "to": "mari", "text": "Esperad... es un balón de playa. Con gafas de sol.", "bubble": "¡UN BALÓN!", "react": ["mari"]},
+    {"who": "narrador", "text": "Era un espantapalomas. Vestido con la ropa vieja de Don Paco."},
+    {"who": "toni", "to": "mari", "mode": "whisper", "text": "O sea, que llevamos tres días contándole chismes a un muñeco."},
+    {"who": "mari", "text": "Pues es el que mejor me ha escuchado de todo el barrio."}
+  ],
+  "outro": "¿Qué teoría era la buena: castigado, novio o espía?"
+}
