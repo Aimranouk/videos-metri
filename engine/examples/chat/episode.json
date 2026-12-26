@@ -1,5 +1,5 @@
 {
- "title": "El loro de Felisa grita el FINAL de cada libro… antes de leerlo 🦜",
+ "title": "El presidente de la peña se compra un TÁNDEM… ¿quién va detrás? 🚲",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,108 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Miércoles, once y doce. El club de lectura tiene un problema con plumas.",
+   "text": "Domingo, ocho de la mañana. Ramiro llega a la salida con una bici para dos.",
    "at": 0.35,
-   "dur": 4.176
+   "dur": 4.181
   },
   {
-   "who": "Begoña",
+   "who": "Maruja",
    "mode": "normal",
-   "text": "Otra vez. El loro de Felisa me ha gritado quién era el asesino.",
-   "at": 5.256,
-   "dur": 3.371
+   "text": "¿Habéis visto el tándem de Ramiro? Rojo, con dos sillines y dos timbres.",
+   "at": 5.261,
+   "dur": 3.797
   },
   {
-   "who": "Quique",
+   "who": "Sole",
    "mode": "normal",
-   "text": "A mí ayer: «¡El mayordomo era su padre!». Iba por la página diez.",
-   "at": 9.357,
-   "dur": 3.272
+   "text": "Y el de atrás lleva cojín. Eso es para alguien muy especial.",
+   "at": 9.789,
+   "dur": 3.246
   },
   {
-   "who": "Felisa",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Yo no le cuento nada. Lo juro por mis gafas de cerca.",
-   "at": 13.359,
-   "dur": 3.244
-  },
-  {
-   "who": "Quique",
-   "mode": "normal",
-   "text": "Pues esto es una investigación. Pista uno: solo destripa los libros de Begoña.",
-   "at": 17.332,
-   "dur": 4.343,
+   "text": "Mi cuñada dice que lo vio el jueves por el pantano. Iba acompañado.",
+   "at": 13.765,
+   "dur": 3.731,
    "react": [
-    "Felisa"
+    "Maruja"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Maruja",
    "mode": "deleted",
-   "text": "Vale. Leo el final primero y se lo comento por el balcón.",
-   "at": 22.405,
-   "dur": 2.982
+   "text": "Seguro que es la de la farmacia. Siempre le pone tiritas de colores.",
+   "at": 18.226,
+   "dur": 3.669
   },
   {
-   "who": "Felisa",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Begoña, hija, que se lee aunque lo borres.",
-   "at": 26.118,
-   "dur": 2.441
+   "text": "Maruja, que se ha leído. Y la de la farmacia está en el grupo.",
+   "at": 22.625,
+   "dur": 3.029
   },
   {
-   "who": "Quique",
+   "who": "Iñaki",
+   "mode": "normal",
+   "text": "Pues dicen que la de detrás no pedalea. Solo saluda.",
+   "at": 26.384,
+   "dur": 2.965
+  },
+  {
+   "who": "Sole",
    "mode": "shout",
-   "text": "¡¿LE CUENTAS LOS FINALES AL LORO?!",
-   "at": 29.438,
-   "dur": 1.739,
+   "text": "¡¿RAMIRO TIENE NOVIA Y NO NOS LO HA DICHO?!",
+   "at": 30.229,
+   "dur": 2.001,
    "react": [
-    "Begoña",
-    "Felisa"
+    "Maruja",
+    "Iñaki"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Ramiro",
    "mode": "normal",
-   "text": "¡Algo tendré que comentar! Vosotros vais lentísimos.",
-   "at": 31.908,
-   "dur": 2.901
+   "text": "Novia no. Exmujer. Es Pili. Salimos juntos cada jueves.",
+   "at": 32.96,
+   "dur": 3.412
   },
   {
-   "who": "Felisa",
+   "who": "Ramiro",
    "mode": "normal",
-   "text": "Tranquilos, que no ha sido ella. El loro ya va por el libro del mes que viene.",
-   "at": 35.539,
-   "dur": 4.226
-  },
-  {
-   "who": "Felisa",
-   "mode": "normal",
-   "text": "Lo está leyendo él solo. Y dice que el final es malísimo.",
-   "at": 40.495,
-   "dur": 3.456
+   "text": "Desde el divorcio nos llevamos de maravilla. De espaldas, sin mirarnos, es perfecto.",
+   "at": 37.102,
+   "dur": 4.87
   }
  ],
  "outro": {
-  "text": "¿Tú también lees el final primero?",
-  "at": 44.331
+  "text": "¿Tú montarías en tándem con tu ex?",
+  "at": 42.352
  },
- "duration": 47.56,
- "group": "Club de Lectura Los Tilos 📚",
- "theme": "noche",
+ "duration": 45.61,
+ "group": "Peña Ciclista Los Pedales 🚴",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Felisa",
-   "color": "#8e44c9",
-   "voz": "abuela"
-  },
-  {
-   "name": "Quique",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Begoña",
+   "name": "Maruja",
    "color": "#e0457a",
    "voz": "mujer"
+  },
+  {
+   "name": "Iñaki",
+   "color": "#2d7be0",
+   "voz": "hombre"
+  },
+  {
+   "name": "Sole",
+   "color": "#1f8f6a",
+   "voz": "chica"
+  },
+  {
+   "name": "Ramiro",
+   "color": "#d9822b",
+   "voz": "abuelo"
   }
  ]
 }
