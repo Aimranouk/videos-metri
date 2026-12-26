@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El gruista le canta BOLEROS a un contenedor cada noche 🎶",
+  "mood": "noche",
+  "barrio": "el-puerto",
+  "cast": ["toni", "lola", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En el puerto ya nadie habla de otra cosa: el contenedor rojo."},
+    {"who": "toni", "to": "lola", "mode": "whisper", "text": "Lola... Braulio, el gruista, le canta boleros a un contenedor. Cada noche.", "bubble": "¡BOLEROS!", "react": ["lola"]},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi, dice Toni que Braulio tiene a alguien escondido ahí dentro.", "bubble": "¡ESCONDIDO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "Pues yo le vi meter un ramo por la rendija.", "bubble": "¡UN RAMO!", "react": ["toni", "lola"]},
+    {"who": "toni", "text": "Y anoche, os lo juro, el contenedor le contestó cantando.", "bubble": "¡CANTA!", "react": ["rosi"]},
+    {"who": "lola", "mode": "shout", "text": "¡¡Que Braulio tiene un romance con una del barco de Noruega!!", "bubble": "¡ROMANCE!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Esta mañana, Braulio abrió por fin el contenedor."},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Dentro había cuarenta canarios de una pajarería que cerró.", "bubble": "¡CANARIOS!", "react": ["lola", "toni"]},
+    {"who": "toni", "text": "Los cuida él solo. Y les canta para que no se pongan tristes.", "bubble": "¡AY!", "react": ["lola"]},
+    {"who": "rosi", "to": "toni", "text": "¿Y el ramo? Era alpiste, ¿verdad?", "bubble": "¡ALPISTE!"},
+    {"who": "lola", "to": "rosi", "text": "Vale, pero yo ya he dicho en la lonja que se casa el sábado.", "bubble": "¡UPS!", "react": ["toni", "rosi"]}
+  ],
+  "outro": "¿Qué creías tú que había dentro del contenedor?"
+}
