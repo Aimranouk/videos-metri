@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El becario llega cada día en un COCHE NEGRO… con chófer 🚘",
+  "group": "Planta 4 · Contabilidad 📊",
+  "theme": "chicle",
+  "members": [
+    {"name": "Puri", "color": "#d94f8a", "voz": "mujer"},
+    {"name": "Gonzalo", "color": "#3a6fd8", "voz": "hombre"},
+    {"name": "Vane", "color": "#16956b", "voz": "chica"},
+    {"name": "Íker", "color": "#c46a12", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 8:57. En contabilidad nadie trabaja. Están investigando al becario."},
+    {"who": "Puri", "text": "¿Habéis visto cómo llega Íker? Coche negro y un señor le abre la puerta."},
+    {"who": "Gonzalo", "text": "Lleva tres semanas. Y el señor le da un táper y un beso en la frente."},
+    {"who": "Vane", "text": "He mirado la matrícula. El coche lleva licencia. Eso es de alquiler de lujo.", "react": ["Puri"]},
+    {"who": "Puri", "mode": "deleted", "text": "Yo creo que es el hijo secreto del director general."},
+    {"who": "Gonzalo", "text": "Ayer preguntó cuánto cuesta la planta entera. Lo oí yo."},
+    {"who": "Vane", "mode": "shout", "text": "¡¡QUE EL BECARIO VIENE A COMPRAR LA EMPRESA!!", "react": ["Puri", "Gonzalo"]},
+    {"who": "Íker", "text": "Que estoy en el grupo, eh. Es mi abuelo. Taxista jubilado."},
+    {"who": "Íker", "text": "No me deja coger el bus. Y lo de la planta era la de mi mesa. Un cactus."},
+    {"who": "Puri", "text": "¿Y la licencia de lujo?"},
+    {"who": "Íker", "text": "Es la del taxi. Y dice que mañana os sube a todos. Con taxímetro."}
+  ],
+  "outro": "¿Te dejarías llevar por el abuelo de Íker? ¿Cuánto le darías de propina?"
+}
