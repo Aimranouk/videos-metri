@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El hámster de la clase vuelve del finde… de OTRO COLOR 🐹",
+  "group": "Padres 3ºA 🎒",
+  "theme": "cielo",
+  "members": [
+    {"name": "Puri", "color": "#d9468f", "voz": "mujer"},
+    {"name": "Javi", "color": "#e07b1f", "voz": "hombre"},
+    {"name": "Seño Lucía", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, ocho y dos. El hámster de la clase vuelve del finde."},
+    {"who": "Puri", "text": "¿Soy yo o Bolita ha vuelto MÁS GORDO de casa de Javi?"},
+    {"who": "Javi", "text": "Habrá comido bien. En mi casa se come muy bien."},
+    {"who": "Puri", "text": "Javi, Bolita era marrón. Este es BLANCO.", "react": ["Seño Lucía"]},
+    {"who": "Javi", "mode": "deleted", "text": "Vale, se escapó el sábado y compré otro igual."},
+    {"who": "Puri", "text": "¡Lo he leído! Pues yo también lo cambié en octubre. Se comió un cable."},
+    {"who": "Javi", "mode": "shout", "text": "¡¿CÓMO QUE TÚ TAMBIÉN?!", "react": ["Puri"]},
+    {"who": "Seño Lucía", "text": "Tranquilos. Llevamos SIETE Bolitas desde septiembre."},
+    {"who": "Puri", "text": "¿Siete? ¿Y los niños no se han dado cuenta?"},
+    {"who": "Seño Lucía", "text": "Los niños sí. Hacen una porra cada lunes."},
+    {"who": "Seño Lucía", "text": "Y esta semana gana mi sobrino: apostó por ti, Javi."}
+  ],
+  "outro": "¿Cuántos hámsters crees que lleva tu cole?"
+}
