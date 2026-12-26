@@ -1,152 +1,141 @@
 {
- "title": "Dos hermanas 30 años sin hablarse… hasta que una ESTORNUDÓ 🤧",
+ "title": "Una madre del parque lleva 7 días SIN QUITARSE EL CASCO 🪖",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "rosi",
-  "pepe"
+  "carmen",
+  "paco",
+  "mari"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Treinta años sin hablarse. Hoy las hermanas Pardo se han sentado juntas en la fuente.",
+   "text": "Siete días lleva la madre de Hugo en el parque con casco de moto.",
    "at": 0.35,
-   "dur": 4.776
+   "dur": 3.452
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Rosi... la Remedios y la Amparo. En el mismo banco.",
-   "at": 5.656,
-   "dur": 2.579,
-   "to": "rosi",
+   "text": "Paco, la madre de Hugo no se quita el casco ni en el columpio.",
+   "at": 4.332,
+   "dur": 3.49,
+   "to": "paco",
    "bubble": {
-    "text": "¡JUNTAS!",
-    "over": "rosi"
+    "text": "¡EL CASCO!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Eso es que viene una herencia. O que se ha muerto alguien.",
-   "at": 8.415,
-   "dur": 2.877,
-   "to": "pepe",
+   "text": "Mari, eso es que se ha rapado. Para cambiar de vida.",
+   "at": 8.003,
+   "dur": 2.599,
+   "to": "mari",
    "bubble": {
-    "text": "¿HERENCIA?",
-    "over": "pepe"
+    "text": "¡RAPADA!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Qué va. Se pelearon por un novio en las fiestas del ochenta y cinco.",
-   "at": 11.472,
-   "dur": 3.561,
-   "to": "lola",
-   "bubble": {
-    "text": "¡UN NOVIO!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "rosi"
-   ]
-  },
-  {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Y el novio sigue en el pueblo... casado con una de ellas.",
-   "at": 15.563,
-   "dur": 2.79,
-   "to": "rosi",
+   "text": "Rapada no. Dicen que se esconde de alguien. De un ex.",
+   "at": 11.132,
+   "dur": 2.424,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CASADO!",
-    "over": "rosi"
+    "text": "¡UN EX!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿Un ex? Si viene en patinete y con gafas de sol.",
+   "at": 13.736,
+   "dur": 2.724,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡QUE ES EL MARIDO DE LA AMPARO!! ¡¡SE LO QUITÓ A SU HERMANA!!",
-   "at": 18.683,
-   "dur": 2.736,
+   "text": "¡¡QUE ES ESPÍA!! ¡¡Y HUGO NI SIQUIERA ES SU HIJO!!",
+   "at": 16.79,
+   "dur": 2.036,
    "bubble": {
-    "text": "¡SE LO QUITÓ!",
-    "over": "rosi"
+    "text": "¡ESPÍA!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "pepe"
+    "mari",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Remedios estornuda. Y Amparo, sin pensar, le dice: Jesús.",
-   "at": 21.599,
-   "dur": 3.876
+   "text": "Entonces sopla el viento, y el casco sale rodando por el arenero.",
+   "at": 19.006,
+   "dur": 3.581
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Remedios se levanta, levanta los brazos y grita: ¡He ganado!",
-   "at": 25.655,
-   "dur": 3.328
+   "text": "La madre de Hugo lleva el pelo cortado... con forma de dinosaurio.",
+   "at": 22.767,
+   "dur": 3.392
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Pepe... no se pelearon nunca. Apostaron a ver quién callaba más.",
-   "at": 29.513,
-   "dur": 3.343,
-   "to": "pepe",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Se lo ha cortado Hugo. Con las tijeras de plástico del cole.",
+   "at": 26.339,
+   "dur": 2.894,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UNA APUESTA!",
-    "over": "pepe"
+    "text": "¡HUGO!",
+    "over": "carmen"
    },
    "react": [
-    "pepe",
-    "rosi"
+    "carmen",
+    "paco"
    ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Treinta años calladas? ¿Y qué se jugaban?",
-   "at": 33.035,
-   "dur": 2.425,
-   "to": "lola",
-   "bubble": {
-    "text": "¿QUÉ?",
-    "over": "lola"
-   }
+   "text": "Pobre mujer. ¿Y por qué no se va a la peluquería?",
+   "at": 29.414,
+   "dur": 2.483,
+   "to": "paco"
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Fregar la cazuela de las fiestas del ochenta y cinco. Sigue en remojo.",
-   "at": 35.64,
-   "dur": 3.626
+   "text": "Porque ahora Hugo tiene lista de espera. La del tercero va mañana.",
+   "at": 32.077,
+   "dur": 3.532,
+   "to": "carmen"
   }
  ],
  "outro": {
-  "text": "¿Tú cuánto aguantarías sin hablarle a tu hermana?",
-  "at": 39.646
+  "text": "¿Tú dejarías que tu hijo te cortara el pelo?",
+  "at": 35.989
  },
- "duration": 43.44
+ "duration": 39.64
 }
