@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Una madre del parque lleva 7 días SIN QUITARSE EL CASCO 🪖",
+  "mood": "manana",
+  "barrio": "parque-infantil",
+  "cast": ["carmen", "paco", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Siete días lleva la madre de Hugo en el parque con casco de moto."},
+    {"who": "carmen", "to": "paco", "mode": "whisper", "text": "Paco, la madre de Hugo no se quita el casco ni en el columpio.", "bubble": "¡EL CASCO!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Mari, eso es que se ha rapado. Para cambiar de vida.", "bubble": "¡RAPADA!", "react": ["mari"]},
+    {"who": "mari", "to": "carmen", "mode": "whisper", "text": "Rapada no. Dicen que se esconde de alguien. De un ex.", "bubble": "¡UN EX!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "¿Un ex? Si viene en patinete y con gafas de sol."},
+    {"who": "paco", "mode": "shout", "text": "¡¡QUE ES ESPÍA!! ¡¡Y HUGO NI SIQUIERA ES SU HIJO!!", "bubble": "¡ESPÍA!", "react": ["mari", "carmen"]},
+    {"who": "narrador", "text": "Entonces sopla el viento, y el casco sale rodando por el arenero."},
+    {"who": "narrador", "text": "La madre de Hugo lleva el pelo cortado... con forma de dinosaurio."},
+    {"who": "mari", "to": "carmen", "text": "Se lo ha cortado Hugo. Con las tijeras de plástico del cole.", "bubble": "¡HUGO!", "react": ["carmen", "paco"]},
+    {"who": "carmen", "to": "paco", "text": "Pobre mujer. ¿Y por qué no se va a la peluquería?"},
+    {"who": "paco", "to": "carmen", "text": "Porque ahora Hugo tiene lista de espera. La del tercero va mañana."}
+  ],
+  "outro": "¿Tú dejarías que tu hijo te cortara el pelo?"
+}
