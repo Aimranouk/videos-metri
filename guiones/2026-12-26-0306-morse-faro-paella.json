@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El faro parpadea cada noche… y Mari sabe MORSE 🔦",
+  "mood": "noche",
+  "barrio": "el-faro",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las once en punto, el faro empieza a parpadear raro."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola, el farero manda señales a un barco. Tiene un amor secreto.", "bubble": "¡UN AMOR!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Qué amor ni qué amor, Mari. Eso es código de contrabandistas.", "bubble": "¡CONTRABANDO!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Os equivocáis. Yo sé morse. Y empieza diciendo ese, o, ese.", "bubble": "¡SOS!", "react": ["paco", "lola"]},
+    {"who": "paco", "to": "mari", "text": "¿El farero pidiendo socorro? ¿Desde su propio faro?"},
+    {"who": "narrador", "text": "Esta noche las tres palomas se plantan en el muelle a descifrarlo entero."},
+    {"who": "mari", "mode": "shout", "text": "¡¡DICE: SOFRITO, ARROZ Y DOS VASOS DE CALDO!!", "bubble": "¡¿ARROZ?!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "No era un amor ni un rescate. Era la receta de la paella."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Se la dicta a su suegra. Está pescando y no tiene cobertura."},
+    {"who": "paco", "to": "mari", "text": "Mirad, la suegra acaba de contestar con una linterna."},
+    {"who": "mari", "text": "Dice: le falta sal. Y que la próxima, la hace ella."}
+  ],
+  "outro": "¿Tú qué habrías descifrado: amor, contrabando o paella?"
+}
