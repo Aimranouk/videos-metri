@@ -1,5 +1,5 @@
 {
- "title": "El GPS de papá tiene un favorito: «MI AMOR»… y no es casa 🚗",
+ "title": "El hámster de la clase vuelve del finde… de OTRO COLOR 🐹",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, once de la noche. El grupo secreto de los hermanos Benítez explota.",
+   "text": "Lunes, ocho y dos. El hámster de la clase vuelve del finde.",
    "at": 0.35,
-   "dur": 4.331
+   "dur": 3.349
   },
   {
-   "who": "Nerea",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Emergencia. He cogido el coche de papá y el GPS tiene un favorito.",
-   "at": 5.411,
-   "dur": 3.599
+   "text": "¿Soy yo o Bolita ha vuelto MÁS GORDO de casa de Javi?",
+   "at": 4.429,
+   "dur": 3.655
   },
   {
-   "who": "Álvaro",
+   "who": "Javi",
    "mode": "normal",
-   "text": "¿Y qué? Será el taller o la casa del pueblo.",
-   "at": 9.74,
-   "dur": 2.162
+   "text": "Habrá comido bien. En mi casa se come muy bien.",
+   "at": 8.814,
+   "dur": 2.67
   },
   {
-   "who": "Nerea",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Se llama «Mi amor». Y no es nuestra casa.",
-   "at": 12.632,
-   "dur": 1.976,
+   "text": "Javi, Bolita era marrón. Este es BLANCO.",
+   "at": 12.214,
+   "dur": 2.176,
    "react": [
-    "Álvaro"
+    "Seño Lucía"
    ]
   },
   {
-   "who": "Álvaro",
-   "mode": "normal",
-   "text": "Lo he mirado. Va todos los jueves a las seis en punto.",
-   "at": 15.338,
-   "dur": 2.765
-  },
-  {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Esta tarde le he seguido. Es una nave en el polígono.",
-   "at": 18.833,
-   "dur": 2.714
-  },
-  {
-   "who": "Álvaro",
-   "mode": "shout",
-   "text": "¡¿Una nave?! ¡¿Papá tiene otra vida en un polígono?!",
-   "at": 22.427,
-   "dur": 2.312,
-   "react": [
-    "Tía Puri"
-   ]
-  },
-  {
-   "who": "Tía Puri",
+   "who": "Javi",
    "mode": "deleted",
-   "text": "Yo siempre dije que vuestro padre era muy raro con las llaves.",
-   "at": 25.469,
-   "dur": 3.632
+   "text": "Vale, se escapó el sábado y compré otro igual.",
+   "at": 15.12,
+   "dur": 2.62
   },
   {
-   "who": "Nerea",
+   "who": "Puri",
    "mode": "normal",
-   "text": "He mirado por la ventana. Está arreglando un coche viejo. Rojo.",
-   "at": 29.832,
-   "dur": 3.273
+   "text": "¡Lo he leído! Pues yo también lo cambié en octubre. Se comió un cable.",
+   "at": 18.47,
+   "dur": 3.435
   },
   {
-   "who": "Álvaro",
-   "mode": "normal",
-   "text": "Espera... ¿el de las fotos de la boda de papá y mamá?",
-   "at": 33.834,
-   "dur": 2.463
+   "who": "Javi",
+   "mode": "shout",
+   "text": "¡¿CÓMO QUE TÚ TAMBIÉN?!",
+   "at": 22.785,
+   "dur": 1.338,
+   "react": [
+    "Puri"
+   ]
   },
   {
-   "who": "Charo",
+   "who": "Seño Lucía",
    "mode": "normal",
-   "text": "Sí, hijos. Lo sé todo. La tía Puri me metió ayer en el grupo.",
-   "at": 37.027,
-   "dur": 3.279
+   "text": "Tranquilos. Llevamos SIETE Bolitas desde septiembre.",
+   "at": 24.853,
+   "dur": 2.779
   },
   {
-   "who": "Charo",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Y decidle a vuestro padre que lo quiero con radio.",
-   "at": 41.036,
-   "dur": 2.579
+   "text": "¿Siete? ¿Y los niños no se han dado cuenta?",
+   "at": 28.362,
+   "dur": 2.24
+  },
+  {
+   "who": "Seño Lucía",
+   "mode": "normal",
+   "text": "Los niños sí. Hacen una porra cada lunes.",
+   "at": 31.332,
+   "dur": 2.185
+  },
+  {
+   "who": "Seño Lucía",
+   "mode": "normal",
+   "text": "Y esta semana gana mi sobrino: apostó por ti, Javi.",
+   "at": 34.247,
+   "dur": 2.873
   }
  ],
  "outro": {
-  "text": "¿Tú habrías seguido a tu padre hasta la nave?",
-  "at": 43.995
+  "text": "¿Cuántos hámsters crees que lleva tu cole?",
+  "at": 37.499
  },
- "duration": 47.52,
- "group": "Hermanos Benítez (sin papás) 🤫",
- "theme": "menta",
+ "duration": 40.98,
+ "group": "Padres 3ºA 🎒",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Nerea",
-   "color": "#d9480f",
-   "voz": "chica"
-  },
-  {
-   "name": "Álvaro",
-   "color": "#5f3dc4",
-   "voz": "chico"
-  },
-  {
-   "name": "Tía Puri",
-   "color": "#c2255c",
-   "voz": "abuela"
-  },
-  {
-   "name": "Charo",
-   "color": "#1971c2",
+   "name": "Puri",
+   "color": "#d9468f",
    "voz": "mujer"
+  },
+  {
+   "name": "Javi",
+   "color": "#e07b1f",
+   "voz": "hombre"
+  },
+  {
+   "name": "Seño Lucía",
+   "color": "#1f8f6a",
+   "voz": "chica"
   }
  ]
 }
