@@ -1,133 +1,140 @@
 {
- "title": "El faro parpadea cada noche… y Mari sabe MORSE 🔦",
+ "title": "Llega una carta al buzón del 15 cada tarde… SIN SELLO ✉️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
   "lola",
-  "mari"
+  "carmen",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las once en punto, el faro empieza a parpadear raro.",
+   "text": "En la urba, el buzón del quince recibe una carta cada tarde. Sin sello.",
    "at": 0.35,
-   "dur": 3.745
+   "dur": 3.968
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Lola, el farero manda señales a un barco. Tiene un amor secreto.",
-   "at": 4.625,
-   "dur": 3.454,
+   "text": "Carmen, son cartas de amor. Un admirador secreto, te lo digo yo.",
+   "at": 4.848,
+   "dur": 3.569,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡AMOR!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Qué va, Rosi. Sin sello y sin remite es chantaje. De película.",
+   "at": 8.597,
+   "dur": 3.573,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡CHANTAJE!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Pues yo he visto al del quince leerlas. Primero llora y luego sonríe.",
+   "at": 12.7,
+   "dur": 3.742,
    "to": "lola",
    "bubble": {
-    "text": "¡UN AMOR!",
+    "text": "¡LLORA!",
     "over": "lola"
    },
    "react": [
-    "lola"
+    "lola",
+    "carmen"
    ]
   },
   {
    "who": "lola",
    "mode": "normal",
-   "text": "Qué amor ni qué amor, Mari. Eso es código de contrabandistas.",
-   "at": 8.259,
-   "dur": 3.001,
-   "to": "mari",
+   "text": "Eso es doble vida. Tiene otra familia en la urba de al lado.",
+   "at": 16.622,
+   "dur": 3.039,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CONTRABANDO!",
-    "over": "mari"
+    "text": "¡DOBLE VIDA!",
+    "over": "rosi"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Os equivocáis. Yo sé morse. Y empieza diciendo ese, o, ese.",
-   "at": 11.79,
-   "dur": 3.026,
-   "to": "paco",
-   "bubble": {
-    "text": "¡SOS!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¿El farero pidiendo socorro? ¿Desde su propio faro?",
-   "at": 14.996,
-   "dur": 2.699,
-   "to": "mari"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche las tres palomas se plantan en el muelle a descifrarlo entero.",
-   "at": 17.875,
-   "dur": 3.925
+   "text": "Esta tarde, las tres se esconden en la valla para ver quién las trae.",
+   "at": 19.841,
+   "dur": 3.413
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡DICE: SOFRITO, ARROZ Y DOS VASOS DE CALDO!!",
-   "at": 22.13,
-   "dur": 2.211,
+   "text": "¡¡LAS METE ÉL MISMO!! ¡¡EN BATA Y CON GORRA DE CARTERO!!",
+   "at": 23.585,
+   "dur": 2.615,
    "bubble": {
-    "text": "¡¿ARROZ?!",
-    "over": "mari"
+    "text": "¡¿ÉL?!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "lola"
+    "lola",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "No era un amor ni un rescate. Era la receta de la paella.",
-   "at": 24.521,
-   "dur": 3.072
+   "text": "Don Ramiro fue cartero cuarenta años. Desde que se jubiló, se escribe él solo.",
+   "at": 26.379,
+   "dur": 4.395
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Dice que si un día no reparte nada, no sabe qué hacer con las manos.",
+   "at": 31.304,
+   "dur": 3.66,
+   "to": "carmen"
   },
   {
    "who": "lola",
-   "mode": "whisper",
-   "text": "Se la dicta a su suegra. Está pescando y no tiene cobertura.",
-   "at": 28.123,
-   "dur": 3.124,
-   "to": "paco"
+   "mode": "normal",
+   "text": "Qué tierno. Oye, Rosi, ¿y eso que llevas en el pico?",
+   "at": 35.144,
+   "dur": 2.722,
+   "to": "rosi"
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Mirad, la suegra acaba de contestar con una linterna.",
-   "at": 31.427,
-   "dur": 2.862,
-   "to": "mari"
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Dice: le falta sal. Y que la próxima, la hace ella.",
-   "at": 34.469,
-   "dur": 2.57
+   "text": "Una carta para mí. Pone: paloma, deja de mirar mi buzón.",
+   "at": 38.046,
+   "dur": 2.979
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías descifrado: amor, contrabando o paella?",
-  "at": 37.419
+  "text": "¿Tú qué pensabas: amor, chantaje o doble vida?",
+  "at": 41.405
  },
- "duration": 41.62
+ "duration": 45.14
 }
