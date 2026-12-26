@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Aparece un VESTIDO DE NOVIA en el taller de costura… ¿de quién es? 👰",
+  "group": "Costura y Café 🧵",
+  "theme": "noche",
+  "members": [
+    {"name": "Nieves", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Adri", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Loli", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Fina", "color": "#b5651d", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 19:52. Alguien manda al grupo de costura una foto que lo cambia todo."},
+    {"who": "Nieves", "text": "¿De quién es el vestido de novia colgado en el taller? Con cola y todo."},
+    {"who": "Loli", "text": "Lo cose Fina a escondidas. La he visto quedarse hasta las once."},
+    {"who": "Adri", "text": "Y ha comprado seis metros de tul. Seis. Eso es boda grande.", "react": ["Nieves"]},
+    {"who": "Nieves", "text": "El viernes la vi en la mercería con un señor muy elegante."},
+    {"who": "Loli", "mode": "deleted", "text": "Seguro que es su segunda boda. La primera duró dos semanas."},
+    {"who": "Adri", "text": "Un señor con bastón que le sujetaba los alfileres. Qué romántico."},
+    {"who": "Nieves", "mode": "shout", "text": "¡¡QUE FINA SE CASA Y NO NOS HA INVITADO!!", "react": ["Loli", "Adri"]},
+    {"who": "Fina", "text": "¿Casarme yo? Ni loca. Ese señor es mi hermano Tomás."},
+    {"who": "Fina", "text": "El vestido es para Canela, mi perra. Se casa el sábado con el perro de Tomás."},
+    {"who": "Adri", "text": "¿Una boda de perros? ¿Con seis metros de tul?"},
+    {"who": "Fina", "text": "Estáis todos invitados. La lista de bodas está en la tienda de piensos."}
+  ],
+  "outro": "¿Irías a la boda de Canela? ¿Qué le regalarías?"
+}
