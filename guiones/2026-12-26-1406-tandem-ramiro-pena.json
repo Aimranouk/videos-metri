@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El presidente de la peña se compra un TÁNDEM… ¿quién va detrás? 🚲",
+  "group": "Peña Ciclista Los Pedales 🚴",
+  "theme": "chicle",
+  "members": [
+    {"name": "Maruja", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iñaki", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Sole", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Ramiro", "color": "#d9822b", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, ocho de la mañana. Ramiro llega a la salida con una bici para dos."},
+    {"who": "Maruja", "text": "¿Habéis visto el tándem de Ramiro? Rojo, con dos sillines y dos timbres."},
+    {"who": "Sole", "text": "Y el de atrás lleva cojín. Eso es para alguien muy especial."},
+    {"who": "Iñaki", "text": "Mi cuñada dice que lo vio el jueves por el pantano. Iba acompañado.", "react": ["Maruja"]},
+    {"who": "Maruja", "mode": "deleted", "text": "Seguro que es la de la farmacia. Siempre le pone tiritas de colores."},
+    {"who": "Sole", "text": "Maruja, que se ha leído. Y la de la farmacia está en el grupo."},
+    {"who": "Iñaki", "text": "Pues dicen que la de detrás no pedalea. Solo saluda."},
+    {"who": "Sole", "mode": "shout", "text": "¡¿RAMIRO TIENE NOVIA Y NO NOS LO HA DICHO?!", "react": ["Maruja", "Iñaki"]},
+    {"who": "Ramiro", "text": "Novia no. Exmujer. Es Pili. Salimos juntos cada jueves."},
+    {"who": "Ramiro", "text": "Desde el divorcio nos llevamos de maravilla. De espaldas, sin mirarnos, es perfecto."}
+  ],
+  "outro": "¿Tú montarías en tándem con tu ex?"
+}
