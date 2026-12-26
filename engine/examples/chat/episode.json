@@ -1,5 +1,5 @@
 {
- "title": "Alguien les paga la PISTA de pádel… y nadie sabe quién 🎾",
+ "title": "Aparece un VESTIDO DE NOVIA en el taller de costura… ¿de quién es? 👰",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,125 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 21:14. Alguien pregunta lo que nadie se atrevía a preguntar.",
+   "text": "Hoy, 19:52. Alguien manda al grupo de costura una foto que lo cambia todo.",
    "at": 0.35,
-   "dur": 4.288
+   "dur": 5.02
   },
   {
-   "who": "Toñi",
+   "who": "Nieves",
    "mode": "normal",
-   "text": "Chicos, ¿quién paga la pista? Llevamos dos meses sin soltar un euro.",
-   "at": 5.368,
-   "dur": 3.648
+   "text": "¿De quién es el vestido de novia colgado en el taller? Con cola y todo.",
+   "at": 6.1,
+   "dur": 3.456
   },
   {
-   "who": "Pili",
+   "who": "Loli",
    "mode": "normal",
-   "text": "¡Yo creía que eras tú! Te vi cuchicheando con el de recepción.",
-   "at": 9.746,
-   "dur": 3.238,
+   "text": "Lo cose Fina a escondidas. La he visto quedarse hasta las once.",
+   "at": 10.286,
+   "dur": 3.315
+  },
+  {
+   "who": "Adri",
+   "mode": "normal",
+   "text": "Y ha comprado seis metros de tul. Seis. Eso es boda grande.",
+   "at": 14.331,
+   "dur": 3.112,
    "react": [
-    "Toñi"
+    "Nieves"
    ]
   },
   {
-   "who": "Gonzalo",
+   "who": "Nieves",
    "mode": "normal",
-   "text": "Le he preguntado. Dice que paga «un admirador secreto del grupo».",
-   "at": 13.714,
-   "dur": 3.581
+   "text": "El viernes la vi en la mercería con un señor muy elegante.",
+   "at": 18.173,
+   "dur": 3.072
   },
   {
-   "who": "Toñi",
-   "mode": "normal",
-   "text": "¿Admirador? Si llevamos tres años perdiendo todos los partidos.",
-   "at": 18.025,
-   "dur": 3.498
-  },
-  {
-   "who": "Pili",
-   "mode": "normal",
-   "text": "Pues el martes había un señor con gafas oscuras mirándonos desde el bar.",
-   "at": 22.253,
-   "dur": 3.711
-  },
-  {
-   "who": "Gonzalo",
-   "mode": "shout",
-   "text": "¡¡Que nos está fichando un ojeador profesional!!",
-   "at": 26.844,
-   "dur": 2.601,
-   "react": [
-    "Pili",
-    "Toñi"
-   ]
-  },
-  {
-   "who": "Fermín",
-   "mode": "normal",
-   "text": "No era un ojeador. Era yo, que me había dejado la gorra.",
-   "at": 30.175,
-   "dur": 3.201
-  },
-  {
-   "who": "Fermín",
+   "who": "Loli",
    "mode": "deleted",
-   "text": "Vale, lo confieso. La pista la pago yo para que no me echéis.",
-   "at": 34.105,
-   "dur": 3.885
+   "text": "Seguro que es su segunda boda. La primera duró dos semanas.",
+   "at": 21.975,
+   "dur": 3.198
   },
   {
-   "who": "Toñi",
+   "who": "Adri",
    "mode": "normal",
-   "text": "¡Fermín! Que lo hemos leído todos.",
-   "at": 38.72,
-   "dur": 1.766,
+   "text": "Un señor con bastón que le sujetaba los alfileres. Qué romántico.",
+   "at": 25.903,
+   "dur": 3.533
+  },
+  {
+   "who": "Nieves",
+   "mode": "shout",
+   "text": "¡¡QUE FINA SE CASA Y NO NOS HA INVITADO!!",
+   "at": 30.317,
+   "dur": 2.153,
    "react": [
-    "Toñi"
+    "Loli",
+    "Adri"
    ]
   },
   {
-   "who": "Fermín",
+   "who": "Fina",
    "mode": "normal",
-   "text": "Es que fallo todas las bolas. Si pago, no me cambiáis por otro.",
-   "at": 41.216,
-   "dur": 3.731
+   "text": "¿Casarme yo? Ni loca. Ese señor es mi hermano Tomás.",
+   "at": 33.2,
+   "dur": 3.184
   },
   {
-   "who": "Gonzalo",
+   "who": "Fina",
    "mode": "normal",
-   "text": "Fermín, nunca te cambiaríamos… pero tú sigue pagando, por si acaso.",
-   "at": 45.677,
-   "dur": 3.751
+   "text": "El vestido es para Canela, mi perra. Se casa el sábado con el perro de Tomás.",
+   "at": 37.113,
+   "dur": 4.411
+  },
+  {
+   "who": "Adri",
+   "mode": "normal",
+   "text": "¿Una boda de perros? ¿Con seis metros de tul?",
+   "at": 42.255,
+   "dur": 2.219
+  },
+  {
+   "who": "Fina",
+   "mode": "normal",
+   "text": "Estáis todos invitados. La lista de bodas está en la tienda de piensos.",
+   "at": 45.204,
+   "dur": 4.258
   }
  ],
  "outro": {
-  "text": "¿Tú habrías echado a Fermín del grupo?",
-  "at": 49.808
+  "text": "¿Irías a la boda de Canela? ¿Qué le regalarías?",
+  "at": 49.842
  },
- "duration": 53.23,
- "group": "Pádel Martes 21h 🎾",
- "theme": "menta",
+ "duration": 53.45,
+ "group": "Costura y Café 🧵",
+ "theme": "noche",
  "members": [
   {
-   "name": "Toñi",
-   "color": "#d9480f",
+   "name": "Nieves",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Gonzalo",
-   "color": "#1c7ed6",
-   "voz": "hombre"
+   "name": "Adri",
+   "color": "#2d7be0",
+   "voz": "chico"
   },
   {
-   "name": "Pili",
-   "color": "#ae3ec9",
+   "name": "Loli",
+   "color": "#1f8f6a",
    "voz": "chica"
   },
   {
-   "name": "Fermín",
-   "color": "#2b8a3e",
-   "voz": "abuelo"
+   "name": "Fina",
+   "color": "#b5651d",
+   "voz": "abuela"
   }
  ]
 }
