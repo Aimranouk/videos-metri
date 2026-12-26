@@ -1,0 +1,115 @@
+{
+ "duration": 38.29,
+ "lines": [
+  {
+   "who": "lola",
+   "mode": "shout",
+   "text": "¡¡Mi madre lleva a otra dentro... y no soy yo!!",
+   "gap": 0.15,
+   "at": 0.15,
+   "dur": 2.218
+  },
+  {
+   "who": "narrador",
+   "text": "Estantería de la abuela. Tres de la madrugada.",
+   "gap": 0.1,
+   "at": 2.518,
+   "dur": 2.347
+  },
+  {
+   "who": "pastor",
+   "mode": "whisper",
+   "text": "Yo la oigo cada noche. Toc, toc... desde la barriga.",
+   "gap": 0.12,
+   "at": 4.965,
+   "dur": 2.878
+  },
+  {
+   "who": "lola",
+   "mode": "shout",
+   "text": "¡Mamá! ¡Si ahí dentro solo cabía yo!",
+   "gap": 0.1,
+   "at": 7.963,
+   "dur": 1.748
+  },
+  {
+   "who": "petra",
+   "text": "Lola, baja la voz, que despiertas al gato.",
+   "gap": 0.12,
+   "at": 9.81,
+   "dur": 2.347
+  },
+  {
+   "who": "pastor",
+   "mode": "whisper",
+   "text": "Y desde Navidad pesa el doble. Esa esconde algo.",
+   "gap": 0.1,
+   "at": 12.277,
+   "dur": 2.899
+  },
+  {
+   "who": "lola",
+   "mode": "shout",
+   "text": "¡¡Ábrete ahora mismo!!",
+   "gap": 0.15,
+   "at": 15.276,
+   "dur": 1.117
+  },
+  {
+   "who": "petra",
+   "text": "Vale... pero no te asustes.",
+   "gap": 0.55,
+   "at": 16.542,
+   "dur": 1.402
+  },
+  {
+   "who": "yaya",
+   "text": "¡Hola, nieta! ¿Ya no saludas a tu abuela?",
+   "gap": 0.12,
+   "at": 18.495,
+   "dur": 2.452
+  },
+  {
+   "who": "lola",
+   "mode": "shout",
+   "text": "¡¿La abuela?! ¡Si te perdimos en la mudanza!",
+   "gap": 0.12,
+   "at": 21.066,
+   "dur": 1.941
+  },
+  {
+   "who": "yaya",
+   "text": "Me encontró tu madre. Y aquí me he quedado, de okupa.",
+   "gap": 0.1,
+   "at": 23.127,
+   "dur": 2.882
+  },
+  {
+   "who": "petra",
+   "text": "Tres semanas. Ni friega, ni paga.",
+   "gap": 0.2,
+   "at": 26.109,
+   "dur": 1.899
+  },
+  {
+   "who": "lola",
+   "text": "Pues yo me quedo con la pequeña... ¿Eh? ¡¿Y la pequeña?!",
+   "gap": 0.12,
+   "at": 28.208,
+   "dur": 2.402
+  },
+  {
+   "who": "pastor",
+   "text": "Ah, esa se fugó anoche con el soldadito de plomo.",
+   "gap": 0.35,
+   "at": 30.73,
+   "dur": 2.733
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú dejarías a tu abuela de okupa?",
+   "at": 33.813,
+   "dur": 1.877
+  }
+ ]
+}

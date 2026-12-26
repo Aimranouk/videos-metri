@@ -1,0 +1,23 @@
+{
+  "title": "¡Mi madre lleva a OTRA dentro… y no soy yo!",
+  "start": 0.15,
+  "cola": 2.4,
+  "voces": {"lola": "chica", "petra": "mujer", "pastor": "hombre", "yaya": "abuela"},
+  "lines": [
+    {"who": "lola", "mode": "shout", "text": "¡¡Mi madre lleva a otra dentro... y no soy yo!!", "gap": 0.15},
+    {"who": "narrador", "text": "Estantería de la abuela. Tres de la madrugada.", "gap": 0.1},
+    {"who": "pastor", "mode": "whisper", "text": "Yo la oigo cada noche. Toc, toc... desde la barriga.", "gap": 0.12},
+    {"who": "lola", "mode": "shout", "text": "¡Mamá! ¡Si ahí dentro solo cabía yo!", "gap": 0.1},
+    {"who": "petra", "text": "Lola, baja la voz, que despiertas al gato.", "gap": 0.12},
+    {"who": "pastor", "mode": "whisper", "text": "Y desde Navidad pesa el doble. Esa esconde algo.", "gap": 0.1},
+    {"who": "lola", "mode": "shout", "text": "¡¡Ábrete ahora mismo!!", "gap": 0.15},
+    {"who": "petra", "text": "Vale... pero no te asustes.", "gap": 0.55},
+    {"who": "yaya", "text": "¡Hola, nieta! ¿Ya no saludas a tu abuela?", "gap": 0.12},
+    {"who": "lola", "mode": "shout", "text": "¡¿La abuela?! ¡Si te perdimos en la mudanza!", "gap": 0.12},
+    {"who": "yaya", "text": "Me encontró tu madre. Y aquí me he quedado, de okupa.", "gap": 0.1},
+    {"who": "petra", "text": "Tres semanas. Ni friega, ni paga.", "gap": 0.2},
+    {"who": "lola", "text": "Pues yo me quedo con la pequeña... ¿Eh? ¡¿Y la pequeña?!", "gap": 0.12},
+    {"who": "pastor", "text": "Ah, esa se fugó anoche con el soldadito de plomo.", "gap": 0.35},
+    {"who": "narrador", "text": "¿Tú dejarías a tu abuela de okupa?"}
+  ]
+}
