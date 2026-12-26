@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien DESAFINA a propósito en el coro… y hoy lo han PILLADO 🎶",
+  "group": "Coro Voces del Barrio 🎶",
+  "theme": "menta",
+  "members": [
+    {"name": "Remedios", "color": "#c2417a", "voz": "abuela"},
+    {"name": "Julián", "color": "#2f6fd0", "voz": "abuelo"},
+    {"name": "Sonia", "color": "#14866a", "voz": "mujer"},
+    {"name": "Dani", "color": "#c06512", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 23:58. En el coro del barrio hay un saboteador. Y alguien grabó el ensayo."},
+    {"who": "Remedios", "text": "Alguien desafina a propósito en mi solo. Siempre en el mismo agudo."},
+    {"who": "Sonia", "text": "Yo lo he oído. Justo cuando dices «amor». Es un gallo de los gordos."},
+    {"who": "Dani", "mode": "deleted", "text": "Yo creo que es Julián, que lleva dos años queriendo el solo."},
+    {"who": "Julián", "text": "Lo he visto, Dani. Y para que lo sepáis, he grabado el ensayo con el móvil.", "react": ["Dani"]},
+    {"who": "Julián", "text": "Lo he escuchado diez veces. El gallo sale de la primera fila."},
+    {"who": "Sonia", "mode": "shout", "text": "¡¡EN LA PRIMERA FILA SOLO ESTÁ REMEDIOS!!", "react": ["Dani", "Julián"]},
+    {"who": "Remedios", "text": "Vale. Soy yo. Desafino adrede."},
+    {"who": "Remedios", "text": "Si lo canto bien, me ponen el solo en la boda de mi nieto. Y lloro seguro."},
+    {"who": "Julián", "text": "Pues lo canto yo y asunto arreglado."},
+    {"who": "Remedios", "text": "Ni hablar. Tú desafinas sin querer, que es peor."}
+  ],
+  "outro": "¿Quién debería cantar el solo en la boda? ¿Remedios o Julián?"
+}
