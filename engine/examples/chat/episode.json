@@ -1,5 +1,5 @@
 {
- "title": "El abuelo tiene 300 CHATS… y todos le piden «lo mío» 📱",
+ "title": "El GPS de papá tiene un favorito: «MI AMOR»… y no es casa 🚗",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sábado, diez de la mañana. El grupo de la familia está que arde.",
+   "text": "Domingo, once de la noche. El grupo secreto de los hermanos Benítez explota.",
    "at": 0.35,
-   "dur": 3.371
+   "dur": 4.331
   },
   {
-   "who": "Marisa",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Alerta. Papá se ha comprado un móvil y no lo suelta ni para comer.",
-   "at": 4.451,
-   "dur": 3.392
+   "text": "Emergencia. He cogido el coche de papá y el GPS tiene un favorito.",
+   "at": 5.411,
+   "dur": 3.599
   },
   {
-   "who": "Iker",
+   "who": "Álvaro",
    "mode": "normal",
-   "text": "Normal, tía. El abuelo descubriendo internet a los ochenta.",
-   "at": 8.573,
-   "dur": 3.14
+   "text": "¿Y qué? Será el taller o la casa del pueblo.",
+   "at": 9.74,
+   "dur": 2.162
   },
   {
-   "who": "Marisa",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Iker, le he visto la pantalla. Tiene trescientas conversaciones abiertas.",
-   "at": 12.443,
-   "dur": 3.947
-  },
-  {
-   "who": "Rocío",
-   "mode": "shout",
-   "text": "¡¿Trescientas?! ¡Si a mí me contesta con un pulgar!",
-   "at": 17.269,
-   "dur": 2.282,
+   "text": "Se llama «Mi amor». Y no es nuestra casa.",
+   "at": 12.632,
+   "dur": 1.976,
    "react": [
-    "Iker"
+    "Álvaro"
    ]
   },
   {
-   "who": "Marisa",
+   "who": "Álvaro",
    "mode": "normal",
-   "text": "Y todas le escriben lo mismo: Ramón, ¿cuándo me das lo mío?",
-   "at": 20.282,
-   "dur": 3.028
+   "text": "Lo he mirado. Va todos los jueves a las seis en punto.",
+   "at": 15.338,
+   "dur": 2.765
   },
   {
-   "who": "Iker",
+   "who": "Nerea",
+   "mode": "normal",
+   "text": "Esta tarde le he seguido. Es una nave en el polígono.",
+   "at": 18.833,
+   "dur": 2.714
+  },
+  {
+   "who": "Álvaro",
+   "mode": "shout",
+   "text": "¡¿Una nave?! ¡¿Papá tiene otra vida en un polígono?!",
+   "at": 22.427,
+   "dur": 2.312,
+   "react": [
+    "Tía Puri"
+   ]
+  },
+  {
+   "who": "Tía Puri",
    "mode": "deleted",
-   "text": "Yo creo que el abuelo tiene una doble vida.",
-   "at": 24.04,
-   "dur": 2.315
+   "text": "Yo siempre dije que vuestro padre era muy raro con las llaves.",
+   "at": 25.469,
+   "dur": 3.632
   },
   {
-   "who": "Rocío",
+   "who": "Nerea",
    "mode": "normal",
-   "text": "Cada tarde sale con una nevera portátil. Y vuelve sin ella.",
-   "at": 27.085,
-   "dur": 3.17
+   "text": "He mirado por la ventana. Está arreglando un coche viejo. Rojo.",
+   "at": 29.832,
+   "dur": 3.273
   },
   {
-   "who": "Iker",
+   "who": "Álvaro",
    "mode": "normal",
-   "text": "Lo he buscado. El abuelo tiene una página: Croquetas Ramón.",
-   "at": 30.985,
-   "dur": 3.269
+   "text": "Espera... ¿el de las fotos de la boda de papá y mamá?",
+   "at": 33.834,
+   "dur": 2.463
   },
   {
-   "who": "Marisa",
+   "who": "Charo",
    "mode": "normal",
-   "text": "¿Croquetas? ¡Si tu abuelo no sabe ni freír un huevo!",
-   "at": 34.984,
-   "dur": 2.624
+   "text": "Sí, hijos. Lo sé todo. La tía Puri me metió ayer en el grupo.",
+   "at": 37.027,
+   "dur": 3.279
   },
   {
-   "who": "Rocío",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Acabo de llamar a la abuela. Las fríe ella desde las seis. El negocio es suyo.",
-   "at": 38.338,
-   "dur": 3.89
-  },
-  {
-   "who": "Marisa",
-   "mode": "normal",
-   "text": "¿Y al abuelo cuánto le paga?",
-   "at": 42.958,
-   "dur": 1.536
-  },
-  {
-   "who": "Rocío",
-   "mode": "normal",
-   "text": "En croquetas. Las que se le rompen.",
-   "at": 45.224,
-   "dur": 1.822
+   "text": "Y decidle a vuestro padre que lo quiero con radio.",
+   "at": 41.036,
+   "dur": 2.579
   }
  ],
  "outro": {
-  "text": "¿Tú le comprarías croquetas a la abuela?",
-  "at": 47.426
+  "text": "¿Tú habrías seguido a tu padre hasta la nave?",
+  "at": 43.995
  },
- "duration": 50.82,
- "group": "Familia Ortega 🍳",
- "theme": "chicle",
+ "duration": 47.52,
+ "group": "Hermanos Benítez (sin papás) 🤫",
+ "theme": "menta",
  "members": [
   {
-   "name": "Marisa",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Nerea",
+   "color": "#d9480f",
+   "voz": "chica"
   },
   {
-   "name": "Iker",
-   "color": "#2d7be0",
+   "name": "Álvaro",
+   "color": "#5f3dc4",
    "voz": "chico"
   },
   {
-   "name": "Rocío",
-   "color": "#1f8f6a",
-   "voz": "chica"
+   "name": "Tía Puri",
+   "color": "#c2255c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Charo",
+   "color": "#1971c2",
+   "voz": "mujer"
   }
  ]
 }
