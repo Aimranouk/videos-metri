@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El abuelo tiene 300 CHATS… y todos le piden «lo mío» 📱",
+  "group": "Familia Ortega 🍳",
+  "theme": "chicle",
+  "members": [
+    {"name": "Marisa", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Iker", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Rocío", "color": "#1f8f6a", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Sábado, diez de la mañana. El grupo de la familia está que arde."},
+    {"who": "Marisa", "text": "Alerta. Papá se ha comprado un móvil y no lo suelta ni para comer."},
+    {"who": "Iker", "text": "Normal, tía. El abuelo descubriendo internet a los ochenta."},
+    {"who": "Marisa", "text": "Iker, le he visto la pantalla. Tiene trescientas conversaciones abiertas."},
+    {"who": "Rocío", "mode": "shout", "text": "¡¿Trescientas?! ¡Si a mí me contesta con un pulgar!", "react": ["Iker"]},
+    {"who": "Marisa", "text": "Y todas le escriben lo mismo: Ramón, ¿cuándo me das lo mío?"},
+    {"who": "Iker", "mode": "deleted", "text": "Yo creo que el abuelo tiene una doble vida."},
+    {"who": "Rocío", "text": "Cada tarde sale con una nevera portátil. Y vuelve sin ella."},
+    {"who": "Iker", "text": "Lo he buscado. El abuelo tiene una página: Croquetas Ramón."},
+    {"who": "Marisa", "text": "¿Croquetas? ¡Si tu abuelo no sabe ni freír un huevo!"},
+    {"who": "Rocío", "text": "Acabo de llamar a la abuela. Las fríe ella desde las seis. El negocio es suyo."},
+    {"who": "Marisa", "text": "¿Y al abuelo cuánto le paga?"},
+    {"who": "Rocío", "text": "En croquetas. Las que se le rompen."}
+  ],
+  "outro": "¿Tú le comprarías croquetas a la abuela?"
+}
