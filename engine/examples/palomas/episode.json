@@ -1,148 +1,152 @@
 {
- "title": "Cada noche falta un CALCETÍN del tendedero… siempre el IZQUIERDO 🧦",
+ "title": "Dos hermanas 30 años sin hablarse… hasta que una ESTORNUDÓ 🤧",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
   "lola",
-  "mari"
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el cuarto B, cada noche desaparece un calcetín del tendedero. Siempre el izquierdo.",
+   "text": "Treinta años sin hablarse. Hoy las hermanas Pardo se han sentado juntas en la fuente.",
    "at": 0.35,
-   "dur": 4.606
+   "dur": 4.776
   },
   {
    "who": "lola",
    "mode": "whisper",
-   "text": "Paco, a la del cuarto B le roban calcetines. Van doce noches.",
-   "at": 5.486,
-   "dur": 3.413,
-   "to": "paco",
+   "text": "Rosi... la Remedios y la Amparo. En el mismo banco.",
+   "at": 5.656,
+   "dur": 2.579,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LADRÓN!",
-    "over": "paco"
+    "text": "¡JUNTAS!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Es el del quinto. Lo he visto mirando el tendedero con prismáticos.",
-   "at": 9.079,
-   "dur": 3.535,
-   "to": "mari",
+   "text": "Eso es que viene una herencia. O que se ha muerto alguien.",
+   "at": 8.415,
+   "dur": 2.877,
+   "to": "pepe",
    "bubble": {
-    "text": "¡EL DEL QUINTO!",
-    "over": "mari"
+    "text": "¿HERENCIA?",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿El del quinto? Si ese hombre no sale ni a por el pan.",
-   "at": 12.794,
-   "dur": 2.514,
+   "text": "Qué va. Se pelearon por un novio en las fiestas del ochenta y cinco.",
+   "at": 11.472,
+   "dur": 3.561,
    "to": "lola",
    "bubble": {
-    "text": "¿ÉL?",
+    "text": "¡UN NOVIO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola",
+    "rosi"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Y el novio sigue en el pueblo... casado con una de ellas.",
+   "at": 15.563,
+   "dur": 2.79,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡CASADO!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "shout",
+   "text": "¡¡QUE ES EL MARIDO DE LA AMPARO!! ¡¡SE LO QUITÓ A SU HERMANA!!",
+   "at": 18.683,
+   "dur": 2.736,
+   "bubble": {
+    "text": "¡SE LO QUITÓ!",
+    "over": "rosi"
+   },
+   "react": [
+    "lola",
+    "pepe"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Entonces Remedios estornuda. Y Amparo, sin pensar, le dice: Jesús.",
+   "at": 21.599,
+   "dur": 3.876
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Remedios se levanta, levanta los brazos y grita: ¡He ganado!",
+   "at": 25.655,
+   "dur": 3.328
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Pepe... no se pelearon nunca. Apostaron a ver quién callaba más.",
+   "at": 29.513,
+   "dur": 3.343,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡UNA APUESTA!",
+    "over": "pepe"
+   },
+   "react": [
+    "pepe",
+    "rosi"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "¿Treinta años calladas? ¿Y qué se jugaban?",
+   "at": 33.035,
+   "dur": 2.425,
+   "to": "lola",
+   "bubble": {
+    "text": "¿QUÉ?",
     "over": "lola"
    }
   },
   {
    "who": "lola",
-   "mode": "whisper",
-   "text": "Por eso. Se pasa el día en casa... coleccionando.",
-   "at": 15.837,
-   "dur": 2.585,
-   "to": "paco",
-   "bubble": {
-    "text": "¡COLECCIONA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "shout",
-   "text": "¡¡TIENE UN CALCETÍN DE CADA VECINO DEL BLOQUE!! ¡¡HASTA DEL CURA!!",
-   "at": 18.752,
-   "dur": 2.862,
-   "bubble": {
-    "text": "¡DEL CURA!",
-    "over": "paco"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
-  },
-  {
-   "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche vigilan el tendedero. A las tres en punto, algo se mueve.",
-   "at": 21.794,
-   "dur": 3.925
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Paco... la sombra tiene plumas. Y una flor en la cabeza.",
-   "at": 26.25,
-   "dur": 2.728,
-   "to": "paco",
-   "bubble": {
-    "text": "¡PLUMAS!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Mari vuela al canalón. Allí hay un nido enorme, hecho de calcetines izquierdos.",
-   "at": 29.157,
-   "dur": 4.245
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "¡Mari! ¿Y por qué solo el izquierdo?",
-   "at": 33.583,
-   "dur": 1.748,
-   "to": "mari",
-   "bubble": {
-    "text": "¿POR QUÉ?",
-    "over": "mari"
-   }
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Porque el derecho pica. El del cura, en cambio, es una gloria.",
-   "at": 35.51,
-   "dur": 3.066
+   "text": "Fregar la cazuela de las fiestas del ochenta y cinco. Sigue en remojo.",
+   "at": 35.64,
+   "dur": 3.626
   }
  ],
  "outro": {
-  "text": "¿Quién crees que te roba a ti los calcetines?",
-  "at": 38.956
+  "text": "¿Tú cuánto aguantarías sin hablarle a tu hermana?",
+  "at": 39.646
  },
- "duration": 42.69
+ "duration": 43.44
 }
