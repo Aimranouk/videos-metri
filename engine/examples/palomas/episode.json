@@ -1,32 +1,47 @@
 {
- "title": "Un señor en el balcón del 3ºA… lleva TRES DÍAS sin moverse 🧍",
+ "title": "El faro parpadea cada noche… y Mari sabe MORSE 🔦",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "mari",
-  "pepe"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hay un señor en el balcón del tercero A. Lleva tres días sin moverse.",
+   "text": "Cada noche, a las once en punto, el faro empieza a parpadear raro.",
    "at": 0.35,
-   "dur": 3.731
+   "dur": 3.745
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Mari, es el marido de Doña Reme. Lo ha dejado castigado fuera.",
-   "at": 4.611,
-   "dur": 3.34,
+   "text": "Lola, el farero manda señales a un barco. Tiene un amor secreto.",
+   "at": 4.625,
+   "dur": 3.454,
+   "to": "lola",
+   "bubble": {
+    "text": "¡UN AMOR!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Qué amor ni qué amor, Mari. Eso es código de contrabandistas.",
+   "at": 8.259,
+   "dur": 3.001,
    "to": "mari",
    "bubble": {
-    "text": "¡CASTIGADO!",
+    "text": "¡CONTRABANDO!",
     "over": "mari"
    },
    "react": [
@@ -35,106 +50,84 @@
   },
   {
    "who": "mari",
-   "mode": "normal",
-   "text": "Qué va. Es un novio nuevo, Pepe. Mira qué camisa de flores.",
-   "at": 8.131,
-   "dur": 2.791,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡NOVIO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
    "mode": "whisper",
-   "text": "Ni marido ni novio. Es un espía. Vigila los apartamentos vacíos.",
-   "at": 11.452,
-   "dur": 3.788,
-   "to": "toni",
+   "text": "Os equivocáis. Yo sé morse. Y empieza diciendo ese, o, ese.",
+   "at": 11.79,
+   "dur": 3.026,
+   "to": "paco",
    "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "toni"
+    "text": "¡SOS!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "mari"
+    "paco",
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues anoche le dejé una miga en el hombro y ni se inmutó.",
-   "at": 15.42,
-   "dur": 2.867,
-   "to": "pepe"
+   "text": "¿El farero pidiendo socorro? ¿Desde su propio faro?",
+   "at": 14.996,
+   "dur": 2.699,
+   "to": "mari"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana sopla el levante... y al señor se le vuela la cabeza.",
-   "at": 18.467,
-   "dur": 3.456
+   "text": "Esta noche las tres palomas se plantan en el muelle a descifrarlo entero.",
+   "at": 17.875,
+   "dur": 3.925
   },
   {
    "who": "mari",
    "mode": "shout",
-   "text": "¡¡SE LE HA CAÍDO LA CABEZA AL DEL TERCERO A!!",
-   "at": 22.253,
-   "dur": 2.13,
+   "text": "¡¡DICE: SOFRITO, ARROZ Y DOS VASOS DE CALDO!!",
+   "at": 22.13,
+   "dur": 2.211,
    "bubble": {
-    "text": "¡LA CABEZA!",
+    "text": "¡¿ARROZ?!",
     "over": "mari"
    },
    "react": [
-    "toni",
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Esperad... es un balón de playa. Con gafas de sol.",
-   "at": 24.563,
-   "dur": 2.779,
-   "to": "mari",
-   "bubble": {
-    "text": "¡UN BALÓN!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Era un espantapalomas. Vestido con la ropa vieja de Don Paco.",
-   "at": 27.522,
-   "dur": 3.581
+   "text": "No era un amor ni un rescate. Era la receta de la paella.",
+   "at": 24.521,
+   "dur": 3.072
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "O sea, que llevamos tres días contándole chismes a un muñeco.",
-   "at": 31.633,
-   "dur": 3.361,
+   "text": "Se la dicta a su suegra. Está pescando y no tiene cobertura.",
+   "at": 28.123,
+   "dur": 3.124,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Mirad, la suegra acaba de contestar con una linterna.",
+   "at": 31.427,
+   "dur": 2.862,
    "to": "mari"
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Pues es el que mejor me ha escuchado de todo el barrio.",
-   "at": 35.174,
-   "dur": 2.595
+   "text": "Dice: le falta sal. Y que la próxima, la hace ella.",
+   "at": 34.469,
+   "dur": 2.57
   }
  ],
  "outro": {
-  "text": "¿Qué teoría era la buena: castigado, novio o espía?",
-  "at": 38.149
+  "text": "¿Tú qué habrías descifrado: amor, contrabando o paella?",
+  "at": 37.419
  },
- "duration": 42.14
+ "duration": 41.62
 }
