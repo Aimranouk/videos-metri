@@ -1,32 +1,32 @@
 {
- "title": "«SE VENDE» en el chiringuito… y Curro LLORA 🏖️",
+ "title": "Cada noche falta un CALCETÍN del tendedero… siempre el IZQUIERDO 🧦",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
   "paco",
-  "pepe",
-  "toni"
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En pleno diciembre, alguien ha colgado un cartel en el chiringuito: SE VENDE.",
+   "text": "En el cuarto B, cada noche desaparece un calcetín del tendedero. Siempre el izquierdo.",
    "at": 0.35,
-   "dur": 3.882
+   "dur": 4.606
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Paco, Curro vende el chiringuito. Y está dentro llorando.",
-   "at": 4.762,
-   "dur": 2.892,
+   "text": "Paco, a la del cuarto B le roban calcetines. Van doce noches.",
+   "at": 5.486,
+   "dur": 3.413,
    "to": "paco",
    "bubble": {
-    "text": "¡SE VENDE!",
+    "text": "¡LADRÓN!",
     "over": "paco"
    },
    "react": [
@@ -36,102 +36,113 @@
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Pepe, Curro está arruinado. Este verano no vendió ni una caña.",
-   "at": 7.834,
-   "dur": 3.293,
-   "to": "pepe",
+   "text": "Es el del quinto. Lo he visto mirando el tendedero con prismáticos.",
+   "at": 9.079,
+   "dur": 3.535,
+   "to": "mari",
    "bubble": {
-    "text": "¡ARRUINADO!",
-    "over": "pepe"
+    "text": "¡EL DEL QUINTO!",
+    "over": "mari"
    },
    "react": [
-    "pepe"
+    "mari"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Arruinado no. Se lo jugó al mus. Y lo perdió.",
-   "at": 11.657,
-   "dur": 2.444,
-   "to": "toni",
-   "bubble": {
-    "text": "¡AL MUS!",
-    "over": "toni"
-   },
-   "react": [
-    "toni",
-    "paco"
-   ]
-  },
-  {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Al mus? ¿Contra quién? Si Curro no pierde nunca.",
-   "at": 14.281,
-   "dur": 2.325,
-   "to": "paco",
+   "text": "¿El del quinto? Si ese hombre no sale ni a por el pan.",
+   "at": 12.794,
+   "dur": 2.514,
+   "to": "lola",
    "bubble": {
-    "text": "¿CONTRA QUIÉN?",
-    "over": "paco"
+    "text": "¿ÉL?",
+    "over": "lola"
    }
   },
   {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡CONTRA SU SUEGRA!! ¡¡Y ELLA YA HA PEDIDO LA LLAVE!!",
-   "at": 16.936,
-   "dur": 2.548,
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Por eso. Se pasa el día en casa... coleccionando.",
+   "at": 15.837,
+   "dur": 2.585,
+   "to": "paco",
    "bubble": {
-    "text": "¡LA SUEGRA!",
-    "over": "pepe"
+    "text": "¡COLECCIONA!",
+    "over": "paco"
    },
    "react": [
-    "toni",
+    "paco",
+    "mari"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "shout",
+   "text": "¡¡TIENE UN CALCETÍN DE CADA VECINO DEL BLOQUE!! ¡¡HASTA DEL CURA!!",
+   "at": 18.752,
+   "dur": 2.862,
+   "bubble": {
+    "text": "¡DEL CURA!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Esa noche vigilan el tendedero. A las tres en punto, algo se mueve.",
+   "at": 21.794,
+   "dur": 3.925
+  },
+  {
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Paco... la sombra tiene plumas. Y una flor en la cabeza.",
+   "at": 26.25,
+   "dur": 2.728,
+   "to": "paco",
+   "bubble": {
+    "text": "¡PLUMAS!",
+    "over": "paco"
+   },
+   "react": [
     "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Los tres se asoman por el toldo. Curro abraza algo y le habla bajito.",
-   "at": 19.664,
-   "dur": 3.797
+   "text": "Mari vuela al canalón. Allí hay un nido enorme, hecho de calcetines izquierdos.",
+   "at": 29.157,
+   "dur": 4.245
   },
   {
    "who": "paco",
-   "mode": "whisper",
-   "text": "Es la nevera de los helados. La vende a ella, no al chiringuito.",
-   "at": 23.992,
-   "dur": 3.192,
-   "to": "toni"
+   "mode": "normal",
+   "text": "¡Mari! ¿Y por qué solo el izquierdo?",
+   "at": 33.583,
+   "dur": 1.748,
+   "to": "mari",
+   "bubble": {
+    "text": "¿POR QUÉ?",
+    "over": "mari"
+   }
   },
   {
-   "who": "narrador",
+   "who": "mari",
    "mode": "normal",
-   "text": "Treinta años juntos. Mañana le traen una nueva y la vieja se va.",
-   "at": 27.363,
-   "dur": 3.733
-  },
-  {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Qué drama. ¿Y quién se va a llevar una nevera tan vieja?",
-   "at": 31.277,
-   "dur": 2.773,
-   "to": "pepe"
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "La suegra. Dice que para el mus de los jueves, que da suerte.",
-   "at": 34.229,
-   "dur": 3.023
+   "text": "Porque el derecho pica. El del cura, en cambio, es una gloria.",
+   "at": 35.51,
+   "dur": 3.066
   }
  ],
  "outro": {
-  "text": "¿Tú también llorarías por una nevera?",
-  "at": 37.633
+  "text": "¿Quién crees que te roba a ti los calcetines?",
+  "at": 38.956
  },
- "duration": 40.88
+ "duration": 42.69
 }
