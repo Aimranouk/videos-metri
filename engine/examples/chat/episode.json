@@ -1,5 +1,5 @@
 {
- "title": "El becario llega cada día en un COCHE NEGRO… con chófer 🚘",
+ "title": "Alguien DESAFINA a propósito en el coro… y hoy lo han PILLADO 🎶",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,114 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 8:57. En contabilidad nadie trabaja. Están investigando al becario.",
+   "text": "Hoy, 23:58. En el coro del barrio hay un saboteador. Y alguien grabó el ensayo.",
    "at": 0.35,
-   "dur": 4.945
+   "dur": 5.331
   },
   {
-   "who": "Puri",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "¿Habéis visto cómo llega Íker? Coche negro y un señor le abre la puerta.",
-   "at": 6.025,
-   "dur": 3.883
+   "text": "Alguien desafina a propósito en mi solo. Siempre en el mismo agudo.",
+   "at": 6.411,
+   "dur": 3.954
   },
   {
-   "who": "Gonzalo",
+   "who": "Sonia",
    "mode": "normal",
-   "text": "Lleva tres semanas. Y el señor le da un táper y un beso en la frente.",
-   "at": 10.637,
-   "dur": 3.819
+   "text": "Yo lo he oído. Justo cuando dices «amor». Es un gallo de los gordos.",
+   "at": 11.095,
+   "dur": 3.577
   },
   {
-   "who": "Vane",
-   "mode": "normal",
-   "text": "He mirado la matrícula. El coche lleva licencia. Eso es de alquiler de lujo.",
-   "at": 15.186,
-   "dur": 3.891,
-   "react": [
-    "Puri"
-   ]
-  },
-  {
-   "who": "Puri",
+   "who": "Dani",
    "mode": "deleted",
-   "text": "Yo creo que es el hijo secreto del director general.",
-   "at": 19.807,
-   "dur": 2.88
+   "text": "Yo creo que es Julián, que lleva dos años queriendo el solo.",
+   "at": 15.402,
+   "dur": 3.043
   },
   {
-   "who": "Gonzalo",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Ayer preguntó cuánto cuesta la planta entera. Lo oí yo.",
-   "at": 23.417,
-   "dur": 3.349
-  },
-  {
-   "who": "Vane",
-   "mode": "shout",
-   "text": "¡¡QUE EL BECARIO VIENE A COMPRAR LA EMPRESA!!",
-   "at": 27.646,
-   "dur": 2.038,
+   "text": "Lo he visto, Dani. Y para que lo sepáis, he grabado el ensayo con el móvil.",
+   "at": 19.175,
+   "dur": 4.127,
    "react": [
-    "Puri",
-    "Gonzalo"
+    "Dani"
    ]
   },
   {
-   "who": "Íker",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Que estoy en el grupo, eh. Es mi abuelo. Taxista jubilado.",
-   "at": 30.415,
-   "dur": 2.865
+   "text": "Lo he escuchado diez veces. El gallo sale de la primera fila.",
+   "at": 24.032,
+   "dur": 3.613
   },
   {
-   "who": "Íker",
-   "mode": "normal",
-   "text": "No me deja coger el bus. Y lo de la planta era la de mi mesa. Un cactus.",
-   "at": 34.01,
-   "dur": 3.618
+   "who": "Sonia",
+   "mode": "shout",
+   "text": "¡¡EN LA PRIMERA FILA SOLO ESTÁ REMEDIOS!!",
+   "at": 28.525,
+   "dur": 2.129,
+   "react": [
+    "Dani",
+    "Julián"
+   ]
   },
   {
-   "who": "Puri",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "¿Y la licencia de lujo?",
-   "at": 38.358,
-   "dur": 1.344
+   "text": "Vale. Soy yo. Desafino adrede.",
+   "at": 31.384,
+   "dur": 1.906
   },
   {
-   "who": "Íker",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Es la del taxi. Y dice que mañana os sube a todos. Con taxímetro.",
-   "at": 40.432,
-   "dur": 3.382
+   "text": "Si lo canto bien, me ponen el solo en la boda de mi nieto. Y lloro seguro.",
+   "at": 34.02,
+   "dur": 4.149
+  },
+  {
+   "who": "Julián",
+   "mode": "normal",
+   "text": "Pues lo canto yo y asunto arreglado.",
+   "at": 38.898,
+   "dur": 2.378
+  },
+  {
+   "who": "Remedios",
+   "mode": "normal",
+   "text": "Ni hablar. Tú desafinas sin querer, que es peor.",
+   "at": 42.007,
+   "dur": 2.723
   }
  ],
  "outro": {
-  "text": "¿Te dejarías llevar por el abuelo de Íker? ¿Cuánto le darías de propina?",
-  "at": 44.194
+  "text": "¿Quién debería cantar el solo en la boda? ¿Remedios o Julián?",
+  "at": 45.11
  },
- "duration": 49.12,
- "group": "Planta 4 · Contabilidad 📊",
- "theme": "chicle",
+ "duration": 49.49,
+ "group": "Coro Voces del Barrio 🎶",
+ "theme": "menta",
  "members": [
   {
-   "name": "Puri",
-   "color": "#d94f8a",
+   "name": "Remedios",
+   "color": "#c2417a",
+   "voz": "abuela"
+  },
+  {
+   "name": "Julián",
+   "color": "#2f6fd0",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Sonia",
+   "color": "#14866a",
    "voz": "mujer"
   },
   {
-   "name": "Gonzalo",
-   "color": "#3a6fd8",
-   "voz": "hombre"
-  },
-  {
-   "name": "Vane",
-   "color": "#16956b",
-   "voz": "chica"
-  },
-  {
-   "name": "Íker",
-   "color": "#c46a12",
+   "name": "Dani",
+   "color": "#c06512",
    "voz": "chico"
   }
  ]
