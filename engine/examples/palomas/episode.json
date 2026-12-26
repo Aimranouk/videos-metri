@@ -1,138 +1,152 @@
 {
- "title": "Cada martes alguien compra el MISMO perro de porcelana 🐶",
+ "title": "El subastador se encierra cada noche en la CÁMARA… y habla 🐟",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "carmen",
-  "paco"
+  "mari",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "la-lonja",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada martes, en el mercadillo, se vende el mismo perro de porcelana. Y nadie sabe a quién.",
+   "text": "Nadie en la lonja sabía lo de Ginés, el subastador... hasta esta noche.",
    "at": 0.35,
-   "dur": 4.799
+   "dur": 3.648
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Carmen... Sagrario pone el perro en su puesto. Y a las nueve, vendido.",
-   "at": 5.679,
-   "dur": 3.325,
-   "to": "carmen",
+   "text": "Toni... Ginés se encierra cada noche en la cámara frigorífica. Solo.",
+   "at": 4.528,
+   "dur": 3.142,
+   "to": "toni",
    "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "carmen"
+    "text": "¡ENCERRADO!",
+    "over": "toni"
    },
    "react": [
-    "carmen"
+    "toni"
    ]
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Paco, siempre lo compra un señor con bufanda. Cincuenta euros, sin regatear.",
-   "at": 9.184,
-   "dur": 4.47,
-   "to": "paco",
-   "bubble": {
-    "text": "¡50 EUROS!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Cincuenta euros por un perro de porcelana... Eso es una contraseña.",
-   "at": 14.184,
-   "dur": 3.49,
-   "to": "lola",
+   "text": "Rosi, y desde dentro se le oye hablar. Bajito, muy romántico.",
+   "at": 8.2,
+   "dur": 3.217,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CONTRASEÑA!",
-    "over": "lola"
+    "text": "¡ROMÁNTICO!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Hoy le he seguido. Se ha metido en el callejón de los churros.",
-   "at": 17.854,
-   "dur": 2.742
+   "text": "¿Romántico con quién? Ahí dentro solo hay merluzas.",
+   "at": 11.597,
+   "dur": 2.669,
+   "to": "mari",
+   "bubble": {
+    "text": "¡MERLUZAS!",
+    "over": "mari"
+   }
   },
   {
-   "who": "carmen",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pues anoche dijo: «Esta va para ti, princesa del puerto».",
+   "at": 14.447,
+   "dur": 2.917
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Princesa del puerto... Ahí dentro hay una mujer escondida.",
+   "at": 17.894,
+   "dur": 2.913,
+   "to": "rosi",
+   "bubble": {
+    "text": "¡ESCONDIDA!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi",
+    "mari"
+   ]
+  },
+  {
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡QUE EL PERRO VA LLENO DE ORO Y SAGRARIO ES CONTRABANDISTA!!",
-   "at": 20.926,
-   "dur": 3.16,
+   "text": "¡¡QUE GINÉS TIENE UNA NOVIA SECRETA VIVIENDO ENTRE EL HIELO!!",
+   "at": 21.137,
+   "dur": 2.858,
    "bubble": {
-    "text": "¡ORO!",
-    "over": "carmen"
+    "text": "¡NOVIA SECRETA!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "paco"
+    "toni",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces el comprador se quita la bufanda. Es Julián, el marido de Sagrario.",
-   "at": 24.267,
-   "dur": 4.267
+   "text": "Entonces se abre la puerta. Ginés sale con unos cascos y un micrófono.",
+   "at": 24.175,
+   "dur": 4.075
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Ella lo vende porque odia el perro. Él lo compra porque lo adora.",
-   "at": 28.713,
-   "dur": 3.325,
-   "to": "carmen"
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Llevan un año así. Los cincuenta euros dan vueltas por la casa.",
-   "at": 32.218,
-   "dur": 3.417
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Qué bonito. Al menos el perro siempre vuelve a casa.",
-   "at": 35.816,
-   "dur": 2.716
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Este martes no. Julián llegó tarde... y lo compré yo.",
-   "at": 38.711,
-   "dur": 3.065,
+   "text": "Ginés es la voz de «Dedicatorias del mar», la radio de madrugada.",
+   "at": 28.429,
+   "dur": 3.188,
+   "to": "toni",
    "bubble": {
-    "text": "¡¿QUÉ?!",
-    "over": "carmen"
+    "text": "¡LA RADIO!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "paco"
+    "toni",
+    "rosi"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Graba en la cámara porque es lo único sin eco del puerto.",
+   "at": 31.797,
+   "dur": 2.97
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Qué vergüenza... La princesa del puerto soy yo. Le escribo cada noche.",
+   "at": 34.947,
+   "dur": 3.692,
+   "bubble": {
+    "text": "¡¿QUÉ?!",
+    "over": "rosi"
+   },
+   "react": [
+    "toni",
+    "mari"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú le devolverías el perro a Julián?",
-  "at": 42.156
+  "text": "¿Tú le mandarías una dedicatoria a Ginés?",
+  "at": 39.019
  },
- "duration": 45.4
+ "duration": 42.67
 }
