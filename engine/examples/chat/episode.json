@@ -1,5 +1,5 @@
 {
- "title": "30 TARTAS en el felpudo del 2ºD… y todas dicen «Perdóname» 🥧",
+ "title": "La maleta del monitor de aquagym… TINTINEA 🧳",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,120 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Medianoche. Alguien lleva un mes dejando tartas en el mismo felpudo.",
+   "text": "Hoy, siete y media de la mañana. Alguien escribe en el grupo de aquagym.",
    "at": 0.35,
-   "dur": 3.731
+   "dur": 3.776
   },
   {
-   "who": "Conchi",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Otra vez. Una tarta de manzana en la puerta del segundo D.",
-   "at": 4.811,
-   "dur": 3.415
+   "text": "Chicos, una cosa. ¿Os habéis fijado en la maleta del monitor?",
+   "at": 4.856,
+   "dur": 3.528
   },
   {
-   "who": "Nerea",
+   "who": "Dani",
    "mode": "normal",
-   "text": "¿Con nota otra vez?",
-   "at": 8.956,
-   "dur": 1.106
+   "text": "¿La de Marcial? Será para la toalla, Remedios.",
+   "at": 9.114,
+   "dur": 2.317
   },
   {
-   "who": "Conchi",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "«Perdóname. No volverá a pasar». Y ya van treinta tartas.",
-   "at": 10.792,
-   "dur": 3.204,
+   "text": "Una toalla no tintinea. Y esa maleta pesa más que él.",
+   "at": 12.161,
+   "dur": 3.388,
    "react": [
-    "Javi"
+    "Dani"
    ]
   },
   {
-   "who": "Javi",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "Treinta perdones... eso no es una tontería. Algo gordo ha hecho.",
-   "at": 14.726,
-   "dur": 3.541
+   "text": "Esto lo investigo yo. Mañana le sigo hasta el coche.",
+   "at": 16.28,
+   "dur": 2.859
   },
   {
-   "who": "Nerea",
+   "who": "Lourdes",
    "mode": "normal",
-   "text": "He comparado la letra con los carteles del portal. Es la misma.",
-   "at": 18.998,
-   "dur": 3.195
+   "text": "Informe: ha abierto el maletero. Hay otra maleta. Y otra más.",
+   "at": 19.868,
+   "dur": 3.261
   },
   {
-   "who": "Javi",
-   "mode": "normal",
-   "text": "¿La de los carteles? ¡Esos los escribe el presidente!",
-   "at": 22.922,
-   "dur": 2.852
-  },
-  {
-   "who": "Conchi",
-   "mode": "shout",
-   "text": "¡¡UN MES PIDIENDO PERDÓN Y ES EL PRESIDENTE!!",
-   "at": 26.654,
-   "dur": 2.512,
-   "react": [
-    "Nerea",
-    "Javi"
-   ]
-  },
-  {
-   "who": "Conchi",
+   "who": "Remedios",
    "mode": "deleted",
-   "text": "Yo sabía que la derrama del ascensor olía raro.",
-   "at": 29.896,
-   "dur": 2.871
+   "text": "Yo creo que tiene una doble vida en otro gimnasio.",
+   "at": 23.859,
+   "dur": 3.024
   },
   {
-   "who": "Nerea",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Acabo de hablar con él. Las tartas no son para el segundo D.",
-   "at": 33.497,
-   "dur": 3.144
+   "text": "La acaba de abrir. Está llena de cosas de colores.",
+   "at": 27.612,
+   "dur": 2.58
   },
   {
-   "who": "Nerea",
-   "mode": "normal",
-   "text": "Son para ti, Conchi. Te rompió la maceta y se equivoca de puerta.",
-   "at": 37.371,
-   "dur": 3.316,
+   "who": "Lourdes",
+   "mode": "shout",
+   "text": "¡¡Son NUESTROS GORROS de piscina!! ¡Hay cientos!",
+   "at": 31.072,
+   "dur": 2.325,
    "react": [
-    "Conchi"
+    "Remedios",
+    "Dani"
    ]
   },
   {
-   "who": "Conchi",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Pues que no lo sepa. Que rompa otra... pero que acierte la puerta.",
-   "at": 41.417,
-   "dur": 3.684
+   "text": "Y en la tienda del gimnasio pone: gorros, ocho euros.",
+   "at": 34.128,
+   "dur": 2.763
+  },
+  {
+   "who": "Remedios",
+   "mode": "normal",
+   "text": "O sea, que los que perdemos... nos los vuelve a vender.",
+   "at": 37.621,
+   "dur": 2.806
+  },
+  {
+   "who": "Lourdes",
+   "mode": "normal",
+   "text": "Pues yo le he comprado el mío tres veces. Y encima le di propina.",
+   "at": 41.157,
+   "dur": 3.432
   }
  ],
  "outro": {
-  "text": "¿Tú le perdonarías la maceta por treinta tartas?",
-  "at": 45.481
+  "text": "¿Cuántas veces te habrían vendido tu gorro a ti?",
+  "at": 44.969
  },
- "duration": 49.43,
- "group": "Escalera B · Calle Olmo 🫒",
- "theme": "menta",
+ "duration": 48.77,
+ "group": "Aquagym Martes y Jueves 🏊",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Conchi",
-   "color": "#d9480f",
+   "name": "Remedios",
+   "color": "#c2255c",
    "voz": "abuela"
   },
   {
-   "name": "Javi",
-   "color": "#1971c2",
-   "voz": "hombre"
+   "name": "Dani",
+   "color": "#2b8a3e",
+   "voz": "chico"
   },
   {
-   "name": "Nerea",
-   "color": "#ae3ec9",
-   "voz": "chica"
+   "name": "Lourdes",
+   "color": "#5f3dc4",
+   "voz": "mujer"
   }
  ]
 }
