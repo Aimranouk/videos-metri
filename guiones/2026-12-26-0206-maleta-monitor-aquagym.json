@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La maleta del monitor de aquagym… TINTINEA 🧳",
+  "group": "Aquagym Martes y Jueves 🏊",
+  "theme": "cielo",
+  "members": [
+    {"name": "Remedios", "color": "#c2255c", "voz": "abuela"},
+    {"name": "Dani", "color": "#2b8a3e", "voz": "chico"},
+    {"name": "Lourdes", "color": "#5f3dc4", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, siete y media de la mañana. Alguien escribe en el grupo de aquagym."},
+    {"who": "Remedios", "text": "Chicos, una cosa. ¿Os habéis fijado en la maleta del monitor?"},
+    {"who": "Dani", "text": "¿La de Marcial? Será para la toalla, Remedios."},
+    {"who": "Remedios", "text": "Una toalla no tintinea. Y esa maleta pesa más que él.", "react": ["Dani"]},
+    {"who": "Lourdes", "text": "Esto lo investigo yo. Mañana le sigo hasta el coche."},
+    {"who": "Lourdes", "text": "Informe: ha abierto el maletero. Hay otra maleta. Y otra más."},
+    {"who": "Remedios", "mode": "deleted", "text": "Yo creo que tiene una doble vida en otro gimnasio."},
+    {"who": "Dani", "text": "La acaba de abrir. Está llena de cosas de colores."},
+    {"who": "Lourdes", "mode": "shout", "text": "¡¡Son NUESTROS GORROS de piscina!! ¡Hay cientos!", "react": ["Remedios", "Dani"]},
+    {"who": "Dani", "text": "Y en la tienda del gimnasio pone: gorros, ocho euros."},
+    {"who": "Remedios", "text": "O sea, que los que perdemos... nos los vuelve a vender."},
+    {"who": "Lourdes", "text": "Pues yo le he comprado el mío tres veces. Y encima le di propina."}
+  ],
+  "outro": "¿Cuántas veces te habrían vendido tu gorro a ti?"
+}
