@@ -1,167 +1,122 @@
 {
- "title": "El gruista le canta BOLEROS a un contenedor cada noche 🎶",
+ "title": "La veleta de la torre SIEMPRE apunta a casa de la viuda 🧭",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "lola",
-  "rosi"
+  "paco",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "las-torres",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el puerto ya nadie habla de otra cosa: el contenedor rojo.",
+   "text": "Nadie en el casco antiguo sabía por qué la veleta no se movía. Hasta hoy.",
    "at": 0.35,
-   "dur": 3.431
+   "dur": 3.958
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Lola... Braulio, el gruista, le canta boleros a un contenedor. Cada noche.",
-   "at": 4.311,
-   "dur": 3.795,
-   "to": "lola",
+   "text": "Mari... la veleta lleva un mes apuntando a casa de Consuelo, la viuda.",
+   "at": 4.838,
+   "dur": 3.489,
+   "to": "mari",
    "bubble": {
-    "text": "¡BOLEROS!",
-    "over": "lola"
+    "text": "¿UN MES?",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Pepe, eso es cosa de Benito, el herrero. La arregló él en verano.",
+   "at": 8.508,
+   "dur": 3.175,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡BENITO!",
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Rosi, dice Toni que Braulio tiene a alguien escondido ahí dentro.",
-   "at": 8.636,
-   "dur": 3.318,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡ESCONDIDO!",
-    "over": "rosi"
-   },
+   "text": "Y la soldó mirando a su balcón. Para verla cada vez que sube.",
+   "at": 12.213,
+   "dur": 3.486,
    "react": [
-    "rosi"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues yo le vi meter un ramo por la rendija.",
-   "at": 12.134,
-   "dur": 2.358,
-   "to": "toni",
-   "bubble": {
-    "text": "¡UN RAMO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni",
-    "lola"
-   ]
+   "text": "Dicen que Consuelo le baja magdalenas. Calentitas. Todos los jueves.",
+   "at": 15.879,
+   "dur": 3.654
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Y anoche, os lo juro, el contenedor le contestó cantando.",
-   "at": 14.672,
-   "dur": 3.15,
-   "bubble": {
-    "text": "¡CANTA!",
-    "over": "toni"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "lola",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡Que Braulio tiene un romance con una del barco de Noruega!!",
-   "at": 18.152,
-   "dur": 2.76,
+   "text": "¡¡QUE BENITO YA DUERME EN CASA DE CONSUELO Y SALE POR LA CHIMENEA!!",
+   "at": 19.864,
+   "dur": 3.163,
    "bubble": {
-    "text": "¡ROMANCE!",
-    "over": "lola"
+    "text": "¡JUNTOS!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, Braulio abrió por fin el contenedor.",
-   "at": 21.092,
-   "dur": 2.789
+   "text": "Esta tarde Benito sube a engrasarla. Tira fuerte... y la veleta no gira.",
+   "at": 23.207,
+   "dur": 4.053
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Dentro había cuarenta canarios de una pajarería que cerró.",
-   "at": 24.411,
-   "dur": 3.022,
-   "to": "lola",
-   "bubble": {
-    "text": "¡CANARIOS!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "toni"
-   ]
-  },
-  {
-   "who": "toni",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Los cuida él solo. Y les canta para que no se pongan tristes.",
-   "at": 27.613,
-   "dur": 3.311,
-   "bubble": {
-    "text": "¡AY!",
-    "over": "toni"
-   },
-   "react": [
-    "lola"
-   ]
+   "text": "Dentro de la flecha hay un nido. Hecho con ramitas y un calcetín.",
+   "at": 27.44,
+   "dur": 3.669
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Y el ramo? Era alpiste, ¿verdad?",
-   "at": 31.104,
-   "dur": 1.81,
-   "to": "toni",
-   "bubble": {
-    "text": "¡ALPISTE!",
-    "over": "toni"
-   }
+   "text": "Vale, es mío. Lo hice yo. Ahí no me molesta el viento.",
+   "at": 31.289,
+   "dur": 3.058,
+   "to": "paco"
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Vale, pero yo ya he dicho en la lonja que se casa el sábado.",
-   "at": 33.094,
-   "dur": 2.896,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡UPS!",
-    "over": "rosi"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
+   "text": "¿Y por qué justo mirando a casa de Consuelo?",
+   "at": 34.527,
+   "dur": 2.287
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Porque desde ahí se le ve la tele. A las seis echan la novela.",
+   "at": 36.994,
+   "dur": 3.325
   }
  ],
  "outro": {
-  "text": "¿Qué creías tú que había dentro del contenedor?",
-  "at": 36.37
+  "text": "¿Tú también espiarías la novela de la vecina?",
+  "at": 40.699
  },
- "duration": 40.07
+ "duration": 44.33
 }
