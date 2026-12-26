@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Llega una carta al buzón del 15 cada tarde… SIN SELLO ✉️",
+  "mood": "atardecer",
+  "barrio": "la-urba",
+  "cast": ["lola", "carmen", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En la urba, el buzón del quince recibe una carta cada tarde. Sin sello."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen, son cartas de amor. Un admirador secreto, te lo digo yo.", "bubble": "¡AMOR!", "react": ["carmen"]},
+    {"who": "carmen", "to": "rosi", "text": "Qué va, Rosi. Sin sello y sin remite es chantaje. De película.", "bubble": "¡CHANTAJE!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "Pues yo he visto al del quince leerlas. Primero llora y luego sonríe.", "bubble": "¡LLORA!", "react": ["lola", "carmen"]},
+    {"who": "lola", "to": "rosi", "text": "Eso es doble vida. Tiene otra familia en la urba de al lado.", "bubble": "¡DOBLE VIDA!", "react": ["carmen"]},
+    {"who": "narrador", "text": "Esta tarde, las tres se esconden en la valla para ver quién las trae."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡LAS METE ÉL MISMO!! ¡¡EN BATA Y CON GORRA DE CARTERO!!", "bubble": "¡¿ÉL?!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Don Ramiro fue cartero cuarenta años. Desde que se jubiló, se escribe él solo."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Dice que si un día no reparte nada, no sabe qué hacer con las manos."},
+    {"who": "lola", "to": "rosi", "text": "Qué tierno. Oye, Rosi, ¿y eso que llevas en el pico?"},
+    {"who": "rosi", "text": "Una carta para mí. Pone: paloma, deja de mirar mi buzón."}
+  ],
+  "outro": "¿Tú qué pensabas: amor, chantaje o doble vida?"
+}
