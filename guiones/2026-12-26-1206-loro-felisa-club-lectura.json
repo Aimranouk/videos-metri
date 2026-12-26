@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "El loro de Felisa grita el FINAL de cada libro… antes de leerlo 🦜",
+  "group": "Club de Lectura Los Tilos 📚",
+  "theme": "noche",
+  "members": [
+    {"name": "Felisa", "color": "#8e44c9", "voz": "abuela"},
+    {"name": "Quique", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Begoña", "color": "#e0457a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Miércoles, once y doce. El club de lectura tiene un problema con plumas."},
+    {"who": "Begoña", "text": "Otra vez. El loro de Felisa me ha gritado quién era el asesino."},
+    {"who": "Quique", "text": "A mí ayer: «¡El mayordomo era su padre!». Iba por la página diez."},
+    {"who": "Felisa", "text": "Yo no le cuento nada. Lo juro por mis gafas de cerca."},
+    {"who": "Quique", "text": "Pues esto es una investigación. Pista uno: solo destripa los libros de Begoña.", "react": ["Felisa"]},
+    {"who": "Begoña", "mode": "deleted", "text": "Vale. Leo el final primero y se lo comento por el balcón."},
+    {"who": "Felisa", "text": "Begoña, hija, que se lee aunque lo borres."},
+    {"who": "Quique", "mode": "shout", "text": "¡¿LE CUENTAS LOS FINALES AL LORO?!", "react": ["Begoña", "Felisa"]},
+    {"who": "Begoña", "text": "¡Algo tendré que comentar! Vosotros vais lentísimos."},
+    {"who": "Felisa", "text": "Tranquilos, que no ha sido ella. El loro ya va por el libro del mes que viene."},
+    {"who": "Felisa", "text": "Lo está leyendo él solo. Y dice que el final es malísimo."}
+  ],
+  "outro": "¿Tú también lees el final primero?"
+}
