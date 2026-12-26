@@ -1,47 +1,32 @@
 {
- "title": "Un camión de mudanzas se lleva al MARIDO… sentado en el sofá 🛋️",
+ "title": "Un señor en el balcón del 3ºA… lleva TRES DÍAS sin moverse 🧍",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "mari",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las seis paró un camión de mudanzas en la calle Mayor... y nadie se iba.",
+   "text": "Hay un señor en el balcón del tercero A. Lleva tres días sin moverse.",
    "at": 0.35,
-   "dur": 3.755
+   "dur": 3.731
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... están sacando los muebles de Doña Fermina, la del segundo.",
-   "at": 4.635,
-   "dur": 3.44,
-   "to": "lola",
-   "bubble": {
-    "text": "¡LOS MUEBLES!",
-    "over": "lola"
-   },
-   "react": [
-    "lola"
-   ]
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Mari, Fermina se va de casa. ¡Deja al marido a los ochenta!",
-   "at": 8.254,
-   "dur": 3.172,
+   "text": "Mari, es el marido de Doña Reme. Lo ha dejado castigado fuera.",
+   "at": 4.611,
+   "dur": 3.34,
    "to": "mari",
    "bubble": {
-    "text": "¡LO DEJA!",
+    "text": "¡CASTIGADO!",
     "over": "mari"
    },
    "react": [
@@ -50,114 +35,106 @@
   },
   {
    "who": "mari",
-   "mode": "whisper",
-   "text": "Me han dicho que se fuga con el conductor del camión.",
-   "at": 11.956,
-   "dur": 2.529,
-   "to": "paco",
+   "mode": "normal",
+   "text": "Qué va. Es un novio nuevo, Pepe. Mira qué camisa de flores.",
+   "at": 8.131,
+   "dur": 2.791,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "paco"
+    "text": "¡NOVIO!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Algo hay: le ha dado una tortilla envuelta en papel de plata.",
-   "at": 14.665,
-   "dur": 3.171,
-   "to": "mari",
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Ni marido ni novio. Es un espía. Vigila los apartamentos vacíos.",
+   "at": 11.452,
+   "dur": 3.788,
+   "to": "toni",
    "bubble": {
-    "text": "¡TORTILLA!",
-    "over": "mari"
+    "text": "¡ESPÍA!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni",
+    "mari"
    ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Pues anoche le dejé una miga en el hombro y ni se inmutó.",
+   "at": 15.42,
+   "dur": 2.867,
+   "to": "pepe"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces sacan el sofá... con Don Ramiro sentado encima, viendo la tele.",
-   "at": 18.016,
-   "dur": 4.031
+   "text": "Esta mañana sopla el levante... y al señor se le vuela la cabeza.",
+   "at": 18.467,
+   "dur": 3.456
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡SE LLEVAN AL MARIDO CON EL SOFÁ PUESTO!!",
-   "at": 22.377,
-   "dur": 1.971,
+   "text": "¡¡SE LE HA CAÍDO LA CABEZA AL DEL TERCERO A!!",
+   "at": 22.253,
+   "dur": 2.13,
    "bubble": {
-    "text": "¡CON SOFÁ!",
-    "over": "lola"
+    "text": "¡LA CABEZA!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "mari"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Esperad... el camión no arranca. Están cruzando la calle con todo.",
-   "at": 24.528,
-   "dur": 3.284,
-   "to": "lola",
+   "text": "Esperad... es un balón de playa. Con gafas de sol.",
+   "at": 24.563,
+   "dur": 2.779,
+   "to": "mari",
    "bubble": {
-    "text": "¡CRUZAN!",
-    "over": "lola"
+    "text": "¡UN BALÓN!",
+    "over": "mari"
    },
    "react": [
-    "paco"
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Se mudan al edificio de enfrente. Al balcón justo debajo de nuestro cable.",
-   "at": 27.992,
-   "dur": 4.053
+   "text": "Era un espantapalomas. Vestido con la ropa vieja de Don Paco.",
+   "at": 27.522,
+   "dur": 3.581
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Y Fermina acaba de colgar un cartel: prohibido palomas.",
-   "at": 32.575,
-   "dur": 3.01,
-   "to": "lola",
-   "bubble": {
-    "text": "¡PROHIBIDO!",
-    "over": "lola"
-   },
-   "react": [
-    "lola",
-    "mari"
-   ]
+   "text": "O sea, que llevamos tres días contándole chismes a un muñeco.",
+   "at": 31.633,
+   "dur": 3.361,
+   "to": "mari"
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Pues yo ya le he contado a medio barrio que se fugaba.",
-   "at": 35.765,
-   "dur": 2.717,
-   "bubble": {
-    "text": "¡MEDIO BARRIO!",
-    "over": "mari"
-   },
-   "react": [
-    "paco",
-    "lola"
-   ]
+   "text": "Pues es el que mejor me ha escuchado de todo el barrio.",
+   "at": 35.174,
+   "dur": 2.595
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías dicho que se fugaba?",
-  "at": 38.862
+  "text": "¿Qué teoría era la buena: castigado, novio o espía?",
+  "at": 38.149
  },
- "duration": 42.43
+ "duration": 42.14
 }
