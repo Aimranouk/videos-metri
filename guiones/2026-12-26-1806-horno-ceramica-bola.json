@@ -1,0 +1,28 @@
+{
+  "format": "chat",
+  "title": "La profe de cerámica: «Ha pasado algo HORRIBLE en el horno» 🏺",
+  "group": "Cerámica Jueves 🏺",
+  "theme": "cielo",
+  "members": [
+    {"name": "Amparo", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Merche", "color": "#7048e8", "voz": "mujer"},
+    {"name": "Lucas", "color": "#0b7285", "voz": "chico"},
+    {"name": "Tere", "color": "#d6336c", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 22:03. La profesora de cerámica manda un mensaje que hiela el grupo."},
+    {"who": "Amparo", "text": "Mañana no vengáis. Ha pasado algo HORRIBLE en el horno."},
+    {"who": "Merche", "text": "¿Horrible cómo? Amparo, no nos asustes, por favor."},
+    {"who": "Lucas", "text": "Mi vecino dice que esta tarde salía humo negro del taller.", "react": ["Merche"]},
+    {"who": "Tere", "text": "Y que Amparo lloraba en la puerta abrazada a un extintor."},
+    {"who": "Merche", "text": "Ay, que se le ha quemado el taller y lo pierde todo."},
+    {"who": "Lucas", "mode": "shout", "text": "¡¡Que dicen que había ALGUIEN dentro del horno!!", "react": ["Tere", "Merche"]},
+    {"who": "Amparo", "text": "¿Alguien? ¡Que no! Que se han pegado todas vuestras piezas."},
+    {"who": "Amparo", "text": "Las tazas, los ceniceros, el gato de Lucas… Una bola de un metro."},
+    {"who": "Tere", "text": "¿Y eso es lo horrible, Amparo?"},
+    {"who": "Amparo", "mode": "deleted", "text": "Lo horrible es que esta tarde la he vendido como arte moderno."},
+    {"who": "Merche", "text": "¡Amparo! Que lo hemos leído todos.", "react": ["Lucas"]},
+    {"who": "Amparo", "text": "Por mil doscientos euros. Mañana venid pronto, que hacemos otra."}
+  ],
+  "outro": "¿Tú le habrías pedido tu parte a Amparo?"
+}
