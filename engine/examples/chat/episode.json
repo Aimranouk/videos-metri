@@ -1,5 +1,5 @@
 {
- "title": "Aparece un VESTIDO DE NOVIA en el taller de costura… ¿de quién es? 👰",
+ "title": "El becario llega cada día en un COCHE NEGRO… con chófer 🚘",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 19:52. Alguien manda al grupo de costura una foto que lo cambia todo.",
+   "text": "Hoy, 8:57. En contabilidad nadie trabaja. Están investigando al becario.",
    "at": 0.35,
-   "dur": 5.02
+   "dur": 4.945
   },
   {
-   "who": "Nieves",
+   "who": "Puri",
    "mode": "normal",
-   "text": "¿De quién es el vestido de novia colgado en el taller? Con cola y todo.",
-   "at": 6.1,
-   "dur": 3.456
+   "text": "¿Habéis visto cómo llega Íker? Coche negro y un señor le abre la puerta.",
+   "at": 6.025,
+   "dur": 3.883
   },
   {
-   "who": "Loli",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Lo cose Fina a escondidas. La he visto quedarse hasta las once.",
-   "at": 10.286,
-   "dur": 3.315
+   "text": "Lleva tres semanas. Y el señor le da un táper y un beso en la frente.",
+   "at": 10.637,
+   "dur": 3.819
   },
   {
-   "who": "Adri",
+   "who": "Vane",
    "mode": "normal",
-   "text": "Y ha comprado seis metros de tul. Seis. Eso es boda grande.",
-   "at": 14.331,
-   "dur": 3.112,
+   "text": "He mirado la matrícula. El coche lleva licencia. Eso es de alquiler de lujo.",
+   "at": 15.186,
+   "dur": 3.891,
    "react": [
-    "Nieves"
+    "Puri"
    ]
   },
   {
-   "who": "Nieves",
-   "mode": "normal",
-   "text": "El viernes la vi en la mercería con un señor muy elegante.",
-   "at": 18.173,
-   "dur": 3.072
-  },
-  {
-   "who": "Loli",
+   "who": "Puri",
    "mode": "deleted",
-   "text": "Seguro que es su segunda boda. La primera duró dos semanas.",
-   "at": 21.975,
-   "dur": 3.198
+   "text": "Yo creo que es el hijo secreto del director general.",
+   "at": 19.807,
+   "dur": 2.88
   },
   {
-   "who": "Adri",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Un señor con bastón que le sujetaba los alfileres. Qué romántico.",
-   "at": 25.903,
-   "dur": 3.533
+   "text": "Ayer preguntó cuánto cuesta la planta entera. Lo oí yo.",
+   "at": 23.417,
+   "dur": 3.349
   },
   {
-   "who": "Nieves",
+   "who": "Vane",
    "mode": "shout",
-   "text": "¡¡QUE FINA SE CASA Y NO NOS HA INVITADO!!",
-   "at": 30.317,
-   "dur": 2.153,
+   "text": "¡¡QUE EL BECARIO VIENE A COMPRAR LA EMPRESA!!",
+   "at": 27.646,
+   "dur": 2.038,
    "react": [
-    "Loli",
-    "Adri"
+    "Puri",
+    "Gonzalo"
    ]
   },
   {
-   "who": "Fina",
+   "who": "Íker",
    "mode": "normal",
-   "text": "¿Casarme yo? Ni loca. Ese señor es mi hermano Tomás.",
-   "at": 33.2,
-   "dur": 3.184
+   "text": "Que estoy en el grupo, eh. Es mi abuelo. Taxista jubilado.",
+   "at": 30.415,
+   "dur": 2.865
   },
   {
-   "who": "Fina",
+   "who": "Íker",
    "mode": "normal",
-   "text": "El vestido es para Canela, mi perra. Se casa el sábado con el perro de Tomás.",
-   "at": 37.113,
-   "dur": 4.411
+   "text": "No me deja coger el bus. Y lo de la planta era la de mi mesa. Un cactus.",
+   "at": 34.01,
+   "dur": 3.618
   },
   {
-   "who": "Adri",
+   "who": "Puri",
    "mode": "normal",
-   "text": "¿Una boda de perros? ¿Con seis metros de tul?",
-   "at": 42.255,
-   "dur": 2.219
+   "text": "¿Y la licencia de lujo?",
+   "at": 38.358,
+   "dur": 1.344
   },
   {
-   "who": "Fina",
+   "who": "Íker",
    "mode": "normal",
-   "text": "Estáis todos invitados. La lista de bodas está en la tienda de piensos.",
-   "at": 45.204,
-   "dur": 4.258
+   "text": "Es la del taxi. Y dice que mañana os sube a todos. Con taxímetro.",
+   "at": 40.432,
+   "dur": 3.382
   }
  ],
  "outro": {
-  "text": "¿Irías a la boda de Canela? ¿Qué le regalarías?",
-  "at": 49.842
+  "text": "¿Te dejarías llevar por el abuelo de Íker? ¿Cuánto le darías de propina?",
+  "at": 44.194
  },
- "duration": 53.45,
- "group": "Costura y Café 🧵",
- "theme": "noche",
+ "duration": 49.12,
+ "group": "Planta 4 · Contabilidad 📊",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Nieves",
-   "color": "#e0457a",
+   "name": "Puri",
+   "color": "#d94f8a",
    "voz": "mujer"
   },
   {
-   "name": "Adri",
-   "color": "#2d7be0",
-   "voz": "chico"
+   "name": "Gonzalo",
+   "color": "#3a6fd8",
+   "voz": "hombre"
   },
   {
-   "name": "Loli",
-   "color": "#1f8f6a",
+   "name": "Vane",
+   "color": "#16956b",
    "voz": "chica"
   },
   {
-   "name": "Fina",
-   "color": "#b5651d",
-   "voz": "abuela"
+   "name": "Íker",
+   "color": "#c46a12",
+   "voz": "chico"
   }
  ]
 }
