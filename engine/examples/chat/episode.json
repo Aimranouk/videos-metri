@@ -1,5 +1,5 @@
 {
- "title": "Le dejan CALABAZAS a Herminio cada noche… «al más guapo» 🎃",
+ "title": "El abuelo tiene 300 CHATS… y todos le piden «lo mío» 📱",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, nueve de la noche. En el grupo del huerto, alguien abre una votación.",
+   "text": "Sábado, diez de la mañana. El grupo de la familia está que arde.",
    "at": 0.35,
-   "dur": 3.776
+   "dur": 3.371
   },
   {
-   "who": "Puri",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "Votación urgente: ¿quién le deja CALABAZAS a Herminio cada noche?",
-   "at": 4.856,
-   "dur": 3.974
-  },
-  {
-   "who": "Jaime",
-   "mode": "normal",
-   "text": "¿Calabazas? Si Herminio no planta ni perejil.",
-   "at": 9.56,
-   "dur": 2.379
-  },
-  {
-   "who": "Puri",
-   "mode": "normal",
-   "text": "Pues tiene siete. Gigantes. Con una nota: «Para el más guapo».",
-   "at": 12.67,
-   "dur": 3.404,
-   "react": [
-    "Jaime"
-   ]
-  },
-  {
-   "who": "Sole",
-   "mode": "normal",
-   "text": "Yo voto a la viuda de la parcela doce. Le mira mucho los tomates.",
-   "at": 16.804,
-   "dur": 3.477
-  },
-  {
-   "who": "Jaime",
-   "mode": "normal",
-   "text": "Yo voto a Sole. Cada vez que pasa Herminio, se peina.",
-   "at": 21.011,
-   "dur": 2.888
-  },
-  {
-   "who": "Sole",
-   "mode": "deleted",
-   "text": "Bueno, guapo es. Eso no lo niego.",
-   "at": 24.63,
-   "dur": 1.893
-  },
-  {
-   "who": "Puri",
-   "mode": "normal",
-   "text": "Callad, que lo tengo delante. Está cogiendo una... y le quita una pegatina.",
-   "at": 27.253,
-   "dur": 4.273
-  },
-  {
-   "who": "Jaime",
-   "mode": "shout",
-   "text": "¡¡Son del SÚPER!! ¡Las compra ÉL!",
-   "at": 32.406,
-   "dur": 2.123,
-   "react": [
-    "Puri",
-    "Sole"
-   ]
-  },
-  {
-   "who": "Sole",
-   "mode": "normal",
-   "text": "El sábado es el concurso de la calabaza más grande del barrio.",
-   "at": 35.258,
+   "text": "Alerta. Papá se ha comprado un móvil y no lo suelta ni para comer.",
+   "at": 4.451,
    "dur": 3.392
   },
   {
-   "who": "Puri",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Y la nota se la escribe él solito. Para darse ánimos.",
-   "at": 39.38,
-   "dur": 3.076
+   "text": "Normal, tía. El abuelo descubriendo internet a los ochenta.",
+   "at": 8.573,
+   "dur": 3.14
   },
   {
-   "who": "Sole",
+   "who": "Marisa",
    "mode": "normal",
-   "text": "Pues tramposo será. Pero la nota tenía razón: guapo es.",
-   "at": 43.187,
-   "dur": 3.156
+   "text": "Iker, le he visto la pantalla. Tiene trescientas conversaciones abiertas.",
+   "at": 12.443,
+   "dur": 3.947
+  },
+  {
+   "who": "Rocío",
+   "mode": "shout",
+   "text": "¡¿Trescientas?! ¡Si a mí me contesta con un pulgar!",
+   "at": 17.269,
+   "dur": 2.282,
+   "react": [
+    "Iker"
+   ]
+  },
+  {
+   "who": "Marisa",
+   "mode": "normal",
+   "text": "Y todas le escriben lo mismo: Ramón, ¿cuándo me das lo mío?",
+   "at": 20.282,
+   "dur": 3.028
+  },
+  {
+   "who": "Iker",
+   "mode": "deleted",
+   "text": "Yo creo que el abuelo tiene una doble vida.",
+   "at": 24.04,
+   "dur": 2.315
+  },
+  {
+   "who": "Rocío",
+   "mode": "normal",
+   "text": "Cada tarde sale con una nevera portátil. Y vuelve sin ella.",
+   "at": 27.085,
+   "dur": 3.17
+  },
+  {
+   "who": "Iker",
+   "mode": "normal",
+   "text": "Lo he buscado. El abuelo tiene una página: Croquetas Ramón.",
+   "at": 30.985,
+   "dur": 3.269
+  },
+  {
+   "who": "Marisa",
+   "mode": "normal",
+   "text": "¿Croquetas? ¡Si tu abuelo no sabe ni freír un huevo!",
+   "at": 34.984,
+   "dur": 2.624
+  },
+  {
+   "who": "Rocío",
+   "mode": "normal",
+   "text": "Acabo de llamar a la abuela. Las fríe ella desde las seis. El negocio es suyo.",
+   "at": 38.338,
+   "dur": 3.89
+  },
+  {
+   "who": "Marisa",
+   "mode": "normal",
+   "text": "¿Y al abuelo cuánto le paga?",
+   "at": 42.958,
+   "dur": 1.536
+  },
+  {
+   "who": "Rocío",
+   "mode": "normal",
+   "text": "En croquetas. Las que se le rompen.",
+   "at": 45.224,
+   "dur": 1.822
   }
  ],
  "outro": {
-  "text": "¿Le darías el premio a Herminio?",
-  "at": 46.723
+  "text": "¿Tú le comprarías croquetas a la abuela?",
+  "at": 47.426
  },
- "duration": 49.67,
- "group": "Huerto Urbano Los Almendros 🥕",
- "theme": "noche",
+ "duration": 50.82,
+ "group": "Familia Ortega 🍳",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Puri",
-   "color": "#d9480f",
-   "voz": "abuela"
+   "name": "Marisa",
+   "color": "#e0457a",
+   "voz": "mujer"
   },
   {
-   "name": "Jaime",
-   "color": "#1971c2",
+   "name": "Iker",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Sole",
-   "color": "#9c36b5",
-   "voz": "mujer"
+   "name": "Rocío",
+   "color": "#1f8f6a",
+   "voz": "chica"
   }
  ]
 }
