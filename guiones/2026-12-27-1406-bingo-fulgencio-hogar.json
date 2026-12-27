@@ -1,0 +1,24 @@
+{
+  "format": "chat",
+  "title": "Fulgencio gana el BINGO ocho jueves seguidos… ¿trampa? 🎱",
+  "group": "Hogar del Jubilado 🃏",
+  "theme": "chicle",
+  "members": [
+    {"name": "Paulino", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Yoli", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Concha", "color": "#e0457a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, 19:12. En el Hogar del Jubilado huele a trampa."},
+    {"who": "Paulino", "text": "Fulgencio ha cantado bingo otra vez. Ocho jueves seguidos."},
+    {"who": "Yoli", "text": "Eso no es suerte, Paulino. Eso es un sistema."},
+    {"who": "Paulino", "text": "Lleva los cartones marcados con lápiz. Lo he visto yo."},
+    {"who": "Yoli", "text": "Y siempre se sienta al lado de quien canta los números.", "react": ["Paulino"]},
+    {"who": "Paulino", "mode": "deleted", "text": "Seguro que le guiña el ojo y le cambia las bolas."},
+    {"who": "Yoli", "text": "Pues el jueves le pillamos. Yo traigo la lupa de mi madre."},
+    {"who": "Paulino", "mode": "shout", "text": "¡¿Pero quién narices canta los números?!"},
+    {"who": "Concha", "text": "Yo. Desde hace ocho jueves.", "react": ["Paulino", "Yoli"]},
+    {"who": "Concha", "text": "Y no es trampa. Es que así me invita al café."}
+  ],
+  "outro": "¿Eso es trampa o es amor?"
+}
