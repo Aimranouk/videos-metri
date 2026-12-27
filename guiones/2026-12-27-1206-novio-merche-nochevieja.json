@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Tía Merche presenta NOVIO en Nochevieja… y está en el grupo 🥂",
+  "group": "Nochevieja en casa de Merche 🥂",
+  "theme": "noche",
+  "members": [
+    {"name": "Merche", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Lucía", "color": "#8a4fe0", "voz": "chica"},
+    {"name": "Abuelo Venancio", "color": "#1f8f6a", "voz": "abuelo"},
+    {"name": "Rafa", "color": "#2d7be0", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Merche escribe en el grupo de Nochevieja. Y ya nadie duerme tranquilo."},
+    {"who": "Merche", "text": "Este año en Nochevieja os presento a ALGUIEN. Llevamos juntos desde marzo."},
+    {"who": "Lucía", "text": "¡¿Tía Merche tiene novio?! ¿Quién es? ¿Lo conocemos?", "react": ["Abuelo Venancio"]},
+    {"who": "Abuelo Venancio", "text": "Si es el del butano, que sepas que está casado."},
+    {"who": "Rafa", "text": "Yo digo que es uno de internet. De esos que piden dinero."},
+    {"who": "Lucía", "text": "Tía, ¿te ha dicho que es militar y vive en un barco?"},
+    {"who": "Merche", "mode": "deleted", "text": "Bueno... me pidió veinte euros para las uvas."},
+    {"who": "Rafa", "mode": "shout", "text": "¡¡MERCHE, QUE TE ESTÁ ESTAFANDO, DÉJALO HOY MISMO!!", "react": ["Lucía"]},
+    {"who": "Merche", "text": "Vale, Rafa. Te dejo. Pero devuélveme los veinte euros."},
+    {"who": "Lucía", "text": "¿RAFA? ¿El que lleva una hora llamándose estafador a sí mismo?", "react": ["Abuelo Venancio"]},
+    {"who": "Rafa", "text": "Las uvas ya están compradas, ¿eh? Y sin pepitas."},
+    {"who": "Abuelo Venancio", "text": "Pues yo lo del butano no lo descartaría."}
+  ],
+  "outro": "¿Tú cómo presentarías a tu pareja en Nochevieja?"
+}
