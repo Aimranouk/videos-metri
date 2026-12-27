@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El autobús 12 da SIETE vueltas a la rotonda… y nadie se baja 🚌",
+  "mood": "atardecer",
+  "barrio": "la-rotonda",
+  "cast": ["lola", "paco", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie sabía por qué el autobús doce da siete vueltas a la rotonda cada tarde."},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Paco... lo he contado. Siete vueltas. Ni una más, ni una menos.", "bubble": "¡SIETE!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Eso es que el conductor se ha perdido. Desde el lunes.", "bubble": "¡PERDIDO!"},
+    {"who": "mari", "to": "lola", "text": "¿Perdido siete días seguidos? Ese hombre está despistando a alguien.", "bubble": "¡LO SIGUEN!", "react": ["lola"]},
+    {"who": "lola", "text": "Y siempre frena delante del quiosco de la fuente. Siempre."},
+    {"who": "paco", "mode": "whisper", "text": "La del quiosco se ha teñido de rojo esta semana. Ahí lo dejo.", "bubble": "¡PELIRROJA!", "react": ["mari", "lola"]},
+    {"who": "mari", "text": "Y los de dentro van mareados, pero sonriendo. Eso no es normal."},
+    {"who": "lola", "mode": "shout", "text": "¡¡QUE EL DOCE ES UN AUTOBÚS DE CITAS Y LA DEL QUIOSCO LO ORGANIZA!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Entonces el autobús para. Y bajan doce jubilados aplaudiendo."},
+    {"who": "paco", "text": "Le pagan al conductor con rosquillas. Una rosquilla, siete vueltas."},
+    {"who": "mari", "to": "lola", "text": "¿Cómo? ¿Que el doce es un tiovivo?", "bubble": "¡TIOVIVO!", "react": ["lola"]},
+    {"who": "lola", "text": "Y la del quiosco vende los tiques. Mañana ponen hasta música."}
+  ],
+  "outro": "¿Tú cuántas vueltas darías por una rosquilla?"
+}
