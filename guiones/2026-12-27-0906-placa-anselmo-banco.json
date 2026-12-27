@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Ponen una placa «En memoria de Anselmo»… ¡y Anselmo está VIVO! 🪦",
+  "mood": "noche",
+  "barrio": "el-parque",
+  "cast": ["lola", "mari", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Esta mañana apareció una placa en el banco del parque. Y nadie sabe quién la puso."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... pone «En memoria de Anselmo». El del perro salchicha.", "bubble": "¡ANSELMO!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "mode": "whisper", "text": "Pepe, Anselmo ha muerto. Y nadie del barrio fue al entierro.", "bubble": "¡HA MUERTO!", "react": ["pepe"]},
+    {"who": "pepe", "text": "Pues ayer le vi comprando pipas. Muy sano para estar muerto."},
+    {"who": "lola", "text": "Eso es que se ha fingido muerto. Para escaparse de la suegra."},
+    {"who": "mari", "text": "O para cobrar su propio seguro. Que tiene cara de listo."},
+    {"who": "narrador", "text": "En ese momento, alguien se sienta en el banco. Con un perro salchicha."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡ES ANSELMO, ESTÁ VIVO Y SE HA SENTADO EN SU PROPIO BANCO!!", "bubble": "¡UN FANTASMA!", "react": ["lola", "mari"]},
+    {"who": "narrador", "text": "Anselmo abre un bocadillo, mira a las palomas y sonríe."},
+    {"who": "lola", "text": "Pues lo ha contado el panadero. La placa la pagó él mismo."},
+    {"who": "mari", "text": "Claro. Desde que hay placa, nadie más se atreve a sentarse."},
+    {"who": "pepe", "text": "Qué listo. Yo ya he encargado la mía. Para la farola."}
+  ],
+  "outro": "¿Tú te sentarías en el banco de Anselmo?"
+}
