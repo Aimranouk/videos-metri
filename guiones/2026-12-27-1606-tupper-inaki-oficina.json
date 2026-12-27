@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El tupper de Iñaki DESAPARECE cada día… y hay sospechosa 🥡",
+  "group": "Contabilidad 2ª planta 🧾",
+  "theme": "menta",
+  "members": [
+    {"name": "Iñaki", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Vero", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Sole", "color": "#1f8f6a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 14:02. En el grupo de la oficina alguien pide justicia."},
+    {"who": "Iñaki", "text": "Tercer día seguido. Mi tupper de macarrones ha vuelto a desaparecer."},
+    {"who": "Vero", "text": "Yo he visto a alguien rondando la nevera a las once."},
+    {"who": "Sole", "text": "Y yo he encontrado un tenedor con pintalabios rojo en el fregadero."},
+    {"who": "Iñaki", "text": "¿Rojo? En esta planta solo lleva rojo una persona..."},
+    {"who": "Vero", "mode": "deleted", "text": "La jefa. Lo digo y lo borro."},
+    {"who": "Sole", "text": "Hoy he dejado el móvil grabando detrás del microondas."},
+    {"who": "Vero", "mode": "shout", "text": "¡¿Y qué sale en el vídeo, Sole?!", "react": ["Iñaki"]},
+    {"who": "Sole", "text": "La jefa. Comiéndose los macarrones con los ojos cerrados."},
+    {"who": "Iñaki", "text": "Ya... Es que los hace mi madre. Y la jefa es mi madre."},
+    {"who": "Vero", "text": "¿Y el ascenso que te dieron en marzo?"},
+    {"who": "Iñaki", "text": "Ese fue por las croquetas."}
+  ],
+  "outro": "¿Tú le dirías algo a la jefa?"
+}
