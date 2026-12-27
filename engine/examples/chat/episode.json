@@ -1,5 +1,5 @@
 {
- "title": "Del maletero del coche rojo salen RISAS cada medianoche 🚗",
+ "title": "El monitor de spinning se va a AUSTRALIA con una tal Rocío 🚲",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, medianoche. En el grupo del garaje aparece una foto que lo cambia todo.",
+   "text": "Lunes, siete y cuarto. El grupo de spinning se entera de algo terrible.",
    "at": 0.35,
-   "dur": 4.37
+   "dur": 3.857
   },
   {
-   "who": "Leire",
+   "who": "Bea",
    "mode": "normal",
-   "text": "Nota en el coche rojo: «Esta noche, a las doce. Trae la llave.»",
-   "at": 5.45,
-   "dur": 3.17
+   "text": "Quique ha dicho al salir: «Mañana es la última clase con ella».",
+   "at": 4.937,
+   "dur": 3.202
   },
   {
-   "who": "Charo",
+   "who": "Susi",
    "mode": "normal",
-   "text": "El coche rojo es de Moisés. Y su mujer está en el pueblo.",
-   "at": 9.35,
-   "dur": 3.592
-  },
-  {
-   "who": "Leire",
-   "mode": "normal",
-   "text": "Bajé a por la bici y del maletero salían risas. Muchas risas.",
-   "at": 13.672,
-   "dur": 3.498,
+   "text": "¿Con ella? ¿Con quién? Si Quique no tiene novia.",
+   "at": 8.868,
+   "dur": 2.261,
    "react": [
-    "Charo"
+    "Bea"
    ]
   },
   {
-   "who": "Charo",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "Y aplausos. Yo también los oí. Desde el trastero.",
-   "at": 17.9,
-   "dur": 2.8
+   "text": "Yo le oí en el vestuario: «Rocío llega de Australia el jueves».",
+   "at": 11.859,
+   "dur": 3.655
   },
   {
-   "who": "Leire",
+   "who": "Susi",
+   "mode": "normal",
+   "text": "Pues se casa con ella. Y se van a vivir allí, seguro.",
+   "at": 16.245,
+   "dur": 2.859
+  },
+  {
+   "who": "Ramón",
    "mode": "shout",
-   "text": "¡¡MOISÉS MONTA FIESTAS EN EL MALETERO!!",
-   "at": 21.579,
-   "dur": 2.017,
+   "text": "¡¡QUIQUE NOS DEJA Y SE VA A AUSTRALIA CON ROCÍO!!",
+   "at": 19.983,
+   "dur": 2.677,
    "react": [
-    "Charo"
+    "Bea",
+    "Susi"
    ]
   },
   {
-   "who": "Moisés",
-   "mode": "normal",
-   "text": "¿Fiestas? Si me acuesto a las diez. La llave la tiene otra persona.",
-   "at": 24.327,
-   "dur": 3.597
-  },
-  {
-   "who": "Moisés",
-   "mode": "normal",
-   "text": "Charo, ¿lo cuentas tú o lo cuento yo?",
-   "at": 28.654,
-   "dur": 2.172
-  },
-  {
-   "who": "Charo",
+   "who": "Bea",
    "mode": "deleted",
-   "text": "Ay, Moisés, que me prometiste silencio.",
-   "at": 31.556,
-   "dur": 2.408
+   "text": "Yo ya le he comprado un koala de peluche de despedida.",
+   "at": 23.391,
+   "dur": 2.771
   },
   {
-   "who": "Charo",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Vale. Soy yo. Ensayo monólogos en su maletero para el concurso del centro de mayores.",
-   "at": 34.694,
-   "dur": 5.003
+   "text": "Buenos días. Os leo desde la bici. Y todavía sin sudar.",
+   "at": 26.892,
+   "dur": 3.06
   },
   {
-   "who": "Charo",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Los aplausos son una grabación. En casa mi marido no se ríe.",
-   "at": 40.427,
-   "dur": 3.739
+   "text": "«Ella» es la bici vieja de Ramón. Cruje más que sus rodillas.",
+   "at": 30.682,
+   "dur": 3.114
   },
   {
-   "who": "Leire",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Mañana bajo con palomitas. Y Moisés cobra la entrada a dos euros.",
-   "at": 44.896,
-   "dur": 3.616
+   "text": "Y Rocío es la bici nueva. Viene de Australia. En una caja.",
+   "at": 34.526,
+   "dur": 3.187
+  },
+  {
+   "who": "Ramón",
+   "mode": "normal",
+   "text": "¿Y por qué le has puesto Rocío a una bici?",
+   "at": 38.443,
+   "dur": 2.422
+  },
+  {
+   "who": "Quique",
+   "mode": "normal",
+   "text": "Porque es lo que vas a sudar, Ramón. El jueves, a las siete.",
+   "at": 41.595,
+   "dur": 3.016
   }
  ],
  "outro": {
-  "text": "¿Tú irías a ver los monólogos del maletero?",
-  "at": 48.892
+  "text": "¿Qué nombre le pondrías tú a la bici nueva?",
+  "at": 44.991
  },
- "duration": 52.54,
- "group": "Garaje Comunidad Los Pinos 🅿️",
- "theme": "noche",
+ "duration": 48.52,
+ "group": "Spinning 7:00 · Gym Los Olmos 💪",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Charo",
-   "color": "#c2410c",
-   "voz": "abuela"
-  },
-  {
-   "name": "Moisés",
-   "color": "#2563eb",
-   "voz": "hombre"
-  },
-  {
-   "name": "Leire",
-   "color": "#0f9d58",
+   "name": "Bea",
+   "color": "#db2777",
    "voz": "chica"
+  },
+  {
+   "name": "Ramón",
+   "color": "#7c3aed",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Susi",
+   "color": "#0891b2",
+   "voz": "mujer"
+  },
+  {
+   "name": "Quique",
+   "color": "#ea580c",
+   "voz": "chico"
   }
  ]
 }
