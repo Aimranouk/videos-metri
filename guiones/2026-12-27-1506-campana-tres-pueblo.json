@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La campana del pueblo suena UNA vez a las 3… ¿quién la toca? 🔔",
+  "mood": "noche",
+  "barrio": "tejados-pueblo",
+  "cast": ["pepe", "carmen", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las tres en punto, la campana del pueblo suena una sola vez."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... la iglesia está cerrada. Y la campana suena igual.", "bubble": "¡CERRADA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "mari", "text": "Eso es una señal. Alguien avisa a alguien.", "bubble": "¡SEÑAL!"},
+    {"who": "mari", "to": "carmen", "text": "El sacristán tiene la llave. Y está soltero desde agosto.", "bubble": "¡SOLTERO!", "react": ["carmen"]},
+    {"who": "carmen", "text": "Pues a las tres y cinco se enciende la luz del estanco."},
+    {"who": "pepe", "mode": "whisper", "text": "Y el alcalde ha vendido el tractor. Ahí lo dejo.", "bubble": "¡EL TRACTOR!", "react": ["mari", "carmen"]},
+    {"who": "mari", "text": "Una campanada para salir, dos para volver. Está clarísimo."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡QUE EL ALCALDE SE FUGA CON LA DEL ESTANCO Y EL SACRISTÁN LES AVISA!!", "bubble": "¡ESCÁNDALO!", "react": ["pepe", "mari"]},
+    {"who": "narrador", "text": "Esa noche, a las tres, las tres palomas vigilan el campanario."},
+    {"who": "narrador", "text": "Pepe se duerme en la cuerda... se da la vuelta... y suena la campana."},
+    {"who": "mari", "to": "pepe", "text": "¿Cómo? ¿Que eras tú? ¿Todas las noches?", "bubble": "¡ERAS TÚ!", "react": ["carmen"]},
+    {"who": "pepe", "text": "Pero lo del alcalde y la del estanco... eso sí es verdad."}
+  ],
+  "outro": "¿Tú habrías vigilado el campanario?"
+}
