@@ -1,142 +1,142 @@
 {
- "title": "La frutera Reme se va con el CIRCO… ¿y la frutería? 🍊",
+ "title": "Las macetas de Fuensanta DESAPARECEN cada noche… y vuelven 🪴",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "paco"
+  "lola",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-mercado",
+ "barrio": "pueblo-blanco",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las siete de la mañana, en el mercado, empezó a volar fruta.",
+   "text": "En el pueblo blanco, alguien se lleva las macetas de Fuensanta cada noche.",
    "at": 0.35,
-   "dur": 3.243
+   "dur": 3.947
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Toni... he visto naranjas volando encima del toldo de Reme.",
-   "at": 4.123,
-   "dur": 2.854,
-   "to": "toni",
+   "text": "Lola... anoche la pared de Fuensanta estaba vacía. Ni un geranio.",
+   "at": 4.827,
+   "dur": 3.477,
+   "to": "lola",
    "bubble": {
-    "text": "¡NARANJAS!",
-    "over": "toni"
+    "text": "¡NI UNO!",
+    "over": "lola"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Rosi, que el nieto de Reme hace malabares. Se va con un circo.",
-   "at": 7.156,
-   "dur": 3.22,
-   "to": "rosi",
+   "text": "Carmen, he visto a Ricardo, el vecino, rondando la pared a las doce.",
+   "at": 8.483,
+   "dur": 3.513,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UN CIRCO!",
-    "over": "rosi"
+    "text": "¡RICARDO!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y Reme ha puesto un cartel. Que cierra el puesto en enero.",
-   "at": 10.556,
-   "dur": 2.913,
-   "to": "paco",
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Ricardo quiere ganar el concurso de macetas. Se las roba. Clarísimo.",
+   "at": 12.526,
+   "dur": 3.809,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CIERRA!",
-    "over": "paco"
+    "text": "¡LADRÓN!",
+    "over": "pepe"
    }
   },
   {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Y se ha comprado unas mallas brillantes. Lo dice la del pescado.",
-   "at": 13.999,
-   "dur": 3.449,
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Y por la mañana vuelven. Las devuelve regaditas para que no se note.",
+   "at": 16.515,
+   "dur": 3.797,
    "bubble": {
-    "text": "¡MALLAS!",
-    "over": "paco"
+    "text": "¡REGADITAS!",
+    "over": "pepe"
    },
    "react": [
-    "toni",
-    "rosi"
+    "lola",
+    "carmen"
    ]
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "normal",
-   "text": "Vende la frutería para pagarle el circo al nieto. Clarísimo.",
-   "at": 17.628,
-   "dur": 3.299
+   "text": "Dicen que tiene el patio lleno de geranios del pueblo entero.",
+   "at": 20.492,
+   "dur": 3.026
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡QUE SE VA REME DE DOMADORA Y NOS DEJA SIN FRUTERÍA!!",
-   "at": 21.257,
-   "dur": 2.689,
+   "text": "¡¡QUE RICARDO SE ESTÁ LLEVANDO LAS FLORES DE TODO EL PUEBLO!!",
+   "at": 23.848,
+   "dur": 2.891,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "toni"
+    "pepe",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Las tres palomas bajan al puesto. Reme está sola, con tres naranjas.",
-   "at": 24.126,
-   "dur": 4.173
+   "text": "Esa noche, las tres palomas vigilan desde la valla.",
+   "at": 26.919,
+   "dur": 2.857
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lanza una, lanza dos, lanza tres... y el nieto aplaude: ¡muy bien, abuela!",
-   "at": 28.479,
-   "dur": 3.968
+   "text": "Sale Fuensanta en bata, mete las macetas en casa... y Ricardo le sujeta la puerta.",
+   "at": 29.956,
+   "dur": 4.693
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Que la de los malabares es ella? ¿Para la fiesta del mercado?",
-   "at": 32.627,
-   "dur": 3.0,
-   "to": "rosi",
+   "text": "¿Que las guarda ella por la helada? ¿Y Ricardo la ayuda cada noche?",
+   "at": 34.83,
+   "dur": 3.441,
+   "to": "carmen",
    "bubble": {
-    "text": "¡ES ELLA!",
-    "over": "rosi"
+    "text": "¡LA HELADA!",
+    "over": "carmen"
    },
    "react": [
-    "toni"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues que no practique con melones. Que ayer casi me descalabra.",
-   "at": 35.806,
-   "dur": 3.299
+   "text": "Pues Ricardo no quiere ganar el concurso. Quiere ganar a Fuensanta.",
+   "at": 38.45,
+   "dur": 3.807
   }
  ],
  "outro": {
-  "text": "¿Tú habrías dado por perdida la frutería?",
-  "at": 39.486
+  "text": "¿Tú también habrías culpado a Ricardo?",
+  "at": 42.637
  },
- "duration": 43.11
+ "duration": 45.99
 }
