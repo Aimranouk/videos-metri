@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Aparece una HUELLA GIGANTE en la ruta del domingo… 👣",
+  "group": "Senderismo Los Domingueros 🥾",
+  "theme": "cielo",
+  "members": [
+    {"name": "Clemente", "color": "#d9822b", "voz": "abuelo"},
+    {"name": "Inés", "color": "#8e44c9", "voz": "chica"},
+    {"name": "Mateo", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Adela", "color": "#e0457a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Sábado, 22:15. Clemente manda una foto y el grupo se paraliza."},
+    {"who": "Clemente", "text": "Mirad lo que hay en la ruta de mañana. Una huella ENORME."},
+    {"who": "Inés", "text": "Eso mide medio metro. ¿Eso es de un oso?", "react": ["Adela"]},
+    {"who": "Adela", "text": "Mi cuñado dice que en ese monte vive un oso con botas."},
+    {"who": "Mateo", "text": "Como guía os digo una cosa: los osos no llevan suela de goma."},
+    {"who": "Clemente", "text": "Pues hay más huellas. Van hasta la fuente y vuelven.", "react": ["Inés", "Mateo"]},
+    {"who": "Inés", "mode": "shout", "text": "¡¡QUE HAY UN BICHO CON BOTAS ESPERÁNDONOS EN LA FUENTE!!"},
+    {"who": "Mateo", "text": "Vale. Se cancela la ruta de mañana. Por seguridad."},
+    {"who": "Clemente", "mode": "deleted", "text": "Bien. Ya no hay que subir los veinte kilómetros."},
+    {"who": "Adela", "text": "Clemente, que lo hemos leído. ¿Las huellas son TUYAS?", "react": ["Mateo"]},
+    {"who": "Clemente", "text": "Con las raquetas de nieve de mi yerno. Me duelen los juanetes."},
+    {"who": "Mateo", "text": "Pues cambio de plan: ruta por el centro comercial. Treinta kilómetros."}
+  ],
+  "outro": "¿Tú también te habrías inventado al oso?"
+}
