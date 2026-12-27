@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La estatua de la plaza amanece cada día con BUFANDA 🧣",
+  "mood": "noche",
+  "barrio": "plaza-mayor",
+  "cast": ["lola", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches seguidas. Y la estatua de la plaza amanece con bufanda."},
+    {"who": "lola", "to": "mari", "mode": "whisper", "text": "Mari... la bufanda de hoy es roja. Ayer era verde.", "bubble": "¡ROJA!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Paco, eso es un admirador secreto. Una estatua no se abriga sola.", "bubble": "¡ADMIRADOR!", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "text": "Pues esto se investiga. Yo he encontrado lana en el banco.", "bubble": "¡PISTA!"},
+    {"who": "lola", "to": "paco", "mode": "whisper", "text": "Y huellas de zapatilla de cuadros. Talla treinta y seis.", "bubble": "¡HUELLAS!", "react": ["paco"]},
+    {"who": "mari", "text": "Treinta y seis... Eso es pie de señora mayor con prisa."},
+    {"who": "paco", "to": "mari", "text": "Esta noche no duerme nadie. Guardia en la fuente."},
+    {"who": "narrador", "text": "A las tres de la mañana, una sombra con agujas se acerca."},
+    {"who": "lola", "mode": "shout", "text": "¡¡Es la abuela Celia, y le está tomando medidas a la estatua!!", "bubble": "¡MEDIDAS!", "react": ["mari", "paco"]},
+    {"who": "mari", "to": "lola", "text": "Dice que su nieto mide igual. Y nunca se está quieto para probar."},
+    {"who": "paco", "text": "Normal. Es el único del pueblo que no protesta en las pruebas."}
+  ],
+  "outro": "¿Tú qué habrías pensado de la bufanda?"
+}
