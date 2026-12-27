@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El monitor de spinning se va a AUSTRALIA con una tal Rocío 🚲",
+  "group": "Spinning 7:00 · Gym Los Olmos 💪",
+  "theme": "chicle",
+  "members": [
+    {"name": "Bea", "color": "#db2777", "voz": "chica"},
+    {"name": "Ramón", "color": "#7c3aed", "voz": "abuelo"},
+    {"name": "Susi", "color": "#0891b2", "voz": "mujer"},
+    {"name": "Quique", "color": "#ea580c", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, siete y cuarto. El grupo de spinning se entera de algo terrible."},
+    {"who": "Bea", "text": "Quique ha dicho al salir: «Mañana es la última clase con ella»."},
+    {"who": "Susi", "text": "¿Con ella? ¿Con quién? Si Quique no tiene novia.", "react": ["Bea"]},
+    {"who": "Ramón", "text": "Yo le oí en el vestuario: «Rocío llega de Australia el jueves»."},
+    {"who": "Susi", "text": "Pues se casa con ella. Y se van a vivir allí, seguro."},
+    {"who": "Ramón", "mode": "shout", "text": "¡¡QUIQUE NOS DEJA Y SE VA A AUSTRALIA CON ROCÍO!!", "react": ["Bea", "Susi"]},
+    {"who": "Bea", "mode": "deleted", "text": "Yo ya le he comprado un koala de peluche de despedida."},
+    {"who": "Quique", "text": "Buenos días. Os leo desde la bici. Y todavía sin sudar."},
+    {"who": "Quique", "text": "«Ella» es la bici vieja de Ramón. Cruje más que sus rodillas."},
+    {"who": "Quique", "text": "Y Rocío es la bici nueva. Viene de Australia. En una caja."},
+    {"who": "Ramón", "text": "¿Y por qué le has puesto Rocío a una bici?"},
+    {"who": "Quique", "text": "Porque es lo que vas a sudar, Ramón. El jueves, a las siete."}
+  ],
+  "outro": "¿Qué nombre le pondrías tú a la bici nueva?"
+}
