@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Rogelio pesca una lubina GIGANTE… y la peña sospecha 🎣",
+  "group": "Peña de Pesca El Anzuelo 🎣",
+  "theme": "noche",
+  "members": [
+    {"name": "Rogelio", "color": "#2d7be0", "voz": "abuelo"},
+    {"name": "Charo", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Dani", "color": "#1f8f6a", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, 21:40. Rogelio manda una foto que nadie se cree."},
+    {"who": "Rogelio", "text": "Lubina de cuatro kilos. Esta mañana, en el espigón. Sin ayuda."},
+    {"who": "Dani", "text": "Rogelio, en veinte años no has pescado ni un resfriado.", "react": ["Charo"]},
+    {"who": "Charo", "text": "Qué casualidad. Esta mañana vendí una lubina así de grande."},
+    {"who": "Dani", "text": "¿A un señor con gorra de capitán y botas verdes?"},
+    {"who": "Charo", "text": "Gorra de capitán, botas verdes… y pagó en monedas.", "react": ["Dani"]},
+    {"who": "Dani", "mode": "shout", "text": "¡¡ROGELIO, QUE LA LUBINA ES DE LA PESCADERÍA!!"},
+    {"who": "Rogelio", "text": "Charo, cuéntales a quién le compras tú el pescado."},
+    {"who": "Charo", "text": "Bueno… a Rogelio. Desde hace quince años.", "react": ["Dani"]},
+    {"who": "Rogelio", "text": "Le vendo por la mañana y le recompro una para la foto."},
+    {"who": "Charo", "text": "Y lo que pescáis los demás, lo compro para mi gato."}
+  ],
+  "outro": "¿Tú te habrías creído la foto de Rogelio?"
+}
