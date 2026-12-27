@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El zapatero cierra a las DOS… y dentro se oyen APLAUSOS 👞",
+  "mood": "manana",
+  "barrio": "calle-mayor",
+  "cast": ["toni", "carmen", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Cada día a las dos, el zapatero de la calle Mayor baja la persiana. Y empieza el ruido."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... dentro de la zapatería se oyen aplausos. Todos los días.", "bubble": "¡APLAUSOS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "Lola, eso es que tiene público. Un espectáculo clandestino.", "bubble": "¡CLANDESTINO!", "react": ["lola"]},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Dicen que la gente entra con zapatos... y sale descalza.", "bubble": "¡DESCALZOS!"},
+    {"who": "toni", "text": "¡Pues claro! Cobra la entrada en zapatos. Por eso tiene tanto trabajo.", "bubble": "¡NEGOCIO!", "react": ["carmen", "lola"]},
+    {"who": "carmen", "text": "Y la de la mercería dice que el sábado viene la tele a grabarlo."},
+    {"who": "lola", "mode": "shout", "text": "¡¡QUE EL ZAPATERO TIENE UNA SALA DE FIESTAS SECRETA!!", "bubble": "¡FIESTÓN!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Sube la persiana. Sale el zapatero... con unos zapatos de claqué."},
+    {"who": "toni", "to": "carmen", "text": "No eran aplausos. Es claqué. Prueba bailando los tacones que arregla.", "bubble": "¡CLAQUÉ!", "react": ["carmen", "lola"]},
+    {"who": "lola", "to": "carmen", "text": "Y los descalzos dejan los zapatos para arreglar. Es una zapatería, Carmen.", "bubble": "¡ZAPATERÍA!"},
+    {"who": "carmen", "text": "Qué chasco. Yo ya tenía reservada la primera fila del cable."}
+  ],
+  "outro": "¿Tú habrías ido al espectáculo del zapatero?"
+}
