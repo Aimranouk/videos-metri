@@ -1,5 +1,5 @@
 {
- "title": "El tupper de Iñaki DESAPARECE cada día… y hay sospechosa 🥡",
+ "title": "Rogelio pesca una lubina GIGANTE… y la peña sospecha 🎣",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,113 +10,112 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 14:02. En el grupo de la oficina alguien pide justicia.",
+   "text": "Domingo, 21:40. Rogelio manda una foto que nadie se cree.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 4.009
   },
   {
-   "who": "Iñaki",
+   "who": "Rogelio",
    "mode": "normal",
-   "text": "Tercer día seguido. Mi tupper de macarrones ha vuelto a desaparecer.",
-   "at": 5.155,
-   "dur": 3.811
+   "text": "Lubina de cuatro kilos. Esta mañana, en el espigón. Sin ayuda.",
+   "at": 5.089,
+   "dur": 3.801
   },
   {
-   "who": "Vero",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Yo he visto a alguien rondando la nevera a las once.",
-   "at": 9.696,
-   "dur": 2.624
-  },
-  {
-   "who": "Sole",
-   "mode": "normal",
-   "text": "Y yo he encontrado un tenedor con pintalabios rojo en el fregadero.",
-   "at": 13.05,
-   "dur": 3.833
-  },
-  {
-   "who": "Iñaki",
-   "mode": "normal",
-   "text": "¿Rojo? En esta planta solo lleva rojo una persona...",
-   "at": 17.614,
-   "dur": 2.636
-  },
-  {
-   "who": "Vero",
-   "mode": "deleted",
-   "text": "La jefa. Lo digo y lo borro.",
-   "at": 20.98,
-   "dur": 1.579
-  },
-  {
-   "who": "Sole",
-   "mode": "normal",
-   "text": "Hoy he dejado el móvil grabando detrás del microondas.",
-   "at": 23.288,
-   "dur": 3.123
-  },
-  {
-   "who": "Vero",
-   "mode": "shout",
-   "text": "¡¿Y qué sale en el vídeo, Sole?!",
-   "at": 27.291,
-   "dur": 1.536,
+   "text": "Rogelio, en veinte años no has pescado ni un resfriado.",
+   "at": 9.62,
+   "dur": 2.982,
    "react": [
-    "Iñaki"
+    "Charo"
    ]
   },
   {
-   "who": "Sole",
+   "who": "Charo",
    "mode": "normal",
-   "text": "La jefa. Comiéndose los macarrones con los ojos cerrados.",
-   "at": 29.557,
-   "dur": 3.234
+   "text": "Qué casualidad. Esta mañana vendí una lubina así de grande.",
+   "at": 13.332,
+   "dur": 3.2
   },
   {
-   "who": "Iñaki",
+   "who": "Dani",
    "mode": "normal",
-   "text": "Ya... Es que los hace mi madre. Y la jefa es mi madre.",
-   "at": 33.521,
-   "dur": 2.67
+   "text": "¿A un señor con gorra de capitán y botas verdes?",
+   "at": 17.262,
+   "dur": 2.468
   },
   {
-   "who": "Vero",
+   "who": "Charo",
    "mode": "normal",
-   "text": "¿Y el ascenso que te dieron en marzo?",
-   "at": 36.921,
-   "dur": 2.005
+   "text": "Gorra de capitán, botas verdes… y pagó en monedas.",
+   "at": 20.46,
+   "dur": 2.709,
+   "react": [
+    "Dani"
+   ]
   },
   {
-   "who": "Iñaki",
+   "who": "Dani",
+   "mode": "shout",
+   "text": "¡¡ROGELIO, QUE LA LUBINA ES DE LA PESCADERÍA!!",
+   "at": 24.049,
+   "dur": 2.037
+  },
+  {
+   "who": "Rogelio",
    "mode": "normal",
-   "text": "Ese fue por las croquetas.",
-   "at": 39.656,
-   "dur": 1.483
+   "text": "Charo, cuéntales a quién le compras tú el pescado.",
+   "at": 26.816,
+   "dur": 2.782
+  },
+  {
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Bueno… a Rogelio. Desde hace quince años.",
+   "at": 30.328,
+   "dur": 2.325,
+   "react": [
+    "Dani"
+   ]
+  },
+  {
+   "who": "Rogelio",
+   "mode": "normal",
+   "text": "Le vendo por la mañana y le recompro una para la foto.",
+   "at": 33.383,
+   "dur": 3.251
+  },
+  {
+   "who": "Charo",
+   "mode": "normal",
+   "text": "Y lo que pescáis los demás, lo compro para mi gato.",
+   "at": 37.364,
+   "dur": 2.68
   }
  ],
  "outro": {
-  "text": "¿Tú le dirías algo a la jefa?",
-  "at": 41.519
+  "text": "¿Tú te habrías creído la foto de Rogelio?",
+  "at": 40.425
  },
- "duration": 44.47,
- "group": "Contabilidad 2ª planta 🧾",
- "theme": "menta",
+ "duration": 43.82,
+ "group": "Peña de Pesca El Anzuelo 🎣",
+ "theme": "noche",
  "members": [
   {
-   "name": "Iñaki",
+   "name": "Rogelio",
    "color": "#2d7be0",
-   "voz": "chico"
+   "voz": "abuelo"
   },
   {
-   "name": "Vero",
+   "name": "Charo",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Sole",
+   "name": "Dani",
    "color": "#1f8f6a",
-   "voz": "abuela"
+   "voz": "chico"
   }
  ]
 }
