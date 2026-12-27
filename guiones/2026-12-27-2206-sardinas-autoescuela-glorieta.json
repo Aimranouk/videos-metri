@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "«Mañana NADIE se sube al coche»… avisa el de la AUTOESCUELA 🚗",
+  "group": "Alumnos Autoescuela Glorieta 🚗",
+  "theme": "chicle",
+  "members": [
+    {"name": "Julián", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Noelia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Gonzalo", "color": "#1f8f6a", "voz": "chico"},
+    {"name": "Visitación", "color": "#b5651d", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, 20:30. El profesor de la autoescuela escribe en mayúsculas."},
+    {"who": "Julián", "text": "Mañana NADIE se sube al coche. Lo de ayer no puede repetirse."},
+    {"who": "Noelia", "text": "¿Lo de ayer? Yo di clase a las cinco y todo normal."},
+    {"who": "Gonzalo", "text": "Pues el coche tiene un rayón enorme en la puerta. Lo he visto."},
+    {"who": "Noelia", "text": "Visitación tuvo clase a las seis. Y salió sonriendo..."},
+    {"who": "Gonzalo", "text": "Dicen que se metió en la rotonda al revés. Tres vueltas."},
+    {"who": "Noelia", "mode": "deleted", "text": "Yo he oído que acabó dentro de la fuente, con los patos."},
+    {"who": "Gonzalo", "mode": "shout", "text": "¡¡QUE VISITACIÓN HA METIDO EL COCHE EN LA FUENTE!!", "react": ["Julián"]},
+    {"who": "Visitación", "text": "Yo aparqué perfecta, hijos. Julián me puso un diez."},
+    {"who": "Julián", "text": "Alguien dejó un bocadillo de sardinas bajo el asiento. Lleva un día al sol."},
+    {"who": "Gonzalo", "text": "¿Y el rayón de la puerta?"},
+    {"who": "Julián", "text": "Ese lo hice yo. Saliendo a la carrera por el olor."}
+  ],
+  "outro": "¿De quién crees que era el bocadillo?"
+}
