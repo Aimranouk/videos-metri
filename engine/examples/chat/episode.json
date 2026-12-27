@@ -1,5 +1,5 @@
 {
- "title": "El monitor de spinning se va a AUSTRALIA con una tal Rocío 🚲",
+ "title": "Regalan una FOTO de la familia… con alguien RECORTADO ✂️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,122 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, siete y cuarto. El grupo de spinning se entera de algo terrible.",
+   "text": "Hoy, 10:12. Alguien abre su regalo del amigo invisible… y se queda helada.",
    "at": 0.35,
-   "dur": 3.857
+   "dur": 4.245
   },
   {
-   "who": "Bea",
+   "who": "Lidia",
    "mode": "normal",
-   "text": "Quique ha dicho al salir: «Mañana es la última clase con ella».",
-   "at": 4.937,
-   "dur": 3.202
+   "text": "Me ha tocado una foto de toda la familia. Con marco dorado.",
+   "at": 5.325,
+   "dur": 3.02
   },
   {
-   "who": "Susi",
+   "who": "Lidia",
    "mode": "normal",
-   "text": "¿Con ella? ¿Con quién? Si Quique no tiene novia.",
-   "at": 8.868,
-   "dur": 2.261,
+   "text": "Pero falta uno. Hay un hueco recortado con tijeras.",
+   "at": 9.075,
+   "dur": 2.626,
    "react": [
-    "Bea"
+    "Tía Herminia"
    ]
   },
   {
-   "who": "Ramón",
+   "who": "Tía Herminia",
    "mode": "normal",
-   "text": "Yo le oí en el vestuario: «Rocío llega de Australia el jueves».",
-   "at": 11.859,
-   "dur": 3.655
+   "text": "¡Ay, Virgen santa! ¿Y a quién han recortado?",
+   "at": 12.432,
+   "dur": 2.46
   },
   {
-   "who": "Susi",
+   "who": "Borja",
    "mode": "normal",
-   "text": "Pues se casa con ella. Y se van a vivir allí, seguro.",
-   "at": 16.245,
-   "dur": 2.859
+   "text": "Es la foto de la boda de la prima. Al lado de la tía estaba…",
+   "at": 15.622,
+   "dur": 2.998
   },
   {
-   "who": "Ramón",
-   "mode": "shout",
-   "text": "¡¡QUIQUE NOS DEJA Y SE VA A AUSTRALIA CON ROCÍO!!",
-   "at": 19.983,
-   "dur": 2.677,
-   "react": [
-    "Bea",
-    "Susi"
-   ]
+   "who": "Tía Herminia",
+   "mode": "normal",
+   "text": "¡El tío Fede! ¡Lo han echado de la familia!",
+   "at": 19.35,
+   "dur": 2.373
   },
   {
-   "who": "Bea",
+   "who": "Tío Fede",
+   "mode": "normal",
+   "text": "Pues me entero ahora. Qué bonito, ¿eh?",
+   "at": 22.452,
+   "dur": 1.98
+  },
+  {
+   "who": "Borja",
    "mode": "deleted",
-   "text": "Yo ya le he comprado un koala de peluche de despedida.",
-   "at": 23.391,
-   "dur": 2.771
+   "text": "Igual es por lo del jamón de Nochebuena.",
+   "at": 25.162,
+   "dur": 2.183
   },
   {
-   "who": "Quique",
-   "mode": "normal",
-   "text": "Buenos días. Os leo desde la bici. Y todavía sin sudar.",
-   "at": 26.892,
-   "dur": 3.06
+   "who": "Tía Herminia",
+   "mode": "shout",
+   "text": "¡¿QUIÉN SE COMIÓ EL JAMÓN DE NOCHEBUENA?!",
+   "at": 28.225,
+   "dur": 2.139,
+   "react": [
+    "Tío Fede"
+   ]
   },
   {
-   "who": "Quique",
+   "who": "Tío Fede",
    "mode": "normal",
-   "text": "«Ella» es la bici vieja de Ramón. Cruje más que sus rodillas.",
-   "at": 30.682,
-   "dur": 3.114
+   "text": "Vale, el amigo invisible soy yo. Me recorté porque salía con tres papadas.",
+   "at": 31.095,
+   "dur": 4.544
   },
   {
-   "who": "Quique",
+   "who": "Lidia",
    "mode": "normal",
-   "text": "Y Rocío es la bici nueva. Viene de Australia. En una caja.",
-   "at": 34.526,
-   "dur": 3.187
+   "text": "¿Y por qué hay una foto tuya pegada en tu nevera?",
+   "at": 36.369,
+   "dur": 2.399
   },
   {
-   "who": "Ramón",
+   "who": "Tío Fede",
    "mode": "normal",
-   "text": "¿Y por qué le has puesto Rocío a una bici?",
-   "at": 38.443,
-   "dur": 2.422
-  },
-  {
-   "who": "Quique",
-   "mode": "normal",
-   "text": "Porque es lo que vas a sudar, Ramón. El jueves, a las siete.",
-   "at": 41.595,
-   "dur": 3.016
+   "text": "Porque ahí salgo guapo. Y del jamón no sé nada.",
+   "at": 39.497,
+   "dur": 2.816
   }
  ],
  "outro": {
-  "text": "¿Qué nombre le pondrías tú a la bici nueva?",
-  "at": 44.991
+  "text": "¿Tú también te habrías recortado de la foto?",
+  "at": 42.693
  },
- "duration": 48.52,
- "group": "Spinning 7:00 · Gym Los Olmos 💪",
- "theme": "chicle",
+ "duration": 46.32,
+ "group": "Amigo Invisible · Familia Rueda 🎁",
+ "theme": "menta",
  "members": [
   {
-   "name": "Bea",
-   "color": "#db2777",
+   "name": "Lidia",
+   "color": "#e0457a",
    "voz": "chica"
   },
   {
-   "name": "Ramón",
-   "color": "#7c3aed",
-   "voz": "abuelo"
+   "name": "Tía Herminia",
+   "color": "#8a4fd6",
+   "voz": "abuela"
   },
   {
-   "name": "Susi",
-   "color": "#0891b2",
-   "voz": "mujer"
-  },
-  {
-   "name": "Quique",
-   "color": "#ea580c",
+   "name": "Borja",
+   "color": "#2d7be0",
    "voz": "chico"
+  },
+  {
+   "name": "Tío Fede",
+   "color": "#d9822b",
+   "voz": "hombre"
   }
  ]
 }
