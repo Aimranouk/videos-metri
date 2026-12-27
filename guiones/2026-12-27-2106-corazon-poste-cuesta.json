@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "Aparece un CORAZÓN «M + P» en el poste de la cuesta… ¿de quién? 💘",
+  "mood": "noche",
+  "barrio": "la-cuesta",
+  "cast": ["rosi", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Esta noche ha aparecido algo pintado en el poste de la cuesta. Y el pueblo arde."},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari... un corazón enorme. Y dentro pone «M más P».", "bubble": "¡M + P!", "react": ["mari"]},
+    {"who": "mari", "to": "paco", "text": "Paco, la M es Maruja, la del horno. Seguro.", "bubble": "¡MARUJA!", "react": ["paco"]},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "¿Y la P? ¿No será Pascual, el que trae el butano?", "bubble": "¡PASCUAL!"},
+    {"who": "rosi", "text": "Pascual sube la cuesta tres veces al día. Y nadie gasta tanto butano.", "bubble": "¡TRES VECES!", "react": ["mari", "paco"]},
+    {"who": "mari", "text": "Dicen que se fugan en la furgoneta del butano el día de Reyes."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡QUE MARUJA Y PASCUAL SE FUGAN CON LAS BOMBONAS!!", "bubble": "¡FUGA!", "react": ["mari", "paco"]},
+    {"who": "narrador", "text": "Paco se queda muy calladito en el cable. Demasiado calladito."},
+    {"who": "paco", "to": "mari", "text": "Mari... la M eres tú. Y la P soy yo. Lo pinté con el pico.", "bubble": "¡FUI YO!", "react": ["mari", "rosi"]},
+    {"who": "mari", "to": "paco", "text": "¿Toda la noche pintando? ¿Y no podías traerme una miga de pan como todo el mundo?", "bubble": "¡UNA MIGA!"}
+  ],
+  "outro": "¿Tú habrías aceptado la declaración de Paco?"
+}
