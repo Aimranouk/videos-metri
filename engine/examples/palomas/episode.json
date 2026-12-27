@@ -1,149 +1,142 @@
 {
- "title": "La campana del pueblo suena UNA vez a las 3… ¿quién la toca? 🔔",
+ "title": "La frutera Reme se va con el CIRCO… ¿y la frutería? 🍊",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "pepe",
-  "carmen",
-  "mari"
+  "toni",
+  "rosi",
+  "paco"
  ],
  "set": "cable",
- "barrio": "tejados-pueblo",
+ "barrio": "el-mercado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las tres en punto, la campana del pueblo suena una sola vez.",
+   "text": "A las siete de la mañana, en el mercado, empezó a volar fruta.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 3.243
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe... la iglesia está cerrada. Y la campana suena igual.",
-   "at": 4.997,
-   "dur": 3.218,
-   "to": "pepe",
+   "text": "Toni... he visto naranjas volando encima del toldo de Reme.",
+   "at": 4.123,
+   "dur": 2.854,
+   "to": "toni",
    "bubble": {
-    "text": "¡CERRADA!",
-    "over": "pepe"
+    "text": "¡NARANJAS!",
+    "over": "toni"
    },
    "react": [
-    "pepe"
+    "toni"
    ]
   },
   {
-   "who": "pepe",
+   "who": "toni",
    "mode": "normal",
-   "text": "Eso es una señal. Alguien avisa a alguien.",
-   "at": 8.395,
-   "dur": 2.38,
-   "to": "mari",
+   "text": "Rosi, que el nieto de Reme hace malabares. Se va con un circo.",
+   "at": 7.156,
+   "dur": 3.22,
+   "to": "rosi",
    "bubble": {
-    "text": "¡SEÑAL!",
-    "over": "mari"
+    "text": "¡UN CIRCO!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Y Reme ha puesto un cartel. Que cierra el puesto en enero.",
+   "at": 10.556,
+   "dur": 2.913,
+   "to": "paco",
+   "bubble": {
+    "text": "¡CIERRA!",
+    "over": "paco"
    }
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "El sacristán tiene la llave. Y está soltero desde agosto.",
-   "at": 10.956,
-   "dur": 2.896,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡SOLTERO!",
-    "over": "carmen"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pues a las tres y cinco se enciende la luz del estanco.",
-   "at": 14.031,
-   "dur": 2.991
-  },
-  {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Y el alcalde ha vendido el tractor. Ahí lo dejo.",
-   "at": 17.552,
-   "dur": 2.525,
+   "text": "Y se ha comprado unas mallas brillantes. Lo dice la del pescado.",
+   "at": 13.999,
+   "dur": 3.449,
    "bubble": {
-    "text": "¡EL TRACTOR!",
-    "over": "pepe"
+    "text": "¡MALLAS!",
+    "over": "paco"
    },
    "react": [
-    "mari",
-    "carmen"
+    "toni",
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Una campanada para salir, dos para volver. Está clarísimo.",
-   "at": 20.258,
-   "dur": 2.921
+   "text": "Vende la frutería para pagarle el circo al nieto. Clarísimo.",
+   "at": 17.628,
+   "dur": 3.299
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡QUE EL ALCALDE SE FUGA CON LA DEL ESTANCO Y EL SACRISTÁN LES AVISA!!",
-   "at": 23.509,
-   "dur": 3.62,
+   "text": "¡¡QUE SE VA REME DE DOMADORA Y NOS DEJA SIN FRUTERÍA!!",
+   "at": 21.257,
+   "dur": 2.689,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "carmen"
+    "over": "rosi"
    },
    "react": [
-    "pepe",
-    "mari"
+    "paco",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, a las tres, las tres palomas vigilan el campanario.",
-   "at": 27.309,
-   "dur": 3.541
+   "text": "Las tres palomas bajan al puesto. Reme está sola, con tres naranjas.",
+   "at": 24.126,
+   "dur": 4.173
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Pepe se duerme en la cuerda... se da la vuelta... y suena la campana.",
-   "at": 31.03,
-   "dur": 3.432
+   "text": "Lanza una, lanza dos, lanza tres... y el nieto aplaude: ¡muy bien, abuela!",
+   "at": 28.479,
+   "dur": 3.968
   },
   {
-   "who": "mari",
+   "who": "paco",
    "mode": "normal",
-   "text": "¿Cómo? ¿Que eras tú? ¿Todas las noches?",
-   "at": 34.642,
-   "dur": 1.7,
-   "to": "pepe",
+   "text": "¿Que la de los malabares es ella? ¿Para la fiesta del mercado?",
+   "at": 32.627,
+   "dur": 3.0,
+   "to": "rosi",
    "bubble": {
-    "text": "¡ERAS TÚ!",
-    "over": "pepe"
+    "text": "¡ES ELLA!",
+    "over": "rosi"
    },
    "react": [
-    "carmen"
+    "toni"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pero lo del alcalde y la del estanco... eso sí es verdad.",
-   "at": 36.522,
-   "dur": 3.102
+   "text": "Pues que no practique con melones. Que ayer casi me descalabra.",
+   "at": 35.806,
+   "dur": 3.299
   }
  ],
  "outro": {
-  "text": "¿Tú habrías vigilado el campanario?",
-  "at": 40.004
+  "text": "¿Tú habrías dado por perdida la frutería?",
+  "at": 39.486
  },
- "duration": 43.27
+ "duration": 43.11
 }
