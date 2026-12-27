@@ -1,136 +1,121 @@
 {
- "title": "La estatua de la plaza amanece cada día con BUFANDA 🧣",
+ "title": "Doña Pura ENTIERRA algo bajo el álamo… «lo de Ramón» 🌳",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "paco"
+  "carmen",
+  "pepe",
+  "lola"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres noches seguidas. Y la estatua de la plaza amanece con bufanda.",
+   "text": "En la alameda hay un agujero recién tapado. Y nadie quiere decir qué hay dentro.",
    "at": 0.35,
-   "dur": 3.691
+   "dur": 4.224
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari... la bufanda de hoy es roja. Ayer era verde.",
-   "at": 4.571,
-   "dur": 2.339,
-   "to": "mari",
+   "text": "Pepe... anoche doña Pura cavó bajo el álamo grande. Con una pala.",
+   "at": 5.104,
+   "dur": 3.509,
+   "to": "pepe",
    "bubble": {
-    "text": "¡ROJA!",
-    "over": "mari"
+    "text": "¡UNA PALA!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Paco, eso es un admirador secreto. Una estatua no se abriga sola.",
-   "at": 7.09,
-   "dur": 3.477,
-   "to": "paco",
-   "bubble": {
-    "text": "¡ADMIRADOR!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pues esto se investiga. Yo he encontrado lana en el banco.",
-   "at": 10.747,
-   "dur": 3.085,
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Lola, y dijo bajito: «Aquí se queda lo de Ramón para siempre».",
+   "at": 9.143,
+   "dur": 3.42,
    "to": "lola",
    "bubble": {
-    "text": "¡PISTA!",
+    "text": "¿RAMÓN?",
     "over": "lola"
-   }
-  },
-  {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Y huellas de zapatilla de cuadros. Talla treinta y seis.",
-   "at": 14.362,
-   "dur": 2.789,
-   "to": "paco",
-   "bubble": {
-    "text": "¡HUELLAS!",
-    "over": "paco"
    },
    "react": [
-    "paco"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Treinta y seis... Eso es pie de señora mayor con prisa.",
-   "at": 17.331,
-   "dur": 2.687
+   "text": "Ramón es su marido. Y esta mañana no ha salido a por el pan.",
+   "at": 12.743,
+   "dur": 3.044
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Esta noche no duerme nadie. Guardia en la fuente.",
-   "at": 20.198,
-   "dur": 2.702,
-   "to": "mari"
+   "text": "Ni a la partida de dominó. Lleva cuarenta años sin faltar.",
+   "at": 15.966,
+   "dur": 3.341
   },
   {
-   "who": "narrador",
+   "who": "pepe",
    "mode": "normal",
-   "text": "A las tres de la mañana, una sombra con agujas se acerca.",
-   "at": 23.08,
-   "dur": 3.156
+   "text": "Y el agujero tiene justo el tamaño de una cabeza.",
+   "at": 19.487,
+   "dur": 2.826
   },
   {
    "who": "lola",
    "mode": "shout",
-   "text": "¡¡Es la abuela Celia, y le está tomando medidas a la estatua!!",
-   "at": 26.566,
-   "dur": 2.896,
+   "text": "¡¡QUE DOÑA PURA HA ENTERRADO A RAMÓN BAJO EL ÁLAMO!!",
+   "at": 22.643,
+   "dur": 2.413,
    "bubble": {
-    "text": "¡MEDIDAS!",
+    "text": "¡ESCÁNDALO!",
     "over": "lola"
    },
    "react": [
-    "mari",
-    "paco"
+    "carmen",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Dice que su nieto mide igual. Y nunca se está quieto para probar.",
-   "at": 29.642,
-   "dur": 3.081,
-   "to": "lola"
+   "text": "Entonces se abre una ventana. Sale Ramón. Calvo como una bombilla.",
+   "at": 25.236,
+   "dur": 3.797
   },
   {
-   "who": "paco",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Normal. Es el único del pueblo que no protesta en las pruebas.",
-   "at": 32.903,
-   "dur": 3.139
+   "text": "Lo de Ramón era su peluquín. Doña Pura no lo aguantaba más.",
+   "at": 29.213,
+   "dur": 3.523
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Y él no sale de casa porque cree que nadie sabía que era calvo.",
+   "at": 32.916,
+   "dur": 3.614
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Pues que no lo busque. Lo desenterré y ahora es mi nido. Calentito.",
+   "at": 36.711,
+   "dur": 3.362
   }
  ],
  "outro": {
-  "text": "¿Tú qué habrías pensado de la bufanda?",
-  "at": 36.422
+  "text": "¿Tú le habrías enterrado el peluquín?",
+  "at": 40.453
  },
- "duration": 39.6
+ "duration": 43.69
 }
