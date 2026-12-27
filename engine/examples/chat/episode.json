@@ -1,5 +1,5 @@
 {
- "title": "Regalan una FOTO de la familia… con alguien RECORTADO ✂️",
+ "title": "El hámster de clase pasa la Navidad con Javi… y vuelven SEIS 🐹",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,121 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 10:12. Alguien abre su regalo del amigo invisible… y se queda helada.",
+   "text": "Nueve de la noche. Una pregunta inocente pone a todo el grupo a investigar.",
    "at": 0.35,
-   "dur": 4.245
+   "dur": 4.117
   },
   {
-   "who": "Lidia",
+   "who": "Javi",
    "mode": "normal",
-   "text": "Me ha tocado una foto de toda la familia. Con marco dorado.",
-   "at": 5.325,
-   "dur": 3.02
+   "text": "Pregunta rápida. Bigotes, el hámster de clase, ¿era uno solo?",
+   "at": 5.197,
+   "dur": 3.577
   },
   {
-   "who": "Lidia",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Pero falta uno. Hay un hueco recortado con tijeras.",
-   "at": 9.075,
-   "dur": 2.626,
-   "react": [
-    "Tía Herminia"
-   ]
+   "text": "Uno solo, Javi. Te lo llevaste tú por Navidad. ¿Qué pasa?",
+   "at": 9.505,
+   "dur": 2.982
   },
   {
-   "who": "Tía Herminia",
-   "mode": "normal",
-   "text": "¡Ay, Virgen santa! ¿Y a quién han recortado?",
-   "at": 12.432,
-   "dur": 2.46
-  },
-  {
-   "who": "Borja",
-   "mode": "normal",
-   "text": "Es la foto de la boda de la prima. Al lado de la tía estaba…",
-   "at": 15.622,
-   "dur": 2.998
-  },
-  {
-   "who": "Tía Herminia",
-   "mode": "normal",
-   "text": "¡El tío Fede! ¡Lo han echado de la familia!",
-   "at": 19.35,
-   "dur": 2.373
-  },
-  {
-   "who": "Tío Fede",
-   "mode": "normal",
-   "text": "Pues me entero ahora. Qué bonito, ¿eh?",
-   "at": 22.452,
-   "dur": 1.98
-  },
-  {
-   "who": "Borja",
+   "who": "Javi",
    "mode": "deleted",
-   "text": "Igual es por lo del jamón de Nochebuena.",
-   "at": 25.162,
-   "dur": 2.183
+   "text": "Nada. Es que ahora hay seis.",
+   "at": 13.217,
+   "dur": 1.579
   },
   {
-   "who": "Tía Herminia",
-   "mode": "shout",
-   "text": "¡¿QUIÉN SE COMIÓ EL JAMÓN DE NOCHEBUENA?!",
-   "at": 28.225,
-   "dur": 2.139,
+   "who": "Abuela Tere",
+   "mode": "normal",
+   "text": "¡Que lo he leído antes de que lo borres! ¿Cómo que seis?",
+   "at": 15.525,
+   "dur": 2.779,
    "react": [
-    "Tío Fede"
+    "Nuria"
    ]
   },
   {
-   "who": "Tío Fede",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Vale, el amigo invisible soy yo. Me recorté porque salía con tres papadas.",
-   "at": 31.095,
-   "dur": 4.544
+   "text": "A ver, detectives. Javi, ¿desde cuándo hay más de un Bigotes?",
+   "at": 19.034,
+   "dur": 3.003
   },
   {
-   "who": "Lidia",
+   "who": "Javi",
    "mode": "normal",
-   "text": "¿Y por qué hay una foto tuya pegada en tu nevera?",
-   "at": 36.369,
-   "dur": 2.399
+   "text": "Desde el día dos. Se me escapó y compré otro igualito.",
+   "at": 22.767,
+   "dur": 3.029
   },
   {
-   "who": "Tío Fede",
+   "who": "Abuela Tere",
    "mode": "normal",
-   "text": "Porque ahí salgo guapo. Y del jamón no sé nada.",
-   "at": 39.497,
-   "dur": 2.816
+   "text": "¿Y el de verdad? ¿Dónde estaba el de verdad?",
+   "at": 26.526,
+   "dur": 2.208
+  },
+  {
+   "who": "Javi",
+   "mode": "normal",
+   "text": "Detrás del sofá. Comiendo turrón. Y muy bien acompañado.",
+   "at": 29.464,
+   "dur": 3.243
+  },
+  {
+   "who": "Nuria",
+   "mode": "shout",
+   "text": "¡¡QUE BIGOTES HA TENIDO CRÍAS EN TU SALÓN!!",
+   "at": 33.587,
+   "dur": 2.432,
+   "react": [
+    "Abuela Tere"
+   ]
+  },
+  {
+   "who": "Profe Marisa",
+   "mode": "normal",
+   "text": "Bigotes es chico, Nuria. La que compró Javi, no. Enhorabuena, abuelo.",
+   "at": 36.749,
+   "dur": 3.716
+  },
+  {
+   "who": "Javi",
+   "mode": "normal",
+   "text": "Pues arreglado. Regalo de Reyes: un hámster para cada niño.",
+   "at": 41.195,
+   "dur": 3.332
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías recortado de la foto?",
-  "at": 42.693
+  "text": "¿Tú qué harías con seis hámsteres?",
+  "at": 44.908
  },
- "duration": 46.32,
- "group": "Amigo Invisible · Familia Rueda 🎁",
- "theme": "menta",
+ "duration": 47.98,
+ "group": "Familias 2ºB · Cole Las Acacias 🎒",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Lidia",
-   "color": "#e0457a",
-   "voz": "chica"
+   "name": "Javi",
+   "color": "#2d7be0",
+   "voz": "hombre"
   },
   {
-   "name": "Tía Herminia",
-   "color": "#8a4fd6",
+   "name": "Nuria",
+   "color": "#e0457a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Abuela Tere",
+   "color": "#1f8f6a",
    "voz": "abuela"
   },
   {
-   "name": "Borja",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Tío Fede",
-   "color": "#d9822b",
-   "voz": "hombre"
+   "name": "Profe Marisa",
+   "color": "#c46a12",
+   "voz": "chica"
   }
  ]
 }
