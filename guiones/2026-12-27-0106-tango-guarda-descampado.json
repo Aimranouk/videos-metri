@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El guarda del descampado baila TANGO cada tarde… ¿con quién? 💃",
+  "mood": "atardecer",
+  "barrio": "el-descampado",
+  "cast": ["toni", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el barrio sabía lo del guarda del descampado. Hasta esta tarde."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... Eladio, el guarda, baila tango aquí detrás. Cada tarde.", "bubble": "¡TANGO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe, y no baila solo. Con una señora de abrigo rojo y pañuelo.", "bubble": "¡ABRIGO ROJO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "text": "Abrigo rojo solo tiene uno en el barrio. Begoña, la del bar.", "bubble": "¡BEGOÑA!"},
+    {"who": "toni", "text": "¿Begoña? Pero si está casada con Julián desde hace veinte años."},
+    {"who": "rosi", "to": "toni", "mode": "whisper", "text": "Y Julián cierra el bar justo a la hora del tango. Qué casualidad.", "bubble": "¡CASUALIDAD!", "react": ["toni", "pepe"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡QUE BEGOÑA SE VA A ESCAPAR CON EL GUARDA A BAILAR A ARGENTINA!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Justo en la vuelta final, el viento le arranca el pañuelo a la señora."},
+    {"who": "rosi", "to": "pepe", "text": "Pepe... tiene bigote. ¡Es Julián! Con el abrigo de su mujer.", "bubble": "¡ES JULIÁN!", "react": ["toni", "pepe"]},
+    {"who": "toni", "text": "Dice que el sábado hay concurso, y que en su casa los pasos los lleva Begoña."},
+    {"who": "pepe", "text": "Normal. En ese bar también manda ella. Él solo pone las aceitunas.", "bubble": "¡ZASCA!", "react": ["toni", "rosi"]}
+  ],
+  "outro": "¿Tú quién crees que gana el concurso del sábado?"
+}
