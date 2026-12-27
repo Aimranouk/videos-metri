@@ -1,152 +1,136 @@
 {
- "title": "El guarda del descampado baila TANGO cada tarde… ¿con quién? 💃",
+ "title": "La estatua de la plaza amanece cada día con BUFANDA 🧣",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "pepe"
+  "lola",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el barrio sabía lo del guarda del descampado. Hasta esta tarde.",
+   "text": "Tres noches seguidas. Y la estatua de la plaza amanece con bufanda.",
    "at": 0.35,
-   "dur": 3.904
+   "dur": 3.691
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... Eladio, el guarda, baila tango aquí detrás. Cada tarde.",
-   "at": 4.784,
-   "dur": 3.221,
-   "to": "rosi",
+   "text": "Mari... la bufanda de hoy es roja. Ayer era verde.",
+   "at": 4.571,
+   "dur": 2.339,
+   "to": "mari",
    "bubble": {
-    "text": "¡TANGO!",
-    "over": "rosi"
+    "text": "¡ROJA!",
+    "over": "mari"
    },
    "react": [
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Pepe, y no baila solo. Con una señora de abrigo rojo y pañuelo.",
-   "at": 8.535,
-   "dur": 3.512,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡ABRIGO ROJO!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
+   "who": "mari",
    "mode": "normal",
-   "text": "Abrigo rojo solo tiene uno en el barrio. Begoña, la del bar.",
-   "at": 12.227,
-   "dur": 3.382,
-   "to": "toni",
+   "text": "Paco, eso es un admirador secreto. Una estatua no se abriga sola.",
+   "at": 7.09,
+   "dur": 3.477,
+   "to": "paco",
    "bubble": {
-    "text": "¡BEGOÑA!",
-    "over": "toni"
+    "text": "¡ADMIRADOR!",
+    "over": "paco"
+   },
+   "react": [
+    "paco"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pues esto se investiga. Yo he encontrado lana en el banco.",
+   "at": 10.747,
+   "dur": 3.085,
+   "to": "lola",
+   "bubble": {
+    "text": "¡PISTA!",
+    "over": "lola"
    }
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿Begoña? Pero si está casada con Julián desde hace veinte años.",
-   "at": 15.79,
-   "dur": 3.29
-  },
-  {
-   "who": "rosi",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Y Julián cierra el bar justo a la hora del tango. Qué casualidad.",
-   "at": 19.609,
-   "dur": 3.231,
-   "to": "toni",
+   "text": "Y huellas de zapatilla de cuadros. Talla treinta y seis.",
+   "at": 14.362,
+   "dur": 2.789,
+   "to": "paco",
    "bubble": {
-    "text": "¡CASUALIDAD!",
-    "over": "toni"
+    "text": "¡HUELLAS!",
+    "over": "paco"
    },
    "react": [
-    "toni",
-    "pepe"
+    "paco"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡QUE BEGOÑA SE VA A ESCAPAR CON EL GUARDA A BAILAR A ARGENTINA!!",
-   "at": 23.17,
-   "dur": 3.312,
-   "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "pepe"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
+   "who": "mari",
+   "mode": "normal",
+   "text": "Treinta y seis... Eso es pie de señora mayor con prisa.",
+   "at": 17.331,
+   "dur": 2.687
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Esta noche no duerme nadie. Guardia en la fuente.",
+   "at": 20.198,
+   "dur": 2.702,
+   "to": "mari"
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Justo en la vuelta final, el viento le arranca el pañuelo a la señora.",
-   "at": 26.662,
-   "dur": 3.605
+   "text": "A las tres de la mañana, una sombra con agujas se acerca.",
+   "at": 23.08,
+   "dur": 3.156
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Pepe... tiene bigote. ¡Es Julián! Con el abrigo de su mujer.",
-   "at": 30.447,
-   "dur": 3.015,
-   "to": "pepe",
+   "who": "lola",
+   "mode": "shout",
+   "text": "¡¡Es la abuela Celia, y le está tomando medidas a la estatua!!",
+   "at": 26.566,
+   "dur": 2.896,
    "bubble": {
-    "text": "¡ES JULIÁN!",
-    "over": "pepe"
+    "text": "¡MEDIDAS!",
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "pepe"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "mari",
    "mode": "normal",
-   "text": "Dice que el sábado hay concurso, y que en su casa los pasos los lleva Begoña.",
-   "at": 33.642,
-   "dur": 4.041
+   "text": "Dice que su nieto mide igual. Y nunca se está quieto para probar.",
+   "at": 29.642,
+   "dur": 3.081,
+   "to": "lola"
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Normal. En ese bar también manda ella. Él solo pone las aceitunas.",
-   "at": 37.863,
-   "dur": 3.831,
-   "bubble": {
-    "text": "¡ZASCA!",
-    "over": "pepe"
-   },
-   "react": [
-    "toni",
-    "rosi"
-   ]
+   "text": "Normal. Es el único del pueblo que no protesta en las pruebas.",
+   "at": 32.903,
+   "dur": 3.139
   }
  ],
  "outro": {
-  "text": "¿Tú quién crees que gana el concurso del sábado?",
-  "at": 42.075
+  "text": "¿Tú qué habrías pensado de la bufanda?",
+  "at": 36.422
  },
- "duration": 45.86
+ "duration": 39.6
 }
