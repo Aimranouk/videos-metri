@@ -1,5 +1,5 @@
 {
- "title": "Tía Merche presenta NOVIO en Nochevieja… y está en el grupo 🥂",
+ "title": "El tupper de Iñaki DESAPARECE cada día… y hay sospechosa 🥡",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,124 +10,113 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Merche escribe en el grupo de Nochevieja. Y ya nadie duerme tranquilo.",
+   "text": "Lunes, 14:02. En el grupo de la oficina alguien pide justicia.",
    "at": 0.35,
-   "dur": 3.581
+   "dur": 4.075
   },
   {
-   "who": "Merche",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Este año en Nochevieja os presento a ALGUIEN. Llevamos juntos desde marzo.",
-   "at": 4.661,
-   "dur": 4.096
+   "text": "Tercer día seguido. Mi tupper de macarrones ha vuelto a desaparecer.",
+   "at": 5.155,
+   "dur": 3.811
   },
   {
-   "who": "Lucía",
+   "who": "Vero",
    "mode": "normal",
-   "text": "¡¿Tía Merche tiene novio?! ¿Quién es? ¿Lo conocemos?",
-   "at": 9.487,
-   "dur": 2.393,
-   "react": [
-    "Abuelo Venancio"
-   ]
+   "text": "Yo he visto a alguien rondando la nevera a las once.",
+   "at": 9.696,
+   "dur": 2.624
   },
   {
-   "who": "Abuelo Venancio",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Si es el del butano, que sepas que está casado.",
-   "at": 12.611,
-   "dur": 2.741
+   "text": "Y yo he encontrado un tenedor con pintalabios rojo en el fregadero.",
+   "at": 13.05,
+   "dur": 3.833
   },
   {
-   "who": "Rafa",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Yo digo que es uno de internet. De esos que piden dinero.",
-   "at": 16.082,
-   "dur": 3.301
+   "text": "¿Rojo? En esta planta solo lleva rojo una persona...",
+   "at": 17.614,
+   "dur": 2.636
   },
   {
-   "who": "Lucía",
-   "mode": "normal",
-   "text": "Tía, ¿te ha dicho que es militar y vive en un barco?",
-   "at": 20.113,
-   "dur": 2.551
-  },
-  {
-   "who": "Merche",
+   "who": "Vero",
    "mode": "deleted",
-   "text": "Bueno... me pidió veinte euros para las uvas.",
-   "at": 23.394,
-   "dur": 2.236
+   "text": "La jefa. Lo digo y lo borro.",
+   "at": 20.98,
+   "dur": 1.579
   },
   {
-   "who": "Rafa",
+   "who": "Sole",
+   "mode": "normal",
+   "text": "Hoy he dejado el móvil grabando detrás del microondas.",
+   "at": 23.288,
+   "dur": 3.123
+  },
+  {
+   "who": "Vero",
    "mode": "shout",
-   "text": "¡¡MERCHE, QUE TE ESTÁ ESTAFANDO, DÉJALO HOY MISMO!!",
-   "at": 26.51,
-   "dur": 2.56,
+   "text": "¡¿Y qué sale en el vídeo, Sole?!",
+   "at": 27.291,
+   "dur": 1.536,
    "react": [
-    "Lucía"
+    "Iñaki"
    ]
   },
   {
-   "who": "Merche",
+   "who": "Sole",
    "mode": "normal",
-   "text": "Vale, Rafa. Te dejo. Pero devuélveme los veinte euros.",
-   "at": 29.8,
-   "dur": 2.982
+   "text": "La jefa. Comiéndose los macarrones con los ojos cerrados.",
+   "at": 29.557,
+   "dur": 3.234
   },
   {
-   "who": "Lucía",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "¿RAFA? ¿El que lleva una hora llamándose estafador a sí mismo?",
-   "at": 33.512,
-   "dur": 2.994,
-   "react": [
-    "Abuelo Venancio"
-   ]
+   "text": "Ya... Es que los hace mi madre. Y la jefa es mi madre.",
+   "at": 33.521,
+   "dur": 2.67
   },
   {
-   "who": "Rafa",
+   "who": "Vero",
    "mode": "normal",
-   "text": "Las uvas ya están compradas, ¿eh? Y sin pepitas.",
-   "at": 37.236,
-   "dur": 2.728
+   "text": "¿Y el ascenso que te dieron en marzo?",
+   "at": 36.921,
+   "dur": 2.005
   },
   {
-   "who": "Abuelo Venancio",
+   "who": "Iñaki",
    "mode": "normal",
-   "text": "Pues yo lo del butano no lo descartaría.",
-   "at": 40.693,
-   "dur": 2.651
+   "text": "Ese fue por las croquetas.",
+   "at": 39.656,
+   "dur": 1.483
   }
  ],
  "outro": {
-  "text": "¿Tú cómo presentarías a tu pareja en Nochevieja?",
-  "at": 43.724
+  "text": "¿Tú le dirías algo a la jefa?",
+  "at": 41.519
  },
- "duration": 47.7,
- "group": "Nochevieja en casa de Merche 🥂",
- "theme": "noche",
+ "duration": 44.47,
+ "group": "Contabilidad 2ª planta 🧾",
+ "theme": "menta",
  "members": [
   {
-   "name": "Merche",
+   "name": "Iñaki",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Vero",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Lucía",
-   "color": "#8a4fe0",
-   "voz": "chica"
-  },
-  {
-   "name": "Abuelo Venancio",
+   "name": "Sole",
    "color": "#1f8f6a",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Rafa",
-   "color": "#2d7be0",
-   "voz": "hombre"
+   "voz": "abuela"
   }
  ]
 }
