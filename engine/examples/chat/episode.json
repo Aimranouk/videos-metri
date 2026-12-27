@@ -1,5 +1,5 @@
 {
- "title": "El tomate de la parcela 9 pesa DOS KILOS… ¿y ese olor? 🍅",
+ "title": "Del maletero del coche rojo salen RISAS cada medianoche 🚗",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,115 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, ocho de la mañana. En el grupo del huerto urbano estalla la guerra.",
+   "text": "Jueves, medianoche. En el grupo del garaje aparece una foto que lo cambia todo.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 4.37
   },
   {
-   "who": "Paquita",
+   "who": "Leire",
    "mode": "normal",
-   "text": "¿Habéis visto el tomate de la parcela nueve? Pesa dos kilos. DOS.",
-   "at": 5.176,
-   "dur": 3.611
+   "text": "Nota en el coche rojo: «Esta noche, a las doce. Trae la llave.»",
+   "at": 5.45,
+   "dur": 3.17
   },
   {
-   "who": "Jessi",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Eso no es natural. Ahí hay trampa, fijo.",
-   "at": 9.517,
-   "dur": 2.024
+   "text": "El coche rojo es de Moisés. Y su mujer está en el pueblo.",
+   "at": 9.35,
+   "dur": 3.592
   },
   {
-   "who": "Toño",
+   "who": "Leire",
    "mode": "normal",
-   "text": "Yo solo le echo agua y mucho cariño.",
-   "at": 12.271,
-   "dur": 2.208
-  },
-  {
-   "who": "Paquita",
-   "mode": "normal",
-   "text": "Pues anoche te vi regando a las tres de la mañana. Con linterna.",
-   "at": 15.209,
-   "dur": 3.652,
+   "text": "Bajé a por la bici y del maletero salían risas. Muchas risas.",
+   "at": 13.672,
+   "dur": 3.498,
    "react": [
-    "Jessi"
+    "Charo"
    ]
   },
   {
-   "who": "Jessi",
+   "who": "Charo",
    "mode": "normal",
-   "text": "¿A las tres? ¿Y qué llevaba la regadera, Paquita?",
-   "at": 19.591,
-   "dur": 2.352
+   "text": "Y aplausos. Yo también los oí. Desde el trastero.",
+   "at": 17.9,
+   "dur": 2.8
   },
   {
-   "who": "Paquita",
-   "mode": "normal",
-   "text": "Algo marrón. Con trocitos. Y olía a garbanzos.",
-   "at": 22.673,
-   "dur": 2.86
-  },
-  {
-   "who": "Jessi",
+   "who": "Leire",
    "mode": "shout",
-   "text": "¡¡TOÑO RIEGA LOS TOMATES CON COCIDO!!",
-   "at": 26.414,
-   "dur": 1.892,
+   "text": "¡¡MOISÉS MONTA FIESTAS EN EL MALETERO!!",
+   "at": 21.579,
+   "dur": 2.017,
    "react": [
-    "Paquita"
+    "Charo"
    ]
   },
   {
-   "who": "Toño",
+   "who": "Moisés",
+   "mode": "normal",
+   "text": "¿Fiestas? Si me acuesto a las diez. La llave la tiene otra persona.",
+   "at": 24.327,
+   "dur": 3.597
+  },
+  {
+   "who": "Moisés",
+   "mode": "normal",
+   "text": "Charo, ¿lo cuentas tú o lo cuento yo?",
+   "at": 28.654,
+   "dur": 2.172
+  },
+  {
+   "who": "Charo",
    "mode": "deleted",
-   "text": "No lo digáis muy alto, que es de mi suegra.",
-   "at": 29.036,
-   "dur": 2.325
+   "text": "Ay, Moisés, que me prometiste silencio.",
+   "at": 31.556,
+   "dur": 2.408
   },
   {
-   "who": "Toño",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Vale. Es el caldo de mi suegra. En casa no se lo come nadie.",
-   "at": 32.091,
-   "dur": 3.349
+   "text": "Vale. Soy yo. Ensayo monólogos en su maletero para el concurso del centro de mayores.",
+   "at": 34.694,
+   "dur": 5.003
   },
   {
-   "who": "Toño",
+   "who": "Charo",
    "mode": "normal",
-   "text": "Lo tiro al tomate y ella cree que me lo bebo yo.",
-   "at": 36.171,
-   "dur": 2.694
+   "text": "Los aplausos son una grabación. En casa mi marido no se ríe.",
+   "at": 40.427,
+   "dur": 3.739
   },
   {
-   "who": "Paquita",
+   "who": "Leire",
    "mode": "normal",
-   "text": "Pues el domingo me traes un litro. Que mis lechugas también tienen hambre.",
-   "at": 39.594,
-   "dur": 4.273
+   "text": "Mañana bajo con palomitas. Y Moisés cobra la entrada a dos euros.",
+   "at": 44.896,
+   "dur": 3.616
   }
  ],
  "outro": {
-  "text": "¿Tú también le darías el cocido de la suegra al tomate?",
-  "at": 44.247
+  "text": "¿Tú irías a ver los monólogos del maletero?",
+  "at": 48.892
  },
- "duration": 48.5,
- "group": "Huerto Las Acacias 🍅",
- "theme": "cielo",
+ "duration": 52.54,
+ "group": "Garaje Comunidad Los Pinos 🅿️",
+ "theme": "noche",
  "members": [
   {
-   "name": "Paquita",
-   "color": "#d1453b",
+   "name": "Charo",
+   "color": "#c2410c",
    "voz": "abuela"
   },
   {
-   "name": "Toño",
-   "color": "#3a6fd8",
+   "name": "Moisés",
+   "color": "#2563eb",
    "voz": "hombre"
   },
   {
-   "name": "Jessi",
-   "color": "#16876b",
+   "name": "Leire",
+   "color": "#0f9d58",
    "voz": "chica"
   }
  ]
