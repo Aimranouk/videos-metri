@@ -1,5 +1,5 @@
 {
- "title": "Alguien DESAFINA a propósito en el coro… y hoy lo han PILLADO 🎶",
+ "title": "El tomate de la parcela 9 pesa DOS KILOS… ¿y ese olor? 🍅",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,115 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy, 23:58. En el coro del barrio hay un saboteador. Y alguien grabó el ensayo.",
+   "text": "Domingo, ocho de la mañana. En el grupo del huerto urbano estalla la guerra.",
    "at": 0.35,
-   "dur": 5.331
+   "dur": 4.096
   },
   {
-   "who": "Remedios",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Alguien desafina a propósito en mi solo. Siempre en el mismo agudo.",
-   "at": 6.411,
-   "dur": 3.954
+   "text": "¿Habéis visto el tomate de la parcela nueve? Pesa dos kilos. DOS.",
+   "at": 5.176,
+   "dur": 3.611
   },
   {
-   "who": "Sonia",
+   "who": "Jessi",
    "mode": "normal",
-   "text": "Yo lo he oído. Justo cuando dices «amor». Es un gallo de los gordos.",
-   "at": 11.095,
-   "dur": 3.577
+   "text": "Eso no es natural. Ahí hay trampa, fijo.",
+   "at": 9.517,
+   "dur": 2.024
   },
   {
-   "who": "Dani",
-   "mode": "deleted",
-   "text": "Yo creo que es Julián, que lleva dos años queriendo el solo.",
-   "at": 15.402,
-   "dur": 3.043
-  },
-  {
-   "who": "Julián",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Lo he visto, Dani. Y para que lo sepáis, he grabado el ensayo con el móvil.",
-   "at": 19.175,
-   "dur": 4.127,
+   "text": "Yo solo le echo agua y mucho cariño.",
+   "at": 12.271,
+   "dur": 2.208
+  },
+  {
+   "who": "Paquita",
+   "mode": "normal",
+   "text": "Pues anoche te vi regando a las tres de la mañana. Con linterna.",
+   "at": 15.209,
+   "dur": 3.652,
    "react": [
-    "Dani"
+    "Jessi"
    ]
   },
   {
-   "who": "Julián",
+   "who": "Jessi",
    "mode": "normal",
-   "text": "Lo he escuchado diez veces. El gallo sale de la primera fila.",
-   "at": 24.032,
-   "dur": 3.613
+   "text": "¿A las tres? ¿Y qué llevaba la regadera, Paquita?",
+   "at": 19.591,
+   "dur": 2.352
   },
   {
-   "who": "Sonia",
+   "who": "Paquita",
+   "mode": "normal",
+   "text": "Algo marrón. Con trocitos. Y olía a garbanzos.",
+   "at": 22.673,
+   "dur": 2.86
+  },
+  {
+   "who": "Jessi",
    "mode": "shout",
-   "text": "¡¡EN LA PRIMERA FILA SOLO ESTÁ REMEDIOS!!",
-   "at": 28.525,
-   "dur": 2.129,
+   "text": "¡¡TOÑO RIEGA LOS TOMATES CON COCIDO!!",
+   "at": 26.414,
+   "dur": 1.892,
    "react": [
-    "Dani",
-    "Julián"
+    "Paquita"
    ]
   },
   {
-   "who": "Remedios",
-   "mode": "normal",
-   "text": "Vale. Soy yo. Desafino adrede.",
-   "at": 31.384,
-   "dur": 1.906
+   "who": "Toño",
+   "mode": "deleted",
+   "text": "No lo digáis muy alto, que es de mi suegra.",
+   "at": 29.036,
+   "dur": 2.325
   },
   {
-   "who": "Remedios",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Si lo canto bien, me ponen el solo en la boda de mi nieto. Y lloro seguro.",
-   "at": 34.02,
-   "dur": 4.149
+   "text": "Vale. Es el caldo de mi suegra. En casa no se lo come nadie.",
+   "at": 32.091,
+   "dur": 3.349
   },
   {
-   "who": "Julián",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Pues lo canto yo y asunto arreglado.",
-   "at": 38.898,
-   "dur": 2.378
+   "text": "Lo tiro al tomate y ella cree que me lo bebo yo.",
+   "at": 36.171,
+   "dur": 2.694
   },
   {
-   "who": "Remedios",
+   "who": "Paquita",
    "mode": "normal",
-   "text": "Ni hablar. Tú desafinas sin querer, que es peor.",
-   "at": 42.007,
-   "dur": 2.723
+   "text": "Pues el domingo me traes un litro. Que mis lechugas también tienen hambre.",
+   "at": 39.594,
+   "dur": 4.273
   }
  ],
  "outro": {
-  "text": "¿Quién debería cantar el solo en la boda? ¿Remedios o Julián?",
-  "at": 45.11
+  "text": "¿Tú también le darías el cocido de la suegra al tomate?",
+  "at": 44.247
  },
- "duration": 49.49,
- "group": "Coro Voces del Barrio 🎶",
- "theme": "menta",
+ "duration": 48.5,
+ "group": "Huerto Las Acacias 🍅",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Remedios",
-   "color": "#c2417a",
+   "name": "Paquita",
+   "color": "#d1453b",
    "voz": "abuela"
   },
   {
-   "name": "Julián",
-   "color": "#2f6fd0",
-   "voz": "abuelo"
+   "name": "Toño",
+   "color": "#3a6fd8",
+   "voz": "hombre"
   },
   {
-   "name": "Sonia",
-   "color": "#14866a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Dani",
-   "color": "#c06512",
-   "voz": "chico"
+   "name": "Jessi",
+   "color": "#16876b",
+   "voz": "chica"
   }
  ]
 }
