@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Las macetas de Fuensanta DESAPARECEN cada noche… y vuelven 🪴",
+  "mood": "atardecer",
+  "barrio": "pueblo-blanco",
+  "cast": ["lola", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "En el pueblo blanco, alguien se lleva las macetas de Fuensanta cada noche."},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola... anoche la pared de Fuensanta estaba vacía. Ni un geranio.", "bubble": "¡NI UNO!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "text": "Carmen, he visto a Ricardo, el vecino, rondando la pared a las doce.", "bubble": "¡RICARDO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Ricardo quiere ganar el concurso de macetas. Se las roba. Clarísimo.", "bubble": "¡LADRÓN!"},
+    {"who": "pepe", "text": "Y por la mañana vuelven. Las devuelve regaditas para que no se note.", "bubble": "¡REGADITAS!", "react": ["lola", "carmen"]},
+    {"who": "lola", "text": "Dicen que tiene el patio lleno de geranios del pueblo entero."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡QUE RICARDO SE ESTÁ LLEVANDO LAS FLORES DE TODO EL PUEBLO!!", "bubble": "¡ESCÁNDALO!", "react": ["pepe", "lola"]},
+    {"who": "narrador", "text": "Esa noche, las tres palomas vigilan desde la valla."},
+    {"who": "narrador", "text": "Sale Fuensanta en bata, mete las macetas en casa... y Ricardo le sujeta la puerta."},
+    {"who": "pepe", "to": "carmen", "text": "¿Que las guarda ella por la helada? ¿Y Ricardo la ayuda cada noche?", "bubble": "¡LA HELADA!", "react": ["lola"]},
+    {"who": "carmen", "text": "Pues Ricardo no quiere ganar el concurso. Quiere ganar a Fuensanta."}
+  ],
+  "outro": "¿Tú también habrías culpado a Ricardo?"
+}
