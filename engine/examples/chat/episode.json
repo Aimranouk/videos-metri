@@ -1,5 +1,5 @@
 {
- "title": "El hámster de clase pasa la Navidad con Javi… y vuelven SEIS 🐹",
+ "title": "Tía Merche presenta NOVIO en Nochevieja… y está en el grupo 🥂",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,124 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nueve de la noche. Una pregunta inocente pone a todo el grupo a investigar.",
+   "text": "Merche escribe en el grupo de Nochevieja. Y ya nadie duerme tranquilo.",
    "at": 0.35,
-   "dur": 4.117
+   "dur": 3.581
   },
   {
-   "who": "Javi",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Pregunta rápida. Bigotes, el hámster de clase, ¿era uno solo?",
-   "at": 5.197,
-   "dur": 3.577
+   "text": "Este año en Nochevieja os presento a ALGUIEN. Llevamos juntos desde marzo.",
+   "at": 4.661,
+   "dur": 4.096
   },
   {
-   "who": "Nuria",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Uno solo, Javi. Te lo llevaste tú por Navidad. ¿Qué pasa?",
-   "at": 9.505,
+   "text": "¡¿Tía Merche tiene novio?! ¿Quién es? ¿Lo conocemos?",
+   "at": 9.487,
+   "dur": 2.393,
+   "react": [
+    "Abuelo Venancio"
+   ]
+  },
+  {
+   "who": "Abuelo Venancio",
+   "mode": "normal",
+   "text": "Si es el del butano, que sepas que está casado.",
+   "at": 12.611,
+   "dur": 2.741
+  },
+  {
+   "who": "Rafa",
+   "mode": "normal",
+   "text": "Yo digo que es uno de internet. De esos que piden dinero.",
+   "at": 16.082,
+   "dur": 3.301
+  },
+  {
+   "who": "Lucía",
+   "mode": "normal",
+   "text": "Tía, ¿te ha dicho que es militar y vive en un barco?",
+   "at": 20.113,
+   "dur": 2.551
+  },
+  {
+   "who": "Merche",
+   "mode": "deleted",
+   "text": "Bueno... me pidió veinte euros para las uvas.",
+   "at": 23.394,
+   "dur": 2.236
+  },
+  {
+   "who": "Rafa",
+   "mode": "shout",
+   "text": "¡¡MERCHE, QUE TE ESTÁ ESTAFANDO, DÉJALO HOY MISMO!!",
+   "at": 26.51,
+   "dur": 2.56,
+   "react": [
+    "Lucía"
+   ]
+  },
+  {
+   "who": "Merche",
+   "mode": "normal",
+   "text": "Vale, Rafa. Te dejo. Pero devuélveme los veinte euros.",
+   "at": 29.8,
    "dur": 2.982
   },
   {
-   "who": "Javi",
-   "mode": "deleted",
-   "text": "Nada. Es que ahora hay seis.",
-   "at": 13.217,
-   "dur": 1.579
-  },
-  {
-   "who": "Abuela Tere",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "¡Que lo he leído antes de que lo borres! ¿Cómo que seis?",
-   "at": 15.525,
-   "dur": 2.779,
+   "text": "¿RAFA? ¿El que lleva una hora llamándose estafador a sí mismo?",
+   "at": 33.512,
+   "dur": 2.994,
    "react": [
-    "Nuria"
+    "Abuelo Venancio"
    ]
   },
   {
-   "who": "Nuria",
+   "who": "Rafa",
    "mode": "normal",
-   "text": "A ver, detectives. Javi, ¿desde cuándo hay más de un Bigotes?",
-   "at": 19.034,
-   "dur": 3.003
+   "text": "Las uvas ya están compradas, ¿eh? Y sin pepitas.",
+   "at": 37.236,
+   "dur": 2.728
   },
   {
-   "who": "Javi",
+   "who": "Abuelo Venancio",
    "mode": "normal",
-   "text": "Desde el día dos. Se me escapó y compré otro igualito.",
-   "at": 22.767,
-   "dur": 3.029
-  },
-  {
-   "who": "Abuela Tere",
-   "mode": "normal",
-   "text": "¿Y el de verdad? ¿Dónde estaba el de verdad?",
-   "at": 26.526,
-   "dur": 2.208
-  },
-  {
-   "who": "Javi",
-   "mode": "normal",
-   "text": "Detrás del sofá. Comiendo turrón. Y muy bien acompañado.",
-   "at": 29.464,
-   "dur": 3.243
-  },
-  {
-   "who": "Nuria",
-   "mode": "shout",
-   "text": "¡¡QUE BIGOTES HA TENIDO CRÍAS EN TU SALÓN!!",
-   "at": 33.587,
-   "dur": 2.432,
-   "react": [
-    "Abuela Tere"
-   ]
-  },
-  {
-   "who": "Profe Marisa",
-   "mode": "normal",
-   "text": "Bigotes es chico, Nuria. La que compró Javi, no. Enhorabuena, abuelo.",
-   "at": 36.749,
-   "dur": 3.716
-  },
-  {
-   "who": "Javi",
-   "mode": "normal",
-   "text": "Pues arreglado. Regalo de Reyes: un hámster para cada niño.",
-   "at": 41.195,
-   "dur": 3.332
+   "text": "Pues yo lo del butano no lo descartaría.",
+   "at": 40.693,
+   "dur": 2.651
   }
  ],
  "outro": {
-  "text": "¿Tú qué harías con seis hámsteres?",
-  "at": 44.908
+  "text": "¿Tú cómo presentarías a tu pareja en Nochevieja?",
+  "at": 43.724
  },
- "duration": 47.98,
- "group": "Familias 2ºB · Cole Las Acacias 🎒",
- "theme": "cielo",
+ "duration": 47.7,
+ "group": "Nochevieja en casa de Merche 🥂",
+ "theme": "noche",
  "members": [
   {
-   "name": "Javi",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Nuria",
+   "name": "Merche",
    "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Abuela Tere",
-   "color": "#1f8f6a",
-   "voz": "abuela"
+   "name": "Lucía",
+   "color": "#8a4fe0",
+   "voz": "chica"
   },
   {
-   "name": "Profe Marisa",
-   "color": "#c46a12",
-   "voz": "chica"
+   "name": "Abuelo Venancio",
+   "color": "#1f8f6a",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Rafa",
+   "color": "#2d7be0",
+   "voz": "hombre"
   }
  ]
 }
