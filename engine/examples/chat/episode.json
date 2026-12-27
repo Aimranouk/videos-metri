@@ -1,5 +1,5 @@
 {
- "title": "«Mañana NADIE se sube al coche»… avisa el de la AUTOESCUELA 🚗",
+ "title": "La abuela: «Me ha TOCADO… y mañana me voy» 🎟️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,118 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, 20:30. El profesor de la autoescuela escribe en mayúsculas.",
+   "text": "Domingo, medianoche. La abuela escribe en el grupo de la familia.",
    "at": 0.35,
-   "dur": 4.096
+   "dur": 3.456
   },
   {
-   "who": "Julián",
+   "who": "Remedios",
    "mode": "normal",
-   "text": "Mañana NADIE se sube al coche. Lo de ayer no puede repetirse.",
-   "at": 5.176,
-   "dur": 3.691
+   "text": "Me ha tocado. No pienso decir cuánto. Mañana me voy.",
+   "at": 4.536,
+   "dur": 3.138
   },
   {
-   "who": "Noelia",
+   "who": "Álvaro",
    "mode": "normal",
-   "text": "¿Lo de ayer? Yo di clase a las cinco y todo normal.",
-   "at": 9.597,
-   "dur": 2.453
-  },
-  {
-   "who": "Gonzalo",
-   "mode": "normal",
-   "text": "Pues el coche tiene un rayón enorme en la puerta. Lo he visto.",
-   "at": 12.78,
-   "dur": 3.163
-  },
-  {
-   "who": "Noelia",
-   "mode": "normal",
-   "text": "Visitación tuvo clase a las seis. Y salió sonriendo...",
-   "at": 16.672,
-   "dur": 2.895
-  },
-  {
-   "who": "Gonzalo",
-   "mode": "normal",
-   "text": "Dicen que se metió en la rotonda al revés. Tres vueltas.",
-   "at": 20.297,
-   "dur": 2.935
-  },
-  {
-   "who": "Noelia",
-   "mode": "deleted",
-   "text": "Yo he oído que acabó dentro de la fuente, con los patos.",
-   "at": 23.962,
-   "dur": 2.716
-  },
-  {
-   "who": "Gonzalo",
-   "mode": "shout",
-   "text": "¡¡QUE VISITACIÓN HA METIDO EL COCHE EN LA FUENTE!!",
-   "at": 27.558,
-   "dur": 2.313,
+   "text": "¿Cómo que te ha tocado, abuela? ¿La lotería?",
+   "at": 8.404,
+   "dur": 2.231,
    "react": [
-    "Julián"
+    "Pili"
    ]
   },
   {
-   "who": "Visitación",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Yo aparqué perfecta, hijos. Julián me puso un diez.",
-   "at": 30.601,
-   "dur": 3.112
+   "text": "Mamá lleva cuarenta años jugando el mismo número. Ya era hora.",
+   "at": 11.365,
+   "dur": 3.179
   },
   {
-   "who": "Julián",
+   "who": "Álvaro",
    "mode": "normal",
-   "text": "Alguien dejó un bocadillo de sardinas bajo el asiento. Lleva un día al sol.",
-   "at": 34.443,
-   "dur": 4.109
+   "text": "Abuela, ¿te acuerdas de que yo siempre he sido tu nieto favorito?",
+   "at": 15.273,
+   "dur": 3.196
   },
   {
-   "who": "Gonzalo",
+   "who": "Pili",
    "mode": "normal",
-   "text": "¿Y el rayón de la puerta?",
-   "at": 39.281,
-   "dur": 1.356
+   "text": "Y lleva toda la semana hablando con un tal Tomás. Muy bajito.",
+   "at": 19.2,
+   "dur": 3.454
   },
   {
-   "who": "Julián",
+   "who": "Remedios",
+   "mode": "deleted",
+   "text": "Tomás dice que me lo trae todo a casa mañana temprano.",
+   "at": 23.384,
+   "dur": 3.237
+  },
+  {
+   "who": "Álvaro",
+   "mode": "shout",
+   "text": "¡¿Que la abuela se fuga con Tomás y con el dinero?!",
+   "at": 27.501,
+   "dur": 2.441,
+   "react": [
+    "Pili"
+   ]
+  },
+  {
+   "who": "Pili",
    "mode": "normal",
-   "text": "Ese lo hice yo. Saliendo a la carrera por el olor.",
-   "at": 41.368,
-   "dur": 2.79
+   "text": "Mamá, no firmes nada. Voy ahora mismo para allá.",
+   "at": 30.672,
+   "dur": 2.603
+  },
+  {
+   "who": "Remedios",
+   "mode": "normal",
+   "text": "Hija, Tomás es el carnicero. Me ha tocado el pavo de la rifa.",
+   "at": 34.005,
+   "dur": 3.675
+  },
+  {
+   "who": "Remedios",
+   "mode": "normal",
+   "text": "Diez kilos. Y me voy a cenar a casa del que tenga horno grande.",
+   "at": 38.409,
+   "dur": 3.545
+  },
+  {
+   "who": "Álvaro",
+   "mode": "normal",
+   "text": "Abuela, que yo nunca he sido tu nieto favorito, ¿eh? Ni horno tengo.",
+   "at": 42.684,
+   "dur": 3.414
   }
  ],
  "outro": {
-  "text": "¿De quién crees que era el bocadillo?",
-  "at": 44.538
+  "text": "¿A casa de quién crees que acaba yendo la abuela con el pavo?",
+  "at": 46.478
  },
- "duration": 47.74,
- "group": "Alumnos Autoescuela Glorieta 🚗",
- "theme": "chicle",
+ "duration": 50.75,
+ "group": "Familia Peláez 🏠",
+ "theme": "menta",
  "members": [
   {
-   "name": "Julián",
-   "color": "#2d7be0",
-   "voz": "hombre"
-  },
-  {
-   "name": "Noelia",
-   "color": "#e0457a",
-   "voz": "chica"
-  },
-  {
-   "name": "Gonzalo",
-   "color": "#1f8f6a",
-   "voz": "chico"
-  },
-  {
-   "name": "Visitación",
+   "name": "Remedios",
    "color": "#b5651d",
    "voz": "abuela"
+  },
+  {
+   "name": "Pili",
+   "color": "#e0457a",
+   "voz": "mujer"
+  },
+  {
+   "name": "Álvaro",
+   "color": "#2d7be0",
+   "voz": "chico"
   }
  ]
 }
