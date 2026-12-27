@@ -1,142 +1,141 @@
 {
- "title": "Las macetas de Fuensanta DESAPARECEN cada noche… y vuelven 🪴",
+ "title": "Aparece un CORAZÓN «M + P» en el poste de la cuesta… ¿de quién? 💘",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "carmen",
-  "pepe"
+  "rosi",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "pueblo-blanco",
+ "barrio": "la-cuesta",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En el pueblo blanco, alguien se lleva las macetas de Fuensanta cada noche.",
+   "text": "Esta noche ha aparecido algo pintado en el poste de la cuesta. Y el pueblo arde.",
    "at": 0.35,
-   "dur": 3.947
+   "dur": 4.224
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola... anoche la pared de Fuensanta estaba vacía. Ni un geranio.",
-   "at": 4.827,
-   "dur": 3.477,
-   "to": "lola",
+   "text": "Mari... un corazón enorme. Y dentro pone «M más P».",
+   "at": 5.104,
+   "dur": 2.645,
+   "to": "mari",
    "bubble": {
-    "text": "¡NI UNO!",
-    "over": "lola"
+    "text": "¡M + P!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Carmen, he visto a Ricardo, el vecino, rondando la pared a las doce.",
-   "at": 8.483,
-   "dur": 3.513,
-   "to": "carmen",
+   "text": "Paco, la M es Maruja, la del horno. Seguro.",
+   "at": 7.929,
+   "dur": 2.29,
+   "to": "paco",
    "bubble": {
-    "text": "¡RICARDO!",
-    "over": "carmen"
+    "text": "¡MARUJA!",
+    "over": "paco"
    },
    "react": [
-    "carmen"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Ricardo quiere ganar el concurso de macetas. Se las roba. Clarísimo.",
-   "at": 12.526,
-   "dur": 3.809,
-   "to": "pepe",
+   "text": "¿Y la P? ¿No será Pascual, el que trae el butano?",
+   "at": 10.748,
+   "dur": 2.408,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LADRÓN!",
-    "over": "pepe"
+    "text": "¡PASCUAL!",
+    "over": "rosi"
    }
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y por la mañana vuelven. Las devuelve regaditas para que no se note.",
-   "at": 16.515,
-   "dur": 3.797,
+   "text": "Pascual sube la cuesta tres veces al día. Y nadie gasta tanto butano.",
+   "at": 13.336,
+   "dur": 4.045,
    "bubble": {
-    "text": "¡REGADITAS!",
-    "over": "pepe"
+    "text": "¡TRES VECES!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "carmen"
+    "mari",
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Dicen que tiene el patio lleno de geranios del pueblo entero.",
-   "at": 20.492,
-   "dur": 3.026
+   "text": "Dicen que se fugan en la furgoneta del butano el día de Reyes.",
+   "at": 17.562,
+   "dur": 3.142
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡QUE RICARDO SE ESTÁ LLEVANDO LAS FLORES DE TODO EL PUEBLO!!",
-   "at": 23.848,
-   "dur": 2.891,
+   "text": "¡¡QUE MARUJA Y PASCUAL SE FUGAN CON LAS BOMBONAS!!",
+   "at": 21.034,
+   "dur": 2.535,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "carmen"
+    "text": "¡FUGA!",
+    "over": "rosi"
    },
    "react": [
-    "pepe",
-    "lola"
+    "mari",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esa noche, las tres palomas vigilan desde la valla.",
-   "at": 26.919,
-   "dur": 2.857
+   "text": "Paco se queda muy calladito en el cable. Demasiado calladito.",
+   "at": 23.749,
+   "dur": 3.477
   },
   {
-   "who": "narrador",
+   "who": "paco",
    "mode": "normal",
-   "text": "Sale Fuensanta en bata, mete las macetas en casa... y Ricardo le sujeta la puerta.",
-   "at": 29.956,
-   "dur": 4.693
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Que las guarda ella por la helada? ¿Y Ricardo la ayuda cada noche?",
-   "at": 34.83,
-   "dur": 3.441,
-   "to": "carmen",
+   "text": "Mari... la M eres tú. Y la P soy yo. Lo pinté con el pico.",
+   "at": 27.406,
+   "dur": 3.127,
+   "to": "mari",
    "bubble": {
-    "text": "¡LA HELADA!",
-    "over": "carmen"
+    "text": "¡FUI YO!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari",
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Pues Ricardo no quiere ganar el concurso. Quiere ganar a Fuensanta.",
-   "at": 38.45,
-   "dur": 3.807
+   "text": "¿Toda la noche pintando? ¿Y no podías traerme una miga de pan como todo el mundo?",
+   "at": 30.713,
+   "dur": 3.938,
+   "to": "paco",
+   "bubble": {
+    "text": "¡UNA MIGA!",
+    "over": "paco"
+   }
   }
  ],
  "outro": {
-  "text": "¿Tú también habrías culpado a Ricardo?",
-  "at": 42.637
+  "text": "¿Tú habrías aceptado la declaración de Paco?",
+  "at": 35.031
  },
- "duration": 45.99
+ "duration": 38.83
 }
