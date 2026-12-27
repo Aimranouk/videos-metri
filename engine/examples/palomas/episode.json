@@ -1,121 +1,129 @@
 {
- "title": "Doña Pura ENTIERRA algo bajo el álamo… «lo de Ramón» 🌳",
+ "title": "La viuda del 7º sube cada tarde un plato al tejado… «para ÉL» 🍲",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
-  "pepe",
-  "lola"
+  "toni",
+  "rosi",
+  "paco"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la alameda hay un agujero recién tapado. Y nadie quiere decir qué hay dentro.",
+   "text": "Todas las tardes, a las siete, alguien sube un plato caliente a este tejado.",
    "at": 0.35,
-   "dur": 4.224
+   "dur": 4.07
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Pepe... anoche doña Pura cavó bajo el álamo grande. Con una pala.",
-   "at": 5.104,
-   "dur": 3.509,
-   "to": "pepe",
+   "text": "Rosi... es doña Encarna, la del séptimo. Y dice que es «para él».",
+   "at": 4.95,
+   "dur": 3.216,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UNA PALA!",
-    "over": "pepe"
+    "text": "¡PARA ÉL!",
+    "over": "rosi"
    },
    "react": [
-    "pepe"
+    "rosi"
    ]
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Lola, y dijo bajito: «Aquí se queda lo de Ramón para siempre».",
-   "at": 9.143,
-   "dur": 3.42,
-   "to": "lola",
+   "text": "Paco, y el plato baja vacío. Rebañado. Sin una sola lenteja.",
+   "at": 8.696,
+   "dur": 3.436,
+   "to": "paco",
    "bubble": {
-    "text": "¿RAMÓN?",
-    "over": "lola"
+    "text": "¡VACÍO!",
+    "over": "paco"
    },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Ramón es su marido. Y esta mañana no ha salido a por el pan.",
-   "at": 12.743,
-   "dur": 3.044
+   "text": "Será un gato. O el viento, que tiene mucha hambre.",
+   "at": 12.312,
+   "dur": 2.513
   },
   {
-   "who": "carmen",
+   "who": "toni",
    "mode": "normal",
-   "text": "Ni a la partida de dominó. Lleva cuarenta años sin faltar.",
-   "at": 15.966,
-   "dur": 3.341
+   "text": "Encarna es viuda desde hace años. ¿Quién es ese «él»?",
+   "at": 15.005,
+   "dur": 2.764
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y el agujero tiene justo el tamaño de una cabeza.",
-   "at": 19.487,
-   "dur": 2.826
+   "text": "Ayer le subió hasta servilleta de tela. Y una velita.",
+   "at": 17.949,
+   "dur": 2.792
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡QUE DOÑA PURA HA ENTERRADO A RAMÓN BAJO EL ÁLAMO!!",
-   "at": 22.643,
-   "dur": 2.413,
+   "text": "¡¡QUE DOÑA ENCARNA TIENE UN NOVIO ESCONDIDO EN LA CHIMENEA!!",
+   "at": 21.071,
+   "dur": 2.787,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "lola"
+    "text": "¡UN NOVIO!",
+    "over": "toni"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "rosi",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces se abre una ventana. Sale Ramón. Calvo como una bombilla.",
-   "at": 25.236,
-   "dur": 3.797
+   "text": "Entonces Paco agacha la cabeza. Y suelta un eructo con olor a chorizo.",
+   "at": 24.038,
+   "dur": 4.006
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Lo de Ramón era su peluquín. Doña Pura no lo aguantaba más.",
-   "at": 29.213,
-   "dur": 3.523
+   "text": "Paco... ¿tú no estabas a dieta?",
+   "at": 28.224,
+   "dur": 1.687,
+   "to": "paco"
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y él no sale de casa porque cree que nadie sabía que era calvo.",
-   "at": 32.916,
-   "dur": 3.614
+   "text": "Vale, lo confieso. El «él» soy yo. Me llama Pepito.",
+   "at": 30.091,
+   "dur": 2.725
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues que no lo busque. Lo desenterré y ahora es mi nido. Calentito.",
-   "at": 36.711,
-   "dur": 3.362
+   "text": "Por eso has engordado medio kilo. ¡Eres un mantenido!",
+   "at": 32.996,
+   "dur": 3.029
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Y los jueves hay croquetas. Ni se os ocurra venir.",
+   "at": 36.205,
+   "dur": 2.724
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías enterrado el peluquín?",
-  "at": 40.453
+  "text": "¿Tú también te dejarías mimar por doña Encarna?",
+  "at": 39.31
  },
- "duration": 43.69
+ "duration": 43.2
 }
