@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El tomate de la parcela 9 pesa DOS KILOS… ¿y ese olor? 🍅",
+  "group": "Huerto Las Acacias 🍅",
+  "theme": "cielo",
+  "members": [
+    {"name": "Paquita", "color": "#d1453b", "voz": "abuela"},
+    {"name": "Toño", "color": "#3a6fd8", "voz": "hombre"},
+    {"name": "Jessi", "color": "#16876b", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, ocho de la mañana. En el grupo del huerto urbano estalla la guerra."},
+    {"who": "Paquita", "text": "¿Habéis visto el tomate de la parcela nueve? Pesa dos kilos. DOS."},
+    {"who": "Jessi", "text": "Eso no es natural. Ahí hay trampa, fijo."},
+    {"who": "Toño", "text": "Yo solo le echo agua y mucho cariño."},
+    {"who": "Paquita", "text": "Pues anoche te vi regando a las tres de la mañana. Con linterna.", "react": ["Jessi"]},
+    {"who": "Jessi", "text": "¿A las tres? ¿Y qué llevaba la regadera, Paquita?"},
+    {"who": "Paquita", "text": "Algo marrón. Con trocitos. Y olía a garbanzos."},
+    {"who": "Jessi", "mode": "shout", "text": "¡¡TOÑO RIEGA LOS TOMATES CON COCIDO!!", "react": ["Paquita"]},
+    {"who": "Toño", "mode": "deleted", "text": "No lo digáis muy alto, que es de mi suegra."},
+    {"who": "Toño", "text": "Vale. Es el caldo de mi suegra. En casa no se lo come nadie."},
+    {"who": "Toño", "text": "Lo tiro al tomate y ella cree que me lo bebo yo."},
+    {"who": "Paquita", "text": "Pues el domingo me traes un litro. Que mis lechugas también tienen hambre."}
+  ],
+  "outro": "¿Tú también le darías el cocido de la suegra al tomate?"
+}
