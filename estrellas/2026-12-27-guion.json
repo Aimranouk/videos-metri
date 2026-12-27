@@ -1,0 +1,89 @@
+{
+  "title": "¡La bengala se ha liado con una CERILLA!",
+  "start": 0.12,
+  "cola": 1.5,
+  "voces": {
+    "chispi": "bicho",
+    "traca": "abuela",
+    "ruben": "hombre",
+    "estela": "chica",
+    "fosfi": "chico"
+  },
+  "lines": [
+    {
+      "who": "chispi",
+      "mode": "shout",
+      "text": "¡¡La bengala se ha liado con una cerilla!!",
+      "gap": 0.12
+    },
+    {
+      "who": "narrador",
+      "text": "Nochevieja, en la azotea. Las doce menos dos.",
+      "gap": 0.1
+    },
+    {
+      "who": "traca",
+      "mode": "whisper",
+      "text": "Yo los vi anoche. Cabeza con cabeza... rozándose.",
+      "gap": 0.1
+    },
+    {
+      "who": "chispi",
+      "mode": "shout",
+      "text": "¡Pero si la cerilla la enciende, volamos todos!",
+      "gap": 0.12
+    },
+    {
+      "who": "ruben",
+      "text": "Esa bengala era mía. Me decía que yo la hacía subir.",
+      "gap": 0.1
+    },
+    {
+      "who": "traca",
+      "mode": "whisper",
+      "text": "Y él le escribió: contigo me consumo.",
+      "gap": 0.1
+    },
+    {
+      "who": "ruben",
+      "mode": "shout",
+      "text": "¡Ese palillo no le llega ni a la mecha!",
+      "gap": 0.12
+    },
+    {
+      "who": "estela",
+      "text": "¡Basta! Esta noche brillo con quien me dé la gana.",
+      "gap": 0.1
+    },
+    {
+      "who": "fosfi",
+      "text": "Estela... ¿bailamos el último baile del año?",
+      "gap": 0.1
+    },
+    {
+      "who": "chispi",
+      "mode": "shout",
+      "text": "¡¡Que nadie se mueva!!",
+      "gap": 2.1
+    },
+    {
+      "who": "narrador",
+      "text": "Doce campanadas. El mejor castillo del barrio.",
+      "gap": 0.5
+    },
+    {
+      "who": "chispi",
+      "text": "Eh... ¿hola? ¿Y a mí nadie me enciende?",
+      "gap": 0.12
+    },
+    {
+      "who": "fosfi",
+      "text": "Lo siento, chaval. Las cerillas solo servimos una vez.",
+      "gap": 0.6
+    },
+    {
+      "who": "narrador",
+      "text": "¿Tú serías la bengala... o el petardo que no explota?"
+    }
+  ]
+}

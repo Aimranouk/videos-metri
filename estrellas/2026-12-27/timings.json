@@ -1,0 +1,108 @@
+{
+ "duration": 39.31,
+ "lines": [
+  {
+   "who": "chispi",
+   "mode": "shout",
+   "text": "¡¡La bengala se ha liado con una cerilla!!",
+   "gap": 0.12,
+   "at": 0.12,
+   "dur": 1.912
+  },
+  {
+   "who": "narrador",
+   "text": "Nochevieja, en la azotea. Las doce menos dos.",
+   "gap": 0.1,
+   "at": 2.152,
+   "dur": 2.703
+  },
+  {
+   "who": "traca",
+   "mode": "whisper",
+   "text": "Yo los vi anoche. Cabeza con cabeza... rozándose.",
+   "gap": 0.1,
+   "at": 4.955,
+   "dur": 3.106
+  },
+  {
+   "who": "chispi",
+   "mode": "shout",
+   "text": "¡Pero si la cerilla la enciende, volamos todos!",
+   "gap": 0.12,
+   "at": 8.161,
+   "dur": 2.236
+  },
+  {
+   "who": "ruben",
+   "text": "Esa bengala era mía. Me decía que yo la hacía subir.",
+   "gap": 0.1,
+   "at": 10.516,
+   "dur": 3.108
+  },
+  {
+   "who": "traca",
+   "mode": "whisper",
+   "text": "Y él le escribió: contigo me consumo.",
+   "gap": 0.1,
+   "at": 13.724,
+   "dur": 2.13
+  },
+  {
+   "who": "ruben",
+   "mode": "shout",
+   "text": "¡Ese palillo no le llega ni a la mecha!",
+   "gap": 0.12,
+   "at": 15.955,
+   "dur": 2.133
+  },
+  {
+   "who": "estela",
+   "text": "¡Basta! Esta noche brillo con quien me dé la gana.",
+   "gap": 0.1,
+   "at": 18.208,
+   "dur": 2.336
+  },
+  {
+   "who": "fosfi",
+   "text": "Estela... ¿bailamos el último baile del año?",
+   "gap": 0.1,
+   "at": 20.644,
+   "dur": 2.318
+  },
+  {
+   "who": "chispi",
+   "mode": "shout",
+   "text": "¡¡Que nadie se mueva!!",
+   "gap": 2.1,
+   "at": 23.062,
+   "dur": 1.078
+  },
+  {
+   "who": "narrador",
+   "text": "Doce campanadas. El mejor castillo del barrio.",
+   "gap": 0.5,
+   "at": 26.24,
+   "dur": 2.773
+  },
+  {
+   "who": "chispi",
+   "text": "Eh... ¿hola? ¿Y a mí nadie me enciende?",
+   "gap": 0.12,
+   "at": 29.513,
+   "dur": 1.621
+  },
+  {
+   "who": "fosfi",
+   "text": "Lo siento, chaval. Las cerillas solo servimos una vez.",
+   "gap": 0.6,
+   "at": 31.254,
+   "dur": 2.943
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú serías la bengala... o el petardo que no explota?",
+   "at": 34.797,
+   "dur": 2.816
+  }
+ ]
+}
