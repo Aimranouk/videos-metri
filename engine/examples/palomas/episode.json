@@ -1,149 +1,149 @@
 {
- "title": "El autobús 12 da SIETE vueltas a la rotonda… y nadie se baja 🚌",
+ "title": "La campana del pueblo suena UNA vez a las 3… ¿quién la toca? 🔔",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "paco",
+  "pepe",
+  "carmen",
   "mari"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie sabía por qué el autobús doce da siete vueltas a la rotonda cada tarde.",
+   "text": "Cada noche, a las tres en punto, la campana del pueblo suena una sola vez.",
    "at": 0.35,
-   "dur": 4.565
+   "dur": 4.117
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Paco... lo he contado. Siete vueltas. Ni una más, ni una menos.",
-   "at": 5.445,
-   "dur": 3.11,
-   "to": "paco",
+   "text": "Pepe... la iglesia está cerrada. Y la campana suena igual.",
+   "at": 4.997,
+   "dur": 3.218,
+   "to": "pepe",
    "bubble": {
-    "text": "¡SIETE!",
-    "over": "paco"
+    "text": "¡CERRADA!",
+    "over": "pepe"
    },
    "react": [
-    "paco"
+    "pepe"
    ]
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Eso es que el conductor se ha perdido. Desde el lunes.",
-   "at": 8.735,
-   "dur": 2.663,
+   "text": "Eso es una señal. Alguien avisa a alguien.",
+   "at": 8.395,
+   "dur": 2.38,
    "to": "mari",
    "bubble": {
-    "text": "¡PERDIDO!",
+    "text": "¡SEÑAL!",
     "over": "mari"
    }
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Perdido siete días seguidos? Ese hombre está despistando a alguien.",
-   "at": 11.578,
-   "dur": 3.429,
-   "to": "lola",
+   "text": "El sacristán tiene la llave. Y está soltero desde agosto.",
+   "at": 10.956,
+   "dur": 2.896,
+   "to": "carmen",
    "bubble": {
-    "text": "¡LO SIGUEN!",
-    "over": "lola"
+    "text": "¡SOLTERO!",
+    "over": "carmen"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y siempre frena delante del quiosco de la fuente. Siempre.",
-   "at": 15.187,
-   "dur": 2.894
+   "text": "Pues a las tres y cinco se enciende la luz del estanco.",
+   "at": 14.031,
+   "dur": 2.991
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "La del quiosco se ha teñido de rojo esta semana. Ahí lo dejo.",
-   "at": 18.611,
-   "dur": 3.131,
+   "text": "Y el alcalde ha vendido el tractor. Ahí lo dejo.",
+   "at": 17.552,
+   "dur": 2.525,
    "bubble": {
-    "text": "¡PELIRROJA!",
-    "over": "paco"
+    "text": "¡EL TRACTOR!",
+    "over": "pepe"
    },
    "react": [
     "mari",
-    "lola"
+    "carmen"
    ]
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "Y los de dentro van mareados, pero sonriendo. Eso no es normal.",
-   "at": 21.922,
-   "dur": 3.128
+   "text": "Una campanada para salir, dos para volver. Está clarísimo.",
+   "at": 20.258,
+   "dur": 2.921
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡QUE EL DOCE ES UN AUTOBÚS DE CITAS Y LA DEL QUIOSCO LO ORGANIZA!!",
-   "at": 25.38,
-   "dur": 3.082,
+   "text": "¡¡QUE EL ALCALDE SE FUGA CON LA DEL ESTANCO Y EL SACRISTÁN LES AVISA!!",
+   "at": 23.509,
+   "dur": 3.62,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "lola"
+    "over": "carmen"
    },
    "react": [
-    "paco",
+    "pepe",
     "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces el autobús para. Y bajan doce jubilados aplaudiendo.",
-   "at": 28.642,
-   "dur": 3.691
+   "text": "Esa noche, a las tres, las tres palomas vigilan el campanario.",
+   "at": 27.309,
+   "dur": 3.541
   },
   {
-   "who": "paco",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Le pagan al conductor con rosquillas. Una rosquilla, siete vueltas.",
-   "at": 32.513,
-   "dur": 3.641
+   "text": "Pepe se duerme en la cuerda... se da la vuelta... y suena la campana.",
+   "at": 31.03,
+   "dur": 3.432
   },
   {
    "who": "mari",
    "mode": "normal",
-   "text": "¿Cómo? ¿Que el doce es un tiovivo?",
-   "at": 36.334,
-   "dur": 1.469,
-   "to": "lola",
+   "text": "¿Cómo? ¿Que eras tú? ¿Todas las noches?",
+   "at": 34.642,
+   "dur": 1.7,
+   "to": "pepe",
    "bubble": {
-    "text": "¡TIOVIVO!",
-    "over": "lola"
+    "text": "¡ERAS TÚ!",
+    "over": "pepe"
    },
    "react": [
-    "lola"
+    "carmen"
    ]
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y la del quiosco vende los tiques. Mañana ponen hasta música.",
-   "at": 37.983,
-   "dur": 3.212
+   "text": "Pero lo del alcalde y la del estanco... eso sí es verdad.",
+   "at": 36.522,
+   "dur": 3.102
   }
  ],
  "outro": {
-  "text": "¿Tú cuántas vueltas darías por una rosquilla?",
-  "at": 41.575
+  "text": "¿Tú habrías vigilado el campanario?",
+  "at": 40.004
  },
- "duration": 45.21
+ "duration": 43.27
 }
