@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El hámster de clase pasa la Navidad con Javi… y vuelven SEIS 🐹",
+  "group": "Familias 2ºB · Cole Las Acacias 🎒",
+  "theme": "cielo",
+  "members": [
+    {"name": "Javi", "color": "#2d7be0", "voz": "hombre"},
+    {"name": "Nuria", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Abuela Tere", "color": "#1f8f6a", "voz": "abuela"},
+    {"name": "Profe Marisa", "color": "#c46a12", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Nueve de la noche. Una pregunta inocente pone a todo el grupo a investigar."},
+    {"who": "Javi", "text": "Pregunta rápida. Bigotes, el hámster de clase, ¿era uno solo?"},
+    {"who": "Nuria", "text": "Uno solo, Javi. Te lo llevaste tú por Navidad. ¿Qué pasa?"},
+    {"who": "Javi", "mode": "deleted", "text": "Nada. Es que ahora hay seis."},
+    {"who": "Abuela Tere", "text": "¡Que lo he leído antes de que lo borres! ¿Cómo que seis?", "react": ["Nuria"]},
+    {"who": "Nuria", "text": "A ver, detectives. Javi, ¿desde cuándo hay más de un Bigotes?"},
+    {"who": "Javi", "text": "Desde el día dos. Se me escapó y compré otro igualito."},
+    {"who": "Abuela Tere", "text": "¿Y el de verdad? ¿Dónde estaba el de verdad?"},
+    {"who": "Javi", "text": "Detrás del sofá. Comiendo turrón. Y muy bien acompañado."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¡QUE BIGOTES HA TENIDO CRÍAS EN TU SALÓN!!", "react": ["Abuela Tere"]},
+    {"who": "Profe Marisa", "text": "Bigotes es chico, Nuria. La que compró Javi, no. Enhorabuena, abuelo."},
+    {"who": "Javi", "text": "Pues arreglado. Regalo de Reyes: un hámster para cada niño."}
+  ],
+  "outro": "¿Tú qué harías con seis hámsteres?"
+}
