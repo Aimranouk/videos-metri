@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Del maletero del coche rojo salen RISAS cada medianoche 🚗",
+  "group": "Garaje Comunidad Los Pinos 🅿️",
+  "theme": "noche",
+  "members": [
+    {"name": "Charo", "color": "#c2410c", "voz": "abuela"},
+    {"name": "Moisés", "color": "#2563eb", "voz": "hombre"},
+    {"name": "Leire", "color": "#0f9d58", "voz": "chica"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, medianoche. En el grupo del garaje aparece una foto que lo cambia todo."},
+    {"who": "Leire", "text": "Nota en el coche rojo: «Esta noche, a las doce. Trae la llave.»"},
+    {"who": "Charo", "text": "El coche rojo es de Moisés. Y su mujer está en el pueblo."},
+    {"who": "Leire", "text": "Bajé a por la bici y del maletero salían risas. Muchas risas.", "react": ["Charo"]},
+    {"who": "Charo", "text": "Y aplausos. Yo también los oí. Desde el trastero."},
+    {"who": "Leire", "mode": "shout", "text": "¡¡MOISÉS MONTA FIESTAS EN EL MALETERO!!", "react": ["Charo"]},
+    {"who": "Moisés", "text": "¿Fiestas? Si me acuesto a las diez. La llave la tiene otra persona."},
+    {"who": "Moisés", "text": "Charo, ¿lo cuentas tú o lo cuento yo?"},
+    {"who": "Charo", "mode": "deleted", "text": "Ay, Moisés, que me prometiste silencio."},
+    {"who": "Charo", "text": "Vale. Soy yo. Ensayo monólogos en su maletero para el concurso del centro de mayores."},
+    {"who": "Charo", "text": "Los aplausos son una grabación. En casa mi marido no se ríe."},
+    {"who": "Leire", "text": "Mañana bajo con palomitas. Y Moisés cobra la entrada a dos euros."}
+  ],
+  "outro": "¿Tú irías a ver los monólogos del maletero?"
+}
