@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Doña Pura ENTIERRA algo bajo el álamo… «lo de Ramón» 🌳",
+  "mood": "manana",
+  "barrio": "la-alameda",
+  "cast": ["carmen", "pepe", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "En la alameda hay un agujero recién tapado. Y nadie quiere decir qué hay dentro."},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe... anoche doña Pura cavó bajo el álamo grande. Con una pala.", "bubble": "¡UNA PALA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "lola", "mode": "whisper", "text": "Lola, y dijo bajito: «Aquí se queda lo de Ramón para siempre».", "bubble": "¿RAMÓN?", "react": ["lola"]},
+    {"who": "lola", "text": "Ramón es su marido. Y esta mañana no ha salido a por el pan."},
+    {"who": "carmen", "text": "Ni a la partida de dominó. Lleva cuarenta años sin faltar."},
+    {"who": "pepe", "text": "Y el agujero tiene justo el tamaño de una cabeza."},
+    {"who": "lola", "mode": "shout", "text": "¡¡QUE DOÑA PURA HA ENTERRADO A RAMÓN BAJO EL ÁLAMO!!", "bubble": "¡ESCÁNDALO!", "react": ["carmen", "pepe"]},
+    {"who": "narrador", "text": "Entonces se abre una ventana. Sale Ramón. Calvo como una bombilla."},
+    {"who": "carmen", "text": "Lo de Ramón era su peluquín. Doña Pura no lo aguantaba más."},
+    {"who": "pepe", "text": "Y él no sale de casa porque cree que nadie sabía que era calvo."},
+    {"who": "lola", "text": "Pues que no lo busque. Lo desenterré y ahora es mi nido. Calentito."}
+  ],
+  "outro": "¿Tú le habrías enterrado el peluquín?"
+}
