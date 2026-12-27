@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Cada mañana baja una CESTA del 4º… y el portero mete algo 🧺",
+  "mood": "manana",
+  "barrio": "casco-antiguo",
+  "cast": ["carmen", "toni", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana, a las ocho, baja una cesta desde el balcón del cuarto. Y sube muy despacio."},
+    {"who": "carmen", "to": "toni", "mode": "whisper", "text": "Toni... es la cesta de doña Amalia. Y el portero le mete algo dentro.", "bubble": "¡LA CESTA!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Pues yo digo que son cartas de amor. Él mira arriba y suspira.", "bubble": "¡AMOR!"},
+    {"who": "rosi", "to": "carmen", "text": "Qué va. Es dinero. Amalia le paga para que no cuente algo.", "bubble": "¡SOBORNO!", "react": ["carmen"]},
+    {"who": "carmen", "text": "¿Y qué iba a contar? Si Amalia no sale de casa desde hace años."},
+    {"who": "toni", "mode": "whisper", "text": "Por eso. Igual tiene a alguien escondido en el piso.", "bubble": "¡ESCONDIDO!", "react": ["rosi"]},
+    {"who": "rosi", "text": "Y ayer el portero gritó hacia arriba: «¡Esta vez te tengo!»."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡QUE EL PORTERO Y DOÑA AMALIA SE TRAEN ALGO DESDE HACE AÑOS!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "Entonces la cesta baja otra vez. Y dentro hay un tablero de ajedrez."},
+    {"who": "toni", "text": "Es una partida. Un movimiento cada mañana. Desde hace quince años."},
+    {"who": "rosi", "to": "carmen", "text": "¿Quince años? ¿Y quién va ganando?", "bubble": "¿QUIÉN?"},
+    {"who": "carmen", "text": "Amalia. Y él lleva desde el verano pensándose un peón."}
+  ],
+  "outro": "¿Quién crees que gana: Amalia o el portero?"
+}
