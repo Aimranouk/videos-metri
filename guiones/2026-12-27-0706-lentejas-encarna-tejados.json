@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La viuda del 7º sube cada tarde un plato al tejado… «para ÉL» 🍲",
+  "mood": "atardecer",
+  "barrio": "los-tejados",
+  "cast": ["toni", "rosi", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Todas las tardes, a las siete, alguien sube un plato caliente a este tejado."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... es doña Encarna, la del séptimo. Y dice que es «para él».", "bubble": "¡PARA ÉL!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Paco, y el plato baja vacío. Rebañado. Sin una sola lenteja.", "bubble": "¡VACÍO!", "react": ["paco"]},
+    {"who": "paco", "text": "Será un gato. O el viento, que tiene mucha hambre."},
+    {"who": "toni", "text": "Encarna es viuda desde hace años. ¿Quién es ese «él»?"},
+    {"who": "rosi", "text": "Ayer le subió hasta servilleta de tela. Y una velita."},
+    {"who": "toni", "mode": "shout", "text": "¡¡QUE DOÑA ENCARNA TIENE UN NOVIO ESCONDIDO EN LA CHIMENEA!!", "bubble": "¡UN NOVIO!", "react": ["rosi", "paco"]},
+    {"who": "narrador", "text": "Entonces Paco agacha la cabeza. Y suelta un eructo con olor a chorizo."},
+    {"who": "rosi", "to": "paco", "text": "Paco... ¿tú no estabas a dieta?"},
+    {"who": "paco", "text": "Vale, lo confieso. El «él» soy yo. Me llama Pepito."},
+    {"who": "toni", "text": "Por eso has engordado medio kilo. ¡Eres un mantenido!"},
+    {"who": "paco", "text": "Y los jueves hay croquetas. Ni se os ocurra venir."}
+  ],
+  "outro": "¿Tú también te dejarías mimar por doña Encarna?"
+}
