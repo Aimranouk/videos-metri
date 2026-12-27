@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La abuela: «Me ha TOCADO… y mañana me voy» 🎟️",
+  "group": "Familia Peláez 🏠",
+  "theme": "menta",
+  "members": [
+    {"name": "Remedios", "color": "#b5651d", "voz": "abuela"},
+    {"name": "Pili", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Álvaro", "color": "#2d7be0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, medianoche. La abuela escribe en el grupo de la familia."},
+    {"who": "Remedios", "text": "Me ha tocado. No pienso decir cuánto. Mañana me voy."},
+    {"who": "Álvaro", "text": "¿Cómo que te ha tocado, abuela? ¿La lotería?", "react": ["Pili"]},
+    {"who": "Pili", "text": "Mamá lleva cuarenta años jugando el mismo número. Ya era hora."},
+    {"who": "Álvaro", "text": "Abuela, ¿te acuerdas de que yo siempre he sido tu nieto favorito?"},
+    {"who": "Pili", "text": "Y lleva toda la semana hablando con un tal Tomás. Muy bajito."},
+    {"who": "Remedios", "mode": "deleted", "text": "Tomás dice que me lo trae todo a casa mañana temprano."},
+    {"who": "Álvaro", "mode": "shout", "text": "¡¿Que la abuela se fuga con Tomás y con el dinero?!", "react": ["Pili"]},
+    {"who": "Pili", "text": "Mamá, no firmes nada. Voy ahora mismo para allá."},
+    {"who": "Remedios", "text": "Hija, Tomás es el carnicero. Me ha tocado el pavo de la rifa."},
+    {"who": "Remedios", "text": "Diez kilos. Y me voy a cenar a casa del que tenga horno grande."},
+    {"who": "Álvaro", "text": "Abuela, que yo nunca he sido tu nieto favorito, ¿eh? Ni horno tengo."}
+  ],
+  "outro": "¿A casa de quién crees que acaba yendo la abuela con el pavo?"
+}
