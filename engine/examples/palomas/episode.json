@@ -1,145 +1,149 @@
 {
- "title": "Cada mañana baja una CESTA del 4º… y el portero mete algo 🧺",
+ "title": "El autobús 12 da SIETE vueltas a la rotonda… y nadie se baja 🚌",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "carmen",
-  "toni",
-  "rosi"
+  "lola",
+  "paco",
+  "mari"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana, a las ocho, baja una cesta desde el balcón del cuarto. Y sube muy despacio.",
+   "text": "Nadie sabía por qué el autobús doce da siete vueltas a la rotonda cada tarde.",
    "at": 0.35,
-   "dur": 4.906
+   "dur": 4.565
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Toni... es la cesta de doña Amalia. Y el portero le mete algo dentro.",
-   "at": 5.786,
-   "dur": 3.714,
-   "to": "toni",
+   "text": "Paco... lo he contado. Siete vueltas. Ni una más, ni una menos.",
+   "at": 5.445,
+   "dur": 3.11,
+   "to": "paco",
    "bubble": {
-    "text": "¡LA CESTA!",
-    "over": "toni"
+    "text": "¡SIETE!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues yo digo que son cartas de amor. Él mira arriba y suspira.",
-   "at": 9.68,
-   "dur": 3.362,
-   "to": "rosi",
+   "text": "Eso es que el conductor se ha perdido. Desde el lunes.",
+   "at": 8.735,
+   "dur": 2.663,
+   "to": "mari",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "rosi"
+    "text": "¡PERDIDO!",
+    "over": "mari"
    }
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Qué va. Es dinero. Amalia le paga para que no cuente algo.",
-   "at": 13.222,
-   "dur": 2.916,
-   "to": "carmen",
+   "text": "¿Perdido siete días seguidos? Ese hombre está despistando a alguien.",
+   "at": 11.578,
+   "dur": 3.429,
+   "to": "lola",
    "bubble": {
-    "text": "¡SOBORNO!",
-    "over": "carmen"
+    "text": "¡LO SIGUEN!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Y qué iba a contar? Si Amalia no sale de casa desde hace años.",
-   "at": 16.318,
-   "dur": 3.509
+   "text": "Y siempre frena delante del quiosco de la fuente. Siempre.",
+   "at": 15.187,
+   "dur": 2.894
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Por eso. Igual tiene a alguien escondido en el piso.",
-   "at": 20.357,
-   "dur": 2.725,
+   "text": "La del quiosco se ha teñido de rojo esta semana. Ahí lo dejo.",
+   "at": 18.611,
+   "dur": 3.131,
    "bubble": {
-    "text": "¡ESCONDIDO!",
-    "over": "toni"
+    "text": "¡PELIRROJA!",
+    "over": "paco"
    },
    "react": [
-    "rosi"
+    "mari",
+    "lola"
    ]
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y ayer el portero gritó hacia arriba: «¡Esta vez te tengo!».",
-   "at": 23.262,
-   "dur": 3.043
+   "text": "Y los de dentro van mareados, pero sonriendo. Eso no es normal.",
+   "at": 21.922,
+   "dur": 3.128
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡QUE EL PORTERO Y DOÑA AMALIA SE TRAEN ALGO DESDE HACE AÑOS!!",
-   "at": 26.635,
-   "dur": 3.443,
+   "text": "¡¡QUE EL DOCE ES UN AUTOBÚS DE CITAS Y LA DEL QUIOSCO LO ORGANIZA!!",
+   "at": 25.38,
+   "dur": 3.082,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "carmen"
+    "over": "lola"
    },
    "react": [
-    "toni",
-    "rosi"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces la cesta baja otra vez. Y dentro hay un tablero de ajedrez.",
-   "at": 30.259,
-   "dur": 3.797
+   "text": "Entonces el autobús para. Y bajan doce jubilados aplaudiendo.",
+   "at": 28.642,
+   "dur": 3.691
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Es una partida. Un movimiento cada mañana. Desde hace quince años.",
-   "at": 34.236,
-   "dur": 3.562
+   "text": "Le pagan al conductor con rosquillas. Una rosquilla, siete vueltas.",
+   "at": 32.513,
+   "dur": 3.641
   },
   {
-   "who": "rosi",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Quince años? ¿Y quién va ganando?",
-   "at": 37.978,
-   "dur": 1.824,
-   "to": "carmen",
+   "text": "¿Cómo? ¿Que el doce es un tiovivo?",
+   "at": 36.334,
+   "dur": 1.469,
+   "to": "lola",
    "bubble": {
-    "text": "¿QUIÉN?",
-    "over": "carmen"
-   }
+    "text": "¡TIOVIVO!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Amalia. Y él lleva desde el verano pensándose un peón.",
-   "at": 39.983,
-   "dur": 2.896
+   "text": "Y la del quiosco vende los tiques. Mañana ponen hasta música.",
+   "at": 37.983,
+   "dur": 3.212
   }
  ],
  "outro": {
-  "text": "¿Quién crees que gana: Amalia o el portero?",
-  "at": 43.258
+  "text": "¿Tú cuántas vueltas darías por una rosquilla?",
+  "at": 41.575
  },
- "duration": 46.85
+ "duration": 45.21
 }
