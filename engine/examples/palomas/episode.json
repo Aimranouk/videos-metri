@@ -1,128 +1,145 @@
 {
- "title": "Ponen una placa «En memoria de Anselmo»… ¡y Anselmo está VIVO! 🪦",
+ "title": "Cada mañana baja una CESTA del 4º… y el portero mete algo 🧺",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "mari",
-  "pepe"
+  "carmen",
+  "toni",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana apareció una placa en el banco del parque. Y nadie sabe quién la puso.",
+   "text": "Cada mañana, a las ocho, baja una cesta desde el balcón del cuarto. Y sube muy despacio.",
    "at": 0.35,
-   "dur": 4.281
+   "dur": 4.906
   },
   {
-   "who": "lola",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari... pone «En memoria de Anselmo». El del perro salchicha.",
-   "at": 5.161,
-   "dur": 2.817,
-   "to": "mari",
+   "text": "Toni... es la cesta de doña Amalia. Y el portero le mete algo dentro.",
+   "at": 5.786,
+   "dur": 3.714,
+   "to": "toni",
    "bubble": {
-    "text": "¡ANSELMO!",
-    "over": "mari"
+    "text": "¡LA CESTA!",
+    "over": "toni"
    },
    "react": [
-    "mari"
+    "toni"
    ]
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Pepe, Anselmo ha muerto. Y nadie del barrio fue al entierro.",
-   "at": 8.508,
-   "dur": 2.866,
-   "to": "pepe",
+   "who": "toni",
+   "mode": "normal",
+   "text": "Pues yo digo que son cartas de amor. Él mira arriba y suspira.",
+   "at": 9.68,
+   "dur": 3.362,
+   "to": "rosi",
    "bubble": {
-    "text": "¡HA MUERTO!",
-    "over": "pepe"
+    "text": "¡AMOR!",
+    "over": "rosi"
+   }
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "Qué va. Es dinero. Amalia le paga para que no cuente algo.",
+   "at": 13.222,
+   "dur": 2.916,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡SOBORNO!",
+    "over": "carmen"
    },
    "react": [
-    "pepe"
+    "carmen"
    ]
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Pues ayer le vi comprando pipas. Muy sano para estar muerto.",
-   "at": 11.554,
-   "dur": 3.572
+   "text": "¿Y qué iba a contar? Si Amalia no sale de casa desde hace años.",
+   "at": 16.318,
+   "dur": 3.509
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Eso es que se ha fingido muerto. Para escaparse de la suegra.",
-   "at": 15.306,
-   "dur": 3.088
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Por eso. Igual tiene a alguien escondido en el piso.",
+   "at": 20.357,
+   "dur": 2.725,
+   "bubble": {
+    "text": "¡ESCONDIDO!",
+    "over": "toni"
+   },
+   "react": [
+    "rosi"
+   ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "O para cobrar su propio seguro. Que tiene cara de listo.",
-   "at": 18.573,
-   "dur": 2.843
+   "text": "Y ayer el portero gritó hacia arriba: «¡Esta vez te tengo!».",
+   "at": 23.262,
+   "dur": 3.043
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "En ese momento, alguien se sienta en el banco. Con un perro salchicha.",
-   "at": 21.597,
-   "dur": 3.707
-  },
-  {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡ES ANSELMO, ESTÁ VIVO Y SE HA SENTADO EN SU PROPIO BANCO!!",
-   "at": 25.634,
-   "dur": 3.233,
+   "text": "¡¡QUE EL PORTERO Y DOÑA AMALIA SE TRAEN ALGO DESDE HACE AÑOS!!",
+   "at": 26.635,
+   "dur": 3.443,
    "bubble": {
-    "text": "¡UN FANTASMA!",
-    "over": "pepe"
+    "text": "¡ESCÁNDALO!",
+    "over": "carmen"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Anselmo abre un bocadillo, mira a las palomas y sonríe.",
-   "at": 29.047,
-   "dur": 3.176
+   "text": "Entonces la cesta baja otra vez. Y dentro hay un tablero de ajedrez.",
+   "at": 30.259,
+   "dur": 3.797
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues lo ha contado el panadero. La placa la pagó él mismo.",
-   "at": 32.403,
-   "dur": 2.874
+   "text": "Es una partida. Un movimiento cada mañana. Desde hace quince años.",
+   "at": 34.236,
+   "dur": 3.562
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Claro. Desde que hay placa, nadie más se atreve a sentarse.",
-   "at": 35.457,
-   "dur": 2.913
+   "text": "¿Quince años? ¿Y quién va ganando?",
+   "at": 37.978,
+   "dur": 1.824,
+   "to": "carmen",
+   "bubble": {
+    "text": "¿QUIÉN?",
+    "over": "carmen"
+   }
   },
   {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Qué listo. Yo ya he encargado la mía. Para la farola.",
-   "at": 38.549,
-   "dur": 2.823
+   "text": "Amalia. Y él lleva desde el verano pensándose un peón.",
+   "at": 39.983,
+   "dur": 2.896
   }
  ],
  "outro": {
-  "text": "¿Tú te sentarías en el banco de Anselmo?",
-  "at": 41.752
+  "text": "¿Quién crees que gana: Amalia o el portero?",
+  "at": 43.258
  },
- "duration": 45.29
+ "duration": 46.85
 }
