@@ -1,141 +1,148 @@
 {
- "title": "Aparece un CORAZÓN «M + P» en el poste de la cuesta… ¿de quién? 💘",
+ "title": "El zapatero cierra a las DOS… y dentro se oyen APLAUSOS 👞",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "rosi",
-  "mari",
-  "paco"
+  "toni",
+  "carmen",
+  "lola"
  ],
  "set": "cable",
- "barrio": "la-cuesta",
+ "barrio": "calle-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta noche ha aparecido algo pintado en el poste de la cuesta. Y el pueblo arde.",
+   "text": "Cada día a las dos, el zapatero de la calle Mayor baja la persiana. Y empieza el ruido.",
    "at": 0.35,
-   "dur": 4.224
+   "dur": 4.756
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari... un corazón enorme. Y dentro pone «M más P».",
-   "at": 5.104,
-   "dur": 2.645,
-   "to": "mari",
+   "text": "Carmen... dentro de la zapatería se oyen aplausos. Todos los días.",
+   "at": 5.636,
+   "dur": 3.344,
+   "to": "carmen",
    "bubble": {
-    "text": "¡M + P!",
-    "over": "mari"
+    "text": "¡APLAUSOS!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Paco, la M es Maruja, la del horno. Seguro.",
-   "at": 7.929,
-   "dur": 2.29,
-   "to": "paco",
+   "text": "Lola, eso es que tiene público. Un espectáculo clandestino.",
+   "at": 9.16,
+   "dur": 3.574,
+   "to": "lola",
    "bubble": {
-    "text": "¡MARUJA!",
-    "over": "paco"
+    "text": "¡CLANDESTINO!",
+    "over": "lola"
    },
    "react": [
-    "paco"
+    "lola"
    ]
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "¿Y la P? ¿No será Pascual, el que trae el butano?",
-   "at": 10.748,
-   "dur": 2.408,
-   "to": "rosi",
+   "text": "Dicen que la gente entra con zapatos... y sale descalza.",
+   "at": 13.264,
+   "dur": 2.963,
+   "to": "toni",
    "bubble": {
-    "text": "¡PASCUAL!",
-    "over": "rosi"
+    "text": "¡DESCALZOS!",
+    "over": "toni"
    }
   },
   {
-   "who": "rosi",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pascual sube la cuesta tres veces al día. Y nadie gasta tanto butano.",
-   "at": 13.336,
-   "dur": 4.045,
+   "text": "¡Pues claro! Cobra la entrada en zapatos. Por eso tiene tanto trabajo.",
+   "at": 16.407,
+   "dur": 3.718,
    "bubble": {
-    "text": "¡TRES VECES!",
-    "over": "rosi"
+    "text": "¡NEGOCIO!",
+    "over": "toni"
    },
    "react": [
-    "mari",
-    "paco"
+    "carmen",
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Dicen que se fugan en la furgoneta del butano el día de Reyes.",
-   "at": 17.562,
-   "dur": 3.142
+   "text": "Y la de la mercería dice que el sábado viene la tele a grabarlo.",
+   "at": 20.305,
+   "dur": 3.415
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "shout",
-   "text": "¡¡QUE MARUJA Y PASCUAL SE FUGAN CON LAS BOMBONAS!!",
-   "at": 21.034,
-   "dur": 2.535,
+   "text": "¡¡QUE EL ZAPATERO TIENE UNA SALA DE FIESTAS SECRETA!!",
+   "at": 24.05,
+   "dur": 2.486,
    "bubble": {
-    "text": "¡FUGA!",
-    "over": "rosi"
+    "text": "¡FIESTÓN!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "paco"
+    "toni",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Paco se queda muy calladito en el cable. Demasiado calladito.",
-   "at": 23.749,
-   "dur": 3.477
+   "text": "Sube la persiana. Sale el zapatero... con unos zapatos de claqué.",
+   "at": 26.716,
+   "dur": 3.371
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Mari... la M eres tú. Y la P soy yo. Lo pinté con el pico.",
-   "at": 27.406,
-   "dur": 3.127,
-   "to": "mari",
+   "text": "No eran aplausos. Es claqué. Prueba bailando los tacones que arregla.",
+   "at": 30.267,
+   "dur": 3.519,
+   "to": "carmen",
    "bubble": {
-    "text": "¡FUI YO!",
-    "over": "mari"
+    "text": "¡CLAQUÉ!",
+    "over": "carmen"
    },
    "react": [
-    "mari",
-    "rosi"
+    "carmen",
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Toda la noche pintando? ¿Y no podías traerme una miga de pan como todo el mundo?",
-   "at": 30.713,
-   "dur": 3.938,
-   "to": "paco",
+   "text": "Y los descalzos dejan los zapatos para arreglar. Es una zapatería, Carmen.",
+   "at": 33.967,
+   "dur": 4.059,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UNA MIGA!",
-    "over": "paco"
+    "text": "¡ZAPATERÍA!",
+    "over": "carmen"
    }
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Qué chasco. Yo ya tenía reservada la primera fila del cable.",
+   "at": 38.206,
+   "dur": 3.59
   }
  ],
  "outro": {
-  "text": "¿Tú habrías aceptado la declaración de Paco?",
-  "at": 35.031
+  "text": "¿Tú habrías ido al espectáculo del zapatero?",
+  "at": 42.176
  },
- "duration": 38.83
+ "duration": 45.83
 }
