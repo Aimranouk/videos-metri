@@ -1,5 +1,5 @@
 {
- "title": "Rogelio pesca una lubina GIGANTE… y la peña sospecha 🎣",
+ "title": "«Mañana NADIE se sube al coche»… avisa el de la AUTOESCUELA 🚗",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,112 +10,118 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, 21:40. Rogelio manda una foto que nadie se cree.",
+   "text": "Jueves, 20:30. El profesor de la autoescuela escribe en mayúsculas.",
    "at": 0.35,
-   "dur": 4.009
+   "dur": 4.096
   },
   {
-   "who": "Rogelio",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Lubina de cuatro kilos. Esta mañana, en el espigón. Sin ayuda.",
-   "at": 5.089,
-   "dur": 3.801
+   "text": "Mañana NADIE se sube al coche. Lo de ayer no puede repetirse.",
+   "at": 5.176,
+   "dur": 3.691
   },
   {
-   "who": "Dani",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Rogelio, en veinte años no has pescado ni un resfriado.",
-   "at": 9.62,
-   "dur": 2.982,
-   "react": [
-    "Charo"
-   ]
+   "text": "¿Lo de ayer? Yo di clase a las cinco y todo normal.",
+   "at": 9.597,
+   "dur": 2.453
   },
   {
-   "who": "Charo",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Qué casualidad. Esta mañana vendí una lubina así de grande.",
-   "at": 13.332,
-   "dur": 3.2
+   "text": "Pues el coche tiene un rayón enorme en la puerta. Lo he visto.",
+   "at": 12.78,
+   "dur": 3.163
   },
   {
-   "who": "Dani",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "¿A un señor con gorra de capitán y botas verdes?",
-   "at": 17.262,
-   "dur": 2.468
+   "text": "Visitación tuvo clase a las seis. Y salió sonriendo...",
+   "at": 16.672,
+   "dur": 2.895
   },
   {
-   "who": "Charo",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Gorra de capitán, botas verdes… y pagó en monedas.",
-   "at": 20.46,
-   "dur": 2.709,
-   "react": [
-    "Dani"
-   ]
+   "text": "Dicen que se metió en la rotonda al revés. Tres vueltas.",
+   "at": 20.297,
+   "dur": 2.935
   },
   {
-   "who": "Dani",
+   "who": "Noelia",
+   "mode": "deleted",
+   "text": "Yo he oído que acabó dentro de la fuente, con los patos.",
+   "at": 23.962,
+   "dur": 2.716
+  },
+  {
+   "who": "Gonzalo",
    "mode": "shout",
-   "text": "¡¡ROGELIO, QUE LA LUBINA ES DE LA PESCADERÍA!!",
-   "at": 24.049,
-   "dur": 2.037
-  },
-  {
-   "who": "Rogelio",
-   "mode": "normal",
-   "text": "Charo, cuéntales a quién le compras tú el pescado.",
-   "at": 26.816,
-   "dur": 2.782
-  },
-  {
-   "who": "Charo",
-   "mode": "normal",
-   "text": "Bueno… a Rogelio. Desde hace quince años.",
-   "at": 30.328,
-   "dur": 2.325,
+   "text": "¡¡QUE VISITACIÓN HA METIDO EL COCHE EN LA FUENTE!!",
+   "at": 27.558,
+   "dur": 2.313,
    "react": [
-    "Dani"
+    "Julián"
    ]
   },
   {
-   "who": "Rogelio",
+   "who": "Visitación",
    "mode": "normal",
-   "text": "Le vendo por la mañana y le recompro una para la foto.",
-   "at": 33.383,
-   "dur": 3.251
+   "text": "Yo aparqué perfecta, hijos. Julián me puso un diez.",
+   "at": 30.601,
+   "dur": 3.112
   },
   {
-   "who": "Charo",
+   "who": "Julián",
    "mode": "normal",
-   "text": "Y lo que pescáis los demás, lo compro para mi gato.",
-   "at": 37.364,
-   "dur": 2.68
+   "text": "Alguien dejó un bocadillo de sardinas bajo el asiento. Lleva un día al sol.",
+   "at": 34.443,
+   "dur": 4.109
+  },
+  {
+   "who": "Gonzalo",
+   "mode": "normal",
+   "text": "¿Y el rayón de la puerta?",
+   "at": 39.281,
+   "dur": 1.356
+  },
+  {
+   "who": "Julián",
+   "mode": "normal",
+   "text": "Ese lo hice yo. Saliendo a la carrera por el olor.",
+   "at": 41.368,
+   "dur": 2.79
   }
  ],
  "outro": {
-  "text": "¿Tú te habrías creído la foto de Rogelio?",
-  "at": 40.425
+  "text": "¿De quién crees que era el bocadillo?",
+  "at": 44.538
  },
- "duration": 43.82,
- "group": "Peña de Pesca El Anzuelo 🎣",
- "theme": "noche",
+ "duration": 47.74,
+ "group": "Alumnos Autoescuela Glorieta 🚗",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Rogelio",
+   "name": "Julián",
    "color": "#2d7be0",
-   "voz": "abuelo"
+   "voz": "hombre"
   },
   {
-   "name": "Charo",
+   "name": "Noelia",
    "color": "#e0457a",
-   "voz": "mujer"
+   "voz": "chica"
   },
   {
-   "name": "Dani",
+   "name": "Gonzalo",
    "color": "#1f8f6a",
    "voz": "chico"
+  },
+  {
+   "name": "Visitación",
+   "color": "#b5651d",
+   "voz": "abuela"
   }
  ]
 }
