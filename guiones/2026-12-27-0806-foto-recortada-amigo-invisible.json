@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Regalan una FOTO de la familia… con alguien RECORTADO ✂️",
+  "group": "Amigo Invisible · Familia Rueda 🎁",
+  "theme": "menta",
+  "members": [
+    {"name": "Lidia", "color": "#e0457a", "voz": "chica"},
+    {"name": "Tía Herminia", "color": "#8a4fd6", "voz": "abuela"},
+    {"name": "Borja", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Tío Fede", "color": "#d9822b", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Hoy, 10:12. Alguien abre su regalo del amigo invisible… y se queda helada."},
+    {"who": "Lidia", "text": "Me ha tocado una foto de toda la familia. Con marco dorado."},
+    {"who": "Lidia", "text": "Pero falta uno. Hay un hueco recortado con tijeras.", "react": ["Tía Herminia"]},
+    {"who": "Tía Herminia", "text": "¡Ay, Virgen santa! ¿Y a quién han recortado?"},
+    {"who": "Borja", "text": "Es la foto de la boda de la prima. Al lado de la tía estaba…"},
+    {"who": "Tía Herminia", "text": "¡El tío Fede! ¡Lo han echado de la familia!"},
+    {"who": "Tío Fede", "text": "Pues me entero ahora. Qué bonito, ¿eh?"},
+    {"who": "Borja", "mode": "deleted", "text": "Igual es por lo del jamón de Nochebuena."},
+    {"who": "Tía Herminia", "mode": "shout", "text": "¡¿QUIÉN SE COMIÓ EL JAMÓN DE NOCHEBUENA?!", "react": ["Tío Fede"]},
+    {"who": "Tío Fede", "text": "Vale, el amigo invisible soy yo. Me recorté porque salía con tres papadas."},
+    {"who": "Lidia", "text": "¿Y por qué hay una foto tuya pegada en tu nevera?"},
+    {"who": "Tío Fede", "text": "Porque ahí salgo guapo. Y del jamón no sé nada."}
+  ],
+  "outro": "¿Tú también te habrías recortado de la foto?"
+}
