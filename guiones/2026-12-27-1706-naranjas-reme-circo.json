@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La frutera Reme se va con el CIRCO… ¿y la frutería? 🍊",
+  "mood": "manana",
+  "barrio": "el-mercado",
+  "cast": ["toni", "rosi", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "A las siete de la mañana, en el mercado, empezó a volar fruta."},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Toni... he visto naranjas volando encima del toldo de Reme.", "bubble": "¡NARANJAS!", "react": ["toni"]},
+    {"who": "toni", "to": "rosi", "text": "Rosi, que el nieto de Reme hace malabares. Se va con un circo.", "bubble": "¡UN CIRCO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "text": "Y Reme ha puesto un cartel. Que cierra el puesto en enero.", "bubble": "¡CIERRA!"},
+    {"who": "paco", "mode": "whisper", "text": "Y se ha comprado unas mallas brillantes. Lo dice la del pescado.", "bubble": "¡MALLAS!", "react": ["toni", "rosi"]},
+    {"who": "toni", "text": "Vende la frutería para pagarle el circo al nieto. Clarísimo."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡QUE SE VA REME DE DOMADORA Y NOS DEJA SIN FRUTERÍA!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "toni"]},
+    {"who": "narrador", "text": "Las tres palomas bajan al puesto. Reme está sola, con tres naranjas."},
+    {"who": "narrador", "text": "Lanza una, lanza dos, lanza tres... y el nieto aplaude: ¡muy bien, abuela!"},
+    {"who": "paco", "to": "rosi", "text": "¿Que la de los malabares es ella? ¿Para la fiesta del mercado?", "bubble": "¡ES ELLA!", "react": ["toni"]},
+    {"who": "rosi", "text": "Pues que no practique con melones. Que ayer casi me descalabra."}
+  ],
+  "outro": "¿Tú habrías dado por perdida la frutería?"
+}
