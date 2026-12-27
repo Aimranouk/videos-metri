@@ -1,152 +1,152 @@
 {
- "title": "El socorrista espía el MISMO banco cada mañana… con prismáticos 🔭",
+ "title": "El guarda del descampado baila TANGO cada tarde… ¿con quién? 💃",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "paseo-maritimo",
+ "barrio": "el-descampado",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres palomas. Un paseo marítimo. Y una investigación que acabó fatal.",
+   "text": "Nadie en el barrio sabía lo del guarda del descampado. Hasta esta tarde.",
    "at": 0.35,
-   "dur": 4.056
+   "dur": 3.904
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Paco... Chema, el socorrista, mira el mismo banco cada mañana. Con prismáticos.",
-   "at": 4.936,
-   "dur": 3.911,
-   "to": "paco",
+   "text": "Rosi... Eladio, el guarda, baila tango aquí detrás. Cada tarde.",
+   "at": 4.784,
+   "dur": 3.221,
+   "to": "rosi",
    "bubble": {
-    "text": "¡PRISMÁTICOS!",
-    "over": "paco"
+    "text": "¡TANGO!",
+    "over": "rosi"
    },
    "react": [
-    "paco"
+    "rosi"
    ]
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Mari, en ese banco se sienta doña Visi. Todos los días a las nueve.",
-   "at": 9.377,
-   "dur": 3.718,
-   "to": "mari",
+   "text": "Pepe, y no baila solo. Con una señora de abrigo rojo y pañuelo.",
+   "at": 8.535,
+   "dur": 3.512,
+   "to": "pepe",
    "bubble": {
-    "text": "¡DOÑA VISI!",
-    "over": "mari"
+    "text": "¡ABRIGO ROJO!",
+    "over": "pepe"
    },
    "react": [
-    "mari"
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y apunta cosas en una libreta. Pista número uno.",
-   "at": 13.275,
-   "dur": 2.535,
-   "to": "lola",
+   "text": "Abrigo rojo solo tiene uno en el barrio. Begoña, la del bar.",
+   "at": 12.227,
+   "dur": 3.382,
+   "to": "toni",
    "bubble": {
-    "text": "¡LA LIBRETA!",
-    "over": "lola"
+    "text": "¡BEGOÑA!",
+    "over": "toni"
    }
   },
   {
-   "who": "lola",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pista número dos: ayer escribió «hoy son más» y sonrió.",
-   "at": 15.99,
-   "dur": 2.763
+   "text": "¿Begoña? Pero si está casada con Julián desde hace veinte años.",
+   "at": 15.79,
+   "dur": 3.29
   },
   {
-   "who": "paco",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Más guapa, más morena... Ese hombre está coladito por doña Visi.",
-   "at": 19.283,
-   "dur": 3.422,
-   "to": "lola",
+   "text": "Y Julián cierra el bar justo a la hora del tango. Qué casualidad.",
+   "at": 19.609,
+   "dur": 3.231,
+   "to": "toni",
    "bubble": {
-    "text": "¡COLADITO!",
-    "over": "lola"
+    "text": "¡CASUALIDAD!",
+    "over": "toni"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡QUE EL SOCORRISTA LE VA A PEDIR MATRIMONIO A DOÑA VISI!!",
-   "at": 23.035,
-   "dur": 2.679,
+   "text": "¡¡QUE BEGOÑA SE VA A ESCAPAR CON EL GUARDA A BAILAR A ARGENTINA!!",
+   "at": 23.17,
+   "dur": 3.312,
    "bubble": {
-    "text": "¡MATRIMONIO!",
-    "over": "mari"
+    "text": "¡ESCÁNDALO!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces una ráfaga de viento abre la libreta encima del banco.",
-   "at": 25.894,
-   "dur": 3.627
+   "text": "Justo en la vuelta final, el viento le arranca el pañuelo a la señora.",
+   "at": 26.662,
+   "dur": 3.605
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "No pone Visi. Pone «Censo municipal de palomas». ¡Nos está contando a nosotras!",
-   "at": 29.701,
-   "dur": 4.151,
-   "to": "mari",
+   "text": "Pepe... tiene bigote. ¡Es Julián! Con el abrigo de su mujer.",
+   "at": 30.447,
+   "dur": 3.015,
+   "to": "pepe",
    "bubble": {
-    "text": "¡CENSO!",
-    "over": "mari"
+    "text": "¡ES JULIÁN!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "toni",
+    "pepe"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y al lado de cada una, un mote. A ver... «Las tres cotillas del banco».",
-   "at": 34.032,
-   "dur": 3.295
+   "text": "Dice que el sábado hay concurso, y que en su casa los pasos los lleva Begoña.",
+   "at": 33.642,
+   "dur": 4.041
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues que me apunte dos veces, que yo como por dos.",
-   "at": 37.507,
-   "dur": 2.599,
+   "text": "Normal. En ese bar también manda ella. Él solo pone las aceitunas.",
+   "at": 37.863,
+   "dur": 3.831,
    "bubble": {
-    "text": "¡POR DOS!",
-    "over": "paco"
+    "text": "¡ZASCA!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "toni",
+    "rosi"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú qué mote le pondrías a Paco en la libreta?",
-  "at": 40.486
+  "text": "¿Tú quién crees que gana el concurso del sábado?",
+  "at": 42.075
  },
- "duration": 44.12
+ "duration": 45.86
 }
