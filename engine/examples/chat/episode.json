@@ -1,5 +1,5 @@
 {
- "title": "Alguien SECUESTRA la masa madre del obrador… cada noche 🥖",
+ "title": "Pasos en el ático VACÍO… todas las noches a las doce 👻",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,125 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, cinco y doce de la madrugada. El panadero escribe temblando.",
+   "text": "Domingo, dos y cuarto de la madrugada. En el grupo del edificio alguien no puede dormir.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 4.881
   },
   {
-   "who": "Bernardo",
+   "who": "Loli",
    "mode": "normal",
-   "text": "Ha desaparecido Paquita. Esta noche no ha dormido en el obrador.",
-   "at": 5.005,
-   "dur": 3.75
+   "text": "¿Nadie oye pasos en el ático? Lleva vacío dos años.",
+   "at": 5.961,
+   "dur": 3.051
   },
   {
-   "who": "Yolanda",
+   "who": "Ezequiel",
    "mode": "normal",
-   "text": "¿Paquita? ¿La masa madre de cuarenta años? Ay, Bernardo...",
-   "at": 9.485,
-   "dur": 2.965,
+   "text": "Yo los oigo todas las noches. Pasos... y luego una tos.",
+   "at": 9.742,
+   "dur": 3.36,
    "react": [
-    "Kevin"
+    "Yeray"
    ]
   },
   {
-   "who": "Kevin",
+   "who": "Yeray",
    "mode": "normal",
-   "text": "El sábado tampoco estaba. Y el lunes volvió más gorda.",
-   "at": 13.18,
-   "dur": 3.04
+   "text": "Y el ascensor sube solo al ático a las doce. Lo he visto yo.",
+   "at": 13.832,
+   "dur": 3.19
   },
   {
-   "who": "Yolanda",
+   "who": "Ezequiel",
    "mode": "normal",
-   "text": "La cámara la grabó saliendo a medianoche. En un carrito de bebé.",
-   "at": 16.95,
-   "dur": 3.283
+   "text": "El último inquilino se fue sin despedirse. Igual no se fue.",
+   "at": 17.751,
+   "dur": 3.543
   },
   {
-   "who": "Kevin",
-   "mode": "normal",
-   "text": "Con gorrito de lana. Y la empujaba alguien con bata blanca.",
-   "at": 20.963,
-   "dur": 3.116
-  },
-  {
-   "who": "Yolanda",
-   "mode": "deleted",
-   "text": "Yo solo la saqué una vez. A ver la cabalgata.",
-   "at": 24.809,
-   "dur": 2.453
-  },
-  {
-   "who": "Kevin",
+   "who": "Yeray",
    "mode": "shout",
-   "text": "¡¡QUE ALGUIEN SE LLEVA A PAQUITA DE PASEO CADA NOCHE!!",
-   "at": 28.143,
-   "dur": 2.444,
+   "text": "¡¡QUE EN EL ÁTICO VIVE UN FANTASMA CON TOS!!",
+   "at": 22.174,
+   "dur": 2.086,
    "react": [
-    "Bernardo",
-    "Yolanda"
+    "Loli",
+    "Ezequiel"
    ]
+  },
+  {
+   "who": "Loli",
+   "mode": "deleted",
+   "text": "Que no es un fantasma. Es una que no aguanta más ronquidos.",
+   "at": 24.99,
+   "dur": 3.152
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Bernardo revisa la cámara. Se queda mudo. Escribe tres minutos.",
-   "at": 30.767,
-   "dur": 3.691
+   "text": "Tres minutos de silencio. Entonces escribe Ramón, el marido de Loli.",
+   "at": 28.322,
+   "dur": 4.035
   },
   {
-   "who": "Bernardo",
+   "who": "Ramón",
    "mode": "normal",
-   "text": "La bata es la mía. Soy sonámbulo. Mi mujer lo acaba de confirmar.",
-   "at": 35.187,
-   "dur": 3.937
+   "text": "Loli. ¿Tú no estabas durmiendo a mi lado?",
+   "at": 33.087,
+   "dur": 2.182
   },
   {
-   "who": "Bernardo",
+   "who": "Loli",
    "mode": "normal",
-   "text": "Dice que la paseo cantándole nanas. Por eso sube tan bien el pan.",
-   "at": 39.854,
-   "dur": 4.019
+   "text": "Ramón, llevo un año alquilando el ático. Roncas como un camión de la basura.",
+   "at": 36.0,
+   "dur": 4.032,
+   "react": [
+    "Ramón"
+   ]
   },
   {
-   "who": "Kevin",
+   "who": "Ezequiel",
    "mode": "normal",
-   "text": "Pues que la pasee más. El pan del lunes voló en diez minutos.",
-   "at": 44.603,
-   "dur": 3.188
+   "text": "Y la tos es mía. Que yo también subo. Mi Pura ronca peor.",
+   "at": 40.761,
+   "dur": 3.581
+  },
+  {
+   "who": "Yeray",
+   "mode": "normal",
+   "text": "Pues apuntadme. Que mi abuela ronca y yo duermo en la bañera.",
+   "at": 45.073,
+   "dur": 3.142
   }
  ],
  "outro": {
-  "text": "¿Tú también le cantarías nanas a la masa madre?",
-  "at": 48.171
+  "text": "¿Tú también te mudarías al ático por los ronquidos?",
+  "at": 48.594
  },
- "duration": 52.08,
- "group": "Obrador La Espiga 🥖",
- "theme": "noche",
+ "duration": 52.72,
+ "group": "Comunidad Las Acacias 14 🏢",
+ "theme": "menta",
  "members": [
   {
-   "name": "Bernardo",
-   "color": "#e0a030",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Yolanda",
-   "color": "#d64f8c",
+   "name": "Loli",
+   "color": "#d6457e",
    "voz": "mujer"
   },
   {
-   "name": "Kevin",
-   "color": "#3fa7e0",
+   "name": "Ezequiel",
+   "color": "#c27a1a",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Yeray",
+   "color": "#2f86d9",
    "voz": "chico"
+  },
+  {
+   "name": "Ramón",
+   "color": "#5a3fc0",
+   "voz": "hombre"
   }
  ]
 }
