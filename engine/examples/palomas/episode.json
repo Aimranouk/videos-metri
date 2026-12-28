@@ -1,140 +1,135 @@
 {
- "title": "El farero APAGA el faro diez minutos cada noche… ¿para quién? 🌊",
+ "title": "El del adosado 12 construye algo SECRETO… con veinte ventanas 🔨",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "pepe",
-  "carmen"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "el-faro",
+ "barrio": "la-urba",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche, a las diez y media en punto, el faro se apaga. Diez minutos.",
+   "text": "En la urba nadie sabe qué construye el del adosado doce. Ni su mujer.",
    "at": 0.35,
-   "dur": 4.004
+   "dur": 3.84
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... el farero apaga la luz a propósito. Lo he cronometrado.",
-   "at": 4.884,
-   "dur": 3.219,
-   "to": "carmen",
+   "text": "Lola... el del doce lleva un mes serrando madera. De noche.",
+   "at": 4.72,
+   "dur": 2.77,
+   "to": "lola",
    "bubble": {
-    "text": "¡A OSCURAS!",
-    "over": "carmen"
+    "text": "¡DE NOCHE!",
+    "over": "lola"
    },
    "react": [
-    "carmen"
+    "lola"
    ]
   },
   {
-   "who": "carmen",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pepe, eso es una señal. Tiene una novia en un barco.",
-   "at": 8.283,
-   "dur": 2.958,
-   "to": "pepe",
+   "text": "Mari, eso es un barco. Se escapa de la urba por la acequia.",
+   "at": 7.67,
+   "dur": 3.119,
+   "to": "mari",
    "bubble": {
-    "text": "¡UNA NOVIA!",
-    "over": "pepe"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Novia no. Contrabando. Diez minutos dan para descargar mucho.",
-   "at": 11.771,
-   "dur": 3.7,
-   "to": "toni",
-   "bubble": {
-    "text": "¡CONTRABANDO!",
-    "over": "toni"
+    "text": "¡UN BARCO!",
+    "over": "mari"
    }
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "Y se le oye llorar ahí arriba. Y luego aplaudir. Eso es un ritual.",
-   "at": 15.651,
-   "dur": 3.515,
+   "who": "mari",
+   "mode": "whisper",
+   "text": "Barco no. Tiene veinte ventanitas. Eso es para meter gente.",
+   "at": 11.319,
+   "dur": 3.06,
+   "to": "paco",
+   "bubble": {
+    "text": "¡GENTE!",
+    "over": "paco"
+   },
    "react": [
-    "pepe",
-    "carmen"
+    "paco"
    ]
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues mañana se fuga. Ha comprado palomitas para el viaje.",
-   "at": 19.346,
-   "dur": 3.442
+   "text": "Y ha pedido cuarenta kilos de alpiste. Cuarenta. Eso no es para él.",
+   "at": 14.559,
+   "dur": 3.572
   },
   {
-   "who": "pepe",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y la del ocho le oye hablar solo: «Ya vienen... ya vienen».",
+   "at": 18.311,
+   "dur": 2.864
+  },
+  {
+   "who": "mari",
    "mode": "shout",
-   "text": "¡¡QUE EL FARERO SE ESCAPA ESTA NOCHE CON LA DEL BARCO Y EL ALIJO!!",
-   "at": 23.118,
-   "dur": 3.253,
+   "text": "¡¡QUE EL DEL DOCE ESTÁ PREPARANDO UNA INVASIÓN!!",
+   "at": 21.505,
+   "dur": 2.082,
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "pepe"
+    "text": "¡INVASIÓN!",
+    "over": "mari"
    },
    "react": [
-    "toni",
-    "carmen"
+    "paco",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Diez y media. Se apaga el faro. Por la ventana sale una luz azulita.",
-   "at": 26.551,
-   "dur": 3.819
+   "text": "Sábado por la mañana. Quita la lona. Es una casita blanca con veinte ventanas.",
+   "at": 23.767,
+   "dur": 4.395
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Es la tele. El generador no da para el faro y la telenovela a la vez.",
-   "at": 30.55,
-   "dur": 3.52,
-   "to": "pepe",
+   "text": "Es un palomar. Y en la puerta pone Paco, Lola y Mari.",
+   "at": 28.342,
+   "dur": 2.693,
+   "to": "lola",
    "bubble": {
-    "text": "¡TELENOVELA!",
-    "over": "pepe"
+    "text": "¡PARA NOSOTRAS!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "carmen"
+    "lola",
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Y los barcos qué hacen esos diez minutos?",
-   "at": 34.25,
-   "dur": 2.439,
-   "to": "toni"
+   "text": "Los que venían éramos nosotras. Lleva un mes esperando que bajemos de la valla.",
+   "at": 31.215,
+   "dur": 3.914
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "Se paran a esperar. Que también la siguen por la radio.",
-   "at": 36.869,
-   "dur": 3.03
+   "text": "Pues yo no me mudo. Que luego te cobra la comunidad.",
+   "at": 35.309,
+   "dur": 2.66
   }
  ],
  "outro": {
-  "text": "¿Tú apagarías el faro por el final de temporada?",
-  "at": 40.279
+  "text": "¿Tú te mudarías al palomar del doce?",
+  "at": 38.349
  },
- "duration": 44.22
+ "duration": 41.77
 }
