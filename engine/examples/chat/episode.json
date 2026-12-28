@@ -1,5 +1,5 @@
 {
- "title": "La abuela: «Me ha TOCADO… y mañana me voy» 🎟️",
+ "title": "Doña Elvira pide cita para «CORTAR CON TODO»… 💇‍♀️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, medianoche. La abuela escribe en el grupo de la familia.",
+   "text": "Lunes, ocho y dos. La clienta de toda la vida pide cita... para «cortar con todo».",
    "at": 0.35,
-   "dur": 3.456
+   "dur": 4.501
   },
   {
-   "who": "Remedios",
+   "who": "Nati",
    "mode": "normal",
-   "text": "Me ha tocado. No pienso decir cuánto. Mañana me voy.",
-   "at": 4.536,
-   "dur": 3.138
+   "text": "Chicos. Doña Elvira viene el viernes. Dice que va a cortar con todo.",
+   "at": 5.581,
+   "dur": 3.691
   },
   {
-   "who": "Álvaro",
+   "who": "Jonathan",
    "mode": "normal",
-   "text": "¿Cómo que te ha tocado, abuela? ¿La lotería?",
-   "at": 8.404,
-   "dur": 2.231,
+   "text": "¿Doña Elvira? ¿La del moño de cuarenta años? Se divorcia fijo.",
+   "at": 10.002,
+   "dur": 3.219,
    "react": [
-    "Pili"
+    "Nati"
    ]
   },
   {
-   "who": "Pili",
+   "who": "Nati",
    "mode": "normal",
-   "text": "Mamá lleva cuarenta años jugando el mismo número. Ya era hora.",
-   "at": 11.365,
-   "dur": 3.179
+   "text": "Y que trae a un señor. Que él decide cuánto se corta.",
+   "at": 13.951,
+   "dur": 2.795
   },
   {
-   "who": "Álvaro",
+   "who": "Jonathan",
    "mode": "normal",
-   "text": "Abuela, ¿te acuerdas de que yo siempre he sido tu nieto favorito?",
-   "at": 15.273,
-   "dur": 3.196
+   "text": "Un señor nuevo. Que la cambia por dentro y por fuera. Lo sabía.",
+   "at": 17.475,
+   "dur": 3.462
   },
   {
-   "who": "Pili",
+   "who": "Purita",
    "mode": "normal",
-   "text": "Y lleva toda la semana hablando con un tal Tomás. Muy bajito.",
-   "at": 19.2,
-   "dur": 3.454
+   "text": "A mí me ha preguntado si cortamos al cero. Y si se puede pagar a medias.",
+   "at": 21.668,
+   "dur": 4.183
   },
   {
-   "who": "Remedios",
-   "mode": "deleted",
-   "text": "Tomás dice que me lo trae todo a casa mañana temprano.",
-   "at": 23.384,
-   "dur": 3.237
-  },
-  {
-   "who": "Álvaro",
+   "who": "Jonathan",
    "mode": "shout",
-   "text": "¡¿Que la abuela se fuga con Tomás y con el dinero?!",
-   "at": 27.501,
-   "dur": 2.441,
+   "text": "¡¡QUE DOÑA ELVIRA SE RAPA Y SE FUGA CON UN SEÑOR!!",
+   "at": 26.73,
+   "dur": 2.588,
    "react": [
-    "Pili"
+    "Nati",
+    "Purita"
    ]
   },
   {
-   "who": "Pili",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Mamá, no firmes nada. Voy ahora mismo para allá.",
-   "at": 30.672,
-   "dur": 2.603
+   "text": "Viernes. Entra doña Elvira con el señor. Trae un metro y una bolsa de papel.",
+   "at": 29.498,
+   "dur": 4.108
   },
   {
-   "who": "Remedios",
+   "who": "Purita",
    "mode": "normal",
-   "text": "Hija, Tomás es el carnicero. Me ha tocado el pavo de la rifa.",
-   "at": 34.005,
-   "dur": 3.675
+   "text": "Es el de las pelucas. Le compra el moño entero. Sesenta centímetros.",
+   "at": 34.336,
+   "dur": 3.997
   },
   {
-   "who": "Remedios",
+   "who": "Nati",
    "mode": "normal",
-   "text": "Diez kilos. Y me voy a cenar a casa del que tenga horno grande.",
-   "at": 38.409,
-   "dur": 3.545
+   "text": "¿Y a medias con quién? ¿Para quién es la peluca?",
+   "at": 39.063,
+   "dur": 2.24
   },
   {
-   "who": "Álvaro",
+   "who": "Jonathan",
+   "mode": "deleted",
+   "text": "Para mí. Que en enero tengo cena de empresa y entradas.",
+   "at": 42.033,
+   "dur": 2.758
+  },
+  {
+   "who": "Purita",
    "mode": "normal",
-   "text": "Abuela, que yo nunca he sido tu nieto favorito, ¿eh? Ni horno tengo.",
-   "at": 42.684,
-   "dur": 3.414
+   "text": "Jonathan, hijo... que lo hemos leído todos.",
+   "at": 45.521,
+   "dur": 2.444
   }
  ],
  "outro": {
-  "text": "¿A casa de quién crees que acaba yendo la abuela con el pavo?",
-  "at": 46.478
+  "text": "¿Tú te pondrías el moño de doña Elvira?",
+  "at": 48.346
  },
- "duration": 50.75,
- "group": "Familia Peláez 🏠",
- "theme": "menta",
+ "duration": 51.89,
+ "group": "Peluquería Ondas ✂️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Remedios",
-   "color": "#b5651d",
-   "voz": "abuela"
-  },
-  {
-   "name": "Pili",
-   "color": "#e0457a",
+   "name": "Nati",
+   "color": "#d9468f",
    "voz": "mujer"
   },
   {
-   "name": "Álvaro",
-   "color": "#2d7be0",
+   "name": "Jonathan",
+   "color": "#2f7fd6",
    "voz": "chico"
+  },
+  {
+   "name": "Purita",
+   "color": "#c2741a",
+   "voz": "abuela"
   }
  ]
 }
