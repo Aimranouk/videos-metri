@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El reloj de la torre se PARA cada día a las 7:15… ¿quién? ⏰",
+  "mood": "noche",
+  "barrio": "las-torres",
+  "cast": ["lola", "rosi", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "En este barrio todos llegan tarde. Y la culpa es del reloj de la torre."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... el reloj se ha vuelto a parar. Siete y cuarto clavadas.", "bubble": "¡OTRA VEZ!", "react": ["rosi"]},
+    {"who": "rosi", "to": "lola", "text": "Todos los días a la misma hora. Eso no es una avería."},
+    {"who": "rosi", "to": "carmen", "mode": "whisper", "text": "Carmen, el relojero, Don Celes, sube cada mañana a la torre. Con dos cafés.", "bubble": "¡DOS CAFÉS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Dos cafés... Don Celes para el tiempo para verse con alguien.", "bubble": "¡UNA CITA!", "react": ["lola"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que Don Celes tiene una novia escondida en el campanario!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Las tres vuelan a la torre. Y quien está en lo alto no es Don Celes."},
+    {"who": "lola", "text": "Es Doña Rufina. Subida a una escalera. Parando las agujas.", "bubble": "¡FUE ELLA!", "react": ["rosi", "carmen"]},
+    {"who": "rosi", "to": "carmen", "text": "Para no llegar tarde a misa. Lleva veinte años haciéndolo."},
+    {"who": "carmen", "to": "rosi", "text": "Y Don Celes veinte años subiendo a arreglarlo. Sin pillarla nunca."},
+    {"who": "narrador", "text": "Hasta hoy. Hoy se han cruzado en la escalera."},
+    {"who": "rosi", "text": "Y ahora el reloj va parado a propósito. Ninguno de los dos quiere bajar."}
+  ],
+  "outro": "¿Tú también llegarías tarde a misa por un café así?"
+}
