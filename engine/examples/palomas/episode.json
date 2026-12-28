@@ -1,47 +1,55 @@
 {
- "title": "La del 4º tiende ropa de BEBÉ… y tiene 62 años 👶",
+ "title": "La fuente del pueblo amanece llena de ESPUMA… cada noche 🫧",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "lola",
-  "carmen",
+  "mari",
+  "rosi",
   "paco"
  ],
  "set": "cable",
- "barrio": "el-cuarto",
+ "barrio": "fuente-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres calzoncitos en un tendedero bastaron para revolucionar todo el edificio.",
+   "text": "Tres noches seguidas. Y nadie en el pueblo sabe quién lo hace.",
    "at": 0.35,
-   "dur": 4.414
+   "dur": 3.349
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Carmen... la del cuarto tiende ropa de bebé. Diminuta. Cada mañana.",
-   "at": 5.294,
-   "dur": 3.337,
-   "to": "carmen",
+   "text": "Mari... la fuente de la plaza ha vuelto a amanecer llena de espuma.",
+   "at": 4.229,
+   "dur": 3.319,
+   "to": "mari",
    "bubble": {
-    "text": "¡DE BEBÉ!",
-    "over": "carmen"
+    "text": "¡ESPUMA!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Paco, si Puri tiene sesenta y dos años. Y Andrés, sesenta y cinco.",
-   "at": 8.811,
-   "dur": 4.145,
+   "text": "¿Otra vez? ¿Y quién va a echar jabón a una fuente?",
+   "at": 7.728,
+   "dur": 2.295,
+   "to": "rosi"
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Paco, dicen que es alguien que quiere fastidiar las fiestas.",
+   "at": 10.553,
+   "dur": 3.105,
    "to": "paco",
    "bubble": {
-    "text": "¿A SU EDAD?",
+    "text": "¡SABOTAJE!",
     "over": "paco"
    },
    "react": [
@@ -51,98 +59,82 @@
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Y el martes salieron de la farmacia con una bolsa enorme.",
-   "at": 13.486,
-   "dur": 2.991,
-   "to": "lola",
+   "text": "Yo he oído que hay una banda. Vienen de noche, encapuchados.",
+   "at": 14.188,
+   "dur": 3.09,
+   "to": "mari",
    "bubble": {
-    "text": "¡FARMACIA!",
-    "over": "lola"
+    "text": "¡UNA BANDA!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Hoy he contado los calzoncitos. Tres. Tres iguales.",
-   "at": 16.656,
-   "dur": 2.693,
-   "bubble": {
-    "text": "¡TRES!",
-    "over": "lola"
-   },
-   "react": [
-    "carmen",
-    "paco"
-   ]
+   "text": "Y que el agua sale rosa. ¡Rosa! Eso es veneno, seguro.",
+   "at": 17.458,
+   "dur": 3.086
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡QUE LA DEL CUARTO HA TENIDO TRILLIZOS A LOS SESENTA Y DOS!!",
-   "at": 19.679,
-   "dur": 3.134,
+   "text": "¡¡Que cancelan las fiestas y cierran la fuente para siempre!!",
+   "at": 20.874,
+   "dur": 2.936,
    "bubble": {
-    "text": "¡TRILLIZOS!",
-    "over": "carmen"
+    "text": "¡CANCELADAS!",
+    "over": "paco"
    },
    "react": [
-    "lola",
+    "rosi",
+    "mari"
+   ]
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "A ver... no cancelen nada. Que he sido yo.",
+   "at": 23.99,
+   "dur": 1.925,
+   "to": "paco"
+  },
+  {
+   "who": "rosi",
+   "mode": "normal",
+   "text": "¿Tú? ¿Tú eres la banda encapuchada?",
+   "at": 26.096,
+   "dur": 1.861,
+   "to": "mari",
+   "bubble": {
+    "text": "¿¡TÚ!?",
+    "over": "mari"
+   },
+   "react": [
     "paco"
    ]
   },
   {
-   "who": "narrador",
+   "who": "mari",
    "mode": "normal",
-   "text": "Domingo por la mañana. Se abre la puerta del balcón. Sale Andrés.",
-   "at": 22.994,
-   "dur": 3.605
+   "text": "Se me rompió la lavadora. Y el mantel rojo de mi abuela destiñe.",
+   "at": 28.137,
+   "dur": 3.169
   },
   {
-   "who": "paco",
+   "who": "mari",
    "mode": "normal",
-   "text": "Lleva la camiseta por el ombligo y los pantalones por la rodilla.",
-   "at": 26.779,
-   "dur": 3.475,
-   "bubble": {
-    "text": "¡ANDRÉS!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Lavadora nueva. Puri la puso a noventa grados. Ha encogido todo el armario.",
-   "at": 30.434,
-   "dur": 3.793,
-   "bubble": {
-    "text": "¡ENCOGIDO!",
-    "over": "lola"
-   },
-   "react": [
-    "carmen"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Y lo de la farmacia era crema. Los calzoncillos le hacen rozaduras.",
-   "at": 34.407,
-   "dur": 3.514
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Y él encantado. Dice que por fin le queda todo como a los veinte.",
-   "at": 38.102,
-   "dur": 3.591
+   "text": "Pero oye, las sábanas del pueblo nunca han estado tan blancas.",
+   "at": 31.486,
+   "dur": 3.327,
+   "to": "rosi"
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pensado lo mismo que Carmen?",
-  "at": 42.073
+  "text": "¿Tú habrías chivado a Mari o le habrías dejado jabón?",
+  "at": 35.193
  },
- "duration": 45.52
+ "duration": 39.32
 }
