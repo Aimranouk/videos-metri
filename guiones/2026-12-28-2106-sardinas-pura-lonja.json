@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Cada tarde FALTAN tres sardinas en la lonja… ¿quién? 🕵️",
+  "mood": "atardecer",
+  "barrio": "la-lonja",
+  "cast": ["lola", "rosi", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada tarde faltan tres sardinas en la caja de la Pura. Y la lonja ya tiene detectives."},
+    {"who": "lola", "to": "rosi", "mode": "whisper", "text": "Rosi... hoy han vuelto a faltar tres sardinas. Siempre tres.", "bubble": "¡OTRA VEZ!", "react": ["rosi"]},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari, tres cada tarde... eso es un ladrón con método.", "bubble": "¡UN LADRÓN!", "react": ["mari"]},
+    {"who": "mari", "to": "lola", "text": "Yo sospecho del chaval nuevo. Llega con la mochila vacía y se va abultado.", "bubble": "¡SOSPECHOSO!"},
+    {"who": "lola", "to": "mari", "text": "O el gato del guarda. Está gordísimo y nadie le da de comer.", "bubble": "¡EL GATO!", "react": ["mari"]},
+    {"who": "rosi", "to": "lola", "mode": "whisper", "text": "O la propia Pura, que cobra un seguro por cada sardina.", "bubble": "¡ESTAFA!", "react": ["lola"]},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que la Pura tiene un negocio de sardinas robadas en el maletero!!", "bubble": "¡CONTRABANDO!", "react": ["lola", "rosi"]},
+    {"who": "narrador", "text": "Entonces la Pura sale de la lonja con un platito... y tres sardinas."},
+    {"who": "lola", "to": "mari", "text": "Mari... las deja en el muelle. Justo debajo de nuestro cable.", "bubble": "¡PARA NOSOTRAS!", "react": ["mari", "rosi"]},
+    {"who": "narrador", "text": "Lleva un mes apartándolas para las palomas. Y ellas, comiéndoselas sin preguntar."},
+    {"who": "rosi", "text": "Pues que conste que la del lunes tenía muchas espinas.", "bubble": "¡ESPINAS!", "react": ["lola", "mari"]}
+  ],
+  "outro": "¿Tú también habrías acusado a la Pura?"
+}
