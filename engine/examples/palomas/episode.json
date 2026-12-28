@@ -1,70 +1,32 @@
 {
- "title": "El barco del Tomás amanece con OTRO nombre de mujer… 🚤",
+ "title": "La de los melones DESAPARECE… y su puesto lo lleva un BIGOTE 🍈",
  "subtitle": null,
  "mood": "manana",
  "handle": null,
  "cast": [
+  "paco",
   "pepe",
-  "mari",
-  "paco"
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-puerto",
+ "barrio": "el-mercadillo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Treinta años llamándose Dolores. Y esta mañana el barco se llama Engracia.",
+   "text": "Tres martes seguidos sin la Encarni de los melones. El mercadillo no habla de otra cosa.",
    "at": 0.35,
-   "dur": 4.351
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Mari... alguien ha tachado el nombre de la mujer del Tomás.",
-   "at": 5.231,
-   "dur": 2.912,
-   "to": "mari",
-   "bubble": {
-    "text": "¡TACHADO!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "¿Engracia? En este puerto no hay ninguna Engracia.",
-   "at": 8.323,
-   "dur": 2.496,
-   "to": "pepe"
-  },
-  {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Paco, el Tomás tiene otra. Y le ha puesto su nombre al barco.",
-   "at": 11.35,
-   "dur": 3.111,
-   "to": "paco",
-   "bubble": {
-    "text": "¡TIENE OTRA!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
+   "dur": 4.693
   },
   {
    "who": "paco",
    "mode": "whisper",
-   "text": "Dicen que la Engracia es rica. Y que el barco ya es suyo.",
-   "at": 14.991,
-   "dur": 2.922,
+   "text": "Pepe... en el puesto de la Encarni hay un señor con bigote.",
+   "at": 5.573,
+   "dur": 2.896,
    "to": "pepe",
    "bubble": {
-    "text": "¡ES RICA!",
+    "text": "¿BIGOTE?",
     "over": "pepe"
    },
    "react": [
@@ -72,37 +34,63 @@
    ]
   },
   {
-   "who": "paco",
-   "mode": "shout",
-   "text": "¡¡Que esta noche se fugan los dos en el barco!!",
-   "at": 18.243,
-   "dur": 2.218,
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Toni, que la Encarni ha traspasado el puesto a un desconocido.",
+   "at": 8.999,
+   "dur": 3.351,
+   "to": "toni",
    "bubble": {
-    "text": "¡SE FUGAN!",
-    "over": "paco"
+    "text": "¡TRASPASO!",
+    "over": "toni"
    },
    "react": [
-    "mari",
-    "pepe"
+    "toni"
    ]
   },
   {
-   "who": "narrador",
+   "who": "toni",
    "mode": "normal",
-   "text": "Y entonces baja al muelle la Dolores. Con una brocha en la mano.",
-   "at": 20.641,
-   "dur": 3.477
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Ha sido ella. Engracia es su segundo nombre.",
-   "at": 24.299,
-   "dur": 2.243,
+   "text": "Pues me han dicho que el del bigote no sabe ni pesar.",
+   "at": 12.531,
+   "dur": 2.702,
    "to": "paco",
    "bubble": {
-    "text": "¡FUE ELLA!",
+    "text": "¡NI PESAR!",
     "over": "paco"
+   }
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Y que llama a los melones «sandías gorditas».",
+   "at": 15.763,
+   "dur": 2.277,
+   "to": "toni",
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Eso es que la Encarni se ha fugado. Y este le cuida el puesto.",
+   "at": 18.22,
+   "dur": 3.191,
+   "bubble": {
+    "text": "¡FUGADA!",
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "shout",
+   "text": "¡¡Que el del bigote es la Encarni disfrazada, que lo he visto!!",
+   "at": 21.741,
+   "dur": 2.77,
+   "bubble": {
+    "text": "¡ES ELLA!",
+    "over": "toni"
    },
    "react": [
     "paco",
@@ -110,24 +98,50 @@
    ]
   },
   {
-   "who": "mari",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Harta de oír por el puerto: «la Dolores está oxidada y hace aguas».",
-   "at": 26.722,
-   "dur": 3.381
+   "text": "Media hora después, sopla el viento... y el bigote sigue en su sitio.",
+   "at": 24.691,
+   "dur": 3.52
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Toni, el bigote es de verdad. Es Fermín, el marido de la Encarni.",
+   "at": 28.391,
+   "dur": 3.467,
+   "to": "toni",
+   "bubble": {
+    "text": "¡EL MARIDO!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "La Encarni está de crucero con las amigas. Y a Fermín le ha tocado currar por primera vez.",
+   "at": 32.038,
+   "dur": 4.926
   },
   {
    "who": "pepe",
    "mode": "normal",
-   "text": "Pues ya lo dicen de la Engracia. Y encima pierde gasoil.",
-   "at": 30.283,
-   "dur": 3.099,
-   "to": "mari"
+   "text": "Pues desde que vende él, los melones salen dulces.",
+   "at": 37.144,
+   "dur": 2.861,
+   "bubble": {
+    "text": "¡DULCES!",
+    "over": "pepe"
+   },
+   "react": [
+    "paco",
+    "toni"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías cambiado el nombre al barco?",
-  "at": 33.763
+  "text": "¿Quién vende mejor, la Encarni o Fermín?",
+  "at": 40.385
  },
- "duration": 37.16
+ "duration": 43.85
 }
