@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Un señor MIDE el tobogán del parque cada tarde… con un metro 📏",
+  "mood": "atardecer",
+  "barrio": "parque-infantil",
+  "cast": ["carmen", "lola", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Cinco tardes seguidas. Y las madres del parque ya no hablan de otra cosa."},
+    {"who": "carmen", "to": "lola", "mode": "whisper", "text": "Lola... el señor del abrigo ha vuelto a medir el tobogán.", "bubble": "¡OTRA VEZ!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "text": "¿Con el metro amarillo? ¿Y luego lo apunta todo en la mano?"},
+    {"who": "carmen", "text": "Pista número uno: viene sin niños. Pista dos: hace fotos al arenero."},
+    {"who": "lola", "to": "toni", "mode": "whisper", "text": "Toni, dicen que es del ayuntamiento y que vienen a quitar el parque.", "bubble": "¡LO QUITAN!", "react": ["toni"]},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Yo he oído que lo venden. Que aquí va un aparcamiento.", "bubble": "¡PARKING!", "react": ["carmen"]},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que el lunes vienen las excavadoras a por el columpio!!", "bubble": "¡EXCAVADORAS!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Carmen baja del banco. Y le pregunta directamente al señor."},
+    {"who": "carmen", "to": "lola", "text": "Es el abuelo de la pequeña Martina. Está copiando el tobogán en su patio.", "bubble": "¡UNA COPIA!", "react": ["toni"]},
+    {"who": "carmen", "text": "Así la niña no le arrastra al parque con este frío."},
+    {"who": "lola", "to": "toni", "text": "Pues ya ha pedido el arenero. Tres camiones de arena. Y su mujer sin saberlo."}
+  ],
+  "outro": "¿Tú le dejarías al abuelo montar el parque en casa?"
+}
