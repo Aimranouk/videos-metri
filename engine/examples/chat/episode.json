@@ -1,5 +1,5 @@
 {
- "title": "Rafa pone «ME VOY» dos días antes de su fiesta SORPRESA 🎂",
+ "title": "Roban el BOMBO de la banda… a 3 días del concierto 🥁",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo secreto, medianoche. Faltan dos días para el cumple sorpresa de Rafa.",
+   "text": "Banda municipal. Faltan tres días para el concierto de Año Nuevo. Y falta algo más.",
    "at": 0.35,
-   "dur": 4.395
+   "dur": 4.707
   },
   {
-   "who": "Inés",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Alerta. Rafa ha puesto la foto de perfil en negro. Y de estado: «Me voy».",
-   "at": 5.475,
-   "dur": 3.554
+   "text": "¿Quién se ha llevado el BOMBO del local? Solo queda la funda.",
+   "at": 5.787,
+   "dur": 2.895
   },
   {
-   "who": "Pili",
+   "who": "Marga",
    "mode": "normal",
-   "text": "Y esta tarde ha vendido la moto. Sin decirle nada a su madre.",
-   "at": 9.758,
-   "dur": 3.432
+   "text": "El viernes estaba. Y anoche la puerta del local apareció abierta.",
+   "at": 9.412,
+   "dur": 3.52
   },
   {
-   "who": "Quique",
+   "who": "Noelia",
    "mode": "normal",
-   "text": "Mi primo lo ha visto en una agencia de viajes. Pidiendo CINCO billetes.",
-   "at": 13.92,
-   "dur": 3.645
-  },
-  {
-   "who": "Inés",
-   "mode": "normal",
-   "text": "¿Cinco? Si Rafa vive solo con un gato.",
-   "at": 18.295,
-   "dur": 2.08,
+   "text": "El de los platillos lleva semanas diciendo que el bombo le tapa.",
+   "at": 13.662,
+   "dur": 3.291,
    "react": [
-    "Pili"
+    "Marga"
    ]
   },
   {
-   "who": "Pili",
+   "who": "Marga",
    "mode": "deleted",
-   "text": "Yo siempre dije que ese gato tenía algo raro.",
-   "at": 21.105,
-   "dur": 2.624
+   "text": "Ese hombre le tiene envidia al bombo desde las fiestas.",
+   "at": 17.683,
+   "dur": 2.923
   },
   {
-   "who": "Quique",
+   "who": "Venancio",
    "mode": "normal",
-   "text": "Moto vendida, cinco billetes, foto en negro... Esto es una fuga.",
-   "at": 24.459,
-   "dur": 3.299
+   "text": "Yo no sé nada. Estoy en casa. Con la perra.",
+   "at": 21.336,
+   "dur": 2.694
   },
   {
-   "who": "Inés",
+   "who": "Marga",
+   "mode": "normal",
+   "text": "Pues dicen que la banda del pueblo de al lado estrena bombo.",
+   "at": 24.76,
+   "dur": 2.944
+  },
+  {
+   "who": "Noelia",
    "mode": "shout",
-   "text": "¡¡Rafa se escapa con otra familia la noche de su fiesta!!",
-   "at": 28.638,
-   "dur": 2.822,
+   "text": "¡¡Nos han robado el bombo para vendérselo a la banda rival!!",
+   "at": 28.584,
+   "dur": 2.724,
    "react": [
-    "Pili",
-    "Quique"
+    "Marga",
+    "Venancio"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Rafa manda un audio a su madre. Y ella lo reenvía al grupo.",
-   "at": 31.64,
+   "text": "Entonces Venancio manda una foto. Y el grupo se queda en silencio.",
+   "at": 31.488,
    "dur": 3.819
   },
   {
-   "who": "Pili",
+   "who": "Venancio",
    "mode": "normal",
-   "text": "Dice que lo de la fiesta lo sabe desde julio. Quique le preguntó qué tarta quería.",
-   "at": 36.189,
-   "dur": 4.181
+   "text": "Me lo llevé para cambiarle el parche. Y la Canela se metió dentro.",
+   "at": 36.036,
+   "dur": 3.962
   },
   {
-   "who": "Pili",
+   "who": "Venancio",
    "mode": "normal",
-   "text": "Los cinco billetes son para nosotros. La sorpresa nos la da él.",
-   "at": 41.1,
-   "dur": 3.456
+   "text": "Ha tenido siete cachorros. Ahí mismo. En el bombo.",
+   "at": 40.728,
+   "dur": 3.004
   },
   {
-   "who": "Pili",
+   "who": "Venancio",
    "mode": "normal",
-   "text": "Y la foto en negro es de luto. Por la moto.",
-   "at": 45.286,
-   "dur": 2.133
+   "text": "Así que el concierto, con triángulo. Y los cachorros ya ladran a compás.",
+   "at": 44.462,
+   "dur": 4.394
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pillado la sorpresa?",
-  "at": 47.799
+  "text": "¿Tú a quién habrías acusado?",
+  "at": 49.236
  },
- "duration": 50.88,
- "group": "Cumple SORPRESA de Rafa 🤫",
- "theme": "noche",
+ "duration": 52.06,
+ "group": "Banda Municipal 🎺",
+ "theme": "menta",
  "members": [
   {
-   "name": "Inés",
-   "color": "#e0457a",
+   "name": "Noelia",
+   "color": "#d1477a",
    "voz": "chica"
   },
   {
-   "name": "Quique",
-   "color": "#2d7be0",
-   "voz": "chico"
+   "name": "Marga",
+   "color": "#1f8f6a",
+   "voz": "mujer"
   },
   {
-   "name": "Pili",
-   "color": "#c98a1e",
-   "voz": "mujer"
+   "name": "Venancio",
+   "color": "#6a4fd1",
+   "voz": "abuelo"
   }
  ]
 }
