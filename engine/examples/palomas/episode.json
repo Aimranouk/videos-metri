@@ -1,144 +1,140 @@
 {
- "title": "El del 6ºB se BAÑA cada tarde… ¡en pleno diciembre! 🩳",
+ "title": "El farero APAGA el faro diez minutos cada noche… ¿para quién? 🌊",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "rosi"
+  "toni",
+  "pepe",
+  "carmen"
  ],
  "set": "cable",
- "barrio": "apartamentos-playa",
+ "barrio": "el-faro",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En diciembre, en los apartamentos de la playa no queda nadie. Bueno... casi nadie.",
+   "text": "Cada noche, a las diez y media en punto, el faro se apaga. Diez minutos.",
    "at": 0.35,
-   "dur": 4.48
+   "dur": 4.004
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Mari... el del sexto B se mete al mar cada tarde. En bañador.",
-   "at": 5.36,
-   "dur": 3.046,
-   "to": "mari",
+   "text": "Carmen... el farero apaga la luz a propósito. Lo he cronometrado.",
+   "at": 4.884,
+   "dur": 3.219,
+   "to": "carmen",
    "bubble": {
-    "text": "¡EN BAÑADOR!",
-    "over": "mari"
+    "text": "¡A OSCURAS!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Rosi, eso es un espía. Nada hasta un barco y vuelve con papeles.",
-   "at": 8.586,
-   "dur": 3.189,
-   "to": "rosi",
+   "text": "Pepe, eso es una señal. Tiene una novia en un barco.",
+   "at": 8.283,
+   "dur": 2.958,
+   "to": "pepe",
    "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "rosi"
+    "text": "¡UNA NOVIA!",
+    "over": "pepe"
    },
    "react": [
-    "rosi"
+    "pepe"
    ]
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Y siempre lleva un bote metido en el bañador. Lo he visto yo.",
-   "at": 12.305,
-   "dur": 3.192,
-   "to": "paco",
+   "text": "Novia no. Contrabando. Diez minutos dan para descargar mucho.",
+   "at": 11.771,
+   "dur": 3.7,
+   "to": "toni",
    "bubble": {
-    "text": "¡UN BOTE!",
-    "over": "paco"
+    "text": "¡CONTRABANDO!",
+    "over": "toni"
    }
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "¡Pruebas! Mete algo en el mar... o lo saca. Hay que vigilarlo.",
-   "at": 15.677,
-   "dur": 2.815,
-   "bubble": {
-    "text": "¡VIGILANCIA!",
-    "over": "paco"
-   },
+   "text": "Y se le oye llorar ahí arriba. Y luego aplaudir. Eso es un ritual.",
+   "at": 15.651,
+   "dur": 3.515,
    "react": [
-    "mari",
-    "rosi"
+    "pepe",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y apunta números en una libreta. Cada día uno distinto. Eso es un código.",
-   "at": 18.672,
-   "dur": 3.914
+   "text": "Pues mañana se fuga. Ha comprado palomitas para el viaje.",
+   "at": 19.346,
+   "dur": 3.442
   },
   {
-   "who": "rosi",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡QUE EL DEL SEXTO B ES UN AGENTE SECRETO CON LOS LABIOS MORADOS!!",
-   "at": 22.916,
-   "dur": 3.311,
+   "text": "¡¡QUE EL FARERO SE ESCAPA ESTA NOCHE CON LA DEL BARCO Y EL ALIJO!!",
+   "at": 23.118,
+   "dur": 3.253,
    "bubble": {
-    "text": "¡AGENTE!",
-    "over": "rosi"
+    "text": "¡SE FUGA!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "toni",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sale del agua tiritando. Saca el bote. Es un termómetro.",
-   "at": 26.406,
-   "dur": 3.115
+   "text": "Diez y media. Se apaga el faro. Por la ventana sale una luz azulita.",
+   "at": 26.551,
+   "dur": 3.819
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es el del ayuntamiento. Mide el agua para el folleto del verano.",
-   "at": 29.701,
-   "dur": 3.227,
-   "to": "rosi",
+   "text": "Es la tele. El generador no da para el faro y la telenovela a la vez.",
+   "at": 30.55,
+   "dur": 3.52,
+   "to": "pepe",
    "bubble": {
-    "text": "¡FOLLETO!",
-    "over": "rosi"
+    "text": "¡TELENOVELA!",
+    "over": "pepe"
    },
    "react": [
-    "rosi",
-    "mari"
+    "pepe",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y qué ha apuntado hoy?",
-   "at": 33.108,
-   "dur": 1.227,
-   "to": "paco"
+   "text": "¿Y los barcos qué hacen esos diez minutos?",
+   "at": 34.25,
+   "dur": 2.439,
+   "to": "toni"
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Veintiséis grados. Con los dientes castañeteando.",
-   "at": 34.515,
-   "dur": 2.697
+   "text": "Se paran a esperar. Que también la siguen por la radio.",
+   "at": 36.869,
+   "dur": 3.03
   }
  ],
  "outro": {
-  "text": "¿Tú te fiarías de ese folleto?",
-  "at": 37.592
+  "text": "¿Tú apagarías el faro por el final de temporada?",
+  "at": 40.279
  },
- "duration": 40.52
+ "duration": 44.22
 }
