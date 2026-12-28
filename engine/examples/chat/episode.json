@@ -1,5 +1,5 @@
 {
- "title": "El dentista cancela TODO el viernes… y pide un traje GRIS 🦷",
+ "title": "Alguien SUBRAYA los libros del club… y es un CÓDIGO 📚",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,114 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, 22:40. En el grupo de la clínica nadie duerme.",
+   "text": "Jueves, 21:15. Alguien deja mensajes secretos en los libros del club.",
    "at": 0.35,
-   "dur": 3.732
+   "dur": 4.565
   },
   {
-   "who": "Yolanda",
+   "who": "Maribel",
    "mode": "normal",
-   "text": "El doctor Arriaga ha cancelado TODAS las citas del viernes.",
-   "at": 4.812,
-   "dur": 3.179
+   "text": "Otra vez. El libro de este mes viene SUBRAYADO en rojo.",
+   "at": 5.645,
+   "dur": 2.981
   },
   {
-   "who": "Fermín",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "¿Todas? Si tenía catorce empastes y dos muelas del juicio.",
-   "at": 8.72,
-   "dur": 3.349
+   "text": "Y no son frases bonitas. Son palabras sueltas, una por página.",
+   "at": 9.357,
+   "dur": 3.621
   },
   {
-   "who": "Yolanda",
+   "who": "Ulises",
    "mode": "normal",
-   "text": "Y me ha pedido que le recoja un traje gris. Con cola.",
-   "at": 12.8,
-   "dur": 2.773,
+   "text": "Las he copiado en orden. Dice: dos, huevos, harina, leche...",
+   "at": 13.707,
+   "dur": 3.395,
    "react": [
-    "Fermín",
-    "Doña Amparo"
+    "Maribel",
+    "Sergio"
    ]
   },
   {
-   "who": "Doña Amparo",
-   "mode": "normal",
-   "text": "Un traje con cola es de boda. Ese hombre se casa.",
-   "at": 16.303,
-   "dur": 3.038
-  },
-  {
-   "who": "Doña Amparo",
+   "who": "Maribel",
    "mode": "deleted",
-   "text": "Yo le vi cenando con la higienista del turno de tarde.",
-   "at": 20.071,
-   "dur": 3.198
+   "text": "Yo creo que es Adoración. Que tiene un novio en la biblioteca.",
+   "at": 17.832,
+   "dur": 3.307
   },
   {
-   "who": "Fermín",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "Amparo, que lo hemos leído todos.",
-   "at": 23.999,
-   "dur": 1.895
+   "text": "Maribel, que lo hemos leído. Pero boli rojo fino solo usa ella.",
+   "at": 21.868,
+   "dur": 3.362
   },
   {
-   "who": "Yolanda",
+   "who": "Adoración",
+   "mode": "normal",
+   "text": "Yo uso muchos bolis, hijo. Como todo el mundo.",
+   "at": 25.96,
+   "dur": 2.666
+  },
+  {
+   "who": "Ulises",
    "mode": "shout",
-   "text": "¡¡Y ADEMÁS QUIERE TODAS LAS MUELAS DEL CAJÓN!!",
-   "at": 26.774,
-   "dur": 2.258,
+   "text": "¡¡LA ÚLTIMA PALABRA SUBRAYADA ES NUEZ MOSCADA!!",
+   "at": 29.506,
+   "dur": 2.622,
    "react": [
-    "Fermín",
-    "Doña Amparo"
+    "Maribel",
+    "Sergio"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Adoración",
    "mode": "normal",
-   "text": "Martes, ocho de la mañana. Llega una foto del doctor.",
-   "at": 29.212,
-   "dur": 2.857
+   "text": "Vale. Es mi receta de croquetas. Para que mi nuera no la encuentre.",
+   "at": 32.858,
+   "dur": 3.589
   },
   {
-   "who": "Fermín",
+   "who": "Sergio",
    "mode": "normal",
-   "text": "Es la función del cole de su hija. Hace de Ratoncito Pérez.",
-   "at": 32.799,
-   "dur": 3.264
+   "text": "Adoración, el libro es de la biblioteca. Lo ha leído medio barrio.",
+   "at": 37.178,
+   "dur": 3.346
   },
   {
-   "who": "Fermín",
+   "who": "Adoración",
    "mode": "normal",
-   "text": "El traje gris es de ratón. Y la cola, de ratón.",
-   "at": 36.793,
-   "dur": 2.645
-  },
-  {
-   "who": "Doña Amparo",
-   "mode": "normal",
-   "text": "Pues la higienista hace de diente. Os lo dije, van juntos.",
-   "at": 40.169,
-   "dur": 3.479
+   "text": "Tranquilo. La nuez moscada la puse mal a propósito.",
+   "at": 41.254,
+   "dur": 3.229
   }
  ],
  "outro": {
-  "text": "¿A quién le habrías mandado tú el chisme?",
-  "at": 44.028
+  "text": "¿Tú le habrías guardado el secreto a Adoración?",
+  "at": 44.864
  },
- "duration": 47.3,
- "group": "Recepción Clínica Dental 🦷",
- "theme": "noche",
+ "duration": 48.62,
+ "group": "Club de Lectura Los Jueves 📚",
+ "theme": "menta",
  "members": [
   {
-   "name": "Yolanda",
-   "color": "#db2777",
+   "name": "Maribel",
+   "color": "#e0457a",
    "voz": "mujer"
   },
   {
-   "name": "Fermín",
-   "color": "#0891b2",
+   "name": "Sergio",
+   "color": "#2d7be0",
+   "voz": "chico"
+  },
+  {
+   "name": "Ulises",
+   "color": "#b45309",
    "voz": "hombre"
   },
   {
-   "name": "Doña Amparo",
+   "name": "Adoración",
    "color": "#7c3aed",
    "voz": "abuela"
   }
