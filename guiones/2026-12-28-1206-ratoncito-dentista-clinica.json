@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El dentista cancela TODO el viernes… y pide un traje GRIS 🦷",
+  "group": "Recepción Clínica Dental 🦷",
+  "theme": "noche",
+  "members": [
+    {"name": "Yolanda", "color": "#db2777", "voz": "mujer"},
+    {"name": "Fermín", "color": "#0891b2", "voz": "hombre"},
+    {"name": "Doña Amparo", "color": "#7c3aed", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, 22:40. En el grupo de la clínica nadie duerme."},
+    {"who": "Yolanda", "text": "El doctor Arriaga ha cancelado TODAS las citas del viernes."},
+    {"who": "Fermín", "text": "¿Todas? Si tenía catorce empastes y dos muelas del juicio."},
+    {"who": "Yolanda", "text": "Y me ha pedido que le recoja un traje gris. Con cola.", "react": ["Fermín", "Doña Amparo"]},
+    {"who": "Doña Amparo", "text": "Un traje con cola es de boda. Ese hombre se casa."},
+    {"who": "Doña Amparo", "mode": "deleted", "text": "Yo le vi cenando con la higienista del turno de tarde."},
+    {"who": "Fermín", "text": "Amparo, que lo hemos leído todos."},
+    {"who": "Yolanda", "mode": "shout", "text": "¡¡Y ADEMÁS QUIERE TODAS LAS MUELAS DEL CAJÓN!!", "react": ["Fermín", "Doña Amparo"]},
+    {"who": "narrador", "text": "Martes, ocho de la mañana. Llega una foto del doctor."},
+    {"who": "Fermín", "text": "Es la función del cole de su hija. Hace de Ratoncito Pérez."},
+    {"who": "Fermín", "text": "El traje gris es de ratón. Y la cola, de ratón."},
+    {"who": "Doña Amparo", "text": "Pues la higienista hace de diente. Os lo dije, van juntos."}
+  ],
+  "outro": "¿A quién le habrías mandado tú el chisme?"
+}
