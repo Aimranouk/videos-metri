@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Roban el BOMBO de la banda… a 3 días del concierto 🥁",
+  "group": "Banda Municipal 🎺",
+  "theme": "menta",
+  "members": [
+    {"name": "Noelia", "color": "#d1477a", "voz": "chica"},
+    {"name": "Marga", "color": "#1f8f6a", "voz": "mujer"},
+    {"name": "Venancio", "color": "#6a4fd1", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Banda municipal. Faltan tres días para el concierto de Año Nuevo. Y falta algo más."},
+    {"who": "Noelia", "text": "¿Quién se ha llevado el BOMBO del local? Solo queda la funda."},
+    {"who": "Marga", "text": "El viernes estaba. Y anoche la puerta del local apareció abierta."},
+    {"who": "Noelia", "text": "El de los platillos lleva semanas diciendo que el bombo le tapa.", "react": ["Marga"]},
+    {"who": "Marga", "mode": "deleted", "text": "Ese hombre le tiene envidia al bombo desde las fiestas."},
+    {"who": "Venancio", "text": "Yo no sé nada. Estoy en casa. Con la perra."},
+    {"who": "Marga", "text": "Pues dicen que la banda del pueblo de al lado estrena bombo."},
+    {"who": "Noelia", "mode": "shout", "text": "¡¡Nos han robado el bombo para vendérselo a la banda rival!!", "react": ["Marga", "Venancio"]},
+    {"who": "narrador", "text": "Entonces Venancio manda una foto. Y el grupo se queda en silencio."},
+    {"who": "Venancio", "text": "Me lo llevé para cambiarle el parche. Y la Canela se metió dentro."},
+    {"who": "Venancio", "text": "Ha tenido siete cachorros. Ahí mismo. En el bombo."},
+    {"who": "Venancio", "text": "Así que el concierto, con triángulo. Y los cachorros ya ladran a compás."}
+  ],
+  "outro": "¿Tú a quién habrías acusado?"
+}
