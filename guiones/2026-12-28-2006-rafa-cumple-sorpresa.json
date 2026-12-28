@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Rafa pone «ME VOY» dos días antes de su fiesta SORPRESA 🎂",
+  "group": "Cumple SORPRESA de Rafa 🤫",
+  "theme": "noche",
+  "members": [
+    {"name": "Inés", "color": "#e0457a", "voz": "chica"},
+    {"name": "Quique", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Pili", "color": "#c98a1e", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo secreto, medianoche. Faltan dos días para el cumple sorpresa de Rafa."},
+    {"who": "Inés", "text": "Alerta. Rafa ha puesto la foto de perfil en negro. Y de estado: «Me voy»."},
+    {"who": "Pili", "text": "Y esta tarde ha vendido la moto. Sin decirle nada a su madre."},
+    {"who": "Quique", "text": "Mi primo lo ha visto en una agencia de viajes. Pidiendo CINCO billetes."},
+    {"who": "Inés", "text": "¿Cinco? Si Rafa vive solo con un gato.", "react": ["Pili"]},
+    {"who": "Pili", "mode": "deleted", "text": "Yo siempre dije que ese gato tenía algo raro."},
+    {"who": "Quique", "text": "Moto vendida, cinco billetes, foto en negro... Esto es una fuga."},
+    {"who": "Inés", "mode": "shout", "text": "¡¡Rafa se escapa con otra familia la noche de su fiesta!!", "react": ["Pili", "Quique"]},
+    {"who": "narrador", "text": "Entonces Rafa manda un audio a su madre. Y ella lo reenvía al grupo."},
+    {"who": "Pili", "text": "Dice que lo de la fiesta lo sabe desde julio. Quique le preguntó qué tarta quería."},
+    {"who": "Pili", "text": "Los cinco billetes son para nosotros. La sorpresa nos la da él."},
+    {"who": "Pili", "text": "Y la foto en negro es de luto. Por la moto."}
+  ],
+  "outro": "¿Tú habrías pillado la sorpresa?"
+}
