@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La del 4º tiende ropa de BEBÉ… y tiene 62 años 👶",
+  "mood": "manana",
+  "barrio": "el-cuarto",
+  "cast": ["lola", "carmen", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Tres calzoncitos en un tendedero bastaron para revolucionar todo el edificio."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... la del cuarto tiende ropa de bebé. Diminuta. Cada mañana.", "bubble": "¡DE BEBÉ!", "react": ["carmen"]},
+    {"who": "carmen", "to": "paco", "text": "Paco, si Puri tiene sesenta y dos años. Y Andrés, sesenta y cinco.", "bubble": "¿A SU EDAD?", "react": ["paco"]},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Y el martes salieron de la farmacia con una bolsa enorme.", "bubble": "¡FARMACIA!", "react": ["lola"]},
+    {"who": "lola", "text": "Hoy he contado los calzoncitos. Tres. Tres iguales.", "bubble": "¡TRES!", "react": ["carmen", "paco"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡QUE LA DEL CUARTO HA TENIDO TRILLIZOS A LOS SESENTA Y DOS!!", "bubble": "¡TRILLIZOS!", "react": ["lola", "paco"]},
+    {"who": "narrador", "text": "Domingo por la mañana. Se abre la puerta del balcón. Sale Andrés."},
+    {"who": "paco", "text": "Lleva la camiseta por el ombligo y los pantalones por la rodilla.", "bubble": "¡ANDRÉS!"},
+    {"who": "lola", "text": "Lavadora nueva. Puri la puso a noventa grados. Ha encogido todo el armario.", "bubble": "¡ENCOGIDO!", "react": ["carmen"]},
+    {"who": "paco", "text": "Y lo de la farmacia era crema. Los calzoncillos le hacen rozaduras."},
+    {"who": "carmen", "text": "Y él encantado. Dice que por fin le queda todo como a los veinte."}
+  ],
+  "outro": "¿Tú habrías pensado lo mismo que Carmen?"
+}
