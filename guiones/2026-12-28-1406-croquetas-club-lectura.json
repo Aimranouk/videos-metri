@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien SUBRAYA los libros del club… y es un CÓDIGO 📚",
+  "group": "Club de Lectura Los Jueves 📚",
+  "theme": "menta",
+  "members": [
+    {"name": "Maribel", "color": "#e0457a", "voz": "mujer"},
+    {"name": "Sergio", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Ulises", "color": "#b45309", "voz": "hombre"},
+    {"name": "Adoración", "color": "#7c3aed", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Jueves, 21:15. Alguien deja mensajes secretos en los libros del club."},
+    {"who": "Maribel", "text": "Otra vez. El libro de este mes viene SUBRAYADO en rojo."},
+    {"who": "Sergio", "text": "Y no son frases bonitas. Son palabras sueltas, una por página."},
+    {"who": "Ulises", "text": "Las he copiado en orden. Dice: dos, huevos, harina, leche...", "react": ["Maribel", "Sergio"]},
+    {"who": "Maribel", "mode": "deleted", "text": "Yo creo que es Adoración. Que tiene un novio en la biblioteca."},
+    {"who": "Sergio", "text": "Maribel, que lo hemos leído. Pero boli rojo fino solo usa ella."},
+    {"who": "Adoración", "text": "Yo uso muchos bolis, hijo. Como todo el mundo."},
+    {"who": "Ulises", "mode": "shout", "text": "¡¡LA ÚLTIMA PALABRA SUBRAYADA ES NUEZ MOSCADA!!", "react": ["Maribel", "Sergio"]},
+    {"who": "Adoración", "text": "Vale. Es mi receta de croquetas. Para que mi nuera no la encuentre."},
+    {"who": "Sergio", "text": "Adoración, el libro es de la biblioteca. Lo ha leído medio barrio."},
+    {"who": "Adoración", "text": "Tranquilo. La nuez moscada la puse mal a propósito."}
+  ],
+  "outro": "¿Tú le habrías guardado el secreto a Adoración?"
+}
