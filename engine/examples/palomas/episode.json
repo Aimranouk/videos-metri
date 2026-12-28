@@ -1,148 +1,144 @@
 {
- "title": "El zapatero cierra a las DOS… y dentro se oyen APLAUSOS 👞",
+ "title": "El del 6ºB se BAÑA cada tarde… ¡en pleno diciembre! 🩳",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "toni",
-  "carmen",
-  "lola"
+  "paco",
+  "mari",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "calle-mayor",
+ "barrio": "apartamentos-playa",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada día a las dos, el zapatero de la calle Mayor baja la persiana. Y empieza el ruido.",
+   "text": "En diciembre, en los apartamentos de la playa no queda nadie. Bueno... casi nadie.",
    "at": 0.35,
-   "dur": 4.756
+   "dur": 4.48
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... dentro de la zapatería se oyen aplausos. Todos los días.",
-   "at": 5.636,
-   "dur": 3.344,
-   "to": "carmen",
+   "text": "Mari... el del sexto B se mete al mar cada tarde. En bañador.",
+   "at": 5.36,
+   "dur": 3.046,
+   "to": "mari",
    "bubble": {
-    "text": "¡APLAUSOS!",
-    "over": "carmen"
+    "text": "¡EN BAÑADOR!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Lola, eso es que tiene público. Un espectáculo clandestino.",
-   "at": 9.16,
-   "dur": 3.574,
-   "to": "lola",
+   "text": "Rosi, eso es un espía. Nada hasta un barco y vuelve con papeles.",
+   "at": 8.586,
+   "dur": 3.189,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CLANDESTINO!",
-    "over": "lola"
+    "text": "¡ESPÍA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "whisper",
-   "text": "Dicen que la gente entra con zapatos... y sale descalza.",
-   "at": 13.264,
-   "dur": 2.963,
-   "to": "toni",
+   "text": "Y siempre lleva un bote metido en el bañador. Lo he visto yo.",
+   "at": 12.305,
+   "dur": 3.192,
+   "to": "paco",
    "bubble": {
-    "text": "¡DESCALZOS!",
-    "over": "toni"
+    "text": "¡UN BOTE!",
+    "over": "paco"
    }
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "¡Pues claro! Cobra la entrada en zapatos. Por eso tiene tanto trabajo.",
-   "at": 16.407,
-   "dur": 3.718,
+   "text": "¡Pruebas! Mete algo en el mar... o lo saca. Hay que vigilarlo.",
+   "at": 15.677,
+   "dur": 2.815,
    "bubble": {
-    "text": "¡NEGOCIO!",
-    "over": "toni"
+    "text": "¡VIGILANCIA!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "lola"
+    "mari",
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y la de la mercería dice que el sábado viene la tele a grabarlo.",
-   "at": 20.305,
-   "dur": 3.415
+   "text": "Y apunta números en una libreta. Cada día uno distinto. Eso es un código.",
+   "at": 18.672,
+   "dur": 3.914
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡QUE EL ZAPATERO TIENE UNA SALA DE FIESTAS SECRETA!!",
-   "at": 24.05,
-   "dur": 2.486,
+   "text": "¡¡QUE EL DEL SEXTO B ES UN AGENTE SECRETO CON LOS LABIOS MORADOS!!",
+   "at": 22.916,
+   "dur": 3.311,
    "bubble": {
-    "text": "¡FIESTÓN!",
-    "over": "lola"
+    "text": "¡AGENTE!",
+    "over": "rosi"
    },
    "react": [
-    "toni",
-    "carmen"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sube la persiana. Sale el zapatero... con unos zapatos de claqué.",
-   "at": 26.716,
-   "dur": 3.371
+   "text": "Sale del agua tiritando. Saca el bote. Es un termómetro.",
+   "at": 26.406,
+   "dur": 3.115
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "No eran aplausos. Es claqué. Prueba bailando los tacones que arregla.",
-   "at": 30.267,
-   "dur": 3.519,
-   "to": "carmen",
+   "text": "Es el del ayuntamiento. Mide el agua para el folleto del verano.",
+   "at": 29.701,
+   "dur": 3.227,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CLAQUÉ!",
-    "over": "carmen"
+    "text": "¡FOLLETO!",
+    "over": "rosi"
    },
    "react": [
-    "carmen",
-    "lola"
+    "rosi",
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y los descalzos dejan los zapatos para arreglar. Es una zapatería, Carmen.",
-   "at": 33.967,
-   "dur": 4.059,
-   "to": "carmen",
-   "bubble": {
-    "text": "¡ZAPATERÍA!",
-    "over": "carmen"
-   }
+   "text": "¿Y qué ha apuntado hoy?",
+   "at": 33.108,
+   "dur": 1.227,
+   "to": "paco"
   },
   {
-   "who": "carmen",
+   "who": "paco",
    "mode": "normal",
-   "text": "Qué chasco. Yo ya tenía reservada la primera fila del cable.",
-   "at": 38.206,
-   "dur": 3.59
+   "text": "Veintiséis grados. Con los dientes castañeteando.",
+   "at": 34.515,
+   "dur": 2.697
   }
  ],
  "outro": {
-  "text": "¿Tú habrías ido al espectáculo del zapatero?",
-  "at": 42.176
+  "text": "¿Tú te fiarías de ese folleto?",
+  "at": 37.592
  },
- "duration": 45.83
+ "duration": 40.52
 }
