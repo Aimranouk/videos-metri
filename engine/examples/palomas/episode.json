@@ -1,32 +1,47 @@
 {
- "title": "La de los melones DESAPARECE… y su puesto lo lleva un BIGOTE 🍈",
+ "title": "Suben un PIANO al ático del paseo… a las 3 de la mañana 🎹",
  "subtitle": null,
- "mood": "manana",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "pepe",
-  "toni"
+  "toni",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "el-mercadillo",
+ "barrio": "paseo-maritimo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres martes seguidos sin la Encarni de los melones. El mercadillo no habla de otra cosa.",
+   "text": "Tres de la madrugada. Paseo marítimo. Y un camión de mudanzas sin luces.",
    "at": 0.35,
-   "dur": 4.693
+   "dur": 3.898
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Pepe... en el puesto de la Encarni hay un señor con bigote.",
-   "at": 5.573,
-   "dur": 2.896,
+   "text": "Carmen... están subiendo un piano al ático. Con una grúa. A oscuras.",
+   "at": 4.778,
+   "dur": 3.447,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡UN PIANO!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Pepe, en el ático se esconde un pianista famosísimo. De incógnito.",
+   "at": 8.754,
+   "dur": 3.884,
    "to": "pepe",
    "bubble": {
-    "text": "¿BIGOTE?",
+    "text": "¡FAMOSO!",
     "over": "pepe"
    },
    "react": [
@@ -36,12 +51,12 @@
   {
    "who": "pepe",
    "mode": "whisper",
-   "text": "Toni, que la Encarni ha traspasado el puesto a un desconocido.",
-   "at": 8.999,
-   "dur": 3.351,
+   "text": "Toni, dicen que es un millonario que se ha escapado de su mujer.",
+   "at": 13.168,
+   "dur": 3.513,
    "to": "toni",
    "bubble": {
-    "text": "¡TRASPASO!",
+    "text": "¡FUGADO!",
     "over": "toni"
    },
    "react": [
@@ -51,97 +66,84 @@
   {
    "who": "toni",
    "mode": "normal",
-   "text": "Pues me han dicho que el del bigote no sabe ni pesar.",
-   "at": 12.531,
-   "dur": 2.702,
-   "to": "paco",
+   "text": "Y en las cajas pone FRÁGIL. Y otra pone CONGELADO.",
+   "at": 16.862,
+   "dur": 2.746,
    "bubble": {
-    "text": "¡NI PESAR!",
-    "over": "paco"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Y que llama a los melones «sandías gorditas».",
-   "at": 15.763,
-   "dur": 2.277,
-   "to": "toni",
+    "text": "¿¡CONGELADO!?",
+    "over": "toni"
+   },
    "react": [
-    "toni"
+    "carmen",
+    "pepe"
    ]
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Eso es que la Encarni se ha fugado. Y este le cuida el puesto.",
-   "at": 18.22,
-   "dur": 3.191,
-   "bubble": {
-    "text": "¡FUGADA!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "toni",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que el del bigote es la Encarni disfrazada, que lo he visto!!",
-   "at": 21.741,
-   "dur": 2.77,
+   "text": "¡¡Que el millonario del ático se ha traído algo congelado en una caja!!",
+   "at": 19.937,
+   "dur": 3.563,
    "bubble": {
-    "text": "¡ES ELLA!",
-    "over": "toni"
+    "text": "¡ESCÁNDALO!",
+    "over": "carmen"
    },
    "react": [
-    "paco",
+    "toni",
     "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Media hora después, sopla el viento... y el bigote sigue en su sitio.",
-   "at": 24.691,
-   "dur": 3.52
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Toni, el bigote es de verdad. Es Fermín, el marido de la Encarni.",
-   "at": 28.391,
-   "dur": 3.467,
-   "to": "toni",
-   "bubble": {
-    "text": "¡EL MARIDO!",
-    "over": "toni"
-   }
-  },
-  {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "La Encarni está de crucero con las amigas. Y a Fermín le ha tocado currar por primera vez.",
-   "at": 32.038,
-   "dur": 4.926
+   "text": "Al amanecer, se abre la ventana del ático. Y empieza a sonar el piano.",
+   "at": 23.681,
+   "dur": 3.691
   },
   {
    "who": "pepe",
    "mode": "normal",
-   "text": "Pues desde que vende él, los melones salen dulces.",
-   "at": 37.144,
-   "dur": 2.861,
+   "text": "Es doña Asunción, la del segundo. Se ha comprado el ático.",
+   "at": 27.551,
+   "dur": 3.241,
+   "to": "toni",
    "bubble": {
-    "text": "¡DULCES!",
-    "over": "pepe"
+    "text": "¡ASUNCIÓN!",
+    "over": "toni"
    },
    "react": [
-    "paco",
-    "toni"
+    "toni",
+    "carmen"
    ]
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Dice que es para no oír tu tele, Toni. Cuarenta años aguantándola.",
+   "at": 30.973,
+   "dur": 3.839,
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "¿Y lo de congelado?",
+   "at": 34.991,
+   "dur": 1.06
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Langostinos. Para la fiesta de inauguración. Y no estamos invitados.",
+   "at": 36.231,
+   "dur": 3.808
   }
  ],
  "outro": {
-  "text": "¿Quién vende mejor, la Encarni o Fermín?",
-  "at": 40.385
+  "text": "¿Tú qué pensabas que había en la caja?",
+  "at": 40.419
  },
- "duration": 43.85
+ "duration": 43.62
 }
