@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del 6ºB se BAÑA cada tarde… ¡en pleno diciembre! 🩳",
+  "mood": "atardecer",
+  "barrio": "apartamentos-playa",
+  "cast": ["paco", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "En diciembre, en los apartamentos de la playa no queda nadie. Bueno... casi nadie."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... el del sexto B se mete al mar cada tarde. En bañador.", "bubble": "¡EN BAÑADOR!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "text": "Rosi, eso es un espía. Nada hasta un barco y vuelve con papeles.", "bubble": "¡ESPÍA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Y siempre lleva un bote metido en el bañador. Lo he visto yo.", "bubble": "¡UN BOTE!"},
+    {"who": "paco", "text": "¡Pruebas! Mete algo en el mar... o lo saca. Hay que vigilarlo.", "bubble": "¡VIGILANCIA!", "react": ["mari", "rosi"]},
+    {"who": "mari", "text": "Y apunta números en una libreta. Cada día uno distinto. Eso es un código."},
+    {"who": "rosi", "mode": "shout", "text": "¡¡QUE EL DEL SEXTO B ES UN AGENTE SECRETO CON LOS LABIOS MORADOS!!", "bubble": "¡AGENTE!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Sale del agua tiritando. Saca el bote. Es un termómetro."},
+    {"who": "paco", "to": "rosi", "text": "Es el del ayuntamiento. Mide el agua para el folleto del verano.", "bubble": "¡FOLLETO!", "react": ["rosi", "mari"]},
+    {"who": "mari", "to": "paco", "text": "¿Y qué ha apuntado hoy?"},
+    {"who": "paco", "text": "Veintiséis grados. Con los dientes castañeteando."}
+  ],
+  "outro": "¿Tú te fiarías de ese folleto?"
+}
