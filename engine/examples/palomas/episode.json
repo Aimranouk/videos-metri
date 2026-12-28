@@ -1,139 +1,148 @@
 {
- "title": "Aparece una BOTELLA en la orilla… «llevo el anillo» 🍾",
+ "title": "La del 4º tiende ropa de BEBÉ… y tiene 62 años 👶",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "toni",
-  "rosi",
-  "pepe"
+  "lola",
+  "carmen",
+  "paco"
  ],
  "set": "cable",
- "barrio": "el-chiringuito",
+ "barrio": "el-cuarto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lo que trajo el mar el lunes dejó a toda la playa sin respiración.",
+   "text": "Tres calzoncitos en un tendedero bastaron para revolucionar todo el edificio.",
    "at": 0.35,
-   "dur": 3.581
+   "dur": 4.414
   },
   {
-   "who": "toni",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Rosi... ha llegado una botella con un mensaje a la orilla.",
-   "at": 4.461,
-   "dur": 2.844,
-   "to": "rosi",
+   "text": "Carmen... la del cuarto tiende ropa de bebé. Diminuta. Cada mañana.",
+   "at": 5.294,
+   "dur": 3.337,
+   "to": "carmen",
    "bubble": {
-    "text": "¡BOTELLA!",
-    "over": "rosi"
+    "text": "¡DE BEBÉ!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Y qué pone? ¡Cuenta, que me da algo!",
-   "at": 7.485,
-   "dur": 1.766,
-   "to": "toni"
-  },
-  {
-   "who": "toni",
-   "mode": "whisper",
-   "text": "Pone: el sábado en el chiringuito. Yo llevo el anillo.",
-   "at": 9.78,
-   "dur": 2.702,
-   "to": "rosi",
+   "text": "Paco, si Puri tiene sesenta y dos años. Y Andrés, sesenta y cinco.",
+   "at": 8.811,
+   "dur": 4.145,
+   "to": "paco",
    "bubble": {
-    "text": "¡ANILLO!",
-    "over": "rosi"
+    "text": "¿A SU EDAD?",
+    "over": "paco"
    },
    "react": [
-    "rosi",
-    "pepe"
+    "paco"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Pepe, que Juanjo el del chiringuito se casa el sábado.",
-   "at": 13.013,
-   "dur": 2.79,
-   "to": "pepe",
+   "text": "Y el martes salieron de la farmacia con una bolsa enorme.",
+   "at": 13.486,
+   "dur": 2.991,
+   "to": "lola",
    "bubble": {
-    "text": "¡BODA!",
-    "over": "pepe"
-   }
+    "text": "¡FARMACIA!",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
   },
   {
-   "who": "pepe",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Juanjo? Si ese no tiene novia desde la peseta.",
-   "at": 15.983,
-   "dur": 2.591,
-   "to": "rosi"
+   "text": "Hoy he contado los calzoncitos. Tres. Tres iguales.",
+   "at": 16.656,
+   "dur": 2.693,
+   "bubble": {
+    "text": "¡TRES!",
+    "over": "lola"
+   },
+   "react": [
+    "carmen",
+    "paco"
+   ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Por eso. Será una que viene por el mar. Una sirena.",
-   "at": 18.754,
-   "dur": 2.622,
-   "to": "pepe"
-  },
-  {
-   "who": "pepe",
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡QUE JUANJO SE CASA CON UNA SIRENA EL SÁBADO!!",
-   "at": 21.706,
-   "dur": 2.533,
+   "text": "¡¡QUE LA DEL CUARTO HA TENIDO TRILLIZOS A LOS SESENTA Y DOS!!",
+   "at": 19.679,
+   "dur": 3.134,
    "bubble": {
-    "text": "¡SIRENA!",
-    "over": "pepe"
+    "text": "¡TRILLIZOS!",
+    "over": "carmen"
    },
    "react": [
-    "toni",
-    "rosi"
+    "lola",
+    "paco"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El sábado había media playa esperando. Con traje. Y con arroz para tirar.",
-   "at": 24.419,
-   "dur": 4.096
+   "text": "Domingo por la mañana. Se abre la puerta del balcón. Sale Andrés.",
+   "at": 22.994,
+   "dur": 3.605
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pepe... la botella decía anillas. Anillas de calamar. Es el menú.",
-   "at": 28.695,
-   "dur": 3.261,
-   "to": "pepe",
+   "text": "Lleva la camiseta por el ombligo y los pantalones por la rodilla.",
+   "at": 26.779,
+   "dur": 3.475,
    "bubble": {
-    "text": "¡CALAMARES!",
-    "over": "pepe"
+    "text": "¡ANDRÉS!",
+    "over": "paco"
+   }
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Lavadora nueva. Puri la puso a noventa grados. Ha encogido todo el armario.",
+   "at": 30.434,
+   "dur": 3.793,
+   "bubble": {
+    "text": "¡ENCOGIDO!",
+    "over": "lola"
    },
    "react": [
-    "pepe",
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "paco",
    "mode": "normal",
-   "text": "Y el arroz que trajimos lo ha echado a la paella. Nos lo cobra a doce euros.",
-   "at": 32.136,
-   "dur": 3.936
+   "text": "Y lo de la farmacia era crema. Los calzoncillos le hacen rozaduras.",
+   "at": 34.407,
+   "dur": 3.514
+  },
+  {
+   "who": "carmen",
+   "mode": "normal",
+   "text": "Y él encantado. Dice que por fin le queda todo como a los veinte.",
+   "at": 38.102,
+   "dur": 3.591
   }
  ],
  "outro": {
-  "text": "¿Tú también te habrías puesto el traje?",
-  "at": 36.452
+  "text": "¿Tú habrías pensado lo mismo que Carmen?",
+  "at": 42.073
  },
- "duration": 39.74
+ "duration": 45.52
 }
