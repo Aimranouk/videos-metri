@@ -1,0 +1,20 @@
+{
+  "title": "La de los melones DESAPARECE… y su puesto lo lleva un BIGOTE 🍈",
+  "mood": "manana",
+  "barrio": "el-mercadillo",
+  "cast": ["paco", "pepe", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Tres martes seguidos sin la Encarni de los melones. El mercadillo no habla de otra cosa."},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Pepe... en el puesto de la Encarni hay un señor con bigote.", "bubble": "¿BIGOTE?", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Toni, que la Encarni ha traspasado el puesto a un desconocido.", "bubble": "¡TRASPASO!", "react": ["toni"]},
+    {"who": "toni", "to": "paco", "text": "Pues me han dicho que el del bigote no sabe ni pesar.", "bubble": "¡NI PESAR!"},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Y que llama a los melones «sandías gorditas».", "react": ["toni"]},
+    {"who": "pepe", "text": "Eso es que la Encarni se ha fugado. Y este le cuida el puesto.", "bubble": "¡FUGADA!"},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que el del bigote es la Encarni disfrazada, que lo he visto!!", "bubble": "¡ES ELLA!", "react": ["paco", "pepe"]},
+    {"who": "narrador", "text": "Media hora después, sopla el viento... y el bigote sigue en su sitio."},
+    {"who": "paco", "to": "toni", "text": "Toni, el bigote es de verdad. Es Fermín, el marido de la Encarni.", "bubble": "¡EL MARIDO!"},
+    {"who": "narrador", "text": "La Encarni está de crucero con las amigas. Y a Fermín le ha tocado currar por primera vez."},
+    {"who": "pepe", "text": "Pues desde que vende él, los melones salen dulces.", "bubble": "¡DULCES!", "react": ["paco", "toni"]}
+  ],
+  "outro": "¿Quién vende mejor, la Encarni o Fermín?"
+}
