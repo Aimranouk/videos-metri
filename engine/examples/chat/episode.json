@@ -1,5 +1,5 @@
 {
- "title": "Alguien corre 12 KM en el gimnasio… antes de que ABRA 🏃‍♀️",
+ "title": "Rafa pone «ME VOY» dos días antes de su fiesta SORPRESA 🎂",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Grupo del gimnasio, seis y diez de la mañana. Alguien no se cree lo que ve.",
+   "text": "Grupo secreto, medianoche. Faltan dos días para el cumple sorpresa de Rafa.",
    "at": 0.35,
-   "dur": 4.075
+   "dur": 4.395
   },
   {
-   "who": "Tere",
+   "who": "Inés",
    "mode": "normal",
-   "text": "¿Quién ha reservado la cinta tres OTRA vez a las cinco de la mañana?",
-   "at": 5.155,
-   "dur": 3.392
+   "text": "Alerta. Rafa ha puesto la foto de perfil en negro. Y de estado: «Me voy».",
+   "at": 5.475,
+   "dur": 3.554
   },
   {
-   "who": "Borja",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Pone solo «S.». Y el contador marca doce kilómetros. Cada día.",
-   "at": 9.277,
-   "dur": 3.51
+   "text": "Y esta tarde ha vendido la moto. Sin decirle nada a su madre.",
+   "at": 9.758,
+   "dur": 3.432
   },
   {
-   "who": "Tere",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Doce kilómetros antes de que abra el gimnasio. Eso no es normal.",
-   "at": 13.517,
-   "dur": 3.499,
+   "text": "Mi primo lo ha visto en una agencia de viajes. Pidiendo CINCO billetes.",
+   "at": 13.92,
+   "dur": 3.645
+  },
+  {
+   "who": "Inés",
+   "mode": "normal",
+   "text": "¿Cinco? Si Rafa vive solo con un gato.",
+   "at": 18.295,
+   "dur": 2.08,
    "react": [
-    "Borja"
+    "Pili"
    ]
   },
   {
-   "who": "Borja",
-   "mode": "normal",
-   "text": "Ayer la cinta estaba calentita. Y todo el vestuario olía a linimento.",
-   "at": 17.745,
-   "dur": 3.951
-  },
-  {
-   "who": "Tere",
+   "who": "Pili",
    "mode": "deleted",
-   "text": "¿Y si el dueño alquila el gimnasio por las noches a escondidas?",
-   "at": 22.426,
-   "dur": 3.221
+   "text": "Yo siempre dije que ese gato tenía algo raro.",
+   "at": 21.105,
+   "dur": 2.624
   },
   {
-   "who": "Borja",
-   "mode": "shout",
-   "text": "¡¡ALGUIEN SE ENTRENA EN SECRETO EN NUESTRO GIMNASIO!!",
-   "at": 26.527,
-   "dur": 2.586,
-   "react": [
-    "Tere"
-   ]
-  },
-  {
-   "who": "Sagrario",
+   "who": "Quique",
    "mode": "normal",
-   "text": "Buenos días, guapos. ¿Qué le pasa a mi cinta?",
-   "at": 29.843,
-   "dur": 2.681
+   "text": "Moto vendida, cinco billetes, foto en negro... Esto es una fuga.",
+   "at": 24.459,
+   "dur": 3.299
+  },
+  {
+   "who": "Inés",
+   "mode": "shout",
+   "text": "¡¡Rafa se escapa con otra familia la noche de su fiesta!!",
+   "at": 28.638,
+   "dur": 2.822,
+   "react": [
+    "Pili",
+    "Quique"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sagrario. Setenta y ocho años. Socia desde hace dos semanas.",
-   "at": 32.704,
-   "dur": 3.584
+   "text": "Entonces Rafa manda un audio a su madre. Y ella lo reenvía al grupo.",
+   "at": 31.64,
+   "dur": 3.819
   },
   {
-   "who": "Sagrario",
+   "who": "Pili",
    "mode": "normal",
-   "text": "El portero me abre a las cinco. A cambio de magdalenas.",
-   "at": 37.018,
-   "dur": 3.018
+   "text": "Dice que lo de la fiesta lo sabe desde julio. Quique le preguntó qué tarta quería.",
+   "at": 36.189,
+   "dur": 4.181
   },
   {
-   "who": "Sagrario",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Entreno para la maratón del domingo. La misma que Borja, que tanto presume.",
-   "at": 40.766,
-   "dur": 4.484
+   "text": "Los cinco billetes son para nosotros. La sorpresa nos la da él.",
+   "at": 41.1,
+   "dur": 3.456
   },
   {
-   "who": "Sagrario",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Y Borja, hijo... tu medalla de maratón venía dentro del roscón de Reyes.",
-   "at": 45.98,
-   "dur": 4.055
+   "text": "Y la foto en negro es de luto. Por la moto.",
+   "at": 45.286,
+   "dur": 2.133
   }
  ],
  "outro": {
-  "text": "¿Quién crees que llega antes a la meta?",
-  "at": 50.415
+  "text": "¿Tú habrías pillado la sorpresa?",
+  "at": 47.799
  },
- "duration": 53.77,
- "group": "Gimnasio Barrio Activo 💪",
- "theme": "cielo",
+ "duration": 50.88,
+ "group": "Cumple SORPRESA de Rafa 🤫",
+ "theme": "noche",
  "members": [
   {
-   "name": "Tere",
-   "color": "#c2255c",
-   "voz": "mujer"
+   "name": "Inés",
+   "color": "#e0457a",
+   "voz": "chica"
   },
   {
-   "name": "Borja",
-   "color": "#1971c2",
+   "name": "Quique",
+   "color": "#2d7be0",
    "voz": "chico"
   },
   {
-   "name": "Sagrario",
-   "color": "#2f9e44",
-   "voz": "abuela"
+   "name": "Pili",
+   "color": "#c98a1e",
+   "voz": "mujer"
   }
  ]
 }
