@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "Pasos en el ático VACÍO… todas las noches a las doce 👻",
+  "group": "Comunidad Las Acacias 14 🏢",
+  "theme": "menta",
+  "members": [
+    {"name": "Loli", "color": "#d6457e", "voz": "mujer"},
+    {"name": "Ezequiel", "color": "#c27a1a", "voz": "abuelo"},
+    {"name": "Yeray", "color": "#2f86d9", "voz": "chico"},
+    {"name": "Ramón", "color": "#5a3fc0", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, dos y cuarto de la madrugada. En el grupo del edificio alguien no puede dormir."},
+    {"who": "Loli", "text": "¿Nadie oye pasos en el ático? Lleva vacío dos años."},
+    {"who": "Ezequiel", "text": "Yo los oigo todas las noches. Pasos... y luego una tos.", "react": ["Yeray"]},
+    {"who": "Yeray", "text": "Y el ascensor sube solo al ático a las doce. Lo he visto yo."},
+    {"who": "Ezequiel", "text": "El último inquilino se fue sin despedirse. Igual no se fue."},
+    {"who": "Yeray", "mode": "shout", "text": "¡¡QUE EN EL ÁTICO VIVE UN FANTASMA CON TOS!!", "react": ["Loli", "Ezequiel"]},
+    {"who": "Loli", "mode": "deleted", "text": "Que no es un fantasma. Es una que no aguanta más ronquidos."},
+    {"who": "narrador", "text": "Tres minutos de silencio. Entonces escribe Ramón, el marido de Loli."},
+    {"who": "Ramón", "text": "Loli. ¿Tú no estabas durmiendo a mi lado?"},
+    {"who": "Loli", "text": "Ramón, llevo un año alquilando el ático. Roncas como un camión de la basura.", "react": ["Ramón"]},
+    {"who": "Ezequiel", "text": "Y la tos es mía. Que yo también subo. Mi Pura ronca peor."},
+    {"who": "Yeray", "text": "Pues apuntadme. Que mi abuela ronca y yo duermo en la bañera."}
+  ],
+  "outro": "¿Tú también te mudarías al ático por los ronquidos?"
+}
