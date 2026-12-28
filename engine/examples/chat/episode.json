@@ -1,5 +1,5 @@
 {
- "title": "Nacho susurra «te quiero, Clarita» cada noche… ¿quién es? 🏠",
+ "title": "Alguien corre 12 KM en el gimnasio… antes de que ABRA 🏃‍♀️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Piso compartido, doce y media de la noche. Alguien escucha algo a través de la pared.",
+   "text": "Grupo del gimnasio, seis y diez de la mañana. Alguien no se cree lo que ve.",
    "at": 0.35,
-   "dur": 4.864
+   "dur": 4.075
   },
   {
-   "who": "Nuria",
+   "who": "Tere",
    "mode": "normal",
-   "text": "Chicos. Nacho acaba de decir «te quiero, Clarita». En voz alta.",
-   "at": 5.944,
-   "dur": 3.19
+   "text": "¿Quién ha reservado la cinta tres OTRA vez a las cinco de la mañana?",
+   "at": 5.155,
+   "dur": 3.392
   },
   {
-   "who": "Óscar",
+   "who": "Borja",
    "mode": "normal",
-   "text": "¿Clarita? Si Nacho no ha tenido novia desde el instituto.",
-   "at": 9.864,
-   "dur": 3.003,
+   "text": "Pone solo «S.». Y el contador marca doce kilómetros. Cada día.",
+   "at": 9.277,
+   "dur": 3.51
+  },
+  {
+   "who": "Tere",
+   "mode": "normal",
+   "text": "Doce kilómetros antes de que abra el gimnasio. Eso no es normal.",
+   "at": 13.517,
+   "dur": 3.499,
    "react": [
-    "Nuria"
+    "Borja"
    ]
   },
   {
-   "who": "Nuria",
+   "who": "Borja",
    "mode": "normal",
-   "text": "Y bajito le dice: «Eres la única que me cuida, mi vida».",
-   "at": 13.597,
-   "dur": 2.864
+   "text": "Ayer la cinta estaba calentita. Y todo el vestuario olía a linimento.",
+   "at": 17.745,
+   "dur": 3.951
   },
   {
-   "who": "Óscar",
-   "mode": "normal",
-   "text": "Pues de su cuarto sale un zumbido toda la noche. Y golpes en la puerta.",
-   "at": 17.191,
-   "dur": 3.904
-  },
-  {
-   "who": "Nuria",
+   "who": "Tere",
    "mode": "deleted",
-   "text": "¿Y si es la casera? Siempre viene a cobrar muy arreglada.",
-   "at": 21.825,
-   "dur": 2.909
+   "text": "¿Y si el dueño alquila el gimnasio por las noches a escondidas?",
+   "at": 22.426,
+   "dur": 3.221
   },
   {
-   "who": "Óscar",
+   "who": "Borja",
    "mode": "shout",
-   "text": "¡¡NACHO TIENE UNA NOVIA ESCONDIDA EN EL CUARTO!!",
-   "at": 25.614,
-   "dur": 2.428,
+   "text": "¡¡ALGUIEN SE ENTRENA EN SECRETO EN NUESTRO GIMNASIO!!",
+   "at": 26.527,
+   "dur": 2.586,
    "react": [
-    "Nuria"
+    "Tere"
    ]
   },
   {
-   "who": "Nacho",
+   "who": "Sagrario",
    "mode": "normal",
-   "text": "Os estoy leyendo. Clarita está aquí conmigo. Y os oye.",
-   "at": 28.772,
-   "dur": 2.934
+   "text": "Buenos días, guapos. ¿Qué le pasa a mi cinta?",
+   "at": 29.843,
+   "dur": 2.681
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Un minuto después, Nacho manda una foto.",
-   "at": 31.886,
-   "dur": 2.347
+   "text": "Sagrario. Setenta y ocho años. Socia desde hace dos semanas.",
+   "at": 32.704,
+   "dur": 3.584
   },
   {
-   "who": "Nuria",
+   "who": "Sagrario",
    "mode": "normal",
-   "text": "Es el robot aspirador. Con un lazo rosa.",
-   "at": 34.963,
-   "dur": 2.197
+   "text": "El portero me abre a las cinco. A cambio de magdalenas.",
+   "at": 37.018,
+   "dur": 3.018
   },
   {
-   "who": "Nacho",
+   "who": "Sagrario",
    "mode": "normal",
-   "text": "Es la única de esta casa que limpia. Claro que la quiero.",
-   "at": 37.89,
-   "dur": 2.934
+   "text": "Entreno para la maratón del domingo. La misma que Borja, que tanto presume.",
+   "at": 40.766,
+   "dur": 4.484
   },
   {
-   "who": "Nacho",
+   "who": "Sagrario",
    "mode": "normal",
-   "text": "Y Clarita ha pasado por debajo de tu cama, Óscar. Mañana hablamos.",
-   "at": 41.554,
-   "dur": 3.491
+   "text": "Y Borja, hijo... tu medalla de maratón venía dentro del roscón de Reyes.",
+   "at": 45.98,
+   "dur": 4.055
   }
  ],
  "outro": {
-  "text": "¿Tú también le has puesto nombre a algo de tu casa?",
-  "at": 45.425
+  "text": "¿Quién crees que llega antes a la meta?",
+  "at": 50.415
  },
- "duration": 49.27,
- "group": "Piso Calle Almendro 3 🔑",
- "theme": "chicle",
+ "duration": 53.77,
+ "group": "Gimnasio Barrio Activo 💪",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Nuria",
-   "color": "#d6336c",
-   "voz": "chica"
+   "name": "Tere",
+   "color": "#c2255c",
+   "voz": "mujer"
   },
   {
-   "name": "Óscar",
-   "color": "#1c7ed6",
-   "voz": "hombre"
-  },
-  {
-   "name": "Nacho",
-   "color": "#2b8a3e",
+   "name": "Borja",
+   "color": "#1971c2",
    "voz": "chico"
+  },
+  {
+   "name": "Sagrario",
+   "color": "#2f9e44",
+   "voz": "abuela"
   }
  ]
 }
