@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Suben un PIANO al ático del paseo… a las 3 de la mañana 🎹",
+  "mood": "noche",
+  "barrio": "paseo-maritimo",
+  "cast": ["toni", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Tres de la madrugada. Paseo marítimo. Y un camión de mudanzas sin luces."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... están subiendo un piano al ático. Con una grúa. A oscuras.", "bubble": "¡UN PIANO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe, en el ático se esconde un pianista famosísimo. De incógnito.", "bubble": "¡FAMOSO!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Toni, dicen que es un millonario que se ha escapado de su mujer.", "bubble": "¡FUGADO!", "react": ["toni"]},
+    {"who": "toni", "text": "Y en las cajas pone FRÁGIL. Y otra pone CONGELADO.", "bubble": "¿¡CONGELADO!?", "react": ["carmen", "pepe"]},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que el millonario del ático se ha traído algo congelado en una caja!!", "bubble": "¡ESCÁNDALO!", "react": ["toni", "pepe"]},
+    {"who": "narrador", "text": "Al amanecer, se abre la ventana del ático. Y empieza a sonar el piano."},
+    {"who": "pepe", "to": "toni", "text": "Es doña Asunción, la del segundo. Se ha comprado el ático.", "bubble": "¡ASUNCIÓN!", "react": ["toni", "carmen"]},
+    {"who": "pepe", "text": "Dice que es para no oír tu tele, Toni. Cuarenta años aguantándola.", "react": ["carmen"]},
+    {"who": "toni", "text": "¿Y lo de congelado?"},
+    {"who": "carmen", "text": "Langostinos. Para la fiesta de inauguración. Y no estamos invitados."}
+  ],
+  "outro": "¿Tú qué pensabas que había en la caja?"
+}
