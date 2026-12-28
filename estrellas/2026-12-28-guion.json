@@ -1,0 +1,28 @@
+{
+  "title": "¡La reina de la colmena es una AVISPA!",
+  "start": 0.12,
+  "cola": 1.6,
+  "voces": {
+    "zumbi": "bicho",
+    "melinda": "abuela",
+    "bruno": "hombre",
+    "reina": "mujer"
+  },
+  "lines": [
+    {"who": "zumbi", "mode": "shout", "text": "¡¡La reina tiene cintura de avispa!!", "gap": 0.1},
+    {"who": "melinda", "mode": "whisper", "text": "Mujer, eso es un piropo. Ya quisiera yo.", "gap": 0.1},
+    {"who": "zumbi", "mode": "shout", "text": "¡Que no! ¡Que es una avispa de verdad!", "gap": 0.12},
+    {"who": "melinda", "mode": "whisper", "text": "Ahora que lo dices... nunca ha hecho ni una gota de miel.", "gap": 0.1},
+    {"who": "bruno", "text": "Y anoche me picó. Tres veces. Dice que es amor.", "gap": 0.1},
+    {"who": "zumbi", "text": "¡Y lleva las rayas pintadas con polen!", "gap": 0.12},
+    {"who": "reina", "mode": "shout", "text": "¡Silencio, plebeyas! ¡Soy vuestra reina!", "gap": 0.15},
+    {"who": "narrador", "text": "Y entonces... le cayó encima una gota de miel.", "gap": 0.9},
+    {"who": "bruno", "mode": "shout", "text": "¡¡Se le está corriendo el amarillo!!", "gap": 0.12},
+    {"who": "reina", "text": "Vale, soy avispa. ¡Pero aquí se come de lujo!", "gap": 0.1},
+    {"who": "zumbi", "mode": "shout", "text": "¡¡Fuera de mi colmena!!", "gap": 0.12},
+    {"who": "reina", "text": "¿Tu colmena? Bonita... cuéntate las alas.", "gap": 0.5},
+    {"who": "zumbi", "text": "Una... dos. ¿Y las otras dos?", "gap": 0.2},
+    {"who": "melinda", "text": "Ay, Zumbi... que eres una mosca.", "gap": 0.6},
+    {"who": "narrador", "text": "¿Y en tu grupo... quién es la avispa?"}
+  ]
+}
