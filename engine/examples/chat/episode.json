@@ -1,5 +1,5 @@
 {
- "title": "El tío deja una llave: «cuidad de ELLA»… y vivía SOLO 🗝️",
+ "title": "El dentista cancela TODO el viernes… y pide un traje GRIS 🦷",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,121 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, diez de la noche. Acaban de leer el testamento del tío Anacleto.",
+   "text": "Lunes, 22:40. En el grupo de la clínica nadie duerme.",
    "at": 0.35,
-   "dur": 3.819
+   "dur": 3.732
   },
   {
-   "who": "Begoña",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "A mí me ha dejado una llave. Una llave y una nota. Nada más.",
-   "at": 4.899,
-   "dur": 3.051
+   "text": "El doctor Arriaga ha cancelado TODAS las citas del viernes.",
+   "at": 4.812,
+   "dur": 3.179
   },
   {
-   "who": "Iker",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "¿Y qué pone la nota, Bego?",
-   "at": 8.679,
-   "dur": 1.525
+   "text": "¿Todas? Si tenía catorce empastes y dos muelas del juicio.",
+   "at": 8.72,
+   "dur": 3.349
   },
   {
-   "who": "Begoña",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "«Quien abra el trastero, que cuide de ELLA toda la vida».",
-   "at": 10.935,
-   "dur": 2.729,
+   "text": "Y me ha pedido que le recoja un traje gris. Con cola.",
+   "at": 12.8,
+   "dur": 2.773,
    "react": [
-    "Iker",
-    "Tía Concha"
+    "Fermín",
+    "Doña Amparo"
    ]
   },
   {
-   "who": "Iker",
+   "who": "Doña Amparo",
    "mode": "normal",
-   "text": "¿ELLA? Si el tío vivió soltero ochenta y cuatro años...",
-   "at": 14.394,
-   "dur": 2.663
+   "text": "Un traje con cola es de boda. Ese hombre se casa.",
+   "at": 16.303,
+   "dur": 3.038
   },
   {
-   "who": "Tía Concha",
+   "who": "Doña Amparo",
    "mode": "deleted",
-   "text": "Yo siempre supe que los domingos no iba a misa.",
-   "at": 17.787,
-   "dur": 2.711
+   "text": "Yo le vi cenando con la higienista del turno de tarde.",
+   "at": 20.071,
+   "dur": 3.198
   },
   {
-   "who": "Iker",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "La vecina dice que del trastero salen ruidos. Y que él bajaba lechugas.",
-   "at": 21.228,
-   "dur": 3.841
+   "text": "Amparo, que lo hemos leído todos.",
+   "at": 23.999,
+   "dur": 1.895
   },
   {
-   "who": "Begoña",
+   "who": "Yolanda",
    "mode": "shout",
-   "text": "¡¡QUE EL TÍO TENÍA A ALGUIEN ESCONDIDA EN EL TRASTERO!!",
-   "at": 25.949,
-   "dur": 2.667,
+   "text": "¡¡Y ADEMÁS QUIERE TODAS LAS MUELAS DEL CAJÓN!!",
+   "at": 26.774,
+   "dur": 2.258,
    "react": [
-    "Iker",
-    "Tía Concha"
+    "Fermín",
+    "Doña Amparo"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Media hora después, Begoña abre el trastero.",
-   "at": 28.796,
-   "dur": 2.496
+   "text": "Martes, ocho de la mañana. Llega una foto del doctor.",
+   "at": 29.212,
+   "dur": 2.857
   },
   {
-   "who": "Begoña",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Es una tortuga. Se llama Remedios. Y tiene noventa años.",
-   "at": 32.022,
-   "dur": 3.115
+   "text": "Es la función del cole de su hija. Hace de Ratoncito Pérez.",
+   "at": 32.799,
+   "dur": 3.264
   },
   {
-   "who": "Tía Concha",
+   "who": "Fermín",
    "mode": "normal",
-   "text": "Remedios... como la novia que le dejó plantado en el sesenta.",
-   "at": 35.867,
-   "dur": 3.172,
-   "react": [
-    "Begoña",
-    "Iker"
-   ]
+   "text": "El traje gris es de ratón. Y la cola, de ratón.",
+   "at": 36.793,
+   "dur": 2.645
   },
   {
-   "who": "Begoña",
+   "who": "Doña Amparo",
    "mode": "normal",
-   "text": "Y la nota sigue: «El piso es para ella. Vosotros, de inquilinos».",
-   "at": 39.769,
-   "dur": 3.277
+   "text": "Pues la higienista hace de diente. Os lo dije, van juntos.",
+   "at": 40.169,
+   "dur": 3.479
   }
  ],
  "outro": {
-  "text": "¿Tú cuidarías de Remedios por el piso?",
-  "at": 43.426
+  "text": "¿A quién le habrías mandado tú el chisme?",
+  "at": 44.028
  },
- "duration": 46.78,
- "group": "Sobrinos del Tío Anacleto 🗝️",
- "theme": "cielo",
+ "duration": 47.3,
+ "group": "Recepción Clínica Dental 🦷",
+ "theme": "noche",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#c2410c",
+   "name": "Yolanda",
+   "color": "#db2777",
    "voz": "mujer"
   },
   {
-   "name": "Iker",
-   "color": "#2563eb",
-   "voz": "chico"
+   "name": "Fermín",
+   "color": "#0891b2",
+   "voz": "hombre"
   },
   {
-   "name": "Tía Concha",
-   "color": "#9333ea",
+   "name": "Doña Amparo",
+   "color": "#7c3aed",
    "voz": "abuela"
   }
  ]
