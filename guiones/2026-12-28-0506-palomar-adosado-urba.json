@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El del adosado 12 construye algo SECRETO… con veinte ventanas 🔨",
+  "mood": "manana",
+  "barrio": "la-urba",
+  "cast": ["paco", "lola", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "En la urba nadie sabe qué construye el del adosado doce. Ni su mujer."},
+    {"who": "paco", "to": "lola", "mode": "whisper", "text": "Lola... el del doce lleva un mes serrando madera. De noche.", "bubble": "¡DE NOCHE!", "react": ["lola"]},
+    {"who": "lola", "to": "mari", "text": "Mari, eso es un barco. Se escapa de la urba por la acequia.", "bubble": "¡UN BARCO!"},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Barco no. Tiene veinte ventanitas. Eso es para meter gente.", "bubble": "¡GENTE!", "react": ["paco"]},
+    {"who": "paco", "text": "Y ha pedido cuarenta kilos de alpiste. Cuarenta. Eso no es para él."},
+    {"who": "lola", "text": "Y la del ocho le oye hablar solo: «Ya vienen... ya vienen»."},
+    {"who": "mari", "mode": "shout", "text": "¡¡QUE EL DEL DOCE ESTÁ PREPARANDO UNA INVASIÓN!!", "bubble": "¡INVASIÓN!", "react": ["paco", "lola"]},
+    {"who": "narrador", "text": "Sábado por la mañana. Quita la lona. Es una casita blanca con veinte ventanas."},
+    {"who": "paco", "to": "lola", "text": "Es un palomar. Y en la puerta pone Paco, Lola y Mari.", "bubble": "¡PARA NOSOTRAS!", "react": ["lola", "mari"]},
+    {"who": "mari", "text": "Los que venían éramos nosotras. Lleva un mes esperando que bajemos de la valla."},
+    {"who": "lola", "text": "Pues yo no me mudo. Que luego te cobra la comunidad."}
+  ],
+  "outro": "¿Tú te mudarías al palomar del doce?"
+}
