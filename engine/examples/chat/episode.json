@@ -1,5 +1,5 @@
 {
- "title": "Roban el BOMBO de la banda… a 3 días del concierto 🥁",
+ "title": "La tía Maruja CONFIESA antes de las uvas: «30 años mintiendo» 🍇",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Banda municipal. Faltan tres días para el concierto de Año Nuevo. Y falta algo más.",
+   "text": "Faltan tres días para Nochevieja. Y la tía Maruja escribe esto en el grupo.",
    "at": 0.35,
-   "dur": 4.707
+   "dur": 4.203
   },
   {
-   "who": "Noelia",
+   "who": "Tía Maruja",
    "mode": "normal",
-   "text": "¿Quién se ha llevado el BOMBO del local? Solo queda la funda.",
-   "at": 5.787,
-   "dur": 2.895
+   "text": "Antes de las uvas tengo que confesaros algo. Llevo treinta años mintiendo.",
+   "at": 5.283,
+   "dur": 4.464
   },
   {
-   "who": "Marga",
+   "who": "Sandra",
    "mode": "normal",
-   "text": "El viernes estaba. Y anoche la puerta del local apareció abierta.",
-   "at": 9.412,
-   "dur": 3.52
-  },
-  {
-   "who": "Noelia",
-   "mode": "normal",
-   "text": "El de los platillos lleva semanas diciendo que el bombo le tapa.",
-   "at": 13.662,
-   "dur": 3.291,
+   "text": "¿Mintiendo en qué, tía? Me estás asustando.",
+   "at": 10.477,
+   "dur": 2.196,
    "react": [
-    "Marga"
+    "Javi"
    ]
   },
   {
-   "who": "Marga",
+   "who": "Tía Maruja",
+   "mode": "normal",
+   "text": "Primero, el cordero. No es receta de la abuela. Lo compro hecho.",
+   "at": 13.403,
+   "dur": 3.569
+  },
+  {
+   "who": "Sandra",
    "mode": "deleted",
-   "text": "Ese hombre le tiene envidia al bombo desde las fiestas.",
-   "at": 17.683,
-   "dur": 2.923
+   "text": "Eso lo sabíamos todos. Venía con la etiqueta pegada.",
+   "at": 17.702,
+   "dur": 2.766
   },
   {
-   "who": "Venancio",
+   "who": "Tía Maruja",
    "mode": "normal",
-   "text": "Yo no sé nada. Estoy en casa. Con la perra.",
-   "at": 21.336,
-   "dur": 2.694
+   "text": "Pero lo gordo no es el cordero. Lo gordo es la medianoche.",
+   "at": 21.198,
+   "dur": 3.531
   },
   {
-   "who": "Marga",
+   "who": "Javi",
    "mode": "normal",
-   "text": "Pues dicen que la banda del pueblo de al lado estrena bombo.",
-   "at": 24.76,
-   "dur": 2.944
+   "text": "¿Qué pasa con la medianoche? ¿Somos adoptados o algo?",
+   "at": 25.459,
+   "dur": 2.894
   },
   {
-   "who": "Noelia",
+   "who": "Sandra",
    "mode": "shout",
-   "text": "¡¡Nos han robado el bombo para vendérselo a la banda rival!!",
-   "at": 28.584,
-   "dur": 2.724,
+   "text": "¡¡La tía nos lleva treinta años engañando en Nochevieja!!",
+   "at": 29.233,
+   "dur": 2.718,
    "react": [
-    "Marga",
-    "Venancio"
+    "Javi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Venancio manda una foto. Y el grupo se queda en silencio.",
-   "at": 31.488,
-   "dur": 3.819
+   "text": "Entonces Maruja manda un audio. Solo se oye: ¡clonc! ¡clonc! ¡clonc!",
+   "at": 32.131,
+   "dur": 3.968
   },
   {
-   "who": "Venancio",
+   "who": "Tía Maruja",
    "mode": "normal",
-   "text": "Me lo llevé para cambiarle el parche. Y la Canela se metió dentro.",
-   "at": 36.036,
-   "dur": 3.962
+   "text": "Las campanadas las daba yo. Con una sartén. Desde la cocina.",
+   "at": 36.829,
+   "dur": 3.524
   },
   {
-   "who": "Venancio",
+   "who": "Tía Maruja",
    "mode": "normal",
-   "text": "Ha tenido siete cachorros. Ahí mismo. En el bombo.",
-   "at": 40.728,
-   "dur": 3.004
+   "text": "El tío quitaba la tele. Y yo os daba tiempo para masticar.",
+   "at": 41.083,
+   "dur": 3.46
   },
   {
-   "who": "Venancio",
+   "who": "Tía Maruja",
    "mode": "normal",
-   "text": "Así que el concierto, con triángulo. Y los cachorros ya ladran a compás.",
-   "at": 44.462,
-   "dur": 4.394
+   "text": "Así que este año, sartén nueva. Y el año empieza cuando yo diga.",
+   "at": 45.272,
+   "dur": 4.063
   }
  ],
  "outro": {
-  "text": "¿Tú a quién habrías acusado?",
-  "at": 49.236
+  "text": "¿Tú habrías notado lo de la sartén?",
+  "at": 49.715
  },
- "duration": 52.06,
- "group": "Banda Municipal 🎺",
- "theme": "menta",
+ "duration": 52.97,
+ "group": "Nochevieja Familia Ortuño 🍇",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Noelia",
-   "color": "#d1477a",
+   "name": "Tía Maruja",
+   "color": "#c2410c",
+   "voz": "abuela"
+  },
+  {
+   "name": "Sandra",
+   "color": "#2d7be0",
    "voz": "chica"
   },
   {
-   "name": "Marga",
+   "name": "Javi",
    "color": "#1f8f6a",
-   "voz": "mujer"
-  },
-  {
-   "name": "Venancio",
-   "color": "#6a4fd1",
-   "voz": "abuelo"
+   "voz": "chico"
   }
  ]
 }
