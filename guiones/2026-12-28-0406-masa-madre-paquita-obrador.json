@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien SECUESTRA la masa madre del obrador… cada noche 🥖",
+  "group": "Obrador La Espiga 🥖",
+  "theme": "noche",
+  "members": [
+    {"name": "Bernardo", "color": "#e0a030", "voz": "abuelo"},
+    {"name": "Yolanda", "color": "#d64f8c", "voz": "mujer"},
+    {"name": "Kevin", "color": "#3fa7e0", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, cinco y doce de la madrugada. El panadero escribe temblando."},
+    {"who": "Bernardo", "text": "Ha desaparecido Paquita. Esta noche no ha dormido en el obrador."},
+    {"who": "Yolanda", "text": "¿Paquita? ¿La masa madre de cuarenta años? Ay, Bernardo...", "react": ["Kevin"]},
+    {"who": "Kevin", "text": "El sábado tampoco estaba. Y el lunes volvió más gorda."},
+    {"who": "Yolanda", "text": "La cámara la grabó saliendo a medianoche. En un carrito de bebé."},
+    {"who": "Kevin", "text": "Con gorrito de lana. Y la empujaba alguien con bata blanca."},
+    {"who": "Yolanda", "mode": "deleted", "text": "Yo solo la saqué una vez. A ver la cabalgata."},
+    {"who": "Kevin", "mode": "shout", "text": "¡¡QUE ALGUIEN SE LLEVA A PAQUITA DE PASEO CADA NOCHE!!", "react": ["Bernardo", "Yolanda"]},
+    {"who": "narrador", "text": "Bernardo revisa la cámara. Se queda mudo. Escribe tres minutos."},
+    {"who": "Bernardo", "text": "La bata es la mía. Soy sonámbulo. Mi mujer lo acaba de confirmar."},
+    {"who": "Bernardo", "text": "Dice que la paseo cantándole nanas. Por eso sube tan bien el pan."},
+    {"who": "Kevin", "text": "Pues que la pasee más. El pan del lunes voló en diez minutos."}
+  ],
+  "outro": "¿Tú también le cantarías nanas a la masa madre?"
+}
