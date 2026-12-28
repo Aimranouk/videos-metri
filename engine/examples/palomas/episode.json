@@ -1,135 +1,139 @@
 {
- "title": "El del adosado 12 construye algo SECRETO… con veinte ventanas 🔨",
+ "title": "Aparece una BOTELLA en la orilla… «llevo el anillo» 🍾",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "lola",
-  "mari"
+  "toni",
+  "rosi",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-urba",
+ "barrio": "el-chiringuito",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "En la urba nadie sabe qué construye el del adosado doce. Ni su mujer.",
+   "text": "Lo que trajo el mar el lunes dejó a toda la playa sin respiración.",
    "at": 0.35,
-   "dur": 3.84
+   "dur": 3.581
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "whisper",
-   "text": "Lola... el del doce lleva un mes serrando madera. De noche.",
-   "at": 4.72,
-   "dur": 2.77,
-   "to": "lola",
+   "text": "Rosi... ha llegado una botella con un mensaje a la orilla.",
+   "at": 4.461,
+   "dur": 2.844,
+   "to": "rosi",
    "bubble": {
-    "text": "¡DE NOCHE!",
-    "over": "lola"
+    "text": "¡BOTELLA!",
+    "over": "rosi"
    },
    "react": [
-    "lola"
+    "rosi"
    ]
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Mari, eso es un barco. Se escapa de la urba por la acequia.",
-   "at": 7.67,
-   "dur": 3.119,
-   "to": "mari",
+   "text": "¿Y qué pone? ¡Cuenta, que me da algo!",
+   "at": 7.485,
+   "dur": 1.766,
+   "to": "toni"
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Pone: el sábado en el chiringuito. Yo llevo el anillo.",
+   "at": 9.78,
+   "dur": 2.702,
+   "to": "rosi",
    "bubble": {
-    "text": "¡UN BARCO!",
-    "over": "mari"
+    "text": "¡ANILLO!",
+    "over": "rosi"
+   },
+   "react": [
+    "rosi",
+    "pepe"
+   ]
+  },
+  {
+   "who": "rosi",
+   "mode": "whisper",
+   "text": "Pepe, que Juanjo el del chiringuito se casa el sábado.",
+   "at": 13.013,
+   "dur": 2.79,
+   "to": "pepe",
+   "bubble": {
+    "text": "¡BODA!",
+    "over": "pepe"
    }
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Barco no. Tiene veinte ventanitas. Eso es para meter gente.",
-   "at": 11.319,
-   "dur": 3.06,
-   "to": "paco",
-   "bubble": {
-    "text": "¡GENTE!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Y ha pedido cuarenta kilos de alpiste. Cuarenta. Eso no es para él.",
-   "at": 14.559,
-   "dur": 3.572
+   "text": "¿Juanjo? Si ese no tiene novia desde la peseta.",
+   "at": 15.983,
+   "dur": 2.591,
+   "to": "rosi"
   },
   {
-   "who": "lola",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Y la del ocho le oye hablar solo: «Ya vienen... ya vienen».",
-   "at": 18.311,
-   "dur": 2.864
+   "text": "Por eso. Será una que viene por el mar. Una sirena.",
+   "at": 18.754,
+   "dur": 2.622,
+   "to": "pepe"
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡QUE EL DEL DOCE ESTÁ PREPARANDO UNA INVASIÓN!!",
-   "at": 21.505,
-   "dur": 2.082,
+   "text": "¡¡QUE JUANJO SE CASA CON UNA SIRENA EL SÁBADO!!",
+   "at": 21.706,
+   "dur": 2.533,
    "bubble": {
-    "text": "¡INVASIÓN!",
-    "over": "mari"
+    "text": "¡SIRENA!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "lola"
+    "toni",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Sábado por la mañana. Quita la lona. Es una casita blanca con veinte ventanas.",
-   "at": 23.767,
-   "dur": 4.395
+   "text": "El sábado había media playa esperando. Con traje. Y con arroz para tirar.",
+   "at": 24.419,
+   "dur": 4.096
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es un palomar. Y en la puerta pone Paco, Lola y Mari.",
-   "at": 28.342,
-   "dur": 2.693,
-   "to": "lola",
+   "text": "Pepe... la botella decía anillas. Anillas de calamar. Es el menú.",
+   "at": 28.695,
+   "dur": 3.261,
+   "to": "pepe",
    "bubble": {
-    "text": "¡PARA NOSOTRAS!",
-    "over": "lola"
+    "text": "¡CALAMARES!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "mari"
+    "pepe",
+    "rosi"
    ]
   },
   {
-   "who": "mari",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Los que venían éramos nosotras. Lleva un mes esperando que bajemos de la valla.",
-   "at": 31.215,
-   "dur": 3.914
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Pues yo no me mudo. Que luego te cobra la comunidad.",
-   "at": 35.309,
-   "dur": 2.66
+   "text": "Y el arroz que trajimos lo ha echado a la paella. Nos lo cobra a doce euros.",
+   "at": 32.136,
+   "dur": 3.936
   }
  ],
  "outro": {
-  "text": "¿Tú te mudarías al palomar del doce?",
-  "at": 38.349
+  "text": "¿Tú también te habrías puesto el traje?",
+  "at": 36.452
  },
- "duration": 41.77
+ "duration": 39.74
 }
