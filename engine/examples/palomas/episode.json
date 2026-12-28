@@ -1,140 +1,139 @@
 {
- "title": "La fuente del pueblo amanece llena de ESPUMA… cada noche 🫧",
+ "title": "Un señor MIDE el tobogán del parque cada tarde… con un metro 📏",
  "subtitle": null,
- "mood": "noche",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "mari",
-  "rosi",
-  "paco"
+  "carmen",
+  "lola",
+  "toni"
  ],
  "set": "cable",
- "barrio": "fuente-pueblo",
+ "barrio": "parque-infantil",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres noches seguidas. Y nadie en el pueblo sabe quién lo hace.",
+   "text": "Cinco tardes seguidas. Y las madres del parque ya no hablan de otra cosa.",
    "at": 0.35,
-   "dur": 3.349
+   "dur": 3.947
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "whisper",
-   "text": "Mari... la fuente de la plaza ha vuelto a amanecer llena de espuma.",
-   "at": 4.229,
-   "dur": 3.319,
-   "to": "mari",
+   "text": "Lola... el señor del abrigo ha vuelto a medir el tobogán.",
+   "at": 4.827,
+   "dur": 2.982,
+   "to": "lola",
    "bubble": {
-    "text": "¡ESPUMA!",
-    "over": "mari"
+    "text": "¡OTRA VEZ!",
+    "over": "lola"
    },
    "react": [
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "¿Otra vez? ¿Y quién va a echar jabón a una fuente?",
-   "at": 7.728,
-   "dur": 2.295,
-   "to": "rosi"
+   "text": "¿Con el metro amarillo? ¿Y luego lo apunta todo en la mano?",
+   "at": 7.988,
+   "dur": 2.785,
+   "to": "carmen"
   },
   {
-   "who": "rosi",
-   "mode": "whisper",
-   "text": "Paco, dicen que es alguien que quiere fastidiar las fiestas.",
-   "at": 10.553,
-   "dur": 3.105,
-   "to": "paco",
-   "bubble": {
-    "text": "¡SABOTAJE!",
-    "over": "paco"
-   },
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Yo he oído que hay una banda. Vienen de noche, encapuchados.",
-   "at": 14.188,
-   "dur": 3.09,
-   "to": "mari",
-   "bubble": {
-    "text": "¡UNA BANDA!",
-    "over": "mari"
-   },
-   "react": [
-    "mari"
-   ]
-  },
-  {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Y que el agua sale rosa. ¡Rosa! Eso es veneno, seguro.",
-   "at": 17.458,
-   "dur": 3.086
+   "text": "Pista número uno: viene sin niños. Pista dos: hace fotos al arenero.",
+   "at": 10.954,
+   "dur": 4.165
   },
   {
-   "who": "paco",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Toni, dicen que es del ayuntamiento y que vienen a quitar el parque.",
+   "at": 15.648,
+   "dur": 3.451,
+   "to": "toni",
+   "bubble": {
+    "text": "¡LO QUITAN!",
+    "over": "toni"
+   },
+   "react": [
+    "toni"
+   ]
+  },
+  {
+   "who": "toni",
+   "mode": "whisper",
+   "text": "Yo he oído que lo venden. Que aquí va un aparcamiento.",
+   "at": 19.629,
+   "dur": 2.637,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡PARKING!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que cancelan las fiestas y cierran la fuente para siempre!!",
-   "at": 20.874,
-   "dur": 2.936,
+   "text": "¡¡Que el lunes vienen las excavadoras a por el columpio!!",
+   "at": 22.596,
+   "dur": 2.555,
    "bubble": {
-    "text": "¡CANCELADAS!",
-    "over": "paco"
+    "text": "¡EXCAVADORAS!",
+    "over": "toni"
    },
    "react": [
-    "rosi",
-    "mari"
+    "lola",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "narrador",
    "mode": "normal",
-   "text": "A ver... no cancelen nada. Que he sido yo.",
-   "at": 23.99,
-   "dur": 1.925,
-   "to": "paco"
+   "text": "Carmen baja del banco. Y le pregunta directamente al señor.",
+   "at": 25.331,
+   "dur": 3.499
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¿Tú? ¿Tú eres la banda encapuchada?",
-   "at": 26.096,
-   "dur": 1.861,
-   "to": "mari",
+   "text": "Es el abuelo de la pequeña Martina. Está copiando el tobogán en su patio.",
+   "at": 29.01,
+   "dur": 4.29,
+   "to": "lola",
    "bubble": {
-    "text": "¿¡TÚ!?",
-    "over": "mari"
+    "text": "¡UNA COPIA!",
+    "over": "lola"
    },
    "react": [
-    "paco"
+    "toni"
    ]
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Se me rompió la lavadora. Y el mantel rojo de mi abuela destiñe.",
-   "at": 28.137,
-   "dur": 3.169
+   "text": "Así la niña no le arrastra al parque con este frío.",
+   "at": 33.48,
+   "dur": 2.909
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Pero oye, las sábanas del pueblo nunca han estado tan blancas.",
-   "at": 31.486,
-   "dur": 3.327,
-   "to": "rosi"
+   "text": "Pues ya ha pedido el arenero. Tres camiones de arena. Y su mujer sin saberlo.",
+   "at": 36.57,
+   "dur": 3.958,
+   "to": "toni"
   }
  ],
  "outro": {
-  "text": "¿Tú habrías chivado a Mari o le habrías dejado jabón?",
-  "at": 35.193
+  "text": "¿Tú le dejarías al abuelo montar el parque en casa?",
+  "at": 40.907
  },
- "duration": 39.32
+ "duration": 44.99
 }
