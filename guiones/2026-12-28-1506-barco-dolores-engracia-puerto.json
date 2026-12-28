@@ -1,0 +1,20 @@
+{
+  "format": "palomas",
+  "title": "El barco del Tomás amanece con OTRO nombre de mujer… 🚤",
+  "mood": "manana",
+  "barrio": "el-puerto",
+  "cast": ["pepe", "mari", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Treinta años llamándose Dolores. Y esta mañana el barco se llama Engracia."},
+    {"who": "pepe", "to": "mari", "mode": "whisper", "text": "Mari... alguien ha tachado el nombre de la mujer del Tomás.", "bubble": "¡TACHADO!", "react": ["mari"]},
+    {"who": "mari", "to": "pepe", "text": "¿Engracia? En este puerto no hay ninguna Engracia."},
+    {"who": "mari", "to": "paco", "mode": "whisper", "text": "Paco, el Tomás tiene otra. Y le ha puesto su nombre al barco.", "bubble": "¡TIENE OTRA!", "react": ["paco"]},
+    {"who": "paco", "to": "pepe", "mode": "whisper", "text": "Dicen que la Engracia es rica. Y que el barco ya es suyo.", "bubble": "¡ES RICA!", "react": ["pepe"]},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que esta noche se fugan los dos en el barco!!", "bubble": "¡SE FUGAN!", "react": ["mari", "pepe"]},
+    {"who": "narrador", "text": "Y entonces baja al muelle la Dolores. Con una brocha en la mano."},
+    {"who": "mari", "to": "paco", "text": "Ha sido ella. Engracia es su segundo nombre.", "bubble": "¡FUE ELLA!", "react": ["paco", "pepe"]},
+    {"who": "mari", "text": "Harta de oír por el puerto: «la Dolores está oxidada y hace aguas»."},
+    {"who": "pepe", "to": "mari", "text": "Pues ya lo dicen de la Engracia. Y encima pierde gasoil."}
+  ],
+  "outro": "¿Tú le habrías cambiado el nombre al barco?"
+}
