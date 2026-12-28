@@ -1,5 +1,5 @@
 {
- "title": "El abuelo Paulino DESAPARECE del viaje… con zapatos de charol 💃",
+ "title": "El tío deja una llave: «cuidad de ELLA»… y vivía SOLO 🗝️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,126 +10,122 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Martes, ocho de la mañana. Al desayuno del viaje de jubilados le falta uno.",
+   "text": "Lunes, diez de la noche. Acaban de leer el testamento del tío Anacleto.",
    "at": 0.35,
-   "dur": 4.203
+   "dur": 3.819
   },
   {
-   "who": "Pili",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "¿Alguien ha visto a Paulino? Su cama está sin deshacer.",
-   "at": 5.283,
-   "dur": 3.061
+   "text": "A mí me ha dejado una llave. Una llave y una nota. Nada más.",
+   "at": 4.899,
+   "dur": 3.051
   },
   {
-   "who": "Eusebio",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Anoche salió a las once. Camisa de flores y colonia de la buena.",
-   "at": 9.073,
-   "dur": 3.595,
+   "text": "¿Y qué pone la nota, Bego?",
+   "at": 8.679,
+   "dur": 1.525
+  },
+  {
+   "who": "Begoña",
+   "mode": "normal",
+   "text": "«Quien abra el trastero, que cuide de ELLA toda la vida».",
+   "at": 10.935,
+   "dur": 2.729,
    "react": [
-    "Pili"
+    "Iker",
+    "Tía Concha"
    ]
   },
   {
-   "who": "Pili",
+   "who": "Iker",
    "mode": "normal",
-   "text": "Y le vi meter en la bolsa unos zapatos de charol. ¡De charol!",
-   "at": 13.398,
-   "dur": 3.307
+   "text": "¿ELLA? Si el tío vivió soltero ochenta y cuatro años...",
+   "at": 14.394,
+   "dur": 2.663
   },
   {
-   "who": "Eusebio",
-   "mode": "normal",
-   "text": "El recepcionista dice que se fue en taxi con una señora de rojo.",
-   "at": 17.435,
-   "dur": 3.712
-  },
-  {
-   "who": "Pili",
-   "mode": "shout",
-   "text": "¡¡QUE PAULINO SE NOS HA FUGADO CON LA DEL VESTIDO ROJO!!",
-   "at": 22.027,
-   "dur": 3.055,
-   "react": [
-    "Eusebio",
-    "Vero"
-   ]
-  },
-  {
-   "who": "Vero",
+   "who": "Tía Concha",
    "mode": "deleted",
-   "text": "Tranquilos, que el taxi se lo pedí yo. Y la señora es...",
-   "at": 25.812,
-   "dur": 2.848
+   "text": "Yo siempre supe que los domingos no iba a misa.",
+   "at": 17.787,
+   "dur": 2.711
+  },
+  {
+   "who": "Iker",
+   "mode": "normal",
+   "text": "La vecina dice que del trastero salen ruidos. Y que él bajaba lechugas.",
+   "at": 21.228,
+   "dur": 3.841
+  },
+  {
+   "who": "Begoña",
+   "mode": "shout",
+   "text": "¡¡QUE EL TÍO TENÍA A ALGUIEN ESCONDIDA EN EL TRASTERO!!",
+   "at": 25.949,
+   "dur": 2.667,
+   "react": [
+    "Iker",
+    "Tía Concha"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Silencio en el grupo. Entonces llega un mensaje de Paulino.",
-   "at": 28.84,
-   "dur": 3.2
+   "text": "Media hora después, Begoña abre el trastero.",
+   "at": 28.796,
+   "dur": 2.496
   },
   {
-   "who": "Paulino",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Primer premio de pasodoble. La señora de rojo es mi profesora.",
-   "at": 32.77,
-   "dur": 4.146,
+   "text": "Es una tortuga. Se llama Remedios. Y tiene noventa años.",
+   "at": 32.022,
+   "dur": 3.115
+  },
+  {
+   "who": "Tía Concha",
+   "mode": "normal",
+   "text": "Remedios... como la novia que le dejó plantado en el sesenta.",
+   "at": 35.867,
+   "dur": 3.172,
    "react": [
-    "Pili",
-    "Eusebio"
+    "Begoña",
+    "Iker"
    ]
   },
   {
-   "who": "Paulino",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Ocho meses ensayando a escondidas. Y Vero, la guía, guardándome el secreto.",
-   "at": 37.646,
-   "dur": 4.714
-  },
-  {
-   "who": "Pili",
-   "mode": "normal",
-   "text": "Paulino... ¿y por qué nunca me has sacado a bailar a mí?",
-   "at": 43.09,
-   "dur": 2.869
-  },
-  {
-   "who": "Paulino",
-   "mode": "normal",
-   "text": "Porque me pisas, Pili. Por eso me apunté a clases.",
-   "at": 46.689,
-   "dur": 3.065
+   "text": "Y la nota sigue: «El piso es para ella. Vosotros, de inquilinos».",
+   "at": 39.769,
+   "dur": 3.277
   }
  ],
  "outro": {
-  "text": "¿Tú habrías guardado el secreto de Paulino?",
-  "at": 50.133
+  "text": "¿Tú cuidarías de Remedios por el piso?",
+  "at": 43.426
  },
- "duration": 53.75,
- "group": "Viaje Jubilados Los Pinares 🚌",
- "theme": "chicle",
+ "duration": 46.78,
+ "group": "Sobrinos del Tío Anacleto 🗝️",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Pili",
-   "color": "#d6457e",
+   "name": "Begoña",
+   "color": "#c2410c",
+   "voz": "mujer"
+  },
+  {
+   "name": "Iker",
+   "color": "#2563eb",
+   "voz": "chico"
+  },
+  {
+   "name": "Tía Concha",
+   "color": "#9333ea",
    "voz": "abuela"
-  },
-  {
-   "name": "Eusebio",
-   "color": "#c27a1a",
-   "voz": "hombre"
-  },
-  {
-   "name": "Vero",
-   "color": "#1f8f6a",
-   "voz": "chica"
-  },
-  {
-   "name": "Paulino",
-   "color": "#2f86d9",
-   "voz": "abuelo"
   }
  ]
 }
