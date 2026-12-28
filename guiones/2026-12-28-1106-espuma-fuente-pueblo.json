@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "La fuente del pueblo amanece llena de ESPUMA… cada noche 🫧",
+  "mood": "noche",
+  "barrio": "fuente-pueblo",
+  "cast": ["mari", "rosi", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Tres noches seguidas. Y nadie en el pueblo sabe quién lo hace."},
+    {"who": "rosi", "to": "mari", "mode": "whisper", "text": "Mari... la fuente de la plaza ha vuelto a amanecer llena de espuma.", "bubble": "¡ESPUMA!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "text": "¿Otra vez? ¿Y quién va a echar jabón a una fuente?"},
+    {"who": "rosi", "to": "paco", "mode": "whisper", "text": "Paco, dicen que es alguien que quiere fastidiar las fiestas.", "bubble": "¡SABOTAJE!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Yo he oído que hay una banda. Vienen de noche, encapuchados.", "bubble": "¡UNA BANDA!", "react": ["mari"]},
+    {"who": "rosi", "text": "Y que el agua sale rosa. ¡Rosa! Eso es veneno, seguro."},
+    {"who": "paco", "mode": "shout", "text": "¡¡Que cancelan las fiestas y cierran la fuente para siempre!!", "bubble": "¡CANCELADAS!", "react": ["rosi", "mari"]},
+    {"who": "mari", "to": "paco", "text": "A ver... no cancelen nada. Que he sido yo."},
+    {"who": "rosi", "to": "mari", "text": "¿Tú? ¿Tú eres la banda encapuchada?", "bubble": "¿¡TÚ!?", "react": ["paco"]},
+    {"who": "mari", "text": "Se me rompió la lavadora. Y el mantel rojo de mi abuela destiñe."},
+    {"who": "mari", "to": "rosi", "text": "Pero oye, las sábanas del pueblo nunca han estado tan blancas."}
+  ],
+  "outro": "¿Tú habrías chivado a Mari o le habrías dejado jabón?"
+}
