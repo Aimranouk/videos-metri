@@ -1,139 +1,133 @@
 {
- "title": "Un señor MIDE el tobogán del parque cada tarde… con un metro 📏",
+ "title": "El barco del Tomás amanece con OTRO nombre de mujer… 🚤",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "carmen",
-  "lola",
-  "toni"
+  "pepe",
+  "mari",
+  "paco"
  ],
  "set": "cable",
- "barrio": "parque-infantil",
+ "barrio": "el-puerto",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cinco tardes seguidas. Y las madres del parque ya no hablan de otra cosa.",
+   "text": "Treinta años llamándose Dolores. Y esta mañana el barco se llama Engracia.",
    "at": 0.35,
-   "dur": 3.947
+   "dur": 4.351
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Lola... el señor del abrigo ha vuelto a medir el tobogán.",
-   "at": 4.827,
-   "dur": 2.982,
-   "to": "lola",
+   "text": "Mari... alguien ha tachado el nombre de la mujer del Tomás.",
+   "at": 5.231,
+   "dur": 2.912,
+   "to": "mari",
    "bubble": {
-    "text": "¡OTRA VEZ!",
-    "over": "lola"
+    "text": "¡TACHADO!",
+    "over": "mari"
    },
    "react": [
-    "lola"
+    "mari"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Con el metro amarillo? ¿Y luego lo apunta todo en la mano?",
-   "at": 7.988,
-   "dur": 2.785,
-   "to": "carmen"
+   "text": "¿Engracia? En este puerto no hay ninguna Engracia.",
+   "at": 8.323,
+   "dur": 2.496,
+   "to": "pepe"
   },
   {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "Pista número uno: viene sin niños. Pista dos: hace fotos al arenero.",
-   "at": 10.954,
-   "dur": 4.165
-  },
-  {
-   "who": "lola",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Toni, dicen que es del ayuntamiento y que vienen a quitar el parque.",
-   "at": 15.648,
-   "dur": 3.451,
-   "to": "toni",
+   "text": "Paco, el Tomás tiene otra. Y le ha puesto su nombre al barco.",
+   "at": 11.35,
+   "dur": 3.111,
+   "to": "paco",
    "bubble": {
-    "text": "¡LO QUITAN!",
-    "over": "toni"
+    "text": "¡TIENE OTRA!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Yo he oído que lo venden. Que aquí va un aparcamiento.",
-   "at": 19.629,
-   "dur": 2.637,
-   "to": "carmen",
+   "text": "Dicen que la Engracia es rica. Y que el barco ya es suyo.",
+   "at": 14.991,
+   "dur": 2.922,
+   "to": "pepe",
    "bubble": {
-    "text": "¡PARKING!",
-    "over": "carmen"
+    "text": "¡ES RICA!",
+    "over": "pepe"
    },
    "react": [
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "shout",
-   "text": "¡¡Que el lunes vienen las excavadoras a por el columpio!!",
-   "at": 22.596,
-   "dur": 2.555,
+   "text": "¡¡Que esta noche se fugan los dos en el barco!!",
+   "at": 18.243,
+   "dur": 2.218,
    "bubble": {
-    "text": "¡EXCAVADORAS!",
-    "over": "toni"
+    "text": "¡SE FUGAN!",
+    "over": "paco"
    },
    "react": [
-    "lola",
-    "carmen"
+    "mari",
+    "pepe"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Carmen baja del banco. Y le pregunta directamente al señor.",
-   "at": 25.331,
-   "dur": 3.499
+   "text": "Y entonces baja al muelle la Dolores. Con una brocha en la mano.",
+   "at": 20.641,
+   "dur": 3.477
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Es el abuelo de la pequeña Martina. Está copiando el tobogán en su patio.",
-   "at": 29.01,
-   "dur": 4.29,
-   "to": "lola",
+   "text": "Ha sido ella. Engracia es su segundo nombre.",
+   "at": 24.299,
+   "dur": 2.243,
+   "to": "paco",
    "bubble": {
-    "text": "¡UNA COPIA!",
-    "over": "lola"
+    "text": "¡FUE ELLA!",
+    "over": "paco"
    },
    "react": [
-    "toni"
+    "paco",
+    "pepe"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Así la niña no le arrastra al parque con este frío.",
-   "at": 33.48,
-   "dur": 2.909
+   "text": "Harta de oír por el puerto: «la Dolores está oxidada y hace aguas».",
+   "at": 26.722,
+   "dur": 3.381
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues ya ha pedido el arenero. Tres camiones de arena. Y su mujer sin saberlo.",
-   "at": 36.57,
-   "dur": 3.958,
-   "to": "toni"
+   "text": "Pues ya lo dicen de la Engracia. Y encima pierde gasoil.",
+   "at": 30.283,
+   "dur": 3.099,
+   "to": "mari"
   }
  ],
  "outro": {
-  "text": "¿Tú le dejarías al abuelo montar el parque en casa?",
-  "at": 40.907
+  "text": "¿Tú le habrías cambiado el nombre al barco?",
+  "at": 33.763
  },
- "duration": 44.99
+ "duration": 37.16
 }
