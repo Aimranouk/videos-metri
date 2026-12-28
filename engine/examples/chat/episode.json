@@ -1,5 +1,5 @@
 {
- "title": "Alguien SUBRAYA los libros del club… y es un CÓDIGO 📚",
+ "title": "Nacho susurra «te quiero, Clarita» cada noche… ¿quién es? 🏠",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,116 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Jueves, 21:15. Alguien deja mensajes secretos en los libros del club.",
+   "text": "Piso compartido, doce y media de la noche. Alguien escucha algo a través de la pared.",
    "at": 0.35,
-   "dur": 4.565
+   "dur": 4.864
   },
   {
-   "who": "Maribel",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Otra vez. El libro de este mes viene SUBRAYADO en rojo.",
-   "at": 5.645,
-   "dur": 2.981
+   "text": "Chicos. Nacho acaba de decir «te quiero, Clarita». En voz alta.",
+   "at": 5.944,
+   "dur": 3.19
   },
   {
-   "who": "Sergio",
+   "who": "Óscar",
    "mode": "normal",
-   "text": "Y no son frases bonitas. Son palabras sueltas, una por página.",
-   "at": 9.357,
-   "dur": 3.621
-  },
-  {
-   "who": "Ulises",
-   "mode": "normal",
-   "text": "Las he copiado en orden. Dice: dos, huevos, harina, leche...",
-   "at": 13.707,
-   "dur": 3.395,
+   "text": "¿Clarita? Si Nacho no ha tenido novia desde el instituto.",
+   "at": 9.864,
+   "dur": 3.003,
    "react": [
-    "Maribel",
-    "Sergio"
+    "Nuria"
    ]
   },
   {
-   "who": "Maribel",
+   "who": "Nuria",
+   "mode": "normal",
+   "text": "Y bajito le dice: «Eres la única que me cuida, mi vida».",
+   "at": 13.597,
+   "dur": 2.864
+  },
+  {
+   "who": "Óscar",
+   "mode": "normal",
+   "text": "Pues de su cuarto sale un zumbido toda la noche. Y golpes en la puerta.",
+   "at": 17.191,
+   "dur": 3.904
+  },
+  {
+   "who": "Nuria",
    "mode": "deleted",
-   "text": "Yo creo que es Adoración. Que tiene un novio en la biblioteca.",
-   "at": 17.832,
-   "dur": 3.307
+   "text": "¿Y si es la casera? Siempre viene a cobrar muy arreglada.",
+   "at": 21.825,
+   "dur": 2.909
   },
   {
-   "who": "Sergio",
-   "mode": "normal",
-   "text": "Maribel, que lo hemos leído. Pero boli rojo fino solo usa ella.",
-   "at": 21.868,
-   "dur": 3.362
-  },
-  {
-   "who": "Adoración",
-   "mode": "normal",
-   "text": "Yo uso muchos bolis, hijo. Como todo el mundo.",
-   "at": 25.96,
-   "dur": 2.666
-  },
-  {
-   "who": "Ulises",
+   "who": "Óscar",
    "mode": "shout",
-   "text": "¡¡LA ÚLTIMA PALABRA SUBRAYADA ES NUEZ MOSCADA!!",
-   "at": 29.506,
-   "dur": 2.622,
+   "text": "¡¡NACHO TIENE UNA NOVIA ESCONDIDA EN EL CUARTO!!",
+   "at": 25.614,
+   "dur": 2.428,
    "react": [
-    "Maribel",
-    "Sergio"
+    "Nuria"
    ]
   },
   {
-   "who": "Adoración",
+   "who": "Nacho",
    "mode": "normal",
-   "text": "Vale. Es mi receta de croquetas. Para que mi nuera no la encuentre.",
-   "at": 32.858,
-   "dur": 3.589
+   "text": "Os estoy leyendo. Clarita está aquí conmigo. Y os oye.",
+   "at": 28.772,
+   "dur": 2.934
   },
   {
-   "who": "Sergio",
+   "who": "narrador",
    "mode": "normal",
-   "text": "Adoración, el libro es de la biblioteca. Lo ha leído medio barrio.",
-   "at": 37.178,
-   "dur": 3.346
+   "text": "Un minuto después, Nacho manda una foto.",
+   "at": 31.886,
+   "dur": 2.347
   },
   {
-   "who": "Adoración",
+   "who": "Nuria",
    "mode": "normal",
-   "text": "Tranquilo. La nuez moscada la puse mal a propósito.",
-   "at": 41.254,
-   "dur": 3.229
+   "text": "Es el robot aspirador. Con un lazo rosa.",
+   "at": 34.963,
+   "dur": 2.197
+  },
+  {
+   "who": "Nacho",
+   "mode": "normal",
+   "text": "Es la única de esta casa que limpia. Claro que la quiero.",
+   "at": 37.89,
+   "dur": 2.934
+  },
+  {
+   "who": "Nacho",
+   "mode": "normal",
+   "text": "Y Clarita ha pasado por debajo de tu cama, Óscar. Mañana hablamos.",
+   "at": 41.554,
+   "dur": 3.491
   }
  ],
  "outro": {
-  "text": "¿Tú le habrías guardado el secreto a Adoración?",
-  "at": 44.864
+  "text": "¿Tú también le has puesto nombre a algo de tu casa?",
+  "at": 45.425
  },
- "duration": 48.62,
- "group": "Club de Lectura Los Jueves 📚",
- "theme": "menta",
+ "duration": 49.27,
+ "group": "Piso Calle Almendro 3 🔑",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Maribel",
-   "color": "#e0457a",
-   "voz": "mujer"
+   "name": "Nuria",
+   "color": "#d6336c",
+   "voz": "chica"
   },
   {
-   "name": "Sergio",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Ulises",
-   "color": "#b45309",
+   "name": "Óscar",
+   "color": "#1c7ed6",
    "voz": "hombre"
   },
   {
-   "name": "Adoración",
-   "color": "#7c3aed",
-   "voz": "abuela"
+   "name": "Nacho",
+   "color": "#2b8a3e",
+   "voz": "chico"
   }
  ]
 }
