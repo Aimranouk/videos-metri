@@ -1,5 +1,5 @@
 {
- "title": "Pasos en el ático VACÍO… todas las noches a las doce 👻",
+ "title": "El abuelo Paulino DESAPARECE del viaje… con zapatos de charol 💃",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,125 +10,126 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, dos y cuarto de la madrugada. En el grupo del edificio alguien no puede dormir.",
+   "text": "Martes, ocho de la mañana. Al desayuno del viaje de jubilados le falta uno.",
    "at": 0.35,
-   "dur": 4.881
+   "dur": 4.203
   },
   {
-   "who": "Loli",
+   "who": "Pili",
    "mode": "normal",
-   "text": "¿Nadie oye pasos en el ático? Lleva vacío dos años.",
-   "at": 5.961,
-   "dur": 3.051
+   "text": "¿Alguien ha visto a Paulino? Su cama está sin deshacer.",
+   "at": 5.283,
+   "dur": 3.061
   },
   {
-   "who": "Ezequiel",
+   "who": "Eusebio",
    "mode": "normal",
-   "text": "Yo los oigo todas las noches. Pasos... y luego una tos.",
-   "at": 9.742,
-   "dur": 3.36,
+   "text": "Anoche salió a las once. Camisa de flores y colonia de la buena.",
+   "at": 9.073,
+   "dur": 3.595,
    "react": [
-    "Yeray"
+    "Pili"
    ]
   },
   {
-   "who": "Yeray",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Y el ascensor sube solo al ático a las doce. Lo he visto yo.",
-   "at": 13.832,
-   "dur": 3.19
+   "text": "Y le vi meter en la bolsa unos zapatos de charol. ¡De charol!",
+   "at": 13.398,
+   "dur": 3.307
   },
   {
-   "who": "Ezequiel",
+   "who": "Eusebio",
    "mode": "normal",
-   "text": "El último inquilino se fue sin despedirse. Igual no se fue.",
-   "at": 17.751,
-   "dur": 3.543
+   "text": "El recepcionista dice que se fue en taxi con una señora de rojo.",
+   "at": 17.435,
+   "dur": 3.712
   },
   {
-   "who": "Yeray",
+   "who": "Pili",
    "mode": "shout",
-   "text": "¡¡QUE EN EL ÁTICO VIVE UN FANTASMA CON TOS!!",
-   "at": 22.174,
-   "dur": 2.086,
+   "text": "¡¡QUE PAULINO SE NOS HA FUGADO CON LA DEL VESTIDO ROJO!!",
+   "at": 22.027,
+   "dur": 3.055,
    "react": [
-    "Loli",
-    "Ezequiel"
+    "Eusebio",
+    "Vero"
    ]
   },
   {
-   "who": "Loli",
+   "who": "Vero",
    "mode": "deleted",
-   "text": "Que no es un fantasma. Es una que no aguanta más ronquidos.",
-   "at": 24.99,
-   "dur": 3.152
+   "text": "Tranquilos, que el taxi se lo pedí yo. Y la señora es...",
+   "at": 25.812,
+   "dur": 2.848
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Tres minutos de silencio. Entonces escribe Ramón, el marido de Loli.",
-   "at": 28.322,
-   "dur": 4.035
+   "text": "Silencio en el grupo. Entonces llega un mensaje de Paulino.",
+   "at": 28.84,
+   "dur": 3.2
   },
   {
-   "who": "Ramón",
+   "who": "Paulino",
    "mode": "normal",
-   "text": "Loli. ¿Tú no estabas durmiendo a mi lado?",
-   "at": 33.087,
-   "dur": 2.182
-  },
-  {
-   "who": "Loli",
-   "mode": "normal",
-   "text": "Ramón, llevo un año alquilando el ático. Roncas como un camión de la basura.",
-   "at": 36.0,
-   "dur": 4.032,
+   "text": "Primer premio de pasodoble. La señora de rojo es mi profesora.",
+   "at": 32.77,
+   "dur": 4.146,
    "react": [
-    "Ramón"
+    "Pili",
+    "Eusebio"
    ]
   },
   {
-   "who": "Ezequiel",
+   "who": "Paulino",
    "mode": "normal",
-   "text": "Y la tos es mía. Que yo también subo. Mi Pura ronca peor.",
-   "at": 40.761,
-   "dur": 3.581
+   "text": "Ocho meses ensayando a escondidas. Y Vero, la guía, guardándome el secreto.",
+   "at": 37.646,
+   "dur": 4.714
   },
   {
-   "who": "Yeray",
+   "who": "Pili",
    "mode": "normal",
-   "text": "Pues apuntadme. Que mi abuela ronca y yo duermo en la bañera.",
-   "at": 45.073,
-   "dur": 3.142
+   "text": "Paulino... ¿y por qué nunca me has sacado a bailar a mí?",
+   "at": 43.09,
+   "dur": 2.869
+  },
+  {
+   "who": "Paulino",
+   "mode": "normal",
+   "text": "Porque me pisas, Pili. Por eso me apunté a clases.",
+   "at": 46.689,
+   "dur": 3.065
   }
  ],
  "outro": {
-  "text": "¿Tú también te mudarías al ático por los ronquidos?",
-  "at": 48.594
+  "text": "¿Tú habrías guardado el secreto de Paulino?",
+  "at": 50.133
  },
- "duration": 52.72,
- "group": "Comunidad Las Acacias 14 🏢",
- "theme": "menta",
+ "duration": 53.75,
+ "group": "Viaje Jubilados Los Pinares 🚌",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Loli",
+   "name": "Pili",
    "color": "#d6457e",
-   "voz": "mujer"
+   "voz": "abuela"
   },
   {
-   "name": "Ezequiel",
+   "name": "Eusebio",
    "color": "#c27a1a",
-   "voz": "abuelo"
-  },
-  {
-   "name": "Yeray",
-   "color": "#2f86d9",
-   "voz": "chico"
-  },
-  {
-   "name": "Ramón",
-   "color": "#5a3fc0",
    "voz": "hombre"
+  },
+  {
+   "name": "Vero",
+   "color": "#1f8f6a",
+   "voz": "chica"
+  },
+  {
+   "name": "Paulino",
+   "color": "#2f86d9",
+   "voz": "abuelo"
   }
  ]
 }
