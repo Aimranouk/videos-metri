@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Alguien corre 12 KM en el gimnasio… antes de que ABRA 🏃‍♀️",
+  "group": "Gimnasio Barrio Activo 💪",
+  "theme": "cielo",
+  "members": [
+    {"name": "Tere", "color": "#c2255c", "voz": "mujer"},
+    {"name": "Borja", "color": "#1971c2", "voz": "chico"},
+    {"name": "Sagrario", "color": "#2f9e44", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Grupo del gimnasio, seis y diez de la mañana. Alguien no se cree lo que ve."},
+    {"who": "Tere", "text": "¿Quién ha reservado la cinta tres OTRA vez a las cinco de la mañana?"},
+    {"who": "Borja", "text": "Pone solo «S.». Y el contador marca doce kilómetros. Cada día."},
+    {"who": "Tere", "text": "Doce kilómetros antes de que abra el gimnasio. Eso no es normal.", "react": ["Borja"]},
+    {"who": "Borja", "text": "Ayer la cinta estaba calentita. Y todo el vestuario olía a linimento."},
+    {"who": "Tere", "mode": "deleted", "text": "¿Y si el dueño alquila el gimnasio por las noches a escondidas?"},
+    {"who": "Borja", "mode": "shout", "text": "¡¡ALGUIEN SE ENTRENA EN SECRETO EN NUESTRO GIMNASIO!!", "react": ["Tere"]},
+    {"who": "Sagrario", "text": "Buenos días, guapos. ¿Qué le pasa a mi cinta?"},
+    {"who": "narrador", "text": "Sagrario. Setenta y ocho años. Socia desde hace dos semanas."},
+    {"who": "Sagrario", "text": "El portero me abre a las cinco. A cambio de magdalenas."},
+    {"who": "Sagrario", "text": "Entreno para la maratón del domingo. La misma que Borja, que tanto presume."},
+    {"who": "Sagrario", "text": "Y Borja, hijo... tu medalla de maratón venía dentro del roscón de Reyes."}
+  ],
+  "outro": "¿Quién crees que llega antes a la meta?"
+}
