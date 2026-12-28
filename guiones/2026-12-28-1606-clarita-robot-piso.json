@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Nacho susurra «te quiero, Clarita» cada noche… ¿quién es? 🏠",
+  "group": "Piso Calle Almendro 3 🔑",
+  "theme": "chicle",
+  "members": [
+    {"name": "Nuria", "color": "#d6336c", "voz": "chica"},
+    {"name": "Óscar", "color": "#1c7ed6", "voz": "hombre"},
+    {"name": "Nacho", "color": "#2b8a3e", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Piso compartido, doce y media de la noche. Alguien escucha algo a través de la pared."},
+    {"who": "Nuria", "text": "Chicos. Nacho acaba de decir «te quiero, Clarita». En voz alta."},
+    {"who": "Óscar", "text": "¿Clarita? Si Nacho no ha tenido novia desde el instituto.", "react": ["Nuria"]},
+    {"who": "Nuria", "text": "Y bajito le dice: «Eres la única que me cuida, mi vida»."},
+    {"who": "Óscar", "text": "Pues de su cuarto sale un zumbido toda la noche. Y golpes en la puerta."},
+    {"who": "Nuria", "mode": "deleted", "text": "¿Y si es la casera? Siempre viene a cobrar muy arreglada."},
+    {"who": "Óscar", "mode": "shout", "text": "¡¡NACHO TIENE UNA NOVIA ESCONDIDA EN EL CUARTO!!", "react": ["Nuria"]},
+    {"who": "Nacho", "text": "Os estoy leyendo. Clarita está aquí conmigo. Y os oye."},
+    {"who": "narrador", "text": "Un minuto después, Nacho manda una foto."},
+    {"who": "Nuria", "text": "Es el robot aspirador. Con un lazo rosa."},
+    {"who": "Nacho", "text": "Es la única de esta casa que limpia. Claro que la quiero."},
+    {"who": "Nacho", "text": "Y Clarita ha pasado por debajo de tu cama, Óscar. Mañana hablamos."}
+  ],
+  "outro": "¿Tú también le has puesto nombre a algo de tu casa?"
+}
