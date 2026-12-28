@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El tío deja una llave: «cuidad de ELLA»… y vivía SOLO 🗝️",
+  "group": "Sobrinos del Tío Anacleto 🗝️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Begoña", "color": "#c2410c", "voz": "mujer"},
+    {"name": "Iker", "color": "#2563eb", "voz": "chico"},
+    {"name": "Tía Concha", "color": "#9333ea", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, diez de la noche. Acaban de leer el testamento del tío Anacleto."},
+    {"who": "Begoña", "text": "A mí me ha dejado una llave. Una llave y una nota. Nada más."},
+    {"who": "Iker", "text": "¿Y qué pone la nota, Bego?"},
+    {"who": "Begoña", "text": "«Quien abra el trastero, que cuide de ELLA toda la vida».", "react": ["Iker", "Tía Concha"]},
+    {"who": "Iker", "text": "¿ELLA? Si el tío vivió soltero ochenta y cuatro años..."},
+    {"who": "Tía Concha", "mode": "deleted", "text": "Yo siempre supe que los domingos no iba a misa."},
+    {"who": "Iker", "text": "La vecina dice que del trastero salen ruidos. Y que él bajaba lechugas."},
+    {"who": "Begoña", "mode": "shout", "text": "¡¡QUE EL TÍO TENÍA A ALGUIEN ESCONDIDA EN EL TRASTERO!!", "react": ["Iker", "Tía Concha"]},
+    {"who": "narrador", "text": "Media hora después, Begoña abre el trastero."},
+    {"who": "Begoña", "text": "Es una tortuga. Se llama Remedios. Y tiene noventa años."},
+    {"who": "Tía Concha", "text": "Remedios... como la novia que le dejó plantado en el sesenta.", "react": ["Begoña", "Iker"]},
+    {"who": "Begoña", "text": "Y la nota sigue: «El piso es para ella. Vosotros, de inquilinos»."}
+  ],
+  "outro": "¿Tú cuidarías de Remedios por el piso?"
+}
