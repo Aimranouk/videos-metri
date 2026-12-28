@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El abuelo Paulino DESAPARECE del viaje… con zapatos de charol 💃",
+  "group": "Viaje Jubilados Los Pinares 🚌",
+  "theme": "chicle",
+  "members": [
+    {"name": "Pili", "color": "#d6457e", "voz": "abuela"},
+    {"name": "Eusebio", "color": "#c27a1a", "voz": "hombre"},
+    {"name": "Vero", "color": "#1f8f6a", "voz": "chica"},
+    {"name": "Paulino", "color": "#2f86d9", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Martes, ocho de la mañana. Al desayuno del viaje de jubilados le falta uno."},
+    {"who": "Pili", "text": "¿Alguien ha visto a Paulino? Su cama está sin deshacer."},
+    {"who": "Eusebio", "text": "Anoche salió a las once. Camisa de flores y colonia de la buena.", "react": ["Pili"]},
+    {"who": "Pili", "text": "Y le vi meter en la bolsa unos zapatos de charol. ¡De charol!"},
+    {"who": "Eusebio", "text": "El recepcionista dice que se fue en taxi con una señora de rojo."},
+    {"who": "Pili", "mode": "shout", "text": "¡¡QUE PAULINO SE NOS HA FUGADO CON LA DEL VESTIDO ROJO!!", "react": ["Eusebio", "Vero"]},
+    {"who": "Vero", "mode": "deleted", "text": "Tranquilos, que el taxi se lo pedí yo. Y la señora es..."},
+    {"who": "narrador", "text": "Silencio en el grupo. Entonces llega un mensaje de Paulino."},
+    {"who": "Paulino", "text": "Primer premio de pasodoble. La señora de rojo es mi profesora.", "react": ["Pili", "Eusebio"]},
+    {"who": "Paulino", "text": "Ocho meses ensayando a escondidas. Y Vero, la guía, guardándome el secreto."},
+    {"who": "Pili", "text": "Paulino... ¿y por qué nunca me has sacado a bailar a mí?"},
+    {"who": "Paulino", "text": "Porque me pisas, Pili. Por eso me apunté a clases."}
+  ],
+  "outro": "¿Tú habrías guardado el secreto de Paulino?"
+}
