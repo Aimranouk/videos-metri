@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Aparece una BOTELLA en la orilla… «llevo el anillo» 🍾",
+  "mood": "atardecer",
+  "barrio": "el-chiringuito",
+  "cast": ["toni", "rosi", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Lo que trajo el mar el lunes dejó a toda la playa sin respiración."},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Rosi... ha llegado una botella con un mensaje a la orilla.", "bubble": "¡BOTELLA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "toni", "text": "¿Y qué pone? ¡Cuenta, que me da algo!"},
+    {"who": "toni", "to": "rosi", "mode": "whisper", "text": "Pone: el sábado en el chiringuito. Yo llevo el anillo.", "bubble": "¡ANILLO!", "react": ["rosi", "pepe"]},
+    {"who": "rosi", "to": "pepe", "mode": "whisper", "text": "Pepe, que Juanjo el del chiringuito se casa el sábado.", "bubble": "¡BODA!"},
+    {"who": "pepe", "to": "rosi", "text": "¿Juanjo? Si ese no tiene novia desde la peseta."},
+    {"who": "rosi", "to": "pepe", "text": "Por eso. Será una que viene por el mar. Una sirena."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡QUE JUANJO SE CASA CON UNA SIRENA EL SÁBADO!!", "bubble": "¡SIRENA!", "react": ["toni", "rosi"]},
+    {"who": "narrador", "text": "El sábado había media playa esperando. Con traje. Y con arroz para tirar."},
+    {"who": "toni", "to": "pepe", "text": "Pepe... la botella decía anillas. Anillas de calamar. Es el menú.", "bubble": "¡CALAMARES!", "react": ["pepe", "rosi"]},
+    {"who": "rosi", "text": "Y el arroz que trajimos lo ha echado a la paella. Nos lo cobra a doce euros."}
+  ],
+  "outro": "¿Tú también te habrías puesto el traje?"
+}
