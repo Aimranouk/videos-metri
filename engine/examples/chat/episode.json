@@ -1,5 +1,5 @@
 {
- "title": "Doña Elvira pide cita para «CORTAR CON TODO»… 💇‍♀️",
+ "title": "Alguien SECUESTRA la masa madre del obrador… cada noche 🥖",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,117 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, ocho y dos. La clienta de toda la vida pide cita... para «cortar con todo».",
+   "text": "Martes, cinco y doce de la madrugada. El panadero escribe temblando.",
    "at": 0.35,
-   "dur": 4.501
+   "dur": 3.925
   },
   {
-   "who": "Nati",
+   "who": "Bernardo",
    "mode": "normal",
-   "text": "Chicos. Doña Elvira viene el viernes. Dice que va a cortar con todo.",
-   "at": 5.581,
-   "dur": 3.691
+   "text": "Ha desaparecido Paquita. Esta noche no ha dormido en el obrador.",
+   "at": 5.005,
+   "dur": 3.75
   },
   {
-   "who": "Jonathan",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "¿Doña Elvira? ¿La del moño de cuarenta años? Se divorcia fijo.",
-   "at": 10.002,
-   "dur": 3.219,
+   "text": "¿Paquita? ¿La masa madre de cuarenta años? Ay, Bernardo...",
+   "at": 9.485,
+   "dur": 2.965,
    "react": [
-    "Nati"
+    "Kevin"
    ]
   },
   {
-   "who": "Nati",
+   "who": "Kevin",
    "mode": "normal",
-   "text": "Y que trae a un señor. Que él decide cuánto se corta.",
-   "at": 13.951,
-   "dur": 2.795
+   "text": "El sábado tampoco estaba. Y el lunes volvió más gorda.",
+   "at": 13.18,
+   "dur": 3.04
   },
   {
-   "who": "Jonathan",
+   "who": "Yolanda",
    "mode": "normal",
-   "text": "Un señor nuevo. Que la cambia por dentro y por fuera. Lo sabía.",
-   "at": 17.475,
-   "dur": 3.462
+   "text": "La cámara la grabó saliendo a medianoche. En un carrito de bebé.",
+   "at": 16.95,
+   "dur": 3.283
   },
   {
-   "who": "Purita",
+   "who": "Kevin",
    "mode": "normal",
-   "text": "A mí me ha preguntado si cortamos al cero. Y si se puede pagar a medias.",
-   "at": 21.668,
-   "dur": 4.183
+   "text": "Con gorrito de lana. Y la empujaba alguien con bata blanca.",
+   "at": 20.963,
+   "dur": 3.116
   },
   {
-   "who": "Jonathan",
+   "who": "Yolanda",
+   "mode": "deleted",
+   "text": "Yo solo la saqué una vez. A ver la cabalgata.",
+   "at": 24.809,
+   "dur": 2.453
+  },
+  {
+   "who": "Kevin",
    "mode": "shout",
-   "text": "¡¡QUE DOÑA ELVIRA SE RAPA Y SE FUGA CON UN SEÑOR!!",
-   "at": 26.73,
-   "dur": 2.588,
+   "text": "¡¡QUE ALGUIEN SE LLEVA A PAQUITA DE PASEO CADA NOCHE!!",
+   "at": 28.143,
+   "dur": 2.444,
    "react": [
-    "Nati",
-    "Purita"
+    "Bernardo",
+    "Yolanda"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Viernes. Entra doña Elvira con el señor. Trae un metro y una bolsa de papel.",
-   "at": 29.498,
-   "dur": 4.108
+   "text": "Bernardo revisa la cámara. Se queda mudo. Escribe tres minutos.",
+   "at": 30.767,
+   "dur": 3.691
   },
   {
-   "who": "Purita",
+   "who": "Bernardo",
    "mode": "normal",
-   "text": "Es el de las pelucas. Le compra el moño entero. Sesenta centímetros.",
-   "at": 34.336,
-   "dur": 3.997
+   "text": "La bata es la mía. Soy sonámbulo. Mi mujer lo acaba de confirmar.",
+   "at": 35.187,
+   "dur": 3.937
   },
   {
-   "who": "Nati",
+   "who": "Bernardo",
    "mode": "normal",
-   "text": "¿Y a medias con quién? ¿Para quién es la peluca?",
-   "at": 39.063,
-   "dur": 2.24
+   "text": "Dice que la paseo cantándole nanas. Por eso sube tan bien el pan.",
+   "at": 39.854,
+   "dur": 4.019
   },
   {
-   "who": "Jonathan",
-   "mode": "deleted",
-   "text": "Para mí. Que en enero tengo cena de empresa y entradas.",
-   "at": 42.033,
-   "dur": 2.758
-  },
-  {
-   "who": "Purita",
+   "who": "Kevin",
    "mode": "normal",
-   "text": "Jonathan, hijo... que lo hemos leído todos.",
-   "at": 45.521,
-   "dur": 2.444
+   "text": "Pues que la pasee más. El pan del lunes voló en diez minutos.",
+   "at": 44.603,
+   "dur": 3.188
   }
  ],
  "outro": {
-  "text": "¿Tú te pondrías el moño de doña Elvira?",
-  "at": 48.346
+  "text": "¿Tú también le cantarías nanas a la masa madre?",
+  "at": 48.171
  },
- "duration": 51.89,
- "group": "Peluquería Ondas ✂️",
- "theme": "cielo",
+ "duration": 52.08,
+ "group": "Obrador La Espiga 🥖",
+ "theme": "noche",
  "members": [
   {
-   "name": "Nati",
-   "color": "#d9468f",
+   "name": "Bernardo",
+   "color": "#e0a030",
+   "voz": "abuelo"
+  },
+  {
+   "name": "Yolanda",
+   "color": "#d64f8c",
    "voz": "mujer"
   },
   {
-   "name": "Jonathan",
-   "color": "#2f7fd6",
+   "name": "Kevin",
+   "color": "#3fa7e0",
    "voz": "chico"
-  },
-  {
-   "name": "Purita",
-   "color": "#c2741a",
-   "voz": "abuela"
   }
  ]
 }
