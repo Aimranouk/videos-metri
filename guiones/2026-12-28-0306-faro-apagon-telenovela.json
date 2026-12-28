@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El farero APAGA el faro diez minutos cada noche… ¿para quién? 🌊",
+  "mood": "noche",
+  "barrio": "el-faro",
+  "cast": ["toni", "pepe", "carmen"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche, a las diez y media en punto, el faro se apaga. Diez minutos."},
+    {"who": "toni", "to": "carmen", "mode": "whisper", "text": "Carmen... el farero apaga la luz a propósito. Lo he cronometrado.", "bubble": "¡A OSCURAS!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "text": "Pepe, eso es una señal. Tiene una novia en un barco.", "bubble": "¡UNA NOVIA!", "react": ["pepe"]},
+    {"who": "pepe", "to": "toni", "mode": "whisper", "text": "Novia no. Contrabando. Diez minutos dan para descargar mucho.", "bubble": "¡CONTRABANDO!"},
+    {"who": "toni", "text": "Y se le oye llorar ahí arriba. Y luego aplaudir. Eso es un ritual.", "react": ["pepe", "carmen"]},
+    {"who": "carmen", "text": "Pues mañana se fuga. Ha comprado palomitas para el viaje."},
+    {"who": "pepe", "mode": "shout", "text": "¡¡QUE EL FARERO SE ESCAPA ESTA NOCHE CON LA DEL BARCO Y EL ALIJO!!", "bubble": "¡SE FUGA!", "react": ["toni", "carmen"]},
+    {"who": "narrador", "text": "Diez y media. Se apaga el faro. Por la ventana sale una luz azulita."},
+    {"who": "toni", "to": "pepe", "text": "Es la tele. El generador no da para el faro y la telenovela a la vez.", "bubble": "¡TELENOVELA!", "react": ["pepe", "carmen"]},
+    {"who": "carmen", "to": "toni", "text": "¿Y los barcos qué hacen esos diez minutos?"},
+    {"who": "pepe", "text": "Se paran a esperar. Que también la siguen por la radio."}
+  ],
+  "outro": "¿Tú apagarías el faro por el final de temporada?"
+}
