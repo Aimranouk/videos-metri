@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "Doña Elvira pide cita para «CORTAR CON TODO»… 💇‍♀️",
+  "group": "Peluquería Ondas ✂️",
+  "theme": "cielo",
+  "members": [
+    {"name": "Nati", "color": "#d9468f", "voz": "mujer"},
+    {"name": "Jonathan", "color": "#2f7fd6", "voz": "chico"},
+    {"name": "Purita", "color": "#c2741a", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, ocho y dos. La clienta de toda la vida pide cita... para «cortar con todo»."},
+    {"who": "Nati", "text": "Chicos. Doña Elvira viene el viernes. Dice que va a cortar con todo."},
+    {"who": "Jonathan", "text": "¿Doña Elvira? ¿La del moño de cuarenta años? Se divorcia fijo.", "react": ["Nati"]},
+    {"who": "Nati", "text": "Y que trae a un señor. Que él decide cuánto se corta."},
+    {"who": "Jonathan", "text": "Un señor nuevo. Que la cambia por dentro y por fuera. Lo sabía."},
+    {"who": "Purita", "text": "A mí me ha preguntado si cortamos al cero. Y si se puede pagar a medias."},
+    {"who": "Jonathan", "mode": "shout", "text": "¡¡QUE DOÑA ELVIRA SE RAPA Y SE FUGA CON UN SEÑOR!!", "react": ["Nati", "Purita"]},
+    {"who": "narrador", "text": "Viernes. Entra doña Elvira con el señor. Trae un metro y una bolsa de papel."},
+    {"who": "Purita", "text": "Es el de las pelucas. Le compra el moño entero. Sesenta centímetros."},
+    {"who": "Nati", "text": "¿Y a medias con quién? ¿Para quién es la peluca?"},
+    {"who": "Jonathan", "mode": "deleted", "text": "Para mí. Que en enero tengo cena de empresa y entradas."},
+    {"who": "Purita", "text": "Jonathan, hijo... que lo hemos leído todos."}
+  ],
+  "outro": "¿Tú te pondrías el moño de doña Elvira?"
+}
