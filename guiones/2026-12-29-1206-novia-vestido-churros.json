@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "La novia escribe «NO PUEDO» a 3 días de la boda… 💍",
+  "group": "Boda Lucía y Dani 💍",
+  "theme": "chicle",
+  "members": [
+    {"name": "Lucía", "color": "#d6336c", "voz": "chica"},
+    {"name": "Merche", "color": "#7048e8", "voz": "mujer"},
+    {"name": "Toño", "color": "#1c7ed6", "voz": "chico"},
+    {"name": "Abuela Fuensanta", "color": "#e8590c", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan tres días para la boda. La novia escribe en el grupo."},
+    {"who": "Lucía", "text": "Lo siento mucho, familia. No puedo. De verdad que no puedo."},
+    {"who": "Merche", "text": "¿Cómo que no puedes? ¡Si ya está pagado el cordero!", "react": ["Toño"]},
+    {"who": "Toño", "text": "Dani dice que lleva una semana rarísima. Sale de casa a las seis."},
+    {"who": "Merche", "text": "¡Y vuelve sudando! Me lo ha dicho la portera."},
+    {"who": "Abuela Fuensanta", "mode": "deleted", "text": "Yo en el sesenta y ocho hice lo mismo y aquí estoy."},
+    {"who": "Abuela Fuensanta", "text": "Eso es otro novio. Una abuela sabe esas cosas."},
+    {"who": "Toño", "mode": "shout", "text": "¡¡Que la novia se escapa cada madrugada con OTRO!!", "react": ["Merche", "Abuela Fuensanta"]},
+    {"who": "Lucía", "text": "¡Que no puedo ABROCHARME EL VESTIDO! Salgo a correr para entrar.", "react": ["Merche", "Toño"]},
+    {"who": "Merche", "text": "Ay, hija. ¿Y por qué corres a las seis de la mañana?"},
+    {"who": "Lucía", "text": "Porque a esa hora la abuela no me ve comprando churros."},
+    {"who": "Abuela Fuensanta", "text": "Te vi el martes. Mañana me traes media docena o canto en la iglesia."}
+  ],
+  "outro": "¿Tú habrías pensado lo mismo que Toño?"
+}
