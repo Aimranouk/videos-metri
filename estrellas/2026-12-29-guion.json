@@ -1,0 +1,95 @@
+{
+  "title": "¡Carta de amor SIN SELLO en el buzón!",
+  "start": 0.1,
+  "cola": 1.6,
+  "voces": {
+    "postal": "chica",
+    "certificada": "abuela",
+    "multa": "hombre",
+    "buzon": "abuelo",
+    "papelera": "mujer"
+  },
+  "lines": [
+    {
+      "who": "postal",
+      "mode": "shout",
+      "text": "¡¡Alguien ha echado una carta de amor SIN SELLO!!",
+      "gap": 0.1
+    },
+    {
+      "who": "certificada",
+      "mode": "whisper",
+      "text": "Qué ordinariez. Sin sello no sale de aquí ni muerta.",
+      "gap": 0.1
+    },
+    {
+      "who": "multa",
+      "text": "Y huele a piel de plátano. Raro, raro.",
+      "gap": 0.1
+    },
+    {
+      "who": "postal",
+      "text": "¡Y lleva un beso de pintalabios en la solapa!",
+      "gap": 0.1
+    },
+    {
+      "who": "certificada",
+      "mode": "whisper",
+      "text": "Al trasluz pone: «te miro cada día… bocazas».",
+      "gap": 0.12
+    },
+    {
+      "who": "postal",
+      "mode": "shout",
+      "text": "¡Mirad a quién va!",
+      "gap": 0.15
+    },
+    {
+      "who": "narrador",
+      "text": "Para: el buzón amarillo de la esquina.",
+      "gap": 0.12
+    },
+    {
+      "who": "multa",
+      "mode": "shout",
+      "text": "¡¿Para el BUZÓN?!",
+      "gap": 0.2
+    },
+    {
+      "who": "buzon",
+      "text": "¿Para mí? Si a mí no me escribe nadie…",
+      "gap": 0.15
+    },
+    {
+      "who": "narrador",
+      "text": "Remite: la papelera de enfrente.",
+      "gap": 0.12
+    },
+    {
+      "who": "certificada",
+      "mode": "shout",
+      "text": "¡¿La papelera?! ¡Si se traga cualquier cosa!",
+      "gap": 0.15
+    },
+    {
+      "who": "buzon",
+      "text": "Diez años… y yo creía que miraba a la farola.",
+      "gap": 0.6
+    },
+    {
+      "who": "narrador",
+      "text": "A las ocho, el cartero leyó «sin sello»… y la tiró a la papelera.",
+      "gap": 0.3
+    },
+    {
+      "who": "papelera",
+      "mode": "shout",
+      "text": "¡¡Me ha contestado!!",
+      "gap": 0.6
+    },
+    {
+      "who": "narrador",
+      "text": "¿Y tú… a quién le escribirías sin sello?"
+    }
+  ]
+}

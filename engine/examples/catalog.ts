@@ -183,4 +183,8 @@ export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
     const { PolvoraScene } = await import('./polvora/main');
     return canvas => new PolvoraScene(canvas);
   },
+  buzon: async () => {
+    const { BuzonScene } = await import('./buzon/main');
+    return canvas => new BuzonScene(canvas);
+  },
 };
