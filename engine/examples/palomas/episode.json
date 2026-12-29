@@ -1,144 +1,148 @@
 {
- "title": "Aparece un SOFÁ en el descampado… y cada día se MUEVE 🛋️",
+ "title": "Las monedas de la fuente DESAPARECEN cada noche… 🪙",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "paco",
-  "rosi",
-  "mari"
+  "pepe",
+  "carmen",
+  "lola"
  ],
  "set": "cable",
- "barrio": "el-descampado",
+ "barrio": "plaza-mayor",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana aparece un sofá rojo en el descampado. Y cada día está en otro sitio.",
+   "text": "Cada noche alguien vacía la fuente de la plaza. No deja ni una moneda.",
    "at": 0.35,
-   "dur": 4.693
+   "dur": 3.925
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Rosi... el sofá ha vuelto. Hoy mira hacia la autovía.",
-   "at": 5.573,
-   "dur": 2.622,
-   "to": "rosi",
+   "text": "Carmen... esta mañana no quedaba ni un céntimo. Ni los deseos.",
+   "at": 4.805,
+   "dur": 3.263,
+   "to": "carmen",
    "bubble": {
-    "text": "¡HA VUELTO!",
-    "over": "rosi"
+    "text": "¡NI UNO!",
+    "over": "carmen"
    },
    "react": [
-    "rosi"
+    "carmen"
    ]
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Mari, yo digo que alguien vive ahí. Un okupa con mucho estilo.",
-   "at": 8.376,
-   "dur": 3.426,
-   "to": "mari",
+   "text": "Lola, dicen que es el del quiosco. Que de repente estrena moto.",
+   "at": 8.249,
+   "dur": 3.534,
+   "to": "lola",
    "bubble": {
-    "text": "¡OKUPA!",
-    "over": "mari"
+    "text": "¡MOTO!",
+    "over": "lola"
    },
    "react": [
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Que no, que es un programa de la tele. Hay cámaras escondidas en los cardos.",
-   "at": 11.982,
-   "dur": 3.717,
-   "to": "rosi",
+   "text": "¿Moto? Yo he oído que es una banda. Con imanes y cañas de pescar.",
+   "at": 11.963,
+   "dur": 3.213,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CÁMARAS!",
-    "over": "rosi"
+    "text": "¡UNA BANDA!",
+    "over": "carmen"
    }
   },
   {
-   "who": "paco",
+   "who": "pepe",
    "mode": "normal",
-   "text": "Pues yo vi huellas de zapatillas de cuadros. De las de andar por casa.",
-   "at": 15.878,
-   "dur": 3.621
+   "text": "Anoche vi una sombra pequeñita. Saltaba del agua al campanario.",
+   "at": 15.356,
+   "dur": 3.829
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Zapatillas de casa en un descampado... eso es alguien que se ha fugado.",
-   "at": 19.679,
-   "dur": 3.602,
-   "to": "paco",
+   "text": "¿Pequeñita y que salta? Eso es un mono entrenado. Como en las pelis.",
+   "at": 19.365,
+   "dur": 3.656,
+   "to": "pepe",
    "bubble": {
-    "text": "¡FUGADO!",
-    "over": "paco"
+    "text": "¡UN MONO!",
+    "over": "pepe"
    }
   },
   {
-   "who": "mari",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que hay un fugitivo en zapatillas viviendo en nuestro descampado!!",
-   "at": 23.611,
-   "dur": 2.909,
+   "text": "¡¡Que una banda de monos está robando los deseos de la plaza!!",
+   "at": 23.351,
+   "dur": 3.23,
    "bubble": {
-    "text": "¡FUGITIVO!",
-    "over": "mari"
+    "text": "¡MONOS!",
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "rosi"
+    "carmen",
+    "lola"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "A las siete en punto llega don Ramiro. Empujando el sofá en una carretilla.",
-   "at": 26.701,
-   "dur": 4.151
+   "text": "Y entonces Lola se pone más colorada que su lazo.",
+   "at": 26.762,
+   "dur": 2.944
   },
   {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Es don Ramiro, el del quinto. En casa no le dejan poner los pies.",
-   "at": 31.032,
-   "dur": 3.497,
-   "to": "mari",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Carmen... no hay monos. Era yo. Estoy forrando el nido.",
+   "at": 30.236,
+   "dur": 2.514,
+   "to": "carmen",
    "bubble": {
-    "text": "¡RAMIRO!",
-    "over": "mari"
-   }
+    "text": "¡ERA ELLA!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen",
+    "pepe"
+   ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Su mujer ha comprado un sofá blanco. Y él se trae el viejo a ver amanecer.",
-   "at": 34.708,
-   "dur": 4.027
+   "text": "Tiene un nido en el campanario que brilla más que un escaparate de joyería.",
+   "at": 32.93,
+   "dur": 3.84
   },
   {
-   "who": "rosi",
+   "who": "lola",
    "mode": "normal",
-   "text": "Y lo mueve cada día para seguir al sol. Como un girasol en pantuflas.",
-   "at": 38.915,
-   "dur": 3.669,
+   "text": "¿Los deseos? Me los he pedido yo todos. El primero, que no os enterarais.",
+   "at": 36.95,
+   "dur": 3.768,
    "bubble": {
-    "text": "¡GIRASOL!",
-    "over": "rosi"
+    "text": "¡PILLADA!",
+    "over": "lola"
    },
    "react": [
-    "paco",
-    "mari"
+    "pepe",
+    "carmen"
    ]
   }
  ],
  "outro": {
-  "text": "¿Tú eres más de sofá blanco o de sofá rojo?",
-  "at": 42.964
+  "text": "¿Y tú qué le pedirías a la fuente?",
+  "at": 41.098
  },
- "duration": 46.76
+ "duration": 44.3
 }
