@@ -1,153 +1,147 @@
 {
- "title": "Aparecen LETRAS de pan en la alameda… cada noche 🥖",
+ "title": "El portero sube al tejado CADA amanecer… con un cubo de pintura 🪣",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "toni"
+  "lola",
+  "carmen",
+  "pepe"
  ],
  "set": "cable",
- "barrio": "la-alameda",
+ "barrio": "los-tejados",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada mañana aparecen letras de pan en la alameda. Nadie sabe quién las pone.",
+   "text": "Lo que pasó en este tejado lo sabe ya media ciudad.",
    "at": 0.35,
-   "dur": 4.331
+   "dur": 2.951
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari... hoy había una ene. Y una o. Enormes.",
-   "at": 5.211,
-   "dur": 2.149,
-   "to": "mari",
+   "text": "Carmen... el portero sube cada amanecer. Con pintura blanca.",
+   "at": 3.831,
+   "dur": 3.002,
+   "to": "carmen",
+   "bubble": {
+    "text": "¡PINTURA!",
+    "over": "carmen"
+   },
+   "react": [
+    "carmen"
+   ]
+  },
+  {
+   "who": "carmen",
+   "mode": "whisper",
+   "text": "Pepe, está pintando letras gigantes. Una hache, una o...",
+   "at": 7.363,
+   "dur": 3.389,
+   "to": "pepe",
    "bubble": {
     "text": "¡LETRAS!",
-    "over": "mari"
+    "over": "pepe"
+   }
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Eso es un ese o ese. ¡Que pide socorro!",
+   "at": 10.932,
+   "dur": 2.267,
+   "to": "lola",
+   "bubble": {
+    "text": "¡SOCORRO!",
+    "over": "lola"
    },
    "react": [
-    "mari"
+    "lola"
    ]
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Toni, eso es un mensaje secreto. Para alguien del pueblo.",
-   "at": 7.54,
-   "dur": 2.889,
-   "to": "toni",
+   "text": "Pues le tendrá secuestrado la presidenta. Que es muy suya.",
+   "at": 13.379,
+   "dur": 3.021,
+   "to": "carmen",
    "bubble": {
-    "text": "¡SECRETO!",
-    "over": "toni"
+    "text": "¡SECUESTRO!",
+    "over": "carmen"
    }
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Esta noche montamos guardia. Gafas puestas. Modo detective.",
-   "at": 10.609,
-   "dur": 3.27,
+   "text": "Y le obliga a barrer el portal tres veces al día. Lo sé de buena tinta.",
+   "at": 16.58,
+   "dur": 4.192,
    "bubble": {
-    "text": "¡GUARDIA!",
-    "over": "toni"
+    "text": "¡ESCLAVO!",
+    "over": "carmen"
    }
   },
   {
-   "who": "narrador",
-   "mode": "normal",
-   "text": "Tres de la madrugada. Unos pasos. Una bolsa de pan. Y una linterna.",
-   "at": 14.059,
-   "dur": 3.648
-  },
-  {
-   "who": "paco",
-   "mode": "whisper",
-   "text": "Lleva gabardina. Y mira el reloj cada dos minutos.",
-   "at": 18.237,
-   "dur": 2.792,
-   "to": "toni",
-   "bubble": {
-    "text": "¡SOSPECHOSO!",
-    "over": "toni"
-   },
-   "react": [
-    "toni"
-   ]
-  },
-  {
-   "who": "mari",
-   "mode": "normal",
-   "text": "Gabardina, pan y de madrugada... eso son claves. Es un espía.",
-   "at": 21.208,
-   "dur": 3.167,
-   "bubble": {
-    "text": "¡ESPÍA!",
-    "over": "mari"
-   }
-  },
-  {
-   "who": "toni",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que hay un espía mandando mensajes en clave por la alameda!!",
-   "at": 24.706,
-   "dur": 2.957,
+   "text": "¡¡Que la presidenta tiene al portero secuestrado en el tejado!!",
+   "at": 21.101,
+   "dur": 3.257,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "toni"
+    "over": "pepe"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "carmen"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "El hombre se quita la capucha. Es don Casimiro, el panadero.",
-   "at": 27.843,
-   "dur": 3.371
+   "text": "Esta mañana, por fin, terminó la última letra.",
+   "at": 24.539,
+   "dur": 2.667
   },
   {
-   "who": "mari",
+   "who": "lola",
    "mode": "normal",
-   "text": "Lleva tres semanas intentando escribir un cartel. Con miga de pan.",
-   "at": 31.393,
-   "dur": 3.503,
+   "text": "Pone... hola mamá. Con un corazón.",
+   "at": 27.385,
+   "dur": 1.738,
    "bubble": {
-    "text": "¡UN CARTEL!",
-    "over": "mari"
-   }
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pone: no den de comer a las palomas. Y cada mañana nos lo comemos.",
-   "at": 35.076,
-   "dur": 3.471,
-   "bubble": {
-    "text": "¡OPS!",
-    "over": "paco"
+    "text": "¡HOLA MAMÁ!",
+    "over": "lola"
    },
    "react": [
-    "mari",
-    "toni"
+    "carmen",
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Tres semanas y solo le queda el no. Y porque estábamos llenos.",
-   "at": 38.727,
-   "dur": 3.261
+   "text": "Su madre vive en el pueblo. Y mira el tejado en el mapa por satélite.",
+   "at": 29.303,
+   "dur": 3.91,
+   "bubble": {
+    "text": "¡SATÉLITE!",
+    "over": "carmen"
+   }
+  },
+  {
+   "who": "pepe",
+   "mode": "normal",
+   "text": "Pobre. Esas fotos tardan dos años en cambiar. Lo leerá en el veintiocho.",
+   "at": 33.393,
+   "dur": 4.084
   }
  ],
  "outro": {
-  "text": "¿Le dejarías terminar el cartel?",
-  "at": 42.368
+  "text": "¿Tú qué le pintarías a tu madre en el tejado?",
+  "at": 37.857
  },
- "duration": 45.4
+ "duration": 41.53
 }
