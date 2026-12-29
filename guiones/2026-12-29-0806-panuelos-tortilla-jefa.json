@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "La jefa avisa: «Mañana traed PAÑUELOS»… y vacía su despacho 😢",
+  "group": "Contabilidad · 3ª planta 📊",
+  "theme": "cielo",
+  "members": [
+    {"name": "Montse", "color": "#7c3aed", "voz": "mujer"},
+    {"name": "Charo", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Iván", "color": "#0e9f6e", "voz": "chico"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Domingo, diez de la noche. La jefa escribe en el grupo del trabajo. Nadie duerme."},
+    {"who": "Montse", "text": "Mañana a las ocho, todos a la terraza. Traed pañuelos. Va a ser duro."},
+    {"who": "Iván", "text": "¿Pañuelos? ¿Cómo que duro?", "react": ["Charo"]},
+    {"who": "Charo", "text": "Esta tarde ha vaciado su despacho. Me lo ha dicho el de seguridad."},
+    {"who": "Iván", "mode": "deleted", "text": "Yo ya he actualizado el currículum. Por si acaso."},
+    {"who": "Charo", "text": "Y que ha bajado al coche con un cuchillo enorme. Llorando."},
+    {"who": "Iván", "mode": "shout", "text": "¡¡Que nos echa a todos y luego se va ella!!", "react": ["Charo", "Montse"]},
+    {"who": "narrador", "text": "Lunes, ocho de la mañana. En la terraza huele raro."},
+    {"who": "Charo", "text": "Está la jefa con delantal. Picando cebolla. Diez kilos."},
+    {"who": "Montse", "text": "Tortilla para cuarenta, por cerrar el año sin un error. Los pañuelos, por la cebolla."},
+    {"who": "Montse", "text": "Y quien la quiera sin cebolla, que deje la dimisión encima de la mesa."}
+  ],
+  "outro": "¿Tú la tortilla con o sin cebolla?"
+}
