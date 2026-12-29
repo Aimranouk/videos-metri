@@ -1,160 +1,148 @@
 {
- "title": "Tapan la rotonda con una LONA… y nadie sabe qué hay debajo 🕵️",
+ "title": "La panadera GRITA cada tarde: «¡Gregorio, o subes o te tiro!» 🍞",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "pepe",
-  "rosi",
-  "paco"
+  "paco",
+  "lola",
+  "mari"
  ],
  "set": "cable",
- "barrio": "la-rotonda",
+ "barrio": "tejados-pueblo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Hoy amanece la rotonda tapada con una lona gigante. Y nadie sabe por qué.",
+   "text": "Cada tarde, a las seis, sale un grito por la chimenea de la panadería.",
    "at": 0.35,
-   "dur": 4.245
-  },
-  {
-   "who": "pepe",
-   "mode": "whisper",
-   "text": "Rosi, he investigado. Anoche vino una grúa a las cuatro.",
-   "at": 5.125,
-   "dur": 3.255,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡UNA GRÚA!",
-    "over": "rosi"
-   },
-   "react": [
-    "rosi"
-   ]
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Y el de la grúa decía: cuidado, que es para el jueves.",
-   "at": 8.561,
-   "dur": 2.687,
-   "to": "paco",
-   "bubble": {
-    "text": "¿EL JUEVES?",
-    "over": "paco"
-   }
+   "dur": 3.726
   },
   {
    "who": "paco",
-   "mode": "normal",
-   "text": "El jueves inauguran algo. Seguro que es una estatua del alcalde.",
-   "at": 11.427,
-   "dur": 3.566,
-   "bubble": {
-    "text": "¡EL ALCALDE!",
-    "over": "paco"
-   },
-   "react": [
-    "pepe",
-    "rosi"
-   ]
-  },
-  {
-   "who": "pepe",
    "mode": "whisper",
-   "text": "Peor. Por debajo de la lona asoma una cola de piedra. ¡Con plumas!",
-   "at": 15.524,
-   "dur": 3.367,
-   "to": "paco",
+   "text": "Lola... la panadera Nieves le grita a un tal Gregorio.",
+   "at": 4.606,
+   "dur": 2.639,
+   "to": "lola",
    "bubble": {
-    "text": "¡PLUMAS!",
-    "over": "paco"
+    "text": "¿GREGORIO?",
+    "over": "lola"
    },
    "react": [
-    "rosi"
+    "lola"
    ]
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¿Plumas? Eso es un búho de piedra. Para espantarnos a todas.",
-   "at": 19.07,
-   "dur": 2.955,
-   "react": [
-    "paco"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "shout",
-   "text": "¡¡Nos echan de la rotonda a todas las palomas!!",
-   "at": 22.355,
-   "dur": 2.413,
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Mari, le dice: Gregorio, o subes o te tiro. Así, tal cual.",
+   "at": 7.774,
+   "dur": 3.078,
+   "to": "mari",
    "bubble": {
-    "text": "¡NOS ECHAN!",
-    "over": "pepe"
+    "text": "¡O SUBES!",
+    "over": "mari"
    },
    "react": [
-    "paco",
-    "rosi"
+    "mari"
    ]
   },
   {
-   "who": "narrador",
+   "who": "mari",
    "mode": "normal",
-   "text": "El jueves, a las doce en punto, cae la lona.",
-   "at": 24.949,
-   "dur": 2.405
-  },
-  {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "Es una paloma gris. Gordita. Con cara de no haber roto un plato.",
-   "at": 27.534,
-   "dur": 3.477,
-   "bubble": {
-    "text": "¡ES PACO!",
-    "over": "rosi"
-   },
-   "react": [
-    "pepe"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Ah, sí. El escultor me pagaba en migas. Posé tres meses.",
-   "at": 31.191,
-   "dur": 2.833,
-   "bubble": {
-    "text": "¡POSÓ!",
-    "over": "paco"
-   },
-   "react": [
-    "rosi",
-    "pepe"
-   ]
-  },
-  {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "¿Y por qué no nos lo contaste, sinvergüenza?",
-   "at": 34.204,
-   "dur": 2.382,
+   "text": "Y Gregorio nunca contesta. Ni una palabra. Muy sospechoso.",
+   "at": 11.033,
+   "dur": 3.045,
    "to": "paco"
   },
   {
    "who": "paco",
    "mode": "normal",
-   "text": "Porque ahora cobro un euro por foto. Y vosotros, a la cola.",
-   "at": 36.766,
-   "dur": 3.086
+   "text": "Y ayer le soltó: llevas tres días sin crecer, inútil.",
+   "at": 14.258,
+   "dur": 3.007,
+   "to": "mari",
+   "bubble": {
+    "text": "¡INÚTIL!",
+    "over": "mari"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y lo tiene metido en un cajón. Tapado con un trapo.",
+   "at": 17.444,
+   "dur": 2.748,
+   "to": "paco"
+  },
+  {
+   "who": "mari",
+   "mode": "shout",
+   "text": "¡¡Que la panadera tiene a un hombre ENCERRADO en un cajón!!",
+   "at": 20.522,
+   "dur": 2.444,
+   "bubble": {
+    "text": "¡ENCERRADO!",
+    "over": "mari"
+   },
+   "react": [
+    "paco",
+    "lola"
+   ]
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Las tres bajan a la ventana de la panadería. Muy despacio.",
+   "at": 23.147,
+   "dur": 3.221
+  },
+  {
+   "who": "lola",
+   "mode": "normal",
+   "text": "Es un cuenco con masa blanca. Pone Gregorio, con rotulador.",
+   "at": 26.548,
+   "dur": 3.141,
+   "to": "mari"
+  },
+  {
+   "who": "mari",
+   "mode": "normal",
+   "text": "Es la masa madre de su abuela. Y alguien le pica cada noche.",
+   "at": 29.869,
+   "dur": 2.993,
+   "to": "lola",
+   "bubble": {
+    "text": "¿QUIÉN?",
+    "over": "lola"
+   },
+   "react": [
+    "lola"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Vale, fui yo. Pero es que Gregorio está buenísimo.",
+   "at": 33.042,
+   "dur": 2.621,
+   "bubble": {
+    "text": "¡PACO!",
+    "over": "paco"
+   },
+   "react": [
+    "lola",
+    "mari"
+   ]
   }
  ],
  "outro": {
-  "text": "¿Tú le harías la foto a Paco?",
-  "at": 40.232
+  "text": "¿Tú le pondrías nombre a tu masa madre?",
+  "at": 36.043
  },
- "duration": 43.11
+ "duration": 39.52
 }
