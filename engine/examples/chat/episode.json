@@ -1,5 +1,5 @@
 {
- "title": "El presidente gana la RIFA de los vecinos… por TERCER año 🎟️",
+ "title": "La novia escribe «NO PUEDO» a 3 días de la boda… 💍",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,126 +10,126 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, once de la noche. Sale el número de la rifa. Y arde el grupo.",
+   "text": "Faltan tres días para la boda. La novia escribe en el grupo.",
    "at": 0.35,
-   "dur": 3.605
+   "dur": 3.328
   },
   {
-   "who": "Puri",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Ha tocado el cuarenta y siete. El de Don Ezequiel. Otra vez.",
-   "at": 4.685,
-   "dur": 3.508
+   "text": "Lo siento mucho, familia. No puedo. De verdad que no puedo.",
+   "at": 4.408,
+   "dur": 2.908
   },
   {
-   "who": "Rodrigo",
+   "who": "Merche",
    "mode": "normal",
-   "text": "¿Otra vez? ¡Son tres años seguidos con la cesta!",
-   "at": 8.924,
-   "dur": 2.539,
+   "text": "¿Cómo que no puedes? ¡Si ya está pagado el cordero!",
+   "at": 8.046,
+   "dur": 2.581,
    "react": [
-    "Eva"
+    "Toño"
    ]
   },
   {
-   "who": "Eva",
+   "who": "Toño",
    "mode": "normal",
-   "text": "Yo he visto el bombo. Todas las bolas están escritas con su letra.",
-   "at": 12.193,
-   "dur": 3.456
+   "text": "Dani dice que lleva una semana rarísima. Sale de casa a las seis.",
+   "at": 11.358,
+   "dur": 3.587
   },
   {
-   "who": "Rodrigo",
+   "who": "Merche",
+   "mode": "normal",
+   "text": "¡Y vuelve sudando! Me lo ha dicho la portera.",
+   "at": 15.675,
+   "dur": 2.283
+  },
+  {
+   "who": "Abuela Fuensanta",
    "mode": "deleted",
-   "text": "Yo ya sabía que ese jamón no era para nosotros.",
-   "at": 16.379,
-   "dur": 2.786
+   "text": "Yo en el sesenta y ocho hice lo mismo y aquí estoy.",
+   "at": 18.688,
+   "dur": 3.119
   },
   {
-   "who": "Puri",
+   "who": "Abuela Fuensanta",
    "mode": "normal",
-   "text": "Y mi vecina dice que se compró un coche con lo de la rifa.",
-   "at": 19.895,
-   "dur": 3.395
+   "text": "Eso es otro novio. Una abuela sabe esas cosas.",
+   "at": 22.536,
+   "dur": 2.903
   },
   {
-   "who": "Eva",
+   "who": "Toño",
    "mode": "shout",
-   "text": "¡¡Que la rifa de la asociación está AMAÑADA!!",
-   "at": 24.169,
-   "dur": 2.303,
+   "text": "¡¡Que la novia se escapa cada madrugada con OTRO!!",
+   "at": 26.32,
+   "dur": 2.438,
    "react": [
-    "Puri",
-    "Rodrigo"
+    "Merche",
+    "Abuela Fuensanta"
    ]
   },
   {
-   "who": "narrador",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Y entonces, escribe Don Ezequiel.",
-   "at": 26.653,
-   "dur": 1.98
-  },
-  {
-   "who": "Don Ezequiel",
-   "mode": "normal",
-   "text": "Las bolas son mías porque compro todos los números. Nadie más compra.",
-   "at": 29.362,
-   "dur": 4.187
-  },
-  {
-   "who": "Don Ezequiel",
-   "mode": "normal",
-   "text": "Así pago las fiestas. Y el jamón es de mi pueblo. Se llamaba Federico.",
-   "at": 34.28,
-   "dur": 4.162,
+   "text": "¡Que no puedo ABROCHARME EL VESTIDO! Salgo a correr para entrar.",
+   "at": 29.487,
+   "dur": 3.192,
    "react": [
-    "Puri",
-    "Eva"
+    "Merche",
+    "Toño"
    ]
   },
   {
-   "who": "Rodrigo",
+   "who": "Merche",
    "mode": "normal",
-   "text": "Vale... este año compro uno. ¿Cuánto cuesta?",
-   "at": 39.171,
-   "dur": 2.201
+   "text": "Ay, hija. ¿Y por qué corres a las seis de la mañana?",
+   "at": 33.409,
+   "dur": 2.532
   },
   {
-   "who": "Don Ezequiel",
+   "who": "Lucía",
    "mode": "normal",
-   "text": "Dos euros. Y con eso ya eres de la junta. Te toca montar el escenario.",
-   "at": 42.102,
-   "dur": 4.272
+   "text": "Porque a esa hora la abuela no me ve comprando churros.",
+   "at": 36.672,
+   "dur": 2.749
+  },
+  {
+   "who": "Abuela Fuensanta",
+   "mode": "normal",
+   "text": "Te vi el martes. Mañana me traes media docena o canto en la iglesia.",
+   "at": 40.15,
+   "dur": 4.14
   }
  ],
  "outro": {
-  "text": "¿Tú comprarías un número… sabiendo esto?",
-  "at": 46.754
+  "text": "¿Tú habrías pensado lo mismo que Toño?",
+  "at": 44.67
  },
- "duration": 50.11,
- "group": "Asociación Vecinos La Cañada 🎟️",
- "theme": "noche",
+ "duration": 48.07,
+ "group": "Boda Lucía y Dani 💍",
+ "theme": "chicle",
  "members": [
   {
-   "name": "Puri",
-   "color": "#e0457a",
-   "voz": "abuela"
+   "name": "Lucía",
+   "color": "#d6336c",
+   "voz": "chica"
   },
   {
-   "name": "Rodrigo",
-   "color": "#2d7be0",
-   "voz": "chico"
-  },
-  {
-   "name": "Eva",
-   "color": "#d97706",
+   "name": "Merche",
+   "color": "#7048e8",
    "voz": "mujer"
   },
   {
-   "name": "Don Ezequiel",
-   "color": "#0e9f6e",
-   "voz": "abuelo"
+   "name": "Toño",
+   "color": "#1c7ed6",
+   "voz": "chico"
+  },
+  {
+   "name": "Abuela Fuensanta",
+   "color": "#e8590c",
+   "voz": "abuela"
   }
  ]
 }
