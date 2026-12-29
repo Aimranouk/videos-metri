@@ -1,5 +1,5 @@
 {
- "title": "Lorenzo para CADA mañana en la gasolinera… y no echa gasolina ⛽",
+ "title": "El profe y la de inglés se FUGAN el viernes… dice el niño 🎭",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,109 +10,117 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Siete y cuarto. Coche compartido al polígono. Y Lorenzo vuelve a parar en la misma gasolinera.",
+   "text": "Diez de la noche. Un niño suelta una frase en la cena. Media hora después, lo sabe todo el cole.",
    "at": 0.35,
-   "dur": 5.12
+   "dur": 5.205
   },
   {
-   "who": "Begoña",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Dos semanas parando aquí. Y el depósito está lleno, ¿eh?",
-   "at": 6.2,
-   "dur": 3.028
+   "text": "Dice mi Hugo que Don Julián y la de inglés se dan besos en clase.",
+   "at": 6.285,
+   "dur": 3.371
   },
   {
-   "who": "Adrián",
+   "who": "Gonzalo",
    "mode": "normal",
-   "text": "Entra cinco minutos, sale sonriendo… y sin comprar nada.",
-   "at": 9.958,
-   "dur": 3.037,
+   "text": "¿En clase? ¿Delante de los críos?",
+   "at": 10.386,
+   "dur": 1.828,
    "react": [
-    "Begoña"
+    "Rocío"
    ]
   },
   {
-   "who": "Begoña",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "He mirado por el cristal. Habla con la cajera. Muy de cerca.",
-   "at": 13.725,
-   "dur": 3.093
+   "text": "Mi nieta dice que ensayan todos los días. Y que ella se asoma a un balcón.",
+   "at": 12.944,
+   "dur": 4.388
   },
   {
-   "who": "Adrián",
+   "who": "Gonzalo",
+   "mode": "normal",
+   "text": "¿Ensayan el qué? ¿La fuga?",
+   "at": 18.062,
+   "dur": 1.472
+  },
+  {
+   "who": "Rocío",
    "mode": "deleted",
-   "text": "Hoy le ha dado algo en papel de plata. Un bocata de tortilla, fijo.",
-   "at": 17.548,
-   "dur": 3.513
+   "text": "Yo los vi en el bazar comprando una espada. Una espada, ¿eh?",
+   "at": 20.264,
+   "dur": 3.198
   },
   {
-   "who": "Begoña",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "Y la cajera lleva el mismo llavero que él. Un pinito pequeño.",
-   "at": 21.791,
-   "dur": 3.328
+   "text": "Y Don Julián lleva mallas debajo del pantalón. Lo juro por mis nietos.",
+   "at": 24.191,
+   "dur": 4.25
   },
   {
-   "who": "Adrián",
+   "who": "Gonzalo",
    "mode": "shout",
-   "text": "¡¡Lorenzo tiene una doble vida en la gasolinera!!",
-   "at": 25.999,
-   "dur": 2.312,
+   "text": "¡¡Que se fugan juntos el viernes!! ¡Mi hija lo ha oído!",
+   "at": 29.322,
+   "dur": 2.837,
    "react": [
-    "Begoña"
+    "Rocío",
+    "Amparo"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Lorenzo, que también está en el grupo, empieza a escribir.",
-   "at": 28.491,
-   "dur": 3.581
+   "text": "Entonces llega la circular del colegio.",
+   "at": 32.339,
+   "dur": 2.368
   },
   {
-   "who": "Lorenzo",
+   "who": "Amparo",
    "mode": "normal",
-   "text": "La cajera es mi exmujer. Y lo del papel de plata es abono.",
-   "at": 32.802,
-   "dur": 3.342
+   "text": "Viernes, función del cole: Romeo y Julieta. Actúan profes y alumnos.",
+   "at": 35.437,
+   "dur": 4.117
   },
   {
-   "who": "Lorenzo",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Tenemos la custodia compartida de un bonsái. Semanas alternas.",
-   "at": 36.874,
-   "dur": 3.797
+   "text": "Romeo, Don Julián. Julieta, la de inglés. Y el balcón… es mi Hugo.",
+   "at": 40.284,
+   "dur": 3.456
   },
   {
-   "who": "Lorenzo",
+   "who": "Rocío",
    "mode": "normal",
-   "text": "Y hoy me toca a mí. Begoña, el bonsái va delante. Tú detrás.",
-   "at": 41.401,
-   "dur": 3.349
+   "text": "Lleva tres semanas ensayando de pie, quieto y con una maceta en la cabeza.",
+   "at": 44.47,
+   "dur": 3.882
   }
  ],
  "outro": {
-  "text": "¿Tú le cederías el asiento al bonsái?",
-  "at": 45.131
+  "text": "¿Qué papel te tocaba a ti en las funciones del cole?",
+  "at": 48.732
  },
- "duration": 48.53,
- "group": "Coche Compartido Polígono Sur 🚗",
- "theme": "cielo",
+ "duration": 52.71,
+ "group": "Padres 4ºB Cole Los Almendros 🎒",
+ "theme": "noche",
  "members": [
   {
-   "name": "Begoña",
-   "color": "#b4235a",
+   "name": "Rocío",
+   "color": "#c026d3",
    "voz": "mujer"
   },
   {
-   "name": "Adrián",
-   "color": "#2563eb",
-   "voz": "chico"
+   "name": "Gonzalo",
+   "color": "#ea580c",
+   "voz": "hombre"
   },
   {
-   "name": "Lorenzo",
-   "color": "#15803d",
-   "voz": "hombre"
+   "name": "Amparo",
+   "color": "#0891b2",
+   "voz": "abuela"
   }
  ]
 }
