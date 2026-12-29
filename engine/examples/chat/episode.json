@@ -1,5 +1,5 @@
 {
- "title": "La jefa avisa: «Mañana traed PAÑUELOS»… y vacía su despacho 😢",
+ "title": "El presidente gana la RIFA de los vecinos… por TERCER año 🎟️",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,110 +10,126 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Domingo, diez de la noche. La jefa escribe en el grupo del trabajo. Nadie duerme.",
+   "text": "Lunes, once de la noche. Sale el número de la rifa. Y arde el grupo.",
    "at": 0.35,
-   "dur": 4.267
+   "dur": 3.605
   },
   {
-   "who": "Montse",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Mañana a las ocho, todos a la terraza. Traed pañuelos. Va a ser duro.",
-   "at": 5.347,
-   "dur": 3.819
+   "text": "Ha tocado el cuarenta y siete. El de Don Ezequiel. Otra vez.",
+   "at": 4.685,
+   "dur": 3.508
   },
   {
-   "who": "Iván",
+   "who": "Rodrigo",
    "mode": "normal",
-   "text": "¿Pañuelos? ¿Cómo que duro?",
-   "at": 9.895,
-   "dur": 1.418,
+   "text": "¿Otra vez? ¡Son tres años seguidos con la cesta!",
+   "at": 8.924,
+   "dur": 2.539,
    "react": [
-    "Charo"
+    "Eva"
    ]
   },
   {
-   "who": "Charo",
+   "who": "Eva",
    "mode": "normal",
-   "text": "Esta tarde ha vaciado su despacho. Me lo ha dicho el de seguridad.",
-   "at": 12.043,
-   "dur": 3.848
+   "text": "Yo he visto el bombo. Todas las bolas están escritas con su letra.",
+   "at": 12.193,
+   "dur": 3.456
   },
   {
-   "who": "Iván",
+   "who": "Rodrigo",
    "mode": "deleted",
-   "text": "Yo ya he actualizado el currículum. Por si acaso.",
-   "at": 16.621,
-   "dur": 2.523
+   "text": "Yo ya sabía que ese jamón no era para nosotros.",
+   "at": 16.379,
+   "dur": 2.786
   },
   {
-   "who": "Charo",
+   "who": "Puri",
    "mode": "normal",
-   "text": "Y que ha bajado al coche con un cuchillo enorme. Llorando.",
-   "at": 19.874,
-   "dur": 3.251
+   "text": "Y mi vecina dice que se compró un coche con lo de la rifa.",
+   "at": 19.895,
+   "dur": 3.395
   },
   {
-   "who": "Iván",
+   "who": "Eva",
    "mode": "shout",
-   "text": "¡¡Que nos echa a todos y luego se va ella!!",
-   "at": 24.005,
-   "dur": 2.062,
+   "text": "¡¡Que la rifa de la asociación está AMAÑADA!!",
+   "at": 24.169,
+   "dur": 2.303,
    "react": [
-    "Charo",
-    "Montse"
+    "Puri",
+    "Rodrigo"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lunes, ocho de la mañana. En la terraza huele raro.",
-   "at": 26.247,
-   "dur": 2.77
+   "text": "Y entonces, escribe Don Ezequiel.",
+   "at": 26.653,
+   "dur": 1.98
   },
   {
-   "who": "Charo",
+   "who": "Don Ezequiel",
    "mode": "normal",
-   "text": "Está la jefa con delantal. Picando cebolla. Diez kilos.",
-   "at": 29.747,
-   "dur": 3.458
+   "text": "Las bolas son mías porque compro todos los números. Nadie más compra.",
+   "at": 29.362,
+   "dur": 4.187
   },
   {
-   "who": "Montse",
+   "who": "Don Ezequiel",
    "mode": "normal",
-   "text": "Tortilla para cuarenta, por cerrar el año sin un error. Los pañuelos, por la cebolla.",
-   "at": 33.935,
-   "dur": 4.523
+   "text": "Así pago las fiestas. Y el jamón es de mi pueblo. Se llamaba Federico.",
+   "at": 34.28,
+   "dur": 4.162,
+   "react": [
+    "Puri",
+    "Eva"
+   ]
   },
   {
-   "who": "Montse",
+   "who": "Rodrigo",
    "mode": "normal",
-   "text": "Y quien la quiera sin cebolla, que deje la dimisión encima de la mesa.",
-   "at": 39.187,
-   "dur": 3.604
+   "text": "Vale... este año compro uno. ¿Cuánto cuesta?",
+   "at": 39.171,
+   "dur": 2.201
+  },
+  {
+   "who": "Don Ezequiel",
+   "mode": "normal",
+   "text": "Dos euros. Y con eso ya eres de la junta. Te toca montar el escenario.",
+   "at": 42.102,
+   "dur": 4.272
   }
  ],
  "outro": {
-  "text": "¿Tú la tortilla con o sin cebolla?",
-  "at": 43.171
+  "text": "¿Tú comprarías un número… sabiendo esto?",
+  "at": 46.754
  },
- "duration": 46.27,
- "group": "Contabilidad · 3ª planta 📊",
- "theme": "cielo",
+ "duration": 50.11,
+ "group": "Asociación Vecinos La Cañada 🎟️",
+ "theme": "noche",
  "members": [
   {
-   "name": "Montse",
-   "color": "#7c3aed",
-   "voz": "mujer"
-  },
-  {
-   "name": "Charo",
+   "name": "Puri",
    "color": "#e0457a",
    "voz": "abuela"
   },
   {
-   "name": "Iván",
-   "color": "#0e9f6e",
+   "name": "Rodrigo",
+   "color": "#2d7be0",
    "voz": "chico"
+  },
+  {
+   "name": "Eva",
+   "color": "#d97706",
+   "voz": "mujer"
+  },
+  {
+   "name": "Don Ezequiel",
+   "color": "#0e9f6e",
+   "voz": "abuelo"
   }
  ]
 }
