@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Tapan la rotonda con una LONA… y nadie sabe qué hay debajo 🕵️",
+  "mood": "manana",
+  "barrio": "la-rotonda",
+  "cast": ["pepe", "rosi", "paco"],
+  "lines": [
+    {"who": "narrador", "text": "Hoy amanece la rotonda tapada con una lona gigante. Y nadie sabe por qué."},
+    {"who": "pepe", "to": "rosi", "mode": "whisper", "text": "Rosi, he investigado. Anoche vino una grúa a las cuatro.", "bubble": "¡UNA GRÚA!", "react": ["rosi"]},
+    {"who": "rosi", "to": "paco", "text": "Y el de la grúa decía: cuidado, que es para el jueves.", "bubble": "¿EL JUEVES?"},
+    {"who": "paco", "text": "El jueves inauguran algo. Seguro que es una estatua del alcalde.", "bubble": "¡EL ALCALDE!", "react": ["pepe", "rosi"]},
+    {"who": "pepe", "to": "paco", "mode": "whisper", "text": "Peor. Por debajo de la lona asoma una cola de piedra. ¡Con plumas!", "bubble": "¡PLUMAS!", "react": ["rosi"]},
+    {"who": "rosi", "text": "¿Plumas? Eso es un búho de piedra. Para espantarnos a todas.", "react": ["paco"]},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Nos echan de la rotonda a todas las palomas!!", "bubble": "¡NOS ECHAN!", "react": ["paco", "rosi"]},
+    {"who": "narrador", "text": "El jueves, a las doce en punto, cae la lona."},
+    {"who": "rosi", "text": "Es una paloma gris. Gordita. Con cara de no haber roto un plato.", "bubble": "¡ES PACO!", "react": ["pepe"]},
+    {"who": "paco", "text": "Ah, sí. El escultor me pagaba en migas. Posé tres meses.", "bubble": "¡POSÓ!", "react": ["rosi", "pepe"]},
+    {"who": "pepe", "to": "paco", "text": "¿Y por qué no nos lo contaste, sinvergüenza?"},
+    {"who": "paco", "text": "Porque ahora cobro un euro por foto. Y vosotros, a la cola."}
+  ],
+  "outro": "¿Tú le harías la foto a Paco?"
+}
