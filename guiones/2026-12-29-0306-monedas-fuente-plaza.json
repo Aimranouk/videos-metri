@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Las monedas de la fuente DESAPARECEN cada noche… 🪙",
+  "mood": "atardecer",
+  "barrio": "plaza-mayor",
+  "cast": ["pepe", "carmen", "lola"],
+  "lines": [
+    {"who": "narrador", "text": "Cada noche alguien vacía la fuente de la plaza. No deja ni una moneda."},
+    {"who": "pepe", "to": "carmen", "mode": "whisper", "text": "Carmen... esta mañana no quedaba ni un céntimo. Ni los deseos.", "bubble": "¡NI UNO!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "Lola, dicen que es el del quiosco. Que de repente estrena moto.", "bubble": "¡MOTO!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "text": "¿Moto? Yo he oído que es una banda. Con imanes y cañas de pescar.", "bubble": "¡UNA BANDA!"},
+    {"who": "pepe", "text": "Anoche vi una sombra pequeñita. Saltaba del agua al campanario."},
+    {"who": "carmen", "to": "pepe", "text": "¿Pequeñita y que salta? Eso es un mono entrenado. Como en las pelis.", "bubble": "¡UN MONO!"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que una banda de monos está robando los deseos de la plaza!!", "bubble": "¡MONOS!", "react": ["carmen", "lola"]},
+    {"who": "narrador", "text": "Y entonces Lola se pone más colorada que su lazo."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... no hay monos. Era yo. Estoy forrando el nido.", "bubble": "¡ERA ELLA!", "react": ["carmen", "pepe"]},
+    {"who": "narrador", "text": "Tiene un nido en el campanario que brilla más que un escaparate de joyería."},
+    {"who": "lola", "text": "¿Los deseos? Me los he pedido yo todos. El primero, que no os enterarais.", "bubble": "¡PILLADA!", "react": ["pepe", "carmen"]}
+  ],
+  "outro": "¿Y tú qué le pedirías a la fuente?"
+}
