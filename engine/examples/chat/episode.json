@@ -1,5 +1,5 @@
 {
- "title": "La novia escribe «NO PUEDO» a 3 días de la boda… 💍",
+ "title": "La calabaza de Celes CRECE un palmo cada noche… a 2 días del concurso 🎃",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,126 +10,120 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan tres días para la boda. La novia escribe en el grupo.",
+   "text": "Faltan dos días para el concurso de calabazas. Y alguien hace trampa.",
    "at": 0.35,
-   "dur": 3.328
+   "dur": 3.904
   },
   {
-   "who": "Lucía",
+   "who": "Marisol",
    "mode": "normal",
-   "text": "Lo siento mucho, familia. No puedo. De verdad que no puedo.",
-   "at": 4.408,
-   "dur": 2.908
-  },
-  {
-   "who": "Merche",
-   "mode": "normal",
-   "text": "¿Cómo que no puedes? ¡Si ya está pagado el cordero!",
-   "at": 8.046,
-   "dur": 2.581,
+   "text": "¿Habéis visto la calabaza de Celes? Ayer era un balón. Hoy es una lavadora.",
+   "at": 4.984,
+   "dur": 3.707,
    "react": [
-    "Toño"
+    "Unai"
    ]
   },
   {
-   "who": "Toño",
+   "who": "Unai",
    "mode": "normal",
-   "text": "Dani dice que lleva una semana rarísima. Sale de casa a las seis.",
-   "at": 11.358,
-   "dur": 3.587
+   "text": "Eso es abono raro. Del que brilla por la noche.",
+   "at": 9.421,
+   "dur": 2.587
   },
   {
-   "who": "Merche",
+   "who": "Marisol",
    "mode": "normal",
-   "text": "¡Y vuelve sudando! Me lo ha dicho la portera.",
-   "at": 15.675,
-   "dur": 2.283
+   "text": "Yo la he visto entrar a las tres de la mañana. Con una carretilla.",
+   "at": 12.738,
+   "dur": 3.307
   },
   {
-   "who": "Abuela Fuensanta",
+   "who": "Celes",
+   "mode": "normal",
+   "text": "Yo a las tres estoy durmiendo, guapa. Con la dentadura en el vaso.",
+   "at": 16.774,
+   "dur": 3.869
+  },
+  {
+   "who": "Unai",
    "mode": "deleted",
-   "text": "Yo en el sesenta y ocho hice lo mismo y aquí estoy.",
-   "at": 18.688,
-   "dur": 3.119
+   "text": "Seguro que la compra en el súper y le pega las hojas.",
+   "at": 21.374,
+   "dur": 2.591
   },
   {
-   "who": "Abuela Fuensanta",
-   "mode": "normal",
-   "text": "Eso es otro novio. Una abuela sabe esas cosas.",
-   "at": 22.536,
-   "dur": 2.903
-  },
-  {
-   "who": "Toño",
+   "who": "Marisol",
    "mode": "shout",
-   "text": "¡¡Que la novia se escapa cada madrugada con OTRO!!",
-   "at": 26.32,
-   "dur": 2.438,
+   "text": "¡¡Que alguien CAMBIA la calabaza de Celes cada noche!!",
+   "at": 24.845,
+   "dur": 2.773,
    "react": [
-    "Merche",
-    "Abuela Fuensanta"
+    "Celes",
+    "Unai"
    ]
   },
   {
-   "who": "Lucía",
+   "who": "Don Jacinto",
    "mode": "normal",
-   "text": "¡Que no puedo ABROCHARME EL VESTIDO! Salgo a correr para entrar.",
-   "at": 29.487,
-   "dur": 3.192,
+   "text": "Bueno, bueno. Calma. Que soy el juez y esto me compromete.",
+   "at": 28.348,
+   "dur": 3.439
+  },
+  {
+   "who": "Don Jacinto",
+   "mode": "normal",
+   "text": "La carretilla era mía. Le pongo una calabaza más gorda cada noche.",
+   "at": 32.517,
+   "dur": 4.25,
    "react": [
-    "Merche",
-    "Toño"
+    "Marisol",
+    "Celes",
+    "Unai"
    ]
   },
   {
-   "who": "Merche",
+   "who": "Celes",
    "mode": "normal",
-   "text": "Ay, hija. ¿Y por qué corres a las seis de la mañana?",
-   "at": 33.409,
-   "dur": 2.532
+   "text": "¿Y se puede saber por qué, Jacinto?",
+   "at": 37.497,
+   "dur": 2.048
   },
   {
-   "who": "Lucía",
+   "who": "Don Jacinto",
    "mode": "normal",
-   "text": "Porque a esa hora la abuela no me ve comprando churros.",
-   "at": 36.672,
-   "dur": 2.749
-  },
-  {
-   "who": "Abuela Fuensanta",
-   "mode": "normal",
-   "text": "Te vi el martes. Mañana me traes media docena o canto en la iglesia.",
-   "at": 40.15,
-   "dur": 4.14
+   "text": "Porque si ganas, prometiste invitar a crema de calabaza. Y yo tengo hambre.",
+   "at": 40.275,
+   "dur": 4.554
   }
  ],
  "outro": {
-  "text": "¿Tú habrías pensado lo mismo que Toño?",
-  "at": 44.67
+  "text": "¿Le quitarías el premio a Celes o te comerías la crema?",
+  "at": 45.209
  },
- "duration": 48.07,
- "group": "Boda Lucía y Dani 💍",
- "theme": "chicle",
+ "duration": 49.48,
+ "group": "Huertos La Vega · Parcelas 🎃",
+ "theme": "menta",
  "members": [
   {
-   "name": "Lucía",
-   "color": "#d6336c",
-   "voz": "chica"
-  },
-  {
-   "name": "Merche",
-   "color": "#7048e8",
+   "name": "Marisol",
+   "color": "#2f9e44",
    "voz": "mujer"
   },
   {
-   "name": "Toño",
-   "color": "#1c7ed6",
+   "name": "Unai",
+   "color": "#1971c2",
    "voz": "chico"
   },
   {
-   "name": "Abuela Fuensanta",
-   "color": "#e8590c",
+   "name": "Celes",
+   "color": "#c2255c",
    "voz": "abuela"
+  },
+  {
+   "name": "Don Jacinto",
+   "color": "#e8590c",
+   "voz": "abuelo"
   }
  ]
 }
