@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "Aparecen LETRAS de pan en la alameda… cada noche 🥖",
+  "mood": "noche",
+  "barrio": "la-alameda",
+  "cast": ["paco", "mari", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana aparecen letras de pan en la alameda. Nadie sabe quién las pone."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... hoy había una ene. Y una o. Enormes.", "bubble": "¡LETRAS!", "react": ["mari"]},
+    {"who": "mari", "to": "toni", "text": "Toni, eso es un mensaje secreto. Para alguien del pueblo.", "bubble": "¡SECRETO!"},
+    {"who": "toni", "text": "Esta noche montamos guardia. Gafas puestas. Modo detective.", "bubble": "¡GUARDIA!"},
+    {"who": "narrador", "text": "Tres de la madrugada. Unos pasos. Una bolsa de pan. Y una linterna."},
+    {"who": "paco", "to": "toni", "mode": "whisper", "text": "Lleva gabardina. Y mira el reloj cada dos minutos.", "bubble": "¡SOSPECHOSO!", "react": ["toni"]},
+    {"who": "mari", "text": "Gabardina, pan y de madrugada... eso son claves. Es un espía.", "bubble": "¡ESPÍA!"},
+    {"who": "toni", "mode": "shout", "text": "¡¡Que hay un espía mandando mensajes en clave por la alameda!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "El hombre se quita la capucha. Es don Casimiro, el panadero."},
+    {"who": "mari", "text": "Lleva tres semanas intentando escribir un cartel. Con miga de pan.", "bubble": "¡UN CARTEL!"},
+    {"who": "paco", "text": "Pone: no den de comer a las palomas. Y cada mañana nos lo comemos.", "bubble": "¡OPS!", "react": ["mari", "toni"]},
+    {"who": "toni", "text": "Tres semanas y solo le queda el no. Y porque estábamos llenos."}
+  ],
+  "outro": "¿Le dejarías terminar el cartel?"
+}
