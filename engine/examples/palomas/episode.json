@@ -1,143 +1,160 @@
 {
- "title": "La vecina del balcón se FUGA el jueves… con un tal Ramón 🧳",
+ "title": "Tapan la rotonda con una LONA… y nadie sabe qué hay debajo 🕵️",
  "subtitle": null,
- "mood": "noche",
+ "mood": "manana",
  "handle": null,
  "cast": [
-  "lola",
-  "carmen",
-  "toni"
+  "pepe",
+  "rosi",
+  "paco"
  ],
  "set": "cable",
- "barrio": "casco-antiguo",
+ "barrio": "la-rotonda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lola lleva un mes guardando un secreto. Esta noche ya no puede más.",
+   "text": "Hoy amanece la rotonda tapada con una lona gigante. Y nadie sabe por qué.",
    "at": 0.35,
-   "dur": 3.882
+   "dur": 4.245
   },
   {
-   "who": "lola",
+   "who": "pepe",
    "mode": "whisper",
-   "text": "Carmen... tengo que confesarte algo. Leo el diario de doña Remedios.",
-   "at": 4.762,
-   "dur": 3.451,
-   "to": "carmen",
+   "text": "Rosi, he investigado. Anoche vino una grúa a las cuatro.",
+   "at": 5.125,
+   "dur": 3.255,
+   "to": "rosi",
    "bubble": {
-    "text": "¡CONFIESA!",
-    "over": "carmen"
+    "text": "¡UNA GRÚA!",
+    "over": "rosi"
    },
    "react": [
-    "carmen"
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "¿El que deja en el balcón, junto al geranio? ¿Y qué pone?",
-   "at": 8.392,
-   "dur": 2.929,
-   "to": "lola"
+   "text": "Y el de la grúa decía: cuidado, que es para el jueves.",
+   "at": 8.561,
+   "dur": 2.687,
+   "to": "paco",
+   "bubble": {
+    "text": "¿EL JUEVES?",
+    "over": "paco"
+   }
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Pone que el jueves se fuga. Con un tal Ramón.",
-   "at": 11.851,
-   "dur": 2.249,
-   "to": "carmen",
+   "who": "paco",
+   "mode": "normal",
+   "text": "El jueves inauguran algo. Seguro que es una estatua del alcalde.",
+   "at": 11.427,
+   "dur": 3.566,
    "bubble": {
-    "text": "¡SE FUGA!",
-    "over": "carmen"
+    "text": "¡EL ALCALDE!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "toni"
+    "pepe",
+    "rosi"
    ]
   },
   {
-   "who": "toni",
-   "mode": "normal",
-   "text": "¿Ramón? ¿Y qué más dice de ese Ramón?",
-   "at": 14.28,
-   "dur": 1.958,
-   "to": "lola"
+   "who": "pepe",
+   "mode": "whisper",
+   "text": "Peor. Por debajo de la lona asoma una cola de piedra. ¡Con plumas!",
+   "at": 15.524,
+   "dur": 3.367,
+   "to": "paco",
+   "bubble": {
+    "text": "¡PLUMAS!",
+    "over": "paco"
+   },
+   "react": [
+    "rosi"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Que es guapísimo, que viste de blanco y que la visita cada noche.",
-   "at": 16.418,
-   "dur": 3.53,
-   "to": "toni"
+   "text": "¿Plumas? Eso es un búho de piedra. Para espantarnos a todas.",
+   "at": 19.07,
+   "dur": 2.955,
+   "react": [
+    "paco"
+   ]
   },
   {
-   "who": "lola",
-   "mode": "normal",
-   "text": "Y que ya tiene la maleta hecha. Y una jaula. Muy rara.",
-   "at": 20.127,
-   "dur": 2.786,
-   "to": "toni"
-  },
-  {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "shout",
-   "text": "¡¡Que doña Remedios se fuga el jueves con un hombre vestido de blanco!!",
-   "at": 23.243,
-   "dur": 3.551,
+   "text": "¡¡Nos echan de la rotonda a todas las palomas!!",
+   "at": 22.355,
+   "dur": 2.413,
    "bubble": {
-    "text": "¡ESCÁNDALO!",
-    "over": "carmen"
+    "text": "¡NOS ECHAN!",
+    "over": "pepe"
    },
    "react": [
-    "lola",
-    "toni"
+    "paco",
+    "rosi"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Toni se quita las gafas de sol. Muy despacio.",
-   "at": 26.974,
-   "dur": 2.557
+   "text": "El jueves, a las doce en punto, cae la lona.",
+   "at": 24.949,
+   "dur": 2.405
   },
   {
-   "who": "toni",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Chicas... Ramón soy yo. Toni es mi nombre artístico.",
-   "at": 29.711,
-   "dur": 2.711,
-   "to": "carmen",
+   "text": "Es una paloma gris. Gordita. Con cara de no haber roto un plato.",
+   "at": 27.534,
+   "dur": 3.477,
    "bubble": {
-    "text": "¡¿TÚ?!",
-    "over": "carmen"
+    "text": "¡ES PACO!",
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "carmen"
+    "pepe"
    ]
   },
   {
-   "who": "toni",
+   "who": "paco",
    "mode": "normal",
-   "text": "Me lleva a su pueblo. Trigo, sol y cero chismosas.",
-   "at": 32.603,
-   "dur": 2.822
+   "text": "Ah, sí. El escultor me pagaba en migas. Posé tres meses.",
+   "at": 31.191,
+   "dur": 2.833,
+   "bubble": {
+    "text": "¡POSÓ!",
+    "over": "paco"
+   },
+   "react": [
+    "rosi",
+    "pepe"
+   ]
   },
   {
-   "who": "carmen",
+   "who": "pepe",
    "mode": "normal",
-   "text": "¿Cero chismosas? Ese pueblo no aguanta ni una semana. Lola, haz la maleta.",
-   "at": 35.604,
-   "dur": 4.362,
-   "to": "lola"
+   "text": "¿Y por qué no nos lo contaste, sinvergüenza?",
+   "at": 34.204,
+   "dur": 2.382,
+   "to": "paco"
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Porque ahora cobro un euro por foto. Y vosotros, a la cola.",
+   "at": 36.766,
+   "dur": 3.086
   }
  ],
  "outro": {
-  "text": "¿Tú te irías al pueblo con doña Remedios?",
-  "at": 40.346
+  "text": "¿Tú le harías la foto a Paco?",
+  "at": 40.232
  },
- "duration": 44.0
+ "duration": 43.11
 }
