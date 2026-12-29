@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "El portero sube al tejado CADA amanecer… con un cubo de pintura 🪣",
+  "mood": "manana",
+  "barrio": "los-tejados",
+  "cast": ["lola", "carmen", "pepe"],
+  "lines": [
+    {"who": "narrador", "text": "Lo que pasó en este tejado lo sabe ya media ciudad."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... el portero sube cada amanecer. Con pintura blanca.", "bubble": "¡PINTURA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "pepe", "mode": "whisper", "text": "Pepe, está pintando letras gigantes. Una hache, una o...", "bubble": "¡LETRAS!"},
+    {"who": "pepe", "to": "lola", "text": "Eso es un ese o ese. ¡Que pide socorro!", "bubble": "¡SOCORRO!", "react": ["lola"]},
+    {"who": "lola", "to": "carmen", "text": "Pues le tendrá secuestrado la presidenta. Que es muy suya.", "bubble": "¡SECUESTRO!"},
+    {"who": "carmen", "text": "Y le obliga a barrer el portal tres veces al día. Lo sé de buena tinta.", "bubble": "¡ESCLAVO!"},
+    {"who": "pepe", "mode": "shout", "text": "¡¡Que la presidenta tiene al portero secuestrado en el tejado!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "carmen"]},
+    {"who": "narrador", "text": "Esta mañana, por fin, terminó la última letra."},
+    {"who": "lola", "text": "Pone... hola mamá. Con un corazón.", "bubble": "¡HOLA MAMÁ!", "react": ["carmen", "pepe"]},
+    {"who": "carmen", "text": "Su madre vive en el pueblo. Y mira el tejado en el mapa por satélite.", "bubble": "¡SATÉLITE!"},
+    {"who": "pepe", "text": "Pobre. Esas fotos tardan dos años en cambiar. Lo leerá en el veintiocho."}
+  ],
+  "outro": "¿Tú qué le pintarías a tu madre en el tejado?"
+}
