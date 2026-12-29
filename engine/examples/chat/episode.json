@@ -1,5 +1,5 @@
 {
- "title": "La tía Maruja CONFIESA antes de las uvas: «30 años mintiendo» 🍇",
+ "title": "Lorenzo para CADA mañana en la gasolinera… y no echa gasolina ⛽",
  "subtitle": null,
  "mood": "atardecer",
  "handle": null,
@@ -10,116 +10,109 @@
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Faltan tres días para Nochevieja. Y la tía Maruja escribe esto en el grupo.",
+   "text": "Siete y cuarto. Coche compartido al polígono. Y Lorenzo vuelve a parar en la misma gasolinera.",
    "at": 0.35,
-   "dur": 4.203
+   "dur": 5.12
   },
   {
-   "who": "Tía Maruja",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Antes de las uvas tengo que confesaros algo. Llevo treinta años mintiendo.",
-   "at": 5.283,
-   "dur": 4.464
+   "text": "Dos semanas parando aquí. Y el depósito está lleno, ¿eh?",
+   "at": 6.2,
+   "dur": 3.028
   },
   {
-   "who": "Sandra",
+   "who": "Adrián",
    "mode": "normal",
-   "text": "¿Mintiendo en qué, tía? Me estás asustando.",
-   "at": 10.477,
-   "dur": 2.196,
+   "text": "Entra cinco minutos, sale sonriendo… y sin comprar nada.",
+   "at": 9.958,
+   "dur": 3.037,
    "react": [
-    "Javi"
+    "Begoña"
    ]
   },
   {
-   "who": "Tía Maruja",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Primero, el cordero. No es receta de la abuela. Lo compro hecho.",
-   "at": 13.403,
-   "dur": 3.569
+   "text": "He mirado por el cristal. Habla con la cajera. Muy de cerca.",
+   "at": 13.725,
+   "dur": 3.093
   },
   {
-   "who": "Sandra",
+   "who": "Adrián",
    "mode": "deleted",
-   "text": "Eso lo sabíamos todos. Venía con la etiqueta pegada.",
-   "at": 17.702,
-   "dur": 2.766
+   "text": "Hoy le ha dado algo en papel de plata. Un bocata de tortilla, fijo.",
+   "at": 17.548,
+   "dur": 3.513
   },
   {
-   "who": "Tía Maruja",
+   "who": "Begoña",
    "mode": "normal",
-   "text": "Pero lo gordo no es el cordero. Lo gordo es la medianoche.",
-   "at": 21.198,
-   "dur": 3.531
+   "text": "Y la cajera lleva el mismo llavero que él. Un pinito pequeño.",
+   "at": 21.791,
+   "dur": 3.328
   },
   {
-   "who": "Javi",
-   "mode": "normal",
-   "text": "¿Qué pasa con la medianoche? ¿Somos adoptados o algo?",
-   "at": 25.459,
-   "dur": 2.894
-  },
-  {
-   "who": "Sandra",
+   "who": "Adrián",
    "mode": "shout",
-   "text": "¡¡La tía nos lleva treinta años engañando en Nochevieja!!",
-   "at": 29.233,
-   "dur": 2.718,
+   "text": "¡¡Lorenzo tiene una doble vida en la gasolinera!!",
+   "at": 25.999,
+   "dur": 2.312,
    "react": [
-    "Javi"
+    "Begoña"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Entonces Maruja manda un audio. Solo se oye: ¡clonc! ¡clonc! ¡clonc!",
-   "at": 32.131,
-   "dur": 3.968
+   "text": "Entonces Lorenzo, que también está en el grupo, empieza a escribir.",
+   "at": 28.491,
+   "dur": 3.581
   },
   {
-   "who": "Tía Maruja",
+   "who": "Lorenzo",
    "mode": "normal",
-   "text": "Las campanadas las daba yo. Con una sartén. Desde la cocina.",
-   "at": 36.829,
-   "dur": 3.524
+   "text": "La cajera es mi exmujer. Y lo del papel de plata es abono.",
+   "at": 32.802,
+   "dur": 3.342
   },
   {
-   "who": "Tía Maruja",
+   "who": "Lorenzo",
    "mode": "normal",
-   "text": "El tío quitaba la tele. Y yo os daba tiempo para masticar.",
-   "at": 41.083,
-   "dur": 3.46
+   "text": "Tenemos la custodia compartida de un bonsái. Semanas alternas.",
+   "at": 36.874,
+   "dur": 3.797
   },
   {
-   "who": "Tía Maruja",
+   "who": "Lorenzo",
    "mode": "normal",
-   "text": "Así que este año, sartén nueva. Y el año empieza cuando yo diga.",
-   "at": 45.272,
-   "dur": 4.063
+   "text": "Y hoy me toca a mí. Begoña, el bonsái va delante. Tú detrás.",
+   "at": 41.401,
+   "dur": 3.349
   }
  ],
  "outro": {
-  "text": "¿Tú habrías notado lo de la sartén?",
-  "at": 49.715
+  "text": "¿Tú le cederías el asiento al bonsái?",
+  "at": 45.131
  },
- "duration": 52.97,
- "group": "Nochevieja Familia Ortuño 🍇",
- "theme": "chicle",
+ "duration": 48.53,
+ "group": "Coche Compartido Polígono Sur 🚗",
+ "theme": "cielo",
  "members": [
   {
-   "name": "Tía Maruja",
-   "color": "#c2410c",
-   "voz": "abuela"
+   "name": "Begoña",
+   "color": "#b4235a",
+   "voz": "mujer"
   },
   {
-   "name": "Sandra",
-   "color": "#2d7be0",
-   "voz": "chica"
-  },
-  {
-   "name": "Javi",
-   "color": "#1f8f6a",
+   "name": "Adrián",
+   "color": "#2563eb",
    "voz": "chico"
+  },
+  {
+   "name": "Lorenzo",
+   "color": "#15803d",
+   "voz": "hombre"
   }
  ]
 }
