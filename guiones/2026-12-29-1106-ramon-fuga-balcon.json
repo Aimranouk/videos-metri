@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "La vecina del balcón se FUGA el jueves… con un tal Ramón 🧳",
+  "mood": "noche",
+  "barrio": "casco-antiguo",
+  "cast": ["lola", "carmen", "toni"],
+  "lines": [
+    {"who": "narrador", "text": "Lola lleva un mes guardando un secreto. Esta noche ya no puede más."},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Carmen... tengo que confesarte algo. Leo el diario de doña Remedios.", "bubble": "¡CONFIESA!", "react": ["carmen"]},
+    {"who": "carmen", "to": "lola", "text": "¿El que deja en el balcón, junto al geranio? ¿Y qué pone?"},
+    {"who": "lola", "to": "carmen", "mode": "whisper", "text": "Pone que el jueves se fuga. Con un tal Ramón.", "bubble": "¡SE FUGA!", "react": ["carmen", "toni"]},
+    {"who": "toni", "to": "lola", "text": "¿Ramón? ¿Y qué más dice de ese Ramón?"},
+    {"who": "carmen", "to": "toni", "text": "Que es guapísimo, que viste de blanco y que la visita cada noche."},
+    {"who": "lola", "to": "toni", "text": "Y que ya tiene la maleta hecha. Y una jaula. Muy rara."},
+    {"who": "carmen", "mode": "shout", "text": "¡¡Que doña Remedios se fuga el jueves con un hombre vestido de blanco!!", "bubble": "¡ESCÁNDALO!", "react": ["lola", "toni"]},
+    {"who": "narrador", "text": "Toni se quita las gafas de sol. Muy despacio."},
+    {"who": "toni", "to": "carmen", "text": "Chicas... Ramón soy yo. Toni es mi nombre artístico.", "bubble": "¡¿TÚ?!", "react": ["lola", "carmen"]},
+    {"who": "toni", "text": "Me lleva a su pueblo. Trigo, sol y cero chismosas."},
+    {"who": "carmen", "to": "lola", "text": "¿Cero chismosas? Ese pueblo no aguanta ni una semana. Lola, haz la maleta."}
+  ],
+  "outro": "¿Tú te irías al pueblo con doña Remedios?"
+}
