@@ -1,147 +1,162 @@
 {
- "title": "El portero sube al tejado CADA amanecer… con un cubo de pintura 🪣",
+ "title": "El abuelo del parque habla CADA tarde… con una farola 💡",
  "subtitle": null,
- "mood": "manana",
+ "mood": "atardecer",
  "handle": null,
  "cast": [
-  "lola",
-  "carmen",
-  "pepe"
+  "paco",
+  "mari",
+  "rosi"
  ],
  "set": "cable",
- "barrio": "los-tejados",
+ "barrio": "el-parque",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Lo que pasó en este tejado lo sabe ya media ciudad.",
+   "text": "Nadie en el parque sabía lo del abuelo del banco… hasta esta tarde.",
    "at": 0.35,
-   "dur": 2.951
+   "dur": 3.432
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... el portero sube cada amanecer. Con pintura blanca.",
-   "at": 3.831,
-   "dur": 3.002,
-   "to": "carmen",
+   "text": "Mari... el abuelo Anselmo lleva tres tardes hablando con la farola.",
+   "at": 4.312,
+   "dur": 3.279,
+   "to": "mari",
    "bubble": {
-    "text": "¡PINTURA!",
-    "over": "carmen"
+    "text": "¡CON LA FAROLA!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "whisper",
-   "text": "Pepe, está pintando letras gigantes. Una hache, una o...",
-   "at": 7.363,
-   "dur": 3.389,
-   "to": "pepe",
+   "text": "Rosi, y le dice cosas bonitas. Le ha llamado lucero.",
+   "at": 8.12,
+   "dur": 2.738,
+   "to": "rosi",
    "bubble": {
-    "text": "¡LETRAS!",
-    "over": "pepe"
+    "text": "¡LUCERO!",
+    "over": "rosi"
    }
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Eso es un ese o ese. ¡Que pide socorro!",
-   "at": 10.932,
-   "dur": 2.267,
-   "to": "lola",
+   "text": "¡Y la farola se enciende justo cuando él llega! Eso es amor.",
+   "at": 11.039,
+   "dur": 3.042,
+   "to": "paco",
    "bubble": {
-    "text": "¡SOCORRO!",
-    "over": "lola"
+    "text": "¡AMOR!",
+    "over": "paco"
    },
    "react": [
-    "lola"
+    "paco"
    ]
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pues le tendrá secuestrado la presidenta. Que es muy suya.",
-   "at": 13.379,
-   "dur": 3.021,
-   "to": "carmen",
+   "text": "Pues hoy ha sacado un anillo. Lo he visto brillar.",
+   "at": 14.26,
+   "dur": 2.466,
+   "to": "mari",
    "bubble": {
-    "text": "¡SECUESTRO!",
-    "over": "carmen"
+    "text": "¡UN ANILLO!",
+    "over": "mari"
    }
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Y le obliga a barrer el portal tres veces al día. Lo sé de buena tinta.",
-   "at": 16.58,
-   "dur": 4.192,
+   "text": "¡Se le va a declarar delante de todo el parque!",
+   "at": 16.907,
+   "dur": 2.251,
    "bubble": {
-    "text": "¡ESCLAVO!",
-    "over": "carmen"
+    "text": "¡DECLARACIÓN!",
+    "over": "mari"
    }
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "shout",
-   "text": "¡¡Que la presidenta tiene al portero secuestrado en el tejado!!",
-   "at": 21.101,
-   "dur": 3.257,
+   "text": "¡¡Que el abuelo Anselmo se ha prometido con una farola!!",
+   "at": 19.488,
+   "dur": 2.622,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "pepe"
+    "over": "rosi"
    },
    "react": [
-    "lola",
-    "carmen"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Esta mañana, por fin, terminó la última letra.",
-   "at": 24.539,
-   "dur": 2.667
+   "text": "Y entonces, la farola contestó.",
+   "at": 22.289,
+   "dur": 1.941
   },
   {
-   "who": "lola",
+   "who": "paco",
    "mode": "normal",
-   "text": "Pone... hola mamá. Con un corazón.",
-   "at": 27.385,
-   "dur": 1.738,
+   "text": "Dice: gracias por su queja. Su banco se arreglará en dos mil treinta.",
+   "at": 24.411,
+   "dur": 3.646,
    "bubble": {
-    "text": "¡HOLA MAMÁ!",
-    "over": "lola"
+    "text": "¡UNA QUEJA!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "mari",
+    "rosi"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Su madre vive en el pueblo. Y mira el tejado en el mapa por satélite.",
-   "at": 29.303,
-   "dur": 3.91,
+   "text": "Es una farola inteligente, con micrófono. Y el anillo era su llavero.",
+   "at": 28.237,
+   "dur": 3.59,
    "bubble": {
-    "text": "¡SATÉLITE!",
-    "over": "carmen"
+    "text": "¡MICRÓFONO!",
+    "over": "mari"
    }
   },
   {
-   "who": "pepe",
+   "who": "rosi",
    "mode": "normal",
-   "text": "Pobre. Esas fotos tardan dos años en cambiar. Lo leerá en el veintiocho.",
-   "at": 33.393,
-   "dur": 4.084
+   "text": "Un momento... yo le he contado todos mis chismes a esa farola.",
+   "at": 32.007,
+   "dur": 3.118,
+   "bubble": {
+    "text": "¡TODOS!",
+    "over": "rosi"
+   },
+   "react": [
+    "paco",
+    "mari"
+   ]
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pues mañana los sabe el ayuntamiento entero. Y tu cuñada.",
+   "at": 35.305,
+   "dur": 2.986
   }
  ],
  "outro": {
-  "text": "¿Tú qué le pintarías a tu madre en el tejado?",
-  "at": 37.857
+  "text": "¿Qué le contarías tú a una farola con micrófono?",
+  "at": 38.671
  },
- "duration": 41.53
+ "duration": 42.45
 }
