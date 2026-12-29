@@ -1,0 +1,27 @@
+{
+  "format": "chat",
+  "title": "El presidente gana la RIFA de los vecinos… por TERCER año 🎟️",
+  "group": "Asociación Vecinos La Cañada 🎟️",
+  "theme": "noche",
+  "members": [
+    {"name": "Puri", "color": "#e0457a", "voz": "abuela"},
+    {"name": "Rodrigo", "color": "#2d7be0", "voz": "chico"},
+    {"name": "Eva", "color": "#d97706", "voz": "mujer"},
+    {"name": "Don Ezequiel", "color": "#0e9f6e", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Lunes, once de la noche. Sale el número de la rifa. Y arde el grupo."},
+    {"who": "Puri", "text": "Ha tocado el cuarenta y siete. El de Don Ezequiel. Otra vez."},
+    {"who": "Rodrigo", "text": "¿Otra vez? ¡Son tres años seguidos con la cesta!", "react": ["Eva"]},
+    {"who": "Eva", "text": "Yo he visto el bombo. Todas las bolas están escritas con su letra."},
+    {"who": "Rodrigo", "mode": "deleted", "text": "Yo ya sabía que ese jamón no era para nosotros."},
+    {"who": "Puri", "text": "Y mi vecina dice que se compró un coche con lo de la rifa."},
+    {"who": "Eva", "mode": "shout", "text": "¡¡Que la rifa de la asociación está AMAÑADA!!", "react": ["Puri", "Rodrigo"]},
+    {"who": "narrador", "text": "Y entonces, escribe Don Ezequiel."},
+    {"who": "Don Ezequiel", "text": "Las bolas son mías porque compro todos los números. Nadie más compra."},
+    {"who": "Don Ezequiel", "text": "Así pago las fiestas. Y el jamón es de mi pueblo. Se llamaba Federico.", "react": ["Puri", "Eva"]},
+    {"who": "Rodrigo", "text": "Vale... este año compro uno. ¿Cuánto cuesta?"},
+    {"who": "Don Ezequiel", "text": "Dos euros. Y con eso ya eres de la junta. Te toca montar el escenario."}
+  ],
+  "outro": "¿Tú comprarías un número… sabiendo esto?"
+}
