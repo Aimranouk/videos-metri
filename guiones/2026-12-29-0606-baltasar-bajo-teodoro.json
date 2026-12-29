@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El del bajo sale CADA noche con una maleta… y vuelve con purpurina ✨",
+  "group": "Escalera 2 · Calle Almendro 🔑",
+  "theme": "menta",
+  "members": [
+    {"name": "Fina", "color": "#db2777", "voz": "abuela"},
+    {"name": "Kevin", "color": "#2563eb", "voz": "chico"},
+    {"name": "Nuria", "color": "#16a34a", "voz": "mujer"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Once de la noche. Fina lleva una semana sin dormir. Por culpa del vecino del bajo."},
+    {"who": "Fina", "text": "Don Teodoro acaba de salir otra vez con la maleta. Séptima noche seguida."},
+    {"who": "Kevin", "text": "¿Y a qué hora vuelve?", "react": ["Nuria"]},
+    {"who": "Fina", "text": "A las dos. Lleno de purpurina. Y oliendo a caramelo."},
+    {"who": "Nuria", "text": "Mi marido lo vio en el polígono metiéndose en una nave. Con capa."},
+    {"who": "Kevin", "mode": "deleted", "text": "Esta noche lo sigo con el patinete. Modo detective."},
+    {"who": "Kevin", "text": "Nave cerrada. Se oyen tambores. Y un hombre gritando «¡más camellos!»."},
+    {"who": "Nuria", "mode": "shout", "text": "¡¡Que don Teodoro tiene una doble vida!! ¡Y con animales!", "react": ["Fina", "Kevin"]},
+    {"who": "narrador", "text": "Entonces la puerta de la nave se abre."},
+    {"who": "Kevin", "text": "Es don Teodoro. Pintado de dorado. Con corona. Encima de una carroza."},
+    {"who": "Kevin", "text": "Ensaya de Baltasar para la cabalgata. Y me ha visto. Me ha saludado."},
+    {"who": "Kevin", "text": "Fina, prepárate. Faltan dos camellos. Y te ha apuntado a ti."}
+  ],
+  "outro": "¿Tú habrías seguido a don Teodoro hasta la nave?"
+}
