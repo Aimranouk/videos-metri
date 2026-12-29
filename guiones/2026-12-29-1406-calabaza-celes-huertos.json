@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "La calabaza de Celes CRECE un palmo cada noche… a 2 días del concurso 🎃",
+  "group": "Huertos La Vega · Parcelas 🎃",
+  "theme": "menta",
+  "members": [
+    {"name": "Marisol", "color": "#2f9e44", "voz": "mujer"},
+    {"name": "Unai", "color": "#1971c2", "voz": "chico"},
+    {"name": "Celes", "color": "#c2255c", "voz": "abuela"},
+    {"name": "Don Jacinto", "color": "#e8590c", "voz": "abuelo"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Faltan dos días para el concurso de calabazas. Y alguien hace trampa."},
+    {"who": "Marisol", "text": "¿Habéis visto la calabaza de Celes? Ayer era un balón. Hoy es una lavadora.", "react": ["Unai"]},
+    {"who": "Unai", "text": "Eso es abono raro. Del que brilla por la noche."},
+    {"who": "Marisol", "text": "Yo la he visto entrar a las tres de la mañana. Con una carretilla."},
+    {"who": "Celes", "text": "Yo a las tres estoy durmiendo, guapa. Con la dentadura en el vaso."},
+    {"who": "Unai", "mode": "deleted", "text": "Seguro que la compra en el súper y le pega las hojas."},
+    {"who": "Marisol", "mode": "shout", "text": "¡¡Que alguien CAMBIA la calabaza de Celes cada noche!!", "react": ["Celes", "Unai"]},
+    {"who": "Don Jacinto", "text": "Bueno, bueno. Calma. Que soy el juez y esto me compromete."},
+    {"who": "Don Jacinto", "text": "La carretilla era mía. Le pongo una calabaza más gorda cada noche.", "react": ["Marisol", "Celes", "Unai"]},
+    {"who": "Celes", "text": "¿Y se puede saber por qué, Jacinto?"},
+    {"who": "Don Jacinto", "text": "Porque si ganas, prometiste invitar a crema de calabaza. Y yo tengo hambre."}
+  ],
+  "outro": "¿Le quitarías el premio a Celes o te comerías la crema?"
+}
