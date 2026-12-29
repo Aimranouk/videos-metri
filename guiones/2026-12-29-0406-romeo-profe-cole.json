@@ -1,0 +1,26 @@
+{
+  "format": "chat",
+  "title": "El profe y la de inglés se FUGAN el viernes… dice el niño 🎭",
+  "group": "Padres 4ºB Cole Los Almendros 🎒",
+  "theme": "noche",
+  "members": [
+    {"name": "Rocío", "color": "#c026d3", "voz": "mujer"},
+    {"name": "Gonzalo", "color": "#ea580c", "voz": "hombre"},
+    {"name": "Amparo", "color": "#0891b2", "voz": "abuela"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Diez de la noche. Un niño suelta una frase en la cena. Media hora después, lo sabe todo el cole."},
+    {"who": "Rocío", "text": "Dice mi Hugo que Don Julián y la de inglés se dan besos en clase."},
+    {"who": "Gonzalo", "text": "¿En clase? ¿Delante de los críos?", "react": ["Rocío"]},
+    {"who": "Amparo", "text": "Mi nieta dice que ensayan todos los días. Y que ella se asoma a un balcón."},
+    {"who": "Gonzalo", "text": "¿Ensayan el qué? ¿La fuga?"},
+    {"who": "Rocío", "mode": "deleted", "text": "Yo los vi en el bazar comprando una espada. Una espada, ¿eh?"},
+    {"who": "Amparo", "text": "Y Don Julián lleva mallas debajo del pantalón. Lo juro por mis nietos."},
+    {"who": "Gonzalo", "mode": "shout", "text": "¡¡Que se fugan juntos el viernes!! ¡Mi hija lo ha oído!", "react": ["Rocío", "Amparo"]},
+    {"who": "narrador", "text": "Entonces llega la circular del colegio."},
+    {"who": "Amparo", "text": "Viernes, función del cole: Romeo y Julieta. Actúan profes y alumnos."},
+    {"who": "Rocío", "text": "Romeo, Don Julián. Julieta, la de inglés. Y el balcón… es mi Hugo."},
+    {"who": "Rocío", "text": "Lleva tres semanas ensayando de pie, quieto y con una maceta en la cabeza."}
+  ],
+  "outro": "¿Qué papel te tocaba a ti en las funciones del cole?"
+}
