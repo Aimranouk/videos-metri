@@ -1,162 +1,143 @@
 {
- "title": "El abuelo del parque habla CADA tarde… con una farola 💡",
+ "title": "La vecina del balcón se FUGA el jueves… con un tal Ramón 🧳",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "paco",
-  "mari",
-  "rosi"
+  "lola",
+  "carmen",
+  "toni"
  ],
  "set": "cable",
- "barrio": "el-parque",
+ "barrio": "casco-antiguo",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Nadie en el parque sabía lo del abuelo del banco… hasta esta tarde.",
+   "text": "Lola lleva un mes guardando un secreto. Esta noche ya no puede más.",
    "at": 0.35,
-   "dur": 3.432
+   "dur": 3.882
   },
   {
-   "who": "paco",
+   "who": "lola",
    "mode": "whisper",
-   "text": "Mari... el abuelo Anselmo lleva tres tardes hablando con la farola.",
-   "at": 4.312,
-   "dur": 3.279,
-   "to": "mari",
+   "text": "Carmen... tengo que confesarte algo. Leo el diario de doña Remedios.",
+   "at": 4.762,
+   "dur": 3.451,
+   "to": "carmen",
    "bubble": {
-    "text": "¡CON LA FAROLA!",
-    "over": "mari"
+    "text": "¡CONFIESA!",
+    "over": "carmen"
    },
    "react": [
-    "mari"
+    "carmen"
    ]
   },
   {
-   "who": "mari",
-   "mode": "whisper",
-   "text": "Rosi, y le dice cosas bonitas. Le ha llamado lucero.",
-   "at": 8.12,
-   "dur": 2.738,
-   "to": "rosi",
-   "bubble": {
-    "text": "¡LUCERO!",
-    "over": "rosi"
-   }
+   "who": "carmen",
+   "mode": "normal",
+   "text": "¿El que deja en el balcón, junto al geranio? ¿Y qué pone?",
+   "at": 8.392,
+   "dur": 2.929,
+   "to": "lola"
   },
   {
-   "who": "rosi",
-   "mode": "normal",
-   "text": "¡Y la farola se enciende justo cuando él llega! Eso es amor.",
-   "at": 11.039,
-   "dur": 3.042,
-   "to": "paco",
+   "who": "lola",
+   "mode": "whisper",
+   "text": "Pone que el jueves se fuga. Con un tal Ramón.",
+   "at": 11.851,
+   "dur": 2.249,
+   "to": "carmen",
    "bubble": {
-    "text": "¡AMOR!",
-    "over": "paco"
+    "text": "¡SE FUGA!",
+    "over": "carmen"
    },
    "react": [
-    "paco"
+    "carmen",
+    "toni"
    ]
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Pues hoy ha sacado un anillo. Lo he visto brillar.",
-   "at": 14.26,
-   "dur": 2.466,
-   "to": "mari",
-   "bubble": {
-    "text": "¡UN ANILLO!",
-    "over": "mari"
-   }
+   "text": "¿Ramón? ¿Y qué más dice de ese Ramón?",
+   "at": 14.28,
+   "dur": 1.958,
+   "to": "lola"
   },
   {
-   "who": "mari",
+   "who": "carmen",
    "mode": "normal",
-   "text": "¡Se le va a declarar delante de todo el parque!",
-   "at": 16.907,
-   "dur": 2.251,
-   "bubble": {
-    "text": "¡DECLARACIÓN!",
-    "over": "mari"
-   }
+   "text": "Que es guapísimo, que viste de blanco y que la visita cada noche.",
+   "at": 16.418,
+   "dur": 3.53,
+   "to": "toni"
   },
   {
-   "who": "rosi",
+   "who": "lola",
+   "mode": "normal",
+   "text": "Y que ya tiene la maleta hecha. Y una jaula. Muy rara.",
+   "at": 20.127,
+   "dur": 2.786,
+   "to": "toni"
+  },
+  {
+   "who": "carmen",
    "mode": "shout",
-   "text": "¡¡Que el abuelo Anselmo se ha prometido con una farola!!",
-   "at": 19.488,
-   "dur": 2.622,
+   "text": "¡¡Que doña Remedios se fuga el jueves con un hombre vestido de blanco!!",
+   "at": 23.243,
+   "dur": 3.551,
    "bubble": {
     "text": "¡ESCÁNDALO!",
-    "over": "rosi"
+    "over": "carmen"
    },
    "react": [
-    "paco",
-    "mari"
+    "lola",
+    "toni"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces, la farola contestó.",
-   "at": 22.289,
-   "dur": 1.941
+   "text": "Toni se quita las gafas de sol. Muy despacio.",
+   "at": 26.974,
+   "dur": 2.557
   },
   {
-   "who": "paco",
+   "who": "toni",
    "mode": "normal",
-   "text": "Dice: gracias por su queja. Su banco se arreglará en dos mil treinta.",
-   "at": 24.411,
-   "dur": 3.646,
+   "text": "Chicas... Ramón soy yo. Toni es mi nombre artístico.",
+   "at": 29.711,
+   "dur": 2.711,
+   "to": "carmen",
    "bubble": {
-    "text": "¡UNA QUEJA!",
-    "over": "paco"
+    "text": "¡¿TÚ?!",
+    "over": "carmen"
    },
    "react": [
-    "mari",
-    "rosi"
+    "lola",
+    "carmen"
    ]
   },
   {
-   "who": "mari",
+   "who": "toni",
    "mode": "normal",
-   "text": "Es una farola inteligente, con micrófono. Y el anillo era su llavero.",
-   "at": 28.237,
-   "dur": 3.59,
-   "bubble": {
-    "text": "¡MICRÓFONO!",
-    "over": "mari"
-   }
+   "text": "Me lleva a su pueblo. Trigo, sol y cero chismosas.",
+   "at": 32.603,
+   "dur": 2.822
   },
   {
-   "who": "rosi",
+   "who": "carmen",
    "mode": "normal",
-   "text": "Un momento... yo le he contado todos mis chismes a esa farola.",
-   "at": 32.007,
-   "dur": 3.118,
-   "bubble": {
-    "text": "¡TODOS!",
-    "over": "rosi"
-   },
-   "react": [
-    "paco",
-    "mari"
-   ]
-  },
-  {
-   "who": "paco",
-   "mode": "normal",
-   "text": "Pues mañana los sabe el ayuntamiento entero. Y tu cuñada.",
-   "at": 35.305,
-   "dur": 2.986
+   "text": "¿Cero chismosas? Ese pueblo no aguanta ni una semana. Lola, haz la maleta.",
+   "at": 35.604,
+   "dur": 4.362,
+   "to": "lola"
   }
  ],
  "outro": {
-  "text": "¿Qué le contarías tú a una farola con micrófono?",
-  "at": 38.671
+  "text": "¿Tú te irías al pueblo con doña Remedios?",
+  "at": 40.346
  },
- "duration": 42.45
+ "duration": 44.0
 }
