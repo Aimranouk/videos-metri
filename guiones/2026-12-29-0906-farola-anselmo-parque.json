@@ -1,0 +1,22 @@
+{
+  "format": "palomas",
+  "title": "El abuelo del parque habla CADA tarde… con una farola 💡",
+  "mood": "atardecer",
+  "barrio": "el-parque",
+  "cast": ["paco", "mari", "rosi"],
+  "lines": [
+    {"who": "narrador", "text": "Nadie en el parque sabía lo del abuelo del banco… hasta esta tarde."},
+    {"who": "paco", "to": "mari", "mode": "whisper", "text": "Mari... el abuelo Anselmo lleva tres tardes hablando con la farola.", "bubble": "¡CON LA FAROLA!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "mode": "whisper", "text": "Rosi, y le dice cosas bonitas. Le ha llamado lucero.", "bubble": "¡LUCERO!"},
+    {"who": "rosi", "to": "paco", "text": "¡Y la farola se enciende justo cuando él llega! Eso es amor.", "bubble": "¡AMOR!", "react": ["paco"]},
+    {"who": "paco", "to": "mari", "text": "Pues hoy ha sacado un anillo. Lo he visto brillar.", "bubble": "¡UN ANILLO!"},
+    {"who": "mari", "text": "¡Se le va a declarar delante de todo el parque!", "bubble": "¡DECLARACIÓN!"},
+    {"who": "rosi", "mode": "shout", "text": "¡¡Que el abuelo Anselmo se ha prometido con una farola!!", "bubble": "¡ESCÁNDALO!", "react": ["paco", "mari"]},
+    {"who": "narrador", "text": "Y entonces, la farola contestó."},
+    {"who": "paco", "text": "Dice: gracias por su queja. Su banco se arreglará en dos mil treinta.", "bubble": "¡UNA QUEJA!", "react": ["mari", "rosi"]},
+    {"who": "mari", "text": "Es una farola inteligente, con micrófono. Y el anillo era su llavero.", "bubble": "¡MICRÓFONO!"},
+    {"who": "rosi", "text": "Un momento... yo le he contado todos mis chismes a esa farola.", "bubble": "¡TODOS!", "react": ["paco", "mari"]},
+    {"who": "paco", "text": "Pues mañana los sabe el ayuntamiento entero. Y tu cuñada."}
+  ],
+  "outro": "¿Qué le contarías tú a una farola con micrófono?"
+}
