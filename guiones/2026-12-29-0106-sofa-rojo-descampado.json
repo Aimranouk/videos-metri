@@ -1,0 +1,21 @@
+{
+  "format": "palomas",
+  "title": "Aparece un SOFÁ en el descampado… y cada día se MUEVE 🛋️",
+  "mood": "manana",
+  "barrio": "el-descampado",
+  "cast": ["paco", "rosi", "mari"],
+  "lines": [
+    {"who": "narrador", "text": "Cada mañana aparece un sofá rojo en el descampado. Y cada día está en otro sitio."},
+    {"who": "paco", "to": "rosi", "mode": "whisper", "text": "Rosi... el sofá ha vuelto. Hoy mira hacia la autovía.", "bubble": "¡HA VUELTO!", "react": ["rosi"]},
+    {"who": "rosi", "to": "mari", "text": "Mari, yo digo que alguien vive ahí. Un okupa con mucho estilo.", "bubble": "¡OKUPA!", "react": ["mari"]},
+    {"who": "mari", "to": "rosi", "text": "Que no, que es un programa de la tele. Hay cámaras escondidas en los cardos.", "bubble": "¡CÁMARAS!"},
+    {"who": "paco", "text": "Pues yo vi huellas de zapatillas de cuadros. De las de andar por casa."},
+    {"who": "rosi", "to": "paco", "text": "Zapatillas de casa en un descampado... eso es alguien que se ha fugado.", "bubble": "¡FUGADO!"},
+    {"who": "mari", "mode": "shout", "text": "¡¡Que hay un fugitivo en zapatillas viviendo en nuestro descampado!!", "bubble": "¡FUGITIVO!", "react": ["paco", "rosi"]},
+    {"who": "narrador", "text": "A las siete en punto llega don Ramiro. Empujando el sofá en una carretilla."},
+    {"who": "paco", "to": "mari", "text": "Es don Ramiro, el del quinto. En casa no le dejan poner los pies.", "bubble": "¡RAMIRO!"},
+    {"who": "narrador", "text": "Su mujer ha comprado un sofá blanco. Y él se trae el viejo a ver amanecer."},
+    {"who": "rosi", "text": "Y lo mueve cada día para seguir al sol. Como un girasol en pantuflas.", "bubble": "¡GIRASOL!", "react": ["paco", "mari"]}
+  ],
+  "outro": "¿Tú eres más de sofá blanco o de sofá rojo?"
+}
