@@ -1,0 +1,25 @@
+{
+  "format": "chat",
+  "title": "Lorenzo para CADA mañana en la gasolinera… y no echa gasolina ⛽",
+  "group": "Coche Compartido Polígono Sur 🚗",
+  "theme": "cielo",
+  "members": [
+    {"name": "Begoña", "color": "#b4235a", "voz": "mujer"},
+    {"name": "Adrián", "color": "#2563eb", "voz": "chico"},
+    {"name": "Lorenzo", "color": "#15803d", "voz": "hombre"}
+  ],
+  "lines": [
+    {"who": "narrador", "text": "Siete y cuarto. Coche compartido al polígono. Y Lorenzo vuelve a parar en la misma gasolinera."},
+    {"who": "Begoña", "text": "Dos semanas parando aquí. Y el depósito está lleno, ¿eh?"},
+    {"who": "Adrián", "text": "Entra cinco minutos, sale sonriendo… y sin comprar nada.", "react": ["Begoña"]},
+    {"who": "Begoña", "text": "He mirado por el cristal. Habla con la cajera. Muy de cerca."},
+    {"who": "Adrián", "mode": "deleted", "text": "Hoy le ha dado algo en papel de plata. Un bocata de tortilla, fijo."},
+    {"who": "Begoña", "text": "Y la cajera lleva el mismo llavero que él. Un pinito pequeño."},
+    {"who": "Adrián", "mode": "shout", "text": "¡¡Lorenzo tiene una doble vida en la gasolinera!!", "react": ["Begoña"]},
+    {"who": "narrador", "text": "Entonces Lorenzo, que también está en el grupo, empieza a escribir."},
+    {"who": "Lorenzo", "text": "La cajera es mi exmujer. Y lo del papel de plata es abono."},
+    {"who": "Lorenzo", "text": "Tenemos la custodia compartida de un bonsái. Semanas alternas."},
+    {"who": "Lorenzo", "text": "Y hoy me toca a mí. Begoña, el bonsái va delante. Tú detrás."}
+  ],
+  "outro": "¿Tú le cederías el asiento al bonsái?"
+}
