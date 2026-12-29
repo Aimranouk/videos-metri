@@ -1,148 +1,153 @@
 {
- "title": "Las monedas de la fuente DESAPARECEN cada noche… 🪙",
+ "title": "Aparecen LETRAS de pan en la alameda… cada noche 🥖",
  "subtitle": null,
- "mood": "atardecer",
+ "mood": "noche",
  "handle": null,
  "cast": [
-  "pepe",
-  "carmen",
-  "lola"
+  "paco",
+  "mari",
+  "toni"
  ],
  "set": "cable",
- "barrio": "plaza-mayor",
+ "barrio": "la-alameda",
  "lines": [
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Cada noche alguien vacía la fuente de la plaza. No deja ni una moneda.",
+   "text": "Cada mañana aparecen letras de pan en la alameda. Nadie sabe quién las pone.",
    "at": 0.35,
-   "dur": 3.925
+   "dur": 4.331
   },
   {
-   "who": "pepe",
+   "who": "paco",
    "mode": "whisper",
-   "text": "Carmen... esta mañana no quedaba ni un céntimo. Ni los deseos.",
-   "at": 4.805,
-   "dur": 3.263,
-   "to": "carmen",
+   "text": "Mari... hoy había una ene. Y una o. Enormes.",
+   "at": 5.211,
+   "dur": 2.149,
+   "to": "mari",
    "bubble": {
-    "text": "¡NI UNO!",
-    "over": "carmen"
+    "text": "¡LETRAS!",
+    "over": "mari"
    },
    "react": [
-    "carmen"
+    "mari"
    ]
   },
   {
-   "who": "carmen",
+   "who": "mari",
    "mode": "normal",
-   "text": "Lola, dicen que es el del quiosco. Que de repente estrena moto.",
-   "at": 8.249,
-   "dur": 3.534,
-   "to": "lola",
+   "text": "Toni, eso es un mensaje secreto. Para alguien del pueblo.",
+   "at": 7.54,
+   "dur": 2.889,
+   "to": "toni",
    "bubble": {
-    "text": "¡MOTO!",
-    "over": "lola"
+    "text": "¡SECRETO!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "toni",
+   "mode": "normal",
+   "text": "Esta noche montamos guardia. Gafas puestas. Modo detective.",
+   "at": 10.609,
+   "dur": 3.27,
+   "bubble": {
+    "text": "¡GUARDIA!",
+    "over": "toni"
+   }
+  },
+  {
+   "who": "narrador",
+   "mode": "normal",
+   "text": "Tres de la madrugada. Unos pasos. Una bolsa de pan. Y una linterna.",
+   "at": 14.059,
+   "dur": 3.648
+  },
+  {
+   "who": "paco",
+   "mode": "whisper",
+   "text": "Lleva gabardina. Y mira el reloj cada dos minutos.",
+   "at": 18.237,
+   "dur": 2.792,
+   "to": "toni",
+   "bubble": {
+    "text": "¡SOSPECHOSO!",
+    "over": "toni"
    },
    "react": [
-    "lola"
+    "toni"
    ]
   },
   {
-   "who": "lola",
+   "who": "mari",
    "mode": "normal",
-   "text": "¿Moto? Yo he oído que es una banda. Con imanes y cañas de pescar.",
-   "at": 11.963,
-   "dur": 3.213,
-   "to": "carmen",
+   "text": "Gabardina, pan y de madrugada... eso son claves. Es un espía.",
+   "at": 21.208,
+   "dur": 3.167,
    "bubble": {
-    "text": "¡UNA BANDA!",
-    "over": "carmen"
+    "text": "¡ESPÍA!",
+    "over": "mari"
    }
   },
   {
-   "who": "pepe",
-   "mode": "normal",
-   "text": "Anoche vi una sombra pequeñita. Saltaba del agua al campanario.",
-   "at": 15.356,
-   "dur": 3.829
-  },
-  {
-   "who": "carmen",
-   "mode": "normal",
-   "text": "¿Pequeñita y que salta? Eso es un mono entrenado. Como en las pelis.",
-   "at": 19.365,
-   "dur": 3.656,
-   "to": "pepe",
-   "bubble": {
-    "text": "¡UN MONO!",
-    "over": "pepe"
-   }
-  },
-  {
-   "who": "pepe",
+   "who": "toni",
    "mode": "shout",
-   "text": "¡¡Que una banda de monos está robando los deseos de la plaza!!",
-   "at": 23.351,
-   "dur": 3.23,
+   "text": "¡¡Que hay un espía mandando mensajes en clave por la alameda!!",
+   "at": 24.706,
+   "dur": 2.957,
    "bubble": {
-    "text": "¡MONOS!",
-    "over": "pepe"
+    "text": "¡ESCÁNDALO!",
+    "over": "toni"
    },
    "react": [
-    "carmen",
-    "lola"
+    "paco",
+    "mari"
    ]
   },
   {
    "who": "narrador",
    "mode": "normal",
-   "text": "Y entonces Lola se pone más colorada que su lazo.",
-   "at": 26.762,
-   "dur": 2.944
+   "text": "El hombre se quita la capucha. Es don Casimiro, el panadero.",
+   "at": 27.843,
+   "dur": 3.371
   },
   {
-   "who": "lola",
-   "mode": "whisper",
-   "text": "Carmen... no hay monos. Era yo. Estoy forrando el nido.",
-   "at": 30.236,
-   "dur": 2.514,
-   "to": "carmen",
+   "who": "mari",
+   "mode": "normal",
+   "text": "Lleva tres semanas intentando escribir un cartel. Con miga de pan.",
+   "at": 31.393,
+   "dur": 3.503,
    "bubble": {
-    "text": "¡ERA ELLA!",
-    "over": "carmen"
+    "text": "¡UN CARTEL!",
+    "over": "mari"
+   }
+  },
+  {
+   "who": "paco",
+   "mode": "normal",
+   "text": "Pone: no den de comer a las palomas. Y cada mañana nos lo comemos.",
+   "at": 35.076,
+   "dur": 3.471,
+   "bubble": {
+    "text": "¡OPS!",
+    "over": "paco"
    },
    "react": [
-    "carmen",
-    "pepe"
+    "mari",
+    "toni"
    ]
   },
   {
-   "who": "narrador",
+   "who": "toni",
    "mode": "normal",
-   "text": "Tiene un nido en el campanario que brilla más que un escaparate de joyería.",
-   "at": 32.93,
-   "dur": 3.84
-  },
-  {
-   "who": "lola",
-   "mode": "normal",
-   "text": "¿Los deseos? Me los he pedido yo todos. El primero, que no os enterarais.",
-   "at": 36.95,
-   "dur": 3.768,
-   "bubble": {
-    "text": "¡PILLADA!",
-    "over": "lola"
-   },
-   "react": [
-    "pepe",
-    "carmen"
-   ]
+   "text": "Tres semanas y solo le queda el no. Y porque estábamos llenos.",
+   "at": 38.727,
+   "dur": 3.261
   }
  ],
  "outro": {
-  "text": "¿Y tú qué le pedirías a la fuente?",
-  "at": 41.098
+  "text": "¿Le dejarías terminar el cartel?",
+  "at": 42.368
  },
- "duration": 44.3
+ "duration": 45.4
 }
