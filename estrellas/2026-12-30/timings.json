@@ -1,0 +1,93 @@
+{
+ "duration": 33.71,
+ "lines": [
+  {
+   "who": "babosin",
+   "mode": "shout",
+   "text": "¡¡La princesa se deja secuestrar A POSTA!!",
+   "gap": 0.1,
+   "at": 0.1,
+   "dur": 2.133
+  },
+  {
+   "who": "moneda",
+   "text": "Cuarenta y siete veces este año. ¡Si ya tiene cepillo de dientes en la torre!",
+   "gap": 0.1,
+   "at": 2.333,
+   "dur": 4.307
+  },
+  {
+   "who": "cofre",
+   "mode": "whisper",
+   "text": "Y el dragón le hace la cena. Croquetas. Yo las he olido.",
+   "gap": 0.1,
+   "at": 6.74,
+   "dur": 3.093
+  },
+  {
+   "who": "babosin",
+   "mode": "shout",
+   "text": "¡¡Está liada con el dragón!!",
+   "gap": 0.12,
+   "at": 9.933,
+   "dur": 1.359
+  },
+  {
+   "who": "moneda",
+   "text": "¡Pobre caballero! Cuarenta y siete vidas perdidas por ella.",
+   "gap": 0.25,
+   "at": 11.412,
+   "dur": 3.2
+  },
+  {
+   "who": "caballero",
+   "mode": "shout",
+   "text": "¡¡Princesa!! ¡Vengo a salvarte!",
+   "gap": 0.15,
+   "at": 14.862,
+   "dur": 1.661
+  },
+  {
+   "who": "princesa",
+   "text": "¿Otra vez? ¡Que es mi abuela! Vengo los domingos a comer.",
+   "gap": 0.1,
+   "at": 16.673,
+   "dur": 2.747
+  },
+  {
+   "who": "yaya",
+   "text": "Y tú me rompes la puerta cada semana, hijo.",
+   "gap": 0.15,
+   "at": 19.52,
+   "dur": 2.839
+  },
+  {
+   "who": "babosin",
+   "text": "¿Su abuela? Entonces… ¿por qué vuelve él?",
+   "gap": 0.3,
+   "at": 22.509,
+   "dur": 1.974
+  },
+  {
+   "who": "caballero",
+   "mode": "whisper",
+   "text": "…¿Quedan croquetas?",
+   "gap": 0.2,
+   "at": 24.783,
+   "dur": 1.145
+  },
+  {
+   "who": "yaya",
+   "text": "Siéntate, anda, que se enfrían.",
+   "gap": 0.4,
+   "at": 26.128,
+   "dur": 2.001
+  },
+  {
+   "who": "narrador",
+   "text": "Fin de la partida. ¿Tú también vuelves solo por las croquetas?",
+   "at": 28.529,
+   "dur": 3.178
+  }
+ ]
+}

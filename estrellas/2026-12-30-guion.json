@@ -1,0 +1,27 @@
+{
+  "title": "¡La princesa se deja secuestrar A POSTA!",
+  "start": 0.1,
+  "cola": 1.8,
+  "voces": {
+    "babosin": "bicho",
+    "moneda": "mujer",
+    "cofre": "abuelo",
+    "caballero": "hombre",
+    "princesa": "chica",
+    "yaya": "abuela"
+  },
+  "lines": [
+    {"who": "babosin", "mode": "shout", "text": "¡¡La princesa se deja secuestrar A POSTA!!", "gap": 0.1},
+    {"who": "moneda", "text": "Cuarenta y siete veces este año. ¡Si ya tiene cepillo de dientes en la torre!", "gap": 0.1},
+    {"who": "cofre", "mode": "whisper", "text": "Y el dragón le hace la cena. Croquetas. Yo las he olido.", "gap": 0.1},
+    {"who": "babosin", "mode": "shout", "text": "¡¡Está liada con el dragón!!", "gap": 0.12},
+    {"who": "moneda", "text": "¡Pobre caballero! Cuarenta y siete vidas perdidas por ella.", "gap": 0.25},
+    {"who": "caballero", "mode": "shout", "text": "¡¡Princesa!! ¡Vengo a salvarte!", "gap": 0.15},
+    {"who": "princesa", "text": "¿Otra vez? ¡Que es mi abuela! Vengo los domingos a comer.", "gap": 0.1},
+    {"who": "yaya", "text": "Y tú me rompes la puerta cada semana, hijo.", "gap": 0.15},
+    {"who": "babosin", "text": "¿Su abuela? Entonces… ¿por qué vuelve él?", "gap": 0.3},
+    {"who": "caballero", "mode": "whisper", "text": "…¿Quedan croquetas?", "gap": 0.2},
+    {"who": "yaya", "text": "Siéntate, anda, que se enfrían.", "gap": 0.4},
+    {"who": "narrador", "text": "Fin de la partida. ¿Tú también vuelves solo por las croquetas?"}
+  ]
+}

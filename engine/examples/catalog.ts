@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  nivel: async () => {
+    const { NivelScene } = await import('./nivel/main');
+    return canvas => new NivelScene(canvas);
+  },
   colmena: async () => {
     const { ColmenaScene } = await import('./colmena/main');
     return canvas => new ColmenaScene(canvas);
