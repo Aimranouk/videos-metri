@@ -1,0 +1,93 @@
+{
+ "duration": 33.1,
+ "lines": [
+  {
+   "who": "gotita",
+   "mode": "shout",
+   "text": "¡¡El Sol lleva tres días sin salir!!",
+   "gap": 0.1,
+   "at": 0.1,
+   "dur": 1.911
+  },
+  {
+   "who": "copo",
+   "mode": "whisper",
+   "text": "Y el Nubarrón no se le despega. Ni un rayito, hija.",
+   "gap": 0.1,
+   "at": 2.111,
+   "dur": 3.061
+  },
+  {
+   "who": "rayo",
+   "mode": "shout",
+   "text": "¡¡La tiene secuestrada ahí detrás!!",
+   "gap": 0.1,
+   "at": 5.272,
+   "dur": 1.745
+  },
+  {
+   "who": "gotita",
+   "text": "¡Qué va! Se han fugado. ¡Mañana anuncian boda en el parte!",
+   "gap": 0.1,
+   "at": 7.118,
+   "dur": 2.868
+  },
+  {
+   "who": "copo",
+   "text": "Pues a mí me han dicho que la cambian por una bombilla.",
+   "gap": 0.05,
+   "at": 10.085,
+   "dur": 3.076
+  },
+  {
+   "who": "rayo",
+   "mode": "shout",
+   "text": "¡¡De bajo consumo!!",
+   "gap": 0.15,
+   "at": 13.211,
+   "dur": 0.929
+  },
+  {
+   "who": "gotita",
+   "mode": "shout",
+   "text": "¡Nubarrón, aparta, que queremos verla!",
+   "gap": 0.15,
+   "at": 14.29,
+   "dur": 1.906
+  },
+  {
+   "who": "nubarron",
+   "text": "Vale… pero no os asustéis.",
+   "gap": 0.35,
+   "at": 16.346,
+   "dur": 1.68
+  },
+  {
+   "who": "sol",
+   "text": "¡Sorpresa! Me voy de vacaciones al sur. ¡Allí es verano!",
+   "gap": 0.1,
+   "at": 18.376,
+   "dur": 3.006
+  },
+  {
+   "who": "nubarron",
+   "text": "Y yo la tapo, para que nadie la eche de menos.",
+   "gap": 0.2,
+   "at": 21.482,
+   "dur": 2.475
+  },
+  {
+   "who": "copo",
+   "text": "Entonces, guapo… ¿tú estás libre?",
+   "gap": 0.3,
+   "at": 24.157,
+   "dur": 2.085
+  },
+  {
+   "who": "narrador",
+   "text": "Previsión para Año Nuevo: nublado, con nevadas de amor. ¿Tú te irías con el Sol?",
+   "at": 26.542,
+   "dur": 4.362
+  }
+ ]
+}

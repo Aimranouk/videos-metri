@@ -1,0 +1,26 @@
+{
+  "title": "¡El Sol lleva 3 días SIN SALIR… y el Nubarrón no se le despega!",
+  "start": 0.1,
+  "cola": 2.0,
+  "voces": {
+    "gotita": "chica",
+    "copo": "abuela",
+    "rayo": "bicho",
+    "nubarron": "hombre",
+    "sol": "mujer"
+  },
+  "lines": [
+    {"who": "gotita", "mode": "shout", "text": "¡¡El Sol lleva tres días sin salir!!", "gap": 0.1},
+    {"who": "copo", "mode": "whisper", "text": "Y el Nubarrón no se le despega. Ni un rayito, hija.", "gap": 0.1},
+    {"who": "rayo", "mode": "shout", "text": "¡¡La tiene secuestrada ahí detrás!!", "gap": 0.1},
+    {"who": "gotita", "text": "¡Qué va! Se han fugado. ¡Mañana anuncian boda en el parte!", "gap": 0.1},
+    {"who": "copo", "text": "Pues a mí me han dicho que la cambian por una bombilla.", "gap": 0.05},
+    {"who": "rayo", "mode": "shout", "text": "¡¡De bajo consumo!!", "gap": 0.15},
+    {"who": "gotita", "mode": "shout", "text": "¡Nubarrón, aparta, que queremos verla!", "gap": 0.15},
+    {"who": "nubarron", "text": "Vale… pero no os asustéis.", "gap": 0.35},
+    {"who": "sol", "text": "¡Sorpresa! Me voy de vacaciones al sur. ¡Allí es verano!", "gap": 0.1},
+    {"who": "nubarron", "text": "Y yo la tapo, para que nadie la eche de menos.", "gap": 0.2},
+    {"who": "copo", "text": "Entonces, guapo… ¿tú estás libre?", "gap": 0.3},
+    {"who": "narrador", "text": "Previsión para Año Nuevo: nublado, con nevadas de amor. ¿Tú te irías con el Sol?"}
+  ]
+}
