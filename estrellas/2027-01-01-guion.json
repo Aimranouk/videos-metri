@@ -1,0 +1,25 @@
+{
+  "title": "¡La grulla 1.000 está hecha con la carta de su EX!",
+  "start": 0.1,
+  "cola": 2.2,
+  "voces": {
+    "pico": "chica",
+    "dobla": "abuela",
+    "tito": "chico",
+    "mil": "mujer"
+  },
+  "lines": [
+    {"who": "pico", "mode": "shout", "text": "¡¡La grulla mil está hecha con una carta de amor!!", "gap": 0.1},
+    {"who": "dobla", "mode": "whisper", "text": "Lucía la dobló anoche, llorando. Se le transparenta la letra.", "gap": 0.1},
+    {"who": "pico", "text": "¡Es de Dani, el ex! ¡Pone «vuelve»!", "gap": 0.1},
+    {"who": "tito", "mode": "shout", "text": "¡¡Mil grullas, un deseo: quiere que vuelva!!", "gap": 0.1},
+    {"who": "dobla", "text": "Pues en el ala izquierda yo leo «nunca».", "gap": 0.1},
+    {"who": "pico", "mode": "shout", "text": "¡Desdóblate, guapa, que lo leamos!", "gap": 0.15},
+    {"who": "mil", "text": "Vale… pero leedlo entero.", "gap": 0.7},
+    {"who": "mil", "text": "«Dani: nunca vuelvas. Me quedo el piso… y el gato.»", "gap": 0.15},
+    {"who": "tito", "mode": "shout", "text": "¡¡El deseo era que NO vuelva!!", "gap": 0.35},
+    {"who": "dobla", "mode": "whisper", "text": "Ay, hija… pues mira debajo de la puerta.", "gap": 0.15},
+    {"who": "pico", "mode": "shout", "text": "¡¡Grullas azules!! ¡¡Él también está doblando!!", "gap": 0.3},
+    {"who": "narrador", "text": "Mil grullas contra mil grullas. ¿A quién le concedes tú el deseo?"}
+  ]
+}
