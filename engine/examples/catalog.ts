@@ -8,6 +8,10 @@ export type MakeStage = (canvas: HTMLCanvasElement, params: URLSearchParams) => 
  * (the player, the render script) without pulling in the scenes themselves.
  */
 export const EXAMPLES: Record<string, () => Promise<MakeStage>> = {
+  pieza: async () => {
+    const { PiezaScene } = await import('./pieza/main');
+    return canvas => new PiezaScene(canvas);
+  },
   grulla: async () => {
     const { GrullaScene } = await import('./grulla/main');
     return canvas => new GrullaScene(canvas);

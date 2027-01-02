@@ -1,0 +1,103 @@
+{
+ "duration": 35.6,
+ "lines": [
+  {
+   "who": "celeste",
+   "mode": "shout",
+   "text": "¡¡El puzle de la pedida de mano lleva el nombre de OTRA!!",
+   "gap": 0.1,
+   "at": 0.1,
+   "dur": 2.61
+  },
+  {
+   "who": "esquina",
+   "mode": "whisper",
+   "text": "Mil piezas. Marcos lo encargó para pedírselo a Sara esta noche.",
+   "gap": 0.1,
+   "at": 2.81,
+   "dur": 3.802
+  },
+  {
+   "who": "rulo",
+   "text": "¡Y falta justo la última! ¡La del nombre!",
+   "gap": 0.1,
+   "at": 6.712,
+   "dur": 2.123
+  },
+  {
+   "who": "celeste",
+   "text": "Yo he medido el hueco: caben cinco letras.",
+   "gap": 0.05,
+   "at": 8.935,
+   "dur": 2.152
+  },
+  {
+   "who": "rulo",
+   "mode": "shout",
+   "text": "¡¡Y Sara solo tiene cuatro!!",
+   "gap": 0.1,
+   "at": 11.137,
+   "dur": 1.524
+  },
+  {
+   "who": "esquina",
+   "mode": "whisper",
+   "text": "La pieza lleva desde anoche escondida debajo del sofá.",
+   "gap": 0.1,
+   "at": 12.761,
+   "dur": 3.455
+  },
+  {
+   "who": "celeste",
+   "mode": "shout",
+   "text": "¡Sal de ahí, guapa, y dinos quién es la otra!",
+   "gap": 0.15,
+   "at": 16.315,
+   "dur": 2.105
+  },
+  {
+   "who": "pieza",
+   "text": "Vale, vale… pero contad bien.",
+   "gap": 0.75,
+   "at": 18.571,
+   "dur": 1.747
+  },
+  {
+   "who": "pieza",
+   "text": "Ese, a, erre, a… y la interrogación.",
+   "gap": 0.15,
+   "at": 21.068,
+   "dur": 2.048
+  },
+  {
+   "who": "rulo",
+   "mode": "shout",
+   "text": "¡¡La quinta letra era el signo!!",
+   "gap": 0.3,
+   "at": 23.266,
+   "dur": 1.57
+  },
+  {
+   "who": "esquina",
+   "mode": "whisper",
+   "text": "Ya… pues mirad qué hay debajo del sofá.",
+   "gap": 0.15,
+   "at": 25.136,
+   "dur": 2.371
+  },
+  {
+   "who": "celeste",
+   "mode": "shout",
+   "text": "¡¡Otro puzle igual… que pone «Plan B: Laura»!!",
+   "gap": 0.3,
+   "at": 27.656,
+   "dur": 2.166
+  },
+  {
+   "who": "narrador",
+   "text": "¿Tú le dirías que sí a Marcos? Te leo en comentarios.",
+   "at": 30.122,
+   "dur": 2.877
+  }
+ ]
+}

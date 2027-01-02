@@ -1,0 +1,26 @@
+{
+  "title": "¡El puzle de la pedida lleva el nombre de OTRA!",
+  "start": 0.1,
+  "cola": 2.4,
+  "voces": {
+    "celeste": "chica",
+    "esquina": "abuela",
+    "rulo": "chico",
+    "pieza": "mujer"
+  },
+  "lines": [
+    {"who": "celeste", "mode": "shout", "text": "¡¡El puzle de la pedida de mano lleva el nombre de OTRA!!", "gap": 0.1},
+    {"who": "esquina", "mode": "whisper", "text": "Mil piezas. Marcos lo encargó para pedírselo a Sara esta noche.", "gap": 0.1},
+    {"who": "rulo", "text": "¡Y falta justo la última! ¡La del nombre!", "gap": 0.1},
+    {"who": "celeste", "text": "Yo he medido el hueco: caben cinco letras.", "gap": 0.05},
+    {"who": "rulo", "mode": "shout", "text": "¡¡Y Sara solo tiene cuatro!!", "gap": 0.1},
+    {"who": "esquina", "mode": "whisper", "text": "La pieza lleva desde anoche escondida debajo del sofá.", "gap": 0.1},
+    {"who": "celeste", "mode": "shout", "text": "¡Sal de ahí, guapa, y dinos quién es la otra!", "gap": 0.15},
+    {"who": "pieza", "text": "Vale, vale… pero contad bien.", "gap": 0.75},
+    {"who": "pieza", "text": "Ese, a, erre, a… y la interrogación.", "gap": 0.15},
+    {"who": "rulo", "mode": "shout", "text": "¡¡La quinta letra era el signo!!", "gap": 0.3},
+    {"who": "esquina", "mode": "whisper", "text": "Ya… pues mirad qué hay debajo del sofá.", "gap": 0.15},
+    {"who": "celeste", "mode": "shout", "text": "¡¡Otro puzle igual… que pone «Plan B: Laura»!!", "gap": 0.3},
+    {"who": "narrador", "text": "¿Tú le dirías que sí a Marcos? Te leo en comentarios."}
+  ]
+}
